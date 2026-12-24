@@ -1,0 +1,22 @@
+{
+ "id": "01006EE013100000",
+ "name": "Outbreak The Nightmare Chronicles",
+ "publisher": "Dead Drop Studios",
+ "released": "20201105",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E710A0E5ED885042",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "1p invicible works guns on",
+    "1p invicible works guns off",
+    "Inf Health",
+    "No Poison",
+    "Inf Item"
+   ]
+  }
+ ]
+}

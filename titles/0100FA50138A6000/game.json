@@ -1,0 +1,20 @@
+{
+ "id": "0100FA50138A6000",
+ "name": "Godstrike",
+ "publisher": "indie.io",
+ "released": "20210415",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "6B1A71C6E7329803",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP / Time",
+    "Insta Kill",
+    "Credits: Crazy P."
+   ]
+  }
+ ]
+}

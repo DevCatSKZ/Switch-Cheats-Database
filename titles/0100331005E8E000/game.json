@@ -1,0 +1,20 @@
+{
+ "id": "0100331005E8E000",
+ "name": "Super Putty Squad",
+ "publisher": "System 3 Software",
+ "released": "20171109",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A028E4F0C384A83C",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Lifes by jhmiller",
+    "Hearts by jhmiller",
+    "Red Puttys 0 by jhmiller"
+   ]
+  }
+ ]
+}

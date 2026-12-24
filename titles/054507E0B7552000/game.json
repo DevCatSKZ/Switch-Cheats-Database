@@ -1,0 +1,113 @@
+{
+ "id": "054507E0B7552000",
+ "name": "Super Mario 64 Port",
+ "publisher": "Nintendo (fan port)",
+ "released": "19960623",
+ "regions": "Homebrew",
+ "builds": [
+  {
+   "id": "4A7114C9560237CB",
+   "version": null,
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "02# Hold A Speed x2",
+    "03# Max health",
+    "04# Max Lifes",
+    "05# 99 Coins",
+    "Infinite Hat Usage",
+    "Inv-Met-Fly Mario",
+    "Inv-Fly Mario",
+    "Normal Mario",
+    "Normal Mario (Press UP)",
+    "Wing Cap (Press Left)",
+    "Metal Cap (Press Down)",
+    "Invisible Cap (Press Right)",
+    "Inv-Fly-Metal Cap (Press R-Stick)",
+    "B Moonjump V3 dsrules",
+    "Hold A Speed x2 V3",
+    "Infinite HP V3 dsrules",
+    "Infinite Lives V3 dsrules",
+    "No Fall Damage V3",
+    "No Hit Damage V3",
+    "Inf Hat Time V3",
+    "Inv-Met-Fly Hat V3",
+    "Inv-Fly Hat V3",
+    "Normal Hat V3",
+    "Disable Race Time V3"
+   ]
+  },
+  {
+   "id": "5C0CBFEFDA841930",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "Inf Health",
+    "100 Lives",
+    "Inf Hat Time",
+    "Hat Fly-Inv-Met",
+    "Hat Fly-Inv",
+    "Hat Normal"
+   ]
+  },
+  {
+   "id": "B5E8BF1FE6465E7E",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "Inf Health",
+    "Inf Lives",
+    "No Hits",
+    "No Fall Damage",
+    "Inf Hat Time",
+    "FlyInvMet Hat",
+    "FlyInv Hat",
+    "Normal Hat",
+    "99 Coins"
+   ]
+  },
+  {
+   "id": "D326058041B7F4DC",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "Inf Health",
+    "Inf Lives",
+    "99 Coins",
+    "Inf Hat Time",
+    "No Fall Damage",
+    "No Hits",
+    "Hat Fly-Inv-Met",
+    "Hat Fly-Inv",
+    "Normal Hat"
+   ]
+  },
+  {
+   "id": "DEF702CDAC4994EF",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "02# Speed x2",
+    "03# Max health",
+    "04# Lives",
+    "05# Coins",
+    "06# Inf Hat Use",
+    "07# Fly-Inv-Met Hat",
+    "08# Fly-Inv Hat",
+    "09# Normal Hat",
+    "10# No Hits",
+    "11# No Fall Damage",
+    "12# Disable Race Timer"
+   ]
+  }
+ ]
+}

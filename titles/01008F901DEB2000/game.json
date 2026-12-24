@@ -1,0 +1,23 @@
+{
+ "id": "01008F901DEB2000",
+ "name": "4 The Elements",
+ "publisher": "Mito Games",
+ "released": "20240718",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C9DC591BB42760A2",
+   "version": "1.0.5",
+   "cheats": 6,
+   "credits": "4 The Elements 1.0.5 TID: 01008F901DEB2000 BID: C9DC591BB42760A2",
+   "names": [
+    "hover, B jump",
+    "hp 100",
+    "For info",
+    "hp no dec",
+    "mjk",
+    "end"
+   ]
+  }
+ ]
+}

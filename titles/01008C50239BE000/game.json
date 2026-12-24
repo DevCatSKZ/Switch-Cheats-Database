@@ -1,0 +1,51 @@
+{
+ "id": "01008C50239BE000",
+ "name": "Plants vs. Zombies™: Replanted",
+ "publisher": "Electronic Arts",
+ "released": "20251023",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9B8010F47685DF3B",
+   "version": "1.1.0",
+   "cheats": 13,
+   "credits": "https://gbatemp.net/threads/cheat-codes-ams-and-sx-os-add-and-request.520293/page-3510",
+   "names": [
+    "Mastercode by Nic87",
+    "Plants/Zombies No Cooldown",
+    "Sun/Brains 9K (L+R)",
+    "Sun/Brains x2",
+    "Sun/Brains x4",
+    "Sun/Brains no dec",
+    "Money 9M (ZL+ZR)",
+    "Money x2",
+    "Money x4",
+    "Money no dec",
+    " sun 1000",
+    "seed ready",
+    "seed ready off"
+   ]
+  },
+  {
+   "id": "F76737AE9BC32741",
+   "version": null,
+   "cheats": 13,
+   "credits": "Breeze beta99m",
+   "names": [
+    "Mastercode by Nic87",
+    "Plants/Zombies No Cooldown",
+    "Sun/Brains 9K (L+R)",
+    "Sun/Brains x2",
+    "Sun/Brains x4",
+    "Sun/Brains no dec",
+    "Money 9M (ZL+ZR)",
+    "Money x2",
+    "Money x4",
+    "Money no dec",
+    "Plants Max HP when attacked (Hold ZR)",
+    "INSTANT Arm Potato Mine/Cob Cannon + Chomper CD + Grow SunShroom + Grave Removal (R3)",
+    "Zombies Stop Movement Toggle (Minus)"
+   ]
+  }
+ ]
+}

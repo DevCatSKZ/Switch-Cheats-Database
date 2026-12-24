@@ -1,0 +1,32 @@
+{
+ "id": "0100170017742000",
+ "name": "Saviorless",
+ "publisher": "Plug In Digital",
+ "released": "20240402",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BA64349A59CF60E2",
+   "version": "1.1.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    " hover  moonjump",
+    "bar on head full",
+    "Alternate  hover  moonjump  reset pointer",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "A86F85B534650EC0",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold ZR)",
+    "Speed Up"
+   ]
+  }
+ ]
+}

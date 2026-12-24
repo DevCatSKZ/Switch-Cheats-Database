@@ -1,0 +1,20 @@
+{
+ "id": "010046F012A04000",
+ "name": "Chinese Parents",
+ "publisher": "Coconut Island Games",
+ "released": "20200820",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "A0B9997A5D7CA848",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Comprehension",
+    "Dynamic Power",
+    "Max Status"
+   ]
+  }
+ ]
+}

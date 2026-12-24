@@ -1,0 +1,22 @@
+{
+ "id": "0100AAD011592000",
+ "name": "The Last Dead End",
+ "publisher": "JanduSoft",
+ "released": "20201224",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "E37415338F94905A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Max Stamina",
+    "Max Health",
+    "Inf Health",
+    "Inf Stamina"
+   ]
+  }
+ ]
+}

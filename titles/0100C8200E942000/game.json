@@ -1,0 +1,35 @@
+{
+ "id": "0100C8200E942000",
+ "name": "Fin and the Ancient Mystery",
+ "publisher": "Silesia Games",
+ "released": "20190903",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DC8170C81CB4F142",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Energy",
+    "Use Bottle/Immortal to get x99",
+    "Free Upgrade",
+    "Free Upgrade + Set Points to 0"
+   ]
+  },
+  {
+   "id": "EB87BF4D8C40564A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Status Point",
+    "Inf MP",
+    "Moon Jump",
+    "Inf HP",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

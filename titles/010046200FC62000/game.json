@@ -1,0 +1,30 @@
+{
+ "id": "010046200FC62000",
+ "name": "Kingdom Rush Frontiers",
+ "publisher": "Ironhide Game Studio",
+ "released": "20200227",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B1C0E2F9DBF2ADFB",
+   "version": "3.2.23",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "gold",
+    "life",
+    "gold1",
+    "life1",
+    "gold2",
+    "life2",
+    "gold3",
+    "life3",
+    "*Speed x2 Jericoss",
+    "*Speed x2.3",
+    "*Speed x2.5",
+    "gold 10000",
+    "life 20"
+   ]
+  }
+ ]
+}

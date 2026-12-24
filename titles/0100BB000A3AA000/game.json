@@ -1,0 +1,63 @@
+{
+ "id": "0100BB000A3AA000",
+ "name": "Sniper Elite V2 Remastered",
+ "publisher": "RebellionInteract",
+ "released": "20190514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B61F280560A937D2",
+   "version": "1.0.5",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Master Code v 1.0.5 Gayfriend",
+    "Score 999999 by Get",
+    "BPM 60",
+    "60 FPS",
+    "Default 30 FPS",
+    "Handheld 540p / Docked 756p",
+    "Handheld 648p / Docked 864p",
+    "Handheld 720p / Docked 918p"
+   ]
+  },
+  {
+   "id": "4E6B0FE98465C36B",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Master Code v 1.0.0 Gayfriend",
+    "Score 999999 by Get",
+    "BPM 60",
+    "BPM 60",
+    "Master Code v 1.0.5",
+    "Score 999999 by Get",
+    "Score 999999",
+    "Master Code v 1.0.0"
+   ]
+  },
+  {
+   "id": "E8B40682041DAFDD",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Master Code v 1.0.4 Gayfriend",
+    "Score 999999 by Get",
+    "BPM 60"
+   ]
+  },
+  {
+   "id": "F744CB9E08568AA9",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Master Code v 1.0.3 Gayfriend",
+    "Score 999999 by Get",
+    "BPM 60"
+   ]
+  }
+ ]
+}

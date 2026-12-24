@@ -1,0 +1,29 @@
+{
+ "id": "01003FC01670C000",
+ "name": "13 Sentinels: Aegis Rim",
+ "publisher": "SEGA",
+ "released": "20220412",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4B632573CA5C160E",
+   "version": "1.10",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Restore Codes and function used in #01 & #02",
+    "#01 Invincible",
+    "#02 One-Hit-Kill",
+    "#03. EP never decrease",
+    "RESTORE CODES AND FUNCTION USED IN #01 & #02",
+    "RESTORE CODES AND FUNCTION USED IN #01 & #02",
+    "Restore Codes and function used in #01 & #02",
+    "#01. Invincible",
+    "#02. One-Hit-Kill",
+    "#04. Mega Clips never decrease",
+    "#05. 5x Exp Gained",
+    "#06. Mystery Point never decrease"
+   ]
+  }
+ ]
+}

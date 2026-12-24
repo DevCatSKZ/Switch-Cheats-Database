@@ -1,0 +1,63 @@
+{
+ "id": "0100B2A00E1E0000",
+ "name": "Super Monkey Ball: Banana Blitz HD",
+ "publisher": "SEGA",
+ "released": "20191029",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5814A3099A30B54A",
+   "version": "1.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Time Freeze ON",
+    "Time Freeze OFF",
+    "Sonic Enable",
+    "Baby Robo Enable"
+   ]
+  },
+  {
+   "id": "0DA43DE40287B24A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Time Freeze ON",
+    "Time Freeze OFF",
+    "Sonic Enable",
+    "Baby Robo Enable"
+   ]
+  },
+  {
+   "id": "82BCE946568DD041",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Time Freeze ON",
+    "Time Freeze OFF",
+    "Sonic Enable",
+    "Baby Robo Enable"
+   ]
+  },
+  {
+   "id": "CD6B72795A650749",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "MUST ACTIVATE RES CHEAT BEFORE BOOTING GAME - 1080p 150% RRS",
+    "720p 100% RRS",
+    "648p 90% RRS",
+    "576p 80% RRS",
+    "540p 75% RRS",
+    "480p 66.66% RRS",
+    "360p 50% RRS"
+   ]
+  }
+ ]
+}

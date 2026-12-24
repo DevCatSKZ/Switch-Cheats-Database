@@ -1,0 +1,59 @@
+{
+ "id": "0100F62013DAE000",
+ "name": "FINALSWORD DefinitiveEdition",
+ "publisher": "HUP Games",
+ "released": "20210204",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CAAB49AAB17E5044",
+   "version": "1.6",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. 99999 Player Gold",
+    "№ 2. 9999 HP",
+    "№ 3. 999 MP",
+    "№ 4. 99 Life Water",
+    "№ 5. Movement Speed 4x (Hold ZL)",
+    "№ 6. EXP multiplier 5x",
+    "№ 7. Sword Normal Attack (Y) 2x Damage",
+    "№ 8. Sword Strong Attack (X) 100x Damage"
+   ]
+  },
+  {
+   "id": "265B7EE5BB75864A",
+   "version": null,
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "Camera Kid",
+    "Male character (Hold ZL and Down)",
+    "Have All Skill",
+    "Female character (Hold ZL and Up)",
+    "Skill Flag",
+    "Max Gold",
+    "Inf HP",
+    "Inf MP",
+    "Quick Lv Up (Hold Minus)",
+    "Inf Stamina",
+    "Max HP",
+    "Max MP",
+    "Max Status",
+    "Quick Charge (Hold ZR)",
+    "Speed Up",
+    "Walk in the air (Hold ZL)",
+    "Invincible (OFF Up)",
+    "Camer Move Speed Up",
+    "Inf Item",
+    "Item Select",
+    "Item Flag",
+    "Equipment Select",
+    "Equipment Flag",
+    "Have All Magic",
+    "Quick Magic"
+   ]
+  }
+ ]
+}

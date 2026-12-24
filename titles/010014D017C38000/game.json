@@ -1,0 +1,23 @@
+{
+ "id": "010014D017C38000",
+ "name": "Contract Killer",
+ "publisher": "Behemoth Entertainment",
+ "released": "20230413",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "17C0A0E68DFD834F",
+   "version": "1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "One Hit Kill (HP Inf must be active)",
+    "One Hit Kill Off",
+    "Special Inf",
+    "Special Inf Off"
+   ]
+  }
+ ]
+}

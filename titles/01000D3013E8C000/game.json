@@ -1,0 +1,19 @@
+{
+ "id": "01000D3013E8C000",
+ "name": "SpongeBob: Krusty Cook-Off",
+ "publisher": "Tilting Point",
+ "released": "20210429",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "6EC1A152AD773A4B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "patience GUAGE INF",
+    "press - to earn at least 100K coins in a cooking session"
+   ]
+  }
+ ]
+}

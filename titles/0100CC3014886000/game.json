@@ -1,0 +1,23 @@
+{
+ "id": "0100CC3014886000",
+ "name": "The Caligula Effect 2",
+ "publisher": "NIS America",
+ "released": "20211019",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "094BD2CDF388A1DB",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "3x Damage",
+    "inf SP",
+    "5x EXP",
+    "Money",
+    "KeyPoint"
+   ]
+  }
+ ]
+}

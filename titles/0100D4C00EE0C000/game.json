@@ -1,0 +1,22 @@
+{
+ "id": "0100D4C00EE0C000",
+ "name": "Akuarium",
+ "publisher": "SC FAN STUDIO",
+ "released": "20200206",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EAADEBF18FB06C4C",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Inf Oxygen",
+    "Inf HP",
+    "Inf Item",
+    "Scroll Speed Up (Hold ZR or ZL)"
+   ]
+  }
+ ]
+}

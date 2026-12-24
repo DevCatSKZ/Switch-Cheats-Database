@@ -1,0 +1,24 @@
+{
+ "id": "0100D0B00FB74002",
+ "name": "XCOM 2 War Of The Chosen",
+ "publisher": "2K",
+ "released": "20200529",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "2AA620F5ACDA9754",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS",
+    "480p Locked",
+    "544p Locked",
+    "656p Locked",
+    "720p Locked",
+    "Disable Resolution Lock(Re-enable D RES)"
+   ]
+  }
+ ]
+}

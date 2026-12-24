@@ -1,0 +1,35 @@
+{
+ "id": "010089C01E9CA000",
+ "name": "SteamWorld Heist II",
+ "publisher": "Thunderful",
+ "released": "20240808",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C05F42851F168030",
+   "version": "1.5.1",
+   "cheats": 6,
+   "credits": "SteamWorld Heist II v1.5.1 TID: 010089C01E9CA000 BID: C05F42851F168030",
+   "names": [
+    "Off Enable",
+    " HP Restore All",
+    " Reload AP",
+    "Water & Fragment 999",
+    "inf marine hp by.lulu5431",
+    "disable inf marine hp"
+   ]
+  },
+  {
+   "id": "7A62060177A96AAD",
+   "version": "1.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    " hp restore all",
+    " reload ap",
+    "water & fragment 999"
+   ]
+  }
+ ]
+}

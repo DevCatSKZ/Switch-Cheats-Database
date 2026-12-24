@@ -1,0 +1,20 @@
+{
+ "id": "01003B200C6CA000",
+ "name": "Tyr : Chains of Valhalla",
+ "publisher": "Ennui Studio",
+ "released": "20190222",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "8EB5B7C66FC82A42",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Health",
+    "Invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "01009A301B6D8000",
+ "name": "Freedom Planet 2",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20240404",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3DFC12EC5BDDB68C",
+   "version": "1.2.3r",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Walk through Walls (Hold ZL)",
+    "Moon Jump",
+    "Invincible",
+    "Speed Up",
+    "Max Gage",
+    "Max Jewelry",
+    "Inf Lives",
+    "Inf HP",
+    "Inf Energy"
+   ]
+  }
+ ]
+}

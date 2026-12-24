@@ -1,0 +1,25 @@
+{
+ "id": "0100A2A01A026000",
+ "name": "Forgive Me Father",
+ "publisher": "Fulqrum Publishing",
+ "released": "20230928",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "131559E2D0D0AF6A",
+   "version": "1.4.8.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "Armor Inf",
+    "Revolver",
+    "Shotgun",
+    "Rustier Vito",
+    "Nasstod LD62",
+    "Energy Booster",
+    "Harpoon"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "010026E017F54000",
+ "name": "REMOTE LIFE",
+ "publisher": "Ratalaika Games",
+ "released": "20220527",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EAA59F1693011055",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "A full",
+    "B full",
+    "C full",
+    "D 5",
+    "life 5",
+    "life2 5"
+   ]
+  }
+ ]
+}

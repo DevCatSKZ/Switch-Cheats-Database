@@ -1,0 +1,26 @@
+{
+ "id": "0100E9900ED74000",
+ "name": "モンスターファーム",
+ "publisher": "コーエーテクモゲームス",
+ "released": "20191219",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "B5E50E20DEA65D80",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "p[Gold Max",
+    "Life MAX",
+    "Power MAX",
+    "Robustness & Hit MAX",
+    "Avoidance MAX",
+    "Intelligence MAX",
+    "Loyalty MAX",
+    "Grade Max",
+    "pGold Max"
+   ]
+  }
+ ]
+}

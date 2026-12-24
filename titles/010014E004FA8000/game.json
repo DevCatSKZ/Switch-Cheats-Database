@@ -1,0 +1,65 @@
+{
+ "id": "010014E004FA8000",
+ "name": "ACA NEOGEO KARNOV'S REVENGE",
+ "publisher": "HAMSTER",
+ "released": "20171116",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "28B02EF98363E329",
+   "version": "1.1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible",
+    "Inf Ammo",
+    "MAX Ammo",
+    "Weapon ATK"
+   ]
+  },
+  {
+   "id": "0BA3875088A42F20",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P2 1 HP",
+    "P1 Infinite HP",
+    "P2 1 HP",
+    "P1 Infinite HP",
+    "P1 Play as OX",
+    "P1 Play as OX"
+   ]
+  },
+  {
+   "id": "95D53D2920515450",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Play as OX",
+    "P1 Infinite HP",
+    "P1 Play as OX",
+    "P2 1 HP",
+    "P2 1 HP",
+    "P1 Infinite HP"
+   ]
+  },
+  {
+   "id": "E19317EE3DAF4FEA",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible",
+    "Inf Ammo",
+    "MAX Ammo",
+    "Weapon ATK"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "01006C100EC08000",
+ "name": "Minecraft Dungeons Hero Edition",
+ "publisher": "Mojang",
+ "released": "20200526",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "13F573E3017996E4",
+   "version": "1.17.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "#01. Invincible",
+    "#02. 16x EXP",
+    "#03. Infinite Arrows",
+    "#04. Free Shopping",
+    "#05. No CoolDown Dodge",
+    "#06. Instant Kill"
+   ]
+  },
+  {
+   "id": "4C96984B61A4D631",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "ZL Arrow fill"
+   ]
+  },
+  {
+   "id": "4E87C5792A7C8290",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf arrow"
+   ]
+  },
+  {
+   "id": "5409DA6C4D569ECD",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "arrow 90",
+    "soul 300",
+    "soul300"
+   ]
+  },
+  {
+   "id": "5EE3F44479A972EA",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "1p stealth",
+    "Inf arrow",
+    "Inf Emerald",
+    "Inf Gold",
+    "Lv 2683"
+   ]
+  },
+  {
+   "id": "6E4F953FD94FA7BC",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf arrow",
+    "Inf Emerald"
+   ]
+  },
+  {
+   "id": "919717F094B9C8CD",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "stealth 1p",
+    "*arrows 88 Jericoss"
+   ]
+  },
+  {
+   "id": "B0EFB225275BA084",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "stealth 1p"
+   ]
+  },
+  {
+   "id": "C0D8B6C79FF73399",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Emerald (deactivate when entering a stage",
+    "Infinite Gold (deactivate when entering a stage)",
+    "Infinite Arrows",
+    "Infinite Arrows 999"
+   ]
+  },
+  {
+   "id": "FD6B97411349DDB3",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "arrow 80",
+    "*Inf Money 88888 Jericoss",
+    "soul 300"
+   ]
+  }
+ ]
+}

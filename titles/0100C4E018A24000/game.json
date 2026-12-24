@@ -1,0 +1,50 @@
+{
+ "id": "0100C4E018A24000",
+ "name": "Front Mission 2: Remake",
+ "publisher": "Forever Entertainment",
+ "released": "20231005",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "FA425936F5294B73",
+   "version": "1.0.7.2.1",
+   "cheats": 13,
+   "credits": "tomvita & 2K417",
+   "names": [
+    "master",
+    "player ap 50",
+    " unit under cursor ap 1",
+    "money",
+    "enemy ap =1",
+    " ammo full",
+    "hp=1",
+    " hp full",
+    "attacker body hp full",
+    "attacker die",
+    "defender die",
+    "Off enable",
+    "master"
+   ]
+  },
+  {
+   "id": "C478B6B3E91E01F2",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "master",
+    "player ap 50",
+    " unit under cursor ap 1",
+    "money",
+    "enemy ap =1",
+    " ammo full",
+    "hp=1",
+    " hp full",
+    "attacker body hp full",
+    "attacker die",
+    "defender die",
+    "Off enable"
+   ]
+  }
+ ]
+}

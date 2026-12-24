@@ -1,0 +1,20 @@
+{
+ "id": "010051601DC3C000",
+ "name": "TV Studio Story",
+ "publisher": "Kairosoft",
+ "released": "20240307",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "464B55D5B4F1CFA7",
+   "version": "1.18",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Max Status",
+    "Max TV Point"
+   ]
+  }
+ ]
+}

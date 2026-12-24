@@ -1,0 +1,23 @@
+{
+ "id": "0100526017B00000",
+ "name": "怒首領蜂大往生 臨廻転生",
+ "publisher": "エムツー",
+ "released": "20231207",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "6715BD4DE2E7001D",
+   "version": "1.1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "LIFE",
+    "LIFE v2",
+    "LIFE v3",
+    "BOMB",
+    "BOMB v2",
+    "BOMB v3"
+   ]
+  }
+ ]
+}

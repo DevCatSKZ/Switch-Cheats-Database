@@ -1,0 +1,20 @@
+{
+ "id": "0100B20016186000",
+ "name": "Oaken",
+ "publisher": "Goblinz Studio",
+ "released": "20230720",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D4004DF272789F6C",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    " ap full",
+    " dust glob 100",
+    " hp fill  ohk (hold and move cursor to unit)"
+   ]
+  }
+ ]
+}

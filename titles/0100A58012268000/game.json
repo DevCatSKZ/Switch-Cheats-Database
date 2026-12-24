@@ -1,0 +1,19 @@
+{
+ "id": "0100A58012268000",
+ "name": "マーセナリーズブレイズ 黎明の双竜",
+ "publisher": "ライドオンジャパン",
+ "released": "20201001",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "95F978B38ED9B44D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Weakest Status (- and Y)",
+    "Strongest Status (+ and Y)"
+   ]
+  }
+ ]
+}

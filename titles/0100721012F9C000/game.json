@@ -1,0 +1,21 @@
+{
+ "id": "0100721012F9C000",
+ "name": "Arcade Archives GRADIUS II",
+ "publisher": "HAMSTER",
+ "released": "20201112",
+ "regions": "HK/JP/US",
+ "builds": [
+  {
+   "id": "6FE4E4924C8542AC",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Option (Push Y)",
+    "Speed Up & Max Missile",
+    "Inf Lives",
+    "Inf Shield & Laser (Hold ZR)"
+   ]
+  }
+ ]
+}

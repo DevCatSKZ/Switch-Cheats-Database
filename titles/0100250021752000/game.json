@@ -1,0 +1,20 @@
+{
+ "id": "0100250021752000",
+ "name": "Vessels of Decay",
+ "publisher": "Headup Games",
+ "released": "20250619",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "E894AD3E66C02A7D",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "master",
+    "hp",
+    "stm"
+   ]
+  }
+ ]
+}

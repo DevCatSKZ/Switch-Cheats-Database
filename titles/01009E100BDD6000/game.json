@@ -1,0 +1,25 @@
+{
+ "id": "01009E100BDD6000",
+ "name": "LASTFIGHT",
+ "publisher": "Joindots",
+ "released": "20200411",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "184CD27602CEF34D",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf SP (1P)",
+    "0 HP (2P)",
+    "0 SP (2P)",
+    "0 HP (3P)",
+    "0 SP (3P)",
+    "0 HP (4P)",
+    "0 SP (4P)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01000FE0164AA000",
+ "name": "Maximus 2",
+ "publisher": "Four Fats",
+ "released": "20230105",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "9D8382D802511043",
+   "version": "4.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Team God mod",
+    "X3 damage to everyone",
+    "off",
+    "Unlimited continue",
+    "Unlimited continue off"
+   ]
+  }
+ ]
+}

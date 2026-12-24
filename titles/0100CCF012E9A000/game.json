@@ -1,0 +1,80 @@
+{
+ "id": "0100CCF012E9A000",
+ "name": "ENDER LILIES: Quietus of the Knights",
+ "publisher": "Binary Haze Interactive",
+ "released": "20210621",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3048549AEF6B02D1",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "02# Increase Walking speed",
+    "03# Inf life",
+    "04# Max Number of prayers",
+    "05# Residue 2000",
+    "06# Inf Dark Witch Eleine"
+   ]
+  },
+  {
+   "id": "50ED9207CFDBBFA4",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "ON",
+    "Invincible",
+    "3x Damage",
+    "No reduction for Spending Residues",
+    "Unlimited use of Spirits",
+    "Instant Full SP Gauge",
+    "5x Exp Rate",
+    "Speed Up for Running",
+    "Super High Jump (Hold ZL)"
+   ]
+  },
+  {
+   "id": "C9FB83B55873D1A6",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HP 115",
+    "Prayers 3",
+    "Residues 2000"
+   ]
+  },
+  {
+   "id": "E46CE3FFF909B1D6",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Invincible without Instant-Kill",
+    "Invincible with Instant-Kill",
+    "No reduction for Spending Residues",
+    "Unlimited use of Spirits",
+    "Instant Full SP Gauge",
+    "8x Exp Rate"
+   ]
+  },
+  {
+   "id": "EBA346EFF38C931A",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "02# Increase Walking speed",
+    "03# Inf life",
+    "04# Max Number of prayers",
+    "05# Residues 2000",
+    "1P INVICIBLE",
+    "1P HITHILL"
+   ]
+  }
+ ]
+}

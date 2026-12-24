@@ -1,0 +1,19 @@
+{
+ "id": "0100D6800AC5C000",
+ "name": "SEGA AGES Thunder Force IV",
+ "publisher": "SEGA",
+ "released": "20180920",
+ "regions": "AU/EU/JP",
+ "builds": [
+  {
+   "id": "437743A9A4E50B44",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "inf 4 lives",
+    "hunter"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "01000A001171A000",
+ "name": "FIFA 21 Nintendo Switch™ Legacy Edition",
+ "publisher": "Electronic Arts",
+ "released": "20201009",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "283E6DBF59B544EF",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Budget Transfer MAX"
+   ]
+  },
+  {
+   "id": "33E7809B7250CF17",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Budget Transfer MAX"
+   ]
+  },
+  {
+   "id": "480820C613EEEA50",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "enemies freezer"
+   ]
+  },
+  {
+   "id": "E567F4C52BC3FD4A",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "01# Max Money",
+    "02# Max Salary"
+   ]
+  }
+ ]
+}

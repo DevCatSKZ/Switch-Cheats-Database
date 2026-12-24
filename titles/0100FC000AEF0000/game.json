@@ -1,0 +1,35 @@
+{
+ "id": "0100FC000AEF0000",
+ "name": "데드 셀 (Dead Cells)",
+ "publisher": "H2 INTERACTIVE",
+ "released": "20180809",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "62F7F1E54F9353F8",
+   "version": "1.2.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "2,000,000,000 Coins",
+    "999,999 HP",
+    "Push Left Stick 0 Cells",
+    "Push Left Stick 999999 Cells",
+    "Push Left Stick All PowerUp 50"
+   ]
+  },
+  {
+   "id": "0EC417630F5C7A35",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "2000000000 Coins",
+    "999999 HP",
+    "99999 Cells",
+    "0 Cells",
+    "Push Left Stick DPS UP push again On Pickup"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "010045801EA5C000",
+ "name": "PuzzMiX",
+ "publisher": "Inti Creates",
+ "released": "20240405",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CDC0C89463AFB1A5",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Next Same Ball (Press:Left,Up,Right,Down,X,Y)"
+   ]
+  }
+ ]
+}

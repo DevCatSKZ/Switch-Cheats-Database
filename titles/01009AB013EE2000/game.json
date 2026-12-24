@@ -1,0 +1,29 @@
+{
+ "id": "01009AB013EE2000",
+ "name": "BloodRayne Betrayal: Fresh Bites",
+ "publisher": "Ziggurat",
+ "released": "20210909",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "B85C787255A5FC19",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "life",
+    "life2",
+    "Moon Jump",
+    "Ammo",
+    "Invincible (Not Suggest)",
+    "Invincible - off",
+    "Two Hit Kill",
+    "Two Hit Kill - off",
+    "Inf. Ammo",
+    "5 Extra Ammo",
+    "High Jump",
+    "High Jump - off"
+   ]
+  }
+ ]
+}

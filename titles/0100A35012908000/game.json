@@ -1,0 +1,21 @@
+{
+ "id": "0100A35012908000",
+ "name": "THE LAST BLADE: Beyond the Destiny",
+ "publisher": "SNK",
+ "released": "20201028",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9DDB09ED29CFD95F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Super Meter",
+    "CPU No Super Meter",
+    "Infinite Time"
+   ]
+  }
+ ]
+}

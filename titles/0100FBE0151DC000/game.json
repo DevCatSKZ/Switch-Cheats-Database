@@ -1,0 +1,24 @@
+{
+ "id": "0100FBE0151DC000",
+ "name": "THE Card Battle: Eternal Destiny",
+ "publisher": "D3PUBLISHER",
+ "released": "20210930",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "A354BE6DD8D06F46",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "No Decrease For Gold",
+    "No Decrease For Card Packs",
+    "No Decrease For Cards when Upgrade",
+    "No Decrease For Marshal Wards",
+    "No Decrease For items used in Dungeon",
+    "No Decrease For Player's HP",
+    "99 MP for Player each Round"
+   ]
+  }
+ ]
+}

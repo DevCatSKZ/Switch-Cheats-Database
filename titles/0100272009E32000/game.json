@@ -1,0 +1,19 @@
+{
+ "id": "0100272009E32000",
+ "name": "ニンジャボックス",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20190926",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "CBBAB0DAD19D4C42",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up"
+   ]
+  }
+ ]
+}

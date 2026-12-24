@@ -1,0 +1,33 @@
+{
+ "id": "010073301FA34000",
+ "name": "Rusty Rabbit",
+ "publisher": "NetEase Games",
+ "released": "20250417",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A165770A4B1ACB7D",
+   "version": "1.0.1",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Restore",
+    "HP",
+    "Stamina",
+    "Driil Not Heat Up",
+    "Moon Jump",
+    "Speed Up (Hold R)",
+    "Dmg x4",
+    "Dmg x16",
+    "Ohk",
+    "Skill Points 99",
+    "Items 999",
+    "Use Money Increase x16",
+    "Use Money Increase x32",
+    "Exp x16",
+    "Exp x32",
+    "Exp x1024"
+   ]
+  }
+ ]
+}

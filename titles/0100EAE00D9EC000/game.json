@@ -1,0 +1,36 @@
+{
+ "id": "0100EAE00D9EC000",
+ "name": "Ghostbusters: The Video Game Remastered",
+ "publisher": "Saber Interactive Incorporated",
+ "released": "20191004",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0FE6747D03EBA4E3",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "01# Health P1",
+    "02# No Cooldown",
+    "03# Instant Slam meter",
+    "04# Inf Money"
+   ]
+  },
+  {
+   "id": "5AAA63BEF45A8C0A",
+   "version": "1.1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "$999,999 Cash",
+    "No Overheating",
+    "Invicibility",
+    "$999,999 Cash",
+    "No Overheat Teammates",
+    "Full HP Teammates",
+    "Full HP"
+   ]
+  }
+ ]
+}

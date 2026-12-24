@@ -1,0 +1,21 @@
+{
+ "id": "010042B015582000",
+ "name": "Spelunker HD Deluxe",
+ "publisher": "ININ Games",
+ "released": "20210806",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5C9C43F6DC663949",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Lives by jhmiller",
+    "Bombs by jhmiller",
+    "Flares by jhmiller",
+    "Time by jhmiller"
+   ]
+  }
+ ]
+}

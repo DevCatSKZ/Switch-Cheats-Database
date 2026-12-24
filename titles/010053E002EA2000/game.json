@@ -1,0 +1,32 @@
+{
+ "id": "010053E002EA2000",
+ "name": "Fate/EXTELLA: The Umbral Star",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20170725",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "76EC789B99A25BA5",
+   "version": "1.0.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Mission Time less than 7 Sec",
+    "EM Max",
+    "Inf Phantom",
+    "Inf HP",
+    "Inf Spirit",
+    "QP 77777777",
+    "Inf Item",
+    "Inf HP",
+    "Mission Time less than 7 Sec",
+    "EM Max",
+    "Inf Phantom",
+    "Inf Spirit",
+    "Inf Item"
+   ]
+  }
+ ]
+}

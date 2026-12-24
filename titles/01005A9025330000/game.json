@@ -1,0 +1,24 @@
+{
+ "id": "01005A9025330000",
+ "name": "HELL BLOOD: INFERNO RETRO SHOOTER",
+ "publisher": "Vitalii Kaminskyi",
+ "released": "20251128",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6AB29DB24F8681F9",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ammo no dec",
+    "hp no dec",
+    "speed 10",
+    "cool down 0",
+    "exp x8",
+    "coins 1000"
+   ]
+  }
+ ]
+}

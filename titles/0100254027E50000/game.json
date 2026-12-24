@@ -1,0 +1,26 @@
+{
+ "id": "0100254027E50000",
+ "name": "Village in the Shade",
+ "publisher": "NIS America",
+ "released": "20261027",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B0B841D5EE605760",
+   "version": "1.3.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "pickup to sell 1000",
+    "qty 1",
+    "qty 99",
+    "qty no dec",
+    "money have 1m before spend",
+    "freeze time",
+    "stm full",
+    "hp full"
+   ]
+  }
+ ]
+}

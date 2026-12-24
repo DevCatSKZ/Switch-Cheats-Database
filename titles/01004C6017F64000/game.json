@@ -1,0 +1,21 @@
+{
+ "id": "01004C6017F64000",
+ "name": "Gargoyles Remastered",
+ "publisher": "Disney Electronic Content",
+ "released": "20231019",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "049974621FC5CE3D",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Lives",
+    "Invincible",
+    "Hold B for High Jump"
+   ]
+  }
+ ]
+}

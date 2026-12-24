@@ -1,0 +1,23 @@
+{
+ "id": "010026000F662000",
+ "name": "LA-MULANA",
+ "publisher": "NIS America",
+ "released": "20200317",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5160D10088BB2289",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf HP",
+    "Coin MAX",
+    "brown things MAX",
+    "Invincible"
+   ]
+  }
+ ]
+}

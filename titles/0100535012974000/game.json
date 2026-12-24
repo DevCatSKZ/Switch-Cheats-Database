@@ -1,0 +1,96 @@
+{
+ "id": "0100535012974000",
+ "name": "Hades",
+ "publisher": "Supergiant Games",
+ "released": "20200917",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "D41357A3DA356B09",
+   "version": "1.0.38233",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Invincible (On)",
+    "Invincible (Off)",
+    "Inf. Throw Attacks",
+    "ATK Power 9999",
+    "Speed 1.5x",
+    "Speed 1x",
+    "Credits: crazy_p, Optantic"
+   ]
+  },
+  {
+   "id": "981ED32C0E1EF006",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Enemy Attack 0",
+    "Critical Hit",
+    "Inf Use BloodStone",
+    "Money 77777",
+    "Money 77777 Disable"
+   ]
+  },
+  {
+   "id": "A16CB7E952A7E911",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "hitanywhere some enemies",
+    "1p invicible X pad special work hit+Walk through Walls",
+    "1p invicible special work hit+Walk through Walls off",
+    "1p invicible X pad special work hit+Walk through Walls (hold L)",
+    "1p invicible X pad special work hit+Walk through Walls",
+    "1p invicible X pad special work hit+Walk through Walls (hold L)",
+    "1p invicible special work hit+Walk through Walls off"
+   ]
+  },
+  {
+   "id": "A23F80213077971A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ATK Power 9999 v1037136",
+    "Invincible",
+    "Ammo",
+    "Speed 1.5x"
+   ]
+  },
+  {
+   "id": "A9C78517999A1B5A",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Invincible (On)",
+    "Invincible (Off)",
+    "Inf. Throw Attacks",
+    "ATK Power 9999",
+    "Speed 1.5x",
+    "Speed 1x",
+    "Credits: crazy_p, Optantic"
+   ]
+  },
+  {
+   "id": "FBBAE054D5D0DC1E",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Money 77777",
+    "Ammo",
+    "Inf Use BloodStone",
+    "Speed 1.5x",
+    "ATK Power 9999 v1037136",
+    "Money 77777 Disable",
+    "Invincible",
+    "Enemy Attack 0",
+    "Critical Hit"
+   ]
+  }
+ ]
+}

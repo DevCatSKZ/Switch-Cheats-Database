@@ -1,0 +1,21 @@
+{
+ "id": "01001270012B6000",
+ "name": "SONIC FORCES™",
+ "publisher": "SEGA",
+ "released": "20171107",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "6D9EA94F8AAC00A8",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "999 Rings",
+    "999 Rings",
+    "60 FPS",
+    "30 FPS (default)"
+   ]
+  }
+ ]
+}

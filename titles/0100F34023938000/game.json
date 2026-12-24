@@ -1,0 +1,26 @@
+{
+ "id": "0100F34023938000",
+ "name": "Death Kid",
+ "publisher": "Take IT Studio!",
+ "released": "20250612",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "511BC60C29430DF6",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "ohk",
+    "energy 8",
+    "exp x4",
+    "Off enable",
+    "rage 100",
+    "rage no dec upon activation",
+    "For info",
+    "skill point",
+    "end"
+   ]
+  }
+ ]
+}

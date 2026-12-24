@@ -1,0 +1,37 @@
+{
+ "id": "0100F6A00E31E000",
+ "name": "侍道外伝 KATANAKAMI",
+ "publisher": "スパイク・チュンソフト",
+ "released": "20200220",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "8B562B57837A3D48",
+   "version": null,
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "ATK MAX",
+    "DEF MAX",
+    "Sword Durability",
+    "Oub Max (Push -)",
+    "Money MAX",
+    "hit range 30x",
+    "hp inf",
+    "weapon dura inf",
+    "wpn mastery x4",
+    "wpn mastery x8",
+    "wpn mastery x16",
+    "spirir gauge x4",
+    "spirir gauge x8",
+    "spirir gauge x16",
+    "spirir gauge inf (sheathe wpn to OFF)",
+    "money box x4",
+    "money box x8",
+    "money box x16"
+   ]
+  }
+ ]
+}

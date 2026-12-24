@@ -1,0 +1,34 @@
+{
+ "id": "0100581013900000",
+ "name": "Rainbow Skies",
+ "publisher": "eastasiasoft",
+ "released": "20230811",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "BB922A6C235A847E",
+   "version": "1.0.0",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "*Money Jericoss",
+    "*HP P1",
+    "*MP P1",
+    "*Ashley HP",
+    "*Ashly HP",
+    "Ashly MP",
+    "*Habilidad azul",
+    "*Habilidad roja",
+    "*Habilidad amarilla",
+    "Inf Money",
+    "HP P1",
+    "MP P1",
+    "Ashley HP",
+    "Ashly HP",
+    "Habilidad azul",
+    "Habilidad roja",
+    "Habilidad amarilla"
+   ]
+  }
+ ]
+}

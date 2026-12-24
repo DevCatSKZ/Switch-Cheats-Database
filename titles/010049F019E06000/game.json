@@ -1,0 +1,23 @@
+{
+ "id": "010049F019E06000",
+ "name": "忍者ハヤテ HDリマスター タイトー LDゲームコレクション",
+ "publisher": "タイトー",
+ "released": "20231214",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4E808AE4E7752B34",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "p= freeze, never game over",
+    "miss=2, one miss to skip to next scene",
+    "miss=0, never skip to next scene",
+    "Off enable",
+    "p",
+    "miss"
+   ]
+  }
+ ]
+}

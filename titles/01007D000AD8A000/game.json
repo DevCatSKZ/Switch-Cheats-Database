@@ -1,0 +1,30 @@
+{
+ "id": "01007D000AD8A000",
+ "name": "Child of Light® Ultimate Edition",
+ "publisher": "Ubisoft",
+ "released": "20181011",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A8D1F8391E7D4D31",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Aurora",
+    "Rubella",
+    "Golem",
+    "Finn",
+    "Robert",
+    "Norah",
+    "Oengus",
+    "Gen",
+    "Tristis",
+    "Skills Points",
+    "Skills Points"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01006B90254DE000",
+ "name": "Dunkirk - The Forgotten Soldier",
+ "publisher": "GAME NACIONAL",
+ "released": "20260110",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "DB4CEE9F874DD0E0",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hp full",
+    "GameMenager danoMax 500",
+    "GameMenager chanceCritico 100",
+    "GameMenager vlAtaque 0.2",
+    "MenuMenager diamantes 1000"
+   ]
+  }
+ ]
+}

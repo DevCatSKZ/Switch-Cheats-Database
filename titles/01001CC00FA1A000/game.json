@@ -1,0 +1,61 @@
+{
+ "id": "01001CC00FA1A000",
+ "name": "Hatsune Miku: Project DIVA Mega Mix",
+ "publisher": "SEGA",
+ "released": "20200515",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E0C41878F636AD4F",
+   "version": "1.0.4",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max VP Points",
+    "Max Score In Song",
+    "Infinite Life"
+   ]
+  },
+  {
+   "id": "179265BD41F7781D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "max score in song",
+    "Infinite Health",
+    "max vip points"
+   ]
+  },
+  {
+   "id": "2FF03FC088CBA7A7",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Hp",
+    "Achieve rate"
+   ]
+  },
+  {
+   "id": "8CF5D24227C5DD98",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Achievement rate"
+   ]
+  },
+  {
+   "id": "CADFCD07E6596093",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Achievement rate"
+   ]
+  }
+ ]
+}

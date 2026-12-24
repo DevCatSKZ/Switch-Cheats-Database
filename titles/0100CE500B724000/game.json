@@ -1,0 +1,27 @@
+{
+ "id": "0100CE500B724000",
+ "name": "ホッピングガールこはね ジャンピングキングダム -黒兎の姫-",
+ "publisher": "ディー・オー",
+ "released": "20190530",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "392F7C459B70D848",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "30 FPS",
+    "60 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

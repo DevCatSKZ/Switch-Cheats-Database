@@ -1,0 +1,22 @@
+{
+ "id": "010016601D136000",
+ "name": "THE HOUSE OF THE DEAD 2: Remake",
+ "publisher": "Forever Entertainment",
+ "released": "20250807",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "16AE183B4953CC06",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": "THE HOUSE OF THE DEAD 2: Remake 1.0.0 TID: 01007A3024D10000 BID: 16AE183B4953CC06",
+   "names": [
+    "master",
+    "HP",
+    "Ohk (Use Whit HP)",
+    "Inf Ammo",
+    "master"
+   ]
+  }
+ ]
+}

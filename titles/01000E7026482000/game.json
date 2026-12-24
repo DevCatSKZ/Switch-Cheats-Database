@@ -1,0 +1,32 @@
+{
+ "id": "01000E7026482000",
+ "name": "Cryptical Path",
+ "publisher": "Alchemy Games",
+ "released": "20260304",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9828F98CD07D69F0",
+   "version": "2.2.2.0",
+   "cheats": 15,
+   "credits": "Cryptical Path 2.2.2.0 TID: 01000E7026482000 BID: 9828F98CD07D69F0",
+   "names": [
+    "master code",
+    "invincible",
+    "hp inf",
+    "jump inf",
+    "dash inf",
+    "uppercut inf",
+    "spell ncd",
+    "teleport dash",
+    "coin 1m control&soul 1k",
+    "speed x1.5",
+    "speed x2",
+    "damage x4",
+    "damage x8",
+    "ohk",
+    "master code"
+   ]
+  }
+ ]
+}

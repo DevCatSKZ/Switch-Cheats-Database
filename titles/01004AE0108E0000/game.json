@@ -1,0 +1,24 @@
+{
+ "id": "01004AE0108E0000",
+ "name": "Panzer Paladin",
+ "publisher": "Tribute Games",
+ "released": "20200721",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "180C3B0F6B98F4F6",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf HP (GRIT)",
+    "Inf HP (FLAME)",
+    "Invincible  (ON:Hold Up and ZR)",
+    "Invincible  (OFF:Hold Down and ZR)",
+    "Moon Jump  (GRIT)",
+    "Moon Jump  (FLAME)"
+   ]
+  }
+ ]
+}

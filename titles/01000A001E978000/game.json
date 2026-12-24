@@ -1,0 +1,30 @@
+{
+ "id": "01000A001E978000",
+ "name": "MIO: Memories In Orbit",
+ "publisher": "Focus Entertainment",
+ "released": "20260120",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8006DAE28902A3D4",
+   "version": "1.1.0.0",
+   "cheats": 13,
+   "credits": "ranma99vn",
+   "names": [
+    "master code",
+    "Hp inf",
+    "jump inf",
+    "hairpin ncd",
+    "nacre droplets 10000",
+    "crystal 10000",
+    "damage x3 common enemy",
+    "damage x5 common enemy",
+    "damage x5 boss",
+    "damage x10 boss",
+    "ohk",
+    "master code",
+    "inf double jump"
+   ]
+  }
+ ]
+}

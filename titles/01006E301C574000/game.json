@@ -1,0 +1,22 @@
+{
+ "id": "01006E301C574000",
+ "name": "Primal Survivors",
+ "publisher": "Afil Games",
+ "released": "20240711",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5C4143CDF7C32775",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "exp x4",
+    "bone no sub",
+    "bone x16",
+    "  hp 4",
+    "Off enable"
+   ]
+  }
+ ]
+}

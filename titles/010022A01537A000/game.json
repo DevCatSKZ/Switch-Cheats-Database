@@ -1,0 +1,37 @@
+{
+ "id": "010022A01537A000",
+ "name": "In My Shadow",
+ "publisher": "OverGamez",
+ "released": "20210925",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "3C3403E4FD99C440",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "99A95BAE73258749",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

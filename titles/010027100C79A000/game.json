@@ -1,0 +1,42 @@
+{
+ "id": "010027100C79A000",
+ "name": "ルーンファクトリー４スペシャル",
+ "publisher": "マーベラス",
+ "released": "20190725",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "78680E8A35F31D50",
+   "version": null,
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "Freeze1200",
+    "HP",
+    "RP",
+    "MONEYetc",
+    "ItemLv10Num9(RSUp)",
+    "EquipItemNumKeep9",
+    "CopyItem(RSDown)",
+    "MainFieldStatMax",
+    "LeftDownFieldStatMax",
+    "RightDownFieldStatMax",
+    "LeftUpFieldStatMax",
+    "RightUpFieldStatMax",
+    "SpringFieldStatMax",
+    "SummerFieldStatMax",
+    "AutumFieldStatMax",
+    "WinterFieldStatMax",
+    "Max HP",
+    "Max ATK",
+    "Max Magic ATK",
+    "Max DEF",
+    "Rapid Fire (Hold A)",
+    "Max HP",
+    "Inf HP",
+    "Inf RP",
+    "Hit Range UP"
+   ]
+  }
+ ]
+}

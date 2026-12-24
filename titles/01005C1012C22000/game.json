@@ -1,0 +1,29 @@
+{
+ "id": "01005C1012C22000",
+ "name": "Jet Set Knights",
+ "publisher": "Ratalaika Games",
+ "released": "20200925",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "699FAB245432F155",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "P1 Hearts Unlimited",
+    "P2 Hearts Unlimited"
+   ]
+  },
+  {
+   "id": "166CCC3F97EFE368",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "P1 Hearts Unlimited",
+    "P2 Hearts Unlimited"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "010023800FE12000",
+ "name": "Cloudbase Prime",
+ "publisher": "Floating Island Games",
+ "released": "20200507",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "ABA1020691A6D248",
+   "version": "1.4.3",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Fuel by jhmiller",
+    "L Moonjump by jhmiller"
+   ]
+  }
+ ]
+}

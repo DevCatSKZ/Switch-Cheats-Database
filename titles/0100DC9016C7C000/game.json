@@ -1,0 +1,24 @@
+{
+ "id": "0100DC9016C7C000",
+ "name": "Touken Ranbu Warriors",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20220524",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DB92FB1A713C6B45",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "exp finder",
+    "exp",
+    "material",
+    "coins",
+    "EXP FINDER",
+    "EXP FINDER",
+    "exp finder"
+   ]
+  }
+ ]
+}

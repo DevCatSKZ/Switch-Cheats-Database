@@ -1,0 +1,37 @@
+{
+ "id": "0100BD9015B54000",
+ "name": "Cobra Kai 2: Dojos Rising",
+ "publisher": "Game Mill",
+ "released": "20221108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BAD8504B110A21AE",
+   "version": "2.20.8",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "201D4B8DD0B8CF2D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

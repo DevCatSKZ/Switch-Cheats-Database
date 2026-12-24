@@ -1,0 +1,19 @@
+{
+ "id": "01004FD013DD8000",
+ "name": "Death end re;Quest",
+ "publisher": "Idea Factory",
+ "released": "20210427",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "AE4597A6D71585BC",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

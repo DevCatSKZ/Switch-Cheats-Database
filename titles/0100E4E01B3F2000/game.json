@@ -1,0 +1,25 @@
+{
+ "id": "0100E4E01B3F2000",
+ "name": "Alisa Developer's Cut",
+ "publisher": "Top Hat Studios",
+ "released": "20240206",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "42ACB272359AA24E",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Weapon selection (00-0E)",
+    "Armor selection (00-0C)",
+    "Inf Bullet",
+    "Inf Ammo",
+    "Inf HP",
+    "Max Toothhwheels",
+    "Costume selection (00-0B)",
+    "DEF +10"
+   ]
+  }
+ ]
+}

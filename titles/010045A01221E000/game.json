@@ -1,0 +1,21 @@
+{
+ "id": "010045A01221E000",
+ "name": "Pew Paw",
+ "publisher": "Drageus Games",
+ "released": "20200612",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8E52B43604CABAE7",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Ammo",
+    "MAX Coin",
+    "Inf HP"
+   ]
+  }
+ ]
+}

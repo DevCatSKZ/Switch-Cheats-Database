@@ -1,0 +1,20 @@
+{
+ "id": "01005C301C4BA000",
+ "name": "超次次元ゲイム ネプテューヌRe;Birth2 SISTERS GENERATION",
+ "publisher": "アイディアファクトリー",
+ "released": "20240523",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "C4C4B41B7BF05208",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Max Credit",
+    "Max Status"
+   ]
+  }
+ ]
+}

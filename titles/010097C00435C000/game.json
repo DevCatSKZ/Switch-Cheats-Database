@@ -1,0 +1,23 @@
+{
+ "id": "010097C00435C000",
+ "name": "Leif's Adventure: Netherworld Hero",
+ "publisher": "Mindscape",
+ "released": "20241219",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7549C94801D0D772",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp",
+    "weapon no damage",
+    "money+100",
+    "one hit kill",
+    "moon jump"
+   ]
+  }
+ ]
+}

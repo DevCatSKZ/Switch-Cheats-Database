@@ -1,0 +1,19 @@
+{
+ "id": "01003D101FF0C000",
+ "name": "RollerCoaster Tycoon® Classic",
+ "publisher": "Atari",
+ "released": "20260528",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F85B34A0D760D65C",
+   "version": null,
+   "cheats": 2,
+   "credits": "Crypy45",
+   "names": [
+    "Money INF.",
+    "Money Increase"
+   ]
+  }
+ ]
+}

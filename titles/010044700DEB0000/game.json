@@ -1,0 +1,29 @@
+{
+ "id": "010044700DEB0000",
+ "name": "Assassin’s Creed®: The Rebel Collection - Assassin’s Creed IV Black Flag",
+ "publisher": "Ubisoft",
+ "released": "20191206",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "85F5D5AB6187F602",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# Inf Health schip",
+    "01# Inf Health",
+    "Infinite/Max Health",
+    "Infinite Money",
+    "Speed Up",
+    "30 fps (default)",
+    "60 fps",
+    "03# inf ship health",
+    "02# Inf Air",
+    "Sleep Dart 999",
+    "Berserk Dart 999",
+    "Smoke  999"
+   ]
+  }
+ ]
+}

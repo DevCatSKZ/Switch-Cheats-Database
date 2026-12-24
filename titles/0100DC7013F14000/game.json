@@ -1,0 +1,19 @@
+{
+ "id": "0100DC7013F14000",
+ "name": "Alfred Hitchcock - Vertigo",
+ "publisher": "Microids",
+ "released": "20221004",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9D5ABEC66FEC1D77",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

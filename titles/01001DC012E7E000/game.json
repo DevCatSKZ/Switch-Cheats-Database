@@ -1,0 +1,54 @@
+{
+ "id": "01001DC012E7E000",
+ "name": "Strange Brigade",
+ "publisher": "RebellionInteract",
+ "released": "20210615",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A10395220968AFA4",
+   "version": "1.0.3",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "MP Inf",
+    "MP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Grenades Instant Reload",
+    "Grenades Instant Reload Off",
+    "Coins x16",
+    "Coins x16 Off",
+    "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "AF134532A4E50784",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "01# Inf Ammo",
+    "Inf Ammo (off)",
+    "02# Inf Grenades",
+    "Inf Grenades (off)",
+    "03# Inf Health (ZL off)",
+    "Inf Health (off)",
+    "04# Inf clip",
+    "Inf clip (off)",
+    "05# Fast Amulet Charge",
+    "Fast Amulet Charge (off)",
+    "06# Instant Amulet Charge",
+    "Instant Amulet Charge (off)",
+    "07# Money Multiplier",
+    "Money Multiplier (off)",
+    "Inf Health",
+    "HP",
+    "skill point",
+    "skill point (pointer version, it looks static, pointer version as a backup)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100F6200F77E000",
+ "name": "Towertale",
+ "publisher": "RLUX Studios",
+ "released": "20200408",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "867076902772414C",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "MAX ATK",
+    "Invincible",
+    "Speed Up",
+    "Inf Jump"
+   ]
+  }
+ ]
+}

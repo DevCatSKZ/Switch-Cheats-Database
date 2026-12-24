@@ -1,0 +1,27 @@
+{
+ "id": "0100F0C014A16000",
+ "name": "Eternal Radiance",
+ "publisher": "Visualnoveler",
+ "released": "20220113",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "A74E51D7713EB94F",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "ON",
+    "Coins never decrease",
+    "Item never decrease",
+    "5X exp",
+    "5x Damage",
+    "Invincible",
+    "Infinite Mana",
+    "Infinite Finisher",
+    "3x Running Speed",
+    "Infinite Talent Points"
+   ]
+  }
+ ]
+}

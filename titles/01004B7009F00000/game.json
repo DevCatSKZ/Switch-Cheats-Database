@@ -1,0 +1,25 @@
+{
+ "id": "01004B7009F00000",
+ "name": "Miles & Kilo",
+ "publisher": "Four Horses",
+ "released": "20180705",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "900C13947DEE53FF",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Fruit",
+    "Time Stop",
+    "Moon Jump",
+    "Speed Up",
+    "Walk through Walls (Hold ZR)",
+    "Dog Moon Jump",
+    "Dog Speed Up",
+    "Dog Walk through Walls (Hold ZR)"
+   ]
+  }
+ ]
+}

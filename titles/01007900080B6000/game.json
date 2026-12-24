@@ -1,0 +1,19 @@
+{
+ "id": "01007900080B6000",
+ "name": "Bomber Crew",
+ "publisher": "Curve Digital",
+ "released": "20180710",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2B039C01B7596146",
+   "version": "1.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Money MAX",
+    "Experience MAX"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "01007C6012CC8000",
+ "name": "Minecraft Legends",
+ "publisher": "Mojang",
+ "released": "20230418",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E4853E9FF148FDD9",
+   "version": "1.17.25086.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Character any speed X2",
+    "Game Any Speed X2",
+    "Unlimited 999 after material use",
+    "high jump x5",
+    "high jump x10",
+    "high jump x16",
+    "press L3 running speed x3",
+    "press L3 running speed x5",
+    "press L3 running speed x10",
+    "Off enable",
+    "use to have max qty"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100BCD010E88000",
+ "name": "Brotherhood United",
+ "publisher": "eastasiasoft",
+ "released": "20200312",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "683C5D2E0C0A3BCB",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "LZ - refill hp",
+    "X granades",
+    "Lstick99 lives"
+   ]
+  }
+ ]
+}

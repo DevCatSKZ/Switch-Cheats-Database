@@ -1,0 +1,22 @@
+{
+ "id": "0100763015C2E000",
+ "name": "Gunvolt Chronicles: Luminous Avenger iX 2",
+ "publisher": "Inti Creates",
+ "released": "20220127",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B5245DC1DFBAAEAB",
+   "version": "1000.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Beats Hit - RSC set to 1000.0",
+    "bullits",
+    "Energy",
+    "Inf Life",
+    "Sp"
+   ]
+  }
+ ]
+}

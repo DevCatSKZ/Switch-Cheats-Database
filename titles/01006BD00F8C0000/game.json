@@ -1,0 +1,48 @@
+{
+ "id": "01006BD00F8C0000",
+ "name": "ゲーム ドラえもん のび太の新恐竜",
+ "publisher": "フリュー",
+ "released": "20200305",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "06B9D4461DC8A442",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# Inf Money",
+    "02# Ledlin Max XP",
+    "03# Ledlin Inf HP",
+    "04# Ledlin Inf MP",
+    "05# Ledlin Max CP",
+    "06# Volkoff Max XP",
+    "07# Volkoff Max HP",
+    "08# Volkoff Max MP",
+    "09# Volkoff Max CP",
+    "10# All Weapons",
+    "11# All Shields",
+    "12# All Others"
+   ]
+  },
+  {
+   "id": "D13DEE59BE762AB5",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Star MAX",
+    "Inf Heart",
+    "Invincible",
+    "Rapid Fire",
+    "Speed Up",
+    "Walk through Walls (Hold ZL)",
+    "Use Items Immediately",
+    "Mini Game Score",
+    "Mini Game Time (Time 0:00 Hold ZR)",
+    "Mini Game Doraemon Gage",
+    "Mini Game Life"
+   ]
+  }
+ ]
+}

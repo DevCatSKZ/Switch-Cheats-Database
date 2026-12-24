@@ -1,0 +1,97 @@
+{
+ "id": "01000F9020CD4000",
+ "name": "Atelier Resleriana: The Red Alchemist & the White Guardian",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20250926",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6ACDAEE7DDC5E503",
+   "version": "1.2a",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "RRS 100% (720p Handheld/1080p Docked)",
+    "RRS 90% (648p Handheld/972p Docked)",
+    "RRS 80% (576p Handheld/864p Docked)",
+    "RRS 70% (504p Handheld/756p Docked)",
+    "RRS 60% (432p Handheld/648p Docked)",
+    "RRS 50% (360p Handheld/540p Docked)"
+   ]
+  },
+  {
+   "id": "948CF241D48CECB0",
+   "version": "1.1a",
+   "cheats": 18,
+   "credits": "Az91",
+   "names": [
+    "master",
+    "HP",
+    "AP",
+    "SP",
+    "Multi Action",
+    "Ohk (Hold R)",
+    "One Hit Stunned",
+    "High Jump",
+    "Moon Jump",
+    "Speed x2",
+    "Speed x4",
+    "RRS 100% (720p Handheld/1080p Docked)",
+    "RRS 90% (648p Handheld/972p Docked)",
+    "RRS 80% (576p Handheld/864p Docked)",
+    "RRS 70% (504p Handheld/756p Docked)",
+    "RRS 60% (432p Handheld/648p Docked)",
+    "RRS 50% (360p Handheld/540p Docked)",
+    "master"
+   ]
+  },
+  {
+   "id": "725F8E7F0C8CD0B7",
+   "version": null,
+   "cheats": 23,
+   "credits": "WiduraGoez",
+   "names": [
+    "RRS 100% (720p Handheld/1080p Docked)",
+    "RRS 90% (648p Handheld/972p Docked)",
+    "RRS 80% (576p Handheld/864p Docked)",
+    "RRS 70% (504p Handheld/756p Docked)",
+    "RRS 60% (432p Handheld/648p Docked)",
+    "RRS 50% (360p Handheld/540p Docked)",
+    "MASTER RESTORE/OFF ENABLE",
+    "HP Not Decrease",
+    "(Hold R) One Hit Kill (Works Both Side)",
+    "Max AP (When Obtain)",
+    "Max AP (When Use)",
+    "AP Not Decrease (When Use)",
+    "Inf Multi Action",
+    "One Hit Stunned",
+    "Max Money 1M",
+    " (Hold B) Moon Jump",
+    " (Hold R) Speed x2",
+    " (Hold R) Speed x4",
+    "Max SP 9999 (When Use)",
+    "Maximum SP (When Use)",
+    "Use SP Not Decrease",
+    "Use Items Not Decrease",
+    "Use Items Increase Qty by 1"
+   ]
+  },
+  {
+   "id": "9CC2FD3032D9C166",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "HP",
+    "AP",
+    "SP",
+    "Multi Action",
+    "Ohk (Hold R)",
+    "One Hit Stunned",
+    "High Jump",
+    "Speed x2"
+   ]
+  }
+ ]
+}

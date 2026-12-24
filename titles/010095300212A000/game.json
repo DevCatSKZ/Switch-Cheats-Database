@@ -1,0 +1,75 @@
+{
+ "id": "010095300212A000",
+ "name": "Resident Evil Revelations 2",
+ "publisher": "CAPCOM",
+ "released": "20171128",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "AEF8885AE0603C44",
+   "version": null,
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Ammo",
+    "Instant Kill Enemy",
+    "Infinite Explosive Bottles",
+    "Infinite Items",
+    "100% Accuracy & 0 Retries",
+    "Max BP",
+    "1p invicible",
+    "knife hit range 5x grafic bag",
+    "Strike Mode Coin Max after Sell",
+    "hit range 5x grafic bag",
+    "Low Mission Time",
+    "Skill Point Max",
+    "BP?????//Change BP Max",
+    "HP??//Inf HP",
+    "????//Inf Ammo",
+    "?????//Skill Point Max",
+    "?????//Instant Kill Enemy",
+    "??2?????//Large than 2 Item Inf",
+    "????0//Stage Time 0",
+    "??100???0//Acc 100 and Retry 0",
+    "?????????????//Strike Mode Coin Max after Sell",
+    "???????????//Strike Mode Inf Bomb Bottle"
+   ]
+  },
+  {
+   "id": "D69BCA484713BAA1",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "BP?????//Change BP Max",
+    "HP??//Inf HP",
+    "????//Inf Ammo",
+    "?????//Skill Point Max",
+    "?????//Instant Kill Enemy",
+    "??2?????//Large than 2 Item Inf",
+    "????0//Stage Time 0",
+    "??100???0//Acc 100 and Retry 0",
+    "?????????????//Strike Mode Coin Max after Sell",
+    "???????????//Strike Mode Inf Bomb Bottle",
+    "#1 Inf Health",
+    "#2 1 Hit Kill",
+    "#3 Inf Ammo",
+    "#4 Inf grenades",
+    "#5 Max BP points",
+    "#6 Max Skill Points"
+   ]
+  },
+  {
+   "id": "E816F895B35900A0",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "OG 30 FPS",
+    "(Hold L3) Game Speed x2"
+   ]
+  }
+ ]
+}

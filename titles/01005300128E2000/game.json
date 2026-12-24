@@ -1,0 +1,18 @@
+{
+ "id": "01005300128E2000",
+ "name": "Karma Knight",
+ "publisher": "UltramarineSoft",
+ "released": "20201119",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "6FC0BC9F5E5FE749",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "moon jump @tomvita"
+   ]
+  }
+ ]
+}

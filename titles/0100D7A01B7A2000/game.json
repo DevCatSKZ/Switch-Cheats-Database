@@ -1,0 +1,21 @@
+{
+ "id": "0100D7A01B7A2000",
+ "name": "STAR WARS™: Bounty Hunter™",
+ "publisher": "Aspyr",
+ "released": "20240801",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "04A6430CEA81941B",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "mj",
+    "hp",
+    "ohk"
+   ]
+  }
+ ]
+}

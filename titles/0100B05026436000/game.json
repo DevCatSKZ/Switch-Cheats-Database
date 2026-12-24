@@ -1,0 +1,20 @@
+{
+ "id": "0100B05026436000",
+ "name": "TetherGeist",
+ "publisher": "Viridian Software",
+ "released": "20260507",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "2D46E0AE1E7C075F",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "moonjump ptr set",
+    "moonjump"
+   ]
+  }
+ ]
+}

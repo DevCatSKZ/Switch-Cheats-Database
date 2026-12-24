@@ -1,0 +1,21 @@
+{
+ "id": "010071B00964A000",
+ "name": "Lost Sea",
+ "publisher": "eastasiasoft",
+ "released": "20180531",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "53A7C333F5A5164E",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Gold 9999 by jhmiller",
+    "Exp 9999 by jhmiller",
+    "Stamina No Decrease by jhmiller"
+   ]
+  }
+ ]
+}

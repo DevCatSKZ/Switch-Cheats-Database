@@ -1,0 +1,33 @@
+{
+ "id": "01008F000E908000",
+ "name": "Mad Bullets",
+ "publisher": "isTom Games",
+ "released": "20190712",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7816E740DC2E9A0B",
+   "version": "1.0.5",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp",
+    "ammo"
+   ]
+  },
+  {
+   "id": "07CDECB2CFDB33DB",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "(Restore Code)",
+    "Inf Hp",
+    "Inf Bullets",
+    "Original Code by herowang",
+    "Infinite star"
+   ]
+  }
+ ]
+}

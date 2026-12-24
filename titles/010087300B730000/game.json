@@ -1,0 +1,31 @@
+{
+ "id": "010087300B730000",
+ "name": "Pang Adventures",
+ "publisher": "Dotemu",
+ "released": "20190103",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "20D6A4241790F0B8",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Combo",
+    "Inf Lives",
+    "Inf Time",
+    "Max Score"
+   ]
+  },
+  {
+   "id": "9B2EEF81CE8723E7",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "auto clear",
+    "sping multi hit"
+   ]
+  }
+ ]
+}

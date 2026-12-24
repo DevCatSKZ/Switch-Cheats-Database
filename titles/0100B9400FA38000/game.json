@@ -1,0 +1,37 @@
+{
+ "id": "0100B9400FA38000",
+ "name": "ATOM RPG",
+ "publisher": "ATENT GAMES",
+ "released": "20200904",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "66EB9B52DC430942",
+   "version": null,
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "99 Intelligence",
+    "99 Ability tree pts",
+    "99 strenght",
+    "999 StartUp Skill pts",
+    "999 Skill pts",
+    "99 Endurance",
+    "Infinite Boost 9999",
+    "99 Perception",
+    "99 ability pts",
+    "Invincible",
+    "99 Agility",
+    "No damage (Invincible)",
+    "Infinite HP 9999",
+    "99 StartUp ability pts",
+    "99 Charisma",
+    "Infinite Y Ammo",
+    "Lock movement pts",
+    "Infinite L Ammo",
+    "99 Agility",
+    "19 StartUp characteristic pts"
+   ]
+  }
+ ]
+}

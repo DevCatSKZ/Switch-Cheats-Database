@@ -1,0 +1,19 @@
+{
+ "id": "0100069010592000",
+ "name": "Red Death",
+ "publisher": "eastasiasoft",
+ "released": "20200319",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "AF1C53E6A85198F7",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible"
+   ]
+  }
+ ]
+}

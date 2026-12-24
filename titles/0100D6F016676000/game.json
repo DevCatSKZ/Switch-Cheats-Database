@@ -1,0 +1,21 @@
+{
+ "id": "0100D6F016676000",
+ "name": "Seven Pirates H",
+ "publisher": "eastasiasoft",
+ "released": "20220512",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "FFDC6FF9B444DA08",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf.P",
+    "Inf.All Items",
+    "Inf.HP&MP All Characters",
+    "Max ATK&DEF All Characters"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "0100E7E00C4CA000",
+ "name": "Bombing Busters",
+ "publisher": "Sanuk Games",
+ "released": "20181008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "ADEE8EDEC4FCAF4D",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Time unlimited"
+   ]
+  }
+ ]
+}

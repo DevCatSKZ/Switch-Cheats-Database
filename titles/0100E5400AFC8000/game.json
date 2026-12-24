@@ -1,0 +1,19 @@
+{
+ "id": "0100E5400AFC8000",
+ "name": "ACA NEOGEO SAVAGE REIGN",
+ "publisher": "HAMSTER",
+ "released": "20181025",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9499AB26583322D6",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "ZR Player Recover Full Health",
+    "RightStick CPU 0 Health"
+   ]
+  }
+ ]
+}

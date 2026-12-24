@@ -1,0 +1,85 @@
+{
+ "id": "010040701B948000",
+ "name": "STAR WARS™: Battlefront Classic Collection",
+ "publisher": "Aspyr",
+ "released": "20240314",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B4AA53D6B0D7B359",
+   "version": "1.0.4",
+   "cheats": 16,
+   "credits": "Breeze beta92k STAR WARS™: Battlefront Classic Collection 1.0.4 TID: 010040701B948000 BID: B4AA53D6B0D7B359",
+   "names": [
+    "master",
+    "Battlefront I codes",
+    "inf ammo",
+    "Inf Hp/jetpack",
+    "disable hp",
+    "disable jetpack",
+    "Stop Bullet Spread",
+    "Battlefield II codes",
+    "inf health",
+    "Inf stamina",
+    "inf jetpack",
+    "inf ammo",
+    "Dont need pts for special classes(if unlocked)",
+    "No weapon-overheat",
+    "stop bullet spread",
+    "get medal faster"
+   ]
+  },
+  {
+   "id": "46D6F600D4EC745D",
+   "version": "1.0.2",
+   "cheats": 19,
+   "credits": "Breeze beta88  STAR WARS™: Battlefront Classic Collection 1.0.2 TID: 010040701B948000 BID: 46D6F600D4EC745D",
+   "names": [
+    "master offset",
+    "Battlefield 1 Codes",
+    "Inf ammo",
+    "disable ammo",
+    "inf Hp/Jetpack",
+    "+-> disable inf hp",
+    "+-> disable inf jetpack",
+    "Stop Bullet spread",
+    "restore bullet spread",
+    "Battlefield 2 codes",
+    "restore codes",
+    "inf health",
+    "Inf stamina",
+    "inf jetpack",
+    "inf ammo",
+    "Dont need pts for special classes(if unlocked)",
+    "No weapon-overheat",
+    "stop bullet spread",
+    "get medal faster"
+   ]
+  },
+  {
+   "id": "23F1325C96EA4C9C",
+   "version": "1.0.1",
+   "cheats": 17,
+   "credits": "Breeze beta88  STAR WARS™: Battlefront Classic Collection 1.0.1 TID: 010040701B948000 BID: 23F1325C96EA4C9C",
+   "names": [
+    "master offset",
+    "Battlefield 1 Codes",
+    "Inf Ammo",
+    "+-> disable inf ammo",
+    "inf Health",
+    "+-> disable inf hp",
+    "+-> disable inf jetpack",
+    "Stop bullet spread",
+    "Battlefield 2 codes",
+    "inf health",
+    "inf jetpack",
+    "Inf stamina",
+    "inf ammo v2",
+    "medals bonus unlocked",
+    "Dont need pts for special classes(if unlocked)",
+    "No weapon-overheat",
+    "stop bullet spread"
+   ]
+  }
+ ]
+}

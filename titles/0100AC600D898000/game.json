@@ -1,0 +1,23 @@
+{
+ "id": "0100AC600D898000",
+ "name": "Rift Keeper",
+ "publisher": "Sometimes You",
+ "released": "20191217",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BDE75D1F4547014C",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Health",
+    "Timer Stop",
+    "Speed",
+    "Inf Gold",
+    "Damege"
+   ]
+  }
+ ]
+}

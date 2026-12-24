@@ -1,0 +1,23 @@
+{
+ "id": "010076202629E000",
+ "name": "Dragon Loop",
+ "publisher": "Happy Player",
+ "released": "20260611",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8A716BF3F2D1B14B",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": "Dragon Loop 1.0.1 TID: 010076202629E000 BID: 8A716BF3F2D1B14B",
+   "names": [
+    "Cheats by TomSwitch",
+    "seed no dec",
+    "seed 7",
+    "coin1 100",
+    "coin2 10",
+    "zl hover b up"
+   ]
+  }
+ ]
+}

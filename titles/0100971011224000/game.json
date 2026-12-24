@@ -1,0 +1,21 @@
+{
+ "id": "0100971011224000",
+ "name": "Concept Destruction",
+ "publisher": "Ratalaika Games",
+ "released": "20200522",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "16F03A8A9FF95742",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Score",
+    "Wheels Cannot Break",
+    "Transmission Cannot Break",
+    "Engine Cannot Break"
+   ]
+  }
+ ]
+}

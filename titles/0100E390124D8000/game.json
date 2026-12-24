@@ -1,0 +1,65 @@
+{
+ "id": "0100E390124D8000",
+ "name": "Ys IX: Monstrum Nox",
+ "publisher": "NIS America",
+ "released": "20210706",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4D33981B6DB6125A",
+   "version": "1.0.3",
+   "cheats": 17,
+   "credits": "Labo",
+   "names": [
+    "60 FPS",
+    "30 FPS",
+    "Full Gift Gauge(yellow)",
+    "Full SP Gauge(Blue)",
+    "Instant Fill Up Boost Gauge",
+    "Max Coins (Not Suggest)",
+    "Max Base HP (Not Suggest)",
+    "Max Base STK & DEF (Not Suggest)",
+    "All Medicine 99",
+    "All Food 99",
+    "All Materials 999",
+    "All Weapons 3",
+    "All Armors 6",
+    "All Accessories 9",
+    "All Costumes / Attachments 6",
+    "All Books (Not Suggest)",
+    "All Sacramentals (Not Suggest)"
+   ]
+  },
+  {
+   "id": "2B2967745A4C4098",
+   "version": null,
+   "cheats": 23,
+   "credits": "Eiffel2018",
+   "names": [
+    "Max Coins",
+    "inf. HP",
+    "Max Base HP",
+    "Max Base STK & DEF",
+    "Full Gift Gauge(yellow)",
+    "Full SP Gauge(Blue)",
+    "Full Boost Gauge(Orange)",
+    "All Medicine 99",
+    "All Food 99",
+    "All Materials 999",
+    "All Weapons",
+    "All Armors",
+    "All Accessories",
+    "All Costumes / Attachments",
+    "All Books",
+    "All Sacramentals",
+    "60 FPS",
+    "30 FPS",
+    "All Medicine 30",
+    "All Food 30",
+    "Fill up Boost Gauge rapidly",
+    "All Accessories 9",
+    "*Key Items - Better don't enable"
+   ]
+  }
+ ]
+}

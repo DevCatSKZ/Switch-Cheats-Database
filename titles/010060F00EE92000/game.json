@@ -1,0 +1,22 @@
+{
+ "id": "010060F00EE92000",
+ "name": "KAMEN RIDER memory of heroez",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20201029",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "87E3F1492D37734D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf RP",
+    "Inf HP",
+    "Max EX",
+    "Moon Jump",
+    "Speed Up"
+   ]
+  }
+ ]
+}

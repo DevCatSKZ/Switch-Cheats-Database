@@ -1,0 +1,47 @@
+{
+ "id": "0100BAB01113A000",
+ "name": "Neon Abyss",
+ "publisher": "Team17",
+ "released": "20200714",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "48FEAF16AFB29340",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Crystals/Mana Don't reduce",
+    "Boss battle gives 999 Gems",
+    "add shield -> max shield",
+    "set hearts full when changed",
+    "Can buy with coin unless coins own == cost",
+    "Spend coins to have max, you don't really need this one if you use the above cheat",
+    "Turn off above cheats",
+    "ZL Fly with Lstick",
+    "Invincible",
+    "Infinite Crystals",
+    "Can buy Expensive items",
+    "Unlimited use of Coins",
+    "Unlimited use of Keys",
+    "Unlimited use of Bombs",
+    "Unlimited use of Boss Coins",
+    "Unlimited use of Final Coin"
+   ]
+  },
+  {
+   "id": "A78D968009A9374C",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Invulnerable ON",
+    "Invulnerable OFF",
+    "No need for keys",
+    "Boss gives 999 Unlock Gems",
+    "Crystals/Mana dont decrease",
+    "spend coins to have max"
+   ]
+  }
+ ]
+}

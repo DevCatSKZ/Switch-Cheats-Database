@@ -1,0 +1,94 @@
+{
+ "id": "0100720008ED2000",
+ "name": "STRIKERS1945 Ⅱ for Nintendo Switch",
+ "publisher": "City Connection",
+ "released": "20180125",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "13A66415DFD9FC45",
+   "version": "1.5.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "P1 Inf Lives",
+    "P1 Inf Bombs",
+    "P1 Max Power"
+   ]
+  },
+  {
+   "id": "349E43D4F0E71AAA",
+   "version": "1.3.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power"
+   ]
+  },
+  {
+   "id": "C1FCD151248425E7",
+   "version": "1.1.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P1 Full Special Bar",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power",
+    "P2 Full Special Bar"
+   ]
+  },
+  {
+   "id": "44B325524B98375B",
+   "version": "1.0.3",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Inf Lives",
+    "P1 Inf Bombs",
+    "P1 Max Fire Power",
+    "P1 Full Special Bar",
+    "P1 Invincible ON",
+    "P1 Invincible OFF"
+   ]
+  },
+  {
+   "id": "6CD0059343D5C11A",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P1 Full Special Bar",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power",
+    "P2 Full Special Bar"
+   ]
+  },
+  {
+   "id": "FE906F0365D9DCFE",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "0100092021C80000",
+ "name": "Tomb Raider: Definitive Edition",
+ "publisher": "Aspyr",
+ "released": "20251118",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "97EB11E9B56A96E5",
+   "version": "1.0.4",
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "master code",
+    "hp inf",
+    "arrow/ ammo 99",
+    "no recoil",
+    "salvage 9999",
+    "upgrade skill 99 temporary",
+    "experience x16",
+    "R hover/ RB mj",
+    "damage x2",
+    "damage x4",
+    "ohk",
+    "ZL hover moonjump",
+    "ammo 999",
+    "no reload",
+    "Off enable",
+    "For info",
+    "ammo",
+    "exp",
+    "sk pts",
+    "sk points",
+    "salvage 10000",
+    "exp2?"
+   ]
+  },
+  {
+   "id": "F5C3661E4631499D",
+   "version": "1.0.3",
+   "cheats": 12,
+   "credits": "ranma99vn",
+   "names": [
+    "master code",
+    "hp inf",
+    "arrow/ ammo 99",
+    "no recoil",
+    "salvage 9999",
+    "upgrade skill 99 temporary",
+    "experience x16",
+    "R hover/ RB mj",
+    "damage x2",
+    "damage x4",
+    "ohk",
+    "master code"
+   ]
+  },
+  {
+   "id": "AD288DAF31DEEDFD",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": "ranma99vn",
+   "names": [
+    "master code",
+    "hp inf",
+    "arrow/ ammo 99",
+    "no recoil",
+    "salvage 9999",
+    "upgrade skill 99 temporary",
+    "experience x16",
+    "R hover/ RB mj",
+    "damage x2",
+    "damage x4",
+    "ohk",
+    "master code"
+   ]
+  },
+  {
+   "id": "2A4A71E176DAA356",
+   "version": "1.0.1",
+   "cheats": 24,
+   "credits": "ranma99vn",
+   "names": [
+    "master code",
+    "hp inf",
+    "arrow / ammo 99",
+    "no recoil",
+    "savage 9999",
+    "upgrade skill 99 temporary",
+    "experience x16",
+    "R hover / RB mj",
+    "damage x2",
+    "damage x4",
+    "one hit kill",
+    "master code",
+    " hover moonjump",
+    "ammo 100",
+    "no reload",
+    "Off enable",
+    "For info",
+    "ammo",
+    "exp",
+    "sk pts",
+    "sk points",
+    "scrape",
+    "exp2?",
+    "end"
+   ]
+  }
+ ]
+}

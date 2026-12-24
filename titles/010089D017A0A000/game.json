@@ -1,0 +1,20 @@
+{
+ "id": "010089D017A0A000",
+ "name": "Soccer Story",
+ "publisher": "No More Robots",
+ "released": "20221129",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CC2CBFACF38B006D",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Off",
+    "P2 can't score",
+    "P1 score double"
+   ]
+  }
+ ]
+}

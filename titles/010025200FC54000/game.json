@@ -1,0 +1,24 @@
+{
+ "id": "010025200FC54000",
+ "name": "Croc's World 3",
+ "publisher": "Sprakelsoft",
+ "released": "20191226",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "98F36C45C6C78AB6",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Diamond",
+    "Inf Life",
+    "Inf Stone",
+    "Time Stop",
+    "Moon Jump",
+    "Inf Item",
+    "Invincible"
+   ]
+  }
+ ]
+}

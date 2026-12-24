@@ -1,0 +1,51 @@
+{
+ "id": "010037C022390000",
+ "name": "Hitman: Absolution",
+ "publisher": "Feral Interactive",
+ "released": "20251113",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "96B7F9BD973D298E",
+   "version": "1.2",
+   "cheats": 6,
+   "credits": "WiduraGoez, TomSwitch/tomvita",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Inf HP",
+    "Instinct",
+    "Inf. Ammo",
+    "HP Not Decrease",
+    "Inf Instinct"
+   ]
+  },
+  {
+   "id": "B4E146E7D1541F15",
+   "version": null,
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Health Not Decrease",
+    "Inf Max Instinct",
+    "Inf Use Ammo",
+    "Stealth: Not Detected (Enemy Attention Gain = 0)",
+    "Stealth: Enemies Deaf (No Hearing)",
+    "Stealth: Enemy Sight Distance x0.1* (Can't Turn OFF)",
+    "Take No Damage/Invincible* (Can't Turn OFF)",
+    "Enemy Damage Taken x10 (Easy Kills)* (Can't Turn OFF)",
+    "Fast Health Regen* (Can't Turn OFF)",
+    "Infinite Point Shooting (No Burn)* (Can't Turn OFF)",
+    "Infinite Blend-In (No Burn)",
+    "Instinct Vision No Burn + Fast Regen* (Can't Turn OFF)",
+    "Easy Close Combat (Long Window No Fail Dmg)* (Can't Turn OFF)",
+    "Get Score 999999",
+    "Score Not Decrease",
+    "Max Score 999999 (After Finish Episode)",
+    "Score Multiplier x2",
+    "Score Multiplier x5",
+    "Score Multiplier x10"
+   ]
+  }
+ ]
+}

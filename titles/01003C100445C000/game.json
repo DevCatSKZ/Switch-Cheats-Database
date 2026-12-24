@@ -1,0 +1,21 @@
+{
+ "id": "01003C100445C000",
+ "name": "Castle of Heart",
+ "publisher": "7Levels",
+ "released": "20180323",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B6B5C780A08D494D",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf Health",
+    "Invincible"
+   ]
+  }
+ ]
+}

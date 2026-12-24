@@ -1,0 +1,25 @@
+{
+ "id": "010043700C9B0000",
+ "name": "Conduct TOGETHER!",
+ "publisher": "Northplay",
+ "released": "20181206",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3A0106E62D85BA84",
+   "version": "1.2.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "coin x16",
+    "have full time",
+    "passenger x16",
+    "Off enable",
+    "coin 1m",
+    "time used 0",
+    "Freeze Game",
+    "Resume Game"
+   ]
+  }
+ ]
+}

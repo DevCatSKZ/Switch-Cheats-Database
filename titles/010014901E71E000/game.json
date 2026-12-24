@@ -1,0 +1,21 @@
+{
+ "id": "010014901E71E000",
+ "name": "Romancing SaGa 2: Revenge of the Seven Demo",
+ "publisher": "SQUARE ENIX",
+ "released": null,
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D186FC8C3759FBDE",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    " moonjump",
+    "hp lp bp 200",
+    "ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "0100192009824000",
+ "name": "Arcade Archives BOMB JACK",
+ "publisher": "HAMSTER",
+ "released": "20190124",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A5EE4D39384478CF",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Vite infinite"
+   ]
+  }
+ ]
+}

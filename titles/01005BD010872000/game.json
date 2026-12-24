@@ -1,0 +1,46 @@
+{
+ "id": "01005BD010872000",
+ "name": "女神異聞錄５ 亂戰：魅影攻手",
+ "publisher": "SEGA",
+ "released": "20200618",
+ "regions": "HK",
+ "builds": [
+  {
+   "id": "496A2F5A9CE4FBEB",
+   "version": "1.0.1",
+   "cheats": 29,
+   "credits": null,
+   "names": [
+    "All Items",
+    "PP inf",
+    "money inf",
+    "money x4",
+    "money x8",
+    "money x16",
+    "exp x4",
+    "exp x8",
+    "exp x16",
+    "MASTER ARTS x2",
+    "MASTER ARTS x4",
+    "MASTER ARTS x8",
+    "PT after change MAX",
+    "shop storage inf",
+    "skill gauge increase x10",
+    "skill gauge increase x20",
+    "skill gauge increase x30",
+    "our side hp no decrease",
+    "one hit kill ON",
+    "one hit kill OFF",
+    "our side SP no decrease",
+    "clown grp HP SP strengthen",
+    "clown grp HP SP Super strengthen",
+    "strengthen ignore lvl limit",
+    "combine ignore lvl limit",
+    "Persona combine no need materials",
+    "Persona register and purchase ignore lvl",
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

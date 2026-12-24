@@ -1,0 +1,27 @@
+{
+ "id": "010075702001E000",
+ "name": "Road Defense: Outsiders",
+ "publisher": "QUByte Interactive",
+ "released": "20240912",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F15FE9411D0BDC09",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "cheat off",
+    "free buy",
+    "free skull",
+    "Off enable",
+    "ammo",
+    "axe and ammo",
+    "free tower",
+    "money x4",
+    "dead x4",
+    "dead 10000"
+   ]
+  }
+ ]
+}

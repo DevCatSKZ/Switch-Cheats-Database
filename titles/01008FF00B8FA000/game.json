@@ -1,0 +1,21 @@
+{
+ "id": "01008FF00B8FA000",
+ "name": "Reverie: Sweet As Edition",
+ "publisher": "Rainbite",
+ "released": "20190207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6945855DD2799048",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Speed Up",
+    "Max Coin"
+   ]
+  }
+ ]
+}

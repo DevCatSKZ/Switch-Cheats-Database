@@ -1,0 +1,31 @@
+{
+ "id": "010049000F6B0000",
+ "name": "Hyperspace Delivery Service",
+ "publisher": "Zotnip Games",
+ "released": "20200324",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DBE0AB47C73D874A",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Credits",
+    "Missiles",
+    "Oxygen",
+    "Blaster Ammo",
+    "Med Kits",
+    "Food",
+    "Adv. Parts",
+    "Ship Parts",
+    "Fuel",
+    "Ship Health",
+    "HP and Stamina for all",
+    "FPS Health",
+    "FPS Ammo",
+    "Space Mission Health"
+   ]
+  }
+ ]
+}

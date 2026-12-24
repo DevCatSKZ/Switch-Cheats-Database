@@ -1,0 +1,44 @@
+{
+ "id": "01000F700DECE000",
+ "name": "Into the Dead 2",
+ "publisher": "Versus Evil",
+ "released": "20191025",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6C2E85A41EB3FB4A",
+   "version": "1.0.1",
+   "cheats": 17,
+   "credits": "Mike35",
+   "names": [
+    "Ammo and Gas 8",
+    "Granades 3",
+    "Unlimited Ammo",
+    "Unlimited Clip",
+    "Unlimited Grenade",
+    "Max Prize Received",
+    "Currency Hack (10x Increment & No Decrement)",
+    "10x Weapon Exp",
+    "10x Dog Exp",
+    "10x Kills in Arcade mode",
+    "Created by Eiffel2018",
+    "CREATED BY EIFFEL2018",
+    "CREATED BY EIFFEL2018",
+    "Granadas 3",
+    "Inf Ammo",
+    "Inf Grenade",
+    "Created by Eiffel2018"
+   ]
+  },
+  {
+   "id": "5DA7219E9C868B40",
+   "version": null,
+   "cheats": 2,
+   "credits": "ZIT 866",
+   "names": [
+    "Inf Ammo",
+    "Inf Grenade"
+   ]
+  }
+ ]
+}

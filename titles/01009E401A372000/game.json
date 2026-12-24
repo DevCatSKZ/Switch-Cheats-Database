@@ -1,0 +1,30 @@
+{
+ "id": "01009E401A372000",
+ "name": "Lords of Exile",
+ "publisher": "Plug In Digital",
+ "released": "20240214",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5F81A4AB2E5F2653",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp",
+    "sp",
+    "ammo",
+    " hover   moon jump"
+   ]
+  },
+  {
+   "id": "BAAEFA4EEB668B7B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "*HP Jericoss"
+   ]
+  }
+ ]
+}

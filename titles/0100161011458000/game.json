@@ -1,0 +1,25 @@
+{
+ "id": "0100161011458000",
+ "name": "Demon's Tier+",
+ "publisher": "COWCAT",
+ "released": "20200609",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7E2745F9A427A583",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Time STOP",
+    "Inf Skill",
+    "Max HP",
+    "Inf HP",
+    "Max ATKD",
+    "Max SPD",
+    "Max DEF",
+    "Max ATK"
+   ]
+  }
+ ]
+}

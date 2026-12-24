@@ -1,0 +1,19 @@
+{
+ "id": "0100153006300000",
+ "name": "無双OROCHI２ Ultimate",
+ "publisher": "コーエーテクモゲームス",
+ "released": "20171109",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "C632B6C8CD8250B1",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

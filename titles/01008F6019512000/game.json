@@ -1,0 +1,19 @@
+{
+ "id": "01008F6019512000",
+ "name": "Born Of Bread",
+ "publisher": "Plug In Digital",
+ "released": "20231205",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3B111095FDA1567E",
+   "version": "1.5",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp 50",
+    "coins 10000"
+   ]
+  }
+ ]
+}

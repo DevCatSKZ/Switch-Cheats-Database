@@ -1,0 +1,18 @@
+{
+ "id": "0100B3F00B9F2000",
+ "name": "Johnny Turbo's Arcade: Fighter's History",
+ "publisher": "Golem Entertainment",
+ "released": "20190103",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "64B19FA91081374F",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hitanywhere both"
+   ]
+  }
+ ]
+}

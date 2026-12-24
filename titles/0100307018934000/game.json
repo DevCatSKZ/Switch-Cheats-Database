@@ -1,0 +1,21 @@
+{
+ "id": "0100307018934000",
+ "name": "SIGNALIS",
+ "publisher": "Humble Games .",
+ "released": "20221027",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3A533EC563D74BE2",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)"
+   ]
+  }
+ ]
+}

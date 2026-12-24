@@ -1,0 +1,34 @@
+{
+ "id": "010098F019A64000",
+ "name": "LOST EPIC",
+ "publisher": "oneoreight",
+ "released": "20230419",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9B8920A9247AD29C",
+   "version": "1.0.0",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "inf endurance",
+    "no cooldown on skills",
+    "inf jump",
+    "no consumption of items",
+    "inf health",
+    "one hit kill",
+    "inf skill points",
+    "material max",
+    "currency and items max",
+    "Off enable",
+    "ohk",
+    "hp 1000",
+    "stm full",
+    "anima 1M",
+    "qty 100",
+    "use fill",
+    "moon jump"
+   ]
+  }
+ ]
+}

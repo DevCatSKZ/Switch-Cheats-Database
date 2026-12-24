@@ -1,0 +1,21 @@
+{
+ "id": "0100D36014208000",
+ "name": "Skautfold: Shrouded in Sanity",
+ "publisher": "RED ART GAMES",
+ "released": "20220211",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "611F8DAED643A82D",
+   "version": null,
+   "cheats": 4,
+   "credits": "ネオ•グランゾン",
+   "names": [
+    "Inf.HP",
+    "Inf.Stamina",
+    "Inf.Ammo",
+    "Max Blood Vial"
+   ]
+  }
+ ]
+}

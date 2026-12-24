@@ -1,0 +1,30 @@
+{
+ "id": "0100538012496000",
+ "name": "Grindstone",
+ "publisher": "CAPY",
+ "released": "20201215",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "55F3E1211440FA49",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Heart 3",
+    "Gems",
+    "Woods",
+    "Wings",
+    "Organs",
+    "heart 3",
+    "Item 1 999",
+    "Item 2 999",
+    "14 items 999",
+    "L Reduce up to 10 enemy to 1 hit",
+    "L Reduce 1st enemy to 1 hit",
+    "14 items 999",
+    "L Reduce 1st enemy to 1 hit"
+   ]
+  }
+ ]
+}

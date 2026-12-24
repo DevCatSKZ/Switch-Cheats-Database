@@ -1,0 +1,66 @@
+{
+ "id": "010018900DD00000",
+ "name": "DOOM (1993)",
+ "publisher": "Bethesda",
+ "released": "20190726",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "2816930E5331DF42",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf HP AP",
+    "Inf Ammo",
+    "Have Weapons and Inf Ammo",
+    "Inf Health and Armor",
+    "Have Keys Weapons and Inf Ammo",
+    "Low Mission Time",
+    "IDBEHOLD L",
+    "IDDQD",
+    "IDKFA"
+   ]
+  },
+  {
+   "id": "53B3E4A3B478BF4B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Armor",
+    "Inf Bullets",
+    "Inf Shells",
+    "Inf Rockets",
+    "Inf Cells"
+   ]
+  },
+  {
+   "id": "9B97E6F23F01A044",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Armor and Health",
+    "Keys Firearms Ammo IDKFA",
+    "Lights are On IDBEHOLDL",
+    "God Mode IDDQD"
+   ]
+  },
+  {
+   "id": "C35190AD7468CB42",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Armor",
+    "Infinite Bullets",
+    "Infinite Shotgun Rounds",
+    "Inf Rockets",
+    "Inf Cells"
+   ]
+  }
+ ]
+}

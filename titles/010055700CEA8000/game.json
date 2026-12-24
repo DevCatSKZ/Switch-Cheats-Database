@@ -1,0 +1,33 @@
+{
+ "id": "010055700CEA8000",
+ "name": "SDガンダム ジージェネレーション クロスレイズ プラチナムエディション(Retail Only)",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20191128",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "5DDEA48E8172F0A9",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "inf upgrade pts Method 1 restore",
+    "inf upgrade pts Method 2 restore",
+    "inf upgrade pts Method 1 disable 0 check",
+    "inf upgrade pts Method 2 force value",
+    "attack and move restore code",
+    "attack and move always on",
+    "Highlight Unit Pointer",
+    "enemy codes",
+    "+-> Hp set to 1",
+    "+-> EN set to 0",
+    "+-> morale set to 0",
+    "ally codes",
+    "+-> Reset actions",
+    "+-> Hp set to 14000",
+    "+-> EN set to 150",
+    "+-> morale set to 400"
+   ]
+  }
+ ]
+}

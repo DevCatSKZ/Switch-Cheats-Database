@@ -1,0 +1,32 @@
+{
+ "id": "0100AA6025436000",
+ "name": "BROK: The Brawl Bar",
+ "publisher": "COWCAT",
+ "released": "20251202",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "21C5FE92E5EB5DC8",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp alt",
+    "hp",
+    "timer 120"
+   ]
+  },
+  {
+   "id": "E2E09CDC451D0AA6",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp",
+    "time left 120",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100DDD0085A4000",
+ "name": "Sushi Striker™: The Way of Sushido",
+ "publisher": "Nintendo",
+ "released": "20180608",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "06544787C615088E",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Skill",
+    "Inf Festival",
+    "Lane Speed Up (Hold ZL)",
+    "Lane Speed Stop (Hold ZR)",
+    "Kill (Hold ZL & ZR)"
+   ]
+  }
+ ]
+}

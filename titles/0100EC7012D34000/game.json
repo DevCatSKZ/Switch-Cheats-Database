@@ -1,0 +1,22 @@
+{
+ "id": "0100EC7012D34000",
+ "name": "Inside Grass: A little adventure",
+ "publisher": "PrimeBit Games",
+ "released": "20201008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "82621F7EA403DE49",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Heart",
+    "Max STR",
+    "Max DEF",
+    "Max SPD",
+    "Max Diamond"
+   ]
+  }
+ ]
+}

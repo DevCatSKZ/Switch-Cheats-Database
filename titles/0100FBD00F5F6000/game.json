@@ -1,0 +1,19 @@
+{
+ "id": "0100FBD00F5F6000",
+ "name": "Remothered: Broken Porcelain",
+ "publisher": "Stormind Games",
+ "released": "20201013",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B999BD4C357F1BE3",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "1p invicible L pad on activate within the game",
+    "1p invicible R pad off"
+   ]
+  }
+ ]
+}

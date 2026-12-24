@@ -1,0 +1,20 @@
+{
+ "id": "01001A201331E000",
+ "name": "Neoverse Trinity Edition",
+ "publisher": "Tino Games",
+ "released": "20210121",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "320BCB5AE7A26F17",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Action",
+    "15 cards",
+    "Inf HP"
+   ]
+  }
+ ]
+}

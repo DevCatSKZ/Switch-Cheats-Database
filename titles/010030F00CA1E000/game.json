@@ -1,0 +1,31 @@
+{
+ "id": "010030F00CA1E000",
+ "name": "Vaporum",
+ "publisher": "Silver Lining",
+ "released": "20190411",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5C813C18C1D7744A",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf EN",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "363883E3B5306749",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf EN",
+    "Invincible"
+   ]
+  }
+ ]
+}

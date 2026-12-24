@@ -1,0 +1,21 @@
+{
+ "id": "01007F4004FA4000",
+ "name": "ACA NeoGeo: Mutation Nation",
+ "publisher": "HAMSTER",
+ "released": "20171026",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C60224B14ECF7879",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite Hp",
+    "P1 Invincible",
+    "P2 Infinite Hp",
+    "P2 Invincible"
+   ]
+  }
+ ]
+}

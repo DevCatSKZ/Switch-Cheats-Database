@@ -1,0 +1,27 @@
+{
+ "id": "0100A8B014930000",
+ "name": "Dragon Star Varnir (EU)",
+ "publisher": "Idea Factory",
+ "released": "20210803",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "E26A54F785A76EE7",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf. Fly Time",
+    "Inf. HP",
+    "Inf. SP",
+    "Inf. Dragon Awakening",
+    "Max Stats",
+    "Inf. FP",
+    "Max EXP after Battle",
+    "Max Money",
+    "Items x99",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

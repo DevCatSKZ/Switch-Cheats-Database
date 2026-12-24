@@ -1,0 +1,20 @@
+{
+ "id": "010071D00F156000",
+ "name": "REZ PLZ",
+ "publisher": "Graffiti Games",
+ "released": "20200715",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FC82339DCAA50B42",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "1P Walk Through Walls (Hold R)",
+    "2P Walk Through Walls (Hold ZR)"
+   ]
+  }
+ ]
+}

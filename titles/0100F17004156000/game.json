@@ -1,0 +1,39 @@
+{
+ "id": "0100F17004156000",
+ "name": "Retro City Rampage DX",
+ "publisher": "Vblank Entertainment",
+ "released": "20170803",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F954B6268CB0C31D",
+   "version": "2.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Money by jhmiller",
+    "Pistol by jhmiller",
+    "Machine Gun by jhmiller",
+    "Shotgun by jhmiller",
+    "Flamethrower by jhmiller",
+    "Grenades by jhmiller",
+    "Dynamite by jhmiller",
+    "Cocktails by jhmiller",
+    "Bombs by jhmiller",
+    "Bazooka by jhmiller",
+    "Bionic claw by jhmiller"
+   ]
+  },
+  {
+   "id": "34C173B15A2A9D09",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Money by jhmiller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "01001F100FA04000",
+ "name": "Oddmar",
+ "publisher": "Mobge",
+ "released": "20200220",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "97118B66CAAE2840",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Moon Jump"
+   ]
+  }
+ ]
+}

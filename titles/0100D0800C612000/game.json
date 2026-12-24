@@ -1,0 +1,23 @@
+{
+ "id": "0100D0800C612000",
+ "name": "SEGA AGES Thunder Force AC",
+ "publisher": "SEGA",
+ "released": "20200528",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "22A13E2C7FB7F796",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Max Shot",
+    "Invincible",
+    "Inf Weapon",
+    "Inf Barrier",
+    "Speed & Shot"
+   ]
+  }
+ ]
+}

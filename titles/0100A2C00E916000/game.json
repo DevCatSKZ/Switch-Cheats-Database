@@ -1,0 +1,33 @@
+{
+ "id": "0100A2C00E916000",
+ "name": "Doomsday Hunters",
+ "publisher": "Gameplay First",
+ "released": "20230720",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8E247758EE52BB9D",
+   "version": "1.0.0",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "*HP Jericoss",
+    "*Inf Weapon 2",
+    "*Money 8888",
+    "*Mana max",
+    "*No Reload Gun 1",
+    "*No Reload Gun2",
+    "*Inf R Button",
+    "*Inf L Button",
+    "Inf HP",
+    "Inf Weapon 2",
+    "Money 8888",
+    "Mana max",
+    "No Reload Gun 1",
+    "No Reload Gun2",
+    "Inf R Button",
+    "Inf L Button"
+   ]
+  }
+ ]
+}

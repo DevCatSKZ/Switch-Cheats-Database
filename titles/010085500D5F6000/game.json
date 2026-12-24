@@ -1,0 +1,27 @@
+{
+ "id": "010085500D5F6000",
+ "name": "Turok",
+ "publisher": "Nightdive Studios",
+ "released": "20190318",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "526E5262CFF9ABA4",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "lives",
+    "inf hp",
+    "inf pistol/rifle 999",
+    "red shell 999",
+    "minigun 999",
+    "grenade L 999",
+    "Tek arrows 999",
+    "Alien weapon 999",
+    "rocket 999",
+    "fusion cannon 999"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "010063E0104BE000",
+ "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon? Familia Myth Infinite Combate",
+ "publisher": "PQube",
+ "released": "20200811",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9725CCAA784BE34C",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Invincible",
+    "Get Valls & Skill"
+   ]
+  },
+  {
+   "id": "BF4A86CC45871342",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "valis1",
+    "valis2",
+    "Inf HP",
+    "Inf MP",
+    "Invincible",
+    "Get Valls & Skill"
+   ]
+  },
+  {
+   "id": "84D19A943300E243",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Invincible",
+    "Get Valls & Skill"
+   ]
+  },
+  {
+   "id": "204512DDC12F5247",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9999999 Valis",
+    "16959 Skill Points"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "010045D01D17E000",
+ "name": "TEVI",
+ "publisher": "PM Studios",
+ "released": "20231130",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5F6B815C4130B6C0",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Invincible",
+    "Atk Power 999",
+    "Infinite MP 1000",
+    "Speed 1.5x",
+    "ZL+B Moonjump"
+   ]
+  }
+ ]
+}

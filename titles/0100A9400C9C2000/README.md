@@ -1,0 +1,226 @@
+# Tokyo Mirage Sessions \#FE Encore (Asia)
+
+**Title ID:** `0100A9400C9C2000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `33463E11899166BB` | 1.0.0 | 210 | [cheats/33463E11899166BB.txt](cheats/33463E11899166BB.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 33463E11899166BB (v1.0.0)
+
+<details><summary>210 cheats</summary>
+
+- 4x Yen
+- 8x Yen
+- 16x Yen
+- Infinite EP in battle
+- Infinite Items in battle
+- Max SP
+- 10x SP
+- 20x SP
+- 30x SP
+- 4x experience value
+- Experience 8 times
+- 16 times experience
+- Inf Incenses
+- 99 Melmarks
+- Items 20X deactivate after episode 5 starts and activate Items 0x to avoid crashing story mode
+- Top Character
+- Middle Character
+- Bottom Character
+- Aoi HP 9999 out battle
+- Aoi EP 999 out battle
+- Aoi Stats 255 out battle
+- Tsubasa HP 9999 out battle
+- Tsubasa EP 999 out battle
+- Tsubasa Stats 255 out battle
+- Touma HP 9999 out battle
+- Touma EP 999 out battle
+- Touma Stats 255 out battle
+- Kiria HP 9999 out battle
+- Kiria EP 999 out battle
+- Kiria Stats 255 out battle
+- Inf Master Seals
+- Inf all level Star Prestige
+- Tiki All Costumes
+- All Character Costumes without Splash Resort Costume
+- All Character Costumes with Splash Resort Costume
+- 99,000,000 Yen
+- Free Shopping
+- Tome and Skill Book
+- Consumable Items x20 without Deleted Items
+- Consumable Items x20 with Deleted Items
+- Itsuki Stage Rank 20
+- Tsubasa Stage Rank 20
+- Touma Stage Rank 20
+- Kiria Stage Rank 20
+- ITSUKI RESISTANCE
+- TSUBASA RESISTANCE
+- TOUMA RESISTANCE
+- Eleonora Stage Rank 20
+- Mamori Stage Rank 20
+- Yashiro Stage Rank 20
+- Items 0 X
+- All 8 high-quality accessories by-srx2
+- 90 Mel points wreckage
+- One to six star crowns
+- 30 Master Cards
+- 30 Strange Monster Materials
+- All strange energy (material 1) 30 each without flash
+- 30 monsters each
+- 1 each in the treasure chest
+- Clear previous article
+- 1 BOSS for each drop drop
+- Everyone expresses one each
+- 30 final weapons Shura Star certification
+- 30 keys to the magic magic book treasure chest
+- Aoi tree-full of anti-magic anti-sucking
+- Orb wing-full of anti-magic anti-absorption
+- Chicheng Dou Ma-Yun Manwu Anti-Magic Absorption
+- ? ? ? ?-Yun Manwu anti-magic sucks different counter
+- Bowstring Eleonora-Full of anti-magic anti-magic
+- Yuan Zhenshou-Yun Man Wu Anti-Magic Absorptive
+- Sword Yayoi-Yunmanwu Anti-Magic Absorption
+- Aoi Tree-Locked Level 12
+- Weaving department wing-lock 12 levels
+- Chicheng Dou Ma-Lock 12
+- Kinona Miya-Locked Level 12
+- Bowstring Eleonora-Locked Level 12
+- Gen Mamoru-Locked Level 12
+- Sword Yayoi-Locked Level 12
+- Aoi Tree-Lock Level 45
+- Weaving Department Wing-Locking Level 45
+- Chicheng Dou Ma-Lock Level 45
+- Kinona Miya-Lock Level 45
+- Bowstring Eleonora-Lock Level 45
+- Gen Mamoru-Lock Level 45
+- Sword Yayoi-Lockdown Level 45
+- Aoi tree-first 2 skills to reduce enemy elimination
+- Tree Aoi-the first 2 skills to attack and eliminate
+- Tree Aoi-First 2 Skills Reit Attentive
+- Aoi tree-the first 2 skills to kill the dragon
+- Orb wing-the first 2 skills back to Kema
+- Orb Wing-First 2 Skills Revive Charm
+- Orb wing-first 2 skills offensive breath
+- Akasaka Dori-The first 2 skills to accumulate horses
+- Chicheng Dou Ma-The first 2 skills curse defense
+- Chicheng Dou Ma-The first 2 skills eliminate enemies
+- Kinona Moya-Top 2 Skills Ice Special Group Man
+- Kinona Kaya-First 2 Skills Concentrate on Cron
+- Kuronobuya-The first 2 skills without magic group seal
+- Bowstring Eleonora-Top 2 Skill Charge Arrows
+- Bowstring Eleonora-Top 2 Skills TV Curse
+- Bowstring Eleonora-Top 2 Fire Arrows
+- Yuan Zhenshou-the first 2 skills against objects without magic
+- Genmori Mori-the first 2 skills beware of charge
+- Gen Mamoru-The first 2 skills ice big axe
+- Gen Mamoru-Top 2 Skills Gale
+- Sword Yayoi-first 2 skills charge back
+- Sword Yayoi-first 2 skills to attack the enemy
+- Sword Yayoi-first 2 skills self-destructive cover
+- Tree Aoi-Skill Concerto Passive Full Level
+- Oribe Wing-Passive Full Level of Skill Concerto
+- Chicheng Dou Ma-Skill Concerto Passive Full Level
+- Kurona Wuya-Skill Concerto Passive Full Level
+- Bowstring Eleonora-Passive Full Level of Skill Concerto
+- Yuan Zhenshou-Passive Full Level of Skill Concerto
+- Sword Miyo-Skill Concerto Passive Full Level
+- Get Money Max Not reduce
+- Gets HP inf
+- Mechanical mobile power unlimited
+- Infinite femtosecond laser pulse energy
+- Infinite Shoulder Weapon Missile
+- 4x Yen 91wii lo paso SkittleDash
+- Turn off the money effect when shopping
+- No EP reduction during battle
+- During the battle, the items are not reduced
+- Two times the effect of the incense props of each attribute
+- 4 times the effect of the incense props of each attribute
+- Effects of the incense props of each attribute 8 times
+- Combat must be upgraded after using the magic book once
+- Combat will be upgraded after using Magic Book once
+- 99,000,000 Yen Lionheartwolf
+- 4x experience value patjenova
+- 16 times experience
+- 01\# Money x16
+- Items 20X
+- 12\# Experience 40X
+- 13\# Experience off
+- 16 times experience tides
+- Inf Incenses Use this with the 8x incense effect code in an earlier page Ichisuke
+- 99 Melmarks
+- Top Character Infinite Health and EP Gamerjin dsrules
+- Middle Character Infinite Health and EP Gamerjin dsrules
+- Bottom Character Infinite Health and EP Gamerjin dsrules
+- Aoi HP 9999 out battle dsrules no se si son de este juego
+- Kiria Stats 255 out battle
+- Inf Master Seals Ichisuke
+- 99 Detritus
+- 99 Macca Converter
+- Tiki All Costumes dsrules
+- Consumable Items x20 without Deleted Items dsrules
+- Tome and Skill Book mamatkhaled14
+- Itsuki Stage Rank 20 activate the cheat and go into battle
+- Tsubasa Stage Rank 20 activate the cheat and go into battle
+- Touma Stage Rank 20 activate the cheat and go into battle
+- Kiria Stage Rank 20 activate the cheat and go into battle
+- ITSUKI RESISTANCE dsrules Gamerjin
+- TOUMA RESISTANCE
+- Kiria Stats 255 out battle
+- Itens infinitos em batalha (Desativar)
+- Kiria Stats 255 fora de batalha
+- todo item com manequim
+- TOUMA RESISTANCE
+- 8x incenso
+- INCENSOS
+- Inf todos os níveis Star Prestige
+- INCENSOS
+- Infinite Yen
+- Items 0 X
+- Todos os trajes de personagem com traje de Splash Resort
+- 4x ienes
+- 8x ienes
+- 16x ienes
+- 4x valor da experiência
+- Experiência 8 vezes
+- 16 vezes de experiência
+- 99.000.000 ienes
+- Compras grátis
+- Personagem principal HP / EP Inf
+- Caractere médio HP / EP Inf
+- Caractere inferior HP / EP Inf
+- Itens infinitos em batalha
+- SP máximo
+- SP 30x
+- 2x incenso
+- 4x incenso
+- 8x incenso
+- 99 marcos
+- Super Skill Book (Ativar)
+- Super Skill Book (Desativar)
+- Aoi HP 9999 fora de batalha
+- Aoi EP 999 fora de batalha
+- Aoi Estatísticas 255 fora de batalha
+- Tsubasa HP 9999 fora de batalha
+- Tsubasa EP 999 fora de batalha
+- Tsubasa Stats 255 fora de batalha
+- Touma HP 9999 fora de batalha
+- Touma EP 999 fora de batalha
+- Touma Stats 255 fora de batalha
+- Kiria HP 9999 fora de batalha
+- Kiria EP 999 fora de batalha
+- Selos Mestre de Inf
+- Inf todos os níveis Star Prestige
+- Todas as fantasias
+- Todas as fantasias de personagens sem traje Splash Resort
+- Todos os trajes de personagem com traje de Splash Resort
+- 16 times of experience
+- Aoi Statistics 255 out of battle
+- Inf Master Stamps
+- Inf all levels Star Prestige
+- All fantasies
+- Items 20X deactivate after episode 5 starts and activate Items 0x to avoid crashing story mode
+
+</details>

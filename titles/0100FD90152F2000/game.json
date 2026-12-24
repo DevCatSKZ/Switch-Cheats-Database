@@ -1,0 +1,22 @@
+{
+ "id": "0100FD90152F2000",
+ "name": "Farm Frenzy: Refreshed",
+ "publisher": "ChiliDog Interactive",
+ "released": "20230804",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EC14FEBF0E9A8BFB",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "1.Stop Timer",
+    "1(Restore Code)",
+    "2.The more you use the more money and items you have",
+    "2(Restore Code)",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "010038600B27E000",
+ "name": "Bastion",
+ "publisher": "Supergiant Games",
+ "released": "20180913",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "26A2D0CCAEE5F39E",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Invincible",
+    "Inf Arrow",
+    "*Speed x4 Jericoss",
+    "*Speed x3",
+    "*Speed x2.5",
+    "*Speed x2 Jericoss",
+    "*Speed x2.3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "0100FF7010E7E000",
+ "name": "void tRrLM(); //Void Terrarium",
+ "publisher": "NIS America",
+ "released": "20200714",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4A40B29138017EE8",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf EN",
+    "ATK Max",
+    "DEF Max",
+    "ETC Max"
+   ]
+  },
+  {
+   "id": "89075DA1DE1945C9",
+   "version": null,
+   "cheats": 38,
+   "credits": null,
+   "names": [
+    "Inf. Health (AMS only)",
+    "Inf. Energy (AMS only)",
+    "9'999 Health",
+    "9'999 Energy",
+    "Inf. Skills",
+    "Max Stats",
+    "Toriko Inf. Health (AMS only)",
+    "Toriko 3'000 Health",
+    "Inf. Recources",
+    "- Slot 1 Skill Set: 1-6 -",
+    "1. ZR/←→ Equip/Switch (AMS only)",
+    "2. ZR/←→ Equip/Switch (AMS only)",
+    "3. ZR/←→ Equip/Switch (AMS only)",
+    "4. ZR/←→ Equip/Switch (AMS only)",
+    "5. ZR/←→ Equip/Switch (AMS only)",
+    "6. ZR/←→ Equip/Switch (AMS only)",
+    "- Slot 2 Skill Set: 1-6 -",
+    "1. ZR/←→ Equip/Switch (AMS only)",
+    "2. ZR/←→ Equip/Switch (AMS only)",
+    "3. ZR/←→ Equip/Switch (AMS only)",
+    "4. ZR/←→ Equip/Switch (AMS only)",
+    "5. ZR/←→ Equip/Switch (AMS only)",
+    "6. ZR/←→ Equip/Switch (AMS only)",
+    "- Slot 3 Skill Set: 1-6 -",
+    "1. ZR/←→ Equip/Switch (AMS only)",
+    "2. ZR/←→ Equip/Switch (AMS only)",
+    "3. ZR/←→ Equip/Switch (AMS only)",
+    "4. ZR/←→ Equip/Switch (AMS only)",
+    "5. ZR/←→ Equip/Switch (AMS only)",
+    "6. ZR/←→ Equip/Switch (AMS only)",
+    "- Slot 4 Skill Set: 1-6 -",
+    "1. ZR/←→ Equip/Switch (AMS only)",
+    "2. ZR/←→ Equip/Switch (AMS only)",
+    "3. ZR/←→ Equip/Switch (AMS only)",
+    "4. ZR/←→ Equip/Switch (AMS only)",
+    "5. ZR/←→ Equip/Switch (AMS only)",
+    "6. ZR/←→ Equip/Switch (AMS only)",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "E0D8FB949ED755BB",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "EN",
+    "No cool down Swing",
+    "HP",
+    "No cool down Strike"
+   ]
+  }
+ ]
+}

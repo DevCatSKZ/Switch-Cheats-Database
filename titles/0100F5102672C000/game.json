@@ -1,0 +1,22 @@
+{
+ "id": "0100F5102672C000",
+ "name": "Rune Dice",
+ "publisher": "Kwalee",
+ "released": "20260519",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2418047EB2F58DB9",
+   "version": "0.11.07",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "health no dec no ohk",
+    "health no dec and ohk",
+    "health",
+    "coin"
+   ]
+  }
+ ]
+}

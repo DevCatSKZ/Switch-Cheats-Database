@@ -1,0 +1,21 @@
+{
+ "id": "0100CE400E34E000",
+ "name": "Thief Simulator",
+ "publisher": "Forever Entertainment",
+ "released": "20190516",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D01CBD41CAA0D840",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Level Points",
+    "Infinite Money",
+    "Infinite XP Level",
+    "Level 5041"
+   ]
+  }
+ ]
+}

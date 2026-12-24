@@ -1,0 +1,27 @@
+{
+ "id": "0100916011210000",
+ "name": "Cloudpunk",
+ "publisher": "Silver Lining",
+ "released": "20201015",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "336DEF62E89EC043",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "lims"
+   ]
+  },
+  {
+   "id": "AD212FE48BD0EE4F",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "coin"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "0100F97019AA6000",
+ "name": "Raging Bytes",
+ "publisher": "KEMCO",
+ "released": "20230627",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "880DD33566A40F6C",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "exp 1000",
+    "qty 100",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "832A31B2FD898542",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf HP (2P)",
+    "Inf HP (3P)",
+    "Inf HP (4P)",
+    "Max LV (1P)",
+    "Max LV (2P)",
+    "Max LV (3P)",
+    "Max LV (4P)",
+    "Inf Recovery",
+    "Inf Bullet1",
+    "Inf Bullet2",
+    "Inf Bullet3",
+    "Inf Dash"
+   ]
+  }
+ ]
+}

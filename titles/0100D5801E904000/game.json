@@ -1,0 +1,19 @@
+{
+ "id": "0100D5801E904000",
+ "name": "Caravan SandWitch",
+ "publisher": "Plug In Digital",
+ "released": "20240912",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "C6C1CAD7DD0F94EF",
+   "version": "1.0.4",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "item+10",
+    "cheat off"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "01009A5009A9E000",
+ "name": "Shining Resonance Refrain",
+ "publisher": "SEGA USA",
+ "released": "20180710",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "069E3EFC16365FFD",
+   "version": "1.0.1",
+   "cheats": 17,
+   "credits": "WindmillMirage2019",
+   "names": [
+    "Max Gold",
+    "dmg mod off",
+    "Hold ZL dmg mod x16",
+    "exp boost off",
+    "exp boost 2x",
+    "exp boost 4x",
+    "exp boost 8x",
+    "exp boost 16x",
+    "exp boost 32x",
+    "exp boost 64x",
+    "item qty gain off",
+    "+10 item qty gain",
+    "99 material qty gain",
+    "+10 sigils qty gain",
+    "+10 aspect qty gain",
+    "9999 HP in battle",
+    "999 MP in battle"
+   ]
+  }
+ ]
+}

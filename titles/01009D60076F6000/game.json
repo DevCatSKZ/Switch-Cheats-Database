@@ -1,0 +1,141 @@
+{
+ "id": "01009D60076F6000",
+ "name": "Enter the Gungeon",
+ "publisher": "Devolver Digital",
+ "released": "20171214",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "69B592D46012E549",
+   "version": "2.1.92",
+   "cheats": 11,
+   "credits": "TomSwitch ",
+   "names": [
+    "5 Red Bullet",
+    "Inf Ammo in chamber",
+    "Inf Ammo for gun",
+    "Inf blue bullets",
+    "Free Buy",
+    "update coin to have 9 keys and 60000 coins",
+    "Pointer created by code above to keys and coins @offset 0x20 and 0x1C",
+    "Off for all the codes above",
+    "L HP fill, Enemy can't move and one hit kill",
+    "Mod 1 Enemy can move and not one hit kill",
+    "Mod 2 While holding L player can Glide"
+   ]
+  },
+  {
+   "id": "E1CCDCCC11E3D04B",
+   "version": "1.9.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Change Coin 9999",
+    "Inf Ammo",
+    "HP Max"
+   ]
+  },
+  {
+   "id": "86B75B735E8CE94B",
+   "version": "1.7.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Change Coin 9999",
+    "Inf Ammo",
+    "HP Max"
+   ]
+  },
+  {
+   "id": "0988BA5931F79147",
+   "version": null,
+   "cheats": 56,
+   "credits": "SveinParty",
+   "names": [
+    "Invulnerable",
+    "inf Money",
+    "inf Keys",
+    "inf Blanks",
+    "inf Ammo",
+    "No Reload",
+    "One Hit Kill",
+    "no Gun Cooldown",
+    "instant Gun Charge",
+    "instant Gun Charge (off)",
+    "Always special last bullet",
+    "Always special last bullet (off)",
+    "is Flying",
+    "always Spawn Chests",
+    "always Spawn Chests (off)",
+    "all chests are Rainbow",
+    "all chests are Rainbow (off)",
+    "All currency drop is Hegemony",
+    "All currency drop is Hegemony (off)",
+    "HP Max",
+    "Inf Blank",
+    "Change Key 99",
+    "Mouse Stage Inf HP",
+    "Mouse Stage Inf Time",
+    "Rainbow Box",
+    "Rainbow Box Disable",
+    "Enter Secret Stage no need Keys",
+    "Change Coin 9999",
+    "5 Red Bullet",
+    "inf MONEY",
+    "inf HP",
+    "inf KEYS",
+    "inf BLANKS",
+    "inf 999 ammo",
+    "no reload time",
+    "inf full magazine",
+    "inf 1 bullet magazine",
+    "∞ AMMO On (like starter gun)(ZL+R)",
+    "∞ AMMO Off (ZL+L)",
+    "inf SHIELD",
+    "One Shot Kill",
+    "no reload by SveinParty",
+    "disable always Spawn Chests",
+    "disable all chests are Rainbow",
+    "always Spawn Chests",
+    "inf HP",
+    "∞ AMMO Off ZL+L",
+    "∞ AMMO On (like starter gun)ZL+R",
+    "HP Max",
+    "Infinite Money",
+    "UNLIMITED MONEY",
+    "AMMO On [ZL+R",
+    "AMMO Off [ZL+L",
+    "AMMO On (like starter gun)[ZL+R",
+    "∞ AMMO On (like starter gun)[ZL+R",
+    "∞ AMMO Off [ZL+L"
+   ]
+  },
+  {
+   "id": "41353EF03C96CF44",
+   "version": null,
+   "cheats": 10,
+   "credits": "Desconhecido ",
+   "names": [
+    "HP Max",
+    "No Reload",
+    "Inf Blank",
+    "Change Key 99",
+    "Mouse Stage Inf HP",
+    "Mouse Stage Inf Time",
+    "Rainbow Box",
+    "Rainbow Box Disable",
+    "Enter Secret Stage no need Keys",
+    "Change Coin 9999"
+   ]
+  },
+  {
+   "id": "B3116BD471906840",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Change Coin 9999"
+   ]
+  }
+ ]
+}

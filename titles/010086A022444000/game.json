@@ -1,0 +1,102 @@
+{
+ "id": "010086A022444000",
+ "name": "BALL x PIT",
+ "publisher": "Devolver Digital",
+ "released": "20251028",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C2742236EC0D8096",
+   "version": "1.308",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "add hp on hit",
+    "hp golden on hit",
+    "exp x2",
+    "resource gain x16",
+    "xxl resource gain (untested)",
+    "harvest time no dec",
+    "hp 500",
+    "exp 5000",
+    "level up available 2 (untested)",
+    "free rerolls 100",
+    "endurance 99",
+    "strength 99",
+    "leadership 99",
+    "speed 99",
+    "dexterity 99",
+    "intelligence 99",
+    "village gold 1m, resources 999",
+    "battle gold 1m, resources 999"
+   ]
+  },
+  {
+   "id": "AB2259988E930C92",
+   "version": "1.301",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "add hp on hit",
+    "exp x2",
+    "harvest time no dec",
+    "resource gain x16"
+   ]
+  },
+  {
+   "id": "3A2DAA0C8467A230",
+   "version": "1.260",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "resource gain x16",
+    "add hp on hit",
+    "exp x2",
+    "Off enable",
+    " harvest time no dec",
+    "hp 500",
+    "exp 5000",
+    "level up available 2",
+    "free rerolls 100",
+    "endurance 99",
+    "strength 99",
+    "leadership 99",
+    "speed 99",
+    "dexterity 99",
+    "intellengence 99",
+    "village gold 1m, resources 999",
+    "battle gold 1m, resources 999"
+   ]
+  },
+  {
+   "id": "CDED9F20A070657C",
+   "version": "1.260",
+   "cheats": 20,
+   "credits": "Ball x Pit v1.251 ",
+   "names": [
+    "Off enable",
+    "hp golden on hit",
+    "exp x50",
+    "xxl resource gain",
+    "For info",
+    "resource read",
+    "end",
+    "Master Code",
+    "Enable Modifications",
+    "Infinite HP",
+    "5x EXP Gain (In-Match)",
+    "10x All Currency Gain",
+    "+5 Attribute Points on Level-Up (In-Match)",
+    "Game Speed x2",
+    "Free Roll Rewards on Level-Up",
+    "10x EXP Gain (Out-of-Match)",
+    "Instant Facility Construction",
+    "+1000 to All Attributes",
+    "+5431 Currency on Facility Demolition",
+    "end"
+   ]
+  }
+ ]
+}

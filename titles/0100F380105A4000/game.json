@@ -1,0 +1,22 @@
+{
+ "id": "0100F380105A4000",
+ "name": "Arcade Archives LIFE FORCE",
+ "publisher": "HAMSTER",
+ "released": "20200227",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C1524D35C1D101EE",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible",
+    "Speed Up",
+    "Select Laser",
+    "Speed Up"
+   ]
+  }
+ ]
+}

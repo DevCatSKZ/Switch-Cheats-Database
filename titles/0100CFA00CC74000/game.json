@@ -1,0 +1,49 @@
+{
+ "id": "0100CFA00CC74000",
+ "name": "Blades of Time",
+ "publisher": "GaijinDistribution",
+ "released": "20190514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "333E26389D65CC97",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "GOD Mode - Enabled",
+    "GOD Mode - Disabled"
+   ]
+  },
+  {
+   "id": "5E7CDA9E555594F7",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "GOD Mode - Enabled",
+    "GOD Mode - Disabled"
+   ]
+  },
+  {
+   "id": "7D5566784A94EC45",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "GOD Mode - Enabled",
+    "GOD Mode - Disabled"
+   ]
+  },
+  {
+   "id": "AACC3E192951142C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "GOD Mode - Enabled",
+    "GOD Mode - Disabled"
+   ]
+  }
+ ]
+}

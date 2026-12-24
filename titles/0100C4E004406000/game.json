@@ -1,0 +1,27 @@
+{
+ "id": "0100C4E004406000",
+ "name": "Adventure Time: Pirates of the Enchiridion",
+ "publisher": "Outright Games",
+ "released": "20180717",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "550CC8AAD902C04F",
+   "version": "1.0.4.26870",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

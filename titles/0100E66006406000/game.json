@@ -1,0 +1,19 @@
+{
+ "id": "0100E66006406000",
+ "name": "OCTOPATH TRAVELER",
+ "publisher": "スクウェア・エニックス",
+ "released": "20180713",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "07A71ACE45B7D6AE",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Speed Up (Hold ZL)",
+    "ONEPATH TRAVELER (Hold ZR)"
+   ]
+  }
+ ]
+}

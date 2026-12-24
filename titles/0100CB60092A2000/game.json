@@ -1,0 +1,22 @@
+{
+ "id": "0100CB60092A2000",
+ "name": "World to the West",
+ "publisher": "Rain",
+ "released": "20180118",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "5B759E7A3A3D6040",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Max HP",
+    "Walk through Walls (Y & ZR)",
+    "Invincible",
+    "Inf Life"
+   ]
+  }
+ ]
+}

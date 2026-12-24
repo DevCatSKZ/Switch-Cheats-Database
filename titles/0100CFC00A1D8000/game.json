@@ -1,0 +1,35 @@
+{
+ "id": "0100CFC00A1D8000",
+ "name": "Wild Guns™ Reloaded",
+ "publisher": "Natsume Inc.",
+ "released": "20180417",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CE3E20FBAD467949",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Jump",
+    "Speed Up (Hold L)",
+    "Inf Bullets",
+    "Inf Bombs"
+   ]
+  },
+  {
+   "id": "56B03164A8800B49",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Jump",
+    "Speed Up (Hold L)",
+    "Inf Bullets",
+    "Inf Bombs"
+   ]
+  }
+ ]
+}

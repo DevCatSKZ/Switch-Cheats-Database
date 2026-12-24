@@ -1,0 +1,27 @@
+{
+ "id": "010086300486E000",
+ "name": "ACA NeoGeo: MEtal Slug 2",
+ "publisher": "HAMSTER",
+ "released": "20170706",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "32D6E6C4F9D89524",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf Time",
+    "hitanywhere",
+    "P1 Infinite Ammo",
+    "P1 Infinite Lives",
+    "P2 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P2 Infinite Ammo",
+    "P2 Infinite Bombs"
+   ]
+  }
+ ]
+}

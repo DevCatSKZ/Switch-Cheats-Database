@@ -1,0 +1,22 @@
+{
+ "id": "0100B510183BC000",
+ "name": "void* tRrLM2(); //Void Terrarium 2",
+ "publisher": "NIS America",
+ "released": "20230228",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "386BEBC9FECA6589",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hp sp full",
+    "Off",
+    "energy full",
+    "hp full",
+    "items 99"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "010001300CC4A000",
+ "name": "Unruly Heroes",
+ "publisher": "Magic Design Studios",
+ "released": "20190123",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3B0A3DFCB5BE6D4F",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "01# Unlimited Jump (on)",
+    "Unlimited Jump (off)",
+    "02# Moonjump",
+    "03# Inf Health P1",
+    "04# Inf Energy P1",
+    "05# Inf Health P2",
+    "06# Inf Energy P2",
+    "07# Inf Health P3",
+    "08# Inf Energy P3",
+    "09# Inf Health P4",
+    "10# Inf Energy P4"
+   ]
+  },
+  {
+   "id": "FD5C98D408ECCD4C",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "01# Unlimited Jump (on)",
+    "Unlimited Jump (off)",
+    "02# Moonjump",
+    "03# Inf Health P1",
+    "04# Inf Energy P1",
+    "05# Inf Health P2",
+    "06# Inf Energy P2",
+    "07# Inf Health P3",
+    "08# Inf Energy P3",
+    "09# Inf Health P4",
+    "10# Inf Energy P4"
+   ]
+  }
+ ]
+}

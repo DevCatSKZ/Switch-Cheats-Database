@@ -1,0 +1,23 @@
+{
+ "id": "0100FC4023392000",
+ "name": "スターバイツ",
+ "publisher": "ハピネット",
+ "released": "20251016",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "67BC56855AB3E8A3",
+   "version": "1.02.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "ohk",
+    "hp 1000",
+    "tp 1000",
+    "ap 1000",
+    "ep 1000"
+   ]
+  }
+ ]
+}

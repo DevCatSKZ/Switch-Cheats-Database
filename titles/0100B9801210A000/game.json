@@ -1,0 +1,29 @@
+{
+ "id": "0100B9801210A000",
+ "name": "Colt Canyon",
+ "publisher": "Headup Games",
+ "released": "20200616",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "126B87E1504877AE",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "*Inf Hp Jericoss"
+   ]
+  },
+  {
+   "id": "CD9597EC83D0E348",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Health 15",
+    "Ammo1 100",
+    "Ammo2 100"
+   ]
+  }
+ ]
+}

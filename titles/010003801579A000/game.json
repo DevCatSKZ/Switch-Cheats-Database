@@ -1,0 +1,29 @@
+{
+ "id": "010003801579A000",
+ "name": "MistWorld the after",
+ "publisher": "レジスタ",
+ "released": "20210805",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "BF4242AD7EED9B43",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf MP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf MP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf MP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Inf MP (4P)",
+    "Max Status (4P)"
+   ]
+  }
+ ]
+}

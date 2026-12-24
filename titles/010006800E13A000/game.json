@@ -1,0 +1,23 @@
+{
+ "id": "010006800E13A000",
+ "name": "Chronos: Before the Ashes",
+ "publisher": "THQ Nordic",
+ "released": "20201201",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FA302AD3E2CCA94B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "Inf Dragon Power",
+    "Speed Up",
+    "Inf SkillPoint",
+    "Walk Through Walls (Hold X)"
+   ]
+  }
+ ]
+}

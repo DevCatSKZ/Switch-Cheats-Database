@@ -1,0 +1,20 @@
+{
+ "id": "01009E8013FCE000",
+ "name": "Dwarf Journey",
+ "publisher": "Orube Game Studio",
+ "released": "20210419",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "53B9D027023E4D44",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Inf HP Jericoss",
+    "*Skills Points 88888",
+    "*Exp 88888"
+   ]
+  }
+ ]
+}

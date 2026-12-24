@@ -1,0 +1,24 @@
+{
+ "id": "01000EF021094000",
+ "name": "FatalZone",
+ "publisher": "101XP",
+ "released": "20251211",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "64EA30BE65B2F511",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "kill x4",
+    "hp full",
+    "resource 1m",
+    "super",
+    " very fast level up",
+    "exp x8",
+    "Off enable"
+   ]
+  }
+ ]
+}

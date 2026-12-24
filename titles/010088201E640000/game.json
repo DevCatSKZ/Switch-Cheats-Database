@@ -1,0 +1,21 @@
+{
+ "id": "010088201E640000",
+ "name": "Mining Mechs",
+ "publisher": "eastasiasoft",
+ "released": "20240904",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BA28BDB19B70B30A",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "money 10000",
+    "add",
+    "sand zero"
+   ]
+  }
+ ]
+}

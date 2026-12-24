@@ -1,0 +1,26 @@
+{
+ "id": "0100F7901B042000",
+ "name": "Mists Of Noyah",
+ "publisher": "QUByte Interactive",
+ "released": "20240725",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A28F4BDEF46544C1",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp",
+    "ohk",
+    "qty add x4",
+    "For info",
+    "xp",
+    "xp wr",
+    "qty",
+    "end"
+   ]
+  }
+ ]
+}

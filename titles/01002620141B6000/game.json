@@ -1,0 +1,18 @@
+{
+ "id": "01002620141B6000",
+ "name": "Arcade Archives CRIME FIGHTERS",
+ "publisher": "HAMSTER",
+ "released": "20210318",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "A984212B70C962D8",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "HIT ANYWHERE"
+   ]
+  }
+ ]
+}

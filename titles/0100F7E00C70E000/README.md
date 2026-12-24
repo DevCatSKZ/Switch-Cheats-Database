@@ -1,0 +1,643 @@
+# Hogwarts Legacy
+
+**Title ID:** `0100F7E00C70E000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `0C00FC37B0610FBD` | 1.0.5 | 25 | [cheats/0C00FC37B0610FBD.txt](cheats/0C00FC37B0610FBD.txt) |
+| `1C42BC734E792AFB` | 1.0.3 | 6 | [cheats/1C42BC734E792AFB.txt](cheats/1C42BC734E792AFB.txt) |
+| `2980E59C32A0E147` | ? | 171 | [cheats/2980E59C32A0E147.txt](cheats/2980E59C32A0E147.txt) |
+| `550F2E8B387B4520` | ? | 242 | [cheats/550F2E8B387B4520.txt](cheats/550F2E8B387B4520.txt) |
+| `F1AE192C465BD920` | ? | 141 | [cheats/F1AE192C465BD920.txt](cheats/F1AE192C465BD920.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 0C00FC37B0610FBD (v1.0.5)
+
+Credits: 2K417 (GBATemp)
+
+<details><summary>25 cheats</summary>
+
+- Restore Code
+- Inf. Health
+- DMG x5
+- XP X
+- Free Use Of Potions
+- Moon Jump (B)
+- Buy In Shop To Increase Money
+- Free Shopping
+- Instant Spell CD In Battle
+- SPD x2 (Y)
+- No Fall DMG
+- Inf. Invincible After Using Potion
+- Unlock Fast Travel
+- Instant Grow Plants (Use Before Plant)
+- Instant Brew Potions
+- Inf. Talent Points
+- Inf. Potion Effect Duration
+- Edit Max Gear Slot Count x500
+- Increase Rare Loot Change
+- Add Items x50 (OFF Hold ZL)
+- Inf. Ancient Power
+- Inf. Ancient Power
+- Inf. Broom Boost
+- Ignore Conjuration Requirements
+- Remove Items When Sell x100 (For Gear Glitch)
+
+</details>
+
+## 1C42BC734E792AFB (v1.0.3)
+
+Credits: www.imwmi.com
+
+<details><summary>6 cheats</summary>
+
+- Restore code (to be used after unchecking any of the following cheats)
+- 1.Ancient Magic
+- 2.Broom Maximum Acceleration
+- 3.Magic Potions Quick Finish
+- 4.Rapid plant growth (use before planting)
+- 5.Unlimited shopping
+
+</details>
+
+## 2980E59C32A0E147
+
+Credits: @zzpong, @khuong & @patjenova
+
+<details><summary>171 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Default Fix Low FPS Frameskipping OFF
+- Fix Low FPS Frameskipping ON
+- Filtering Type-0 (Nearest)
+- Default Filtering Type-1 (Simple Bilinear)
+- Filtering Type-2 (Directional Blur)
+- Filtering Type-3 (Lanczos 2)
+- Filtering Type-4 (Lanczos 3)
+- Filtering Type-5 (Gaussian-Filtered)
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Dynamic Resolution Target 60 FPS
+- Default Dynamic Resolution Target 30 FPS
+- Disable Dynamic Resolution Scaling
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Default Handheld RRS 100% (720p)
+- Default Docked RRS 66.66% (720p)
+- Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Default Film Grain OFF
+- Film Grain ON
+- Vignette OFF
+- Default Vignette ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON x0.2
+- Motion Blur ON x0.5
+- Motion Blur ON x1.0
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Don't Use New Film Tone Mapper
+- Default Use New Film Tone Mapper
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- AA Medium Plus (Faster TAA with TAAU) Experimental
+- DOF OFF
+- Default DOF ON
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- Anisotropic Filtering x1
+- Default Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Default Shadow Distance x0.5
+- Shadow Distance x0.75
+- Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.5
+- SSA0 x1
+- SSA0 x1.5
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- Default Detail Mode Low
+- Detail Mode Medium
+- Detail Mode High
+- Adaptive Exposure OFF
+- Default Adaptive Exposure ON
+- Foliage OFF (Experimental)
+- Default Foliage ON
+- Default Disable Fully Load Textures ASAP
+- Enable Fully Load Textures ASAP (Experimental)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- ♯ 1. Inf. Health (No Incoming Damage)
+- ♯ 2. Inf. Ancient Magic
+- ♯ 3. No Spell Cooldown
+- ♯ 4. No Fall Damage
+- ♯ 5. Movement Speed (x2)
+- ♯ 6. Player Speed (x1.5)
+- ♯ 7. Player Speed (x1)
+- ♯ 8. Unlock All Fast Travel Locations
+- ♯ 9. Stealth Mode (L3 = On \| R3 = Off)
+- ♯10. Instant Grow Plants (Use Before Planting)
+- ♯11. Instant Brew Potions
+- ♯12. Inf. Talent Points
+- ♯13. Free Shopping
+- ♯14. Slow AI (Half Speed)
+- ♯15. Damage Multiplier (x1.5)
+- ♯16a Damage Multiplier (x2)
+- ♯16b Damage Multiplier (x3)
+- ♯16c Damage Multiplier (x5)
+- ♯16d Damage Multiplier (x10.0)
+- Inf Health
+- ancient spell
+- ancient spell off
+- Hold R god mode
+- max broom boost
+- max broom boost off
+- Exp multiplier 2x
+- Exp multiplier 4x
+- Exp multiplier 8x
+- Player Speed (x1)
+- Player Speed (x2)
+- Slow AI (Half Speed)
+- Be Invisible (L3 = On \| R3 = (Off))
+- Full Resolution DRS OFF
+- Ambient Occlusion Radius Scale - Off
+- Ambient Occlusion Radius Scale - Larger
+- Scene Color Fringe Quality - Off (Default)
+- Anti Aliasing - Off
+- Anti Aliasing - Max
+- Depth of field Quality - Off
+- Depth of field Quality - Extremely High Quality
+- Sky Lighting - On (Default)
+- Sky Lighting - Off
+- Motion Blur Quality - Off (Default)
+- Motion Blur Quality - Very High
+- Shadow Quality - Medium (Default)
+- Shadow Quality - Max
+- Scene Color Fringe Quality - On
+- Bloom Quality - Best Quality
+- Disable DRS - Required for custom resolutions
+- 1080p Resolution
+- 01\# Inf Health
+- 02\# Damage Multiplier (x5)
+- 03\# Exp Multiplier
+- 04\# Free Use Of Potions
+- 05\# Moon Jump (Press B)
+- 06\# Buy In Shop To Increase Money
+- 06\# Free Shopping
+- 07\# Instant Spell Cooldown In Battle
+- 08\# Speed x2 (Press Y)
+- 09\# No Fall Damage
+- 10\# Inf Invincible After Using Potion
+- 11\# Unlock Fast Travel
+- 12\# Instant Grow Plants(Use Before Plant)
+- 13\# Instant Brew Potions
+- 14\# Inf Talent Points
+- 15\# Infinite Potion Effect Duration
+- 16\# Edit Max Gear Slot Count x500
+- 17\# Increase Rare Loot Change
+- 18\# Add Items x50 (Turn Off Hold ZL)
+- 19\# Inf Ancient Power
+- 20\# Inf Broom Boost
+- 21\# Ignore Conjuration Requirements
+- 22\# Remove Items When Sell x100 (For Gear Glitch)
+
+</details>
+
+## 550F2E8B387B4520
+
+Credits: udomdev
+
+<details><summary>242 cheats</summary>
+
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- ツ All ASM Code Caves May Be Buggy - Save Often ツ
+- ♯ 1. Inf. Health (No Incoming Damage)
+- ♯ 2. Inf. Ancient Magic
+- ♯ 3. No Spell Cooldown
+- ♯ 4. No Fall Damage
+- ♯ 5. Movement Speed (x2)
+- ♯ 6. Player Speed (x1.5)
+- ♯ 7. Player Speed (x1)
+- ♯ 8. Unlock All Fast Travel Locations
+- ♯ 9. Stealth Mode (L3 = On \| R3 = Off)
+- ♯10. Instant Grow Plants (Use Before Planting)
+- ♯11. Instant Brew Potions
+- ♯12. Inf. Talent Points
+- ♯13. Free Shopping
+- ♯14. Slow AI (Half Speed)
+- ♯15. Damage Multiplier (x1.5)
+- ♯16a Damage Multiplier (x2)
+- ♯16b Damage Multiplier (x3)
+- ♯16c Damage Multiplier (x5)
+- ♯16d Damage Multiplier (x10.0)
+- - khuong ツ -
+- ancient spell
+- ancient spell off
+- Hold R god mode
+- Default Res DRS On
+- Full Resolution DRS OFF
+- Ambient Occlusion Radius Scale - Off
+- Ambient Occlusion Radius Scale - Normal
+- Ambient Occlusion Radius Scale - Larger
+- Scene Color Fringe Quality - Off (Default)
+- Anti Aliasing - Off
+- Anti Aliasing - Very low (faster FXAA)
+- Anti Aliasing - Low (FXAA)
+- Anti Aliasing - Medium (Faster TemporalAA)
+- Anti Aliasing - High (default TemporalAA)
+- Anti Aliasing - Very High
+- Anti Aliasing - Max
+- Depth of field Quality - Off
+- Depth of field Quality - Low (Default)
+- Depth of field Quality - High Quality
+- Depth of field Quality - Very High Quality
+- Depth of field Quality - Extremely High Quality
+- Sky Lighting - On (Default)
+- Sky Lighting - Off
+- Motion Blur Quality - Off (Default)
+- Motion Blur Quality - Low
+- Motion Blur Quality - Medium
+- Motion Blur Quality - High
+- Motion Blur Quality - Very High
+- Shadow Quality - Off
+- Shadow Quality - Low (Unfiltered)
+- Shadow Quality - Low
+- Shadow Quality - Medium (Default)
+- Shadow Quality - High
+- Shadow Quality - Max
+- Scene Color Fringe Quality - On
+- Bloom Quality - Off
+- Bloom Quality - Average Quality
+- Bloom Quality - Good Quality
+- Bloom Quality - Best Quality
+- Disable DRS - Required for custom resolutions
+- 1080p Resolution
+- 540p Resolution
+- 480p Resolution
+- 360p Resolution
+- 30 FPS (Default)
+- 60 FPS
+- Dynamic Resolution Target 60 FPS
+- Dynamic Resolution Target 30 FPS (Default)
+- Enable Dynamic Resolution
+- Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Upscale Quality Type-0
+- Upscale Quality Type-1 (Default)
+- Upscale Quality Type-2
+- Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Image Sharpening OFF (Default)
+- Image Sharpening ON
+- Fog OFF
+- Fog ON (Default)
+- Don't Use New Film Tone Mapper
+- Use New Film Tone Mapper (Default)
+- TAAU OFF
+- TAAU ON (Default)
+- Vignette OFF
+- Vignette ON (Default)
+- Distortion Effects OFF
+- Distortion Effects ON (Default)
+- Motion Blur OFF (Default)
+- Motion Blur ON
+- Film Grain OFF (Default)
+- Film Grain ON
+- Chroma AB OFF (Default)
+- Chroma AB ON
+- Lens Flare OFF (Default)
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Sky Lighting Quality ON (Default)
+- Adaptive Exposure OFF
+- Adaptive Exposure Low (Default)
+- Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- View Distance Scale x1 (Default)
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- DOF low (Default)
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Anisotropic Filtering x1
+- Anisotropic Filtering x2 (Default)
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- MSAA 4x (Default)
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- AA Medium (Faster TAA)
+- AA High (Default)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Shadow Medium (Default)
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5 (Default)
+- Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSAO OFF
+- SSAO x0.5
+- SSAO x1
+- SSAO x1.5
+- SSAO x2 (Default)
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low (Default)
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- SSR OFF
+- SSR Low (Default)
+- SSR Medium
+- SSR High
+- SSR Very High
+- SSS Low (Default)
+- SSS High
+- Refraction OFF
+- Refraction Low
+- Refraction Normal (Default)
+- Refraction High
+- MAX QUALITY
+- MIN QUALITY
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Default Dynamic Resolution Target 30 FPS
+- Disable Dynamic Resolution Scaling
+- Handheld RRS 90% (648p)
+- Default Handheld RRS 100% (720p)
+- Default Docked RRS 66.66% (720p)
+- Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- MASTER CODE (INCLUDES SHARE FUNCTIONS)
+- 마스터 코드(공유 기능 포함)
+- 복원 코드(아래 치트 체크 해제 후 사용)
+- ♯ 1. 무한 건강
+- ♯ 2. 플레이어 속도 (x1)
+- ♯ 3. 플레이어 속도(x2)
+- ♯ 4. AI 느림 (절반 속도)
+- ♯ 5. 투명화 (L3 = 켜기 \| R3 = (끄기))
+- Exp multiplier 2x
+- Exp multiplier 4x
+- Exp multiplier 8x
+- Master Code (with sharing capabilities)
+- Restoration code (use after unchecking the cheat below)
+- ♯ 1. infinite health
+- ♯ 2. Player Speed (x1)
+- ♯ 3. Player speed (x2)
+- ♯ 4. AI slower (half speed)
+- ♯ 5. Invisibility (L3 = On \| R3 = (Off))
+- Master Code (Includes Sharing Features)
+- Deactivate (Use affer unchecking cheat)
+- Infinite Health
+- Speed x2
+- Stealth (L3 on, R3 off)
+- Experience x2
+- Experience x4
+- Experience x8
+- Ancient Magic
+- Ancient Magic Off
+- Maximum Broom Boost (for normal use only, does not work in race mode)
+- Maximum Broom Boost Off
+- Exp normal
+- Master Code (includes share functions)
+- Inf Health
+- max broom boost
+- max broom boost off
+- Player Speed (x1)
+- Player Speed (x2)
+- Slow AI (Half Speed)
+- Be Invisible (L3 = On \| R3 = (Off))
+- Anti Aliasing - Max
+- Bloom Quality
+- Player speed
+- OFF Player speed
+- AI slower (half speed)
+- Invisibility (L3 = On \| R3 = (Off))
+- Ancient Spell
+- OFF Ancient Spell
+- Broom boost
+- OFF BB
+- Ambient Occlusion Radius Scale
+- AORs OFF
+- Scene Color Fringe Quality
+- SCFq - Off (Default)
+- Anti Aliasing
+- Depth of field Quality
+- DOFq OFF
+- Sky Lighting
+- OFF Sky Lighting(Default)
+- Motion Blur Quality
+- OFF MBQ(Default)
+- Shadow Quality
+- OFF SQ(Default)
+
+</details>
+
+## F1AE192C465BD920
+
+Credits: Fix SpellCD - Can use all cheat
+
+<details><summary>141 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Default Fix Low FPS Frameskipping OFF
+- Fix Low FPS Frameskipping ON
+- Filtering Type-0 (Nearest)
+- Default Filtering Type-1 (Simple Bilinear)
+- Filtering Type-2 (Directional Blur)
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Dynamic Resolution Target 60 FPS
+- Default Dynamic Resolution Target 30 FPS
+- Disable Dynamic Resolution Scaling
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Default Handheld RRS 100% (720p)
+- Default Docked RRS 66.66% (720p)
+- Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Default Film Grain OFF
+- Film Grain ON
+- Vignette OFF
+- Default Vignette ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Don't Use New Film Tone Mapper
+- Default Use New Film Tone Mapper
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Default Don't Use TAAU
+- Use TAAU
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- AA Medium (Faster TAA)
+- Default AA High (Default TAA)
+- AA Very High
+- AA Max
+- DOF OFF
+- Default DOF ON
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- Anisotropic Filtering x1
+- Default Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Default Shadow Distance x0.5
+- Shadow Distance x0.75
+- Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.5
+- SSA0 x1
+- SSA0 x1.5
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- Default Material Quality Low
+- Material Quality High
+- Material Quality Medium
+- Material Quality Epic
+- Default Detail Mode Low
+- Detail Mode Medium
+- Detail Mode High
+- Adaptive Exposure OFF
+- Default Adaptive Exposure ON
+- Foliage OFF (Experimental)
+- Default Foliage ON
+- Default Disable Fully Load Textures ASAP
+- Enable Fully Load Textures ASAP (Experimental)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- Hold R god mode
+- Exp multiplier 8x
+- ♯ 1. Inf. Health (No Incoming Damage)
+- ♯ 2. Inf. Ancient Magic
+- ♯ 3. No Spell Cooldown
+- ♯ 4. No Fall Damage
+- ♯ 5. Movement Speed (x2)
+- ♯ 6. Player Speed (x1.5)
+- ♯ 7. Player Speed (x1)
+- ♯ 8. Unlock All Fast Travel Locations
+- ♯ 9. Stealth Mode (L3 = On \| R3 = Off)
+- ♯10. Instant Grow Plants (Use Before Planting)
+- ♯11. Instant Brew Potions
+- ♯12. Inf. Talent Points
+- ♯13. Free Shopping
+- ♯14. Slow AI (Half Speed)
+- ♯15. Damage Multiplier (x1.5)
+- ♯16a Damage Multiplier (x2)
+- ♯16b Damage Multiplier (x3)
+- ♯16c Damage Multiplier (x5)
+- ♯16d Damage Multiplier (x10.0)
+- - udomdev -
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- ♯ 1. Inf. Health (No Incoming Damage)
+- ♯ 2. Inf. Ancient Magic
+- ♯ 3. No Spell Cooldown
+- ♯ 5. Movement Speed (x2)
+- ♯ 8. Unlock All Fast Travel Locations
+- ♯10. Instant Grow Plants (Use Before Planting)
+- ♯11. Instant Brew Potions
+- ♯12. Inf. Talent Points
+- ♯13. Free Shopping
+- ♯14. Slow AI (Half Speed)
+- ♯15. Damage Multiplier (x1.5)
+- ♯16a Damage Multiplier (x2)
+- ♯16b Damage Multiplier (x3)
+- ♯16c Damage Multiplier (x5)
+- ♯16d Damage Multiplier (x10.0)
+
+</details>

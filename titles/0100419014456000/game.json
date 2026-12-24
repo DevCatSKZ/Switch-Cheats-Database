@@ -1,0 +1,26 @@
+{
+ "id": "0100419014456000",
+ "name": "Mary Skelter Finale (EU)",
+ "publisher": "Reef Entertainment",
+ "released": "20211001",
+ "regions": "EU",
+ "builds": [
+  {
+   "id": "FBE4C2EAE551F40A",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "SP no reduce",
+    "Custom Point no reduce (for learning skill)",
+    "Blood Ei no reduce (For planting blood crystals)",
+    "5x blood crystals obtained",
+    "8x EXP obtained",
+    "8x Gold obtained",
+    "Gold no reduce",
+    "16x Damage to enemies"
+   ]
+  }
+ ]
+}

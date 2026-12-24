@@ -1,0 +1,18 @@
+{
+ "id": "01003FB00E954000",
+ "name": "Arcade Archives Yie Ar KUNG-FU",
+ "publisher": "HAMSTER",
+ "released": "20191114",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "CA6A651294CF3FD4",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Energy unlimited / Reset with ZR"
+   ]
+  }
+ ]
+}

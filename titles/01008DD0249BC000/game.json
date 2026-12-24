@@ -1,0 +1,19 @@
+{
+ "id": "01008DD0249BC000",
+ "name": "Neon Inferno",
+ "publisher": "Retroware",
+ "released": "20251120",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6B21A39BB43DA66B",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    " hp",
+    "Off enable"
+   ]
+  }
+ ]
+}

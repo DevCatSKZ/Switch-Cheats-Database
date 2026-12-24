@@ -1,0 +1,19 @@
+{
+ "id": "010063E014AFC000",
+ "name": "Revita",
+ "publisher": "Plug In Digital",
+ "released": "20220421",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0006911274ED4C4E",
+   "version": "1.0.4",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Rescan pointer",
+    "hp"
+   ]
+  }
+ ]
+}

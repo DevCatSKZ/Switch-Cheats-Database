@@ -1,0 +1,41 @@
+{
+ "id": "0100A3A018DAE000",
+ "name": "HunterX: code name T",
+ "publisher": "ORANGE POPCORN",
+ "released": "20240207",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "060C6B8E479702CD",
+   "version": "1.1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "HeroItem HP",
+    "HeroItem MP",
+    "HeroItem STA",
+    "PlayerDataManager VisualSoul",
+    "PlayerDataManager Soul",
+    "Moonjump",
+    "CharacterJump JumpHeight"
+   ]
+  },
+  {
+   "id": "EA1FB9DD84E0A6FC",
+   "version": "1.0.4",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore",
+    "HP inf.",
+    "MP inf.",
+    "Stamina inf.",
+    "Bonus 4000 when you get Karma",
+    "L+left stick UP MoonJump,L Float",
+    "Karma spending increases when you level up",
+    "Hold L and use items or keystone(gain skills) to Max. it",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

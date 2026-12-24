@@ -1,0 +1,25 @@
+{
+ "id": "01001BD00915A000",
+ "name": "ACA NeoGeo: World Heroes 2",
+ "publisher": "HAMSTER",
+ "released": "20180125",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9A1266CA1BFC5C7B",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Time",
+    "P1 Infinite HP eco95",
+    "1P is Dio",
+    "1P is Neo Geegus BUGGY",
+    "P2 NO HP eco95",
+    "P2 NO HP",
+    "P1 Infinite HP",
+    "P2 NO HP"
+   ]
+  }
+ ]
+}

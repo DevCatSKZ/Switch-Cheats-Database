@@ -1,0 +1,20 @@
+{
+ "id": "01001A100C0E8000",
+ "name": "Caveblazers",
+ "publisher": "Yogscast Games",
+ "released": "20190110",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "37974C170346D3E6",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Now HP",
+    "Max HP"
+   ]
+  }
+ ]
+}

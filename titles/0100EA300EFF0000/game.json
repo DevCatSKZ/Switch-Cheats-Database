@@ -1,0 +1,19 @@
+{
+ "id": "0100EA300EFF0000",
+ "name": "Arcade Archives VIGILANTE",
+ "publisher": "HAMSTER",
+ "released": "20190905",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8ABD1E656B931A9F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "P1 Lives unlimited",
+    "Always has Nunchuck"
+   ]
+  }
+ ]
+}

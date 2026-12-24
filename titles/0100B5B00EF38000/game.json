@@ -1,0 +1,18 @@
+{
+ "id": "0100B5B00EF38000",
+ "name": "Elden: Path of the Forgotten",
+ "publisher": "Neon Doctrine",
+ "released": "20200709",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "5187063DC7CB7C43",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf HP"
+   ]
+  }
+ ]
+}

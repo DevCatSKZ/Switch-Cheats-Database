@@ -1,0 +1,24 @@
+{
+ "id": "01000BC021FF2000",
+ "name": "Blades & Battles",
+ "publisher": "QUByte Interactive",
+ "released": "20260929",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "83CBA75BAA01B4DB",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Immortal (dev flag)",
+    "Full mana",
+    "Full special potions",
+    "Full life",
+    "Lives 99",
+    "Continues 99",
+    "Timer 99"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "010031B00CF66000",
+ "name": "Devil Engine",
+ "publisher": "Poppy Works",
+ "released": "20190221",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BB1817C904CD13FE",
+   "version": "1.0.2C",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Credits unlimited",
+    "Lives unlimited",
+    "Bombs unlimited",
+    "1p invicible"
+   ]
+  }
+ ]
+}

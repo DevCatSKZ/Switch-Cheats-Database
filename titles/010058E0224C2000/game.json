@@ -1,0 +1,21 @@
+{
+ "id": "010058E0224C2000",
+ "name": "Everdeep Aurora",
+ "publisher": "Ysbryd Games",
+ "released": "20250710",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "65F589A1331296CE",
+   "version": "1.1.1",
+   "cheats": 4,
+   "credits": "2K417",
+   "names": [
+    "Moon Jump / Hover R",
+    "Drill",
+    "OFF Inventory",
+    "Inventory"
+   ]
+  }
+ ]
+}

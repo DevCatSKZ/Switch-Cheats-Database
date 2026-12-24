@@ -1,0 +1,33 @@
+{
+ "id": "0100FAD00C2AA000",
+ "name": "Dungreed",
+ "publisher": "Nicalis",
+ "released": "20201027",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CE5A908F1736CB49",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Energy MAX",
+    "Money MAX"
+   ]
+  },
+  {
+   "id": "CFD9AB668979EA45",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold B)",
+    "Speed Up",
+    "Inf Stamina",
+    "Inf HP",
+    "Max Status",
+    "Invincible"
+   ]
+  }
+ ]
+}

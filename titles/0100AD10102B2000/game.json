@@ -1,0 +1,42 @@
+{
+ "id": "0100AD10102B2000",
+ "name": "BioShock Remastered",
+ "publisher": "2K",
+ "released": "20200529",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "D89FFAA2062E373D",
+   "version": "1.0.2",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "enemies don't attack",
+    "01# Max Health",
+    "02# Max Eve",
+    "03# Max Money",
+    "04# Max Adam",
+    "05# Max Ammo",
+    "asm inf health 1p",
+    "run speed mod 2x",
+    "Crossbow - inf",
+    "Pistol - inf",
+    "Machine Gun - inf",
+    "G.Launcher - inf",
+    "C.Thrower - inf",
+    "Inf Film",
+    "Shotgun - inf",
+    "Right 1000 Rounds loaded in weapon 2-4"
+   ]
+  },
+  {
+   "id": "D89FFAA2062E3733",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "enemies don't attack"
+   ]
+  }
+ ]
+}

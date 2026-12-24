@@ -1,0 +1,22 @@
+{
+ "id": "0100E0D014C4C000",
+ "name": "Space Revenge",
+ "publisher": "JanduSoft",
+ "released": "20210930",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4033E17AA065677A",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Ammo / Bomb",
+    "Inf Stamina",
+    "Inf Money",
+    "Walking Speed Up after Rolling"
+   ]
+  }
+ ]
+}

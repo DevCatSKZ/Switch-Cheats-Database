@@ -1,0 +1,29 @@
+{
+ "id": "01008E201F66C000",
+ "name": "怒首領蜂最大往生",
+ "publisher": "Live Wire",
+ "released": "20241219",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DC11145D254619D2",
+   "version": "1.0.1",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "master",
+    "bomb no dec",
+    "These cheats requires dmnt fork installed from Breeze 89b pr7+",
+    "bomb no dec",
+    "bomb no dec off",
+    "hp bar full",
+    "hp bar full off",
+    "shield",
+    "shield off",
+    "life no dec",
+    "life no dec off",
+    "These cheats requires dmnt fork installed from Breeze end"
+   ]
+  }
+ ]
+}

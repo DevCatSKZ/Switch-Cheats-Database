@@ -1,0 +1,27 @@
+{
+ "id": "010022E013A1A000",
+ "name": "Hoa",
+ "publisher": "PM Studios",
+ "released": "20210824",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1A9DF794AC0099F3",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

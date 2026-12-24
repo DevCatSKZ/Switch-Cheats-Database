@@ -1,0 +1,32 @@
+{
+ "id": "0100B45010E9C000",
+ "name": "Smelter",
+ "publisher": "DANGEN Entertainment",
+ "released": "20210422",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "1F9F743632739D4D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "1P INVICIBLE X PAD HIT DISABLE",
+    "1P INVICIBLE DISABLE"
+   ]
+  },
+  {
+   "id": "7515C5C9DDCE5F44",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*Inf HP Jericoss v 1.0.0",
+    "*Moon Jump Jericoss",
+    "*Moon Jump Challenge",
+    "*Hover Challenge",
+    "*Hover Up D pad Challenge"
+   ]
+  }
+ ]
+}

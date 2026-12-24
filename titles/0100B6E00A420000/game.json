@@ -1,0 +1,43 @@
+{
+ "id": "0100B6E00A420000",
+ "name": "Dust: An Elysian Tail",
+ "publisher": "Humble Hearts",
+ "released": "20180910",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D273F6D43B6F1AF6",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf HP",
+    "Inf EN",
+    "ATK MAX",
+    "DEF MAX",
+    "Fisit MAX",
+    "Luck MAX",
+    "Gold MAX"
+   ]
+  },
+  {
+   "id": "E962BE62E05DDE43",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "DEF MAX",
+    "Inf EN",
+    "Invincible",
+    "Inf HP",
+    "ATK MAX",
+    "Fisit MAX",
+    "Gold MAX",
+    "Luck MAX",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

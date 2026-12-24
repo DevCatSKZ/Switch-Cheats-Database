@@ -1,0 +1,19 @@
+{
+ "id": "0100CD10266C2000",
+ "name": "Firework",
+ "publisher": "Gamirror Games",
+ "released": "20260416",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3885A17F2D28B1E7",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Health"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "01008AD01F682000",
+ "name": "Ultros",
+ "publisher": "Kepler Interactive",
+ "released": "20250213",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "73BB388D5750E7FA",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Master",
+    "HP",
+    "Moon Jump",
+    "Speed x2 (Hold R)",
+    "Speed x4 (Hold R)",
+    "Items Max",
+    "Master"
+   ]
+  }
+ ]
+}

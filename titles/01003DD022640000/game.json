@@ -1,0 +1,30 @@
+{
+ "id": "01003DD022640000",
+ "name": "Harvest Moon®: Home Sweet Home Special Edition",
+ "publisher": "Natsume Inc.",
+ "released": "20251030",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "22D6A5907689C990",
+   "version": null,
+   "cheats": 13,
+   "credits": "Harvest Moon",
+   "names": [
+    "Restore",
+    "Inf. Water",
+    "Gold Max.",
+    "have qty 99",
+    "Time restore",
+    "7:00 am",
+    "11:00 am",
+    "3:00 pm",
+    "7:00 pm",
+    "11:00 pm",
+    "Gravity Jump (Hold B)",
+    "Walk through Walls (Hold ZL)",
+    "Moon Jump (Hold B)"
+   ]
+  }
+ ]
+}

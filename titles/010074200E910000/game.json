@@ -1,0 +1,20 @@
+{
+ "id": "010074200E910000",
+ "name": "Super Street: Racer",
+ "publisher": "Funbox Media",
+ "released": "20191107",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B9F66D47FC26DEFA",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite Money",
+    "9999999 xp",
+    "9999999 money"
+   ]
+  }
+ ]
+}

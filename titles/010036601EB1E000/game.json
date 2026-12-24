@@ -1,0 +1,32 @@
+{
+ "id": "010036601EB1E000",
+ "name": "Mark of The Deep",
+ "publisher": "Mad Mimic",
+ "released": "20250124",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EE76FAE8ECC4A13E",
+   "version": "1.0.0.0.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "master code",
+    "hp inf",
+    "sp inf",
+    "coin inf use",
+    "coin gain x4",
+    "coin gain x16",
+    "ohk",
+    "hp full",
+    "coins x4",
+    "coin no sub",
+    "Off enable",
+    "coins 9999",
+    "HP 35",
+    "max HP 35",
+    "potion 99"
+   ]
+  }
+ ]
+}

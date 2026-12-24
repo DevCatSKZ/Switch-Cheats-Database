@@ -1,0 +1,22 @@
+{
+ "id": "0100608014708000",
+ "name": "Dandy Ace",
+ "publisher": "NEOWIZ",
+ "released": "20210928",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4F19956A6CDACA48",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "coins 500K",
+    "shard 500K",
+    "L HP 500",
+    "have tea",
+    "starting HP 1500"
+   ]
+  }
+ ]
+}

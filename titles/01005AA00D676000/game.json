@@ -1,0 +1,59 @@
+{
+ "id": "01005AA00D676000",
+ "name": "Blaster Master Zero 2",
+ "publisher": "Inti Creates",
+ "released": "20190320",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A4EA361912D1FAAC",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Player"
+   ]
+  },
+  {
+   "id": "A6508B49CB116267",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Ship Energy unlimited",
+    "Human Energy unlimited"
+   ]
+  },
+  {
+   "id": "B4C22C2A6B42CB3D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Subweapon",
+    "Infinite Sub Weapon",
+    "Infinite Player Health",
+    "Sub Weapon"
+   ]
+  },
+  {
+   "id": "EACF4443D4078F41",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Infinite Ship health",
+    "Infinite Health Player work and crash game",
+    "Infinite ship Sub Weapon",
+    "Infinite Health Player",
+    "Infinite Health Player",
+    "Infinite Health Player",
+    "Infinite Health Player",
+    "Infinite Health Player",
+    "Infinite Health Player",
+    "Infinite Health Player"
+   ]
+  }
+ ]
+}

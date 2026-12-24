@@ -1,0 +1,745 @@
+# Fire Emblem™: Three Houses
+
+**Title ID:** `010055D009F78000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `89048449BA238C8C` | 1.2.0 | 224 | [cheats/89048449BA238C8C.txt](cheats/89048449BA238C8C.txt) |
+| `19BA39BD3EE8131D` | ? | 51 | [cheats/19BA39BD3EE8131D.txt](cheats/19BA39BD3EE8131D.txt) |
+| `47CA26D2AA77D0BA` | ? | 133 | [cheats/47CA26D2AA77D0BA.txt](cheats/47CA26D2AA77D0BA.txt) |
+| `9454F2C47F827602` | ? | 50 | [cheats/9454F2C47F827602.txt](cheats/9454F2C47F827602.txt) |
+| `CECF500CEA4C214C` | ? | 189 | [cheats/CECF500CEA4C214C.txt](cheats/CECF500CEA4C214C.txt) |
+| `F0142D706FD2323B` | ? | 30 | [cheats/F0142D706FD2323B.txt](cheats/F0142D706FD2323B.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 89048449BA238C8C (v1.2.0)
+
+Credits: Juan
+
+<details><summary>224 cheats</summary>
+
+- Highlight Unit pointer setup - use with crit booster
+- Highlight - Crit Booster Y+Dpad Right
+- Exp Booster x1
+- Exp Booster x2
+- Exp Booster x4
+- Exp Booster x8
+- Skill booster x1(in battle)
+- Skill booster x2(in battle)
+- Skill booster x4(in battle)
+- Skill booster x8(in battle)
+- Classroom (skill) Booster x1
+- Classroom (skill) Booster x2
+- Classroom (skill) Booster x4
+- Classroom (skill) Booster x8
+- Classroom (skill) Booster x16
+- Classroom (skill) Booster Max
+- All Characters - Current Class Max XP\*
+- Inf Materials(gifts not included)
+- Inf. gifts x9
+- Level up all stats +1 on
+- Level up all stats +1 off
+- Max Gold
+- Max Action Points Explore/Teach/Battle
+- Inf Movation\*
+- Inf. Divine Pulse
+- Critical hit press L+A during battle
+- Infinite Qualification Exam
+- Highlight unit - L-Stick click move again v1.2.0
+- All Playable Characters Recruited (v1.2.0)
+- Exp ×64
+- Exp x1024
+- Unlimited Materials
+- Difficulty - Normal
+- Materials x4
+- Difficulty - Super Hard-(Lunatic)
+- Skill points x2
+- Unlock All EXTRA On
+- Exp x16
+- Move Max（L on）
+- Exp x16
+- Exp x2
+- Gamestyle - Casual
+- Skill points x16
+- Exp x4
+- Skill points x8
+- Exp Booster Max
+- Exp x128
+- Highlight - Spell List with Rank Y+Dpad UP
+- Highlight - Max Health X+\<-
+- Class Restrictions Lifted
+- Class Mastery exp x2
+- Press ZL enemy wont move
+- Max Renown
+- Materials x8
+- Highlight - Z Health X+-\> to 1
+- Allow leaders on all maps
+- Move again press L+R on Character
+- Difficulty - Ultra Hard-(Lunatic+)
+- Difficulty - Hard
+- Unlock all regular Classes except new class DLC
+- Exp x32
+- Highlight - Can't Touch this Y+Dpad Left
+- Unlimited Weapon/weapon art/Magic usage
+- Highlight - Y+dpad Down God Stats
+- Renown/PT
+- Highlight - Battlation Refill X+A
+- Highlight - Move again X+Y
+- Skill points x4
+- Gold Max
+- Highlight - Z Health X+-\> to 0
+- Highlight - Spell List without Rank Y+Dpad UP
+- Gamestyle - Classic
+- Highlight - Crit Booster Y+Dpad Right
+- Move Max（R off）
+- Exp x8
+- Action Points Max
+- Class Mastery exp x4
+- Class Mastery exp x8
+- Class Mastery exp x16
+- Magic Weapon does not diminish
+- Infinite Divine
+- Inf Movation
+- All Characters - Current Class Max XP
+- Inf retake-exam v2
+- Zero Playtime
+- Max IntructLevel
+- Max Money
+- 9 Activity Points (Bonding)
+- 9 Activity Points (Teaching)
+- 9 Activity Points (Battle)
+- MAX Movement
+- Byleth Health 199
+- Byleth Strength 99
+- Byleth Magic 99
+- Byleth Speed 99
+- Byleth Agility 99
+- Byleth Luck 99
+- Byleth Defense 99
+- Byleth Resistance 99
+- Byleth Movement 99
+- Byleth Charm 99
+- Edelgard Health 199
+- Edelgard Strength 99
+- Edelgard Magic 99
+- Edelgard Speed 99
+- Edelgard Agility 99
+- Edelgard Luck 99
+- Edelgard Defense 99
+- Edelgard Resistance 99
+- Edelgard Movement 99
+- Edelgard Charm 99
+- Hubert Health 199
+- Hubert Strength 99
+- Hubert Magic 99
+- Hubert Speed 99
+- Hubert Agility 99
+- Hubert Luck 99
+- Hubert Defense 99
+- Hubert Resistance 99
+- Hubert Movement 99
+- Hubert Charm 99
+- Ferdinand Health 199
+- Ferdinand Strength 99
+- Ferdinand Magic 99
+- Ferdinand Speed 99
+- Ferdinand Agility 99
+- Ferdinand Luck 99
+- Ferdinand Defense 99
+- Ferdinand Resistance 99
+- Ferdinand Movement 99
+- Ferdinand Charm 99
+- Linhardt Health 199
+- Linhardt Strength 99
+- Linhardt Magic 99
+- Linhardt Speed 99
+- Linhardt Agility 99
+- Linhardt Luck 99
+- Linhardt Defense 99
+- Linhardt Resistance 99
+- Linhardt Movement 99
+- Linhardt Charm 99
+- Caspar Health 199
+- Caspar Strength 99
+- Caspar Magic 99
+- Caspar Speed 99
+- Caspar Agility 99
+- Caspar Luck 99
+- Caspar Defense 99
+- Caspar Resistance 99
+- Caspar Movement 99
+- Caspar Charm 99
+- Bernadetta Health 199
+- Bernadetta Strength 99
+- Bernadetta Magic 99
+- Bernadetta Speed 99
+- Bernadetta Agility 99
+- Bernadetta Luck 99
+- Bernadetta Defense 99
+- Bernadetta Resistance 99
+- Bernadetta Movement 99
+- Bernadetta Charm 99
+- Dorothea Health 199
+- Dorothea Strength 99
+- Dorothea Magic 99
+- Dorothea Speed 99
+- Dorothea Agility 99
+- Dorothea Luck 99
+- Dorothea Defense 99
+- Dorothea Resistance 99
+- Dorothea Movement 99
+- Dorothea Charm 99
+- Max Money Alternate
+- exp x1
+- exp x4
+- exp x8
+- exp x16
+- Skill x1
+- Skill x4
+- Skill x8
+- Skill x16
+- Skill x1 booster in Teaching
+- Skill x16 booster in Teaching
+- Max Action Points
+- +1 to all Stats with growth ON
+- +1 to all Stats with growth OFF
+- +1 to all Stats with growth ON ALTERNATE
+- +1 to all Stats with growth OFF ALTERNATE
+- Inf Materials/Gifts
+- Infinite Exam Retakes
+- Infinite Motivation
+- Max Movement Point（L to switch on）
+- Max Movement Point（R to switch off）
+- RENOWN DOESN'T DECREASE(ON)
+- RENOWN DOESN'T DECREASE(OFF)
+- INF SHOP ITEMS(ON)
+- INF SHOP ITEMS(OFF)
+- Difficuty: Normal
+- Difficuty: Hard
+- Difficuty: Maddening
+- Difficuty: Inferno
+- All Characters - Unlock All Jobs
+- Unlock all regular Classes
+- +1 to all Stats with growth rate\>0 on Level up (No MOV)
+- money max
+- renown max
+- Inf. gifts x9/inf materials
+- Inf. Divine pulses
+- Highlight unit - X+Y move again
+- +10 All Stats on Levelup
+- All Ability +1(without Cha)
+- Press ZL Enemy dont move
+- Highlight Unit pointer setup – use with crit booster
+- Highlight – Crit Booster Y+Dpad Right
+- All Characters – Current Class Max XP\*
+- Highlight unit – L-Stick click move again v1.2.0
+- Level up all stats +1
+- Max Money
+- +1 to all Stats with growth
+- Unlimited Weapon/weapon art/Magic usage
+- All Characters - Current Class Max XP
+- RENOWN DOESN'T DECREASE)
+- INF SHOP ITEMS
+- Move Max
+- Unlock All EXTRA
+
+</details>
+
+## 19BA39BD3EE8131D
+
+Credits: https://gbatemp.net/members/meko.496943/
+
+<details><summary>51 cheats</summary>
+
+- Fire Emblem Three Houses V1.0.2
+- Set Money to Max after change
+- No decrease in Pts
+- Material/Gift no decrease
+- Material edit effect off?
+- Bonding/Teaching/Battle Active Points
+- Unlock Statue
+- Teaching Level A+
+- EXP 2x
+- EXP 4x
+- EXP 8x
+- EXP 16x
+- Job EXP 2x
+- JOB EXP 4x
+- JOB EXP 8x
+- JOB EXP 16x
+- ALL ability point +1 level up(On)
+- ALL ability point +1 level up(Off)
+- Max Movement Point（L to switch on）
+- Max Movement Point（R to switch off）
+- Press ZL Enemy dont move
+- L+A one hit kill
+- Weapon/Magic durability
+- Weapon art no durability decrease
+- non storage limit
+- unlock EXTRA
+- Difficuty: Normal
+- Difficuty: Hard
+- Difficuty: Super Hard
+- Difficuty: Inferno
+- Mode : Easy
+- Mode : Classic
+- Highlight Pointer Code
+- Highlight - Move again X+Y
+- Highlight - Max Health X+\<-
+- Highlight - Battlation Refill X+A
+- Highlight - 1 Health X+-\>
+- Infinite Exam Retakes
+- Bonding/Teaching/Battle Active Points (ported)
+- Unlimited Weapon/Weapon Art/magic durability (modified offsets)
+- Highlight - Y+dpad Down God Stats
+- Highlight - Crit Booster Y+Dpad Right
+- Highlight - Can't Touch this Y+Dpad Left
+- Highlight - Spell List without Rank A+ Y+Dpad UP
+- Highlight - Spell List with Rank A+ Y+Dpad UP
+- HIGHLIGHT POINTER CODE
+- Fire Emblem Three Houses V1.0.2
+- Highlight - 1 Health X+-\>
+- Highlight - Max Health X+\<-
+- Highlight Pointer Code
+- Mode : Classic
+
+</details>
+
+## 47CA26D2AA77D0BA
+
+Credits: Gbatemp Fire Emblem: Three Houses General Hacking
+
+<details><summary>133 cheats</summary>
+
+- Zero Playtime
+- Max Money
+- 9 Activity Points (Bonding)
+- 9 Activity Points (Teaching)
+- 9 Activity Points (Battle)
+- Max increase after money
+- Fame value is not reduced / PT
+- Materials start 4 times
+- Materials start 8 times
+- material / gift is not reduced
+- College Action Max
+- Weapon / Magic Durability is not reduced
+- Press L+A key to kill during battle
+- Moving Power Max (L Open)
+- Moving Force Max (R Off)
+- The enemy rounds hold ZL enemy does not move
+- Press the A button to hit the target and hit the crit 100%
+- Growth Max
+- Stock Restriction Release
+- Guidance Level A+
+- Difficulty - Normal
+- difficulty - difficulty
+- Difficulty - Super Hard
+- difficulty - hell
+- Mode - Easy
+- Mode - Classic
+- Hubert Agility 99
+- Dorothea Defense 99
+- Bernadetta Agility 99
+- Petra Strength 99
+- Ferdinand Health 199
+- Dorothea Health 199
+- Petra Charm 99
+- Moving Power Max (Community vs. General) ON
+- Ferdinand Defense 99
+- Max Motivation All Students
+- Ferdinand Agility 99
+- Ferdinand Resistance 99
+- Linhardt Defense 99
+- Ferdinand Strength 99
+- Petra Magic 99
+- Byleth Magic 99
+- Caspar Defense 99
+- Dorothea Agility 99
+- Press the A button and hit 100% after selecting the target
+- Linhardt Health 199
+- Bernadetta Resistance 99
+- Bernadetta Speed 99
+- Petra Speed 99
+- Byleth Defense 99
+- Dorothea Magic 99
+- Edelgard Resistance 99
+- Moving Power Max (Official Enemy) OFF
+- Caspar Health 199
+- Caspar Movement 99
+- Petra Health 199
+- Ferdinand Luck 99
+- Edelgard Speed 99
+- Edelgard Magic 99
+- Dorothea Resistance 99
+- Byleth Movement 99
+- Linhardt Luck 99
+- Edelgard Charm 99
+- Hubert Luck 99
+- Byleth Health 199
+- Linhardt Resistance 99
+- Dorothea Speed 99
+- Linhardt Strength 99
+- Petra Defense 99
+- All Characters - 1st Item x99
+- Caspar Agility 99
+- Petra Resistance 99
+- Linhardt Magic 99
+- Petra Agility 99
+- Byleth Speed 99
+- Byleth Luck 99
+- Ferdinand Movement 99
+- Linhardt Movement 99
+- Bernadetta Strength 99
+- Byleth Agility 99
+- Edelgard Strength 99
+- Byleth Charm 99
+- Caspar Speed 99
+- Caspar Magic 99
+- Hubert Defense 99
+- Linhardt Speed 99
+- Edelgard Luck 99
+- Caspar Luck 99
+- Hubert Health 199
+- Byleth Resistance 99
+- After selecting the target, press A crit 100%
+- Edelgard Movement 99
+- Edelgard Defense 99
+- Dorothea Strength 99
+- Linhardt Charm 99
+- Hubert Movement 99
+- Petra Movement 99
+- Bernadetta Magic 99
+- Ferdinand Magic 99
+- Ferdinand Speed 99
+- Byleth Strength 99
+- Edelgard Agility 99
+- Hubert Speed 99
+- Hubert Strength 99
+- Linhardt Agility 99
+- Bernadetta Movement 99
+- Dorothea Movement 99
+- Edelgard Health 199
+- Infinite Motivation
+- Ferdinand Charm 99
+- Hubert Resistance 99
+- Hubert Magic 99
+- Bernadetta Health 199
+- Caspar Resistance 99
+- Bernadetta Defense 99
+- Bernadetta Charm 99
+- Petra Luck 99
+- Dorothea Charm 99
+- Caspar Strength 99
+- Hubert Charm 99
+- Bernadetta Luck 99
+- Dorothea Luck 99
+- Caspar Charm 99
+- Difficulty - Easy
+- Difficulty - Normal
+- Activity Points (Bonding)
+- Activity Points (Teaching)
+- Activity Points (Battle)
+- Infinite Gifts
+- Professor Level A+
+- Difficulty - Lunatic
+- Difficulty - Lunatic+
+- Mode - Casual
+
+</details>
+
+## 9454F2C47F827602
+
+Credits: Compiled and updated for 1.1.0 from various authors
+
+<details><summary>50 cheats</summary>
+
+- Max Movement Point（L to switch on）
+- INF SHOP ITEMS(ON)
+- Inf Materials/Gifts off
+- Difficuty: Normal
+- Max Action Points
+- RENOWN DOESN'T DECREASE(OFF)
+- Inf Movation v2
+- exp x8
+- Skill x16
+- exp x4
+- Inf Materials/Gifts
+- Unlimited Weapon/weapon art/Magic usage
+- exp x1
+- exp x128
+- Skill x1
+- Skill x128 booster in Teaching
+- Inf retake-exam v2
+- Infinite Motivation
+- Skill x8
+- Inf Materials/Gifts on
+- Difficuty: Inferno
+- Fire Emblem Three Houses V1.1.0
+- Max Money Alternate
+- exp x16
+- All Characters - Unlock All Jobs
+- Skill x128
+- Skill x4
+- +1 to all Stats with growth ON ALTERNATE
+- Skill x16 booster in Teaching
+- All Characters - Current Class Max XP
+- Infinite Exam Retakes
+- Difficuty: Maddening
+- Skill x4 booster in Teaching
+- +1 to all Stats with growth ON
+- Difficuty: Hard
+- RENOWN DOESN'T DECREASE(ON)
+- INF SHOP ITEMS(OFF)
+- +1 to all Stats with growth OFF ALTERNATE
+- Skill x1 booster in Teaching
+- Max Movement Point（R to switch off）
+- Max Money
+- +1 to all Stats with growth OFF
+- Unlock all regular Classes
+- Max gold
+- ALL ability point +1 level up(On)
+- ALL ability point +1 level up(Off)
+- Infinite Exam Retakes v1.1.0
+- All Characters - Current Class Max XP v1.1.0
+- Mode : Easy
+- Mode : Classic
+
+</details>
+
+## CECF500CEA4C214C
+
+Credits: Mike35
+
+<details><summary>189 cheats</summary>
+
+- Ferdinand Magic 99
+- Ferdinand Health 199
+- Dorothea Resistance 99
+- Linhardt Strength 99
+- Ferdinand Charm 99
+- Edelgard Movement 99
+- Caspar Resistance 99
+- Caspar Charm 99
+- Dorothea Speed 99
+- Ferdinand Strength 99
+- Hubert Health 199
+- Caspar Movement 99
+- Byleth Movement 99
+- Hubert Charm 99
+- Caspar Magic 99
+- Edelgard Agility 99
+- Hubert Resistance 99
+- Byleth Resistance 99
+- Bernadetta Charm 99
+- Ferdinand Luck 99
+- Byleth Luck 99
+- Linhardt Magic 99
+- Dorothea Movement 99
+- Linhardt Luck 99
+- Dorothea Agility 99
+- Dorothea Magic 99
+- Linhardt Health 199
+- Byleth Health 199
+- Caspar Luck 99
+- Linhardt Agility 99
+- Bernadetta Agility 99
+- Byleth Charm 99
+- Hubert Defense 99
+- Hubert Agility 99
+- Caspar Defense 99
+- Linhardt Speed 99
+- Edelgard Strength 99
+- Ferdinand Speed 99
+- 9 Activity Points (Teaching)
+- Dorothea Health 199
+- Zero Playtime
+- Linhardt Defense 99
+- Dorothea Luck 99
+- Max IntructLevel
+- Bernadetta Defense 99
+- Byleth Magic 99
+- Dorothea Defense 99
+- Edelgard Speed 99
+- Byleth Strength 99
+- Edelgard Charm 99
+- Max Money
+- Hubert Movement 99
+- Caspar Agility 99
+- Linhardt Movement 99
+- Bernadetta Health 199
+- Edelgard Luck 99
+- Edelgard Resistance 99
+- Dorothea Strength 99
+- Dorothea Charm 99
+- Ferdinand Defense 99
+- Hubert Magic 99
+- Ferdinand Agility 99
+- Byleth Speed 99
+- Bernadetta Resistance 99
+- Edelgard Magic 99
+- Edelgard Defense 99
+- Edelgard Health 199
+- Bernadetta Magic 99
+- Ferdinand Movement 99
+- Linhardt Charm 99
+- Byleth Agility 99
+- Bernadetta Movement 99
+- 9 Activity Points (Battle)
+- Byleth Defense 99
+- Bernadetta Luck 99
+- Caspar Strength 99
+- Hubert Speed 99
+- Linhardt Resistance 99
+- Bernadetta Strength 99
+- Ferdinand Resistance 99
+- Hubert Luck 99
+- Caspar Health 199
+- Bernadetta Speed 99
+- MAX Movement
+- Hubert Strength 99
+- Caspar Speed 99
+- 9 Activity Points (Bonding)
+- Zero Playtime
+- Max Money
+- Infinite Gifts
+- 9 Activity Points (Bonding)
+- 9 Activity Points (Teaching)
+- Byleth Health 199
+- Byleth Strength 99
+- Byleth Magic 99
+- Byleth Speed 99
+- Byleth Agility 99
+- Byleth Luck 99
+- Byleth Defense 99
+- Byleth Resistance 99
+- Byleth Movement 99
+- Byleth Charm 99
+- Edelgard Health 199
+- Edelgard Strength 99
+- Edelgard Magic 99
+- Edelgard Speed 99
+- Edelgard Agility 99
+- Edelgard Luck 99
+- Edelgard Defense 99
+- Edelgard Resistance 99
+- Edelgard Movement 99
+- Edelgard Charm 99
+- Hubert Health 199
+- Hubert Strength 99
+- Hubert Magic 99
+- Hubert Speed 99
+- Hubert Agility 99
+- Hubert Luck 99
+- Hubert Defense 99
+- Hubert Resistance 99
+- Hubert Movement 99
+- Hubert Charm 99
+- Ferdinand Health 199
+- Ferdinand Strength 99
+- Ferdinand Magic 99
+- Ferdinand Speed 99
+- Ferdinand Agility 99
+- Ferdinand Luck 99
+- Ferdinand Defense 99
+- Ferdinand Resistance 99
+- Ferdinand Movement 99
+- Ferdinand Charm 99
+- Linhardt Health 199
+- Linhardt Strength 99
+- Linhardt Magic 99
+- Linhardt Speed 99
+- Linhardt Agility 99
+- Linhardt Luck 99
+- Linhardt Defense 99
+- Linhardt Resistance 99
+- Linhardt Movement 99
+- Linhardt Charm 99
+- Caspar Health 199
+- Caspar Strength 99
+- Caspar Magic 99
+- Caspar Speed 99
+- Caspar Agility 99
+- Caspar Luck 99
+- Caspar Defense 99
+- Caspar Resistance 99
+- Caspar Movement 99
+- Caspar Charm 99
+- Bernadetta Health 199
+- Bernadetta Strength 99
+- Bernadetta Magic 99
+- Bernadetta Speed 99
+- Bernadetta Agility 99
+- Bernadetta Luck 99
+- Bernadetta Defense 99
+- Bernadetta Resistance 99
+- Bernadetta Movement 99
+- Bernadetta Charm 99
+- Dorothea Health 199
+- Dorothea Strength 99
+- Dorothea Magic 99
+- Dorothea Speed 99
+- Dorothea Agility 99
+- Dorothea Luck 99
+- Dorothea Defense 99
+- Dorothea Resistance 99
+- Dorothea Movement 99
+- Dorothea Charm 99
+- Petra Health 199
+- Petra Strength 99
+- Petra Magic 99
+- Petra Speed 99
+- Petra Agility 99
+- Petra Luck 99
+- Petra Defense 99
+- Petra Resistance 99
+- Petra Movement 99
+- Petra Charm 99
+- Press the A button and hit 100% after selecting the target
+- Stock Restriction Release
+- Moving Power Max (Community vs. General) ON
+- The enemy rounds hold ZL enemy does not move
+- Professor Level A+
+- Infinite Motivation
+- All Characters - 1st Item x99
+
+</details>
+
+## F0142D706FD2323B
+
+Credits: Fire Emblem: Three Houses update V.1.1.1
+
+<details><summary>30 cheats</summary>
+
+- money max
+- renown max
+- Max Action Points Explore/Teach/Battle
+- Inf. gifts x9/inf materials
+- Inf. items x83
+- Inf Movation
+- Unlimited Weapon/weapon art/Magic usage
+- Inf retake-exam v2
+- Unlock all regular Classes
+- All Characters - Current Class Max XP
+- Max Movement Point L to switch on
+- Max Movement Point R to switch off
+- Exp ×64
+- Exp x1024
+- Inf Movation
+- All Ability +1(without Cha)
+- Max Movement Point（R to switch off）
+- Highlight unit - X+Y move again
+- Unlimited Weapon/weapon art/Magic usage
+- Inf retake-exam v2
+- Press ZL Enemy dont move
+- +10 All Stats on Levelup
+- Max Movement Point（L to switch on）
+- Inf. Divine pulses
+- Max Movement Point（L to switch on）
+- Max Movement Point（L to switch on）
+- Max Movement Point（R to switch off）
+- Max Movement Point（R to switch off）
+- Press ZL Enemy dont move
+- Press ZL Enemy dont move
+
+</details>

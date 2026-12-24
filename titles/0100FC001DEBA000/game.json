@@ -1,0 +1,22 @@
+{
+ "id": "0100FC001DEBA000",
+ "name": "Labyrinth of Legends: Roguelike Battle Quest",
+ "publisher": "GOGAME CONSOLE PUBLISHER",
+ "released": "20240201",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "5D1C811B5392342C",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Easy Lv Up",
+    "Max HP Recovery",
+    "Max MP Recovery"
+   ]
+  }
+ ]
+}

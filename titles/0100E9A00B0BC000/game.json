@@ -1,0 +1,18 @@
+{
+ "id": "0100E9A00B0BC000",
+ "name": "NoReload Heroes",
+ "publisher": "Forever Entertainment",
+ "released": "20180719",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F8697F92BF87DB49",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Add Energy with minus"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "01007F600B134000",
+ "name": "Assassin's Creed® III: Remastered",
+ "publisher": "Ubisoft",
+ "released": "20190521",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "43DDF3AED0E7E500",
+   "version": "1.0.3",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "Money 7777777",
+    "60 FPS",
+    "30 FPS",
+    "No reload",
+    "9999999 Inf Coins",
+    "Infinite / Max Health",
+    "Infinite / Max Money",
+    "Money 7777777",
+    "No Reload",
+    "Player Inf HP"
+   ]
+  },
+  {
+   "id": "4E2BD0A86A253F9F",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Infinite / Max Money",
+    "Infinite / Max Health",
+    "Player Inf HP",
+    "No Reload",
+    "Master Code",
+    "Money 7777777",
+    "9999999 Inf Coins"
+   ]
+  }
+ ]
+}

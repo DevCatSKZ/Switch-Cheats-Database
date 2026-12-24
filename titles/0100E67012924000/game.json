@@ -1,0 +1,75 @@
+{
+ "id": "0100E67012924000",
+ "name": "The Witcher 3: Wild Hunt",
+ "publisher": "CD PROJEKT",
+ "released": "20210128",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "B151A224A429F9A7",
+   "version": "4.04b",
+   "cheats": 24,
+   "credits": "Imwmi",
+   "names": [
+    "The Witcher 3: Wild Hunt v4.0.4B TID: 0100E67012924000 BID: B151A224A429F9A7",
+    "Blood Lock",
+    "Blood Lock (Off)",
+    "Unlimited",
+    "Unlimited Endurance",
+    "Maximum adrenaline",
+    "Maximum adrenaline (off)",
+    "Unlimited Oxygen",
+    "Unlimited Oxygen (Off)",
+    "kill with a single blow",
+    "kill with a single blow (off)",
+    "Unlimited Horse Endurance",
+    "作者:patjenova",
+    "锁血",
+    "锁血(关)",
+    "无限耐力",
+    "无限耐力 (关)",
+    "最大肾上腺素",
+    "最大肾上腺素(关)",
+    "无限氧气",
+    "无限氧气(关)",
+    "一击必杀",
+    "一击必杀(关)",
+    "The Witcher 3: Wild Hunt v4.0.4B TID: 0100E67012924000 BID: B151A224A429F9A7"
+   ]
+  },
+  {
+   "id": "CAF28AE07F8CF6C0",
+   "version": null,
+   "cheats": 9,
+   "credits": "B2",
+   "names": [
+    "09# Instant level 100",
+    "04# Max ToxiCity",
+    "06# Inf Air",
+    "01# Inf Health",
+    "07# Inf Horse Stamina",
+    "02# Inf Stamina",
+    "08# Inf Point",
+    "05# Max Adrenaline",
+    "03# No ToxiCity"
+   ]
+  },
+  {
+   "id": "EF9887F9546BD28C",
+   "version": null,
+   "cheats": 9,
+   "credits": "by gigagames",
+   "names": [
+    "01# Inf Health",
+    "02# Inf Stamina",
+    "03# No ToxiCity",
+    "04# Max ToxiCity",
+    "05# Max Adrenaline",
+    "06# Inf Air",
+    "07# Inf Horse Stamina",
+    "08# Inf Point",
+    "09# Instant level 100"
+   ]
+  }
+ ]
+}

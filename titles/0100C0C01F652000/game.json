@@ -1,0 +1,20 @@
+{
+ "id": "0100C0C01F652000",
+ "name": "Massi",
+ "publisher": "Ratalaika Games",
+ "released": "20241008",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D4B13597F28E0BE5",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp",
+    "money 999999"
+   ]
+  }
+ ]
+}

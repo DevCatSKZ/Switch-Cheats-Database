@@ -1,0 +1,40 @@
+{
+ "id": "01003FB00C5A8000",
+ "name": "Super Kirby Clash™",
+ "publisher": "Nintendo",
+ "released": "20190904",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DCDFA5A4AD9A175D",
+   "version": "1.0.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "02# 9999 Crystal apples",
+    "03# 9999 Fire Fragments",
+    "04# 9999 Water Fragments",
+    "06# 9999 Rare Fragments",
+    "05# 9999 Light Fragments",
+    "07# 999 Vigor Story mode",
+    "08# 999 Vigor Party mode",
+    "09# Inf Health P1",
+    "1p inf heath",
+    "1p attack up 31x",
+    "60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "C9649E053BD7BE27",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Apple Gems 911",
+    "Apple Gems 999"
+   ]
+  }
+ ]
+}

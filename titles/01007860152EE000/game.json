@@ -1,0 +1,23 @@
+{
+ "id": "01007860152EE000",
+ "name": "Dead Effect 2",
+ "publisher": "BatFields",
+ "released": "20211118",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "630AB427CB952E4D",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP Max (Atmosphere Only) by jhmiller",
+    "HP by jhmiller",
+    "Ammo by jhmiller",
+    "Unlock Points by jhmiller",
+    "Upgrade Points by jhmiller",
+    "Money by jhmiller"
+   ]
+  }
+ ]
+}

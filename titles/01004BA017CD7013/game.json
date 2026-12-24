@@ -1,0 +1,44 @@
+{
+ "id": "01004BA017CD7013",
+ "name": "Biomutant French Language DLC",
+ "publisher": "THQ Nordic",
+ "released": "20240514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4B86FC4FDF7B1A70",
+   "version": "1.0.1",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "master code",
+    "hp inf",
+    "stamina inf",
+    "bullet inf",
+    "exp 999,999",
+    "heals not decrease",
+    "materials on collect x32",
+    "upgrade points 99",
+    "bio points 99",
+    "psi points 99",
+    "ZL-R /ZL-ZR skill points 99/0",
+    "ohk",
+    "player speed x1",
+    "player speed x2",
+    "B mj TomSwitch"
+   ]
+  },
+  {
+   "id": "289036C6C8F8BE5B",
+   "version": "1.0",
+   "cheats": 4,
+   "credits": "Breeze beta90",
+   "names": [
+    "ammo",
+    " moon jump",
+    "use sp hack hp sp",
+    "Off enable"
+   ]
+  }
+ ]
+}

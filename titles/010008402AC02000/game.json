@@ -1,0 +1,22 @@
+{
+ "id": "010008402AC02000",
+ "name": "STEEL VANGUARD:Project ARES",
+ "publisher": "GZOE",
+ "released": "20261119",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "172821E7C748F5FA",
+   "version": "2.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "reroll  = 20",
+    "Money 1000000",
+    "Ammo no dec",
+    "Health full",
+    "Research Point 100"
+   ]
+  }
+ ]
+}

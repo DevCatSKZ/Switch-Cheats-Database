@@ -1,0 +1,20 @@
+{
+ "id": "010068000CAC0000",
+ "name": "Hunter's Legacy: Purrfect Edition",
+ "publisher": "Lienzo",
+ "released": "20181213",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4D514C14E9FA804A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Moon Jump",
+    "Inf Arrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "01007E800AFB6000",
+ "name": "ACA NeoGeo: Ninja Commando",
+ "publisher": "HAMSTER",
+ "released": "20180906",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "13B314A955C5CAC4",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Time",
+    "P1 Invincible",
+    "P2 Infinite HP",
+    "P2 Infinite Time",
+    "P2 Invincible"
+   ]
+  }
+ ]
+}

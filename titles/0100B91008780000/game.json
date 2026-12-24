@@ -1,0 +1,25 @@
+{
+ "id": "0100B91008780000",
+ "name": "ACA NEOGEO AERO FIGHTERS 3",
+ "publisher": "HAMSTER",
+ "released": "20180315",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "80FB5C02F0E4292A",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bomb",
+    "P1 Invincible",
+    "P2 Infinite Lives",
+    "P2 Infinite Bomb",
+    "P2 Invincible",
+    "hitanywhere",
+    "Description"
+   ]
+  }
+ ]
+}

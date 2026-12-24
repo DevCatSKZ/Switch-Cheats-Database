@@ -1,0 +1,23 @@
+{
+ "id": "01005E000D3D8000",
+ "name": "LA-MULANA 2 (ラ・ムラーナ 2)",
+ "publisher": "PLAYISM",
+ "released": "20190627",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "C22C6B213D9F9C40",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Walk through Walls (Hold ZR)",
+    "Invincible",
+    "Coin MAX",
+    "Weight MAX"
+   ]
+  }
+ ]
+}

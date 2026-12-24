@@ -1,0 +1,30 @@
+{
+ "id": "0100AF401C8E4000",
+ "name": "Bloomtown: A Different Story",
+ "publisher": "Twin Sails",
+ "released": "20240924",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "1CD4CF40FC6C78B9",
+   "version": "1.0.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "pts 10",
+    "money 500",
+    "have 99",
+    "For info",
+    "points",
+    "money",
+    "end",
+    "Off enable",
+    "have 50",
+    "hero hp sp",
+    "ohk",
+    "hp all"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "0100C23018112000",
+ "name": "REYNATIS",
+ "publisher": "フリュー",
+ "released": "20240725",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "48EEB0FF320D50A7",
+   "version": "1.0.4",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp full",
+    "mp full",
+    "damage x4",
+    "g 1m",
+    "Off enable",
+    "g 1m",
+    "view to have qty 99",
+    " moonjump",
+    " run 30"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "01009EF0291C6000",
+ "name": "Tome of the Damned",
+ "publisher": "GazeGames Interactive",
+ "released": "20260730",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "AA6FF21A098B7A91",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "invincible off",
+    "invincible",
+    "vTopDownController maxHealth 1000",
+    "vTopDownController _currentHealth 1000",
+    " vTopDownController _currentHealth 200",
+    " vTopDownController speedMultiplier 2",
+    "vTopDownController healthRecovery 1000",
+    "vTopDownController currentStamina",
+    "vTopDownController jumpCounter",
+    "SaveData coins 100000",
+    "For info",
+    "coins",
+    "end"
+   ]
+  }
+ ]
+}

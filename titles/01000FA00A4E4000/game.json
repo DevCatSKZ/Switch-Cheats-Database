@@ -1,0 +1,28 @@
+{
+ "id": "01000FA00A4E4000",
+ "name": "Garage",
+ "publisher": "tinyBuild Games",
+ "released": "20180510",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B887D7FF382CD64F",
+   "version": "1.0.2",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Ammo All Weapons by jhmiller",
+    "MedKits by jhmiller",
+    "Keys by jhmiller",
+    "Armor by jhmiller",
+    "Pistol Ammo by jhmiller",
+    "Shotgun Ammo by jhmiller",
+    "UZI Ammo by jhmiller",
+    "M16 Ammo by jhmiller",
+    "Magnum Ammo by jhmiller",
+    "MP5 Ammo by jhmiller"
+   ]
+  }
+ ]
+}

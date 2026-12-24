@@ -1,0 +1,19 @@
+{
+ "id": "01006DD00CC96000",
+ "name": "걸즈 앤 판처 드림 탱크 매치 DX",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20190221",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "8A7B02F272D29440",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

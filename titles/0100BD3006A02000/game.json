@@ -1,0 +1,23 @@
+{
+ "id": "0100BD3006A02000",
+ "name": "One More Dungeon",
+ "publisher": "Ratalaika Games",
+ "released": "20171214",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D6427CCF92AF29E2",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "Max MP",
+    "Inf HP",
+    "Inf MP",
+    "Speed Up",
+    "Inf Weapon"
+   ]
+  }
+ ]
+}

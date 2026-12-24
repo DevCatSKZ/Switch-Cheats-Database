@@ -1,0 +1,21 @@
+{
+ "id": "0100A0300D1A0000",
+ "name": "Hellmut: The Badass from Hell",
+ "publisher": "Games Farm",
+ "released": "20190503",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "63B9577D6F33E149",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max HP",
+    "Invincible",
+    "Rapid Fire (Hold ZL)"
+   ]
+  }
+ ]
+}

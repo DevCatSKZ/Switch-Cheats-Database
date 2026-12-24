@@ -1,0 +1,20 @@
+{
+ "id": "010047100F978000",
+ "name": "Arcade Archives FROGGER",
+ "publisher": "HAMSTER",
+ "released": "20191212",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7D6224F7125CE217",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite Lives",
+    "Time Stop",
+    "Easy clear (ZL)"
+   ]
+  }
+ ]
+}

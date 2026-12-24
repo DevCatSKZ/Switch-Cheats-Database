@@ -1,0 +1,110 @@
+{
+ "id": "0100F200178F4000",
+ "name": "FRONT MISSION 1st: Remake",
+ "publisher": "Forever Entertainment",
+ "released": "20221130",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A844899CE171F1CA",
+   "version": "2.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "Inf health for player",
+    "Max move for player",
+    "Inf ammo",
+    "Shop total is always 1"
+   ]
+  },
+  {
+   "id": "194E08AE28646EFA",
+   "version": "1.0.2",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "All Weapons x50 Save then Load",
+    "All Back Pack x50",
+    "All Item x50",
+    "All CPU x50",
+    "All Parts x50 1 of 3",
+    "All Parts x50 2 of 3",
+    "All Parts x50 3 of 3",
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "3F80B00963C3B024",
+   "version": "1.0.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Off",
+    "ZL move cursor to unit to recover HP",
+    "Buy something to get lot's of money",
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "9E69E288EA4BA066",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "All Weapons x50 Save then Load",
+    "All Back Pack x50",
+    "All Item x50",
+    "All CPU x50",
+    "All Parts x50 1 of 3",
+    "All Parts x50 2 of 3",
+    "All Parts x50 3 of 3"
+   ]
+  },
+  {
+   "id": "F704DED60006ECBA",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

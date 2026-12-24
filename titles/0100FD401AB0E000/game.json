@@ -1,0 +1,25 @@
+{
+ "id": "0100FD401AB0E000",
+ "name": "Shin Megami Tensei V: Vengeance",
+ "publisher": "SEGA",
+ "released": "20240614",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "BF963CA291D09C51",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "필수코드",
+    "무한점프",
+    "전용 스킬 계승 가능",
+    "유물 99",
+    "귀중품 1개와 미션소품 획득",
+    "모든 허물 획득",
+    "모든 카무이 획득",
+    "소비 아이템 99"
+   ]
+  }
+ ]
+}

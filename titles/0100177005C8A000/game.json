@@ -1,0 +1,21 @@
+{
+ "id": "0100177005C8A000",
+ "name": "BUTCHER",
+ "publisher": "Crunching Koalas",
+ "released": "20170928",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EE2490D5530CF03F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Ammo",
+    "Moon Jump",
+    "Inf Shield",
+    "Inf Health"
+   ]
+  }
+ ]
+}

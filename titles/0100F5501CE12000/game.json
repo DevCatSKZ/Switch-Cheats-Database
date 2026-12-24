@@ -1,0 +1,21 @@
+{
+ "id": "0100F5501CE12000",
+ "name": "Fearmonium",
+ "publisher": "Ratalaika Games",
+ "released": "20231208",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BBC786ACB2E2C676",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp",
+    "value",
+    "stm",
+    "ballon"
+   ]
+  }
+ ]
+}

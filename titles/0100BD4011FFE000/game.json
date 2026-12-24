@@ -1,0 +1,23 @@
+{
+ "id": "0100BD4011FFE000",
+ "name": "Witcheye",
+ "publisher": "Devolver Digital",
+ "released": "20200827",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C8627E913DEB5943",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Lives Unlimited",
+    "Invincible",
+    "Speed UP",
+    "Speed UP",
+    "Inf Life",
+    "Invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100A4900EDDE000",
+ "name": "GIGA WRECKER ALT.",
+ "publisher": "Thunderful Games",
+ "released": null,
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "00828465529FEE46",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold ZL)",
+    "Walk through Walls (Hold ZL)",
+    "Invincible",
+    "Inf HP"
+   ]
+  }
+ ]
+}

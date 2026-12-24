@@ -1,0 +1,26 @@
+{
+ "id": "010044B01E786000",
+ "name": "Big Helmet Heroes",
+ "publisher": "Plug In Digital",
+ "released": "20250206",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2CF926BBD5D1AB4D",
+   "version": "1.0.3",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "P1 Life Max Off",
+    "P1 Life Max On",
+    "P2 Life Max Off",
+    "P2 Life Max Start",
+    " hover moonjump",
+    "hp",
+    "sp 100",
+    "arrow",
+    "Off enable"
+   ]
+  }
+ ]
+}

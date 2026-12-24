@@ -1,0 +1,28 @@
+{
+ "id": "010093001DFF2000",
+ "name": "StormEdge",
+ "publisher": "HYPETRAIN DIGITAL",
+ "released": "20241017",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4A4F99C840943D31",
+   "version": "1.0.4",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp",
+    "ohk",
+    "evade max",
+    "diamond x16",
+    "coin 1000 refresh 100",
+    "dimond 1000",
+    "For info",
+    "refresh 100",
+    "hp all",
+    "end"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "010058500B3E0000",
+ "name": "Labyrinth of Refrain: Coven of Dusk",
+ "publisher": "NIS America",
+ "released": "20180918",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A70B9EB509780B4A",
+   "version": "1.0.4",
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "HP Max",
+    "HP Max Off",
+    "DP Inf",
+    "DP Inf Off",
+    "Exp x4",
+    "Exp x4 Off",
+    "Mana x4 (Battles and Labyrinth)",
+    "Mana x4 (Battles and Labyrinth) Off",
+    "Mana Max (Labyrinth)",
+    "Mana Max (Labyrinth) Off",
+    "Mana Max (Caravan)",
+    "Mana Max (Caravan) Off",
+    "Silver Coins Max",
+    "Silver Coins Max Off",
+    "Reinforcements Inf",
+    "Reinforcements Inf Off",
+    "One Hit Kill",
+    "One Hit Kill Off",
+    "Karma 0 After Battle",
+    "Karma 0 After Battle Off",
+    "Items 50",
+    "Items 50 Off",
+    "Made by jhmiller",
+    "9999999 SILVER",
+    "9999999 MANA"
+   ]
+  }
+ ]
+}

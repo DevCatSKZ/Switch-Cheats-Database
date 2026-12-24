@@ -1,0 +1,19 @@
+{
+ "id": "0100EBE00F22E000",
+ "name": "Deadly Premonition Origins",
+ "publisher": "TOYBOX",
+ "released": "20190904",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "5096FEAE6650CA36",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

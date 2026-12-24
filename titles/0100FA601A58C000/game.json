@@ -1,0 +1,19 @@
+{
+ "id": "0100FA601A58C000",
+ "name": "Black Skylands",
+ "publisher": "tinyBuild Games",
+ "released": "20230815",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "275CAA9D145A7611",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*HP Jericoss",
+    "Inf HP"
+   ]
+  }
+ ]
+}

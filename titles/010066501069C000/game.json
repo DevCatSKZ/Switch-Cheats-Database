@@ -1,0 +1,23 @@
+{
+ "id": "010066501069C000",
+ "name": "SAMURAI SHODOWN",
+ "publisher": "PLAION",
+ "released": "20200225",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "81CD4E0887E05420",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 have Anger Gauge ( Push - )",
+    "P1 HP FULL",
+    "P1 Inf Anger Gauge Full ( Push - )",
+    "P2 one hit kill",
+    "P1 HP FULL v2",
+    "P2 Anger Gauge won't fill up"
+   ]
+  }
+ ]
+}

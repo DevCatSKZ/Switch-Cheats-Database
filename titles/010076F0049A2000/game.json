@@ -1,0 +1,61 @@
+{
+ "id": "010076F0049A2000",
+ "name": "Bayonetta™",
+ "publisher": "Nintendo",
+ "released": "20180216",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1F4A4708615F76F7",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "60 FPS  (Default)",
+    "30 FPS (Game Speed Slow)",
+    "invincible on",
+    "invincible off",
+    "Life not decrease",
+    "Undiminished magic",
+    "Halo 8X",
+    "Halo undiminished",
+    "infinite jump",
+    "4X combo",
+    "Unlimited durability of weapons",
+    "Items in the equipment column will not be reduced",
+    "Unlimited bullets for shooting games"
+   ]
+  },
+  {
+   "id": "7AE22DDABCE854F5",
+   "version": null,
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "1p invelcible mode",
+    "1p speed 2x",
+    "1p speed 100x",
+    "1p damger 100x",
+    "throw anywhere mode",
+    "hitanywhere gun shot gun",
+    "hitanywhere gun shot gun off code",
+    "1p invecible",
+    "hitanywhere gun",
+    "inf health+protection hit+damger0",
+    "1p invelcible mode",
+    "inf jump",
+    "hitanywhere weapon",
+    "unlimited Combo",
+    "Inf Halos",
+    "Climax Mode",
+    "Easy Mode",
+    "Hard Mode",
+    "Very Easy Mode",
+    "Inf. Jumps",
+    "1p invelcible mode",
+    "Inf. Magic",
+    "Normal Mode"
+   ]
+  }
+ ]
+}

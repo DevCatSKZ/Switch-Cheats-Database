@@ -1,0 +1,61 @@
+{
+ "id": "0100A6300150C000",
+ "name": "Wonder Boy: The Dragon's Trap",
+ "publisher": "Dotemu",
+ "released": "20170418",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "13793F02E257147F",
+   "version": "1.0.3e",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Coins",
+    "Infinite Keys",
+    "Infinite Potions",
+    "Infinite Fireball",
+    "Infinite Tornado",
+    "Infinite Arrow",
+    "Infinite Boomerang",
+    "Infinite Thunder",
+    "All Swords",
+    "All Shields",
+    "All Armors"
+   ]
+  },
+  {
+   "id": "C5FED26BF457566D",
+   "version": null,
+   "cheats": 24,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Coins",
+    "All Swords",
+    "All Shields",
+    "All Armors",
+    "Infinite Keys",
+    "Infinite Potions",
+    "Infinite Fireball",
+    "Infinite Tornado",
+    "Infinite Arrow",
+    "Infinite Boomerang",
+    "Infinite Thunder",
+    "Infinite HP",
+    "Infinite Boomerang",
+    "Infinite Tornado",
+    "Infinite Arrow",
+    "Infinite Coins",
+    "All Swords",
+    "Infinite Potions",
+    "All Armors",
+    "All Shields",
+    "Infinite Fireball",
+    "Infinite Thunder",
+    "Infinite Keys"
+   ]
+  }
+ ]
+}

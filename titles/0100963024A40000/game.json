@@ -1,0 +1,35 @@
+{
+ "id": "0100963024A40000",
+ "name": "Greedland",
+ "publisher": "Gamersky Games",
+ "released": "20260305",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "37FED4C8C9C10151",
+   "version": "0.9.23",
+   "cheats": 18,
+   "credits": "Greedland 0.9.23 TID: 0100963024A40000 BID: 37FED4C8C9C10151",
+   "names": [
+    "Cheats by TomSwitch",
+    " upgrade remaining no dec",
+    " clock x4",
+    "Time is up",
+    "hook exp to find pointer",
+    "Pointer found from exp",
+    "hp",
+    "revival",
+    "damage",
+    "healing",
+    "gold",
+    "speed1",
+    "speed2",
+    "health rate",
+    "For info",
+    "coins",
+    "cd",
+    "end"
+   ]
+  }
+ ]
+}

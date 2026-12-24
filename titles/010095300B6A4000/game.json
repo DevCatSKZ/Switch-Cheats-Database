@@ -1,0 +1,28 @@
+{
+ "id": "010095300B6A4000",
+ "name": "South Park™: The Stick of Truth™",
+ "publisher": "Ubisoft",
+ "released": "20180925",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "3728E6EB07B4E9EF",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "999.99 Money",
+    "Infinite Health",
+    "9999 Money",
+    "Inf HP",
+    "OHK",
+    "Inf PP",
+    "XP x4",
+    "XP x8",
+    "XP x16",
+    "XP x32",
+    "Restore XP"
+   ]
+  }
+ ]
+}

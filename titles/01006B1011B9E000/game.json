@@ -1,0 +1,21 @@
+{
+ "id": "01006B1011B9E000",
+ "name": "80's OVERDRIVE",
+ "publisher": "Insane Code",
+ "released": "20200507",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EC51DFFB9B35A24F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Cash",
+    "Inf OIL",
+    "No Damage",
+    "Max Speed"
+   ]
+  }
+ ]
+}

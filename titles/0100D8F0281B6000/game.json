@@ -1,0 +1,31 @@
+{
+ "id": "0100D8F0281B6000",
+ "name": "EXSTETRA",
+ "publisher": "FURYU Corporation",
+ "released": "20260902",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "AA0816B6DFAF79D9",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "off cheat",
+    " hp full",
+    " mp full",
+    "gold 1m",
+    "qty 99",
+    "exp x10",
+    "exp flat",
+    " HpMax 1000",
+    " MpMax 1000",
+    " str 1000",
+    " vit 1000",
+    " int 1000",
+    " mnd 1000",
+    " speed 1000"
+   ]
+  }
+ ]
+}

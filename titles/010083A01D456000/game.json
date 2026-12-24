@@ -1,0 +1,22 @@
+{
+ "id": "010083A01D456000",
+ "name": "EARTH DEFENSE FORCE: WORLD BROTHERS 2",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20240523",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "BF4B1C838026081B",
+   "version": "1.0.5",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ammo",
+    "hp",
+    "fuel",
+    "bazooka"
+   ]
+  }
+ ]
+}

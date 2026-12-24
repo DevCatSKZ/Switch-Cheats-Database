@@ -1,0 +1,42 @@
+{
+ "id": "010004B0130C8000",
+ "name": "Turrican Flashback",
+ "publisher": "ININ Games",
+ "released": "20210129",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "995E954E8606F40F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Turrican 1 HP",
+    "Turrican 2 HP",
+    "Mega Turrican HP",
+    "Super Turrican HP"
+   ]
+  },
+  {
+   "id": "E3082DD62EF54F41",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Turrican 1 HP",
+    "Turrican 2 HP",
+    "Mega Turrican HP",
+    "Super Turrican HP",
+    "Super Turrican Bombs",
+    "Mega Turrican SP",
+    "Mega Turrican Bomb",
+    "Mega Turrican Lives",
+    "Mega Turrican Time",
+    "X+UP Mega Turrican Weapon 1",
+    "X+LEFT Mega Turrican Weapon 2",
+    "X+RIGHT Mega Turrican Weapon 3",
+    "Mega Turrican A+B Moon Jump"
+   ]
+  }
+ ]
+}

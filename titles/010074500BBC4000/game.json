@@ -1,0 +1,19 @@
+{
+ "id": "010074500BBC4000",
+ "name": "Bendy and the Ink Machine",
+ "publisher": "Joey Drew Studios",
+ "released": "20181120",
+ "regions": "JP/KR/US",
+ "builds": [
+  {
+   "id": "AFAAE7E8FD18F04C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

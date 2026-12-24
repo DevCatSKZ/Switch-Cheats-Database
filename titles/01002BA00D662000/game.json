@@ -1,0 +1,73 @@
+{
+ "id": "01002BA00D662000",
+ "name": "Pine",
+ "publisher": "Kongregate",
+ "released": "20191126",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "324EB3403DD14441",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Free Craft",
+    "02# Affinity - Instant Allied on Update",
+    "03# Moonjump (press Y)",
+    "04# Inf Health",
+    "05# Speed up (pressB)",
+    "06# Inf Energy"
+   ]
+  },
+  {
+   "id": "5363156258DD6C42",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Free Craft",
+    "02# Affinity - Instant Allied on Update",
+    "03# Moonjump (pressY)",
+    "04# Inf Health",
+    "05# Speed up (pressB)",
+    "06# Inf Energy"
+   ]
+  },
+  {
+   "id": "A38595D6DD8F6F4F",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Free Craft",
+    "Affinity - Instant Allied on Update",
+    "04# Inf Health",
+    "01# Free Craft",
+    "02# Affinity - Instant Allied on Update",
+    "03# Moonjump (pressY)",
+    "05# Speed up (pressB)",
+    "06# Inf Energy"
+   ]
+  },
+  {
+   "id": "ACA5799B4A322E4C",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# Free Craft",
+    "Free Craft (off)",
+    "02# Affinity - Instant Allied on Update",
+    "Affinity - Instant Allied on Update (off)",
+    "03# Moonjump (press Y)",
+    "04# Inf Health",
+    "05# Speed up (pressB)",
+    "06# Inf Energy",
+    "07# No Fall Damage",
+    "No Fall Damage (off)",
+    "08# Inf Energy",
+    "Inf Energy (off)"
+   ]
+  }
+ ]
+}

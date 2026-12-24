@@ -1,0 +1,819 @@
+# Pokémon Shining Pearl
+
+**Title ID:** `010018E011D92000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `38F59CBDA2EB9C44` | 1.3.0 | 316 | [cheats/38F59CBDA2EB9C44.txt](cheats/38F59CBDA2EB9C44.txt) |
+| `046D130F0873314A` | ? | 67 | [cheats/046D130F0873314A.txt](cheats/046D130F0873314A.txt) |
+| `1284AB14C1477243` | ? | 175 | [cheats/1284AB14C1477243.txt](cheats/1284AB14C1477243.txt) |
+| `3C70CAE153DF0B4F` | ? | 67 | [cheats/3C70CAE153DF0B4F.txt](cheats/3C70CAE153DF0B4F.txt) |
+| `5D3A3B56321FFD4C` | ? | 2 | [cheats/5D3A3B56321FFD4C.txt](cheats/5D3A3B56321FFD4C.txt) |
+| `609FAC97880FA04C` | ? | 116 | [cheats/609FAC97880FA04C.txt](cheats/609FAC97880FA04C.txt) |
+| `D75246EC33C2F64B` | ? | 2 | [cheats/D75246EC33C2F64B.txt](cheats/D75246EC33C2F64B.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 38F59CBDA2EB9C44 (v1.3.0)
+
+Credits: https://gbatemp.net/threads/pokemon-brilliant-diamond-shining-pearl-cheat-database.602559/
+
+<details><summary>316 cheats</summary>
+
+- 60 FPS
+- 30 FPS
+- Item ++ SP (On)
+- Item ++ SP (Off)
+- Inf Money SP (On)
+- Inf Money SP (Off)
+- Shiny Pokemon SP (HOLD L)
+- Encounter Off SP (Off)
+- Encounter On SP (On)
+- Encounter Male SP
+- Encounter Female SP
+- Encounter Genderless SP
+- Encounter Lv 1 SP
+- Encounter Lv 50 SP
+- Encounter Lv 100 SP
+- Encounter \#490 Manaphy
+- Enable Spiritomb Tower SP (On)
+- Enable Spiritomb Tower SP (Off)
+- Ignore Evolution Conditions SP (On)
+- Ignore Evolution Conditions SP (Off)
+- 100% Catch Rate SP (On)
+- 100% Catch Rate SP (Off)
+- Catch Trainer Pokemon SP (On)
+- Catch Trainer Pokemon SP (Off)
+- Unlock Fly Ability SP (On)
+- Unlock Fly Ability SP (Off)
+- Follow both Start & Anywhere SP
+- Inf Safari Steps SP (On)
+- Inf Safari Steps SP (Off)
+- Inf Safari Balls SP (On)
+- Inf Safari Balls SP (Off)
+- Teach Any TM SP (On)
+- Teach Any TM SP (Off)
+- Fly Anywhere SP (On)
+- Fly Anywhere SP (Off)
+- Chain x101 SP (On)
+- Chain x101 SP (Off)
+- Inf Chain SP (On)
+- Inf Chain SP (Off)
+- Inf VS Seeker Energy SP
+- Inf Pokeradar Energy SP
+- Contest Auto Win SP(On)
+- Contest Auto Win SP(Off)
+- Contest Auto Star SP (On)
+- Contest Auto Star SP (Off)
+- Inf Repel SP (On)
+- Inf Repel SP (Off)
+- Instant Kill SP (Hold ZR)
+- BP No Decrease SP (On)
+- BP No Decrease SP (Off)
+- PP wont decrease SP (On)
+- PP wont decrease SP (Off)
+- Disable affection mechanics in battle SP (On)
+- Disable affection mechanics in battle SP (Off)
+- x2 Player Speed SP (HOLD B)
+- Walk Through Walls SP (Hold L)
+- Unlimited Digging SP (On)
+- Unlimited Digging SP (Off)
+- Instant 40 Lightstones SP (On)
+- Instant 40 Lightstones SP (Off)
+- Inf Lightstone Timer SP (On)
+- Inf Lightstone Timer SP (Off)
+- All Dig Spots SP (On)
+- All Dig Spots SP (Off)
+- Instant Finish Dig {USE ONLY WITH LIGHTSTONE BONUS} SP (On)
+- Instant Finish Dig SP (Off)
+- Nursery Instant Egg SP (On)
+- Nursery Instant Egg SP (Off)
+- Instant Egg Hatch SP (On)
+- Instant Egg Hatch SP (Off)
+- Egg inherits 6IV from parents SP (On)
+- Egg inherits 6IV from parents SP (Off)
+- Allow Pokeball Inheriting from Ditto SP (On)
+- Allow Pokeball Inheriting from Ditto SP (Off)
+- Disable Nature Modifier Cheats SP
+- Always Adamant Nature Wild Pokemon SP
+- Always Bashful Nature Wild Pokemon SP
+- Always Bold Nature Wild Pokemon SP
+- Always Brave Nature Wild Pokemon SP
+- Always Calm Nature Wild Pokemon SP
+- Always Careful Nature Wild Pokemon SP
+- Always Docile Nature Wild Pokemon SP
+- Always Gentle Nature Wild Pokemon SP
+- Always Hardy Nature Wild Pokemon SP
+- Always Hasty Nature Wild Pokemon SP
+- Always Impish Nature Wild Pokemon SP
+- Always Jolly Nature Wild Pokemon SP
+- Always Lax Nature Wild Pokemon SP
+- Always Lonely Nature Wild Pokemon SP
+- Always Mild Nature Wild Pokemon SP
+- Always Modest Nature Wild Pokemon SP
+- Always Naive Nature Wild Pokemon SP
+- Always Naughty Nature Wild Pokemon SP
+- Always Quiet Nature Wild Pokemon SP
+- Always Quirky Nature Wild Pokemon SP
+- Always Rash Nature Wild Pokemon SP
+- Always Relaxed Nature Wild Pokemon SP
+- Always Sassy Nature Wild Pokemon SP
+- Always Serious Nature Wild Pokemon SP
+- Always Timid Nature Wild Pokemon SP
+- 6IV Left = OFF/Right = ON 1.3.0
+- Encounter Off SP
+- Encounter On SP
+- Encounter \#010 Chenipan
+- Encounter \#016 Roucool
+- Encounter \#023 Abo
+- Encounter \#039 Rondoudou
+- Encounter \#052 Miaouss
+- Encounter \#058 Caninos
+- Encounter \#065 Alakazam
+- Encounter \#068 Mackogneur
+- Encounter \#076 Grolem
+- Encounter \#086 Otaria
+- Encounter \#094 Ectoplasma
+- Encounter \#102 Noeunoeuf
+- Encounter \#115 Kangourex
+- Encounter \#123 Insécateur
+- Encounter \#138 Amonita
+- Encounter \#140 Kabuto
+- Encounter \#142 Ptéra
+- Encounter \#186 Tarpaud
+- Encounter \#198 Cornèbre
+- Encounter \#199 Roigada
+- Encounter \#206 Insolourdo
+- Encounter \#207 Scorplane
+- Encounter \#212 Cizayox
+- Encounter \#214 Scarhino
+- Encounter \#230 Hiporoi
+- Encounter \#231 Phanpy
+- Encounter \#233 Porygon2
+- Encounter \#243 Raikou
+- Encounter \#244 Entei
+- Encounter \#245 Suicune
+- Encounter \#246 Embrylex
+- Encounter \#250 Ho-Ho
+- Encounter \#251 Célébi
+- Encounter \#266 Armulys
+- Encounter \#273 Grainipiot
+- Encounter \#285 Balignon
+- Encounter \#287 Parecool
+- Encounter \#296 Makuhita
+- Encounter \#299 Tarinor
+- Encounter \#303 Mysdibule
+- Encounter \#309 Dynavolt
+- Encounter \#311 Posipi
+- Encounter \#312 Negapi
+- Encounter \#316 Gloupti
+- Encounter \#325 Spoink
+- Encounter \#327 Spinda
+- Encounter \#335 Mangriff
+- Encounter \#338 Solaroc
+- Encounter \#345 Lilia
+- Encounter \#347 Anorith
+- Encounter \#350 Milobellus
+- Encounter \#351 Morpheo
+- Encounter \#352 Kecleon
+- Encounter \#367 Serpang
+- Encounter \#368 Rosabyss
+- Encounter \#386 Deoxys
+- Encounter \#386 Deoxys 1
+- Encounter \#386 Deoxys 2
+- Encounter \#386 Deoxys 3
+- Encounter \#408 Kranidos
+- Encounter \#410 Dinoclier
+- Encounter \#412 Cheniti 1
+- Encounter \#412 Cheniti 2
+- Encounter \#412 Cheniti 3
+- Encounter \#434 Moufouette
+- Encounter \#464 Rhinastoc
+- Encounter \#466 Elekable
+- Encounter \#467 Maganon
+- Encounter \#474 Porygon\_Z
+- Encounter \#477 Nocturnoir
+- Encounter \#483 Dialga
+- Encounter \#491 Darkrai
+- Encounter \#492 Shaymin
+- x2 Run Speed (Hold B)
+- Walk Through Walls (Hold L)
+- Shiny Pokemon (ZL+A=On ZL+B=Off)
+- Max Currency
+- Items x900
+- Perfect IVs (ZL+X=On ZL+Y=Off)
+- Infinite PP
+- God Mode (L+R+A=On L+R+B=Off)
+- QwikCatch
+- Unlock PokeFollow
+- EXP Multiplier ((ZR)+X=Off)+Y=8x)+A=64x)+B=256x)
+- Disable EXP Share
+- Disable In-Battle Affection
+- Poketch Spawn (Up+Down=On Left=Off ZR=SetPkm)
+- Teach Any TM
+- Infinite Repel (R+A=On R+B=Off)
+- Infinite Safari (R+X=On R+Y=Off)
+- Infinite Radar/VS-Seeker Energy
+- Radar IV-Logic Fix
+- Unbreakable Radar Chain (ZL+L3=On ZL+R3=Off)
+- Radar Chain =101
+- Enable Spiritomb Tower
+- QwikLightstone
+- All Dig Spots
+- Unlimited Digging
+- Instant Egg Hatch
+- Nursery Instant Egg
+- Instant Honey Tree
+- Contest Auto Win
+- Perfect Badges
+- Poketch Spawn SP (ZR after =)
+- GOD MODE SP (On)
+- GOD MODE SP (Off)
+- Inf PP SP (On)
+- Inf PP SP (Off)
+- Disable Battle Affection SP (On)
+- Disable Battle Affection SP (Off)
+- Walk Through Walls SP (Hold L)
+- 6IV SP Left = OFF Right = ON
+- Item ++ BD (On)
+- Item ++ BD (Off)
+- Inf Money BD (On)
+- Inf Money BD (Off)
+- Shiny Pokemon BD (HOLD L)
+- Encounter Off BD
+- Encounter On BD
+- Poketch Spawn BD (ZR after =)
+- Encounter Male BD
+- Encounter Female BD
+- Encounter Genderless BD
+- Encounter Lv 1 BD
+- Encounter Lv 50 BD
+- Encounter Lv 100 BD
+- Encounter \#490 Manaphy
+- Enable Spiritomb Tower BD (On)
+- Enable Spiritomb Tower BD (Off)
+- Ignore Evolution Conditions BD (On)
+- Ignore Evolution Conditions BD (Off)
+- 100% Catch Rate BD (On)
+- 100% Catch Rate BD (Off)
+- Catch Trainer Pokemon BD (On)
+- Catch Trainer Pokemon BD (Off)
+- Unlock Fly Ability BD (On)
+- Unlock Fly Ability BD (Off)
+- Follow both Start & Anywhere BD
+- BP No Decrease BD (On)
+- BP No Decrease BD (Off)
+- Inf Safari Steps BD (On)
+- Inf Safari Steps BD (Off)
+- Inf Safari Balls BD (On)
+- Inf Safari Balls BD (Off)
+- Teach Any TM BD (On)
+- Teach Any TM BD (Off)
+- Fly Anywhere (On)
+- Fly Anywhere (Off)
+- Chain x101 BD (On)
+- Chain x101 BD (Off)
+- Inf Chain BD (On)
+- Inf Chain BD (Off)
+- Inf VS Seeker Energy BD
+- Inf Pokeradar Energy BD
+- Contest Auto Win BD (On)
+- Contest Auto Win (Off)
+- Contest Auto Star (On)
+- Contest Auto Star (Off)
+- Inf Repel BD (On)
+- Inf Repel BD (Off)
+- GOD MODE BD (On)
+- GOD MODE BD (Off)
+- Inf PP BD (On)
+- Inf PP BD (Off)
+- Disable Battle Affection BD (On)
+- Disable Battle Affection BD (Off)
+- x2 Player Speed BD (HOLD B)
+- Walk Through Walls BD (Hold L)
+- Unlimited Digging BD (On)
+- Unlimited Digging BD (Off)
+- Instant 40 Lightstones BD (On)
+- Instant 40 Lightstones BD (Off)
+- Inf Lightstone Timer BD (On)
+- Inf Lightstone Timer DB (Off)
+- All Dig Spots BD (On)
+- All Dig Spots BD (Off)
+- Instant Finish Dig {USE ONLY WITH LIGHTSTONE BONUS} BD (On)
+- Instant Finish Dig BD (Off)
+- Instant Egg Hatch BD (On)
+- Instant Egg Hatch BD (Off)
+- Nursery Instant Egg BD (On)
+- Nursery Instant Egg BD (Off)
+- Egg inherits 6IV from parents BD (On)
+- Egg inherits 6IV from parents BD (Off)
+- Allow Pokeball Inheriting from Ditto BD (On)
+- Allow Pokeball Inheriting from Ditto BD (Off)
+- Disable Nature Modifier Cheats BD
+- Always Adamant Nature Wild Pokemon BD
+- Always Bashful Nature Wild Pokemon BD
+- Always Bold Nature Wild Pokemon BD
+- Always Brave Nature Wild Pokemon BD
+- Always Calm Nature Wild Pokemon BD
+- Always Careful Nature Wild Pokemon BD
+- Always Docile Nature Wild Pokemon BD
+- Always Gentle Nature Wild Pokemon BD
+- Always Hardy Nature Wild Pokemon BD
+- Always Hasty Nature Wild Pokemon BD
+- Always Impish Nature Wild Pokemon BD
+- Always Jolly Nature Wild Pokemon BD
+- Always Lax Nature Wild Pokemon BD
+- Always Lonely Nature Wild Pokemon BD
+- Always Mild Nature Wild Pokemon BD
+- Always Modest Nature Wild Pokemon BD
+- Always Naive Nature Wild Pokemon BD
+- Always Naughty Nature Wild Pokemon BD
+- Always Quiet Nature Wild Pokemon BD
+- Always Quirky Nature Wild Pokemon BD
+- Always Rash Nature Wild Pokemon BD
+- Always Relaxed Nature Wild Pokemon BD
+- Always Sassy Nature Wild Pokemon BD
+- Always Serious Nature Wild Pokemon BD
+- Always Timid Nature Wild Pokemon BD
+- 6IV BD Left = OFF Right = ON
+
+</details>
+
+## 046D130F0873314A
+
+Credits: \[credits: SkyQueenfrom GBATemp\]
+
+<details><summary>67 cheats</summary>
+
+- 60 FPS
+- 30 FPS
+- 01\# Inf Party HP
+- HP not reduced (Off)
+- 02\# Instakill (ZR)
+- Instakill (off)
+- 03\# Inf PP
+- Inf PP (off)
+- 04\# Shiny Pokemon (HOLD L)
+- 05\# Items x99
+- Items x999 (off)
+- 06\# Max Money
+- Max Money (off)
+- 07\# Exp x4
+- Exp x4 (off)
+- 08\# Speed x2 (Press ZL)
+- Speed x2 (off)
+- 09\# Unlock Fly Ability
+- Unlock Fly Ability (off)
+- 10\# No Exp Share
+- No Exp Share (off)
+- 11\# Always Encounter (M) (Hold L)
+- (M) Always Encounter Turtwig
+- (M) Always Encounter Chimchar
+- (M) Always Encounter Piplup
+- 12\# Encounter code Eiffel (off)
+- Encounter code Bulbasaur
+- Encounter code Charmander
+- Encounter code Squirtle
+- Encounter code Turtwig
+- Encounter code Chimchar
+- Encounter code Piplup
+- Encounter code Arceus
+- Encounter code Dialga (Diamond)
+- Encounter code Palkia (Pearl)
+- 13\# 100%% Capture rate
+- 100%% Capture rate (off)
+- 14\# Walk Through Walls (Hold L)
+- 15\# Instant Egg Hatch
+- Instant Egg Hatch (Off)
+- 16\# Egg inherits 6IV from parents
+- Egg inherits 6IV from parents (Off)
+- 17\# Unlimited Digging
+- Unlimited Digging (Off)
+- 18\# Ignore Evolution Conditions
+- Ignore Evolution Conditions (Off)
+- 19\# Nursery Instant Egg
+- Nursery Instant Egg (Off)
+- 20\# Encounter
+- Encounter Pokedex number
+- Encounter Male
+- Encounter Female
+- Encounter Genderless
+- Encounter Lv 1
+- Encounter Lv 50
+- Encounter Lv 100
+- Encounter \#387 Turtwig
+- Encounter \#390 Chimchar
+- Encounter \#393 Piplup
+- Encounter \#490 Manaphy
+- Encounter \#493 Arceus
+- Encounter (Off)
+- 21\# Catch Trainer Pokemon
+- Catch Trainer Pokemon (Off)
+- 22\# PerfectnIV (Press L)
+- 23\# Instant 40 Lightstones
+- Instant 40 Lightstones (Off)
+
+</details>
+
+## 1284AB14C1477243
+
+Credits: fox
+
+<details><summary>175 cheats</summary>
+
+- 60 FPS
+- 30 FPS
+- 01\# Inf Party HP
+- HP not reduced (Off)
+- 02\# Instakill (ZR)
+- Instakill (off)
+- 03\# Inf PP
+- Inf PP (off)
+- 04\# Shiny Pokemon (HOLD L)
+- 05\# Items x99
+- Items x999 (off)
+- 06\# Max Money
+- Max Money (off)
+- 07\# Exp x4
+- Exp x4 (off)
+- 08\# Speed x2 (Press ZL)
+- Speed x2 (off)
+- 09\# Unlock Fly Ability
+- Unlock Fly Ability (off)
+- 10\# No Exp Share
+- No Exp Share (off)
+- 11\# Always Encounter (M) (Hold L)
+- (M) Always Encounter Turtwig
+- (M) Always Encounter Chimchar
+- (M) Always Encounter Piplup
+- 12\# Encounter code Eiffel (off)
+- Encounter code Bulbasaur
+- Encounter code Charmander
+- Encounter code Squirtle
+- Encounter code Turtwig
+- Encounter code Chimchar
+- Encounter code Piplup
+- Encounter code Arceus
+- Encounter code Dialga (Diamond)
+- Encounter code Palkia (Pearl)
+- 13\# 100%% Capture rate
+- 100%% Capture rate (off)
+- 14\# Walk Through Walls (Hold L)
+- 15\# Instant Egg Hatch
+- Instant Egg Hatch (Off)
+- 16\# Egg inherits 6IV from parents
+- Egg inherits 6IV from parents (Off)
+- 17\# Unlimited Digging
+- Unlimited Digging (Off)
+- 18\# Ignore Evolution Conditions
+- Ignore Evolution Conditions (Off)
+- 19\# Nursery Instant Egg
+- Nursery Instant Egg (Off)
+- 20\# Encounter
+- Encounter Pokedex number
+- Encounter Male
+- Encounter Female
+- Encounter Genderless
+- Encounter Lv 1
+- Encounter Lv 50
+- Encounter Lv 100
+- Encounter \#387 Turtwig
+- Encounter \#390 Chimchar
+- Encounter \#393 Piplup
+- Encounter \#490 Manaphy
+- Encounter \#493 Arceus
+- Encounter (Off)
+- 21\# Catch Trainer Pokemon
+- Catch Trainer Pokemon (Off)
+- 22\# PerfectnIV (Press L)
+- 23\# Instant 40 Lightstones
+- Instant 40 Lightstones (Off)
+- Max Pokedollars 1.1
+- Shiny Pokemon (HOLD L) 1.1
+- 999x Bonbons Rare 1.1
+- 999x All Balls 1.1
+- 999x Dream Ball 1.1
+- 999x Beast Ball 1.1
+- All Items 900-1
+- All Items 900-2
+- All Items 900-3
+- All Items 900-4
+- Item ++ SP (On)
+- Item ++ SP (Off)
+- Inf Money SP (On)
+- Inf Money SP (Off)
+- Shiny Pokemon SP (HOLD L)
+- Encounter Off SP (Off)
+- Encounter On SP (On)
+- Encounter Male SP
+- Encounter Female SP
+- Encounter Genderless SP
+- Encounter Lv 1 SP
+- Encounter Lv 50 SP
+- Encounter Lv 100 SP
+- Enable Spiritomb Tower SP (On)
+- Enable Spiritomb Tower SP (Off)
+- Ignore Evolution Conditions SP (On)
+- Ignore Evolution Conditions SP (Off)
+- 100% Catch Rate SP (On)
+- 100% Catch Rate SP (Off)
+- Catch Trainer Pokemon SP (On)
+- Catch Trainer Pokemon SP (Off)
+- Unlock Fly Ability SP (On)
+- Unlock Fly Ability SP (Off)
+- Follow both Start & Anywhere SP
+- Inf Safari Steps SP (On)
+- Inf Safari Steps SP (Off)
+- Inf Safari Balls SP (On)
+- Inf Safari Balls SP (Off)
+- Teach Any TM SP (On)
+- Teach Any TM SP (Off)
+- Fly Anywhere SP (On)
+- Fly Anywhere SP (Off)
+- Chain x101 SP (On)
+- Chain x101 SP (Off)
+- Inf Chain SP (On)
+- Inf Chain SP (Off)
+- Inf VS Seeker Energy SP
+- Inf Pokeradar Energy SP
+- Contest Auto Win SP(On)
+- Contest Auto Win SP(Off)
+- Contest Auto Star SP (On)
+- Contest Auto Star SP (Off)
+- Inf Repel SP (On)
+- Inf Repel SP (Off)
+- Instant Kill SP (Hold ZR)
+- BP No Decrease SP (On)
+- BP No Decrease SP (Off)
+- PP wont decrease SP (On)
+- PP wont decrease SP (Off)
+- Disable affection mechanics in battle SP (On)
+- Disable affection mechanics in battle SP (Off)
+- x2 Player Speed SP (HOLD B)
+- Walk Through Walls SP (Hold L)
+- Unlimited Digging SP (On)
+- Unlimited Digging SP (Off)
+- Instant 40 Lightstones SP (On)
+- Instant 40 Lightstones SP (Off)
+- Inf Lightstone Timer SP (On)
+- Inf Lightstone Timer SP (Off)
+- All Dig Spots SP (On)
+- All Dig Spots SP (Off)
+- Instant Finish Dig {USE ONLY WITH LIGHTSTONE BONUS} SP (On)
+- Instant Finish Dig SP (Off)
+- Nursery Instant Egg SP (On)
+- Nursery Instant Egg SP (Off)
+- Instant Egg Hatch SP (On)
+- Instant Egg Hatch SP (Off)
+- Egg inherits 6IV from parents SP (On)
+- Egg inherits 6IV from parents SP (Off)
+- Allow Pokeball Inheriting from Ditto SP (On)
+- Allow Pokeball Inheriting from Ditto SP (Off)
+- Disable Nature Modifier Cheats SP
+- Always Adamant Nature Wild Pokemon SP
+- Always Bashful Nature Wild Pokemon SP
+- Always Bold Nature Wild Pokemon SP
+- Always Brave Nature Wild Pokemon SP
+- Always Calm Nature Wild Pokemon SP
+- Always Careful Nature Wild Pokemon SP
+- Always Docile Nature Wild Pokemon SP
+- Always Gentle Nature Wild Pokemon SP
+- Always Hardy Nature Wild Pokemon SP
+- Always Hasty Nature Wild Pokemon SP
+- Always Impish Nature Wild Pokemon SP
+- Always Jolly Nature Wild Pokemon SP
+- Always Lax Nature Wild Pokemon SP
+- Always Lonely Nature Wild Pokemon SP
+- Always Mild Nature Wild Pokemon SP
+- Always Modest Nature Wild Pokemon SP
+- Always Naive Nature Wild Pokemon SP
+- Always Naughty Nature Wild Pokemon SP
+- Always Quiet Nature Wild Pokemon SP
+- Always Quirky Nature Wild Pokemon SP
+- Always Rash Nature Wild Pokemon SP
+- Always Relaxed Nature Wild Pokemon SP
+- Always Sassy Nature Wild Pokemon SP
+- Always Serious Nature Wild Pokemon SP
+- Always Timid Nature Wild Pokemon SP
+- 6IV Left = OFF/Right = ON 1.3.0
+
+</details>
+
+## 3C70CAE153DF0B4F
+
+Credits: SkyQueenfrom GBATemp
+
+<details><summary>67 cheats</summary>
+
+- 60 FPS
+- 30 FPS
+- 01\# Inf Party HP
+- HP not reduced (Off)
+- 02\# Instakill (ZR)
+- Instakill (off)
+- 03\# Inf PP
+- Inf PP (off)
+- 04\# Shiny Pokemon (HOLD L)
+- 05\# Items x99
+- Items x999 (off)
+- 06\# Max Money
+- Max Money (off)
+- 07\# Exp x4
+- Exp x4 (off)
+- 08\# Speed x2 (Press ZL)
+- Speed x2 (off)
+- 09\# Unlock Fly Ability
+- Unlock Fly Ability (off)
+- 10\# No Exp Share
+- No Exp Share (off)
+- 11\# Always Encounter (M) (Hold L)
+- (M) Always Encounter Turtwig
+- (M) Always Encounter Chimchar
+- (M) Always Encounter Piplup
+- 12\# Encounter code Eiffel (off)
+- Encounter code Bulbasaur
+- Encounter code Charmander
+- Encounter code Squirtle
+- Encounter code Turtwig
+- Encounter code Chimchar
+- Encounter code Piplup
+- Encounter code Arceus
+- Encounter code Dialga (Diamond)
+- Encounter code Palkia (Pearl)
+- 13\# 100%% Capture rate
+- 100%% Capture rate (off)
+- 14\# Walk Through Walls (Hold L)
+- 15\# Instant Egg Hatch
+- Instant Egg Hatch (Off)
+- 16\# Egg inherits 6IV from parents
+- Egg inherits 6IV from parents (Off)
+- 17\# Unlimited Digging
+- Unlimited Digging (Off)
+- 18\# Ignore Evolution Conditions
+- Ignore Evolution Conditions (Off)
+- 19\# Nursery Instant Egg
+- Nursery Instant Egg (Off)
+- 20\# Encounter
+- Encounter Pokedex number
+- Encounter Male
+- Encounter Female
+- Encounter Genderless
+- Encounter Lv 1
+- Encounter Lv 50
+- Encounter Lv 100
+- Encounter \#387 Turtwig
+- Encounter \#390 Chimchar
+- Encounter \#393 Piplup
+- Encounter \#490 Manaphy
+- Encounter \#493 Arceus
+- Encounter (Off)
+- 21\# Catch Trainer Pokemon
+- Catch Trainer Pokemon (Off)
+- 22\# PerfectnIV (Press L)
+- 23\# Instant 40 Lightstones
+- Instant 40 Lightstones (Off)
+
+</details>
+
+## 5D3A3B56321FFD4C
+
+<details><summary>2 cheats</summary>
+
+- 60 FPS
+- 30 FPS
+
+</details>
+
+## 609FAC97880FA04C
+
+Credits: James12
+
+<details><summary>116 cheats</summary>
+
+- 60 FPS
+- 30 FPS
+- Max Pokedollars 1.1
+- Shiny Pokemon (HOLD L) 1.1
+- 999x Bonbons Rare 1.1
+- 999x All Balls 1.1
+- 999x Dream Ball 1.1
+- 999x Beast Ball 1.1
+- All Items 900-1
+- All Items 900-2
+- All Items 900-3
+- All Items 900-4
+- Item ++ SP (On)
+- Item ++ SP (Off)
+- Inf Money SP (On)
+- Inf Money SP (Off)
+- Shiny Pokemon SP (HOLD L)
+- Encounter Off SP
+- Encounter On SP
+- Poketch Spawn SP (ZR after =)
+- Encounter Male SP
+- Encounter Female SP
+- Encounter Genderless SP
+- Encounter Lv 1 SP
+- Encounter Lv 50 SP
+- Encounter Lv 100 SP
+- Encounter \#490 Manaphy
+- Enable Spiritomb Tower SP (On)
+- Enable Spiritomb Tower SP (Off)
+- Ignore Evolution Conditions SP (On)
+- Ignore Evolution Conditions SP (Off)
+- 100% Catch Rate SP (On)
+- 100% Catch Rate SP (Off)
+- Catch Trainer Pokemon SP (On)
+- Catch Trainer Pokemon SP (Off)
+- Unlock Fly Ability SP (On)
+- Unlock Fly Ability SP (Off)
+- Follow both Start & Anywhere SP
+- BP No Decrease SP (On)
+- BP No Decrease SP (Off)
+- Inf Safari Steps SP (On)
+- Inf Safari Steps SP (Off)
+- Inf Safari Balls SP (On)
+- Inf Safari Balls SP (Off)
+- Teach Any TM SP (On)
+- Teach Any TM SP (Off)
+- Fly Anywhere SP (On)
+- Fly Anywhere SP (Off)
+- Chain x101 SP (On)
+- Chain x101 SP (Off)
+- Inf Chain SP (On)
+- Inf Chain SP (Off)
+- Inf VS Seeker Energy SP
+- Inf Pokeradar Energy SP
+- Contest Auto Win SP(On)
+- Contest Auto Win SP(Off)
+- Contest Auto Star SP (On)
+- Contest Auto Star SP (Off)
+- Inf Repel SP (On)
+- Inf Repel SP (Off)
+- GOD MODE SP (On)
+- GOD MODE SP (Off)
+- Inf PP SP (On)
+- Inf PP SP (Off)
+- Disable Battle Affection SP (On)
+- Disable Battle Affection SP (Off)
+- x2 Player Speed SP (HOLD B)
+- Walk Through Walls SP (Hold L)
+- Unlimited Digging SP (On)
+- Unlimited Digging SP (Off)
+- Instant 40 Lightstones SP (On)
+- Instant 40 Lightstones SP (Off)
+- Inf Lightstone Timer SP (On)
+- Inf Lightstone Timer SP (Off)
+- All Dig Spots SP (On)
+- All Dig Spots SP (Off)
+- Instant Finish Dig {USE ONLY WITH LIGHTSTONE BONUS} SP (On)
+- Instant Finish Dig SP (Off)
+- Instant Egg Hatch SP (On)
+- Instant Egg Hatch SP (Off)
+- Nursery Instant Egg SP (On)
+- Nursery Instant Egg SP (Off)
+- Egg inherits 6IV from parents SP (On)
+- Egg inherits 6IV from parents SP (Off)
+- Allow Pokeball Inheriting from Ditto SP (On)
+- Allow Pokeball Inheriting from Ditto SP (Off)
+- Disable Nature Modifier Cheats SP
+- Always Adamant Nature Wild Pokemon SP
+- Always Bashful Nature Wild Pokemon SP
+- Always Bold Nature Wild Pokemon SP
+- Always Brave Nature Wild Pokemon SP
+- Always Calm Nature Wild Pokemon SP
+- Always Careful Nature Wild Pokemon SP
+- Always Docile Nature Wild Pokemon SP
+- Always Gentle Nature Wild Pokemon SP
+- Always Hardy Nature Wild Pokemon SP
+- Always Hasty Nature Wild Pokemon SP
+- Always Impish Nature Wild Pokemon SP
+- Always Jolly Nature Wild Pokemon SP
+- Always Lax Nature Wild Pokemon SP
+- Always Lonely Nature Wild Pokemon SP
+- Always Mild Nature Wild Pokemon SP
+- Always Modest Nature Wild Pokemon SP
+- Always Naive Nature Wild Pokemon SP
+- Always Naughty Nature Wild Pokemon SP
+- Always Quiet Nature Wild Pokemon SP
+- Always Quirky Nature Wild Pokemon SP
+- Always Rash Nature Wild Pokemon SP
+- Always Relaxed Nature Wild Pokemon SP
+- Always Sassy Nature Wild Pokemon SP
+- Always Serious Nature Wild Pokemon SP
+- Always Timid Nature Wild Pokemon SP
+- 6IV SP Left = OFF Right = ON
+- Inf Party HP
+- HP not reduced (Off)
+- 02\# Instakill (ZR)
+
+</details>
+
+## D75246EC33C2F64B
+
+<details><summary>2 cheats</summary>
+
+- 60 FPS
+- 30 FPS
+
+</details>

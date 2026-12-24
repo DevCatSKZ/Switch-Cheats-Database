@@ -1,0 +1,18 @@
+{
+ "id": "01004D100C510000",
+ "name": "#KILLALLZOMBIES",
+ "publisher": "Fortell Games",
+ "released": "20190124",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "88ADD2CC1A8DDB4E",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money"
+   ]
+  }
+ ]
+}

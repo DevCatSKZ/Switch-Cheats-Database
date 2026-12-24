@@ -1,0 +1,28 @@
+{
+ "id": "0100D9C012900000",
+ "name": "Citizens Unite!: Earth x Space",
+ "publisher": "KEMCO",
+ "released": "20210128",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "2D4B46056FB686A5",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "*P1 HP 8888 Jericoss",
+    "*P1 HP Max 8888",
+    "*Money 88888888",
+    "*All item 1 8888",
+    "*All item 2 8888",
+    "*All item 3",
+    "*All item 4",
+    "*All item 5",
+    "*All item 6",
+    "*All item 3",
+    "*P1 HP Max 8888"
+   ]
+  }
+ ]
+}

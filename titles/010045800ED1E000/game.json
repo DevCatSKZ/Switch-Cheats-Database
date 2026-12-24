@@ -1,0 +1,21 @@
+{
+ "id": "010045800ED1E000",
+ "name": "真・女神転生Ⅲ NOCTURNE HD REMASTER",
+ "publisher": "アトラス",
+ "released": "20201029",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D809429F56D1CA44",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP/MP",
+    "Max Status",
+    "Inf HP/MP (After 2P)",
+    "Max Status (After 2P)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "0100A4401D164000",
+ "name": "Tales of Graces f Remastered",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20250116",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "F20FA237EF080F26",
+   "version": "1.0.2",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "master",
+    "glad 100000",
+    "fast level up",
+    "fast level up off",
+    "For info",
+    "glad read",
+    "exp read",
+    "nro ptr",
+    "end",
+    "glad 100000",
+    "action point full",
+    "action point full off",
+    "consumable qty 10",
+    "material qty 10",
+    "Off enable"
+   ]
+  }
+ ]
+}

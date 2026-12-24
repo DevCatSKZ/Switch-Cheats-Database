@@ -1,0 +1,23 @@
+{
+ "id": "0100A51013550000",
+ "name": "Death Tales",
+ "publisher": "Arcade Distillery",
+ "released": "20201203",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B4889E2FACBA7E5C",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Walk Through Walls (Hold L)",
+    "Speed Up",
+    "Inf SP",
+    "Moon Jump",
+    "Inf HP"
+   ]
+  }
+ ]
+}

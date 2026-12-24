@@ -1,0 +1,22 @@
+{
+ "id": "0100BD001EFC4000",
+ "name": "Ruthless Carnage Hotline",
+ "publisher": "VRCFORGE STUDIOS",
+ "released": "20240831",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "AD8C995C744F2801",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ammo no dec",
+    "mag1 100",
+    "gem x16",
+    "hp"
+   ]
+  }
+ ]
+}

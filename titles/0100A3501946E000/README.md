@@ -1,0 +1,620 @@
+# OCTOPATH TRAVELER II
+
+**Title ID:** `0100A3501946E000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `0D9649011312F62E` | 1.1.1 | 200 | [cheats/0D9649011312F62E.txt](cheats/0D9649011312F62E.txt) |
+| `65619A04B8A04B10` | 1.0.2 | 145 | [cheats/65619A04B8A04B10.txt](cheats/65619A04B8A04B10.txt) |
+| `BB891294DA55675E` | 1.0.2 | 214 | [cheats/BB891294DA55675E.txt](cheats/BB891294DA55675E.txt) |
+| `FDFA9A52DFA8D915` | 1.0.0 | 21 | [cheats/FDFA9A52DFA8D915.txt](cheats/FDFA9A52DFA8D915.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 0D9649011312F62E (v1.1.1)
+
+<details><summary>200 cheats</summary>
+
+- 60 FPS
+- 45 FPS
+- Default 30 FPS
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Default Disable Dynamic Resolution Scaling
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 70% (504p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 80% (576p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Handheld RRS 100% (720p)
+- Handheld RRS 150% (1080p)
+- Handheld RRS 200% (1440p)
+- Default Docked RRS 60% (648p)
+- Docked RRS 66.66% (720p)
+- Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Docked RRS 133.33% (1440p)
+- Docked RRS 200% (2160p)
+- Default Image Sharpening OFF
+- Image Sharpening ON x0.5
+- Image Sharpening ON x1.0
+- Default Don't Use TAAU
+- Use TAAU Stock (For Use With TAA & AA Medium)
+- Use TAAU Plus (For Use With TAA & AA Medium)
+- Default AA mode = FXAA (TAA OFF & Crash If TAAU ON)
+- AA mode = TAA (FXAA OFF & OK With TAAU ON)
+- AA OFF (Crash If TAAU ON)
+- AA Very Low (Crash If TAAU ON)
+- Default AA Low (Crash If TAAU ON)
+- AA Medium (OK With TAAU ON)
+- AA High (Crash If TAAU ON)
+- AA Very High (Crash If TAAU ON)
+- AA Max (Crash If TAAU ON)
+- Filtering Type-0 (Nearest)
+- Filtering Type-1 (Simple Bilinear)
+- Filtering Type-2 (Directional Blur)
+- Default Filtering Type-3 (Lanczos 2)
+- Filtering Type-4 (Lanczos 3)
+- Filtering Type-5 (Gaussian-Filtered)
+- Film Grain OFF
+- Default Film Grain ON
+- Vignette OFF
+- Default Vignette ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON x0.2
+- Motion Blur ON x0.5
+- Motion Blur ON x1.0
+- CHROM AB OFF
+- Default CHROM AB ON
+- Lens Flare OFF
+- Default Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Don't Use New Film Tone Mapper
+- Default Use New Film Tone Mapper
+- DOF OFF
+- Default DOF ON
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Shadow Distance x0.75
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- Default SSA0 OFF
+- SSA0 x0.5
+- SSA0 x1
+- SSA0 x1.5
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Bloom Medium
+- Bloom High
+- Default Bloom Very High
+- Detail Mode Low
+- Default Detail Mode Medium
+- Detail Mode High
+- Adaptive Exposure OFF
+- Default Adaptive Exposure ON
+- Foliage OFF (Experimental)
+- Default Foliage ON
+- Default Disable Fully Load Textures ASAP
+- Enable Fully Load Textures ASAP (Experimental)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a 60 FPS
+- № 1b 30 FPS
+- № 2. 9999 HP
+- № 3. 999 SP
+- № 4. Max BP
+- № 5. 999 ATK/DEF/MATK/MDEF/ACC/EVA/CON/AGI
+- № 6. Max Potentiality Action Point
+- № 7. 4x Money
+- № 8. Money does not decrease
+- № 9. 4x Exp
+- №10. 10x JP (Job Point)
+- №11. Items do not decrease
+- №12. 3x Movement Speed (Hold B)
+- №13. Whole Map Visited
+- №14. Ignore item requirements
+- №15. No Encounter (By Sly-Cooper) Hold ZL
+- №16. Party No KO
+- №17. Enemy No KO (Hold ZL)
+- №18. Tame Always Success
+- №19. Enable Business Support
+- №20. Party Full Power
+- №21. Auto Battle
+- №22. All Ability Open
+- №23. Fixed Encounter Rare Enemy
+- №24. All Attack Hit
+- №25. All Attack Critical
+- №26. Drop Rate Up
+- №27. Warrior can use all Learned Skills
+- №28. Hunter can provoke all Monsters
+- №29. Escape Always Success
+- №30. Random judgment always succeeds (e.g. Drop item)
+- №31. 100% Steal, LV0 Entreat, Zero-price Purchase
+- №32. 100% Allure, LV0 Guide, Zero-price Hire
+- №33. 100% Scrutinize, LV0 Inquire, Zero-price Bribery
+- №34. LV0 Assassinate/Mug/Challenge, Zero-dose Soothe
+- №35. Zero Items Befriend
+- №36. Repeatly Getting Pre-Order Bonus (Requires DLC)
+- №37a Bonus become Seven Armsmaster's Divine Weapons
+- №37b Bonus become Six Rusty Weapons
+- №37c Bonus become Six Tribe's Weapons
+- №37d Bonus become Seven Battle-Tested Armaments
+- №37e Bonus become Accursed Armor Set
+- №37f Bonus become Worthwhile Accessories
+- №37g Bonus become Six Soulstone (L)
+- №37h Bonus become Ten Rising Nut (L)
+- №37i Bonus become Other Useful Items
+- №36a Added Item become Lost Tribe's Blade
+- №36b Added Item become Lost Tribe's Spear
+- №36c Added Item become Lost Tribe's Dagger
+- №36d Added Item become Lost Tribe's Axe
+- №36e Added Item become Lost Tribe's Bow
+- №36f Added Item become Lost Tribe's Rod
+- №36g Added Item become Rusty's Sword
+- №36h Added Item become Rusty's Spear
+- №36i Added Item become Rusty's Blade
+- №36j Added Item become Rusty's Axe
+- №36k Added Item become Rusty's Bow
+- №36l Added Item become Rusty's Rod
+- №36m Added Item become Battle-Tested Blade
+- №36n Added Item become Battle-Tested Spear
+- №36o Added Item become Battle-Tested Dagger
+- №36p Added Item become Battle-Tested Axe
+- №36q Added Item become Battle-Tested Bow
+- №36r Added Item become Battle-Tested Staff
+- №36s Added Item become Battle-Tested Shield
+- №36t Added Item become Cursed Shield
+- №36u Added Item become Cursed Helm
+- №36v Added Item become Cursed Armor
+- №36w Added Item become Spurning Ribbon (NO\_ENCOUNTER)
+- №36x Added Item become Alluring Ribbon (ENCOUNTER\_UP)
+- №36y Added Item become Brooch of Joy (+EXP/+JP)
+- №36z Added Item become Blessing in Disguise (INVERSION\_MINUS\_PARAMETER)
+- №37a Added Item become Conqueror's Sword
+- №37b Added Item become Warload's Spear
+- №37c Added Item become Dancer's Blade
+- №37d Added Item become Lionheart's Axe
+- №37e Added Item become Hunter's Bow
+- №37f Added Item become Spiritlord's Rod
+- №37g Added Item become Wise King's Shield
+- Gold 1M
+- Level = 99 JP = 10000
+- item qty 99
+- off
+- hp1
+- ehp1
+- ZL ZR hp restore
+- ZL ZR atk x 4
+- ZL ZR skl max
+- ZL ZR Enemy HP 1
+
+</details>
+
+## 65619A04B8A04B10 (v1.0.2)
+
+<details><summary>145 cheats</summary>
+
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a 60 FPS
+- № 1b 30 FPS
+- № 2. 9999 HP
+- № 3. 999 SP
+- № 4. Max BP
+- № 5. 999 ATK/DEF/MATK/MDEF/ACC/EVA/CON/AGI
+- № 6. Max Potentiality Action Point
+- № 7. 5x Money
+- № 8. Money does not decrease
+- № 9. 4x Exp
+- №10. 10x JP (Job Point)
+- №11. Items do not decrease
+- №12. 3x Movement Speed (Hold B)
+- №13. Whole Map Visited
+- №14. Ignore item requirements
+- №15. No Encount (By SlyCooper) Hold ZL
+- №16. Party No KO
+- №17. Enemy No KO (Hold ZL)
+- №18. Tame Always Success
+- №19. Enable Business Support
+- №20. Party Full Power
+- №21. Auto Battle
+- №22. All Ability Open
+- №23. Fixed Encount Rare Enemy
+- №24. All Attack Hit
+- №25. All Attack Critical
+- №26. Drop Rate Up
+- №27. All Learn Ability Open
+- №28. All Invade Monster Open
+- №29. Escape Always Success
+- 60 FPS
+- 45 FPS
+- 30 FPS
+- 60 OLD FPS
+- 30 OLD FPS (Default)
+- VSync OFF
+- VSync ON (Default)
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Upscale Quality Type-2
+- Default Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Enable Dynamic Resolution
+- Default Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Default Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Default Handheld RRS 70% (504p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Docked RRS 50% (540p)
+- Default Docked RRS 66.6% (720p)
+- Docked RRS 80% (864)
+- Docked RRS 90% (972p)
+- Docked RRS 100% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- New Film OFF
+- Default New Film ON
+- Vignette OFF
+- Default Vignette ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Fog OFF
+- Default Fog ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Film Grain OFF
+- Default Film Grain ON
+- Chromatic Aberration OFF
+- Default Chromatic Aberration ON
+- Lens Flare OFF
+- Default Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- AA OFF
+- AA Very Low (Faster FXAA)
+- Default AA Low (FXAA)
+- AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- Default SSA0 OFF
+- SSA0 x0.5
+- SSA0 x1
+- SSA0 x2
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+- MASTER CODE (INCLUDES SHARE FUNCTIONS)
+- MASTER CODE (INCLUDES SHARE FUNCTIONS)
+- Master Code (includes share functions)
+- №12. 4x Movement Speed (Hold B)
+- № 9. 13x Exp
+- Item qty 99
+- Level = 99 JP = 10000
+- ZL ZR hp restore
+- ZL ZR atk x 4
+- ZL ZR skl max
+- ZL ZR Enemy HP 1
+- Off
+- Gold 1M
+- HP1 255
+- ehp
+
+</details>
+
+## BB891294DA55675E (v1.0.2)
+
+<details><summary>214 cheats</summary>
+
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a 60 FPS
+- № 1b 30 FPS
+- № 2. 9999 HP
+- № 3. 999 SP
+- № 4. Max BP
+- № 5. 999 ATK/DEF/MATK/MDEF/ACC/EVA/CON/AGI
+- № 6. Max Potentiality Action Point
+- № 7. 4x Money
+- № 8. Money does not decrease
+- № 9. 4x Exp
+- №10. 10x JP (Job Point)
+- №11. Items do not decrease
+- №12. 3x Movement Speed (Hold B)
+- №13. Whole Map Visited
+- №14. Ignore item requirements
+- №15. No Encount (By SlyCooper) Hold ZL
+- №16. Party No KO
+- №17. Enemy No KO (Hold ZL)
+- №18. Tame Always Success
+- №19. Enable Business Support
+- №20. Party Full Power
+- №21. Auto Battle
+- №22. All Ability Open
+- №23. Fixed Encount Rare Enemy
+- №24. All Attack Hit
+- №25. All Attack Critical
+- №26. Drop Rate Up
+- №27. All Learn Ability Open
+- №28. All Invade Monster Open
+- №29. Escape Always Success
+- 60 FPS
+- 45 FPS
+- 30 FPS
+- 60 OLD FPS
+- 30 OLD FPS (Default)
+- VSync OFF
+- VSync ON (Default)
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Upscale Quality Type-2
+- Default Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Enable Dynamic Resolution
+- Default Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Default Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Default Handheld RRS 70% (504p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Docked RRS 50% (540p)
+- Default Docked RRS 66.6% (720p)
+- Docked RRS 80% (864)
+- Docked RRS 90% (972p)
+- Docked RRS 100% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- New Film OFF
+- Default New Film ON
+- Vignette OFF
+- Default Vignette ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Fog OFF
+- Default Fog ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Film Grain OFF
+- Default Film Grain ON
+- Chromatic Aberration OFF
+- Default Chromatic Aberration ON
+- Lens Flare OFF
+- Default Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- AA OFF
+- AA Very Low (Faster FXAA)
+- Default AA Low (FXAA)
+- AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- Default SSA0 OFF
+- SSA0 x0.5
+- SSA0 x1
+- SSA0 x2
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+- MASTER CODE (INCLUDES SHARE FUNCTIONS)
+- MASTER CODE (INCLUDES SHARE FUNCTIONS)
+- Master Code (includes share functions)
+- №15. No Encounter (By Sly-Cooper) Hold ZL
+- №23. Fixed Encounter Rare Enemy
+- №27. Warrior can use all Learned Skills
+- №28. Hunter can provoke all Monsters
+- №30. 100% Item Drop Rate
+- №31. Success Steal Money or Item in Battle
+- №32. 100% Steal, LV0 Entreat, Zero-price Purchase
+- №33. 100% Allure, LV0 Guide, Zero-price Hire
+- №34. 100% Scrutinize, LV0 Inquire, Zero-price Bribery
+- №35. LV0 Assassinate/Mug/Challenge, Zero-dose Soothe
+- №36. Zero Items Befriend
+- №37. Repeatly Getting Pre-Order Bonus (Requires DLC)
+- №38a Bonus become Seven Armsmaster's Divine Weapons
+- №38b Bonus become Six Rusty Weapons
+- №38c Bonus become Six Tribe's Weapons
+- №38d Bonus become Seven Battle-Tested Armaments
+- №38e Bonus become Accursed Armor Set
+- №38f Bonus become Worthwhile Accessories
+- №38g Bonus become Six Soulstone (L)
+- №38h Bonus become Ten Rising Nut (L)
+- №38i Bonus become Other Useful Items
+- №30. Random judgment always succeeds (e.g. Drop item)
+- №31. 100% Steal, LV0 Entreat, Zero-price Purchase
+- №32. 100% Allure, LV0 Guide, Zero-price Hire
+- №33. 100% Scrutinize, LV0 Inquire, Zero-price Bribery
+- №34. LV0 Assassinate/Mug/Challenge, Zero-dose Soothe
+- №35. Zero Items Befriend
+- №36. Repeatly Getting Pre-Order Bonus (Requires DLC)
+- №37a Bonus become Seven Armsmaster's Divine Weapons
+- №37b Bonus become Six Rusty Weapons
+- №37c Bonus become Six Tribe's Weapons
+- №37d Bonus become Seven Battle-Tested Armaments
+- №37e Bonus become Accursed Armor Set
+- №37f Bonus become Worthwhile Accessories
+- №37g Bonus become Six Soulstone (L)
+- №37h Bonus become Ten Rising Nut (L)
+- №37i Bonus become Other Useful Items
+- №36a Added Item become Lost Tribe's Blade
+- №36b Added Item become Lost Tribe's Spear
+- №36c Added Item become Lost Tribe's Dagger
+- №36d Added Item become Lost Tribe's Axe
+- №36e Added Item become Lost Tribe's Bow
+- №36f Added Item become Lost Tribe's Rod
+- №36g Added Item become Rusty's Sword
+- №36h Added Item become Rusty's Spear
+- №36i Added Item become Rusty's Blade
+- №36j Added Item become Rusty's Axe
+- №36k Added Item become Rusty's Bow
+- №36l Added Item become Rusty's Rod
+- №36m Added Item become Battle-Tested Blade
+- №36n Added Item become Battle-Tested Spear
+- №36o Added Item become Battle-Tested Dagger
+- №36p Added Item become Battle-Tested Axe
+- №36q Added Item become Battle-Tested Bow
+- №36r Added Item become Battle-Tested Staff
+- №36s Added Item become Battle-Tested Shield
+- №36t Added Item become Cursed Shield
+- №36u Added Item become Cursed Helm
+- №36v Added Item become Cursed Armor
+- №36w Added Item become Spurning Ribbon (NO\_ENCOUNTER)
+- №36x Added Item become Alluring Ribbon (ENCOUNTER\_UP)
+- №36y Added Item become Brooch of Joy (+EXP/+JP)
+- №36z Added Item become Blessing in Disguise (INVERSION\_MINUS\_PARAMETER)
+- №37a Added Item become Conqueror's Sword
+- №37b Added Item become Warload's Spear
+- №37c Added Item become Dancer's Blade
+- №37d Added Item become Lionheart's Axe
+- №37e Added Item become Hunter's Bow
+- №37f Added Item become Spiritlord's Rod
+- №37g Added Item become Wise King's Shield
+- № 1b 60 FPS \#2
+- Gold 1M
+- Level = 99 JP = 10000
+- item qty 99
+- off
+- hp1
+- ehp1
+- ZL ZR hp restore
+- ZL ZR atk x 4
+- ZL ZR skl max
+- ZL ZR Enemy HP 1
+
+</details>
+
+## FDFA9A52DFA8D915 (v1.0.0)
+
+<details><summary>21 cheats</summary>
+
+- Lots of Moola ??
+- Max HP?
+- Max Burst(s)?
+- \#01. 000:00:00 Game Time
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a 60 FPS
+- № 1b 30 FPS
+- № 2. 9999 HP
+- № 3. 999 SP
+- № 4. Max BP
+- № 5. 999 ATK/DEF/MATK/MDEF/ACC/EVA/CON/AGI
+- № 6. Max Potentiality Action Point
+- № 7. 4x Money
+- № 8. Money does not decrease
+- № 9. 4x Exp
+- №10. 10x JP (Job Point)
+- №11. Items do not decrease
+- №12. 4x Movement Speed (Hold B)
+- №13. Whole Map Visited
+- №14. Bypass Trial Version Time limit
+
+</details>

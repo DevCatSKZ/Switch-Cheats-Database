@@ -1,0 +1,21 @@
+{
+ "id": "0100BE9007E7E000",
+ "name": "ICEY",
+ "publisher": "X.D. Network",
+ "released": "20180531",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "684A8D1AEBEB7845",
+   "version": "1.0.5",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf Barrier",
+    "Inf Money"
+   ]
+  }
+ ]
+}

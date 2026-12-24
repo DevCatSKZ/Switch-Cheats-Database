@@ -1,0 +1,20 @@
+{
+ "id": "0100DBE00C554000",
+ "name": "Bubsy: Paws on Fire!",
+ "publisher": "Atari",
+ "released": "20190829",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BE9B1BE2C3EB8846",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "1. Wool MAX",
+    "2. Wool MAX",
+    "3. Wool MAX"
+   ]
+  }
+ ]
+}

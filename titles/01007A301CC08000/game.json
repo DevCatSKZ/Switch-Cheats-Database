@@ -1,0 +1,20 @@
+{
+ "id": "01007A301CC08000",
+ "name": "Bad Chicken",
+ "publisher": "Coquibyte Games",
+ "released": "20240321",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "ACA9B1D2613EA359",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf.Energy",
+    "Inf.Bombs",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

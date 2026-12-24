@@ -1,0 +1,1420 @@
+# Xenoblade Chronicles™ 3
+
+**Title ID:** `010074F013262000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `82D187FE9EF9BE92` | 2.2.1 | 216 | [cheats/82D187FE9EF9BE92.txt](cheats/82D187FE9EF9BE92.txt) |
+| `0AE74B263D8AC3CF` | 2.1.1 | 172 | [cheats/0AE74B263D8AC3CF.txt](cheats/0AE74B263D8AC3CF.txt) |
+| `8E18600222CE90C2` | 2.0.0 | 80 | [cheats/8E18600222CE90C2.txt](cheats/8E18600222CE90C2.txt) |
+| `03EE3DBAC10CACB8` | 1.1.1 | 67 | [cheats/03EE3DBAC10CACB8.txt](cheats/03EE3DBAC10CACB8.txt) |
+| `16F4915DF864674D` | 1.1.0 | 120 | [cheats/16F4915DF864674D.txt](cheats/16F4915DF864674D.txt) |
+| `60887A25B6652991` | 1.0.0 | 130 | [cheats/60887A25B6652991.txt](cheats/60887A25B6652991.txt) |
+| `4F971CC669C78AC0` | ? | 80 | [cheats/4F971CC669C78AC0.txt](cheats/4F971CC669C78AC0.txt) |
+| `B6BE4A6B83D4F237` | ? | 318 | [cheats/B6BE4A6B83D4F237.txt](cheats/B6BE4A6B83D4F237.txt) |
+| `B76CD24AF02ACEA2` | ? | 157 | [cheats/B76CD24AF02ACEA2.txt](cheats/B76CD24AF02ACEA2.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 82D187FE9EF9BE92 (v2.2.1)
+
+<details><summary>216 cheats</summary>
+
+- Temporal Upsampling ON
+- Temporal Upsampling OFF
+- Handheld RRS 50% (272p)
+- Handheld RRS 66.66% (360p)
+- Handheld RRS 75% (408p)
+- Handheld RRS 88.8% (480p)
+- Default Handheld RRS 100% (544p)
+- Default Handheld RRS 113.33% (616p)
+- Default Handheld RRS 133.33% (720p)
+- Docked RRS 66.66% (480p)
+- Docked RRS 75% (544p)
+- Docked RRS 83.33% (600p)
+- Docked RRS 90% (648p)
+- Default Docked RRS 100% (720p)
+- Disable RRS Lock (Re-Enable D.R.S.)
+- www.imwmi.com
+- Invisible. - Open
+- Invisible. - OFF
+- 2x damage
+- 4x damage
+- 8x damage
+- damage reduction
+- Money 4x
+- money is not diminishing
+- auto-reply
+- No loss of HP
+- HP is not reduced
+- Must be evasive
+- Definitely evasive
+- Experience value 2 times
+- Experience value 4 times
+- Experience value 8 times
+- No reduction in SP points
+- Rank 1 Battle Unlocked
+- Professional experience 8 times
+- Professional experience 16 times
+- Professional experience 32 times
+- Full map pickup
+- Increased pickup range
+- Noppen coins don't cut it
+- All trinkets become 30
+- 4x the experience of discovering new locations
+- Increased block rate
+- Landmarks are open
+- Landmarks all on off
+- Rest stops all the way open. - Open
+- Rest stops all on, off
+- Moon jump (hold B)
+- Nullify fall damage
+- Move 1.5 times faster
+- Move 2 times faster
+- Move 3 times faster
+- Move 4 times faster
+- Movement speed. Restore
+- 5 times the points of the Great Demon Realm
+- Ether bottle refilled at once
+- Lucky Monster is a sure thing
+- Chain meter maximum
+- Battle Technique Fill Speed 2x
+- Battle Technique Fill Speed 4x
+- Battle Technique Fill Speed 6x
+- Battletech instantly completes the fill
+- Career level cap unlocked
+- Spirit Link won't overheat
+- Spiritual title linking level max
+- Infinity Sword Drawing Time∞
+- The link is overheating and won't release
+- The link is overheating and won't release off
+- Rapid increase in bonding points
+- No reduction in bond points (DLC)
+- Mark the tombstone of the titleholder
+- Marking the tombstone of the titleholder
+- Labeling of transmission lines and plants Open
+- Labeling of transmission lines and plants Off
+- Soul Hacking Rapid Reinforcement
+- The cooking effect lasts indefinitely
+- Unlocking the rest stop demotion feature
+- Challenge Mode gets crystals 4x
+- Lower exchange fees for clearing houses
+- Walking on the sand won't wash away
+- Scene damage nullification (hazard resistance)
+- Ignore the need for collection type tasks Open
+- Ignoring the need for collection-type tasks Off
+- Collection manuals can be registered directly
+- Collection manual closed (do not use before tutorial)
+- No materials required for modification of X device
+- Crafting a dish ignores the need for ingredients
+- Bead melting ignores material requirements
+- Weapon enhancement ignores material requirements
+- Battletech Unlocker Tool Unabated (DLC)
+- Treasure Pearl Unlocking Tool Unlimited (DLC)
+- Trinket Unlocking Tool Unabated (DLC)
+- Tethered Ability Growth Unlocking Tools Unabated
+- No forced switching of BGM when opening the menu
+- Restore Code (Use after unchecking any cheats below)
+- № 1a 50% Damage to Players
+- № 1b 25% Damage to Players ★
+- № 1c 12.5% Damage to Players
+- № 1d 6.25% Damage to Players
+- № 1e Zero Damage to Players
+- № 2a 2x Damage to Enemies
+- № 2b 5x Damage to Enemies ★
+- № 2c 13x Damage to Enemies
+- № 2d 34x Damage to Enemies
+- № 2e 9999999x Damage to Enemies
+- № 3a XP Multiplier (2x)
+- № 3b XP Multiplier (3x)
+- № 3c XP Multiplier (5x) ★
+- № 3d XP Multiplier (9x)
+- № 4a Class Rank Raising Rate (2x)
+- № 4b Class Rank Raising Rate (3x)
+- № 4c Class Rank Raising Rate (5x) ★
+- № 4d Class Rank Raising Rate (9x)
+- № 5a Locked Class Icon Filling Rate (2x)
+- № 5b Locked Class Icon Filling Rate (3x)
+- № 5c Locked Class Icon Filling Rate (5x) ★
+- № 5d Locked Class Icon Filling Rate (9x)
+- № 6. Class Ascension unlock (Break LV10 to LV20) ★
+- № 7a Items Pick up Distance (3x)
+- № 7b Items Pick up Distance (9x)
+- № 7c Items Pick up Distance (27x) ★
+- № 7d Items Pick up Distance (100x)
+- № 7e Items Pick up Distance (10000x)
+- № 8a Movement Speed (hold Y = 2x)
+- № 8b Movement Speed (hold Y = 3X)
+- № 8c Movement Speed (1.2x & hold Y = 5X) ★
+- № 8d Movement Speed (1.5x & hold Y = 10X)
+- № 8e Movement Speed (2x & hold Y = 20X)
+- № 9. Moon Jump (Hold B) ★
+- №10. Fall Damage -1 only ★
+- №11. No Cooldown Arts ★
+- №12. Max Arts Gauges ★
+- №13. Max Chain Attack Gauge ★
+- №14a Interlinking Heat keep Max
+- №14b Interlinking Heat keep Min
+- №14c Interlinking Normal without Over Heat ★
+- №15. Money does not reduce
+- №16. Soul Point (SP) Multiplier (4x) ★
+- №17. Soul Point (SP) no reduction ★
+- №18a Affinity Points Multiplier (3X)
+- №18b Affinity Points Multiplier (5X) ★
+- №18c Affinity Points Multiplier (8X)
+- №19a Items, Coins, Ether and Money multiplier (3X) ★
+- №19b Items, Coins, Ether and Money multiplier (5X)
+- №19c Items, Coins, Ether and Money multiplier (8X)
+- №20a Meal Effects Duration multiplier (3X)
+- №20b Meal Effects Duration multiplier (5X) ★
+- №20c Meal Effects Duration multiplier (8X)
+- №21. Nopon Coins no reduction and display 999 ★
+- №22. Ignore LVs Difference (Gain XP and ClassXP) ★
+- №23. Unlock all Classes
+- №24. No Quests Require Items ★
+- №25. Can change to any LV in Rest Spot ★
+- №26. Can use most Arts and Skills ★
+- №27. Complete the achievement of all Soul Hack Arts or Skills ★
+- №28. All Map Open ★
+- №29. All Unique Monsters are Dead (Graves Exist) ★
+- №30. Passing Locked or Dead Quests (HOLD L3)
+- №31. \#FIX\# Unlocked Class Icon cannot be Filled Fully
+- №32. \#FIX\# Set -Art of Flow- (ID\#3EF7) to 1
+- №33. \#FIX\# Clear Colony Iota Goods (ID\#868)
+- №19b Items, Coins, Ether and Money multiplier (6X)
+- №19c Items, Coins, Ether and Money multiplier (10X)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a 50% Damage to Players
+- № 1b 25% Damage to Players ★
+- № 1c 12.5% Damage to Players
+- № 1d 6.25% Damage to Players
+- № 1e Zero Damage to Players
+- № 2a 2x Damage to Enemies
+- № 2b 5x Damage to Enemies ★
+- № 2c 13x Damage to Enemies
+- № 2d 34x Damage to Enemies
+- № 2e 9999999x Damage to Enemies
+- № 3a XP Multiplier (2x)
+- № 4a Class Rank Raising Rate (2x)
+- № 4b Class Rank Raising Rate (3x)
+- № 4c Class Rank Raising Rate (5x) ★
+- № 4d Class Rank Raising Rate (9x)
+- № 5a Locked Class Icon Filling Rate (2x)
+- № 5b Locked Class Icon Filling Rate (3x)
+- № 5c Locked Class Icon Filling Rate (5x) ★
+- № 5d Locked Class Icon Filling Rate (9x)
+- № 6. Class Ascension unlock (Break LV10 to LV20) ★
+- № 7a Items Pick up Distance (3x)
+- № 7b Items Pick up Distance (9x)
+- № 7c Items Pick up Distance (27x) ★
+- № 7d Items Pick up Distance (100x)
+- № 7e Items Pick up Distance (10000x)
+- № 8c Movement Speed (1.2x & hold Y = 5X) ★
+- № 8d Movement Speed (1.5x & hold Y = 10X)
+- № 8e Movement Speed (2x & hold Y = 20X)
+- № 9. Moon Jump (Hold B) ★
+- №11. No Cooldown Arts ★
+- №12. Max Arts Gauges ★
+- №14a Interlinking Heat keep Max
+- №14b Interlinking Heat keep Min
+- №14c Interlinking Normal without Over Heat ★
+- №17. Soul Point (SP) no reduction ★
+- №18a Affinity Points Multiplier (3X)
+- №18b Affinity Points Multiplier (5X) ★
+- №18c Affinity Points Multiplier (8X)
+- №19a Items, Coins, Ether and Money multiplier (3X) ★
+- №19b Items, Coins, Ether and Money multiplier (5X)
+- №19c Items, Coins, Ether and Money multiplier (8X)
+- №20a Meal Effects Duration multiplier (3X)
+- №20b Meal Effects Duration multiplier (5X) ★
+- №20c Meal Effects Duration multiplier (8X)
+- №21. Nopon Coins no reduction and display 999 ★
+- №27. Complete the achievement of all Soul Hack Arts or Skills ★
+- №28. All Map Open ★
+- №30. Passing Locked or Dead Quests (HOLD L3)
+- №32. \#FIX\# Set -Art of Flow- (ID\#3EF7) to 1
+- №33. \#FIX\# Clear Colony Iota Goods (ID\#868)
+- № 8a Movement Speed (hold Y  2x)
+- № 8b Movement Speed (hold Y  3x)
+
+</details>
+
+## 0AE74B263D8AC3CF (v2.1.1)
+
+<details><summary>172 cheats</summary>
+
+- 60 FPS Gameplay + 30 FPS Cutscene + UI Speed Fix
+- Default 30 FPS
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (544p)
+- Handheld RRS 85% (616p)
+- Default Handheld RRS 100% (720p)
+- Docked RRS 66.66% (712p)
+- Docked RRS 75% (816p)
+- Docked RRS 83.33% (896p)
+- Docked RRS 90% (976p)
+- Default Docked RRS 100% (1080p)
+- Disable RRS Lock (Re-Enable D.R.S.)
+- 异度神剑3 v2.1.1 BY-怪盗B
+- 隐身 开
+- 隐身 关
+- 2倍伤害
+- 4倍伤害
+- 8倍伤害
+- 伤害还原
+- 金钱4倍
+- 金钱不减
+- 自动回复
+- HP不减 开
+- HP不减 关
+- 必定闪避 开
+- 必定闪避 关
+- 经验值2倍
+- 经验值4倍
+- 经验值8倍
+- SP点数不减
+- 职阶一战解锁
+- 职业经验8倍
+- 职业经验16倍
+- 职业经验32倍
+- 全图拾取 开
+- 全图拾取 关
+- 拾取范围增加
+- 诺彭硬币不减
+- 全饰品变为30个
+- 新地点发现经验4倍
+- 格挡率提升
+- 地标全开 开
+- 地标全开 关
+- 休息点全开 开
+- 休息点全开 关
+- 月跳（按住B）
+- 跌落伤害无效化
+- 移动速度1.5倍
+- 移动速度2.0倍
+- 移动速度3.0倍
+- 移动速度4.0倍
+- 移动速度 还原
+- 大魔境积分5倍
+- 以太瓶一次补满
+- 必出幸运怪物 开
+- 必出幸运怪物 关
+- 连锁计量表最大
+- 战技填充速度2倍
+- 战技填充速度4倍
+- 战技填充速度6倍
+- 战技瞬间完成填充
+- 职业等级上限解锁
+- 灵衔连结不会过热
+- 灵衔连结等级最大
+- 无限之剑拔刀时间∞
+- 灵衔连结过热不解除 开
+- 灵衔连结过热不解除 关
+- 羁绊点数快速增加
+- 羁绊点数不减（DLC）
+- 标记冠名者的墓碑 开
+- 标记冠名者的墓碑 关
+- 标记传输线和工厂 开
+- 标记传输线和工厂 关
+- 灵魂骇入快速强化
+- 料理效果无限持续
+- 解锁休息处降级功能
+- 挑战模式获得水晶4倍
+- 交换所兑换费用降低
+- 沙地上行走不会被冲走
+- 场景伤害无效（危险抗性）
+- 无视收集类任务需求 开
+- 无视收集类任务需求 关
+- 收集手册可直接登记
+- 收集手册关闭（教程前勿用）
+- 改造X装置时无需材料
+- 制作料理无视材料需求
+- 宝珠熔炼无视材料需求
+- 武器强化无视材料需求
+- 战技解锁工具不减（DLC）
+- 宝珠解锁工具不减（DLC）
+- 饰品解锁工具不减（DLC）
+- 牵绊能力成长解锁工具不减
+- Xenoblade 3 v2.1.1 BY-Weird B
+- Stealth On
+- Stealth Off
+- 2x damage
+- 4x damage
+- 8x damage
+- Damage Reduction
+- Money 4x
+- Money Not Reduced
+- Auto reply
+- HHP not decreasing On
+- HP not reduced Off
+- Definitely Dodge On
+- Definite Dodge Off
+- Experience Value 2x
+- Experience Value 4x
+- Experience value 8 times
+- SP Points Not Reduced
+- Rank One Battle Unlocked
+- Occupational experience 8 times
+- Occupational Experience 16x
+- Occupational Experience 32x
+- Full Map Pickup On
+- Full Map Pickup Off
+- Pickup Range Increased
+- Noppen coins not reduced
+- All trinkets become 30
+- New location 4x exp
+- Block Rate Increase
+- Landmarks All Open On
+- Landmarks All Open Off
+- Rest Stop Fully On
+- Rest Stop Fully Off
+- Moon Jump (Hold B)
+- fall damage nullified
+- Movement Speed 1.5x
+- Movement Speed 2.0x
+- Movement speed 3.0 times
+- Movement speed 4.0 times
+- Movement Speed Restore
+- 5 times the points of the Great Demon Realm
+- Ether Vials Refilled at Once
+- Lucky Monster On
+- Lucky Monster Off
+- Chain Meter Max
+- Battle Technique Fill Rate 2x
+- Battle Technique Filling Speed 4x
+- Battle Technique Filling Speed 6x
+- Battle Technique Instant Fill
+- Occupation Level Cap Unlocked
+- Spirit Link will not overheat
+- Link level maximized
+- Infinity Sword Draw Time ∞
+- Spirit link overheating not disengaged On
+- Spirit link overheating not disengaged off
+- Fast increase in bonding points
+- Tie Points Not Reduced (DLC）
+- Mark the Crowned One's Tombstone On
+- Marking the Tombstone of the Crowned Off
+- Marking Transmission Lines and Plants On
+- Marking Transmission Lines and Plants Off
+- Soul Hacking Quick Enhancement
+- Cooking effect lasts indefinitely
+- Unlock Resting Place Degradation Function
+- Challenge Mode Gets Crystals 4x
+- Reduced Exchange Fee for Clearing House
+- Walking on sand will not be washed away
+- Scene Damage Invalidated (Hazard Resistance）
+- Ignore Collection Class Quest Requirements On
+- Ignore Collection Class Quest Requirements Off
+- Collection manuals can be registered directly
+- Collection manual closed (do not use before tutorial)
+- No materials needed when remodeling X device
+- Ignore Material Requirement for Making Cuisine
+- Ignore Material Requirements for Pearl Melting
+- Weapon Enhancement Disregarding Material Requirements
+- Baobab Unlocking Tool Undiminished (DLC)
+- Trinket Unlocking Tool Undiminished (DLC)
+- Attachment Ability Growth Unlock Tool Undiminished
+
+</details>
+
+## 8E18600222CE90C2 (v2.0.0)
+
+<details><summary>80 cheats</summary>
+
+- 60 FPS Gameplay + 30 FPS Cutscene + UI Speed Fix v3
+- Default 30 FPS
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (544p)
+- Handheld RRS 85% (616p)
+- Default Handheld RRS 100% (720p)
+- Docked RRS 66.66% (712p)
+- Docked RRS 75% (816p)
+- Docked RRS 83.33% (896p)
+- Docked RRS 90% (976p)
+- Default Docked RRS 100% (1080p)
+- Disable RRS Lock (Re-Enable D.R.S.)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a 50% Damage to Players
+- № 1b 25% Damage to Players ★
+- № 1c 12.5% Damage to Players
+- № 1d 6.25% Damage to Players
+- № 1e Zero Damage to Players
+- № 2a 2x Damage to Enemies
+- № 2b 5x Damage to Enemies ★
+- № 2c 13x Damage to Enemies
+- № 2d 34x Damage to Enemies
+- № 2e 9999999x Damage to Enemies
+- № 3a XP Multiplier (2x)
+- № 3b XP Multiplier (3x)
+- № 3c XP Multiplier (5x) ★
+- № 3d XP Multiplier (9x)
+- № 4a Class Rank Raising Rate (2x)
+- № 4b Class Rank Raising Rate (3x)
+- № 4c Class Rank Raising Rate (5x) ★
+- № 4d Class Rank Raising Rate (9x)
+- № 5a Locked Class Icon Filling Rate (2x)
+- № 5b Locked Class Icon Filling Rate (3x)
+- № 5c Locked Class Icon Filling Rate (5x) ★
+- № 5d Locked Class Icon Filling Rate (9x)
+- № 6. Class Ascension unlock (Break LV10 to LV20) ★
+- № 7a Items Pick up Distance (3x)
+- № 7b Items Pick up Distance (9x)
+- № 7c Items Pick up Distance (27x) ★
+- № 7d Items Pick up Distance (100x)
+- № 7e Items Pick up Distance (10000x)
+- № 8a Movement Speed (hold Y = 2x)
+- № 8b Movement Speed (hold Y = 3X)
+- № 8c Movement Speed (1.2x & hold Y = 5X) ★
+- № 8d Movement Speed (1.5x & hold Y = 10X)
+- № 8e Movement Speed (2x & hold Y = 20X)
+- № 9. Moon Jump (Hold B) ★
+- №10. Fall Damage -1 only ★
+- №11. No Cooldown Arts ★
+- №12. Max Arts Gauges ★
+- №13. Max Chain Attack Gauge ★
+- №14a Interlinking Heat keep Max
+- №14b Interlinking Heat keep Min
+- №14c Interlinking Normal without Over Heat ★
+- №15. Money does not reduce
+- №16. Soul Point (SP) Multiplier (4x) ★
+- №17. Soul Point (SP) no reduction ★
+- №18a Affinity Points Multiplier (3X)
+- №18b Affinity Points Multiplier (5X) ★
+- №18c Affinity Points Multiplier (8X)
+- №19a Items, Coins, Ether and Money multiplier (3X) ★
+- №19b Items, Coins, Ether and Money multiplier (5X)
+- №19c Items, Coins, Ether and Money multiplier (8X)
+- №20a Meal Effects Duration multiplier (3X)
+- №20b Meal Effects Duration multiplier (5X) ★
+- №20c Meal Effects Duration multiplier (8X)
+- №21. Nopon Coins no reduction and display 999 ★
+- №22. Ignore LVs Difference (Gain XP and ClassXP) ★
+- №23. Unlock all Classes
+- №24. No Quests Require Items ★
+- №25. Can change to any LV in Rest Spot ★
+- №26. Can use most Arts and Skills ★
+- №27. Complete the achievement of all Soul Hack Arts or Skills ★
+- №28. All Map Open ★
+- №29. All Unique Monsters are Dead (Graves Exist) ★
+- №30. Passing Locked or Dead Quests (HOLD L3)
+- №31. \#FIX\# Unlocked Class Icon cannot be Filled Fully
+- №32. \#FIX\# Set -Art of Flow- (ID\#3EF7) to 1
+- №33. \#FIX\# Clear Colony Iota Goods (ID\#868)
+
+</details>
+
+## 03EE3DBAC10CACB8 (v1.1.1)
+
+<details><summary>67 cheats</summary>
+
+- \#01a 50% Damage to Players
+- \#01b 25% Damage to Players ★
+- \#01c 12.5% Damage to Players
+- \#01d 6.25% Damage to Players
+- \#01e Zero Damage to Players
+- \#02a 2x Damage to Enemies
+- \#02b 5x Damage to Enemies ★
+- \#02c 13x Damage to Enemies
+- \#02d 34x Damage to Enemies
+- \#02e 9999999x Damage to Enemies
+- \#03a XP Multiplier (2x)
+- \#03b XP Multiplier (3x)
+- \#03c XP Multiplier (5x) ★
+- \#03d XP Multiplier (9x)
+- \#04a Class Rank Raising Rate (2x)
+- \#04b Class Rank Raising Rate (3x)
+- \#04c Class Rank Raising Rate (5x) ★
+- \#04d Class Rank Raising Rate (9x)
+- \#05a Locked Class Icon Filling Rate (2x)
+- \#05b Locked Class Icon Filling Rate (3x)
+- \#05c Locked Class Icon Filling Rate (5x) ★
+- \#05d Locked Class Icon Filling Rate (9x)
+- \#06. Class Ascension unlock (Break LV10 to LV20) ★
+- \#07a Items Pick up Distance (3x)
+- \#07b Items Pick up Distance (9x)
+- \#07c Items Pick up Distance (27x) ★
+- \#07d Items Pick up Distance (100x)
+- \#07e Items Pick up Distance (10000x)
+- \#08a Movement Speed (hold Y = 2x)
+- \#08b Movement Speed (hold Y = 3X)
+- \#08c Movement Speed (1.2x & hold Y = 5X) ★
+- \#08d Movement Speed (1.5x & hold Y = 10X)
+- \#08e Movement Speed (2x & hold Y = 20X)
+- \#09. Moon Jump (Hold B) ★
+- \#10. Fall Damage -1 only ★
+- \#11. No Cooldown Arts ★
+- \#12. Max Arts Gauges ★
+- \#13. Max Chain Attack Gauge ★
+- \#14a Interlinking Heat keep Max
+- \#14b Interlinking Heat keep Min
+- \#14c Interlinking Normal without Over Heat ★
+- \#15. Money does not reduce
+- \#16. Soul Point (SP) Multiplier (4x) ★
+- \#17. Soul Point (SP) no reduction ★
+- \#18a Affinity Points Multiplier (3X)
+- \#18b Affinity Points Multiplier (5X) ★
+- \#18c Affinity Points Multiplier (8X)
+- \#19a Items, Coins, Ether and Money multiplier (3X) ★
+- \#19b Items, Coins, Ether and Money multiplier (5X)
+- \#19c Items, Coins, Ether and Money multiplier (8X)
+- \#20a Meal Effects Duration multiplier (3X)
+- \#20b Meal Effects Duration multiplier (5X) ★
+- \#20c Meal Effects Duration multiplier (8X)
+- \#21. Nopon Coins no reduction and display 999 ★
+- \#22. Ignore LVs Difference (Gain XP and ClassXP) ★
+- \#23. Unlock all Classes
+- \#24. No Quests Require Items ★
+- \#25. Can change to any LV in Rest Spot ★
+- \#26. Can use most Acts and Skills ★
+- \#27. Complete the achievement of all Soul Hack Arts or Skills ★
+- \#28. All Map Open ★
+- \#29. All Unique Monsters are Dead (Graves Exist) ★
+- \#30. Passing Locked or Dead Quests (HOLD L3)
+- @@ FIX @@ Unlocked Class Icon cannot be Filled Fully
+- @@ FIX @@ Set -Art of Flow- (ID\#3EF7) to 1
+- @@ FIX @@ Clear Colony Iota Goods (ID\#868)
+- Restore Code (use after uncheck any above cheats)
+
+</details>
+
+## 16F4915DF864674D (v1.1.0)
+
+<details><summary>120 cheats</summary>
+
+- \#01a 50% Damage to Players
+- \#01b 25% Damage to Players ★
+- \#01c 12.5% Damage to Players
+- \#01d 6.25% Damage to Players
+- \#01e Zero Damage to Players
+- \#02a 2x Damage to Enemies
+- \#02b 5x Damage to Enemies ★
+- \#02c 13x Damage to Enemies
+- \#02d 34x Damage to Enemies
+- \#02e 9999999x Damage to Enemies
+- \#03a XP Multiplier (2x)
+- \#03b XP Multiplier (3x)
+- \#03c XP Multiplier (5x) ★
+- \#03d XP Multiplier (9x)
+- \#04a Class Rank Raising Rate (2x)
+- \#04b Class Rank Raising Rate (3x)
+- \#04c Class Rank Raising Rate (5x) ★
+- \#04d Class Rank Raising Rate (9x)
+- \#05a Locked Class Icon Filling Rate (2x)
+- \#05b Locked Class Icon Filling Rate (3x)
+- \#05c Locked Class Icon Filling Rate (5x) ★
+- \#05d Locked Class Icon Filling Rate (9x)
+- \#06. Class Ascension unlock (Break LV10 to LV20) ★
+- \#07a Items Pick up Distance (3x)
+- \#07b Items Pick up Distance (9x)
+- \#07c Items Pick up Distance (27x) ★
+- \#07d Items Pick up Distance (100x)
+- \#07e Items Pick up Distance (10000x)
+- \#08a Movement Speed (hold Y = 2x)
+- \#08b Movement Speed (hold Y = 3X)
+- \#08c Movement Speed (1.2x & hold Y = 5X) ★
+- \#08d Movement Speed (1.5x & hold Y = 10X)
+- \#08e Movement Speed (2x & hold Y = 20X)
+- \#09. Moon Jump (Hold B) ★
+- \#10. Fall Damage -1 only ★
+- \#11. No Cooldown Arts ★
+- \#12. Max Arts Gauges ★
+- \#13. Max Chain Attack Gauge ★
+- \#14a Interlinking Heat keep Max
+- \#14b Interlinking Heat keep Min
+- \#14c Interlinking Normal without Over Heat ★
+- \#15. Money does not reduce
+- \#16. Soul Point (SP) Multiplier (4x) ★
+- \#17. Soul Point (SP) no reduction ★
+- \#18a Affinity Points Multiplier (3X)
+- \#18b Affinity Points Multiplier (5X) ★
+- \#18c Affinity Points Multiplier (8X)
+- \#19a Items, Coins, Ether and Money multiplier (3X) ★
+- \#19b Items, Coins, Ether and Money multiplier (5X)
+- \#19c Items, Coins, Ether and Money multiplier (8X)
+- \#20a Meal Effects Duration multiplier (3X)
+- \#20b Meal Effects Duration multiplier (5X) ★
+- \#20c Meal Effects Duration multiplier (8X)
+- \#21. Nopon Coins no reduction and display 999 ★
+- \#22. Ignore LVs Difference (Gain XP and ClassXP) ★
+- \#23. Unlock all Classes
+- \#24. No Quests Require Items ★
+- \#25. Can change to any LV in Rest Spot ★
+- \#26. Can use most Acts and Skills ★
+- \#27. Complete the achievement of all Soul Hack Arts or Skills ★
+- \#28. All Map Open ★
+- \#29. All Unique Monsters are Dead (Graves Exist) ★
+- \#30. Passing Locked or Dead Quests (HOLD L3)
+- @@ FIX @@ Unlocked Class Icon cannot be Filled Fully
+- @@ FIX @@ Set -Art of Flow- (ID\#3EF7) to 1
+- @@ FIX @@ Clear Colony Iota Goods (ID\#868)
+- Restore Code (use after uncheck any above cheats)
+- 60 FPS Gameplay + 30 FPS Cutscene v2
+- Default 30 FPS
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (544p)
+- Handheld RRS 85% (616p)
+- Default Handheld RRS 100% (720p)
+- Docked RRS 66.66% (712p)
+- Docked RRS 75% (816p)
+- Docked RRS 83.33% (896p)
+- Docked RRS 90% (976p)
+- Default Docked RRS 100% (1080p)
+- Disable RRS Lock (Re-Enable D.R.S.)
+- 01\# Inf HP
+- Inf HP off
+- 02\# Instant Kill
+- Instant Kill (off)
+- 03\# Instant Arts
+- Instant Arts (off)
+- 04\# Instant Chain Link
+- Instant Chain Link (off)
+- 05\# Super Speed (Press A)
+- Super Speed (off)
+- 06\# Inf Items
+- Inf Items (off)
+- 07\# Items 500 When Get
+- Items 500 When Get (off)
+- 08\# Auto Pickup (Kaito B)
+- Auto Pickup (Off)
+- 09\# Moon Jump (Hold B) (@Eiffel2018 )
+- Moon Jump (off)
+- 10\# No Fall damage
+- No Fall damage (off)
+- 11\# Max Money When opening Menu
+- Max Money When opening Menu (off)
+- 12\# Max Noppon coin and gold When opening Menu
+- Max Noppon coin and gold When opening Menu (off)
+- 13\# Max Ether When opening Menu
+- Max Ether When opening Menu (off)
+- 14\# Max SP When Use
+- Max SP When Use (off)
+- 15\# EXP x8
+- EXP x8 (off)
+- 16\# FriendShip Points Multiplier x8
+- FriendShip Points Multiplier (off)
+- 17\# Inf Interlink Duration
+- Inf Interlink Duration (off)
+- 18\# Class Unlocking Exp x256
+- Class Unlocking Exp (off)
+- 19\# Unlock Classes (Kaito B)
+- Unlock Classes (off)
+- 20\# The map is full of rare monsters (Kaito B)
+- The map is full of rare monsters (off)
+
+</details>
+
+## 60887A25B6652991 (v1.0.0)
+
+<details><summary>130 cheats</summary>
+
+- \#01a 50% Damage to Players
+- \#01b 25% Damage to Players ★
+- \#01c 12.5% Damage to Players
+- \#01d 6.25% Damage to Players
+- \#01e Zero Damage to Players
+- \#02a 2x Damage to Enemies
+- \#02b 5x Damage to Enemies ★
+- \#02c 13x Damage to Enemies
+- \#02d 34x Damage to Enemies
+- \#02e 9999999x Damage to Enemies
+- \#03a XP Multiplier (2x)
+- \#03b XP Multiplier (3x)
+- \#03c XP Multiplier (5x) ★
+- \#03d XP Multiplier (9x)
+- \#04a Class Rank Raising Rate (2x)
+- \#04b Class Rank Raising Rate (3x)
+- \#04c Class Rank Raising Rate (5x) ★
+- \#04d Class Rank Raising Rate (9x)
+- \#05a Locked Class Icon Filling Rate (2x)
+- \#05b Locked Class Icon Filling Rate (3x)
+- \#05c Locked Class Icon Filling Rate (5x) ★
+- \#05d Locked Class Icon Filling Rate (9x)
+- \#06. Class Ascension unlock (Break LV10 to LV20) ★
+- \#07a Items Pick up Distance (3x)
+- \#07b Items Pick up Distance (9x)
+- \#07c Items Pick up Distance (27x) ★
+- \#07d Items Pick up Distance (100x)
+- \#07e Items Pick up Distance (10000x)
+- \#08a Movement Speed (hold Y = 2x)
+- \#08b Movement Speed (hold Y = 3X)
+- \#08c Movement Speed (1.2x & hold Y = 5X) ★
+- \#08d Movement Speed (1.5x & hold Y = 10X)
+- \#08e Movement Speed (2x & hold Y = 20X)
+- \#09. Moon Jump (Hold B) ★
+- \#10. Fall Damage -1 only ★
+- \#11. No Cooldown Arts ★
+- \#12. Max Arts Gauges ★
+- \#13. Max Chain Attack Gauge ★
+- \#14a Interlinking Heat keep Max
+- \#14b Interlinking Heat keep Min
+- \#14c Interlinking Normal without Over Heat ★
+- \#15. Money does not reduce
+- \#16. Soul Point (SP) Multiplier (4x) ★
+- \#17. Soul Point (SP) no reduction ★
+- \#18a Affinity Points Multiplier (3X)
+- \#18b Affinity Points Multiplier (5X) ★
+- \#18c Affinity Points Multiplier (8X)
+- \#19a Items, Coins, Ether and Money multiplier (3X) ★
+- \#19b Items, Coins, Ether and Money multiplier (5X)
+- \#19c Items, Coins, Ether and Money multiplier (8X)
+- \#20a Meal Effects Duration multiplier (3X)
+- \#20b Meal Effects Duration multiplier (5X) ★
+- \#20c Meal Effects Duration multiplier (8X)
+- \#21. Nopon Coins no reduction and display 999 ★
+- \#22. Ignore LVs Difference (Gain XP and ClassXP) ★
+- \#23. Unlock all Classes
+- \#24. No Quests Require Items ★
+- \#25. Can change to any LV in Rest Spot ★
+- \#26. Can use most Acts and Skills ★
+- \#27. Complete the achievement of all Soul Hack Arts or Skills ★
+- \#28. All Map Open ★
+- \#29. All Unique Monsters are Dead (Graves Exist) ★
+- \#30. Passing Locked or Dead Quests (HOLD L3)
+- @@ FIX @@ Unlocked Class Icon cannot be Filled Fully
+- @@ FIX @@ Set -Art of Flow- (ID\#3EF7) to 1
+- @@ FIX @@ Clear Colony Iota Goods (ID\#868)
+- Restore Code (use after uncheck any above cheats)
+- Auto Loot
+- Skill No CD
+- 01\# Inf HP
+- Inf HP off
+- 02\# EXP x8
+- 02\# Instant Kill
+- Instant Kill (off)
+- 03\# EXP x8
+- EXP x8 (off)
+- 04\# Instant Talent Arts
+- Instant Talent Arts (off)
+- 05\# Super Speed
+- Super Speed (off)
+- 06\# Max Money When opening Menu
+- Max Money When opening Menu (off)
+- 2倍伤害
+- 4倍伤害
+- 8倍伤害
+- 伤害还原
+- 金钱不减
+- HP不减 开
+- HP不减 关
+- 经验值2倍
+- 经验值4倍
+- 经验值8倍
+- SP点数不减
+- 道具不减 开
+- 道具不减 关
+- 自动拾取 开
+- 自动拾取 关
+- 跳跃能力4倍
+- 跳跃能力还原
+- 移动速度提升
+- 移动速度还原
+- 连锁计量表最大
+- 战技CD快速填充
+- 灵衔连结不会过热
+- 料理时不消耗诺彭硬币
+- 熔炼无视诺彭硬币需求
+- 2xDMG
+- 4dmg
+- 8dmg
+- Damage Restoration
+- no money
+- HP no reduce on
+- HP does not decrease Off
+- 2 times the experience
+- 4 times the experience
+- 8 times the experience
+- SP points are not reduced
+- props are not reduced
+- No Props Off
+- Auto Pick On
+- Auto Pickup Off
+- 4 times the jumping ability
+- Restoration of jumping ability
+- Movement speed increased
+- Movement speed reset
+- chain meter max
+- Combat Skill CD Quick Fill
+- Links will not overheat
+- No Nopon Coins are consumed when cooking
+- Smelting ignores Nopon coin requirement
+
+</details>
+
+## 4F971CC669C78AC0
+
+<details><summary>80 cheats</summary>
+
+- 60 FPS Gameplay + 30 FPS Cutscene v2
+- Default 30 FPS
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (544p)
+- Handheld RRS 85% (616p)
+- Default Handheld RRS 100% (720p)
+- Docked RRS 66.66% (712p)
+- Docked RRS 75% (816p)
+- Docked RRS 83.33% (896p)
+- Docked RRS 90% (976p)
+- Default Docked RRS 100% (1080p)
+- Disable RRS Lock (Re-Enable D.R.S.)
+- \#01a 50% Damage to Players
+- \#01b ★ 25% Damage to Players
+- \#01c 12.5% Damage to Players
+- \#01d 6.25% Damage to Players
+- \#01e Zero Damage to Players
+- \#02a 2x Damage to Enemies
+- \#02b ★ 5x Damage to Enemies
+- \#02c 13x Damage to Enemies
+- \#02d 34x Damage to Enemies
+- \#02e 9999999x Damage to Enemies
+- \#03a XP Multiplier (2x)
+- \#03b XP Multiplier (3x)
+- \#03c ★ XP Multiplier (5x)
+- \#03d XP Multiplier (9x)
+- \#04a Class Rank Raising Rate (2x)
+- \#04b Class Rank Raising Rate (3x)
+- \#04c ★ Class Rank Raising Rate (5x)
+- \#04d Class Rank Raising Rate (9x)
+- \#05a Locked Class Icon Filling Rate (2x)
+- \#05b Locked Class Icon Filling Rate (3x)
+- \#05c ★ Locked Class Icon Filling Rate (5x)
+- \#05d Locked Class Icon Filling Rate (9x)
+- \#06. ★ Class Ascension unlock (Break LV10 to LV20)
+- \#07a Items Pick up Distance (3x)
+- \#07b Items Pick up Distance (9x)
+- \#07c ★ Items Pick up Distance (27x)
+- \#07d Items Pick up Distance (100x)
+- \#07e Items Pick up Distance (10000x)
+- \#08a Movement Speed (hold Y = 2x)
+- \#08b Movement Speed (hold Y = 3X)
+- \#08c ★ Movement Speed (1.2x & hold Y = 5X)
+- \#08d Movement Speed (1.5x & hold Y = 10X)
+- \#08e Movement Speed (2x & hold Y = 20X)
+- \#09. ★ Moon Jump (Hold B)
+- \#10. ★ Fall Damage -1 only
+- \#11. ★ No Cooldown Arts
+- \#12. ★ Max Arts Gauges
+- \#13. ★ Max Chain Attack Gauge
+- \#14a Interlinking Heat keep Max
+- \#14b Interlinking Heat keep Min
+- \#14c ★ Interlinking Normal without Over Heat
+- \#15. Money does not reduce
+- \#16. ★ Soul Point (SP) Multiplier (4x)
+- \#17. ★ Soul Point (SP) no reduction
+- \#18a Affinity Points Multiplier (3X)
+- \#18b ★ Affinity Points Multiplier (5X)
+- \#18c Affinity Points Multiplier (8X)
+- \#19a ★ Items, Coins, Ether and Money multiplier (3X)
+- \#19b Items, Coins, Ether and Money multiplier (5X)
+- \#19c Items, Coins, Ether and Money multiplier (8X)
+- \#20a Meal Effects Duration multiplier (3X)
+- \#20b ★ Meal Effects Duration multiplier (5X)
+- \#20c Meal Effects Duration multiplier (8X)
+- \#21. ★ Nopon Coins no reduction and display 999
+- \#22. ★ Ignore LVs Difference (Gain XP and ClassXP)
+- \#23. Unlock all Classes
+- \#24. ★ No Quests Require Items
+- \#25. ★ Can change to any LV in Rest Spot
+- \#26. ★ Can use most Acts and Skills
+- \#27. ★ Complete the achievement of all Soul Hack Arts or Skills
+- \#28. ★ All Map Open
+- \#29. ★ All Unique Monsters are Dead (Graves Exist)
+- \#30. Passing Locked or Dead Quests (HOLD L3)
+- @@ FIX @@ Unlocked Class Icon cannot be Filled Fully
+- @@ FIX @@ Set -Art of Flow- (ID\#3EF7) to 1
+- @@ FIX @@ Clear Colony Iota Goods (ID\#868)
+- Restore Code (use after uncheck any above cheats)
+
+</details>
+
+## B6BE4A6B83D4F237
+
+<details><summary>318 cheats</summary>
+
+- Xenoblade Chronicles 3 v2.1.0
+- invisibilidade ativada
+- Desativação furtiva
+- 2x dano
+- 4x dano
+- 8 vezes dano
+- Restauração de Danos
+- Dinheiro 4x
+- Dinheiro não diminui
+- resposta automática
+- HP não diminui em
+- HP não diminui
+- Deve esquivar aberto
+- Deve se esquivar
+- Valor da experiência dobrado
+- Valor da experiência 4 vezes
+- valor da experiência 8 vezes
+- Pontos SP não serão reduzidos
+- Batalha de classe desbloqueada
+- experiência ocupacional 8 vezes
+- Experiência profissional 16 vezes
+- Experiência profissional 32 vezes
+- Captura de imagem completa
+- Captura de imagem completa desligada
+- Alcance de captação aumentada
+- A moeda Nopon não diminui
+- Todos os acessórios se tornam 30
+- Nova experiência de descoberta de localização 4 vezes
+- Taxa de bloqueio aumentada
+- Marco totalmente aberto
+- Marco completo on off
+- Ponto de descanso totalmente aberto aberto
+- Ponto de interrupção totalmente ativado
+- Moon Jump (segure B)
+- Anular dano de queda
+- Velocidade de movimento 1,5 vezes
+- Velocidade de movimento 2,0 vezes
+- Velocidade de movimento 3,0 vezes
+- Velocidade de movimento 4,0 vezes
+- Reinicialização da velocidade de movimento
+- Reino do Grande Diabo aponta 5 vezes
+- A garrafa de éter é preenchida imediatamente
+- O monstro sortudo deve aparecer
+- Deve ser um monstro sortudo
+- máximo de metros de corrente
+- A velocidade de preenchimento da habilidade de combate é dobrada
+- A velocidade de preenchimento da habilidade de combate é 4 vezes
+- Velocidade de preenchimento de habilidade de combate 6 vezes
+- As habilidades de batalha são preenchidas instantaneamente
+- Limite de nível profissional desbloqueado
+- Link espiritual não vai superaquecer
+- Nível máximo de conexão do título espiritual
+- Tempo de saque da Espada Infinita ∞
+- O superaquecimento do link do título espiritual não é cancelado
+- O superaquecimento do link do título espiritual não é liberado
+- Pontos de ligação aumentam rapidamente
+- Os pontos de ligação aumentam rapidamente\] \[Os pontos de ligação não diminuem (DLC)
+- Marque a lápide do nomeador ON
+- Lápide de Mark Namer desligada
+- Marcar linhas de transmissão e plantas
+- Marcar Linha de Transmissão e Desativar a Planta
+- Aprimoramento rápido do Soul Hack
+- O efeito de cozimento dura indefinidamente
+- Desbloqueie a função de downgrade do local de descanso
+- Modo desafio para obter 4 vezes o cristal
+- Redução da taxa de câmbio
+- Andar na areia não será lavado
+- O dano da cena é inválido (resistência ao perigo)
+- Ignore os requisitos da tarefa de coleta em
+- Desativar os requisitos da tarefa de coleta
+- O manual de coleta pode ser registrado diretamente
+- Colete o manual fechado (não use antes do tutorial)
+- Não são necessários materiais ao modificar o dispositivo X
+- A criação de culinária ignora os requisitos de material
+- A fundição de esferas ignora os requisitos de material
+- O aprimoramento da arma ignora os requisitos de material
+- Ferramenta de desbloqueio de habilidades de combate inabalável (DLC)
+- Ferramenta de Desbloqueio Orb Inabalável (DLC)
+- Ferramenta de desbloqueio de acessórios inabalável (DLC)
+- A capacidade de aumento cresce e desbloqueia ferramentas inabaláveis
+- Xenoblade Chronicles 3 v2.1.0
+- Velocidade de movimento 3,0 vezes
+- 투명화 켜짐
+- 스텔스 끄기
+- 2배 데미지
+- 4배 데미지
+- 8배 데미지
+- 데미지 복구
+- 돈 4배
+- 돈이 줄어들지 않는다
+- 자동 응답
+- HP가 감소하지 않음
+- 열어야 피해야 함
+- 피해야 한다
+- 경험치 2배
+- 경험치 4배
+- 경험치 8배
+- SP 포인트가 감소하지 않음
+- 클래스 배틀 잠금 해제
+- 직업 경험 8회
+- 전문 경험 16회
+- 전문 경험 32회
+- 전체 이미지 픽업
+- 전체 이미지 픽업 끔
+- 픽업 범위 증가
+- 노폰 코인은 줄어들지 않습니다
+- 모든 장신구가 30개가 됨
+- 신규 위치 탐색 경험치 4회
+- 차단율 증가
+- 랜드마크 풀오픈
+- 랜드마크 풀 온오프
+- 휴게소 풀 오픈 오픈
+- 브레이크 포인트 풀 온 오프
+- 문 점프(B 누르고 있기)
+- 낙하 데미지 무효화
+- 이동속도 1.5배
+- 이동속도 2.0배
+- 이동속도 3.0배
+- 이동속도 4.0배
+- 이동속도 초기화
+- 대마왕 렐름 포인트 5배
+- 에테르 병이 한번에 채워짐
+- 행운의 몬스터가 나타나야 합니다
+- 행운의 몬스터임에 틀림없어
+- 체인 미터 맥시멈
+- 전투 스킬 채움 속도 2배 증가
+- 전투 스킬 충전 속도는 4배
+- 전투 스킬 충전 속도 6배
+- 전투 스킬 즉시 충전
+- 프로페셔널 레벨 캡 잠금 해제
+- 영적 링크는 과열되지 않습니다
+- 최대 영적 칭호 연결 레벨
+- 인피니티 소드 뽑기 시간 ∞
+- 영적 타이틀 링크 과열 시 해제되지 않음
+- 영적 제목 링크 과열이 풀리지 않음
+- 본드포인트 급상승
+- 결연 포인트가 감소하지 않습니다(DLC)
+- 네이머의 묘비 ON 표시
+- 마크 네이머의 묘비 해제
+- 표시 송전선 및 설비
+- 송전선 표시 및 플랜트 오프
+- 소울 핵 퀵 강화
+- 요리 효과 무한 지속
+- 휴게소 다운그레이드 기능 해제
+- 챌린지 모드에서 크리스탈 4회 획득
+- 환전 수수료 감면
+- 모래 위를 걸어도 씻겨 나가지 않는다
+- 장면 데미지 무효(위험 저항)
+- 수집 작업 요구 사항 무시
+- 수집 작업 요구사항 무시 해제
+- 수집매뉴얼 바로 등록 가능
+- 수집 매뉴얼 닫힘(튜토리얼 전에는 사용하지 마세요)
+- X-디바이스 개조 시 재료 불필요
+- 요리 제작 시 재료 요구 사항 무시
+- 오브 제련은 재료 요구 사항을 무시합니다.
+- 무기 강화는 재료 요구 사항을 무시합니다.
+- 전투 기술 잠금 해제 도구 Unabated(DLC)
+- 오브 잠금 해제 도구 Unabated (DLC)
+- 액세서리 잠금 해제 도구 Unabated (DLC)
+- 부스트 능력이 커지고 도구가 줄어들지 않음
+- Xenoblade Chronicles 3 v2.1.0 BY-괴도 B
+- invisibilidad activada
+- Desactivación sigilosa
+- 2x daño
+- 4x daño
+- 8x daño
+- Restauración de daños
+- Dinero 4x
+- El dinero no disminuye
+- Respuesta automatica
+- HP no disminuye en
+- HP no disminuye
+- Debe esquivar abierto
+- Debe esquivar
+- XP x2
+- XP x4
+- XP x8
+- Los puntos SP no se reducirán
+- Batalla de clases desbloqueada
+- experiencia profesional 8 veces
+- Experiência profissional 16 veces
+- experiencia profesional 32 veces
+- Captura de imagen completa
+- Captura de imagen completa desactivada
+- Aumento de la zona de captación
+- La moneda Nopon no disminuye
+- Todos los accesorios se convierten en 30
+- Nueva experiencia de descubrimiento de lugares x4
+- Aumento de la tasa de bloqueo
+- Marco totalmente abierto
+- Punto de desacnso totalmente abierto
+- Punto de interrupción totalmente activado
+- Moon Jump (manten pulsado B)
+- Anula el daño por caída
+- Velocidad de movimiento x1.5
+- Velocidad de movimiento x2
+- Velocidad de movimiento x3
+- Velocidad de movimiento x4
+- Restablecer la velocidad de movimiento
+- Reino del Gran Diablo apunta 5 veces
+- La botella de éter se llena inmediatamente
+- El monstruo de la suerte debe aparecer
+- Debes ser un monstruo con suerte
+- máximo de metros de cadena
+- La velocidad de llenado de la habilidad de combate se duplica
+- La velocidad de llenado de la habilidad de combate x4
+- La velocidad de llenado de la habilidad de combate x6
+- Las habilidades de combate se rellenan al instante
+- Límite de nivel profesional desbloqueado
+- El enlace espiritual no se recalentará
+- Nível máximo de Uroboro
+- Tiempo infinito de desenvainado de la espada ∞
+- El sobrecalentamiento del enlace del título espiritual no se cancela
+- El sobrecalentamiento del enlace del título espiritual no se libera
+- Los puntos de conexión aumentan rápidamente
+- Los puntos de conexión aumentan rápidamente\] \[Los puntos de conexión no disminuyen (DLC)
+- Marcar la lápida del nominador ON
+- La lápida de Mark Namer apagada
+- Marcar las líneas de transmisión y las plantas
+- Seleccione Línea de Transmisión y Desactivar Planta
+- Mejora rápida del Soul Hack
+- El efecto de cocción dura indefinidamente
+- Desbloquear la función de descenso de categoría de lugar de descanso
+- Modo desafío para conseguir 4 veces el cristal
+- Reducción del tipo de cambio
+- Caminar sobre la arena no será arrastrado
+- El daño de escena no es válido (resistencia al peligro)
+- Ignorar los requisitos de la tarea de recogida en
+- Desactivar los requisitos de las tareas de recogida
+- El manual de recogida puede registrarse directamente
+- Recoger el manual cerrado (no utilizar antes del tutorial)
+- No se necesitan materiales para modificar el dispositivo X
+- La creación culinaria ignora las necesidades materiales
+- La fundición de bolas ignora los requisitos de los materiales
+- La mejora del arma evita los requisitos de material
+- Herramienta de desbloqueo de habilidades de combate inquebrantable (DLC)
+- Herramienta de desbloqueo del orbe irrompible (DLC)
+- Herramienta de desbloqueo de accesorios inquebrantable (DLC)
+- Aumentar la capacidad y desbloquear herramientas irrompibles
+- invisibility on
+- Stealth Off
+- 2x damage
+- 4x damage
+- 8 times damage
+- Damage Restoration
+- Money 4x
+- Money does not decrease
+- automatic response
+- HP does not decrease on
+- HP does not decrease off
+- Must dodge open
+- Must dodge off
+- Experience value doubled
+- Experience value 4 times
+- experience value 8 times
+- SP points do not decrease
+- Class battle unlocked
+- occupational experience 8 times
+- Professional experience 16 times
+- Professional experience 32 times
+- Full image pick up
+- Full image pickup off
+- Pickup range increased
+- Nopon coin does not decrease
+- All accessories become 30
+- New location discovery experience 4 times
+- Block rate increased
+- Landmark full open
+- Landmark full on off
+- Rest point fully open open
+- Break point full on off
+- Moon Jump (hold B)
+- Nullify fall damage
+- Movement speed 1.5 times
+- Movement speed 2.0 times
+- Movement speed 3.0 times
+- Movement speed 4.0 times
+- Movement speed reset
+- Great Devil Realm Points 5 times
+- The ether bottle is filled at once
+- Lucky monster must appear
+- Must be a lucky monster off
+- chain meter maximum
+- Combat skill filling speed is doubled
+- Combat skill filling speed is 4 times
+- Combat skill filling speed 6 times
+- Battle skills are filled instantly
+- Professional Level Cap Unlocked
+- Spiritual link will not overheat
+- Maximum spiritual title connection level
+- Infinity Sword Draw Time ∞
+- Spiritual title link overheating does not cancel on
+- Spiritual title link overheating does not release off
+- Bond points increase rapidly
+- Bond points do not decrease (DLC)
+- Mark the Namer's Tombstone ON
+- Mark Namer's Tombstone Off
+- Mark transmission lines and plants on
+- Mark Transmission Line and Plant Off
+- Soul Hack Quick Enhancement
+- Cooking effect lasts indefinitely
+- Unlock rest place downgrade function
+- Challenge mode gets crystals 4 times
+- Exchange exchange fee reduction
+- Walking on sand will not be washed away
+- Scene damage is invalid (danger resistance)
+- Ignore collection task requirements on
+- Ignore collection task requirements off
+- Collection manual can be registered directly
+- Collect manual closed (do not use before tutorial)
+- No material required when modifying X-device
+- Creating cooking ignores material requirements
+- Orb smelting ignores material requirements
+- Weapon enhancement ignores material requirements
+- Combat Skills Unlock Tool Unabated (DLC)
+- Orb Unlock Tool Unabated (DLC)
+- Accessory Unlock Tool Unabated (DLC)
+- Boosting ability grows and unlocks tools unabated
+
+</details>
+
+## B76CD24AF02ACEA2
+
+<details><summary>157 cheats</summary>
+
+- 60 FPS Gameplay + 30 FPS Cutscene v2
+- Default 30 FPS
+- Disable DOF
+- Improved DOF
+- Improve Level of Detail
+- Remove Motion Blur
+- Remove Chromatic Aberration
+- Remove Outlines
+- 1080p
+- № 1a 50% Damage to Players
+- № 1b 25% Damage to Players ★
+- № 1c 12.5% Damage to Players
+- № 1d 6.25% Damage to Players
+- № 1e Zero Damage to Players
+- № 2a 2x Damage to Enemies
+- № 2b 5x Damage to Enemies ★
+- № 2c 13x Damage to Enemies
+- № 2d 34x Damage to Enemies
+- № 2e 9999999x Damage to Enemies
+- № 3a XP Multiplier (2x)
+- № 3b XP Multiplier (3x)
+- № 3c XP Multiplier (5x) ★
+- № 3d XP Multiplier (9x)
+- № 4a Class Rank Raising Rate (2x)
+- № 4b Class Rank Raising Rate (3x)
+- № 4c Class Rank Raising Rate (5x) ★
+- № 4d Class Rank Raising Rate (9x)
+- № 5a Locked Class Icon Filling Rate (2x)
+- № 5b Locked Class Icon Filling Rate (3x)
+- № 5c Locked Class Icon Filling Rate (5x) ★
+- № 5d Locked Class Icon Filling Rate (9x)
+- № 6. Class Ascension unlock (Break LV10 to LV20) ★
+- № 7a Items Pick up Distance (3x)
+- № 7b Items Pick up Distance (9x)
+- № 7c Items Pick up Distance (27x) ★
+- № 7d Items Pick up Distance (100x)
+- № 7e Items Pick up Distance (10000x)
+- № 8a Movement Speed (hold Y = 2x)
+- № 8b Movement Speed (hold Y = 3X)
+- № 8c Movement Speed (1.2x & hold Y = 5X) ★
+- № 8d Movement Speed (1.5x & hold Y = 10X)
+- № 8e Movement Speed (2x & hold Y = 20X)
+- № 9. Moon Jump (Hold B) ★
+- №10. Fall Damage -1 only ★
+- №11. No Cooldown Arts ★
+- №12. Max Arts Gauges ★
+- №13. Max Chain Attack Gauge ★
+- №14a Interlinking Heat keep Max
+- №14b Interlinking Heat keep Min
+- №14c Interlinking Normal without Over Heat ★
+- №15. Money does not reduce
+- №16. Soul Point (SP) Multiplier (4x) ★
+- №17. Soul Point (SP) no reduction ★
+- №18a Affinity Points Multiplier (3X)
+- №18b Affinity Points Multiplier (5X) ★
+- №18c Affinity Points Multiplier (8X)
+- №19a Items, Coins, Ether and Money multiplier (3X) ★
+- №19b Items, Coins, Ether and Money multiplier (5X)
+- №19c Items, Coins, Ether and Money multiplier (8X)
+- №20a Meal Effects Duration multiplier (3X)
+- №20b Meal Effects Duration multiplier (5X) ★
+- №20c Meal Effects Duration multiplier (8X)
+- №21. Nopon Coins no reduction and display 999 ★
+- №22. Ignore LVs Difference (Gain XP and ClassXP) ★
+- №23. Unlock all Classes
+- №24. No Quests Require Items ★
+- №25. Can change to any LV in Rest Spot ★
+- №26. Can use most Acts and Skills ★
+- №27. Complete the achievement of all Soul Hack Arts or Skills ★
+- №28. All Map Open ★
+- №29. All Unique Monsters are Dead (Graves Exist) ★
+- №30. Passing Locked or Dead Quests (HOLD L3)
+- №31. \#FIX\# Unlocked Class Icon cannot be Filled Fully
+- №32. \#FIX\# Set -Art of Flow- (ID\#3EF7) to 1
+- №33. \#FIX\# Clear Colony Iota Goods (ID\#868)
+- Restore Code (Use after unchecking any cheats below)
+- 60 FPS Gameplay + 30 FPS Cutscene v2.0.0
+- № 1a 50% Damage to Players
+- № 1b 25% Damage to Players ★
+- № 1c 12.5% Damage to Players
+- № 1d 6.25% Damage to Players
+- № 1e Zero Damage to Players
+- № 2a 2x Damage to Enemies
+- № 2b 5x Damage to Enemies ★
+- № 2c 13x Damage to Enemies
+- № 2d 34x Damage to Enemies
+- № 2e 9999999x Damage to Enemies
+- № 3a XP Multiplier (2x)
+- № 3b XP Multiplier (3x)
+- № 3c XP Multiplier (5x) ★
+- № 3d XP Multiplier (9x)
+- № 4a Class Rank Raising Rate (2x)
+- № 4b Class Rank Raising Rate (3x)
+- № 4c Class Rank Raising Rate (5x) ★
+- № 4d Class Rank Raising Rate (9x)
+- № 5a Locked Class Icon Filling Rate (2x)
+- № 5b Locked Class Icon Filling Rate (3x)
+- № 5c Locked Class Icon Filling Rate (5x) ★
+- № 5d Locked Class Icon Filling Rate (9x)
+- № 6. Class Ascension unlock (Break LV10 to LV20) ★
+- № 7a Items Pick up Distance (3x)
+- № 7b Items Pick up Distance (9x)
+- № 7c Items Pick up Distance (27x) ★
+- № 7d Items Pick up Distance (100x)
+- № 7e Items Pick up Distance (10000x)
+- № 8a Movement Speed (hold Y = 2x)
+- № 8b Movement Speed (hold Y = 3X)
+- № 8c Movement Speed (1.2x & hold Y = 5X) ★
+- № 8d Movement Speed (1.5x & hold Y = 10X)
+- № 8e Movement Speed (2x & hold Y = 20X)
+- № 9. Moon Jump (Hold B) ★
+- №10. Fall Damage -1 only ★
+- №11. No Cooldown Arts ★
+- №12. Max Arts Gauges ★
+- №13. Max Chain Attack Gauge ★
+- №14a Interlinking Heat keep Max
+- №14b Interlinking Heat keep Min
+- №14c Interlinking Normal without Over Heat ★
+- №15. Money does not reduce
+- №16. Soul Point (SP) Multiplier (4x) ★
+- №17. Soul Point (SP) no reduction ★
+- №18a Affinity Points Multiplier (3X)
+- №18b Affinity Points Multiplier (5X) ★
+- №18c Affinity Points Multiplier (8X)
+- №19a Items, Coins, Ether and Money multiplier (3X) ★
+- №19b Items, Coins, Ether and Money multiplier (5X)
+- №19c Items, Coins, Ether and Money multiplier (8X)
+- №20a Meal Effects Duration multiplier (3X)
+- №20b Meal Effects Duration multiplier (5X) ★
+- №20c Meal Effects Duration multiplier (8X)
+- №21. Nopon Coins no reduction and display 999 ★
+- №22. Ignore LVs Difference (Gain XP and ClassXP) ★
+- №23. Unlock all Classes
+- №24. No Quests Require Items ★
+- №25. Can change to any LV in Rest Spot ★
+- №26. Can use most Arts and Skills ★
+- №27. Complete the achievement of all Soul Hack Arts or Skills ★
+- №28. All Map Open ★
+- №29. All Unique Monsters are Dead (Graves Exist) ★
+- №30. Passing Locked or Dead Quests (HOLD L3)
+- №31. \#FIX\# Unlocked Class Icon cannot be Filled Fully
+- №32. \#FIX\# Set -Art of Flow- (ID\#3EF7) to 1
+- №33. \#FIX\# Clear Colony Iota Goods (ID\#868)
+- Disable Chain Attack BGM v2.0.0
+- Disable Pause Menu BGM v2.0.0
+- Disable Rest Spot BGM v2.0.0
+- 1080p v2.0.0
+- 1404p v2.0.0
+- Emu Scaler Enabler v2.0.0 Ryujinx
+- Disable DOF v2.0.0
+- Improved DOF v2.0.0
+- Improve Level of Detail v2.0.0
+- Remove Motion Blur v2.0.0
+- Disable Chromatic Aberration v2.0.0
+- Remove Outlines v2.0.0
+- 60FPS Future Reedemed v2.0.0
+- 60fps wip 2 v2.0.0
+
+</details>

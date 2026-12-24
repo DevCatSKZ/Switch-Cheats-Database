@@ -1,0 +1,20 @@
+{
+ "id": "01000AC011588000",
+ "name": "Thy Sword",
+ "publisher": "Ratalaika Games",
+ "released": "20200515",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AE9902F06D93BFEB",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Inf Hp Jericoss",
+    "*Inf Arrows 8",
+    "*Inf Hp"
+   ]
+  }
+ ]
+}

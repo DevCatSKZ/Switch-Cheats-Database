@@ -1,0 +1,20 @@
+{
+ "id": "0100FFB015C6E000",
+ "name": "Mystik Belle Enchanted Edition",
+ "publisher": "Last Dimension",
+ "released": "20210909",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "93EB061008CD762B",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Moonjump Jericoss v 1.0.0",
+    "*HP",
+    "*Moonjump"
+   ]
+  }
+ ]
+}

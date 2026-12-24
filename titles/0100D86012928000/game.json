@@ -1,0 +1,23 @@
+{
+ "id": "0100D86012928000",
+ "name": "Up Cliff Drive",
+ "publisher": "11Sheep",
+ "released": "20200724",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "2D3C44AD39AAFD46",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Gasoline",
+    "Max Engine",
+    "Max Grip",
+    "Max Suspension",
+    "Inf Turbo",
+    "Max Money"
+   ]
+  }
+ ]
+}

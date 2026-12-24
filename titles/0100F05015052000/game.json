@@ -1,0 +1,51 @@
+{
+ "id": "0100F05015052000",
+ "name": "Rise of the Third Power",
+ "publisher": "DANGEN Entertainment",
+ "released": "20220210",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D25000FA1BD13D9B",
+   "version": "1.0.3",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "HP No Decrease",
+    "HP No Decrease Off",
+    "MP Max",
+    "MP Max Off",
+    "Combo Bar Not Decrease",
+    "Combo Bar Not Decrease Off",
+    "Exhaustion Not Rise",
+    "Exhaustion Not Rise Off",
+    "Coins x4 when Selling",
+    "Coins x4 when Selling Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "9941FF76A54112F0",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "HP No Decrease",
+    "HP No Decrease Off",
+    "MP Max",
+    "MP Max Off",
+    "Coins x4 when Selling",
+    "Coins x4 when Selling Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Exhaustion Not Rise",
+    "Exhaustion Not Rise Off",
+    "Combo Bar Not Decrease",
+    "Combo Bar Not Decrease Off",
+    "Made by: jhmiller"
+   ]
+  }
+ ]
+}

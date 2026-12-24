@@ -1,0 +1,19 @@
+{
+ "id": "0100F0C011A68000",
+ "name": "Tales from the Borderlands",
+ "publisher": "Take-Two Interactive",
+ "released": "20210323",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "818C98B885460561",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60FPS",
+    "30FPS (Default)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100B1A0066DC000",
+ "name": "Volgarr the Viking",
+ "publisher": "Crazy Viking",
+ "released": "20171005",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A2AD2E750B402FAC",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "dpad left",
+    "dpad right",
+    "Gold 1K",
+    "Won't die unless drop into wrong place",
+    "Invincible unless drop into wrong place"
+   ]
+  }
+ ]
+}

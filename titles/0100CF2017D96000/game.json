@@ -1,0 +1,31 @@
+{
+ "id": "0100CF2017D96000",
+ "name": "Snow Bros. Nick & Tom Special",
+ "publisher": "Clear River Games",
+ "released": "20220519",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "4922DDA955241209",
+   "version": null,
+   "cheats": 3,
+   "credits": "Crypy45",
+   "names": [
+    "P1 Invincible",
+    "P1 LStick Has PowerUp",
+    "P1 Infinite Lives"
+   ]
+  },
+  {
+   "id": "863B5FDF46072A46",
+   "version": null,
+   "cheats": 3,
+   "credits": "Mike35",
+   "names": [
+    "P1 Invincible",
+    "P1 LStick Has PowerUp",
+    "P1 Infinite Lives"
+   ]
+  }
+ ]
+}

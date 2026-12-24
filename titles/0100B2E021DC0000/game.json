@@ -1,0 +1,53 @@
+{
+ "id": "0100B2E021DC0000",
+ "name": "GIGASWORD",
+ "publisher": "Akupara Games",
+ "released": "20251113",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "970AEDD5E3FAA1F4",
+   "version": "1.1.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Inf.Ore",
+    "Inf.HP",
+    "Mana Bar 1 Full",
+    "Mana Bar 2 Full",
+    "Inf.Keys",
+    "Inf.Grand Keys",
+    "Emerald Gemstone",
+    "Ametyst Gemstone",
+    "Ruby Gemstone",
+    "Charge Attack",
+    "Astral Band",
+    "Nocturne Wing",
+    "Inf.All Feathers",
+    "Original Code by ネオ•グランゾン"
+   ]
+  },
+  {
+   "id": "DBD2D487678FFD50",
+   "version": "1.0.4",
+   "cheats": 14,
+   "credits": "Breeze beta99 GIGASWORD 1.0.4 TID: 0100B2E021DC0000 BID: DBD2D487678FFD50",
+   "names": [
+    "HP",
+    "Mana",
+    "Skill",
+    "Small Key",
+    "Big Key",
+    "Emerald Feathers",
+    "Max Money",
+    "Moon Jump (ZR+B)",
+    "Emerald Gemstone",
+    "Amethyst Gemstone",
+    "Ruby Gemstone",
+    "Charge Attack",
+    "Astral Band",
+    "Nocturne Wing"
+   ]
+  }
+ ]
+}

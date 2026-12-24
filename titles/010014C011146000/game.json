@@ -1,0 +1,77 @@
+{
+ "id": "010014C011146000",
+ "name": "Subnautica: Below Zero - Nintendo Switch™ 2 Edition",
+ "publisher": "Unknown Worlds Entertainment",
+ "released": "20260217",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "5B050C55B8264040",
+   "version": "1.23.55063",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "37C4F29A7406F44D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "59B2B2C35979A146",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "90BBAF36DD244C48",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# Inf Oxygen",
+    "02# No Cold",
+    "03# Inf Food",
+    "04# Inf Water",
+    "05# Infinite Batterypower",
+    "06# No Damage",
+    "07# Unlock All Blueprints",
+    "08# Ignore Craftingmaterial",
+    "09# Increase Swimspeed",
+    "10# Instant Craft",
+    "11# Instant Scan",
+    "12# Ignore Building Materials"
+   ]
+  },
+  {
+   "id": "EA42275C4211A045",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

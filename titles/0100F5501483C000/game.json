@@ -1,0 +1,28 @@
+{
+ "id": "0100F5501483C000",
+ "name": "Rift Adventure",
+ "publisher": "QUByte Interactive",
+ "released": "20210916",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "05E742A660D46B42",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Double Jumps",
+    "Inf. Dashes/Bombs",
+    "Inf. Health (AMS only)",
+    "Inf. Ammo (Krinis)",
+    "Insta Kill",
+    "Max Coins",
+    "R Increase Coins +100 (AMS only)",
+    "- SXOS Version -",
+    "Inf. Health",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

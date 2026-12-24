@@ -1,0 +1,29 @@
+{
+ "id": "0100F6D00D83E000",
+ "name": "SteamWorld Quest: Hand of Gilgamech",
+ "publisher": "Thunderful",
+ "released": "20190425",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D1E6EA9384C3674B",
+   "version": "1.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "money 999999",
+    "10 card points,only working in the battele ,press R+L"
+   ]
+  },
+  {
+   "id": "A3179FEF84570923",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "999999 Infinite Coins",
+    "Armily 9999 Hp"
+   ]
+  }
+ ]
+}

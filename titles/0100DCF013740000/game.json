@@ -1,0 +1,21 @@
+{
+ "id": "0100DCF013740000",
+ "name": "Nickelodeon All-Star Brawl",
+ "publisher": "Game Mill",
+ "released": "20211005",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "96637D97114249AE",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "1p invincible",
+    "hit range normal",
+    "hit range 1.25x",
+    "1p invincible"
+   ]
+  }
+ ]
+}

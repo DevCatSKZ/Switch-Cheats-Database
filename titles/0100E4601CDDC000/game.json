@@ -1,0 +1,25 @@
+{
+ "id": "0100E4601CDDC000",
+ "name": "MAID OF THE DEAD",
+ "publisher": "qureate",
+ "released": "20240215",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A49A06662341B3F8",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Made by jhmiller",
+    "P 1m",
+    "HP full",
+    "XP x10",
+    " time x8",
+    "Off enable"
+   ]
+  }
+ ]
+}

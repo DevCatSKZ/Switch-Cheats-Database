@@ -1,0 +1,24 @@
+{
+ "id": "0100AF300D2E8000",
+ "name": "Arcade Archives TIME PILOT",
+ "publisher": "HAMSTER",
+ "released": "20190411",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0A43EF9DDC07DD2B",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Invincibility",
+    "1P Inf.Lives",
+    "Stage Boss Immedately",
+    "2P Inf.Lives",
+    "Select Stage(0=1,62=99)",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

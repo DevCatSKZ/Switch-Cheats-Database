@@ -1,0 +1,18 @@
+{
+ "id": "0100DF200B24C000",
+ "name": "Assault Android Cactus+",
+ "publisher": "Witch Beam",
+ "released": "20190308",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7AD47BA04885EB42",
+   "version": "1.1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Main Battery unlimited"
+   ]
+  }
+ ]
+}

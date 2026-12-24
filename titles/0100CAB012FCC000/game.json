@@ -1,0 +1,30 @@
+{
+ "id": "0100CAB012FCC000",
+ "name": "Dungeon Limbus",
+ "publisher": "TROOOZE",
+ "released": "20201228",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "73E570746ED6AA41",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "*Inf Hp 888 Jericoss",
+    "*Inf Mp 888",
+    "*Sword 888",
+    "*Shield 888",
+    "*Foot 88",
+    "*Level 88",
+    "Max Key (Hold Minus)",
+    "Max Status",
+    "Inf HP",
+    "Inf Dash",
+    "Speed Up",
+    "Inf MP",
+    "Max Gold (Hold Minus)"
+   ]
+  }
+ ]
+}

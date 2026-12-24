@@ -1,0 +1,25 @@
+{
+ "id": "0100A1400C9D6000",
+ "name": "デーモンクリスタル",
+ "publisher": "レジスタ",
+ "released": "20181220",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "46EFCAE09E6C9747",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Bomb",
+    "Inf Key",
+    "Inf Master Key",
+    "Time Stop",
+    "All Item",
+    "Stage Clear (Hold ZL)",
+    "All Item"
+   ]
+  }
+ ]
+}

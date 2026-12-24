@@ -1,0 +1,36 @@
+{
+ "id": "010076B0101A0000",
+ "name": "YesterMorrow",
+ "publisher": "Blowfish Studios",
+ "released": "20201105",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "99F9D4269E90B84E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "HP Max",
+    "Moonjump"
+   ]
+  },
+  {
+   "id": "BD98F25704EC9447",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Hearts Unlimited @merlin555",
+    "Moon Jump @TomSwitch",
+    "Heart @jericoss",
+    "Invincible",
+    "Walk through Walls (Hold ZL)",
+    "Max LIfe",
+    "Speed Up",
+    "Moon Jump",
+    "Inf Life"
+   ]
+  }
+ ]
+}

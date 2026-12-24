@@ -1,0 +1,20 @@
+{
+ "id": "0100CA9002322000",
+ "name": "SteamWorld Dig 2",
+ "publisher": "Thunderful",
+ "released": "20170921",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A6A50D6081B0C317",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible"
+   ]
+  }
+ ]
+}

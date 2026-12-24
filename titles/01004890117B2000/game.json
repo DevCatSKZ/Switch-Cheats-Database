@@ -1,0 +1,30 @@
+{
+ "id": "01004890117B2000",
+ "name": "A Short Hike",
+ "publisher": "Whippoorwill",
+ "released": "20200818",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "871A5F971B929D4E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (Hold ZR)"
+   ]
+  },
+  {
+   "id": "9BEE2F79A2BA9347",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Walk Through Walls (Hold ZR)2",
+    "Moon Jump",
+    "Walk Through Walls (Hold ZR)"
+   ]
+  }
+ ]
+}

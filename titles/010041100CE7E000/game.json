@@ -1,0 +1,57 @@
+{
+ "id": "010041100CE7E000",
+ "name": "Lovecraft´s Untold Stories",
+ "publisher": "Fulqrum Publishing",
+ "released": "20190510",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "603713F56498A749",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "No Damage on",
+    "buy/sell to get max info money on",
+    "buy/sell to get max info money off",
+    "No Damage off"
+   ]
+  },
+  {
+   "id": "06A06F7F844B3048",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "buy/sell to get max info money on",
+    "Unlimited SP",
+    "Unlimited Money",
+    "Fast walking speed",
+    "No Damage on",
+    "buy/sell to get max info money off",
+    "Unlimited HP",
+    "Freeze amount on key slot 1",
+    "No Damage off",
+    "Ammo no reload",
+    "Freeze amount on key slot 3",
+    "Freeze amount on key slot 2",
+    "Unlimited Info",
+    "Freeze amount on key slot 5",
+    "Freeze amount on key slot 4"
+   ]
+  },
+  {
+   "id": "39E84E8CA98F7445",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "buy/sell to get max info money on",
+    "buy/sell to get max info money off",
+    "No Death",
+    "No Damage off",
+    "No Damage on"
+   ]
+  }
+ ]
+}

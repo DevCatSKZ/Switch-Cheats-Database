@@ -1,0 +1,23 @@
+{
+ "id": "0100A3D016ACC000",
+ "name": "Valis: The Fantasm Soldier Collection",
+ "publisher": "Edia",
+ "released": "20220210",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "F0E71BF7EB56937B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Valis III Infinite HP",
+    "Valis III Infinite MP",
+    "Valis III Infinite Lives",
+    "Valis III Full Red Bar",
+    "Valis III Infinite Time",
+    "ZR+A Moonjump"
+   ]
+  }
+ ]
+}

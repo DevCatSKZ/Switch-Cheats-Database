@@ -1,0 +1,20 @@
+{
+ "id": "0100D90011534000",
+ "name": "Arcade Archives SUNSETRIDERS",
+ "publisher": "HAMSTER",
+ "released": "20200611",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "814BB22A30CB2D84",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible (OFF:ZL)",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

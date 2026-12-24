@@ -1,0 +1,18 @@
+{
+ "id": "0100719017488000",
+ "name": "Andro Dunos 2",
+ "publisher": "MAXIMUM ENT FRANCE",
+ "released": "20220324",
+ "regions": "AU/EU/HK/JP/KR",
+ "builds": [
+  {
+   "id": "010027A017744000",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Shields"
+   ]
+  }
+ ]
+}

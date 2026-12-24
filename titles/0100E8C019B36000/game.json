@@ -1,0 +1,19 @@
+{
+ "id": "0100E8C019B36000",
+ "name": "Simonas Requiem",
+ "publisher": "Team Simona",
+ "released": "20221208",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E4EF84202DB9AB94",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp",
+    "exp"
+   ]
+  }
+ ]
+}

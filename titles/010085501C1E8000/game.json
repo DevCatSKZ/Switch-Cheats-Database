@@ -1,0 +1,21 @@
+{
+ "id": "010085501C1E8000",
+ "name": "The Legend of Legacy HD Remastered レジェンド オブ レガシー HDリマスター",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20240201",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "5196468225ED9401",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ohk",
+    "hp sp full",
+    "gold 1m",
+    "Off enable"
+   ]
+  }
+ ]
+}

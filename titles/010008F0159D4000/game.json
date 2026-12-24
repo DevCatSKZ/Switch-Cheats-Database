@@ -1,0 +1,24 @@
+{
+ "id": "010008F0159D4000",
+ "name": "The Pale Beyond",
+ "publisher": "Fellow Traveller",
+ "released": "20231006",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "80A3291BD375A396",
+   "version": "1.0.00",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "food=100",
+    "fuel=100",
+    "dcorum=100",
+    "dog=14",
+    "Off enable",
+    "qty 99 when the game set qty",
+    "Off enable"
+   ]
+  }
+ ]
+}

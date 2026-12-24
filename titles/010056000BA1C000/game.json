@@ -1,0 +1,19 @@
+{
+ "id": "010056000BA1C000",
+ "name": "Fobia",
+ "publisher": "Eugene Lazebny",
+ "released": "20190801",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C1E79C256BDF6E41",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Walk Through Walls (Hold ZR)",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

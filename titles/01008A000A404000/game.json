@@ -1,0 +1,22 @@
+{
+ "id": "01008A000A404000",
+ "name": "The Lost Child",
+ "publisher": "NIS America",
+ "released": "20180619",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C7209AEDA44B0447",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Red",
+    "Infinite Blue",
+    "Infinite Pink orbs",
+    "Infinite yen"
+   ]
+  }
+ ]
+}

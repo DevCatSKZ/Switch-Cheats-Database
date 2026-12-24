@@ -1,0 +1,19 @@
+{
+ "id": "010091D01597C000",
+ "name": "Arkanoid - Eternal Battle",
+ "publisher": "Microids",
+ "released": "20221027",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0023AAEA7F1446F9",
+   "version": "1.1.14",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Live no dec (Retro and Neo)",
+    "off"
+   ]
+  }
+ ]
+}

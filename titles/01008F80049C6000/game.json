@@ -1,0 +1,27 @@
+{
+ "id": "01008F80049C6000",
+ "name": "Unepic",
+ "publisher": "unepic fran",
+ "released": "20171215",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E7C9870159C6877F",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "9999 arcane essence",
+    "9999 red essence",
+    "9999 green essence",
+    "9999 gold essence",
+    "9999 yellow essence",
+    "9999 crystal essence",
+    "Maximum money",
+    "9999 blue essence",
+    "99999 experience",
+    "9999 blue essence"
+   ]
+  }
+ ]
+}

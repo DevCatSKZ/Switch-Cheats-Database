@@ -1,0 +1,98 @@
+{
+ "id": "010042D00D900000",
+ "name": "LEGO® Star Wars™: The Skywalker Saga",
+ "publisher": "WB Games",
+ "released": "20220405",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EC593A5F9552100A",
+   "version": "1.10.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Mastercode",
+    "01# Can Afford upgrades",
+    "02# Inf Health",
+    "03# Instant Kill",
+    "04# Studs Multiplier",
+    "05# Inf Race Time",
+    "06# Inf ProtonTorpedo",
+    "07# Moonjump (Press B)"
+   ]
+  },
+  {
+   "id": "5F13BF9EDD2C1C1A",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  },
+  {
+   "id": "9BBB7D896E153DA5",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Minimize Resolution (Disables D Res)",
+    "Minimize Resolution OFF (Re-enables D Res)"
+   ]
+  },
+  {
+   "id": "C090F63A748D29E8",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Minimize Resolution (Disables D Res)",
+    "Minimize Resolution OFF (Re-enables D Res)"
+   ]
+  },
+  {
+   "id": "C6901CE5426C704A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Minimize Resolution (Disables D Res)",
+    "Minimize Resolution OFF (Re-enables D Res)"
+   ]
+  },
+  {
+   "id": "FD65326219EC426C",
+   "version": null,
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Mastercode",
+    "01# Can Afford upgrades",
+    "Can Afford upgrades (off)",
+    "02# Inf Health",
+    "Inf Health (off)",
+    "03# Instant Kill",
+    "Instant Kill (off)",
+    "04# Studs Multiplier",
+    "Studs Multiplier (off)",
+    "05# Inf Race Time",
+    "Inf Race Time (off)",
+    "06# Inf ProtonTorpedo",
+    "Inf ProtonTorpedo (off)",
+    "07# Moonjump (Press B)",
+    "60 FPS",
+    "Default 30 FPS",
+    "Minimize Resolution (Disables D Res)",
+    "Minimize Resolution OFF (Re-enables D Res)",
+    "Mastercode"
+   ]
+  }
+ ]
+}

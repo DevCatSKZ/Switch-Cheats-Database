@@ -1,0 +1,27 @@
+{
+ "id": "010027700FD2E000",
+ "name": "Decay of Logos",
+ "publisher": "Amplify Creations",
+ "released": "20191128",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B77B17D7A517384F",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "HP by jhmiller",
+    "HP Off by jhmiller",
+    "Stamina by jhmiller",
+    "Stamina Off by jhmiller",
+    "Arrows by jhmiller",
+    "Arrows Off by jhmiller",
+    "Lullaberries by jhmiller",
+    "Lullaberries Off by jhmiller"
+   ]
+  }
+ ]
+}

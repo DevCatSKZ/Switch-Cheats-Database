@@ -1,0 +1,27 @@
+{
+ "id": "0100BAF0259CC000",
+ "name": "The Knights of the Cross",
+ "publisher": "LongYou Game",
+ "released": "20260326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CB78CD408169E207",
+   "version": "1.0.15",
+   "cheats": 10,
+   "credits": "ranma99vn",
+   "names": [
+    "master code",
+    "hp inf",
+    "energy inf",
+    "charged full each turn",
+    "free shopping",
+    "exp x4",
+    "exp x8",
+    "exp x16",
+    "ohk",
+    "master code"
+   ]
+  }
+ ]
+}

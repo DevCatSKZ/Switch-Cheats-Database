@@ -1,0 +1,20 @@
+{
+ "id": "0100BE80097FA000",
+ "name": "Arcade Archives 10-Yard Fight",
+ "publisher": "HAMSTER",
+ "released": "20180502",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "24B914A613DD2511",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Time",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

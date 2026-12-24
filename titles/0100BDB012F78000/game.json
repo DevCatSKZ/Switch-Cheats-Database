@@ -1,0 +1,26 @@
+{
+ "id": "0100BDB012F78000",
+ "name": "Drunken Fist",
+ "publisher": "eastasiasoft",
+ "released": "20201223",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "D8E7A91F33E3728F",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "ZR bladder empty",
+    "ZR drunkenness",
+    "ZR 5 hearts",
+    "Speed Up",
+    "Inf Alcohol",
+    "Urine Irresistible",
+    "Inf Heart",
+    "Inf Stamina",
+    "Max Heart"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "0100E46015634000",
+ "name": "Pirates Outlaws",
+ "publisher": "BlitWorks",
+ "released": "20230329",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "098B9DB864FF2F1B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "max AP",
+    "max AP off",
+    "max money",
+    "max money off"
+   ]
+  }
+ ]
+}

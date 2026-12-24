@@ -1,0 +1,22 @@
+{
+ "id": "01005D6013A54000",
+ "name": "Osyaberi! Horijyo! Gekihori",
+ "publisher": "First Press Games",
+ "released": "20230921",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EE2977B0ADC57B44",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "coins 1m",
+    "Minerals x16",
+    "Minerals full",
+    "fuel full",
+    "Off enable"
+   ]
+  }
+ ]
+}

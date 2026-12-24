@@ -1,0 +1,23 @@
+{
+ "id": "0100827020752000",
+ "name": "Rage Swarm",
+ "publisher": "QubicGames",
+ "released": "20241129",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "73CDF3F819F95FA5",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "hp hack on hit",
+    "one hit kill enemy",
+    "player hp full on hit",
+    "no deduct currency",
+    "spend currency add 1000",
+    "tickets qty 99"
+   ]
+  }
+ ]
+}

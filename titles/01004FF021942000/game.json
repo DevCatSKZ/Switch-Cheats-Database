@@ -1,0 +1,43 @@
+{
+ "id": "01004FF021942000",
+ "name": "EA SPORTS FC™ 26",
+ "publisher": "Electronic Arts",
+ "released": "20250926",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5D738626CE19A40F",
+   "version": "1.80",
+   "cheats": 5,
+   "credits": "WiduraGoez",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Max Money shopping 100M (When Buy)",
+    "Max Money investment 100M (When Buy)",
+    "Max Money 100M (View Shop)",
+    "AP Pts Not Decrease (When Use)"
+   ]
+  },
+  {
+   "id": "1C93F6946C012317",
+   "version": null,
+   "cheats": 13,
+   "credits": "WiduraGoez",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Max Funds 10M (When Buy)",
+    "Max Funds 10M (View Shopping Menu)",
+    "Funds Obtain/Get 10M",
+    "Get/Obtain Funds x2",
+    "Get/Obtain Funds x4",
+    "Get/Obtain Funds x8",
+    "Get/Obtain Funds x16",
+    "Get/Obtain Funds x32",
+    "Get/Obtain Funds x64",
+    "AP Use = 99 Pts",
+    "AP = 99 Pts (View Archetypes Menu)",
+    "AP Pts Not Decrease (When Use)"
+   ]
+  }
+ ]
+}

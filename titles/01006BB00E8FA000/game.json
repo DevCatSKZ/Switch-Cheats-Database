@@ -1,0 +1,21 @@
+{
+ "id": "01006BB00E8FA000",
+ "name": "BurgerTime Party!",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20191008",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "AA4B3C8E4ACE0F47",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Invincible ON",
+    "Invincible OFF",
+    "Inf Pepper ON",
+    "Inf Pepper OFF"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "01000130120EE000",
+ "name": "Fuga: Melodies of Steel",
+ "publisher": "CyberConnect2",
+ "released": "20210728",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "915A86B4D6A5EACD",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "8x ATK",
+    "Infinite Skill Points",
+    "Infinite AP (talking)",
+    "Infinite AP (housework)",
+    "Max items when receiving",
+    "Item not reduce"
+   ]
+  }
+ ]
+}

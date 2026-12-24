@@ -1,0 +1,34 @@
+{
+ "id": "01002F600C684000",
+ "name": "Fight of Gods",
+ "publisher": "Digital Crafter",
+ "released": "20190118",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "35CEB2CB0D33364B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Gauge",
+    "Inf D.P.S",
+    "One Hit Kill"
+   ]
+  },
+  {
+   "id": "A2828CDDB18F1D4B",
+   "version": null,
+   "cheats": 5,
+   "credits": "Fight of Gods 1.0.1 Cheats Nintendo Switch TID: 01002f600c684000 BID: A2828CDDB18F1D4B",
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P1 Infinite DPS",
+    "CPU no Super",
+    "CPU no DPS"
+   ]
+  }
+ ]
+}

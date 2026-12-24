@@ -1,0 +1,37 @@
+{
+ "id": "0100771025398000",
+ "name": "Elementallis",
+ "publisher": "Top Hat Studios",
+ "released": "20260428",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "44F516FB5C3D0125",
+   "version": "4.66.1",
+   "cheats": 20,
+   "credits": "Elementallis 4.66.1-0-9 TID: 0100771025398000 BID: 44F516FB5C3D0125",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Inf Health/Hearts",
+    "Hearts Not Decrease",
+    "Inf Mana Energy Not Decrease",
+    "Use Mana Energy Not Decrease",
+    "Inf Mana Energy",
+    "Quick Full Mana Energy",
+    "Get Max Coin/Money",
+    "Use Coin/Money Not Decrease",
+    "Get Coin/Money x2",
+    "Get Coin/Money x4",
+    "Get Coin/Money x8",
+    "Get Coin/Money x16",
+    "Get Coin/Money x32",
+    "Get Coin/Money x64",
+    "Hearts 99",
+    "Invincible",
+    "No Damage",
+    "No Pushed By Enemy",
+    "Coins/Money 999"
+   ]
+  }
+ ]
+}

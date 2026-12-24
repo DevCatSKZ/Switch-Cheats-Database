@@ -1,0 +1,34 @@
+{
+ "id": "0100CEF001DC0000",
+ "name": "ACA NEOGEO WAKU WAKU 7",
+ "publisher": "HAMSTER",
+ "released": "20170309",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F15D4F7092756A32",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P2 NO HP",
+    "P2 NO Super",
+    "hitanywhere"
+   ]
+  },
+  {
+   "id": "E9849E22467B5E3B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P2 No HP",
+    "P2 No Super"
+   ]
+  }
+ ]
+}

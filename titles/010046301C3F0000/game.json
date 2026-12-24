@@ -1,0 +1,23 @@
+{
+ "id": "010046301C3F0000",
+ "name": "METRO QUESTER",
+ "publisher": "KEMCO",
+ "released": "20231214",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "85E01E0ACB443307",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "hp",
+    "food 1000",
+    "res 1000",
+    "fuel 255",
+    "ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "0100BCE013042000",
+ "name": "G-DARIUS HD",
+ "publisher": "ININ Games",
+ "released": "20210928",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E54049229AB01648",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "1P Max Score",
+    "1P Inf.lives",
+    "1P Invincible",
+    "1P Max Wave",
+    "1P Max Multi Bomb",
+    "1P Max Hyper Arm",
+    "1P Inf.Capture Ball",
+    "2P Max Score",
+    "2P Inf.Lives",
+    "2P Invincible",
+    "2P Max Wave",
+    "2P Max Multi Bomb",
+    "2P Max Hyper Arm",
+    "2P Inf.Capture Ball"
+   ]
+  }
+ ]
+}

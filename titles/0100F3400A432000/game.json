@@ -1,0 +1,31 @@
+{
+ "id": "0100F3400A432000",
+ "name": "Toki",
+ "publisher": "Microids",
+ "released": "20181204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1838099AAE00B548",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Vite infinite",
+    "Crediti infiniti",
+    "999 monete",
+    "1p invicible L pad off",
+    "Infinity Lives"
+   ]
+  },
+  {
+   "id": "9BF460FB87A78144",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinity Lives"
+   ]
+  }
+ ]
+}

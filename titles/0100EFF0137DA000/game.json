@@ -1,0 +1,20 @@
+{
+ "id": "0100EFF0137DA000",
+ "name": "Arcade Archives ZERO TEAM",
+ "publisher": "HAMSTER",
+ "released": "20201119",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "AF17820C7D8C761E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Lives",
+    "Invincible (Push X)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "01001B2012D5E000",
+ "name": "Märchen Forest",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20210128",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7A7C634CDAFE7D42",
+   "version": "1.0.7",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "B07176CEB2483F4C",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max TP",
+    "Inf HP",
+    "Max DEF",
+    "Max HP",
+    "Max Food",
+    "Max LUCK",
+    "Max ATK",
+    "Max SPD",
+    "Inf Food"
+   ]
+  }
+ ]
+}

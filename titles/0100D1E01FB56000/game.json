@@ -1,0 +1,28 @@
+{
+ "id": "0100D1E01FB56000",
+ "name": "Pipistrello and the Cursed Yoyo",
+ "publisher": "PM Studios",
+ "released": "20250528",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4F6144B1E66BFC00",
+   "version": "1.2",
+   "cheats": 11,
+   "credits": "WiduraGoez",
+   "names": [
+    "MASTER CODE RESTORE/OFF CODE",
+    "Health Not Decrease",
+    "Max Money Get 9999",
+    "Money x2",
+    "Money x4",
+    "Money x8",
+    "Money x16",
+    "Money x32",
+    "Money x64",
+    "Money x128",
+    "Money x256"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100E49013190000",
+ "name": "Unto The End",
+ "publisher": "Big Sugar",
+ "released": "20201217",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B122A99E438C394C",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Herbs1",
+    "Sticks1",
+    "Leather1",
+    "Bones1",
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)",
+    "Speed Up"
+   ]
+  }
+ ]
+}

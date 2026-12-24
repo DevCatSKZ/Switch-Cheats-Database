@@ -1,0 +1,23 @@
+{
+ "id": "0100BEF013050000",
+ "name": "モンスターハンターライズ",
+ "publisher": "カプコン",
+ "released": null,
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "DEDE62934D90ED75",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "lock hp 200",
+    "hp lock max 200",
+    "Hp buf 50",
+    "endurance buf 50",
+    "Attack buf 10",
+    "defense buf 20"
+   ]
+  }
+ ]
+}

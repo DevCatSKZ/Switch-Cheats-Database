@@ -1,0 +1,24 @@
+{
+ "id": "01004FD00382A000",
+ "name": "Moon Hunters",
+ "publisher": "Kitfox Games",
+ "released": "20171026",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5E4BC2F68FD39749",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max Gold",
+    "Inf Energy",
+    "Speed Up",
+    "Inf HP",
+    "Max Status",
+    "Max Energy",
+    "Max HP"
+   ]
+  }
+ ]
+}

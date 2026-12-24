@@ -1,0 +1,21 @@
+{
+ "id": "0100C5B0113A0000",
+ "name": "Armed 7 DX",
+ "publisher": "PixelHeart",
+ "released": "20200514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3EE273CEB6829739",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf SHIELD",
+    "Inf Life",
+    "Inf CHARGE (Hold ZL)",
+    "Invincible"
+   ]
+  }
+ ]
+}

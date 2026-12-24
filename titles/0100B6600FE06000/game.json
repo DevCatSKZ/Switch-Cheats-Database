@@ -1,0 +1,20 @@
+{
+ "id": "0100B6600FE06000",
+ "name": "Down to Hell",
+ "publisher": "Ultimate Games",
+ "released": "20191223",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "62C8976E3DEE9740",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "INF HP",
+    "INF Mana",
+    "INF Dash"
+   ]
+  }
+ ]
+}

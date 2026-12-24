@@ -1,0 +1,20 @@
+{
+ "id": "0100820013612000",
+ "name": "Shady Part of Me",
+ "publisher": "Focus Entertainment",
+ "released": "20201210",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "553900942D6CF36D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Walk in the sun (Little girl)",
+    "Walk together (Hold L3)",
+    "Moon Jump (Shadow)"
+   ]
+  }
+ ]
+}

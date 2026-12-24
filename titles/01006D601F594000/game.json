@@ -1,0 +1,21 @@
+{
+ "id": "01006D601F594000",
+ "name": "Silver Axe",
+ "publisher": "Happy Player",
+ "released": "20240926",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "61C31E80B144B220",
+   "version": "2.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "coin x16",
+    "hp full",
+    " moonjump"
+   ]
+  }
+ ]
+}

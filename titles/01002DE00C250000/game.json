@@ -1,0 +1,111 @@
+{
+ "id": "01002DE00C250000",
+ "name": "Children of Morta",
+ "publisher": "11 bit studios",
+ "released": "20191120",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "31D92C875B1CCA41",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "get souls x9999 on collect",
+    "get merv x9999999 on collect",
+    "Inf Health",
+    "Invincible",
+    "Inf Stamina",
+    "Inf Evade",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "592DE2F107EC8646",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "get souls x9999 on collect",
+    "get merv x9999999 on collect"
+   ]
+  },
+  {
+   "id": "657485006BD26747",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Always have Evade",
+    "03# Inf Stamina",
+    "04# No Skill Cooldown",
+    "05# get merv x9999999 on collect",
+    "06# Gemstone x9999 on collect",
+    "07# ignore skill points",
+    "08# Ignore gemstone"
+   ]
+  },
+  {
+   "id": "A68A8C2A61EC474D",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "D76CDB57CA4E8A4C",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "01# Always have Evade",
+    "Always have Evade (off)",
+    "02# get merv x9999999 on collect",
+    "get merv x9999999 on collect (off)",
+    "03# Gemstone x9999 on collect",
+    "Gemstone x9999 on collect (off)",
+    "04# Inf Stamina",
+    "Inf Stamina (off)",
+    "05# ignore skill points",
+    "ignore skill points (off)",
+    "06# No Skill Cooldown",
+    "No Skill Cooldown (off)",
+    "07# Ignore gemstone",
+    "Ignore gemstone (off)",
+    "08# Inf Health",
+    "09# Invincible",
+    "10# Speed Up"
+   ]
+  },
+  {
+   "id": "FE06D69D28F8E34C",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Always have Evade",
+    "03# Inf Stamina",
+    "04# No Skill Cooldown",
+    "05# get merv x9999999 on collect",
+    "06# Gemstone x9999 on collect",
+    "07# ignore skill points",
+    "08# Ignore gemstone",
+    "30 FPS",
+    "60 FPS"
+   ]
+  }
+ ]
+}

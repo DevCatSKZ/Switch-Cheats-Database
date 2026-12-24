@@ -1,0 +1,20 @@
+{
+ "id": "01000F7022FE0000",
+ "name": "Earthion",
+ "publisher": "SUPERDELUXE GAMES",
+ "released": "20250918",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "E1FADE9CAD24F023",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "life 9",
+    "shoot lv 64",
+    "shield lv 64"
+   ]
+  }
+ ]
+}

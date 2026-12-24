@@ -1,0 +1,18 @@
+{
+ "id": "010058600E530000",
+ "name": "Empire of Sin",
+ "publisher": "ParadoxInteractive",
+ "released": "20201201",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8EB54AE3E9CD284D",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Developer Mode"
+   ]
+  }
+ ]
+}

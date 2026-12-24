@@ -1,0 +1,23 @@
+{
+ "id": "0100B590181BE000",
+ "name": "Beholgar",
+ "publisher": "Dolores Ent.",
+ "released": "20221020",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0CC2F97F43DCAF48",
+   "version": "1.03",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "master code",
+    "off",
+    "HP full",
+    " mj",
+    "Ammo 99",
+    "off"
+   ]
+  }
+ ]
+}

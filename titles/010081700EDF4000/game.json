@@ -1,0 +1,87 @@
+{
+ "id": "010081700EDF4000",
+ "name": "WWE 2K Battlegrounds",
+ "publisher": "Take-Two Interactive",
+ "released": "20200918",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EED1291D86692DD3",
+   "version": "1.6.0.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "01# Inf HP",
+    "Inf HP (off)",
+    "02# CPU No HP",
+    "Inf HP (off)",
+    "03# Inf Stamina",
+    "Inf Stamina (off)",
+    "04# CPU No Stamina",
+    "CPU No Stamina (off)",
+    "05# Inf 3 Power up",
+    "Inf Stamina (off)",
+    "06# CPU No 3 Power-up moves",
+    "CPU No Stamina (off)",
+    "07# Inf Heat",
+    "Inf Stamina (off)",
+    "08# CPU No Heat"
+   ]
+  },
+  {
+   "id": "2FC6FF2EC90CEBC3",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Golden Bucks MAX",
+    "Silver Bucks MAX",
+    "Life Energy Unlimited"
+   ]
+  },
+  {
+   "id": "484F4AEAF4B9DBA0",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Golden Bucks MAX",
+    "Silver Bucks MAX",
+    "04# P1 Inf 3 Power up",
+    "06# CPU No Stamina",
+    "03# P1 Inf Heat",
+    "05# CPU No HP",
+    "07# CPU No Heat Bar",
+    "08# P1 Max Crowd Meter",
+    "02# P1 Inf Stamina",
+    "01# P1 Inf Hp",
+    "08# CPU No 3 Power-up moves"
+   ]
+  },
+  {
+   "id": "4FD0F117E250F4F9",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "ADD Life Energy with PLUS",
+    "Golden Bucks MAX",
+    "Silver Bucks MAX"
+   ]
+  },
+  {
+   "id": "5E0B2AB13F32AF9A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Energy MAX",
+    "Stamina MAX",
+    "Heat MAX",
+    "Powerup MAX",
+    "Golden Bucks MAX",
+    "Silver Bucks MAX"
+   ]
+  }
+ ]
+}

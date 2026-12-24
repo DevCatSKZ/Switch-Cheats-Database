@@ -1,0 +1,22 @@
+# Shin chan: Shiro and the Coal Town
+
+**Title ID:** `010049901D704000` · **Publisher:** neos · **Region:** HK/KR
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `B6ACB0F1227E5A35` | 1.0.2 | 6 | [cheats/B6ACB0F1227E5A35.txt](cheats/B6ACB0F1227E5A35.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## B6ACB0F1227E5A35 (v1.0.2)
+
+<details><summary>6 cheats</summary>
+
+- shinchan speed 2x
+- Money not reduced
+- Fishing 1 Turn
+- Inf Watering Can
+- Items not consumed
+- Inventory Qty 88
+
+</details>

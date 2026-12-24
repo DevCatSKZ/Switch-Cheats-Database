@@ -1,0 +1,25 @@
+{
+ "id": "0100F6B01188E000",
+ "name": "Little Big Workshop",
+ "publisher": "HandyGames",
+ "released": "20201001",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9B7A1E12C165644E",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Add a lot off money when buy stuff",
+    "Add a lot off money when buy stuff (off)",
+    "02# Inf Energy",
+    "Inf Energy (off)",
+    "03# Can Affort",
+    "Can Affort (off)",
+    "04# 999999 Money",
+    "05# 9999 Developers points"
+   ]
+  }
+ ]
+}

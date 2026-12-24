@@ -1,0 +1,25 @@
+{
+ "id": "010064E00A932000",
+ "name": "Trine 2: Complete Story",
+ "publisher": "Frozenbyte",
+ "released": "20190218",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "525B902E6F916EA5",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "invicible Y pad hit enemy",
+    "enemies no atack",
+    "enemies no atack off",
+    "hit range",
+    "super power hit",
+    "hit kill 1p & enemy",
+    "hit kill 1p & enemy off",
+    "super power hit"
+   ]
+  }
+ ]
+}

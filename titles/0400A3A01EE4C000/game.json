@@ -1,0 +1,28 @@
+{
+ "id": "0400A3A01EE4C000",
+ "name": "Pokémon Pokopia",
+ "publisher": "Nintendo",
+ "released": "20260305",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "76A489F3BD3642FA",
+   "version": "2.0.1",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Leppa Berry x99",
+    "All held items x99",
+    "Belly bar always full",
+    "Water Gun 5x5 area",
+    "Leafage 5x5 area",
+    "Pulling a crop gives x10",
+    "Instant pull",
+    "Pick up all items",
+    "All held items x10",
+    "Coins 9999",
+    "Bag capacity 120"
+   ]
+  }
+ ]
+}

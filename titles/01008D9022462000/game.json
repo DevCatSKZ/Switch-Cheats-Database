@@ -1,0 +1,28 @@
+{
+ "id": "01008D9022462000",
+ "name": "The Rogue Prince of Persia",
+ "publisher": "Ubisoft",
+ "released": "20251216",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2C1AF17DD546A5BF",
+   "version": "1.0.4",
+   "cheats": 11,
+   "credits": "The Rogue Prince of Persia 1.0.4 TID: 01008D9022462000 BID: 2C1AF17DD546A5BF",
+   "names": [
+    "Off enable",
+    "have max energy off",
+    "have max energy",
+    "hp at current max",
+    "hp 100000",
+    "  moonjump",
+    "coin 1m",
+    "oasis 9999",
+    "hero hp 200 off",
+    "hero hp 200",
+    "value read (hp, energy and others)"
+   ]
+  }
+ ]
+}

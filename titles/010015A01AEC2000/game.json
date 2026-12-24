@@ -1,0 +1,23 @@
+{
+ "id": "010015A01AEC2000",
+ "name": "Flightpath: Adventures in Venaris",
+ "publisher": "eastasiasoft",
+ "released": "20240403",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8325C5D0E84D60FC",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf HP",
+    "Inf Barrier",
+    "Inf Energy",
+    "Inf Special",
+    "OHK"
+   ]
+  }
+ ]
+}

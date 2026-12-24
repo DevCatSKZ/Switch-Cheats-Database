@@ -1,0 +1,20 @@
+{
+ "id": "010068400ABB6000",
+ "name": "Rogue Singularity",
+ "publisher": "Nnooo",
+ "released": "20190815",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "180B54BCBA560D43",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Buy to get 9999 coins",
+    "Invulnerable - LS ON - RS OFF"
+   ]
+  }
+ ]
+}

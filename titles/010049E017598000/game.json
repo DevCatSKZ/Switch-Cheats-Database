@@ -1,0 +1,22 @@
+{
+ "id": "010049E017598000",
+ "name": "ZIC: Zombies in City",
+ "publisher": "Megame",
+ "released": "20220630",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "AE9B62EBE7664970",
+   "version": "1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

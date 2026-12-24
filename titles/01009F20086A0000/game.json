@@ -1,0 +1,71 @@
+{
+ "id": "01009F20086A0000",
+ "name": "Ikaruga",
+ "publisher": "Nicalis",
+ "released": "20180529",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6CB42A082864095C",
+   "version": "1.1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Must be Chain",
+    "Inf Use Power",
+    "Instant Over Boss Battle",
+    "Invicible",
+    "Inf Retry",
+    "Inf Boss Battle Time",
+    "Get Power Max"
+   ]
+  },
+  {
+   "id": "360954416F3AE3BF",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Use Power",
+    "Inf Retry",
+    "Invicible",
+    "Must be Chain",
+    "Inf Boss Battle Time",
+    "Instant Over Boss Battle",
+    "Get Power Max"
+   ]
+  },
+  {
+   "id": "76EB68F5AD693873",
+   "version": null,
+   "cheats": 24,
+   "credits": null,
+   "names": [
+    "Remove DOFBlur",
+    "Restore Code",
+    "Moon Jump",
+    "High jump",
+    "Faster Swim Speed",
+    "Faster carry speed",
+    "Increase Movement Speed",
+    "Shopping Free with 0",
+    "Smoothies are free",
+    "Inf Mighty Crystals",
+    "Infinite Echos",
+    "Max level Tri",
+    "Breath underwater On",
+    "Max rupees",
+    "Costumes",
+    "Have all Accessories",
+    "99 Any item on use/receive",
+    "Items wont decrease",
+    "Unlock All Echoes",
+    "Show all unlockables on map",
+    "Inf Sword Energy",
+    "Inf HP",
+    "Invincible",
+    "Remove DOFBlur"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "01006DC020DB8000",
+ "name": "PATAPON 1+2 REPLAY",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20250711",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "41B31229F406CA14",
+   "version": "1.0.6",
+   "cheats": 20,
+   "credits": "2K417, zzpong & TomSwitch",
+   "names": [
+    "PATAPON 1",
+    "Ka-Ching 10000",
+    "Combo",
+    "Item Qty >1 = 99 (Could Crash)",
+    "Item Qty >1 = 16",
+    "Add Max",
+    "Food 99",
+    "HP Fill",
+    "OHK (All)",
+    "Restore Code",
+    "PATAPON 1 end",
+    "PATAPON 2",
+    "Ka-Ching 10000",
+    "Combo",
+    "Item Qty >1 = 99",
+    "HP Fill",
+    "  Enemy Kill",
+    "Parachari 10000",
+    "Restore Code",
+    "2 end"
+   ]
+  },
+  {
+   "id": "73FEC0AC3BC1DCD6",
+   "version": "1.0.4",
+   "cheats": 28,
+   "credits": "Breeze beta99h",
+   "names": [
+    "master code",
+    "PATAPON 1",
+    "hp inf",
+    "Accuracy 100",
+    "fever quick",
+    "kaching 99999",
+    "items 99",
+    "damage x2",
+    "damage x4",
+    "ohk",
+    "PATAPON 2",
+    "hp inf",
+    "fever quick",
+    "kaching 99999",
+    "items 99 on view",
+    "Evolution requirements",
+    "damage x2",
+    "damage x4",
+    "ohk",
+    "ka-ching 10000",
+    "combo",
+    "item qty >1 = 99",
+    "add max",
+    "food 99",
+    "hp fill",
+    "ohk (all)",
+    "Off enable",
+    "PATAPON 1 end"
+   ]
+  }
+ ]
+}

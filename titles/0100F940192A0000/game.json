@@ -1,0 +1,24 @@
+{
+ "id": "0100F940192A0000",
+ "name": "STORY OF SEASONS: A Wonderful Life (EU)",
+ "publisher": "Marvelous Europe",
+ "released": "20230627",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "D5256AE494F034C3",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "№ 1. Inf. Stamina",
+    "№ 2. Inf. Energy",
+    "№ 3. Inf. Fullness",
+    "№ 4. Water Can Always Full",
+    "№ 5. Max Money",
+    "№ 6. Inf. Items",
+    "№ 7. ZL/ZR Change Item Slot 1 (ZL+ZR Reset)"
+   ]
+  }
+ ]
+}

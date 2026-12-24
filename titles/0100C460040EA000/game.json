@@ -1,0 +1,22 @@
+{
+ "id": "0100C460040EA000",
+ "name": "Hunting Simulator",
+ "publisher": "Nacon",
+ "released": "20180710",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "38D978866DA4E740",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "1st gun ammo",
+    "2nd gun ammo",
+    "inf stamina",
+    "Lstick inf scope",
+    "Lstick inf scope"
+   ]
+  }
+ ]
+}

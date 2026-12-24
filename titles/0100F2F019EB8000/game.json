@@ -1,0 +1,38 @@
+{
+ "id": "0100F2F019EB8000",
+ "name": "Cookie Cutter",
+ "publisher": "Rogue Games",
+ "released": "20250327",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "71BC018CC0C03B3B",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "HP Full & OHK",
+    "No OHK",
+    "SP Full",
+    "Coin x4",
+    "Restore Code",
+    "Materials Qty"
+   ]
+  },
+  {
+   "id": "ACD3DC5D31B7E7FE",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    " mj",
+    "hp full and ohk",
+    "no ohk",
+    "sp full",
+    "coin x4",
+    "Off enable"
+   ]
+  }
+ ]
+}

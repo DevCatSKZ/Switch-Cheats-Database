@@ -1,0 +1,18 @@
+{
+ "id": "0100F8F00C4F2000",
+ "name": "DC Super Hero Girls: Teen Power",
+ "publisher": "Nintendo",
+ "released": "20210604",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BC714E2D7D32AB41",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Health Main Character"
+   ]
+  }
+ ]
+}

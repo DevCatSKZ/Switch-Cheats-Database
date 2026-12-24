@@ -1,0 +1,19 @@
+{
+ "id": "0100410012112000",
+ "name": "Explosionade DX",
+ "publisher": "Mommys Best Games",
+ "released": "20210318",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "48C172D0E2F4BE42",
+   "version": "0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Inf HP Jericoss v 0.1",
+    "1p invicible"
+   ]
+  }
+ ]
+}

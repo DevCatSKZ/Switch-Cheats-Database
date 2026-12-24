@@ -1,0 +1,19 @@
+{
+ "id": "01004B301108C000",
+ "name": "Ghost Sweeper",
+ "publisher": "7 Raven Studios",
+ "released": "20200319",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "50221310D086A129",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf MP"
+   ]
+  }
+ ]
+}

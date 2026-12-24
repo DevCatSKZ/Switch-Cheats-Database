@@ -1,0 +1,26 @@
+{
+ "id": "01006E6018570000",
+ "name": "Adventure Academia: The Fractured Continent",
+ "publisher": "PQube",
+ "released": "20221209",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BABAC4334C4AEC5D",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "MP Max",
+    "MP Max Off",
+    "Coins Max",
+    "Coins Max Off",
+    "SP Max",
+    "SP Max Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

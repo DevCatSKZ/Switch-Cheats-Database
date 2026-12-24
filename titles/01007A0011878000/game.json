@@ -1,0 +1,24 @@
+{
+ "id": "01007A0011878000",
+ "name": "Prinny®: Can I Really Be the Hero?",
+ "publisher": "NIS America",
+ "released": "20201013",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E2611F3937023235",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Speed Up",
+    "Inf Lives",
+    "Time Stop",
+    "Invincible",
+    "Max Combo"
+   ]
+  }
+ ]
+}

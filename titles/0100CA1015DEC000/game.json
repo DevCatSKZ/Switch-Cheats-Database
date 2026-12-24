@@ -1,0 +1,21 @@
+{
+ "id": "0100CA1015DEC000",
+ "name": "Hadean Tactics",
+ "publisher": "Emberfish Games",
+ "released": "20261125",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "A047746E210A76D9",
+   "version": "2.1.24",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "currentGold=100000",
+    "HP full and ohk",
+    "selected unit Hp = 1",
+    "selected unit Hp = 1000"
+   ]
+  }
+ ]
+}

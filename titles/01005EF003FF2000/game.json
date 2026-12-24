@@ -1,0 +1,50 @@
+{
+ "id": "01005EF003FF2000",
+ "name": "Kingdom Two Crowns",
+ "publisher": "Raw Fury",
+ "released": "20181211",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "25EBB33C64652D39",
+   "version": "2.4.3",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Money",
+    "Gem",
+    "Always gallop (infinite stamina)",
+    "Always gallop OFF (normal stamina)",
+    "Gallop speed x1.5 P1",
+    "Gallop speed x2 P1",
+    "Gallop speed normal P1 (3.6)"
+   ]
+  },
+  {
+   "id": "116A8E9D8DE993B7",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Coin",
+    "Max Diamond",
+    "Inf Coin & Diamond",
+    "Inf Dash",
+    "Speed Up (Hold ZR)"
+   ]
+  },
+  {
+   "id": "F2DA1E131CD72241",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Coin",
+    "Max Diamond",
+    "Inf Coin & Diamond",
+    "Inf Dash",
+    "Speed Up (Hold ZR)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "0100A5500E488000",
+ "name": "Dragon Quest (JP)",
+ "publisher": "スクウェア・エニックス",
+ "released": "20190927",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "F3845D78427CB893",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Strength MAX",
+    "Agility MAX",
+    "Protection MAX",
+    "Max. HP",
+    "Max. MP",
+    "Attack MAX",
+    "Defence MAX",
+    "Keys",
+    "Gold"
+   ]
+  }
+ ]
+}

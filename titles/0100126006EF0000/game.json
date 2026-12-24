@@ -1,0 +1,25 @@
+{
+ "id": "0100126006EF0000",
+ "name": "Goken",
+ "publisher": "GIANTY",
+ "released": "20190328",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "CF79603EFD9E774D",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Max gold on",
+    "Max gold off",
+    "Max EXP after Battle on",
+    "Max EXP after Battle off",
+    "Max AP off",
+    "Max AP on",
+    "Herb heals 9999 HP off",
+    "Herb heals 9999 HP on"
+   ]
+  }
+ ]
+}

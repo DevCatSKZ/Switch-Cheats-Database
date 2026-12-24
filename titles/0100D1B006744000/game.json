@@ -1,0 +1,31 @@
+{
+ "id": "0100D1B006744000",
+ "name": "Crash Bandicoot N Sane Trilogy",
+ "publisher": "Activision",
+ "released": "20180629",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "29E1A37D84227147",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Unlimited Lives",
+    "99 Apples",
+    "Always Have Aku Aku Mask",
+    "999 boxes",
+    "3-3 Tawna Tokens",
+    "Have all Silver Crystals",
+    "Have 2-2 Gold Keys",
+    "Have all Sapphire Relics N Sanity Island",
+    "Have all Gold Relics N Sanity Island",
+    "Have all Platinum Relics N Sanity Island",
+    "60 FPS",
+    "30 FPS Default",
+    "Crash 3 - 255 Lives",
+    "Crash 1 - 255 Lives"
+   ]
+  }
+ ]
+}

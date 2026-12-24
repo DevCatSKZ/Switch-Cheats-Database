@@ -1,0 +1,21 @@
+{
+ "id": "010059F017136000",
+ "name": "Lovelydoll/Wildmachine",
+ "publisher": "レジスタ",
+ "released": "20220120",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "923DFCF6E3D38F40",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max G",
+    "Inf HP",
+    "Inf SP",
+    "Max Status"
+   ]
+  }
+ ]
+}

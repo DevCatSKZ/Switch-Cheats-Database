@@ -1,0 +1,23 @@
+{
+ "id": "0100BFD0234FC000",
+ "name": "Dark Quest 4",
+ "publisher": "Brain Seal Entertainment",
+ "released": "20251105",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CDCE5BC55AB45BD2",
+   "version": "1.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    " hp 99",
+    " hp=1 if not > 50",
+    " cursor hp=1",
+    " cursor hp=99",
+    " hp no dec",
+    "max coin add"
+   ]
+  }
+ ]
+}

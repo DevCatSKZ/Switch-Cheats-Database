@@ -1,0 +1,21 @@
+{
+ "id": "010029500DFBA000",
+ "name": "Everdark Tower",
+ "publisher": "KEMCO",
+ "released": "20190822",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "94E79E909CD7D64B",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max ATK",
+    "Max DEF",
+    "One Hit Kill (Hold Minus)"
+   ]
+  }
+ ]
+}

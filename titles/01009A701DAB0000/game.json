@@ -1,0 +1,30 @@
+{
+ "id": "01009A701DAB0000",
+ "name": "블레이즈 유니온 -STORY TO REACH THE FUTURE -",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20240502",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "4EB19EA36BA4FE00",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Always Turn 1",
+    "Inf Move (ZL:0)",
+    "Max Status (Garlot)",
+    "Inf Morale (Garlot)",
+    "Max Status (Gulcasa)",
+    "Inf Morale (Gulcasa)",
+    "Max Status (Siskier)",
+    "Inf Morale (Siskier)",
+    "Max Status (Jenon)",
+    "Inf Morale (Jenon)",
+    "Max Status (Medoutel)",
+    "Inf Morale (Medoutel)",
+    "Cards 9999 pow"
+   ]
+  }
+ ]
+}

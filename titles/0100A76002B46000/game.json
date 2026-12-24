@@ -1,0 +1,21 @@
+{
+ "id": "0100A76002B46000",
+ "name": "ACA NeoGeo: Alpha Mission II",
+ "publisher": "HAMSTER",
+ "released": "20170406",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F77FD38250332F58",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Meter",
+    "P2 Infinite Lives",
+    "P2 Infinite Meter"
+   ]
+  }
+ ]
+}

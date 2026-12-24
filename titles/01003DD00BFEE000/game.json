@@ -1,0 +1,20 @@
+{
+ "id": "01003DD00BFEE000",
+ "name": "Airheart - Tales of broken Wings",
+ "publisher": "Blindflug Studios",
+ "released": "20190131",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "803F74B0BC347D44",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "9999 oil",
+    "99999 money"
+   ]
+  }
+ ]
+}

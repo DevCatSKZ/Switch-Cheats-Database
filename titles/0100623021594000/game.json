@@ -1,0 +1,27 @@
+{
+ "id": "0100623021594000",
+ "name": "Slasher: Origins",
+ "publisher": "Wales Interactive",
+ "released": "20250213",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A783E99FD7AC79A5",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "kill x16",
+    "diamond 1m",
+    "level up",
+    "hp full",
+    " time x100",
+    " time to super x10",
+    "For info",
+    "exp pointer",
+    "hp pointer",
+    "end"
+   ]
+  }
+ ]
+}

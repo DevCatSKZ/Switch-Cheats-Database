@@ -1,0 +1,20 @@
+{
+ "id": "010061C01831C000",
+ "name": "Gunbrella",
+ "publisher": "Devolver Digital",
+ "released": "20230913",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C60C39AD9799263C",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp full",
+    "qty no dec",
+    "Off enable"
+   ]
+  }
+ ]
+}

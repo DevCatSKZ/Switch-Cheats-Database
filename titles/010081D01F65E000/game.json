@@ -1,0 +1,19 @@
+{
+ "id": "010081D01F65E000",
+ "name": "Escape from the Pharaoh's Tomb",
+ "publisher": "Ratalaika Games",
+ "released": "20240809",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D95964D8BF774B41",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp",
+    " mj"
+   ]
+  }
+ ]
+}

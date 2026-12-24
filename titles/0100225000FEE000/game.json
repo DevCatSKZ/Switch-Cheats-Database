@@ -1,0 +1,58 @@
+{
+ "id": "0100225000FEE000",
+ "name": "Blaster Master Zero",
+ "publisher": "Inti Creates",
+ "released": "20170309",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2F3FCA7B168909B9",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Infinite SP",
+    "Infinite HP",
+    "Human Infinite Ammo",
+    "Human Infinite Weapon Guard",
+    "All HP Upgrades",
+    "Car All Weapons",
+    "Human Have All Weapons",
+    "Have All Keys",
+    "Have All Maps",
+    "Unlock EXTRA"
+   ]
+  },
+  {
+   "id": "A3BCE5521B979943",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Jason Infinite SP",
+    "Infinite HP",
+    "Human Infinite Ammo",
+    "Human Infinite Weapon Guard",
+    "All HP Upgrades",
+    "Car All Weapons",
+    "Human Have All Weapons",
+    "Have All Keys",
+    "Have All Maps",
+    "Unlock EXTRA",
+    "Inf Energy",
+    "Inf Tank Sub Weapon",
+    "Infinite SP"
+   ]
+  },
+  {
+   "id": "CB248EFC0E80B579",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Ship Energy unlimited",
+    "Human Energy unlimited"
+   ]
+  }
+ ]
+}

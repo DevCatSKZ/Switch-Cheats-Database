@@ -1,0 +1,23 @@
+{
+ "id": "0100D3D008E6C000",
+ "name": "Tiny Troopers Joint Ops XL",
+ "publisher": "Wired Productions",
+ "released": "20180125",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "1962DDA88596D44A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf HP",
+    "Max Medal",
+    "Invincible",
+    "Spped Up",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

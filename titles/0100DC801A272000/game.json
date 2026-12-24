@@ -1,0 +1,19 @@
+{
+ "id": "0100DC801A272000",
+ "name": "Zoeti",
+ "publisher": "Akupara Games",
+ "released": "20230420",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A717B9BC878370BC",
+   "version": "1.2.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    " hp full before hit",
+    "ohk"
+   ]
+  }
+ ]
+}

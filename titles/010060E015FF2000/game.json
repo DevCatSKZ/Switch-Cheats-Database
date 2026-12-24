@@ -1,0 +1,21 @@
+{
+ "id": "010060E015FF2000",
+ "name": "The Company Man",
+ "publisher": "Leoful",
+ "released": "20220121",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B6E5D1E72CA8AB7A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "master",
+    "hp",
+    "mp",
+    "master"
+   ]
+  }
+ ]
+}

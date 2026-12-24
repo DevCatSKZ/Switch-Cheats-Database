@@ -1,0 +1,21 @@
+{
+ "id": "0100F73011456000",
+ "name": "Diabolic",
+ "publisher": "Drageus Games",
+ "released": "20200320",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7FE0A7323D2E968A",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP",
+    "MP",
+    "Arrows",
+    "Money"
+   ]
+  }
+ ]
+}

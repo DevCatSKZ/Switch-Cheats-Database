@@ -1,0 +1,20 @@
+{
+ "id": "01006AC025AAC000",
+ "name": "Marsupilami 2 Salsa Palombia",
+ "publisher": "Microids",
+ "released": "20260903",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BB4A01F9867F072F",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    " hp",
+    "  mj",
+    "fruit x2"
+   ]
+  }
+ ]
+}

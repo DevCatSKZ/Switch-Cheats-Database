@@ -1,0 +1,21 @@
+{
+ "id": "01005B9002312000",
+ "name": "The Binding of Isaac: Afterbirth+",
+ "publisher": "Nicalis",
+ "released": "20170907",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "148657004CD52EAF",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Bombs 99",
+    "Coins 99",
+    "Keys 99"
+   ]
+  }
+ ]
+}

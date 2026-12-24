@@ -1,0 +1,25 @@
+{
+ "id": "0100AD000B9AC000",
+ "name": "Son of a Witch",
+ "publisher": "Bigosaur",
+ "released": "20180904",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "777A6A89B56A68EF",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Melee",
+    "Archery",
+    "Magic",
+    "Magic Range",
+    "Archery Range",
+    "Stomp Range",
+    "HP",
+    "etc"
+   ]
+  }
+ ]
+}

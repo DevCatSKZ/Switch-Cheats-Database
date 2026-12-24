@@ -1,0 +1,33 @@
+{
+ "id": "0100AFC00CEE6000",
+ "name": "ダンジョンに出会いを求めるのは間違っているだろうかインフィニト・コンバーテ",
+ "publisher": "MAGES.",
+ "released": "20191128",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "84D19A943300E243",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Invincible",
+    "Get Valls & Skill"
+   ]
+  },
+  {
+   "id": "9725CCAA784BE34C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Get Valls & Skill",
+    "Inf MP",
+    "Inf HP"
+   ]
+  }
+ ]
+}

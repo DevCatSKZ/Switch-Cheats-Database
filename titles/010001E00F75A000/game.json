@@ -1,0 +1,23 @@
+{
+ "id": "010001E00F75A000",
+ "name": "Alchemist’s Castle",
+ "publisher": "Kodobur Yazilim",
+ "released": "20191013",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C689AFB3DECB9E45",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Heart",
+    "Moon Jump",
+    "Speed Up",
+    "Invincible",
+    "Max Heart",
+    "Hearts unlimited"
+   ]
+  }
+ ]
+}

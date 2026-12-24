@@ -1,0 +1,28 @@
+{
+ "id": "0100618010D76000",
+ "name": "Hakoniwa Explorer Plus",
+ "publisher": "PLAYISM",
+ "released": "20200618",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "066442551A10FEA7",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "Inf HP",
+    "Max AP",
+    "Inf AP",
+    "Max ATK",
+    "Max DEF",
+    "Max DEX",
+    "Max SPD",
+    "Moon Jump",
+    "Max Money",
+    "Kills (Hold ZL and ZR)"
+   ]
+  }
+ ]
+}

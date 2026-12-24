@@ -1,0 +1,23 @@
+{
+ "id": "01000C800AFD6000",
+ "name": "ACA NeoGeo: Samurai Shodown V",
+ "publisher": "HAMSTER",
+ "released": "20180705",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "27A3DDAA287C00B4",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Maximum Power",
+    "P1 Always Maximum Sword Power",
+    "P2 NO HP",
+    "P2 NO Power",
+    "P2 NO Maximum Sword Power"
+   ]
+  }
+ ]
+}

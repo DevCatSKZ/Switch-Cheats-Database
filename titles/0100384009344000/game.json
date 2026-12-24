@@ -1,0 +1,21 @@
+{
+ "id": "0100384009344000",
+ "name": "Super Toy Cars",
+ "publisher": "Eclipse Games",
+ "released": "20180302",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F8C08AD2CDA26A46",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "#01# Inf Gold Coins",
+    "#02# Inf Nitro",
+    "Inf Gold Coins",
+    "Inf Nitro"
+   ]
+  }
+ ]
+}

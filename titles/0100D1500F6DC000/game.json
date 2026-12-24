@@ -1,0 +1,20 @@
+{
+ "id": "0100D1500F6DC000",
+ "name": "The Incredible Adventures of Super Panda",
+ "publisher": "Ultimate Games",
+ "released": "20200214",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "56D6A748DD5CC64C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Inf Bamboo leaf"
+   ]
+  }
+ ]
+}

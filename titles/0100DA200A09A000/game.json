@@ -1,0 +1,19 @@
+{
+ "id": "0100DA200A09A000",
+ "name": "Kero Blaster",
+ "publisher": "PLAYISM",
+ "released": "20180823",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9A9B1A4513A3576B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Coins 999",
+    "Infinite Lives"
+   ]
+  }
+ ]
+}

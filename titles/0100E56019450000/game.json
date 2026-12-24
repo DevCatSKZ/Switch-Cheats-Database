@@ -1,0 +1,20 @@
+{
+ "id": "0100E56019450000",
+ "name": "Demon Sword: Incubus",
+ "publisher": "Sanuk",
+ "released": "20230608",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C1E41218F156B191",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Max Status"
+   ]
+  }
+ ]
+}

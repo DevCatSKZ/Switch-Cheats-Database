@@ -1,0 +1,44 @@
+{
+ "id": "010070201D1BA000",
+ "name": "Core Keeper",
+ "publisher": "Fireshine Games",
+ "released": "20260128",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "82349360C21DD101",
+   "version": "1.2.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "master",
+    "hpmax满血",
+    "Item*16 物资*16",
+    "Item*32 物资*32",
+    "Item*Item 物资本身翻倍"
+   ]
+  },
+  {
+   "id": "D088A85603A66130",
+   "version": null,
+   "cheats": 2,
+   "credits": "@zzpong & Legendoflinker",
+   "names": [
+    "Restore Code",
+    "Food"
+   ]
+  },
+  {
+   "id": "E3BB082EF716D913",
+   "version": null,
+   "cheats": 4,
+   "credits": " @zzpong & Legendoflinker",
+   "names": [
+    "Restore Code",
+    "Health",
+    "Food",
+    "Move x2 Items In The Backpack To Get x999"
+   ]
+  }
+ ]
+}

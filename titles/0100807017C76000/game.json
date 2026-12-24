@@ -1,0 +1,48 @@
+{
+ "id": "0100807017C76000",
+ "name": "Cursed to Golf",
+ "publisher": "Thunderful",
+ "released": "20220818",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "BDDDCFEE651109FE",
+   "version": "1.0.3",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "money",
+    "stroke",
+    "par",
+    "off",
+    "no dec",
+    "off",
+    "no add",
+    " mj",
+    "  mj",
+    "  -x",
+    "  x",
+    "  x",
+    "  -x"
+   ]
+  },
+  {
+   "id": "B6717A389742E30A",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "money 1M",
+    "stroke 1",
+    "par 105",
+    "ASM off",
+    "par no dec",
+    "stroke no add",
+    " mj",
+    "  mj",
+    "  -x",
+    "  x"
+   ]
+  }
+ ]
+}

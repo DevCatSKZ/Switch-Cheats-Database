@@ -1,0 +1,29 @@
+{
+ "id": "0100CF001426A000",
+ "name": "Jack 'n' Hat",
+ "publisher": "2Awesome Studio",
+ "released": "20220121",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BFBCA454BDC81C38",
+   "version": "1.0.1",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "(R) Speed Up",
+    "Invincible",
+    "Inf. Health",
+    "10 Hearts",
+    "(L) Insta-Kill Boss",
+    "Inf. Coins",
+    "Inf. Lives",
+    "(X) Found All Boxes",
+    "(X) Found All Letters",
+    "(X) Found Crystal",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

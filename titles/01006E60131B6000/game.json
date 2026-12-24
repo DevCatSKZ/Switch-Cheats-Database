@@ -1,0 +1,69 @@
+{
+ "id": "01006E60131B6000",
+ "name": "イモータルズ フィニクス ライジング",
+ "publisher": "ユービーアイソフト",
+ "released": "20201203",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "305A12DD6B139A0A",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "01# inf Health",
+    "02# Inf Stamina",
+    "03# Items not reduce",
+    "06# Speed Down for arrow X0.5 (ZL+R)",
+    "1p hit range 31x",
+    "1p hit range normal",
+    "1p damager attack 31x",
+    "1p damager attack normal",
+    "05# Character movement Speed Up X2.5 (Y)",
+    "02# Inf Stamina (off)",
+    "01# inf Health (off)",
+    "03# Items not reduce (off)",
+    "04# moonjump"
+   ]
+  },
+  {
+   "id": "89B1333EAC986EDA",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "01# inf Health",
+    "02# Inf Stamina",
+    "03# Items not reduce",
+    "06# Speed Down for arrow X0.5 (ZL+R)",
+    "03# Items not reduce (off)",
+    "04# Speed Up X2.5 (Y) Speed Down X0.5 (ZL+R)",
+    "01# moonjump",
+    "04# moonjump",
+    "05# Character movement Speed Up X2.5 (Y)",
+    "02# Inf Stamina (off)",
+    "01# inf Health (off)"
+   ]
+  },
+  {
+   "id": "CADE195FE9F14B2A",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# inf Health",
+    "02# Inf Stamina",
+    "03# Items not reduce",
+    "06# Speed Down for arrow X0.5 (ZL+R)",
+    "05# Speed Down for arrow X0.5 (ZL+R)",
+    "01# inf Health (off)",
+    "04# Character movement Speed Up X2.5 (Y)",
+    "05# Character movement Speed Up X2.5 (Y)",
+    "03# moonjump",
+    "02# Inf Stamina (off)",
+    "03# Items not reduce (off)",
+    "04# moonjump"
+   ]
+  }
+ ]
+}

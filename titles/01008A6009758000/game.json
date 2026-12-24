@@ -1,0 +1,27 @@
+{
+ "id": "01008A6009758000",
+ "name": "Fairune Collection",
+ "publisher": "Flyhigh Works",
+ "released": "20180517",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EA5C70AF7F4D8A4F",
+   "version": "1.1.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Max Lv",
+    "Inf HP",
+    "Max Lv",
+    "Inf Life",
+    "Max Lv",
+    "Inf Life",
+    "Max Lv",
+    "Inf HP",
+    "Inf Life"
+   ]
+  }
+ ]
+}

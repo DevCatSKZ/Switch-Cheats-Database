@@ -1,0 +1,19 @@
+{
+ "id": "0100EC2011B9C000",
+ "name": "Star Horizon",
+ "publisher": "No Gravity Games",
+ "released": "20200514",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "52374A85F1EC7A44",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "inf shield",
+    "999999 fc"
+   ]
+  }
+ ]
+}

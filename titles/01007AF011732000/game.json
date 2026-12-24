@@ -1,0 +1,19 @@
+{
+ "id": "01007AF011732000",
+ "name": "トリッキーS",
+ "publisher": "レジスタ",
+ "released": "20200702",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "FCB101343C2E1845",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Heart",
+    "Invincible"
+   ]
+  }
+ ]
+}

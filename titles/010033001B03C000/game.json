@@ -1,0 +1,22 @@
+{
+ "id": "010033001B03C000",
+ "name": "The Wonderful One: After School Hero",
+ "publisher": "PlatinumGames",
+ "released": "20230621",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3662478EE0B08C5E",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "  moon jump  hover",
+    " moon jump off",
+    "life 9",
+    "ticket 9",
+    "xa 9"
+   ]
+  }
+ ]
+}

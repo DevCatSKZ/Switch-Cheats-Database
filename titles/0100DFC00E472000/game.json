@@ -1,0 +1,19 @@
+{
+ "id": "0100DFC00E472000",
+ "name": "Earthfall: Alien Horde",
+ "publisher": "Nimble",
+ "released": "20191029",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "448C08A9533F3CAD",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": "Earthfall: Alien Horde TID: 0100DFC00E472000 BID: 448C08A9533F3CAD (1.0.1 - v65536)",
+   "names": [
+    "HP",
+    "Ammo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100E98002F6E000",
+ "name": "Mantis Burn Racing",
+ "publisher": "VooFoo Studios",
+ "released": "20171123",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0BCB64748910A69D",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Activate  nitro",
+    "Clear buffer at start of race",
+    "nitro ready",
+    "for info",
+    "exp",
+    "nitro",
+    "for info end"
+   ]
+  }
+ ]
+}

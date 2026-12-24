@@ -1,0 +1,20 @@
+{
+ "id": "0100CDC00789E000",
+ "name": "The Final Station",
+ "publisher": "tinyBuild Games",
+ "released": "20180223",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "56DE44E38C9A4B44",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Inf Hp",
+    "*Inf Bullets",
+    "*Inf Money 8888888 arismendy64"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100A4401B6E0000",
+ "name": "Earthen Dragon",
+ "publisher": "Origamihero Games",
+ "released": "20230622",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4D60633B989D2E34",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold:ZR)",
+    "Inf Max Health",
+    "Inf Max Magic",
+    "Max Strength",
+    "Max Defense",
+    "Max Agility"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "0100ADD00C6FA000",
+ "name": "Atelier Meruru ~The Apprentice of Arland~ DX",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20181204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E76C3624D3AE3DCE",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Meruru HP 999",
+    "Keina HP 999",
+    "Meruru MP 999",
+    "Keina MP 999",
+    "Lias HP 999",
+    "Lias MP 999",
+    "Coins 999999",
+    "Keina HP 999",
+    "Keina MP 999",
+    "Lias HP 999"
+   ]
+  }
+ ]
+}

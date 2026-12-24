@@ -1,0 +1,55 @@
+{
+ "id": "0100B99019412000",
+ "name": "Mario vs. Donkey Kong™",
+ "publisher": "Nintendo",
+ "released": "20240216",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "43AE51EE9766867D",
+   "version": "1.0.1",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Restore",
+    "Life 99",
+    "Inf. Level Time",
+    "Inf. Key Drop Time",
+    "Inf. respawn bubbles",
+    "ZR+B SuperJump",
+    "Original Code by herowang",
+    "Fly Mario (Hold B)",
+    "Down Mario (Hold ZL)",
+    "Free Run  (Walk through Walls) (Hold L)",
+    "01# Moonjump (Press B) (Need to move) (1.0.1)",
+    "Invincible Mini Mario (Hold ZR)",
+    "Easy Clear (Plus+Minus)",
+    "Time Stop (Time Attack Mode)",
+    "Time 999",
+    "have a hammer (ZR+ZL)",
+    "Invincible (Spikes will hurt)",
+    "All Giveaways & Mini Mario (Hold Down)",
+    "Invincible",
+    "Invincible/Invisible (Spikes will hurt)"
+   ]
+  },
+  {
+   "id": "37CE685A99F0BC0F",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Restore",
+    "Life 99",
+    "Inf. Level Time",
+    "Inf. Key Drop Time",
+    "Inf. respawn bubbles",
+    "ZR+B SuperJump",
+    "Original Code by herowang",
+    "have a hammer (ZR+ZL)",
+    "Invincible (Spikes will hurt)",
+    "All Giveaways & Mini Mario (Hold Down)"
+   ]
+  }
+ ]
+}

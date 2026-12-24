@@ -1,0 +1,28 @@
+{
+ "id": "010091E0200B8000",
+ "name": "Dagon: Complete Edition",
+ "publisher": "Feardemic",
+ "released": "20241010",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "FD81E4C2DA36CC5E",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "956p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  }
+ ]
+}

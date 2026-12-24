@@ -1,0 +1,48 @@
+{
+ "id": "01008AF01AD22000",
+ "name": "SpongeBob SquarePants™: The Patrick Star Game",
+ "publisher": "Outright Games",
+ "released": "20241004",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "222C0A2546723943",
+   "version": "1.0.2",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "600p Overall Resolution (Handheld's Default)",
+    "612p Overall Resolution",
+    "720p Overall Resolution",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  },
+  {
+   "id": "8F3E77E1322E9F6F",
+   "version": "1.0.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "600p Overall Resolution (Handheld's Default)",
+    "612p Overall Resolution",
+    "720p Overall Resolution",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution",
+    " moonjump",
+    "For info",
+    "off",
+    "auto asm star",
+    "end"
+   ]
+  }
+ ]
+}

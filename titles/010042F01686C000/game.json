@@ -1,0 +1,24 @@
+{
+ "id": "010042F01686C000",
+ "name": "Terracotta",
+ "publisher": "indie.io",
+ "released": "20230525",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "B9360479C445B355",
+   "version": "1.2.9",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "QI Inf",
+    "QI Inf Off",
+    "Made by jhmiller",
+    "hp inc",
+    "Off enable"
+   ]
+  }
+ ]
+}

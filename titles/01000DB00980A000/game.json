@@ -1,0 +1,24 @@
+{
+ "id": "01000DB00980A000",
+ "name": "Arcade Archives Ikki",
+ "publisher": "HAMSTER",
+ "released": "20180524",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "ECA7BCDC056188AD",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "One Object Finish Area",
+    "P1 Inf.Lives",
+    "P1 Invincibility",
+    "P2 Inf.Lives",
+    "P2 Invincibility",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

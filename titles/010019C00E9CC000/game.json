@@ -1,0 +1,33 @@
+{
+ "id": "010019C00E9CC000",
+ "name": "《巫師 3：狂獵》－完全版",
+ "publisher": "CD PROJEKT",
+ "released": "20191015",
+ "regions": "HK",
+ "builds": [
+  {
+   "id": "7D0794DC20FAF372",
+   "version": "1.3.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP does not reduce",
+    "Energy is not reduced",
+    "Toxicity level",
+    "Adrenalin Point Max"
+   ]
+  },
+  {
+   "id": "986CE0BB97D63CE6",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Toxicity level",
+    "HP does not decrease",
+    "Adrenaline point Max",
+    "Energy is not diminished"
+   ]
+  }
+ ]
+}

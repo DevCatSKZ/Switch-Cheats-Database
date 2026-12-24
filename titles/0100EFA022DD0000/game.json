@@ -1,0 +1,19 @@
+{
+ "id": "0100EFA022DD0000",
+ "name": "Parry Nightmare",
+ "publisher": "Phoenixx",
+ "released": "20250625",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0CE01FA921230619",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "excitement 100",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "0100276009872000",
+ "name": "OKAMI HD",
+ "publisher": "CAPCOM",
+ "released": "20180809",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A4FDDC7FD35B30CB",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Get Combo max in Battle",
+    "Combo no Cancel in Battle",
+    "Change Money Max",
+    "Curse Max",
+    "Change Demon Fang Max",
+    "Oxygen Max",
+    "Change Demon Fang Max",
+    "Change Money Max",
+    "Combo no Cancel in Battle",
+    "Curse Max",
+    "Get Combo max in Battle",
+    "Oxygen Max"
+   ]
+  }
+ ]
+}

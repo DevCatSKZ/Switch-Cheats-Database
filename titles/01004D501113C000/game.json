@@ -1,0 +1,31 @@
+{
+ "id": "01004D501113C000",
+ "name": "Going Under",
+ "publisher": "Team17",
+ "released": "20200924",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3AC30B12FEAD3149",
+   "version": "1.0.4",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 fps",
+    "30 fps"
+   ]
+  },
+  {
+   "id": "6C295313079C434D",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Hearts Unlimited",
+    "heart",
+    "money",
+    "max heart 40"
+   ]
+  }
+ ]
+}

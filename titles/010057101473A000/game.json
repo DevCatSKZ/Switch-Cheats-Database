@@ -1,0 +1,22 @@
+{
+ "id": "010057101473A000",
+ "name": "Infinite Tanks World War 2",
+ "publisher": "Atypical Games",
+ "released": "20210603",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "FED199FE706FF17D",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf. HP",
+    "inf. HP + instant kill",
+    "Restore everything",
+    "inf. HP",
+    "inf. HP #2"
+   ]
+  }
+ ]
+}

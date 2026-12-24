@@ -1,0 +1,21 @@
+{
+ "id": "010091901BE24000",
+ "name": "Noobs Want To Live",
+ "publisher": "Lightning Games",
+ "released": "20240118",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3D519BA1C186269B",
+   "version": "1.2.6",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "coin x 10",
+    "change add to -100",
+    "change add to 100"
+   ]
+  }
+ ]
+}

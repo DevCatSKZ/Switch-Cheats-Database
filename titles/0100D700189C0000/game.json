@@ -1,0 +1,20 @@
+{
+ "id": "0100D700189C0000",
+ "name": "Graze Counter GM",
+ "publisher": "Sanuk",
+ "released": "20230119",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B3A628500D65416C",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Life",
+    "ZL Graze counter",
+    "ZR Break"
+   ]
+  }
+ ]
+}

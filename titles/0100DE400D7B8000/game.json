@@ -1,0 +1,22 @@
+{
+ "id": "0100DE400D7B8000",
+ "name": "Umihara Kawase Fresh!",
+ "publisher": "Nicalis",
+ "released": "20190718",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6980F28D418A55B6",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf Money",
+    "Inf Life",
+    "Inf Hunger"
+   ]
+  }
+ ]
+}

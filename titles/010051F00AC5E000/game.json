@@ -1,0 +1,18 @@
+{
+ "id": "010051F00AC5E000",
+ "name": "SEGA AGES Sonic The Hedgehog",
+ "publisher": "SEGA",
+ "released": "20180920",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9F107A9B28296D41",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Lives unlimited"
+   ]
+  }
+ ]
+}

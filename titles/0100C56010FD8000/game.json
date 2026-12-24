@@ -1,0 +1,41 @@
+{
+ "id": "0100C56010FD8000",
+ "name": "Plants vs. Zombies: Battle for Neighborville™ Complete Edition",
+ "publisher": "Electronic Arts",
+ "released": "20210319",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "82051A9C802D0A4C",
+   "version": null,
+   "cheats": 11,
+   "credits": "TheZero",
+   "names": [
+    "Money (billions)",
+    "Life Lock",
+    "Enchiladas (10000)",
+    "Marshmallow (500)",
+    "Bonus Bulb (500)",
+    "Inf hp",
+    "1 Million coins",
+    "1 million marshmallows",
+    "1 Million sheriff badges",
+    "1 Million tacos",
+    "999 upgrade bulbs"
+   ]
+  },
+  {
+   "id": "C8CE497181FBD794",
+   "version": null,
+   "cheats": 5,
+   "credits": "donny",
+   "names": [
+    "health(300)",
+    "money(1000000000)",
+    "Enchiladas (10000)",
+    "Marshmallow (500)",
+    "Bonus Bulb (500)"
+   ]
+  }
+ ]
+}

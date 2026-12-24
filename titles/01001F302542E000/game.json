@@ -1,0 +1,22 @@
+{
+ "id": "01001F302542E000",
+ "name": "Nightmare：The Lunatic",
+ "publisher": "CFK",
+ "released": "20251204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "89009B7BAF9012E5",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": "Nightmare: The Lunatic 1.0.1 TID: 01001F302542E000 BID: 89009B7BAF9012E5",
+   "names": [
+    "Restore Code",
+    "HP",
+    "Mana",
+    "Coins",
+    "OP 1-Hit Full"
+   ]
+  }
+ ]
+}

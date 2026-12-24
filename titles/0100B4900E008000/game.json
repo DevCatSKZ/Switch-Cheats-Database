@@ -1,0 +1,22 @@
+{
+ "id": "0100B4900E008000",
+ "name": "Shalnor Legends: Sacred Lands",
+ "publisher": "Johnny Ostad",
+ "released": "20190426",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "87D0FCD94B1E1B3D",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Gold",
+    "Inf Stamina",
+    "Inf Mana",
+    "Inf Life",
+    "Invincible"
+   ]
+  }
+ ]
+}

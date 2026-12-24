@@ -1,0 +1,23 @@
+{
+ "id": "01007CB025C58000",
+ "name": "Volcano Princess",
+ "publisher": "Colorful Palette",
+ "released": "20260730",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4B696178BB0386C3",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "DataSys coin 100000",
+    "DataSys maxEnergy 100",
+    "DataSys energy 99",
+    "DauSys mood 100",
+    "DauSys dodgeAllAttacksEnabled",
+    "DauSys always9999DamageEnabled"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010016F025208000",
+ "name": "Arashi Gaiden",
+ "publisher": "NUNTIUS GAMES",
+ "released": "20260611",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B617B4257091116E",
+   "version": "1.0.3",
+   "cheats": 2,
+   "credits": "Arashi Gaiden 1.0.3 TID: 010016F025208000 BID: B617B4257091116E",
+   "names": [
+    "Inf HP = 4",
+    "Inf Shuriken = 4"
+   ]
+  }
+ ]
+}

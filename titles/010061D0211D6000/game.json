@@ -1,0 +1,24 @@
+{
+ "id": "010061D0211D6000",
+ "name": "METAL SUITS: Counter-attack",
+ "publisher": "Eggtart",
+ "released": "20250213",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B71884EF9E7AEBDF",
+   "version": "1.00.5.01",
+   "cheats": 7,
+   "credits": "Metal Suits 1.00.5.01 TID: 010061D0211D6000 BID: B71884EF9E7AEBDF",
+   "names": [
+    "master",
+    "HP",
+    "Life 99",
+    "Invincible Hold ZL (for Traps)",
+    "Big Jump (Hold ZR)",
+    "Inf Special",
+    "master"
+   ]
+  }
+ ]
+}

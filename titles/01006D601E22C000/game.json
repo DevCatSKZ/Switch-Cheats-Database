@@ -1,0 +1,24 @@
+{
+ "id": "01006D601E22C000",
+ "name": "SaGa Emerald Beyond DEMO",
+ "publisher": "SQUARE ENIX",
+ "released": null,
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "89EBCBB6084CDF41",
+   "version": "1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "start of turn hp fill 5 ohk others",
+    "ohk others off",
+    "hp fill 4",
+    "hp fill 3",
+    "hp fill 2",
+    "hp fill 1",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "010074B027F44000",
+ "name": "Grayland Remastered",
+ "publisher": "1DER Entertainment",
+ "released": "20260813",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "9EF6AFC25299F7BC",
+   "version": "1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hp"
+   ]
+  }
+ ]
+}

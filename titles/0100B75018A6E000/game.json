@@ -1,0 +1,27 @@
+{
+ "id": "0100B75018A6E000",
+ "name": "Superpanda 2",
+ "publisher": "Pix Arts",
+ "released": "20220729",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6BEB59A0ABBD15AD",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Superpanda 2",
+    "Moonjump",
+    "Inf. Health",
+    "Insta Kill",
+    "Inf. Ammo",
+    "Inf. Lives",
+    "Max Money",
+    "Inf. Time",
+    "Credits: crazy_p",
+    "Superpanda 2"
+   ]
+  }
+ ]
+}

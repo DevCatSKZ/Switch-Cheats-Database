@@ -1,0 +1,20 @@
+{
+ "id": "01007810199E4000",
+ "name": "Age of Heroes: The Beginning",
+ "publisher": "Green Sauce Games",
+ "released": "20230105",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A1C395F26A0144F7",
+   "version": "1.8",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Skill Inf",
+    "Skill Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100C9401B946000",
+ "name": "Rusted Moss",
+ "publisher": "PLAYISM",
+ "released": "20240620",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DA37C617A069994E",
+   "version": "1.29.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    " moonjump",
+    "hp mp full",
+    "Off enable"
+   ]
+  }
+ ]
+}

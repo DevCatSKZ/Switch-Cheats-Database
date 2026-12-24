@@ -1,0 +1,33 @@
+{
+ "id": "0100C1D01F5C8000",
+ "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon? Fullland of Water and Light",
+ "publisher": "Bushiroad",
+ "released": "20250313",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F19ADA2857DA795E",
+   "version": "1.0.0",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "  hover moon jump",
+    "hp full",
+    "potion 3",
+    "mp no dec",
+    "sp always ready",
+    "sp attack don't use Expoint",
+    "charged magic",
+    "charged attack",
+    "apply 10000 damage to enemy",
+    "For info",
+    "red mana",
+    "magic point",
+    "player atk",
+    "exPoints",
+    "end",
+    "Off enable"
+   ]
+  }
+ ]
+}

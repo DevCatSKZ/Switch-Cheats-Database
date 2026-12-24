@@ -1,0 +1,29 @@
+{
+ "id": "0100A790133FC000",
+ "name": "Mercenaries Blaze: Dawn of the Twin Dragons",
+ "publisher": "CIRCLE Ent.",
+ "released": "20201217",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "95F978B38ED9B44D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Strongest Status (+ and Y)",
+    "Weakest Status (- and Y)"
+   ]
+  },
+  {
+   "id": "ACDB9F8FA16B0F4F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Weakest Status (- and Y)",
+    "Strongest Status (+ and Y)"
+   ]
+  }
+ ]
+}

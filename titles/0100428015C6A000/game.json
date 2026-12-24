@@ -1,0 +1,30 @@
+{
+ "id": "0100428015C6A000",
+ "name": "Wildcat Gun Machine",
+ "publisher": "Daedalic Entertainment",
+ "released": "20220504",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "ECCA4788A949FA49",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Special Inf",
+    "Special Inf Off",
+    "Bones x4",
+    "Bones x4 Off",
+    "Bones No Decrease",
+    "Bones No Decrease Off",
+    "Armor Inf",
+    "Armor Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010047E019790000",
+ "name": "Arcade Archives Metal Hawk",
+ "publisher": "HAMSTER",
+ "released": "20221222",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5154D052C125CFA4",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf.Lives",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

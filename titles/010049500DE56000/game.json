@@ -1,0 +1,20 @@
+{
+ "id": "010049500DE56000",
+ "name": "War Tech Fighters",
+ "publisher": "Blowfish Studios",
+ "released": "20190627",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CDE4219ECFFE184C",
+   "version": "1.2.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "MASTER RESTORE/OFF GAUGE",
+    "Inf Ammo Gauge",
+    "Inf Health Gauge"
+   ]
+  }
+ ]
+}

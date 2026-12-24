@@ -1,0 +1,40 @@
+{
+ "id": "0100C5A013B7A000",
+ "name": "Unbound: Worlds Apart",
+ "publisher": "Alien Pixel Publishing",
+ "released": "20210728",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "719BE27194D137DF",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "(Hold R + ⓁStick ⇅) Fly"
+   ]
+  },
+  {
+   "id": "842053A9E717FDC2",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "R FLY with Lstick"
+   ]
+  },
+  {
+   "id": "BB5609F056926AC3",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*Moonjump Jericoss",
+    "*Moonjump hover",
+    "*Moonjump Y -700",
+    "*Moonjump 1200",
+    "*Monn Jump"
+   ]
+  }
+ ]
+}

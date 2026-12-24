@@ -1,0 +1,66 @@
+{
+ "id": "0100B28014132000",
+ "name": "SAMURAI WARRIORS 5",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20210727",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "810CBA3D7DB83EC0",
+   "version": "1.0.3",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "1p invincible",
+    "1p auto block weapon",
+    "speed attack",
+    "inf user ultimate skill",
+    "inf user musou",
+    "inf user rage",
+    "1p hit killl",
+    "hitanywhere",
+    "hit always ice wind lightning on",
+    "hit always ice wind lightning off"
+   ]
+  },
+  {
+   "id": "60B4E42155E07989",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "speed attack",
+    "1p invincible",
+    "enemies no attack off",
+    "enemies no attack on",
+    "1p invincible"
+   ]
+  },
+  {
+   "id": "AEA6B2652EA9E34B",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "inf use ultimate skill",
+    "inf user rage",
+    "inf use musou",
+    "speed run normal",
+    "speed run 1.25x",
+    "speed run 1.5x",
+    "speed run 1.75x",
+    "speed run 2x",
+    "hitanywhere on",
+    "hitanywhere off",
+    "L pad Invicible both",
+    "always ice wind lightning hit on",
+    "always ice wind lightning hit off",
+    "1p hit kill",
+    "INF EXP",
+    "Inf Gold",
+    "INF MASTERY",
+    "Inf Skill"
+   ]
+  }
+ ]
+}

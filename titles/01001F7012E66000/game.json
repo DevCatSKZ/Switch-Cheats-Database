@@ -1,0 +1,39 @@
+{
+ "id": "01001F7012E66000",
+ "name": "G-Mode Archives 17: Flyhight Cloudia 3 (JP)",
+ "publisher": "ジー・モード",
+ "released": "20200924",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "16C46473EEAB2746",
+   "version": "1.0.0",
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "No Encount (Hold ZR)",
+    "Inf HP/MP (1P)",
+    "Max Status (1P)",
+    "Inf HP/MP (2P)",
+    "Max Status (2P)",
+    "Inf HP/MP (3P)",
+    "Max Status (3P)",
+    "Inf HP/MP (4P)",
+    "Max Status (4P)",
+    "Inf HP/MP (5P)",
+    "Max Status (5P)",
+    "Inf HP/MP (6P)",
+    "Max Status (6P)",
+    "Inf HP/MP (7P)",
+    "Max Status (7P)",
+    "Inf HP/MP (8P)",
+    "Max Status (8P)",
+    "Inf HP/MP (9P)",
+    "Max Status (9P)",
+    "Inf HP/MP (10P)",
+    "Max Status (10P)"
+   ]
+  }
+ ]
+}

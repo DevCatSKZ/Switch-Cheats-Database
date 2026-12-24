@@ -1,0 +1,25 @@
+{
+ "id": "0100B6801137E000",
+ "name": "Bravely Default II",
+ "publisher": "Nintendo",
+ "released": "20200326",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9A7AD92F9A3E38E2",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Money not decreased",
+    "道具不减",
+    "HP not reduced",
+    "MP not reduced",
+    "Max BP",
+    "必杀技限制解除",
+    "Nirvana Restriction Lifted",
+    "Items not decreased"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100D9F013102000",
+ "name": "Outbreak Lost Hope",
+ "publisher": "Dead Drop Studios",
+ "released": "20201217",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "45E7B3D332786B45",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Select Item X",
+    "Inf Item",
+    "Walk Through Walls (Hold Plus)",
+    "Invincible"
+   ]
+  }
+ ]
+}

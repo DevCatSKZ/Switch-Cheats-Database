@@ -1,0 +1,29 @@
+{
+ "id": "0100A6501BFCA000",
+ "name": "Enraged Red Ogre",
+ "publisher": "Akaoni Studio",
+ "released": "20230914",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "75FBAE1CEF23ED48",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Energy Inf",
+    "Energy Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "R3 Enraged and Special Inf",
+    "L3 Enraged and Special Inf Off",
+    "Moonjump",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

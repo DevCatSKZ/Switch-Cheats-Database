@@ -1,0 +1,23 @@
+{
+ "id": "0100DEC01FD24000",
+ "name": "Aura of Worlds",
+ "publisher": "Hidden Trap",
+ "released": "20240924",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "89AB3E24978F2543",
+   "version": "0.132.22",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "coin x4",
+    "coin 1000",
+    "hp 200",
+    "blink 9",
+    "have 10"
+   ]
+  }
+ ]
+}

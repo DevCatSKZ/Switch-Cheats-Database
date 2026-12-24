@@ -1,0 +1,29 @@
+{
+ "id": "0100DB701F67A000",
+ "name": "Ricky Recharge",
+ "publisher": "Silesia Games",
+ "released": "20240926",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D39F0B6D71F277DF",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "coin add x256",
+    "health no dec",
+    "stamina no dec",
+    "hp",
+    "stamina",
+    "life",
+    "xcharge",
+    "For info",
+    "read health",
+    "read stamina",
+    "end"
+   ]
+  }
+ ]
+}

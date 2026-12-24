@@ -1,0 +1,23 @@
+{
+ "id": "0100EB2012E36000",
+ "name": "Wonder Boy Asha in Monster World",
+ "publisher": "Bliss Brain",
+ "released": "20210528",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "FF72D70018425549",
+   "version": "1.1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "invicible all Y pad hit attack disable",
+    "invicible all disable",
+    "Moon Jump",
+    "hearts both 15",
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

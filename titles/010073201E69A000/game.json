@@ -1,0 +1,20 @@
+{
+ "id": "010073201E69A000",
+ "name": "RPM - Road Punk Mayhem",
+ "publisher": "eastasiasoft",
+ "released": "20240717",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "660507E23DC27AB7",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "live no dec",
+    "credit no dec",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "01000330105BE000",
+ "name": "Darius Cozmic Collection Console",
+ "publisher": "ININ Games",
+ "released": "20200616",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DED774F05F23A7E9",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf lives d+",
+    "inf lives da",
+    "inf lives twin"
+   ]
+  }
+ ]
+}

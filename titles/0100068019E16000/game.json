@@ -1,0 +1,21 @@
+{
+ "id": "0100068019E16000",
+ "name": "Arcade Archives GROBDA",
+ "publisher": "HAMSTER",
+ "released": "20230216",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4B4BE1C2EE8F6E79",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Lives",
+    "Inf.Energy",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

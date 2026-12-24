@@ -1,0 +1,20 @@
+{
+ "id": "010011300D52A000",
+ "name": "Pixel Devil and the Broken Cartridge",
+ "publisher": "Black Sun Game Publishing",
+ "released": "20190227",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2CA718653E59A64B",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max PD",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

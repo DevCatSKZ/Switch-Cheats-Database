@@ -1,0 +1,19 @@
+{
+ "id": "0100997014004000",
+ "name": "Golazo! 2",
+ "publisher": "Purple Play",
+ "released": "20220901",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1D673CA33CE5D10B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

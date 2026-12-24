@@ -1,0 +1,20 @@
+{
+ "id": "010084600F51C000",
+ "name": "Demon Pit",
+ "publisher": "Digerati",
+ "released": "20191225",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "92D5EAC4CFD36242",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Moon Jump",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

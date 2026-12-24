@@ -1,0 +1,20 @@
+{
+ "id": "010056200B46A000",
+ "name": "ガンズゴア＆カノーリ２",
+ "publisher": "フライハイワークス",
+ "released": "20180802",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "E05627B3D675904E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Inf Hp Jericoss",
+    "*Inf Hp 888",
+    "*No Reload Gun"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01007D600B70A000",
+ "name": "海腹川背 Fresh!",
+ "publisher": "サクセス",
+ "released": "20190425",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "6980F28D418A55B6",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf Money",
+    "Inf Life",
+    "Inf Hunger"
+   ]
+  }
+ ]
+}

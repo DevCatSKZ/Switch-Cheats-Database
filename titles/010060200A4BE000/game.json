@@ -1,0 +1,20 @@
+{
+ "id": "010060200A4BE000",
+ "name": "Brawlout",
+ "publisher": "Angry Mob Games",
+ "released": null,
+ "regions": "EU",
+ "builds": [
+  {
+   "id": "EACA10198346B74C",
+   "version": null,
+   "cheats": 3,
+   "credits": "patjenova version 2.2.0",
+   "names": [
+    "01# Inf Health Player",
+    "02# cpu 300 damage",
+    "03# 999999 money"
+   ]
+  }
+ ]
+}

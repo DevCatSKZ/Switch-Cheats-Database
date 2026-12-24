@@ -1,0 +1,19 @@
+{
+ "id": "0100A1D00FE54000",
+ "name": "Reknum",
+ "publisher": "JanduSoft",
+ "released": "20200131",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BDCAC16E3D2977B2",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Heart"
+   ]
+  }
+ ]
+}

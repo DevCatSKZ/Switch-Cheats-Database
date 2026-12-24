@@ -1,0 +1,21 @@
+{
+ "id": "0100D90020486000",
+ "name": "Dog Man: Mission Impawsible",
+ "publisher": "Mindscape",
+ "released": "20241206",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7356E80B4451168B",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp",
+    "bone+100",
+    "moon jump"
+   ]
+  }
+ ]
+}

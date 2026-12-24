@@ -1,0 +1,33 @@
+{
+ "id": "0100E8500AD58000",
+ "name": "無双OROCHI３ Ultimate (Retail only)",
+ "publisher": "コーエーテクモゲームス",
+ "released": "20180927",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "07650FD5E5E2B82C",
+   "version": "1.0.13",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Basic Attack Power Up of Weapons"
+   ]
+  },
+  {
+   "id": "1D18291B37A88AB1",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "inf money",
+    "all fuse item 999",
+    "combo 9999",
+    "9999 ko",
+    "all item 999",
+    "inf crystal",
+    "inf growth point"
+   ]
+  }
+ ]
+}

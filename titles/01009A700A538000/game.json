@@ -1,0 +1,27 @@
+{
+ "id": "01009A700A538000",
+ "name": "Mark of the Ninja: Remastered",
+ "publisher": "Klei Entertainment",
+ "released": "20181009",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AE324830FE37FC72",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": "zw",
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "Resotre",
+    "Inf. HP",
+    "Item have 9 after use",
+    "Item no cooling time after use",
+    "Fast zeroing of detected alarm time",
+    "Score increased eightfold",
+    "point 99 after upgrade",
+    "Original Code"
+   ]
+  }
+ ]
+}

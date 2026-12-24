@@ -1,0 +1,19 @@
+{
+ "id": "0100D8101E578000",
+ "name": "The Glass Staircase",
+ "publisher": "Puppet Combo",
+ "released": "20240524",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DFBB168317790407",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Jump"
+   ]
+  }
+ ]
+}

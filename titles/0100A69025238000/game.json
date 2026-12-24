@@ -1,0 +1,25 @@
+{
+ "id": "0100A69025238000",
+ "name": "Take Me To The Dungeon!!",
+ "publisher": "Mango Council",
+ "released": "20260716",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "163BC59F0663454E",
+   "version": "1.5.22.2",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "money 10000",
+    "crystal 5",
+    "player health 70",
+    "For info",
+    "hp",
+    "prepare exeute use",
+    "update crystal",
+    "end"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010038402669A000",
+ "name": "Wanderstop",
+ "publisher": "Annapurna Interactive",
+ "released": "20260623",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C1F5DA4DE9220D81",
+   "version": "1.0.160306",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "qty in basket 12",
+    "seed 100",
+    "water 12",
+    "water full"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "010029600D56A000",
+ "name": "Katana ZERO",
+ "publisher": "Devolver Digital",
+ "released": "20190418",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "158A7F586431982E",
+   "version": "1.0.5",
+   "cheats": 3,
+   "credits": "Katana ZERO v1.0.5 (v262144) TID=010029600D56A000 BID=158A7F586431982E",
+   "names": [
+    "Invincible",
+    "Unlimited Time",
+    "Created by Eiffel2018"
+   ]
+  }
+ ]
+}

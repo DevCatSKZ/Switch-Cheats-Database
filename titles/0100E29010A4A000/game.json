@@ -1,0 +1,22 @@
+{
+ "id": "0100E29010A4A000",
+ "name": "Wanba Warriors",
+ "publisher": "Zodiac Interactive",
+ "released": "20200326",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BC8DF755D071CB48",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Skill",
+    "Inf Stamina",
+    "Inf SP",
+    "First HP 0 (Hold ZR & ZL)"
+   ]
+  }
+ ]
+}

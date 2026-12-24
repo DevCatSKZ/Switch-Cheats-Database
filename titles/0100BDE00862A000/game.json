@@ -1,0 +1,124 @@
+{
+ "id": "0100BDE00862A000",
+ "name": "Mario Tennis™ Aces",
+ "publisher": "Nintendo",
+ "released": "20180622",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "32487E7E3D94954E",
+   "version": "3.1.1",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Inf. Super",
+    "No Super CPU",
+    "Racket Never Breaks",
+    "CPU 1-Hit KO (Press Up)",
+    "Big Tennis Ball",
+    "L stick Player Full Energy Opponent Zero Energy",
+    "#02# CPU No Super",
+    "CPU 1-Hit KO Hold Left Stick",
+    "Player Full Energy Opponent Zero Energy",
+    "#01# Player Infinite Super",
+    "#03# Player never KO",
+    "#04# CPU 1-Hit KO",
+    "R Stick Opponent Full Energy Player Zero Energy",
+    "Player 1 max Super Press Right Stick",
+    "P1 max energy Press Left Stick",
+    "L Player Full Energy Opponent Zero Energy",
+    "#01# Player Infinite Super",
+    "#02# CPU No Super",
+    "#03# Player never KO",
+    "#04# CPU 1-Hit KO"
+   ]
+  },
+  {
+   "id": "A9B238505A969318",
+   "version": "1.9.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "#01# Player Infinite Super",
+    "#02# CPU No Super",
+    "CPU No Super",
+    "Infinite Super"
+   ]
+  },
+  {
+   "id": "F5942324C223CD16",
+   "version": "1.8.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "#02# CPU No Super",
+    "#01# Infinite Super"
+   ]
+  },
+  {
+   "id": "88EF9ECB522D12DB",
+   "version": "1.7.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "02 CPU No Super",
+    "Infinite Super",
+    "01 PLAYER INFINITE SUPER",
+    "02 CPU NO SUPER",
+    "CPU No Super",
+    "01 PLAYER INFINITE SUPER",
+    "02 CPU NO SUPER",
+    "From MAX-CHEATS.com by eco95 for Mario Tennis ACE (For v2.1.0)"
+   ]
+  },
+  {
+   "id": "4B9A64DED26C6E46",
+   "version": "1.6.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "#01# Player Infinite Super",
+    "Infinite Super"
+   ]
+  },
+  {
+   "id": "9FDA2C32E8DE3EBF",
+   "version": "1.10.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "#01# Player Infinite Super",
+    "#02# CPU No Super",
+    "Infinite Super",
+    "CPU No Super"
+   ]
+  },
+  {
+   "id": "52CC27E48904C407",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Player Infinite Super",
+    "Player Full Energy Opponent Zero Energy"
+   ]
+  },
+  {
+   "id": "A85C59AEDF83E5C9",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "#01# Player Infinite Super",
+    "#02# CPU No Super",
+    "#03# Player never KO",
+    "#04# CPU 1-Hit KO",
+    "#02# Big Tennis Ball",
+    "#03# Hard Service Return and Special Shots",
+    "#05# Top Down View Reset",
+    "#01# Top Down View",
+    "#04# Cool Visual Effects"
+   ]
+  }
+ ]
+}

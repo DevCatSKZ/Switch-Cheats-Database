@@ -1,0 +1,28 @@
+{
+ "id": "010084E010E18000",
+ "name": "NAMCO MUSEUM® ARCHIVES Vol 1",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20200618",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D8F700A70F7DF4F2",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "inf hp dragon spirit",
+    "5 lives pac man",
+    "5 lives xevious",
+    "5 lives mappy",
+    "5 lives dig dug",
+    "2 lives druaga",
+    "9 lives skykid",
+    "inf hp dragon buster",
+    "inf hp splatterhouse",
+    "9 lives pac champ",
+    "5 lives galaxian"
+   ]
+  }
+ ]
+}

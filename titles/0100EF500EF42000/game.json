@@ -1,0 +1,22 @@
+{
+ "id": "0100EF500EF42000",
+ "name": "Jack Axe",
+ "publisher": "Neon Doctrine",
+ "released": "20211007",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BAA6DB7690E723BC",
+   "version": "1.0.19",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "(L) Moonjump",
+    "9'999 Coins",
+    "100 Runes",
+    "0 Runes",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

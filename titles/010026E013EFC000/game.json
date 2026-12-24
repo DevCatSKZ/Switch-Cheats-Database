@@ -1,0 +1,35 @@
+{
+ "id": "010026E013EFC000",
+ "name": "Paint the Town Red",
+ "publisher": "South East Games",
+ "released": "20210729",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A9AF6300AADEF1D1",
+   "version": "1.0.2",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "5x Enemy Killed",
+    "3x Attack Speed",
+    "3x damage",
+    "3x Weapon Health",
+    "3x stamina Cooldown Rate",
+    "Remove Kick Cooldown",
+    "Unlimited Power",
+    "Unlimited Ammo",
+    "Weapons Unbreakable",
+    "Always KO Kick",
+    "4x Gold and Shard Obtain in Beneath",
+    "1/4 Gold Spending in Beneath",
+    "Zero Shard Spending in Beneath",
+    "Created by Eiffel2018",
+    "CREATED BY EIFFEL2018",
+    "CREATED BY EIFFEL2018",
+    "Created by Eiffel2018"
+   ]
+  }
+ ]
+}

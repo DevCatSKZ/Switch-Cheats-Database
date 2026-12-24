@@ -1,0 +1,20 @@
+{
+ "id": "010048800F41C000",
+ "name": "One Step From Eden",
+ "publisher": "Humble Games .",
+ "released": "20200326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1C17B1E3C3318F45",
+   "version": "1.6.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HP fill",
+    "One hit kill",
+    "off"
+   ]
+  }
+ ]
+}

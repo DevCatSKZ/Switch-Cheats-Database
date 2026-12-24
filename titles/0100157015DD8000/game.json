@@ -1,0 +1,59 @@
+{
+ "id": "0100157015DD8000",
+ "name": "DC's Justice League: Cosmic Chaos",
+ "publisher": "Outright Games",
+ "released": "20230310",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3386C3BE1DE696DF",
+   "version": "1.0.5",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "600p Overall Resolution (Handheld's Default)",
+    "612p Overall Resolution",
+    "720p Overall Resolution",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  },
+  {
+   "id": "2BFC784E7E10DD89",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "enable off",
+    "qty 1000",
+    "damage x2",
+    "hp full"
+   ]
+  },
+  {
+   "id": "D587B85E8E6B2DAC",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "600p Overall Resolution (Handheld's Default)",
+    "612p Overall Resolution",
+    "720p Overall Resolution",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010057E00AC56000",
+ "name": "ドラゴンズドグマ：ダークアリズン",
+ "publisher": "カプコン",
+ "released": "20190425",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "2D5B93C856CDF009",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

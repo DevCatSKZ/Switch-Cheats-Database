@@ -1,0 +1,29 @@
+{
+ "id": "010076E0150CC000",
+ "name": "Tears of Avia",
+ "publisher": "PQube",
+ "released": "20211014",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "98B20F02EF446776",
+   "version": "1.0.8",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Infinite SP/MP",
+    "400% Money obtain",
+    "No decrease for Money",
+    "No decrease for Enchant in God Screen",
+    "Infinite Identity Scrolls",
+    "Infinite Skill Stone",
+    "Infinite Moves",
+    "Master Code, Created by Eiffel2018",
+    "MASTER CODE, CREATED BY EIFFEL2018",
+    "MASTER CODE, CREATED BY EIFFEL2018",
+    "Master Code, Created by Eiffel2018"
+   ]
+  }
+ ]
+}

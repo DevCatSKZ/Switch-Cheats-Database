@@ -1,0 +1,20 @@
+{
+ "id": "01005640080B0000",
+ "name": "Crimsonland",
+ "publisher": "10tons",
+ "released": "20171124",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "89A17F4A3A24595F",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Ammo",
+    "Inf Life",
+    "Speed Up"
+   ]
+  }
+ ]
+}

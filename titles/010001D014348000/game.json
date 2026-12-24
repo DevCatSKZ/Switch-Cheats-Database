@@ -1,0 +1,24 @@
+{
+ "id": "010001D014348000",
+ "name": "Inexistence Rebirth",
+ "publisher": "Clickteam",
+ "released": "20210611",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8E1251E46A5BCAAA",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "inf. HP",
+    "inf. MP",
+    "Inf. Jump (Double Jump enchance)",
+    "inf. Water Breathing",
+    "inf. Money",
+    "inf. Upgrade Points",
+    "inf. Skill Points"
+   ]
+  }
+ ]
+}

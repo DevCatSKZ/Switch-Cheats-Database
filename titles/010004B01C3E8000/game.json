@@ -1,0 +1,28 @@
+{
+ "id": "010004B01C3E8000",
+ "name": "Isekai Rondo - Nintendo Switch 2 Edition",
+ "publisher": "KEMCO",
+ "released": "20260122",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6F15B1BF4F819B98",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf HP (2P)",
+    "Inf HP (3P)",
+    "Inf HP (4P)",
+    "Inf MP (1-4P)",
+    "Max ATK (1-4P)",
+    "Max DEF (1-4P)",
+    "Max INT (1-4P)",
+    "Max MND (1-4P)",
+    "Max SPD (1-4P)",
+    "Please turn on the Inf HP for the number of people."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "010046000EE40000",
+ "name": "Call of Cthulhu",
+ "publisher": "Focus Entertainment",
+ "released": "20191008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8F6B002FEB5D0F8E",
+   "version": "0.1.6",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Default Enable Dynamic Resolution",
+    "Disable Dynamic Resolution"
+   ]
+  }
+ ]
+}

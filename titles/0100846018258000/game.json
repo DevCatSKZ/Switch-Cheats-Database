@@ -1,0 +1,87 @@
+{
+ "id": "0100846018258000",
+ "name": "ANNO: Mutationem",
+ "publisher": "ThinkingStars",
+ "released": "20220901",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4C62556988DC9342",
+   "version": "1.05.07",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Inf. Health",
+    "Inf. Armor",
+    "Inf. Ammo",
+    "Inf. Items",
+    "Max Attack",
+    "Max Defence",
+    "Max Luck",
+    "Max Critical Damage",
+    "Max Electric Damage",
+    "Max Ice Damage",
+    "Max Fire Damage",
+    "Max Electric Resistence",
+    "Max Ice Resistence",
+    "Max Fire Resistence",
+    "Free Talent Upgrades",
+    "Inf. Money"
+   ]
+  },
+  {
+   "id": "4AB357090740A54F",
+   "version": null,
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "- Anno Mutationem -",
+    "Inf. Health",
+    "Inf. Armor",
+    "Inf. Ammo",
+    "Inf. Items",
+    "Max Attack",
+    "Max Defence",
+    "Max Luck",
+    "Max Critical Damage",
+    "Max Electric Damage",
+    "Max Ice Damage",
+    "Max Fire Damage",
+    "Max Electric Resistence",
+    "Max Ice Resistence",
+    "Max Fire Resistence",
+    "Free Talent Upgrades",
+    "Inf. Money",
+    "Credits: crazy_p",
+    "- Anno Mutationem -"
+   ]
+  },
+  {
+   "id": "60990251C36F1E4C",
+   "version": null,
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "- Anno: Mutationem -",
+    "Inf. Health",
+    "Inf. Armor",
+    "Inf. Ammo",
+    "Inf. Items",
+    "Max Attack",
+    "Max Defence",
+    "Max Luck",
+    "Max Critical Damage",
+    "Max Electric Damage",
+    "Max Ice Damage",
+    "Max Fire Damage",
+    "Max Electric Resistence",
+    "Max Ice Resistence",
+    "Max Fire Resistence",
+    "Free Talent Upgrades",
+    "Inf. Money",
+    "Credits: crazy_p",
+    "- Anno: Mutationem -"
+   ]
+  }
+ ]
+}

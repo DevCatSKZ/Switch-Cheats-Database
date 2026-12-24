@@ -1,0 +1,24 @@
+{
+ "id": "010040B0270A2000",
+ "name": "Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD-",
+ "publisher": "SQUARE ENIX",
+ "released": "20260909",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "724C36A143F3F225",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "status hook (Squirrel NewSlot capture)",
+    "status hook OFF (restore NewSlot)",
+    "status HP = HPMAX (needs hook)",
+    "status POWRAW = MAX (needs hook)",
+    "status GOLD 99999 (needs hook)",
+    "status FOOD 2000 (needs hook)",
+    "status EXP 99999 (needs hook)"
+   ]
+  }
+ ]
+}

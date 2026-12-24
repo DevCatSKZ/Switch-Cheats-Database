@@ -1,0 +1,31 @@
+{
+ "id": "010004D00D32A000",
+ "name": "Zombieland: Double Tap - Road Trip",
+ "publisher": "Game Mill",
+ "released": "20191015",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "ECA39AD294492A40",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "INf Health",
+    "Inf Ammo",
+    "Inf Ammo (off)"
+   ]
+  },
+  {
+   "id": "B55B6DBC68ECA640",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "INf Health",
+    "Inf Ammo",
+    "Inf Ammo (off)"
+   ]
+  }
+ ]
+}

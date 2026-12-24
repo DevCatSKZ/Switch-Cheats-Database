@@ -1,0 +1,33 @@
+{
+ "id": "0100C27011544000",
+ "name": "The Last Kids on Earth and the Staff of Doom",
+ "publisher": "Outright Games",
+ "released": "20210604",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "562F197C579E7A45",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Inf Stamina",
+    "03# Exp X16",
+    "04# Inf Items",
+    "05# Increase melee weapon damage x100",
+    "06# Junk Multiplier x16",
+    "07# Movespeed x3"
+   ]
+  },
+  {
+   "id": "69EE3835AA82D64D",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Health P1"
+   ]
+  }
+ ]
+}

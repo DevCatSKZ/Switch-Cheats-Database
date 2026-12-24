@@ -1,0 +1,24 @@
+{
+ "id": "01005ED00CD70000",
+ "name": "Door Kickers: Action Squad",
+ "publisher": "Killhouse Games",
+ "released": "20191028",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1D3380EE5CC8DC3A",
+   "version": "1.2.8",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "1・SAPPORT GEAGE",
+    "2・ASULT LV MAX",
+    "3・BLEACHAR LV MAX",
+    "4・SHIELDAR LV MAX",
+    "5・AGENT FARGY LV MAX",
+    "6・RECON LV MAX",
+    "7・GARDIAN LV MAX"
+   ]
+  }
+ ]
+}

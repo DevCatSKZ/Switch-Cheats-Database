@@ -1,0 +1,21 @@
+{
+ "id": "010077B01EB74000",
+ "name": "Operation STEEL",
+ "publisher": "RAWRLAB Games",
+ "released": "20240620",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "FFEF7F144855B42E",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "credit in store",
+    "bomb",
+    "life",
+    "credit"
+   ]
+  }
+ ]
+}

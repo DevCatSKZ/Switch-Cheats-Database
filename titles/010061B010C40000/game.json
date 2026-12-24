@@ -1,0 +1,18 @@
+{
+ "id": "010061B010C40000",
+ "name": "Ittle Dew 2+",
+ "publisher": "Ludosity",
+ "released": "20200319",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B375F9C4583E074B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf Heart"
+   ]
+  }
+ ]
+}

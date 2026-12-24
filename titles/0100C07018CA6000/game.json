@@ -1,0 +1,24 @@
+{
+ "id": "0100C07018CA6000",
+ "name": "Baten Kaitos I & II HD Remaster",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20230914",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1F3F8463CE72E486",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "拔天海拓者1 1.0.1 by-怪盗B",
+    "HP inf",
+    "money inf",
+    "exp x2",
+    "exp x4",
+    "exp x8",
+    "magnus after use doesn't disappear"
+   ]
+  }
+ ]
+}

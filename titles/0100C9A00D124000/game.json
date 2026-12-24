@@ -1,0 +1,20 @@
+{
+ "id": "0100C9A00D124000",
+ "name": "Super Phantom Cat: Remake",
+ "publisher": "VEEWO GAMES",
+ "released": "20190321",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FDC133D5EDCC9945",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed UP",
+    "Inf Life & Invincible"
+   ]
+  }
+ ]
+}

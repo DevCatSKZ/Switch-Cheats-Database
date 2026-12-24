@@ -1,0 +1,23 @@
+{
+ "id": "01004BE004A86000",
+ "name": "Mutant Mudds Collection",
+ "publisher": "Atooi",
+ "released": "20171214",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DC7EBF2D74AE270D",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold A)",
+    "Inf Heart",
+    "Invincible",
+    "Moon Jump (Hold A)(SC)",
+    "Inf Heart (SC)",
+    "Invincible (SC)"
+   ]
+  }
+ ]
+}

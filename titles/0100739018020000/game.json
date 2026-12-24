@@ -1,0 +1,22 @@
+{
+ "id": "0100739018020000",
+ "name": "LEGO® 2K Drive",
+ "publisher": "2K",
+ "released": "20230519",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4FB934CF53CA8697",
+   "version": "1.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Boost Hack (press - to redo pointer search)",
+    "Disable others zero boost for above",
+    "Disable Boost Cheat",
+    "  time full   time zero",
+    "Read exp, money, flags"
+   ]
+  }
+ ]
+}

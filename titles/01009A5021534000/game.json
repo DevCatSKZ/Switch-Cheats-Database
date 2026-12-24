@@ -1,0 +1,32 @@
+{
+ "id": "01009A5021534000",
+ "name": "Chronicles of the Wolf",
+ "publisher": "PQube",
+ "released": "20250619",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "659FFB852B677C85",
+   "version": "1.0.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Inf HP (Open Area)",
+    "Inf Weapon Orbs (Open Area)",
+    "Inf Mana (Open Area)",
+    "Inf HP (Dungeon/Cave)",
+    "Inf Weapon orbs (Dungeon/Cave)",
+    "Inf Mana (Dungeon/Cave)",
+    "Exp Max 999999",
+    "Gold 99999",
+    "hack enable",
+    "hack disable",
+    "invincible",
+    "hp full",
+    "sp full",
+    "ammo full",
+    "ohk"
+   ]
+  }
+ ]
+}

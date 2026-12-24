@@ -1,0 +1,46 @@
+{
+ "id": "010051A00E99E000",
+ "name": "Bug Fables: The Everlasting Sapling",
+ "publisher": "DANGEN Entertainment",
+ "released": "20200528",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "98604B111C24534C",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Kabbu Energy MAX",
+    "Vi Energy MAX",
+    "Leif Energy MAX",
+    "Skill Energy MAX",
+    "Berries MAX",
+    "Team Rank MAX"
+   ]
+  },
+  {
+   "id": "F23D39F8883AD24F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "moon jump, can't go anywhere that the game blocks you from going, some places have invisible walls",
+    "HP1",
+    "HP2",
+    "HP3"
+   ]
+  },
+  {
+   "id": "F6DEBBD2E6F94B4C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "(1)inf hp",
+    "(2)inf hp",
+    "(3)inf hp"
+   ]
+  }
+ ]
+}

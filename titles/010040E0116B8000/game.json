@@ -1,0 +1,73 @@
+{
+ "id": "010040E0116B8000",
+ "name": "Sonic Colors: Ultimate",
+ "publisher": "SEGA",
+ "released": "20210907",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "957E1E19958A93F9",
+   "version": "1.0.9",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "60 fps",
+    "30 fps (default)",
+    "Docked RRS 50% (540p)",
+    "Docked RRS 56.67% (612p)",
+    "Docked RRS 60% (648p)",
+    "Docked RRS 66.66% (720p)",
+    "Docked RRS 70% (756p)",
+    "Docked RRS 75% (810p)",
+    "Default Docked RRS 83.33% (900p)",
+    "Docked RRS 100% (1080p)",
+    "Docked RRS 133.33% (1440p)",
+    "Docked RRS 200% (4K 2160p)"
+   ]
+  },
+  {
+   "id": "0FA6C17DB4FAD19C",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "ring",
+    "bar full",
+    "timer",
+    "token earn in current stage",
+    "upgrade token total",
+    "*Moon Jump",
+    "*Turbo",
+    "*Fly R",
+    "1P INVINCIBLE L PAD ON",
+    "1P INVINCIBLE R PAD OFF",
+    "0 RING NO DEAD",
+    "60 FPS"
+   ]
+  },
+  {
+   "id": "1CB3C3D728EC4BC0",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "1P INVINCIBLE L PAD ON",
+    "1P INVINCIBLE R PAD OFF",
+    "0 RING NO DEAD",
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "9E9B03D1FA193EDA",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "9999 Rings",
+    "*Moon Jump Jericoss",
+    "*Turbo"
+   ]
+  }
+ ]
+}

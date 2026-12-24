@@ -1,0 +1,27 @@
+{
+ "id": "0100A16011872000",
+ "name": "Gryphon Knight Epic: Definitive Edition",
+ "publisher": "Cyber Rhino Studios",
+ "released": "20200820",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DF8DDC222B04C24D",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "*Inf Hp Jericoss",
+    "*Money 888888",
+    "*Inf Magic",
+    "Speed Up",
+    "Inf Ammo",
+    "Inf Lives",
+    "Invincible",
+    "Inf HP",
+    "Max Gold",
+    "Quick Charge"
+   ]
+  }
+ ]
+}

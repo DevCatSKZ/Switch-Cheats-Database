@@ -1,0 +1,18 @@
+{
+ "id": "01003AB00983C000",
+ "name": "Lethal League Blaze",
+ "publisher": "Team Reptile",
+ "released": "20190712",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6CBB3B19C992634F",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Coins"
+   ]
+  }
+ ]
+}

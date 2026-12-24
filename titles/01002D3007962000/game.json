@@ -1,0 +1,19 @@
+{
+ "id": "01002D3007962000",
+ "name": "Sundered: Eldritch Edition",
+ "publisher": "Thunder Lotus Games",
+ "released": "20181221",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A2DFD07E5EB5F743",
+   "version": "1.1.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Moon Jump Jericoss",
+    "*HP 8888"
+   ]
+  }
+ ]
+}

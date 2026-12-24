@@ -1,0 +1,20 @@
+{
+ "id": "0100B16009C10000",
+ "name": "SINNER: Sacrifice for Redemption",
+ "publisher": "Neon Doctrine",
+ "released": "20181018",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "2AD8FF948353FDFD",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "Inf Item (Hold Minus)"
+   ]
+  }
+ ]
+}

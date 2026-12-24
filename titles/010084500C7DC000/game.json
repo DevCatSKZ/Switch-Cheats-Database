@@ -1,0 +1,32 @@
+{
+ "id": "010084500C7DC000",
+ "name": "Angry Video Game Nerd I & II Deluxe",
+ "publisher": "Screenwave Media",
+ "released": "20201030",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3BAF3D80B6C82243",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Health",
+    "lives",
+    "item",
+    "mj(moonjump)",
+    "mj",
+    "invinicible"
+   ]
+  },
+  {
+   "id": "B876128D4EEA7C4F",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "inf hp"
+   ]
+  }
+ ]
+}

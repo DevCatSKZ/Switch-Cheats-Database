@@ -1,0 +1,21 @@
+{
+ "id": "01B33EA69C3F0000",
+ "name": "Need for Speed Underground 2 (Xbox Recomp Port)",
+ "publisher": "Electronic Arts (fan port)",
+ "released": "20041115",
+ "regions": "Homebrew",
+ "builds": [
+  {
+   "id": "43A8B344FDB2C8B3",
+   "version": "0.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "master",
+    "Restore Code",
+    "Max/Inf Money",
+    "Inf Nitro"
+   ]
+  }
+ ]
+}

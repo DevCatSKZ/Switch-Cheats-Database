@@ -1,0 +1,33 @@
+{
+ "id": "010007A00980C000",
+ "name": "Arcade Archives City CONNECTION",
+ "publisher": "HAMSTER",
+ "released": "20180719",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "569E54D9BC7638D0",
+   "version": "1.0.3",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "1P Inf.Lives",
+    "1P Inf.Oil",
+    "2P Inf.Lives",
+    "2P Inf.Oil",
+    "Original Code by ネオ•グランゾン"
+   ]
+  },
+  {
+   "id": "D3D6C45A044DA864",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Vite infinite",
+    "Crediti infiniti"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "0100FBE0113CC000",
+ "name": "Tropico 6 - Nintendo Switch™ Edition",
+ "publisher": "KalypsoMediaGroup",
+ "released": "20201106",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2E4D1158A395F558",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Add Money with MINUS@merlin555"
+   ]
+  },
+  {
+   "id": "AC8DA787C7A8E2B9",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "unlimited money",
+    "swiss",
+    "tourist",
+    "tourist2",
+    "30x Production Rate"
+   ]
+  }
+ ]
+}

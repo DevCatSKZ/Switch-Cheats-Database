@@ -1,0 +1,18 @@
+{
+ "id": "0100491014980000",
+ "name": "The Lightbringer",
+ "publisher": "Silver Lining",
+ "released": "20211007",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EB736D27F0BBF7CF",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Won't die when hearts = 0"
+   ]
+  }
+ ]
+}

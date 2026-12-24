@@ -1,0 +1,54 @@
+{
+ "id": "010036B02609E000",
+ "name": "Pit Panic",
+ "publisher": "Flying Rat Studio",
+ "released": "20260721",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "C7E754AB93795877",
+   "version": "1.0.23209",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "jump",
+    "hero hp"
+   ]
+  },
+  {
+   "id": "2608B20A0CF0128C",
+   "version": "1.0.22668",
+   "cheats": 26,
+   "credits": null,
+   "names": [
+    "z",
+    "hp",
+    "AC_PlayerMovementController_C DefaultGravityScale",
+    "AC_PlayerHealthComponent_C Health",
+    "base",
+    "BP_CheeseGameMode_Campaign_C EntryExitLevelCheckPeriod",
+    "BP_CheeseGameMode_Campaign_C TimeWhenTilesStartedTicking",
+    "BP_CheeseGameMode_Campaign_C PlayerMovementController",
+    "BP_CheeseGameMode_Campaign_C IsRunTimerStopped",
+    "BP_CheeseGameMode_Campaign_C IsPauseRequested",
+    "BP_CheeseGameMode_Campaign_C PlayerCharacter",
+    "Freeze Game",
+    "Resume Game",
+    "BP_CheeseGameMode_Campaign_C RunTimer",
+    "AC_PlayerMovementController_C HealthComponent",
+    "AC_PlayerMovementController_C CheeseCharacter",
+    "AC_PlayerMovementController_C MoveInput::X",
+    "AC_PlayerMovementController_C DefaultMaxAvailableWallJumpsCount",
+    "coin",
+    "AC_PlayerMovementController_C AvailableWallJumpsCount",
+    "AC_PlayerMovementController_C JumpUpTargetDuration",
+    "AC_PlayerMovementController_C JumpUpMaxDuration",
+    "off cheat",
+    "hp 120",
+    "hp hack",
+    "ohk (need hp hack)"
+   ]
+  }
+ ]
+}

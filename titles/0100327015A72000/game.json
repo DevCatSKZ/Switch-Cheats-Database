@@ -1,0 +1,25 @@
+{
+ "id": "0100327015A72000",
+ "name": "那由多の軌跡 アド・アストラ",
+ "publisher": "日本ファルコム",
+ "released": "20220526",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "898CF7FACC653B6D",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold ZR)",
+    "Speed Up",
+    "Inf HP",
+    "Max ATK",
+    "Max DEF",
+    "Max INT",
+    "Change Arts (Press Left,Up,Right,Down,R)"
+   ]
+  }
+ ]
+}

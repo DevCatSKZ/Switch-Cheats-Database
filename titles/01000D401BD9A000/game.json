@@ -1,0 +1,24 @@
+{
+ "id": "01000D401BD9A000",
+ "name": "Capes",
+ "publisher": "Daedalic Entertainment",
+ "released": "20240529",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B62E692FDCEAC909",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "stats fill enable",
+    "activate stats fill",
+    "use sp to have 100",
+    "for info",
+    "write",
+    "sp",
+    "for info end"
+   ]
+  }
+ ]
+}

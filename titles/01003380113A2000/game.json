@@ -1,0 +1,21 @@
+{
+ "id": "01003380113A2000",
+ "name": "Wolflame",
+ "publisher": "PixelHeart",
+ "released": "20200514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0D2088E1F2AF8DDC",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Bomb",
+    "Invincible",
+    "Sub Weapon"
+   ]
+  }
+ ]
+}

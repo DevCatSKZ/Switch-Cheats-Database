@@ -1,0 +1,21 @@
+{
+ "id": "0100B0500FE4E000",
+ "name": "Good Job!",
+ "publisher": "Nintendo",
+ "released": "20200326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "951D09EECE122A47",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Timer Freeze 00:00",
+    "No Items Broken",
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

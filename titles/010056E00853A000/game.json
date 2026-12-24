@@ -1,0 +1,48 @@
+{
+ "id": "010056E00853A000",
+ "name": "A Hat in Time",
+ "publisher": "Humble Games .",
+ "released": "20191018",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0BB68E9935102056",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Spped Up",
+    "Moon Jump",
+    "Inf Life"
+   ]
+  },
+  {
+   "id": "746F0D697EEEE2DD",
+   "version": "1.0.4",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "02# Inf Health",
+    "03# Speed x2",
+    "01# Moonjump",
+    "02# Inf Health",
+    "03# Speed x 2 (press A)"
+   ]
+  },
+  {
+   "id": "522CB29FDF77322B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "9999 Gems",
+    "Inf. Life",
+    "Normal Speed",
+    "2x Speed",
+    "Moon Jump",
+    "Half Speed"
+   ]
+  }
+ ]
+}

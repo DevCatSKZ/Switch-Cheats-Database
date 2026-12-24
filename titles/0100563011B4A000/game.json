@@ -1,0 +1,19 @@
+{
+ "id": "0100563011B4A000",
+ "name": "War-Torn Dreams",
+ "publisher": "Playstige Interactive",
+ "released": "20200430",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B05589F793720454",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Machine Gun 88 - Minus",
+    "*Inf Hp 888 ZL"
+   ]
+  }
+ ]
+}

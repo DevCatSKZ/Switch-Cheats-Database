@@ -1,0 +1,25 @@
+{
+ "id": "0100CA900B6BA000",
+ "name": "The Bug Butcher (ザ・バグ・ブッチャー)",
+ "publisher": "eastasiasoft",
+ "released": "20181206",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "F529FA78F576C24A",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Score MAX",
+    "Coin MAX",
+    "Inf Life",
+    "Invincible",
+    "Inf Dash",
+    "Dash Speed Up",
+    "Reset Timer (ZL)",
+    "Inf Laser"
+   ]
+  }
+ ]
+}

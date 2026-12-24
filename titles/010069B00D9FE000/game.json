@@ -1,0 +1,38 @@
+{
+ "id": "010069B00D9FE000",
+ "name": "WONDER BOY RETURNS REMIX",
+ "publisher": "CFK",
+ "released": "20190523",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6B1446944D519842",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Lives",
+    "Always Hammer",
+    "Always Skateboard",
+    "Invincible",
+    "Moon Jump",
+    "Speed Up (Hold ZR)",
+    "Always hammer",
+    "Always skateboard"
+   ]
+  },
+  {
+   "id": "BB52A5B81F24E249",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Energy unlimted",
+    "1p invicible",
+    "jump up"
+   ]
+  }
+ ]
+}

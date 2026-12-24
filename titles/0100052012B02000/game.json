@@ -1,0 +1,22 @@
+{
+ "id": "0100052012B02000",
+ "name": "Wolfstride",
+ "publisher": "Raw Fury",
+ "released": "20220510",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7A1471EC27F35946",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf AP",
+    "Inf MP",
+    "Inf Bullet",
+    "Inf HP",
+    "Max Money"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "010079200E85C000",
+ "name": "Omega Labyrinth Life",
+ "publisher": "D3PUBLISHER",
+ "released": "20190801",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E50048278D47174F",
+   "version": "1.0.4",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "OmegaLabyrinth Life 1.0.4",
+    "Inf Cur/Max",
+    "Inf Belly",
+    "Max Stats(warning-OP)",
+    "Max Lvl after one kill",
+    "OmegaLabyrinth Life 1.0.4",
+    "Max Stats(warning-OverPowered)"
+   ]
+  },
+  {
+   "id": "4CD08D3EDAEF044C",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Default (50%) Item Sell Price",
+    "100% Item Sell Price",
+    "200% Item Sell Price",
+    "400% Item Sell Price",
+    "800% Item Sell Price",
+    "Enemy 1 HP (on)",
+    "Enemy 1 HP (off)"
+   ]
+  }
+ ]
+}

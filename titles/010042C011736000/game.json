@@ -1,0 +1,55 @@
+{
+ "id": "010042C011736000",
+ "name": "神獄塔 メアリスケルターFinale",
+ "publisher": "アイディアファクトリー",
+ "released": "20201105",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "2AAE0A81D2DD489C",
+   "version": "1.0.4",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Invincible",
+    "SP no reduce",
+    "Custom Point no reduce (for learning skill)",
+    "Blood Ei no reduce (For planting blood crystals)",
+    "5x blood crystals obtained",
+    "8x EXP obtained",
+    "8x Gold obtained",
+    "Gold no reduce",
+    "16x Damage to enemies"
+   ]
+  },
+  {
+   "id": "9B44E06034D7BBA0",
+   "version": null,
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Money Max",
+    "Crystal 900",
+    "Jack",
+    "Kurara",
+    "Ju",
+    "Tsuu Max",
+    "Ningyohime Max",
+    "Mary Max",
+    "Alice Max",
+    "Charlotte Max",
+    "Gretel Max",
+    "Hameln Max",
+    "Shira Max",
+    "Nemurihime Max",
+    "Rapunzel Max",
+    "Shirayukihime Max",
+    "Kaguyahime Max",
+    "Akazukin Max",
+    "Oyayubihime Max",
+    "Cinderella Max"
+   ]
+  }
+ ]
+}

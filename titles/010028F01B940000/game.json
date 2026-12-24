@@ -1,0 +1,22 @@
+{
+ "id": "010028F01B940000",
+ "name": "Pinball M",
+ "publisher": "Zen Studios",
+ "released": "20231228",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "61720B748B534906",
+   "version": "1.0.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "always ball 1",
+    "token 1000",
+    "inf slow mo",
+    "Off enable",
+    "score"
+   ]
+  }
+ ]
+}

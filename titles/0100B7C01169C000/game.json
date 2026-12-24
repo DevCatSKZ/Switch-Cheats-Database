@@ -1,0 +1,20 @@
+{
+ "id": "0100B7C01169C000",
+ "name": "The Coma 2: Vicious Sisters",
+ "publisher": "Headup Games",
+ "released": "20200619",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6B8C6BD1C4C4F145",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Stamina",
+    "Max Money"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "010009F011FB2000",
+ "name": "Spectacular Sparky",
+ "publisher": "Nicalis",
+ "released": "20211020",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5CE9F689B77C794B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Stamina",
+    "No Weapon Overheat",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "A22FE7B6EE7ADD57",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Stamina",
+    "No Weapon Overheat",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100EA9016A3C000",
+ "name": "The Hong Kong Massacre",
+ "publisher": "SOFT SOURCE",
+ "released": "20220317",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "41650C1E9023A44B",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Restore Code",
+    "Infinite ammo",
+    "Unlimited slow motion power",
+    "Stars keep 99",
+    "1 second killer (clearance score)",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

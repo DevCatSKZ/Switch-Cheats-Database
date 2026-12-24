@@ -1,0 +1,24 @@
+{
+ "id": "01000F2013CF8000",
+ "name": "The Lost Cube",
+ "publisher": "JanduSoft",
+ "released": "20210225",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7D646A32A37BF945",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "*Fast Jump Y Jericoss",
+    "*Slow Jump A",
+    "*Moon Jump B",
+    "L hover Tomvita",
+    "Ddown",
+    "Dup",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100875008000000",
+ "name": "Bloody Zombies",
+ "publisher": "nDreams",
+ "released": "20171223",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F3CD58B9B43F164F",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": "Bloody Zombies",
+   "names": [
+    "HP",
+    "attack speed",
+    "attack X5",
+    "attack X10",
+    "attack XN",
+    "Movement speedZR",
+    "Movement speedZL"
+   ]
+  }
+ ]
+}

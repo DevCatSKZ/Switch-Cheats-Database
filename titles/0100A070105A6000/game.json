@@ -1,0 +1,27 @@
+{
+ "id": "0100A070105A6000",
+ "name": "Arcade Archives GRADIUS",
+ "publisher": "HAMSTER",
+ "released": "20200709",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "EE81FDF68D947BDE",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Barrier",
+    "Invincible",
+    "Speed Up",
+    "Constant Missile",
+    "Constant Laser",
+    "Inf 5 Coins (Hold L)",
+    "Inf 6 Coins (Hold R)",
+    "hitanywhere",
+    "Get Items From Anywhere"
+   ]
+  }
+ ]
+}

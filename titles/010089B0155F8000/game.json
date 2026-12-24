@@ -1,0 +1,19 @@
+{
+ "id": "010089B0155F8000",
+ "name": "SMASHING THE BATTLE GHOST SOUL",
+ "publisher": "PLATINUMROCKET",
+ "released": "20210909",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3D95185F02E2984F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

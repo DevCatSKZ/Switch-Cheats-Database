@@ -1,0 +1,29 @@
+{
+ "id": "01007E900DFB6000",
+ "name": "Legend of the Tetrarchs",
+ "publisher": "KEMCO",
+ "released": "20190606",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "4C1D271B7B598D41",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Max Status",
+    "Inf HP (2P)",
+    "Inf SP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf SP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Inf SP (4P)",
+    "Max Status (4P)"
+   ]
+  }
+ ]
+}

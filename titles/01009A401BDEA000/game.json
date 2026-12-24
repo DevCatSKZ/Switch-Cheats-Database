@@ -1,0 +1,44 @@
+{
+ "id": "01009A401BDEA000",
+ "name": "Astral Ascent",
+ "publisher": "MP2 Games",
+ "released": "20231114",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F57F70A8D9D0CD00",
+   "version": "1.0.17",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hp full",
+    "mana full",
+    "inf jump",
+    "ncd",
+    "keys 100",
+    "stars 1000",
+    "crystal 10000",
+    "xp x4",
+    "For info",
+    "key add",
+    "key add",
+    "xp read",
+    "end"
+   ]
+  },
+  {
+   "id": "C0F2851FFCCDC0B0",
+   "version": "1.0.12",
+   "cheats": 5,
+   "credits": "Astral Ascent v1.0.12 TID: 01009A401BDEA000 BID: C0F2851FFCCDC0B0",
+   "names": [
+    "Inf. HP",
+    "Quartz +100",
+    "Star +100 (On Gain)",
+    "Key +100",
+    "Restore Code"
+   ]
+  }
+ ]
+}

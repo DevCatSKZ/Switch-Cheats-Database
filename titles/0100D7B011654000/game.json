@@ -1,0 +1,34 @@
+{
+ "id": "0100D7B011654000",
+ "name": "Skully",
+ "publisher": "Finish Line Games",
+ "released": "20200804",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1265F75EC9D5C2F9",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf hp1",
+    "Moon Jump (Skull)",
+    "Inf HP (Skull)",
+    "Moon Jump",
+    "Inf HP (Hold Minus)"
+   ]
+  },
+  {
+   "id": "CF28F8B7F5472223",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump (Skull)",
+    "Inf HP (Skull)",
+    "Moon Jump",
+    "Inf HP (Hold Minus)"
+   ]
+  }
+ ]
+}

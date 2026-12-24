@@ -1,0 +1,19 @@
+{
+ "id": "0100FB400D832000",
+ "name": "KILL la KILL -IF",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20190726",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "1131B24A070766C3",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP (ZL + ZR)",
+    "Inf SP (ZL + ZR)"
+   ]
+  }
+ ]
+}

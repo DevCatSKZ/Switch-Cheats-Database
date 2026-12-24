@@ -1,0 +1,28 @@
+{
+ "id": "010093C01F256000",
+ "name": "MOBILE SUIT GUNDAM SEED BATTLE DESTINY REMASTERED",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20250522",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CABB3B5447C2F79F",
+   "version": "1.0.1",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "MASTER CODE RESTORE/OFF CODE",
+    "Inf Ammo Not Decrease",
+    "Max GP Use 999999",
+    "Max TP Use 999999",
+    "MASTER CODE RESTORE/OFF CODE",
+    "Infinite HP and SP Use",
+    "Infinite Boost",
+    "Speed 2x after used Boost",
+    "Infinite Ammo",
+    "LSTICK=Time Stop,Only Main Player can move if enable Before Mission",
+    "Rstick=Resume Time"
+   ]
+  }
+ ]
+}

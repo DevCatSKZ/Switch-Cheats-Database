@@ -1,0 +1,21 @@
+{
+ "id": "010098A016888000",
+ "name": "Figment 2: Creed Valley",
+ "publisher": "Bedtime Digital",
+ "released": "20230309",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A2F9055621C76754",
+   "version": "1.1.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp freeze",
+    "memory points x20",
+    "one hit kill",
+    "Off enable"
+   ]
+  }
+ ]
+}

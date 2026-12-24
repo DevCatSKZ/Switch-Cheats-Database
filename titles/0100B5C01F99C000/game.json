@@ -1,0 +1,25 @@
+{
+ "id": "0100B5C01F99C000",
+ "name": "FATE: Reawakened",
+ "publisher": "gamigo US",
+ "released": "20250312",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "4474303673D3B2E0",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "coin x16",
+    "hp stm full",
+    "Off enable",
+    "For info",
+    "exp read",
+    "coins pointer",
+    "hp pointer",
+    "end"
+   ]
+  }
+ ]
+}

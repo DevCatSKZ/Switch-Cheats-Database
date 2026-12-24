@@ -1,0 +1,18 @@
+{
+ "id": "0100A32010618000",
+ "name": "Silent World",
+ "publisher": "CFK",
+ "released": "20200319",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "3B2C913ACDC2D24C",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Matches"
+   ]
+  }
+ ]
+}

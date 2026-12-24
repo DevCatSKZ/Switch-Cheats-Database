@@ -1,0 +1,8 @@
+[www.cheatslips.com]
+
+[credits: optantic]
+
+[Infinite Shields]
+580F0000 00229C20
+780F0000 00000010
+640F0000 00000000 00000063

@@ -1,0 +1,57 @@
+{
+ "id": "0100307011D80000",
+ "name": "魔界戦記ディスガイア６",
+ "publisher": "日本一ソフトウェア",
+ "released": "20210128",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "0061513A543E48DB",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Mana x4char",
+    "Drink Used Count x4char",
+    "Karma x4char",
+    "Linkernation Count x4char",
+    "Kill Count x4char",
+    "HL",
+    "Drink Exp",
+    "Drink Mana",
+    "Drink HP",
+    "Drink SP",
+    "Drink ATK",
+    "Drink DEF",
+    "Drink INT",
+    "Drink RES",
+    "Drink HIT",
+    "Drink SPD"
+   ]
+  },
+  {
+   "id": "B766E8AD3284AB9C",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Mana x4char",
+    "Drink Used Count x4char",
+    "Karma x4char",
+    "Linkernation Count x4char",
+    "Kill Count x4char",
+    "HL",
+    "Drink Exp",
+    "Drink Mana",
+    "Drink HP",
+    "Drink SP",
+    "Drink ATK",
+    "Drink DEF",
+    "Drink INT",
+    "Drink RES",
+    "Drink HIT",
+    "Drink SPD"
+   ]
+  }
+ ]
+}

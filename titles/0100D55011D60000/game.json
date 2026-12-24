@@ -1,0 +1,23 @@
+{
+ "id": "0100D55011D60000",
+ "name": "Hardcore Maze Cube",
+ "publisher": "QUByte Interactive",
+ "released": "20200825",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "622DD70E54D2084A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Walk Through Walls",
+    "Speed UP",
+    "Inf Lives",
+    "Max Cubics",
+    "Time Stop",
+    "Time 0"
+   ]
+  }
+ ]
+}

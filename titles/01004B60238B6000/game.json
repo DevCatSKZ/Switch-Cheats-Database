@@ -1,0 +1,24 @@
+{
+ "id": "01004B60238B6000",
+ "name": "Moadra",
+ "publisher": "Gloomsoft",
+ "released": "20261022",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F72DFF014D37DF0A",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Infinite health",
+    "Infinite bioplasm (mana)",
+    "Infinite heals",
+    "Protoplasm 99999",
+    "God mode (developer flag)",
+    "Moon jump (hold ZL+B)",
+    "Instant full charge"
+   ]
+  }
+ ]
+}

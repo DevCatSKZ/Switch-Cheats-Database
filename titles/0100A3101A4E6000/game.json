@@ -1,0 +1,26 @@
+{
+ "id": "0100A3101A4E6000",
+ "name": "Dungeon Core",
+ "publisher": "Talismanic",
+ "released": "20230302",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "D020A51E502B056F",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Coins, Keys, Gears x4",
+    "Coins, Keys, Gears x4 Off",
+    "Coins, Keys, Gears No Decrease",
+    "Coins, Keys, Gears No Decrease",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "0100227010460000",
+ "name": "Kirby Fighters 2",
+ "publisher": "Nintendo",
+ "released": "20200923",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "738AE024B3AECB69",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Moon Jump",
+    "Inf. HP (P1)",
+    "Inf. HP (P2)",
+    "Inf. HP (P3)",
+    "Inf. HP (P4)",
+    "1 HP (P1)",
+    "1 HP (P2)",
+    "1 HP (P3)",
+    "1 HP (P4)"
+   ]
+  }
+ ]
+}

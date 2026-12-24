@@ -1,0 +1,52 @@
+{
+ "id": "0100153014544000",
+ "name": "STAR WARS™: The Force Unleashed™",
+ "publisher": "Aspyr",
+ "released": "20220420",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "AC50A83A79652384",
+   "version": "1.0.4",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Unlimited Force",
+    "Saber damage x4",
+    "Force points 1,000,000",
+    "Built-in cheats off",
+    "Max Force power levels",
+    "Unlock all costumes"
+   ]
+  },
+  {
+   "id": "017384C7C95F5BA7",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": "Breeze beta18 STAR WARS™: The Force Unleashed™ 1.0.1 TID: 0100153014544000 BID: 017384C7C95F5BA7",
+   "names": [
+    "lock hp bar",
+    "inf. force",
+    "lock hp bar off",
+    "force meter is always full",
+    "health meter(needs readjusting)"
+   ]
+  },
+  {
+   "id": "7164581C4A7E5739",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": "STAR WARS™: The Force Unleashed™ 1.0.1 TID: 0100153014544000 BID: 7164581C4A7E5739",
+   "names": [
+    "lock hp bar",
+    "inf. force",
+    "lock hp bar off",
+    "force meter is always full",
+    "health meter(needs readjusting)",
+    "force meter",
+    "health meter(needs readjusting)"
+   ]
+  }
+ ]
+}

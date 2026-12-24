@@ -1,0 +1,28 @@
+{
+ "id": "0100E9E00B052000",
+ "name": "Arcade Archives DONKEY KONG",
+ "publisher": "HAMSTER",
+ "released": "20180614",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5392C476ED03CF20",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Lives",
+    "No Fireballs on factory",
+    "No Pies",
+    "No Fireballs",
+    "No Jacks",
+    "No Barrels",
+    "Finish Stage Now",
+    "Original Code by ネオ•グランゾン",
+    "No Jacks",
+    "No Barrels"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010018F01E0A0000",
+ "name": "Eternights",
+ "publisher": "Studio Sai",
+ "released": "20241017",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1AA4FD0FCA644CD3",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp sp"
+   ]
+  }
+ ]
+}

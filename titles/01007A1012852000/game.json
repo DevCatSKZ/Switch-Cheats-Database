@@ -1,0 +1,20 @@
+{
+ "id": "01007A1012852000",
+ "name": "Cecconoid",
+ "publisher": "Thalamus Digital",
+ "released": "20200817",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E1AF419E99B26042",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible",
+    "Speed Up"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100EB601D3AE000",
+ "name": "Shalnor Legends 2: Trials of Thunder",
+ "publisher": "Johnny Ostad",
+ "released": "20231019",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EFAF16A01F494234",
+   "version": "1.0.5",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Mana",
+    "Invincible",
+    "Inf Stamina",
+    "Inf O2",
+    "Max Gold",
+    "Inf Skill Point"
+   ]
+  }
+ ]
+}

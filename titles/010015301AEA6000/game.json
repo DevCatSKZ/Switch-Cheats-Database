@@ -1,0 +1,21 @@
+{
+ "id": "010015301AEA6000",
+ "name": "Skautfold: Usurper",
+ "publisher": "RED ART GAMES",
+ "released": "20230623",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "66EFEDAE335F79DE",
+   "version": null,
+   "cheats": 4,
+   "credits": "ネオ•グランゾン",
+   "names": [
+    "Inf.Yth",
+    "Inf.Vitae",
+    "Inf.GRD",
+    "Inf.HP"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "01008F0022CD2000",
+ "name": "Kentum",
+ "publisher": "V Publishing",
+ "released": "20251120",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BC18BFC4C64571A9",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "inv qty  10   1",
+    "  health full (everybody)",
+    "shelf live 999 days",
+    "shelf live 999 days off"
+   ]
+  }
+ ]
+}

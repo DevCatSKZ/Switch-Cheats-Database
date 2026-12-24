@@ -1,0 +1,19 @@
+{
+ "id": "0100E0300EB04000",
+ "name": "Woodle Tree 2: Deluxe",
+ "publisher": "ChubbyPixel",
+ "released": "20190725",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "524AD3A220A14A47",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Red Berry 9999 by jhmiller",
+    "Blue Berry 9999 by jhmiller"
+   ]
+  }
+ ]
+}

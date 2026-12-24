@@ -1,0 +1,24 @@
+{
+ "id": "01003FA0196D8000",
+ "name": "Frido",
+ "publisher": "Big Way",
+ "released": "20230120",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F19667C729442D42",
+   "version": "1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "master code",
+    "Inf Life",
+    "ZL Hover",
+    "B Moon Jump",
+    "MASTER CODE",
+    "MASTER CODE",
+    "master code"
+   ]
+  }
+ ]
+}

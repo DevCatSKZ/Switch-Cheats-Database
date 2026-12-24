@@ -1,0 +1,25 @@
+{
+ "id": "0100ACF00D32E000",
+ "name": "The Demon Crystal",
+ "publisher": "Regista",
+ "released": "20190411",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "46EFCAE09E6C9747",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Bomb",
+    "Inf Key",
+    "Inf Master Key",
+    "Time Stop",
+    "All Item",
+    "Stage Clear (Hold ZL)",
+    "All Item (Fix)"
+   ]
+  }
+ ]
+}

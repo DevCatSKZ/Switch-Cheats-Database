@@ -1,0 +1,26 @@
+{
+ "id": "010042C011476000",
+ "name": "Unrailed!",
+ "publisher": "Daedalic Entertainment",
+ "released": "20200923",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "265D9D65A1F8A32F",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": "卡耐基的反复手",
+   "names": [
+    "master",
+    "traintimestop火车初始停止",
+    "louts无限螺栓",
+    "quickrespawn快速重生",
+    "  wether L+A快捷键启用一定要开",
+    "rain雨天",
+    "earthquake地震",
+    "snow雪天",
+    "fog雾天"
+   ]
+  }
+ ]
+}

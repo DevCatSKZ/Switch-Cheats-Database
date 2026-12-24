@@ -1,0 +1,146 @@
+{
+ "id": "0100A5C00D162000",
+ "name": "Cuphead",
+ "publisher": "StudioMDHR",
+ "released": "20190418",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "D02CD50295124A48",
+   "version": "1.3.4",
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "- Cuphead -",
+    "Moonjump",
+    "(ZL) Speed Up",
+    "Rapid Fire",
+    "Inf. Parry",
+    "Inf. Dash",
+    "Invincible",
+    "Inf. Health",
+    "Inf. EX",
+    "Inf. Special",
+    "Inf. Coins",
+    "Credits: crazy_p",
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "- Cuphead -"
+   ]
+  },
+  {
+   "id": "03FE981064A8E44F",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "- Cuphead -",
+    "Moonjump",
+    "(ZL) Speed Up",
+    "Invincible after Hit",
+    "Inf. Health",
+    "Inf. EX",
+    "Inf. Special",
+    "Inf. Coins",
+    "Credits: crazy_p",
+    "Default 60 FPS",
+    "30 FPS",
+    "Inf. Health Unstable(Turn on ,get hit, and turn off after to reset health)",
+    "- Cuphead -"
+   ]
+  },
+  {
+   "id": "80537FB47433794B",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P2 Infinite HP",
+    "P1 Infinite Special",
+    "P2 Infinite Special",
+    "P1 30 Coins Save1",
+    "P2 30 Coins Save1",
+    "1p invicible",
+    "inferno mode+speed",
+    "normal mode+speed",
+    "1p invicible",
+    "1p invicible",
+    "No Damage Off",
+    "No Damage On",
+    "P1 add 1 HP (tap ZL to activate)",
+    "P2 add 1 HP (tap ZL to activate)",
+    "Unlock Hard Mode Off",
+    "Unlock Hard Mode On",
+    "1p invicible"
+   ]
+  },
+  {
+   "id": "E5F6265D8D486648",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "No Damage On",
+    "No Damage Off",
+    "Unlock Hard Mode On",
+    "Unlock Hard Mode Off",
+    "P2 Infinite HP",
+    "No Damage Off",
+    "P1 Infinite Special",
+    "P2 Infinite Special",
+    "P2 30 Coins Save File1",
+    "P1 Infinite HP",
+    "P1 30 Coins Save File1"
+   ]
+  },
+  {
+   "id": "F381D8EDE77AE347",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "- Cuphead -",
+    "Moonjump",
+    "Invincible after Hit",
+    "Inf. Health",
+    "Inf. EX",
+    "Inf. Special",
+    "Inf. Coins",
+    "Credits: crazy_p",
+    "P1 Infinite HP",
+    "P1 Infinite Special",
+    "P1 Invincible",
+    "P1 ZL+B Moonjump",
+    "P2 Infinite Special",
+    "P2 Invincible",
+    "P2 ZR+B Moonjump",
+    "P1 50 Coins Save1",
+    "P2 50 Coins Save1",
+    "- Cuphead -"
+   ]
+  },
+  {
+   "id": "FFE6641915CD2F4C",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P2 Infinite HP",
+    "P1 Infinite Special",
+    "P2 Infinite Special",
+    "P1 30 Coins Save1",
+    "P2 30 Coins Save1"
+   ]
+  }
+ ]
+}

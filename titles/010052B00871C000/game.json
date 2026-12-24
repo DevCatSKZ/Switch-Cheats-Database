@@ -1,0 +1,24 @@
+{
+ "id": "010052B00871C000",
+ "name": "ACA NEOGEO SAMURAI SHODOWN II",
+ "publisher": "HAMSTER",
+ "released": "20180201",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "15102BE545EF5007",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "hitanywhere",
+    "hitanywhere",
+    "P1 Infinite HP",
+    "P1 Maximum Power",
+    "P1 Always Have Power Gauge",
+    "P2 NO HP",
+    "P2 NO Power"
+   ]
+  }
+ ]
+}

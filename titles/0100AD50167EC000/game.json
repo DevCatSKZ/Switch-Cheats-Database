@@ -1,0 +1,19 @@
+{
+ "id": "0100AD50167EC000",
+ "name": "Pinball Jam",
+ "publisher": "SuperPowerUpGames",
+ "released": "20220114",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A44E17749BAC250B",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Ball deduction on",
+    "Ball deduction off"
+   ]
+  }
+ ]
+}

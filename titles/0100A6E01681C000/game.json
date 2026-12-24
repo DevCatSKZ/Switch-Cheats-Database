@@ -1,0 +1,51 @@
+{
+ "id": "0100A6E01681C000",
+ "name": "METAL DOGS",
+ "publisher": "24Frame",
+ "released": "20230308",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C4E99A309F64124E",
+   "version": "1.0.4",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "№ 1. Invincible",
+    "№ 2. One-Hit-Kill",
+    "№ 3. Infinite ammo",
+    "№ 4. No Fire Interval",
+    "№ 5. Zero Dodge Cooling Time",
+    "№ 6. 3x Running Speed",
+    "№ 7. 5x EXP",
+    "№ 8. Free Shop Items",
+    "№ 9. 5x Gold Received",
+    "№10. Free Dog Tags for Exchange",
+    "Enable off",
+    "Ammo no dec",
+    "HP 1000",
+    "Gold 1M"
+   ]
+  },
+  {
+   "id": "C08BE8DE6E40E54F",
+   "version": "1.0.1",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Restore Codes",
+    "#01a Invincible",
+    "#01b One-Hit-Kill",
+    "#02. Infinite ammo",
+    "#03. No Fire Interval",
+    "#04. Zero DodgeCoolingTime",
+    "#05. 300% Running Speed",
+    "#06. 5x EXP",
+    "#07. Free Shop Items",
+    "RESTORE CODES",
+    "RESTORE CODES",
+    "Restore Codes"
+   ]
+  }
+ ]
+}

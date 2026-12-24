@@ -1,0 +1,46 @@
+{
+ "id": "010002B00C534000",
+ "name": "American Fugitive",
+ "publisher": "Curve Digital",
+ "released": "20190523",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "375A0E11B2397340",
+   "version": "1.1.1",
+   "cheats": 6,
+   "credits": "Tomvita",
+   "names": [
+    "Off enable",
+    "stm",
+    "money",
+    "pts",
+    "ammo",
+    "ammo total"
+   ]
+  },
+  {
+   "id": "BFBA9856A1EAF74D",
+   "version": null,
+   "cheats": 15,
+   "credits": "patjenova [v1.1.0]",
+   "names": [
+    "01# Infinite Health",
+    "Infinite Health (off)",
+    "02# Infinite Stamina",
+    "Infinite Stamina (off)",
+    "03# Infinite Ammo",
+    "Infinite Ammo (off)",
+    "04# Inf Inventory Weight Limit",
+    "Inf Inventory Weight Limit (off)",
+    "05# Infinite Upgrade Points (Open Upgrade Menu)",
+    "Infinite Upgrade Points (off)",
+    "06# Infinite Money (Open Upgrade Menu)",
+    "Infinite Money (off)",
+    "07# Infinite Vehicle Health",
+    "Infinite Vehicle Health (off)",
+    "01# Inf Health - Player & CPU"
+   ]
+  }
+ ]
+}

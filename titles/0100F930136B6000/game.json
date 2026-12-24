@@ -1,0 +1,135 @@
+{
+ "id": "0100F930136B6000",
+ "name": "R-Type® Final 2",
+ "publisher": "NIS America",
+ "released": "20210430",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "225EA8C428EF4C9D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "1p invicible no get tens on",
+    "1p invicible no get tens off"
+   ]
+  },
+  {
+   "id": "41B6418E96424D37",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "1) Infinite Lives - ON",
+    "1) Infinite Lives - OFF",
+    "2) Instant Beam Charge - ON",
+    "2) Instant Beam Charge - OFF",
+    "3) Infinite DOSE - ON",
+    "3) Infinite DOSE - OFF",
+    "4) R-coins:999999 (Left Stick Pressed)",
+    "5) S:999999 E:999999 B:999999",
+    "6) Invincible (ZR Pressed)"
+   ]
+  },
+  {
+   "id": "489DCE236CC2CA95",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "1p invicible",
+    "Ships",
+    "Score 10M",
+    "Wave Cannon Ready"
+   ]
+  },
+  {
+   "id": "5D3EEE4C03B390A7",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "1p invincible on",
+    "1p invincible off get items",
+    "1) Infinite Lives - ON",
+    "1) Infinite Lives - OFF",
+    "2) Instant Beam Charge - ON",
+    "2) Instant Beam Charge - OFF",
+    "3) Infinite DOSE - ON",
+    "3) Infinite DOSE - OFF",
+    "4) Max R-coins (set at stage end)",
+    "5) Max Resources (set at stage end)",
+    "6) Invincible (ZR Pressed)"
+   ]
+  },
+  {
+   "id": "5EEFE50943FC63F3",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Press Y for Beam",
+    "Infinite Lives v100",
+    "Y Charged Attack",
+    "Infinite Full Dose after gain",
+    "100000 S E B Points"
+   ]
+  },
+  {
+   "id": "D70DAB7DEAC6EC8A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "life",
+    "inf dose",
+    "inv",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "D964F65FCB9D9982",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "6) Invincible",
+    "5) Max Resources (set at stage end)",
+    "3) Infinite DOSE",
+    "1p invincible off get items",
+    "2) Instant Beam Charge",
+    "4) Max R-coins (set at stage end)",
+    "1) Infinite Lives",
+    "1p invincible on"
+   ]
+  },
+  {
+   "id": "E39DE4485DBD213F",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "life",
+    "inf dose",
+    "inv",
+    "Off enable",
+    "Invincible Push ZR to Pick Up or Attach Pod"
+   ]
+  },
+  {
+   "id": "EA26613EA5A1479A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "2) Instant Beam Charge",
+    "6) Invincible (ZR Pressed)",
+    "1) Infinite Lives",
+    "3) Infinite DOSE",
+    "4) Max R-coins (set at stage end)",
+    "5) Max Resources (set at stage end)"
+   ]
+  }
+ ]
+}

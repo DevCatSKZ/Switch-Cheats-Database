@@ -1,0 +1,20 @@
+{
+ "id": "0100E44019620000",
+ "name": "Spooky's Jump Scare Mansion: HD Renovation",
+ "publisher": "Albino Moose Games",
+ "released": "20221013",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "794F6058F954AB49",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Stamina",
+    "Off code (use after disabled cheats)"
+   ]
+  }
+ ]
+}

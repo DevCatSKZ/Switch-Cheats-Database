@@ -1,0 +1,77 @@
+{
+ "id": "01003BD00CAAE000",
+ "name": "Wolfenstein: Youngblood",
+ "publisher": "Bethesda",
+ "released": "20190726",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "8B40EBBA7244C94A",
+   "version": "1.6",
+   "cheats": 17,
+   "credits": "Wolfenstein: Youngblood Deluxe Edition V1.5 ",
+   "names": [
+    "No Damage",
+    "Inf Ammo",
+    "05# Inf Health Player - not sister",
+    "Trial to Full UNTESTED",
+    "Enemy and our common movement speed attack speed X2 (PressY)",
+    "Enemy and our common movement speed attack speed X3 (PressY)",
+    "Enemy and our common movement speed attack speed (Restore)",
+    "No recoil",
+    "jump",
+    "PickUp Silver Coin Rate",
+    "PickUp Silver Coin Rate Disable",
+    "Inf HP",
+    "Inf Shield",
+    "Inf Ammo",
+    "777//AP 777",
+    "HP//Inf Health in Minigame",
+    "999999//Score 999999 by Kill in Minigame"
+   ]
+  },
+  {
+   "id": "21A35D07D6E6C2F0",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Trial to Full",
+    "Inf Ammo",
+    "Inf Health Player - not sister",
+    "No Damage - both players",
+    "Coins 9999999"
+   ]
+  },
+  {
+   "id": "88C0CD2F98B39F8B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "Trial to Full",
+    "No Damage",
+    "Inf Ammo",
+    "clip"
+   ]
+  },
+  {
+   "id": "C8FDF722E6BACFFA",
+   "version": null,
+   "cheats": 9,
+   "credits": "Crédit DaBlackDeath et Patjenova",
+   "names": [
+    "Trial to Full UNTESTED",
+    "Trial to Full UNTESTED",
+    "No Damage",
+    "05# Inf Health Player - not sister",
+    "Inf Ammo",
+    "Aucun dommage",
+    "Munitions Inf",
+    "05 # Inf Health Player - not sister",
+    "Essai complet NON VOTÉ"
+   ]
+  }
+ ]
+}

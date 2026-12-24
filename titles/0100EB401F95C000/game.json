@@ -1,0 +1,22 @@
+{
+ "id": "0100EB401F95C000",
+ "name": "Arcade Archives Tatakae! Big Fighter",
+ "publisher": "HAMSTER",
+ "released": "20250417",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BF1CC1D6D44BD1AE",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "1P Inf.Lives",
+    "2P Inf.Lives",
+    "Always Max Power(Robot)",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

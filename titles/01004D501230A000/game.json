@@ -1,0 +1,22 @@
+{
+ "id": "01004D501230A000",
+ "name": "Olija",
+ "publisher": "Devolver Digital",
+ "released": "20210128",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "976CB106D479D045",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "max hp 10000",
+    "arrow 30",
+    "shell 20",
+    "keys 3",
+    "coins 999"
+   ]
+  }
+ ]
+}

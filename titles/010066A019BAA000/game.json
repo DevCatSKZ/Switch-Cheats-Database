@@ -1,0 +1,27 @@
+{
+ "id": "010066A019BAA000",
+ "name": "Hellboy Web of Wyrd",
+ "publisher": "Good Shepherd",
+ "released": "20231018",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E231ABF6A8CBA232",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Cheats by WinBom",
+    "888 Wyrd (Money)",
+    "888 Shard (Money)",
+    "No Reload",
+    "Infinte Mana",
+    "Infinte Power Attack",
+    "hp",
+    "ammo",
+    "ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

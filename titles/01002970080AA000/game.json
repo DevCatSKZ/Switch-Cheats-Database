@@ -1,0 +1,20 @@
+{
+ "id": "01002970080AA000",
+ "name": "Tennis In The Face",
+ "publisher": "10tons",
+ "released": "20171208",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6A819AD63D809D95",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Inf Balls Activate This Both",
+    "*Inf Balls Activate This Both",
+    "*Inf Balls Jericoss"
+   ]
+  }
+ ]
+}

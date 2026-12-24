@@ -1,0 +1,43 @@
+{
+ "id": "010071B00F63A000",
+ "name": "Eastward",
+ "publisher": "Chucklefish",
+ "released": "20210916",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A65C0F0BF402782F",
+   "version": "1.1.5",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "HP, Bombs, Ammo, Energy, All Inf",
+    "HP, Bombs, Ammo, Energy, All Inf Off",
+    "HP Off",
+    "Bombs and Ammo Off",
+    "Energy Off",
+    "EarthBorn 1 Hit Kill Off",
+    "Coins 9999",
+    "Coins 9999 Off",
+    "Made by jhmiller",
+    "Coins 9999",
+    "Coins 9999 Off",
+    "HP, Ammo, Bombs, Energy, Special Energy Inf",
+    "HP, Ammo, Bombs, Energy, Special Energy Inf Off"
+   ]
+  },
+  {
+   "id": "A15314AC18EEF7C5",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP, Ammo, Bombs, Energy, Special Energy Inf",
+    "HP, Ammo, Bombs, Energy, Special Energy Inf Off",
+    "Coins 9999",
+    "Coins 9999 Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "0100B1A023F18000",
+ "name": "Sands of Aura",
+ "publisher": "indie.io",
+ "released": "20260226",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "263A614E7553B225",
+   "version": "1.0.2",
+   "cheats": 16,
+   "credits": "Sands of Aura 1.0.2 TID: 0100B1A023F18000 BID: 263A614E7553B225",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Inf Health",
+    "Quick Fill Special Bar",
+    "Obtain Max Special Bar",
+    "Inf Use Special Attack",
+    "Inf Use SpellBlade Magic",
+    "SpellBlade Magic Not Decrease",
+    "Inf Use Bell",
+    "Use Bell Not Decrease",
+    "Glint Crystall = 9999 (After Obtain)",
+    "Glint Crystall x2 (After Obtain)",
+    "Glint Crystall x4 (After Obtain)",
+    "Glint Crystall x8 (After Obtain)",
+    "Glint Crystall x16 (After Obtain)",
+    "Glint Crystall x32 (After Obtain)",
+    "Glint Crystall x64 (After Obtain)"
+   ]
+  },
+  {
+   "id": "7B602A49470C9221",
+   "version": "1.0.0",
+   "cheats": 16,
+   "credits": "Sands of Aura 1.0.0 TID: 0100B1A023F18000 BID: 7B602A49470C9221",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Inf Health (Non ASM)",
+    "Quick Fill Special Bar",
+    "Obtain Max Special Bar",
+    "Inf Use Special Attack",
+    "Inf Use SpellBlade Magic",
+    "SpellBlade Magic Not Decrease",
+    "Inf Use Bell",
+    "Use Bell Not Decrease",
+    "Glint Crystall = 9999 (After Obtain)",
+    "Glint Crystall x2 (After Obtain)",
+    "Glint Crystall x4 (After Obtain)",
+    "Glint Crystall x8 (After Obtain)",
+    "Glint Crystall x16 (After Obtain)",
+    "Glint Crystall x32 (After Obtain)",
+    "Glint Crystall x64 (After Obtain)"
+   ]
+  }
+ ]
+}

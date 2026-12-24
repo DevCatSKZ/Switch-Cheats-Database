@@ -1,0 +1,39 @@
+{
+ "id": "0100B52006E8C000",
+ "name": "Tiny Troopers Joint Ops XL",
+ "publisher": "Wired Productions",
+ "released": "20171221",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4EED78E274C5824B",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "*Inf Hp 888",
+    "*Inf Hp 100",
+    "*Inf Money 99 999 999",
+    "*Inf Medals 999",
+    "* Inf Money 99 999 999",
+    "* Inf HP 888",
+    "* Inf HP 100",
+    "* Inf money 99 999 999"
+   ]
+  },
+  {
+   "id": "1962DDA88596D44A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf Ammo",
+    "Max Medal",
+    "Inf HP",
+    "Invincible",
+    "Spped Up"
+   ]
+  }
+ ]
+}

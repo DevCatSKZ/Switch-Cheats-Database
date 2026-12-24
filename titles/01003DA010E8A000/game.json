@@ -1,0 +1,47 @@
+{
+ "id": "01003DA010E8A000",
+ "name": "Miitopia™",
+ "publisher": "Nintendo",
+ "released": "20210521",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3378B75A3DD2ADA9",
+   "version": "1.0.3",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Out Battle Stats 255",
+    "Unlock Full Medals List",
+    "Out Battle MP 999",
+    "Max Money",
+    "Outing Tickets",
+    "Unlock Safe Spot",
+    "Unlock Full Journal",
+    "Horse Relationships lv 99",
+    "Always Empty Tummy",
+    "Out Battle HP 999",
+    "Unlock HP MP Sprinkles max level",
+    "Unlock All Jobs",
+    "Game Tickets",
+    "HP Banana and Candy 999",
+    "All Grubs",
+    "Max Candy/Bananas",
+    "Have/Max Sprinkles (Press L Stick)",
+    "All Sprinkles",
+    "Character Relationships lv 99"
+   ]
+  },
+  {
+   "id": "38A937BB6D6C8F3D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Candy/Bananas",
+    "Max Money",
+    "Have/Max Sprinkles (Press L Stick)"
+   ]
+  }
+ ]
+}

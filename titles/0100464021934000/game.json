@@ -1,0 +1,32 @@
+{
+ "id": "0100464021934000",
+ "name": "Baki Hanma: Blood Arena",
+ "publisher": "Purple Play",
+ "released": "20250911",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C3333A84A10A6240",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "  even hp",
+    "hero hp full",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "E3AC728C2B40DFFA",
+   "version": null,
+   "cheats": 4,
+   "credits": "Fayy",
+   "names": [
+    "Infinite HP",
+    "Quick Fill Super",
+    "Super No Decrease",
+    "CPU No Attack"
+   ]
+  }
+ ]
+}

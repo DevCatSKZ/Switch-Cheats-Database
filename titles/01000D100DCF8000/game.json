@@ -1,0 +1,22 @@
+{
+ "id": "01000D100DCF8000",
+ "name": "Redeemer: Enhanced Edition",
+ "publisher": "PLAION",
+ "released": "20190719",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "86AA48E1585F2EE7",
+   "version": "1.2.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Press R to fill ammo max",
+    "03# Press L to heal weapon",
+    "04# Max Manuscripts",
+    "05# Max Tablets"
+   ]
+  }
+ ]
+}

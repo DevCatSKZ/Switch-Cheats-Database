@@ -1,0 +1,19 @@
+{
+ "id": "0100A8C011F26000",
+ "name": "Max And The Book Of Chaos",
+ "publisher": "JanduSoft",
+ "released": "20200724",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7A0D43680365424E",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "inf Life",
+    "55555 coins at the end of level"
+   ]
+  }
+ ]
+}

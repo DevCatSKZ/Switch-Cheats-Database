@@ -1,0 +1,20 @@
+{
+ "id": "0100C38004DCC000",
+ "name": "The Flame In The Flood: Complete Edition",
+ "publisher": "CD PROJEKT",
+ "released": "20171012",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2EF0F322F3A40E7D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Hunger 100",
+    "Thurst 100",
+    "Fatigue 100"
+   ]
+  }
+ ]
+}

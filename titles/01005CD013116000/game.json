@@ -1,0 +1,20 @@
+{
+ "id": "01005CD013116000",
+ "name": "雷電Ⅳ×MIKADO remix",
+ "publisher": "モス",
+ "released": "20210422",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "429485E8C171AA7E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "1p invicible",
+    "hitanywhere on",
+    "hitanywhere off"
+   ]
+  }
+ ]
+}

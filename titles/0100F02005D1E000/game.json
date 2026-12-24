@@ -1,0 +1,18 @@
+{
+ "id": "0100F02005D1E000",
+ "name": "M.A.C.E. Space Shooter",
+ "publisher": "EntwicklerX",
+ "released": "20181115",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "21CC83CF5A6C67AE",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1P INVICIBLE"
+   ]
+  }
+ ]
+}

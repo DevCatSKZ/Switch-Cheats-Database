@@ -1,0 +1,21 @@
+{
+ "id": "010020A01209C000",
+ "name": "El Hijo - A Wild West Tale",
+ "publisher": "HandyGames",
+ "released": "20210325",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9139C20DD37E1944",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*Invisible Boy Jericoss",
+    "*Inf Run Boy",
+    "*Invisible Mother",
+    "*Inf Run Mother"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "0100429011144000",
+ "name": "Subnautica - Nintendo Switch™ 2 Edition",
+ "publisher": "Unknown Worlds Entertainment",
+ "released": "20260217",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "B3DB5A1EDAF8454F",
+   "version": "1.23.83358",
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "No Damage",
+    "Inf Food",
+    "Inf Water",
+    "Zero Radiation",
+    "Inf Power",
+    "Inf Batterypower",
+    "Ignore Crafting Requirements",
+    "Instant Craft",
+    "Ignore Building requirements",
+    "Inf Fire extinguisher",
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution (Docked's Default)",
+    "900p Overall Resolution",
+    "1080p Overall Resolution",
+    "Restore Original Code",
+    "Infinite Oxygen",
+    "fuel no dec",
+    "water & food 100",
+    "hp 100"
+   ]
+  },
+  {
+   "id": "3D69FB7AB6106948",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "90BBAF36DD244C48",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# No Damage",
+    "02# Inf Oxygen",
+    "03# Inf Food",
+    "04# Inf Water",
+    "05# Zero Radiation",
+    "06# Inf Power",
+    "07# Inf Batterypower",
+    "08# Unlock All Blueprints",
+    "09# Ignore Crafting Requirements",
+    "10# Instant Craft",
+    "11# Ignore Building requirements",
+    "12# Inf Fire extinguisher"
+   ]
+  }
+ ]
+}

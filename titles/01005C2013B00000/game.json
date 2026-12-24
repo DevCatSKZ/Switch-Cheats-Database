@@ -1,0 +1,21 @@
+{
+ "id": "01005C2013B00000",
+ "name": "Cresteaju",
+ "publisher": "PLiCy",
+ "released": "20210201",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "F47C51DB0EE9F98A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Fan",
+    "Max Status (1P)",
+    "Max Status (2P)",
+    "Walk through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

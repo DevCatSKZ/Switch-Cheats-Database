@@ -1,0 +1,20 @@
+{
+ "id": "0100C8500CBC4000",
+ "name": "Conjurer Andy’s Repeatable Dungeon",
+ "publisher": "FIREBRAND GAMES",
+ "released": "20200623",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6E6053566CFBC210",
+   "version": "2.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "life 1000",
+    "lifemax 1000",
+    "coins 10000"
+   ]
+  }
+ ]
+}

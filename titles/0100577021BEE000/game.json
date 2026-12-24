@@ -1,0 +1,18 @@
+{
+ "id": "0100577021BEE000",
+ "name": "Stickman Odyssey",
+ "publisher": "Gametry",
+ "released": "20250214",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E966F391535B4144",
+   "version": "1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    " moon jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "010047E010B3E550",
+ "name": "Fight of Animals [DLC 550]",
+ "publisher": "Digital Crafter",
+ "released": "20200409",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "404C24B13D16DA49",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HP not decrease",
+    "Max Inf HP & Inf Lives",
+    "No Restart Penalty"
+   ]
+  }
+ ]
+}

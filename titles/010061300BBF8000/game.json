@@ -1,0 +1,27 @@
+{
+ "id": "010061300BBF8000",
+ "name": "Defense Grid 2",
+ "publisher": "Hidden Path Entertainment",
+ "released": "20190207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3953274EF966B6B2",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "99999 resources"
+   ]
+  },
+  {
+   "id": "E674D6FDAEAE5844",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "99999"
+   ]
+  }
+ ]
+}

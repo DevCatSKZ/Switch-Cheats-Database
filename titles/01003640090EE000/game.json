@@ -1,0 +1,22 @@
+{
+ "id": "01003640090EE000",
+ "name": "ロックマン クラシックス コレクション 2",
+ "publisher": "カプコン",
+ "released": "20180524",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "7A0202BA840A6E72",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "mm7 inf hp",
+    "mm7 Screw 255",
+    "mm8 inf hp",
+    "mm9 inf hp",
+    "mm10 inf hp"
+   ]
+  }
+ ]
+}

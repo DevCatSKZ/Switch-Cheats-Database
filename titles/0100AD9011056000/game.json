@@ -1,0 +1,24 @@
+{
+ "id": "0100AD9011056000",
+ "name": "One Way Heroics Plus",
+ "publisher": "PLAYISM",
+ "released": "20200618",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "419CEEA03CCB6E43",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf ST",
+    "Inf Vigor",
+    "Max Status",
+    "Dimensional Storage",
+    "Legendary Points",
+    "Inf HP",
+    "Dimensional Coin"
+   ]
+  }
+ ]
+}

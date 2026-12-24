@@ -1,0 +1,55 @@
+{
+ "id": "01004B800AF5A000",
+ "name": "Bloodstained: Curse of the Moon",
+ "publisher": "Inti Creates",
+ "released": "20180524",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "82DECA0A867052BF",
+   "version": "1.1.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "1p speed attack",
+    "1p invicible then take a coup from the enemy",
+    "1p invicible then take a coup from the enemy off",
+    "1p invicible+auto kill get close",
+    "1p invicible+auto kill get close off",
+    "1p invicible+auto kill get close off",
+    "99 weapon",
+    "infinite HP"
+   ]
+  },
+  {
+   "id": "7F601C10C52ECF17",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Infinite Lives",
+    "Infinite HP",
+    "Can use character after KOed",
+    "Unlock All Difficulties",
+    "push ZL 99 Hearts",
+    "Score Max"
+   ]
+  },
+  {
+   "id": "B98E9D18B061B2F0",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Moon Jump",
+    "Speed Up",
+    "Infinite Lives",
+    "Infinite HP",
+    "Can use character after KOed",
+    "Unlock All Difficulties",
+    "push ZL 99 Hearts"
+   ]
+  }
+ ]
+}

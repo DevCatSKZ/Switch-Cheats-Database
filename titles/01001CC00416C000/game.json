@@ -1,0 +1,25 @@
+{
+ "id": "01001CC00416C000",
+ "name": "Rogue Trooper Redux",
+ "publisher": "RebellionInteract",
+ "released": "20171017",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E14BA06266B126AA",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Salvage by jhmiller",
+    "Grenadas by jhmiller",
+    "Gunnar Ammo by jhmiller",
+    "Shotgun Ammo by jhmiller",
+    "Sammy Launcher Ammo by jhmiller",
+    "Beam Rifle Ammo by jhmiller",
+    "Ships HP by jhmiller"
+   ]
+  }
+ ]
+}

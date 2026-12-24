@@ -1,0 +1,35 @@
+{
+ "id": "01009C2019510000",
+ "name": "Nocturnal",
+ "publisher": "Plug In Digital",
+ "released": "20230607",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "60185E241E995EC1",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP 8",
+    "Invincible",
+    "Have Dash and Infinite Flame Time",
+    "Speed 1.25x",
+    "Infinite Jump",
+    "Upgrade Pts 999"
+   ]
+  },
+  {
+   "id": "F3BAE4020122FD08",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "coins 10k",
+    " fill hp (eveyone)",
+    "flame bar full",
+    "Off enable"
+   ]
+  }
+ ]
+}

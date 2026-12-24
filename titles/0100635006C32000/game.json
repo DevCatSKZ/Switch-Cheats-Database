@@ -1,0 +1,20 @@
+{
+ "id": "0100635006C32000",
+ "name": "Pankapu",
+ "publisher": "Plug In Digital",
+ "released": "20170928",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CA2AC536C1304C40",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold ZR)",
+    "Inf Health (Hold ZL)",
+    "Inf Health (Hold ZL)"
+   ]
+  }
+ ]
+}

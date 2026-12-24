@@ -1,0 +1,21 @@
+{
+ "id": "01000F101286A000",
+ "name": "WE ARE DOOMED",
+ "publisher": "Vertex Pop Inc.",
+ "released": "20200813",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7F069CE45B991CF1",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Diamonds",
+    "Invincible",
+    "Inf SuperBeam",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

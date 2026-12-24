@@ -1,0 +1,100 @@
+{
+ "id": "0100EF50132BE000",
+ "name": "Kingdoms of Amalur: Re-Reckoning",
+ "publisher": "THQ Nordic",
+ "released": "20210316",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FA48B344ED72F24D",
+   "version": "1.0.7",
+   "cheats": 20,
+   "credits": "Kingdoms of Amalur: Re-Reckoning 1.0.7 TID: 0100EF50132BE000 BID: FA48B344ED72F24D",
+   "names": [
+    "HP",
+    "Coins 100M (ZL+ZR)",
+    "Restore Code",
+    "Mana",
+    "Items + Arrows x99 (On Use)",
+    "Restore code (Use after unchecking any codes below)",
+    "Invincible Original by @Xtatu",
+    "Invincible v2",
+    "Damage X31 Original by @Xtatu",
+    "1 Hit Kill",
+    "Max Level get kill",
+    "Max gold on Change",
+    "Inf Fate",
+    "No Skill cooldown",
+    "Mana doesn't decrease",
+    "Inf HP",
+    "Infinite durability",
+    "Inf Items",
+    "Max Drop Rate",
+    "Cheats created by OblivionReign"
+   ]
+  },
+  {
+   "id": "F69D419BCF791019",
+   "version": "1.0.6",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "1P INVICIBLE ZL PAD ON",
+    "HIT DAMAGER NORMAL",
+    "HIT DAMAGER 31X",
+    "1P SPEED NORMAL",
+    "1P SPEED 0.75X",
+    "1P SPEED 1X",
+    "1P SPEED 2X"
+   ]
+  },
+  {
+   "id": "5B3112FD2C83E1AC",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Invincible Disable",
+    "HIT DAMAGER NORMAL",
+    "HIT DAMAGER 31X",
+    "1P SPEED NORMAL",
+    "1P SPEED 0.75X",
+    "1P SPEED 1X",
+    "1P SPEED 2X",
+    "Super Drop Rate",
+    "Super Drop Rate Disable",
+    "Gold 77777777",
+    "Gold 77777777 Disable",
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "816BFB8A2F5B5916",
+   "version": null,
+   "cheats": 18,
+   "credits": "xtatu",
+   "names": [
+    "Hp",
+    "Max/Cur mana",
+    "Max Exp (lvl 40)",
+    "Class/Ability pts(Hold ZR for point)",
+    "new fate ptr",
+    "new gold ptr",
+    "Max/Cur mana v2",
+    "Max Exp (lvl 40)",
+    "Class/Ability pts(ONLY PRESS ZR for 1 point)",
+    "1P INVICIBLE ZL PAD ON",
+    "1P INVICIBLE ZR PAD OFF",
+    "HIT DAMAGER NORMAL",
+    "HIT DAMAGER 31X",
+    "1P SPEED NORMAL",
+    "1P SPEED 0.75X",
+    "1P SPEED 1X",
+    "1P SPEED 2X",
+    "1P INVICIBLE ZR PAD OFF"
+   ]
+  }
+ ]
+}

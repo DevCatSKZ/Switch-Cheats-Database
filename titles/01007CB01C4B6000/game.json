@@ -1,0 +1,20 @@
+{
+ "id": "01007CB01C4B6000",
+ "name": "超次次元ゲイム ネプテューヌRe;Birth1",
+ "publisher": "アイディアファクトリー",
+ "released": "20240523",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "9E53D5D46399C21A",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Max Credit",
+    "Max Status"
+   ]
+  }
+ ]
+}

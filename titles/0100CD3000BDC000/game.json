@@ -1,0 +1,56 @@
+{
+ "id": "0100CD3000BDC000",
+ "name": "ドラゴンクエストヒーローズI・II for Nintendo Switch",
+ "publisher": "スクウェア・エニックス",
+ "released": "20170303",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "5C598E5025BF97BC",
+   "version": "1.0.3",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Max Money for DQH 1",
+    "999 Badges for DQH 1",
+    "All character 99LV for DQH 1",
+    "Moon jump for DQH 1",
+    "Max HP for DQH 1",
+    "Max MP for DQH 1",
+    "Max AP for DQH 1",
+    "Range increase for Special move for DQH 1",
+    "Range increase for Special move (Cancel)",
+    "DQH2 Invincible",
+    "DQH2 Infinite MP",
+    "DQH2 Instant Max Power",
+    "DQH2 Money hack (10x Sold & Free purchase)",
+    "DQH2 Damage 5x",
+    "DQH2 Cheat created by Eiffel2018, enjoy!"
+   ]
+  },
+  {
+   "id": "BF91B9E86FF34541",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Gold Max",
+    "Moon Jump",
+    "HP 999",
+    "MP 999",
+    "High Tension",
+    "GOLD MAX",
+    "SMALL MEDAL MAX",
+    "Moon Jump",
+    "HP 999",
+    "MP 999",
+    "High Tension",
+    "HIT RANGE 30X",
+    "HP",
+    "HIT RANGE 30X",
+    "MP",
+    "HIT RANGE 30X WORK JUMP ATTACK"
+   ]
+  }
+ ]
+}

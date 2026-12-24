@@ -1,0 +1,21 @@
+{
+ "id": "01002130150A2000",
+ "name": "Demon Crystal 4 (JP)",
+ "publisher": "レジスタ",
+ "released": "20210617",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "27EFBB8FA331C148",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Lives by jhmiller",
+    "Attak by jhmiller",
+    "Keys by jhmiller",
+    "Time by jhmiller"
+   ]
+  }
+ ]
+}

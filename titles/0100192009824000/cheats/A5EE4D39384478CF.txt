@@ -1,0 +1,4 @@
+[From MAX-CHEATS.com by Djchubby for Bomb Jack]
+
+[Vite infinite]
+01100000 0081C19B 00000007

@@ -1,0 +1,41 @@
+{
+ "id": "0100B7E026A50000",
+ "name": "R-Type Dimensions III",
+ "publisher": "ININ Games",
+ "released": "20260519",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "9F8181C64CD3D2D1",
+   "version": "1.0.4",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "livesLeft 7",
+    "PlayerShip _shipIsInvincible",
+    "PlayerShip _shipIsInvincible off",
+    "ZL speed up",
+    "PlayerShip FullyChargedTime 0"
+   ]
+  },
+  {
+   "id": "AD12F941702FF70A",
+   "version": "1.0.1",
+   "cheats": 11,
+   "credits": "R-Type Dimensions III 1.0.1 TID: 0100B7E026A50000 BID: AD12F941702FF70A",
+   "names": [
+    "R-Type Dimensions III 1.0.1 herowang Original Code",
+    "Restore Code",
+    "Score ×8",
+    "Life Count Changed to 9",
+    "Invincible",
+    "Movement Speed LV1",
+    "Movement Speed LV2",
+    "Movement Speed LV3",
+    "Movement Speed MAX",
+    "Hyper Charge Shot No Charge Required",
+    "R-Type Dimensions III 1.0.1 herowang Original Code"
+   ]
+  }
+ ]
+}

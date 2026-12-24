@@ -1,0 +1,47 @@
+{
+ "id": "010093D00CB22000",
+ "name": "Maneater",
+ "publisher": "Tripwire Interactive",
+ "released": "20210525",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E8418C6B4BDCC1EE",
+   "version": "1.02",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Instant Regen",
+    "*Inf HP Jericoss",
+    "*Inf Oxygen",
+    "*Moon Jump",
+    "Health 10K",
+    "upgrade material 1M",
+    "XP 3m",
+    "Infinite Fats",
+    "Infinite Minerals",
+    "Infinite Mutagen X",
+    "Infinite Protein"
+   ]
+  },
+  {
+   "id": "153EE73742BFF405",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Instant Regen",
+    "*Inf HP Jericoss",
+    "*Inf Oxygen",
+    "*Moon Jump",
+    "Health 10K",
+    "upgrade material 1M",
+    "XP 3m",
+    "Infinite Mutagen X",
+    "Infinite Minerals",
+    "Infinite Protein",
+    "Infinite Fats"
+   ]
+  }
+ ]
+}

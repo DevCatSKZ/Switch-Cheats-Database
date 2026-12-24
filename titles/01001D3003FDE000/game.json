@@ -1,0 +1,27 @@
+{
+ "id": "01001D3003FDE000",
+ "name": "Indivisible",
+ "publisher": "505 Games",
+ "released": "20200428",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "76891617FE876B5F",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Anjas HP",
+    "Inf Energy",
+    "1-Hit Kill Enemies (Press ZR)",
+    "Moon Jump",
+    "Walk through Walls (Hold ZL)",
+    "Speed Up",
+    "Inf SP",
+    "1P Inf HP",
+    "2P Inf HP",
+    "Anja's HP"
+   ]
+  }
+ ]
+}

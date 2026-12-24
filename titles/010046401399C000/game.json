@@ -1,0 +1,34 @@
+{
+ "id": "010046401399C000",
+ "name": "Tormented Souls",
+ "publisher": "PQube",
+ "released": "20220414",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E65F2D1C5F239154",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "9032E325A28CAEF0",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "01005070088E0000",
+ "name": "Ittle Dew",
+ "publisher": "Ludosity",
+ "released": "20190815",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3040B326C1E01843",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Heart",
+    "Invincible"
+   ]
+  }
+ ]
+}

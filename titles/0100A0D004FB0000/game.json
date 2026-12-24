@@ -1,0 +1,24 @@
+{
+ "id": "0100A0D004FB0000",
+ "name": "ACA NeoGeo: Top Hunter Roddy & Cathy",
+ "publisher": "HAMSTER",
+ "released": "20171207",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "46F7CA498F8E3A92",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Time",
+    "P1 Inf.Lives",
+    "P1 Always Power",
+    "P2 Inf.Lives",
+    "P2 Always Power",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

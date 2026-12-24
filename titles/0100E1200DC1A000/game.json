@@ -1,0 +1,20 @@
+{
+ "id": "0100E1200DC1A000",
+ "name": "Bounty Battle",
+ "publisher": "Silver Lining",
+ "released": "20200910",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "6891F262CBC1FE4B",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Bounty Point",
+    "Inf Energy",
+    "Inf SP"
+   ]
+  }
+ ]
+}

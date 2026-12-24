@@ -1,0 +1,29 @@
+{
+ "id": "0100CAA026246000",
+ "name": "Warhammer Survivors",
+ "publisher": "Auroch Digital",
+ "released": "20261110",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5CE73A6B3E1732A9",
+   "version": "3.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "PointerSearch",
+    "max hp",
+    "area 2",
+    "Growth 2",
+    "cool down 0.5",
+    "Movespeed 2",
+    "power 10",
+    "Reroll 10",
+    "Regen 5",
+    "Revival 10",
+    "coin x4",
+    "Coins 100000"
+   ]
+  }
+ ]
+}

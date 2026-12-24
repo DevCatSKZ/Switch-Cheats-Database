@@ -1,0 +1,19 @@
+{
+ "id": "0100D7401D59A000",
+ "name": "Discounty",
+ "publisher": "PQube",
+ "released": "20250820",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BCCDE89E5DDC5B83",
+   "version": null,
+   "cheats": 2,
+   "credits": "kindren",
+   "names": [
+    "max money",
+    "max money off"
+   ]
+  }
+ ]
+}

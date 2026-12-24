@@ -1,0 +1,19 @@
+{
+ "id": "0100366013DA8000",
+ "name": "Gas Guzzlers Extreme",
+ "publisher": "Funbox Media",
+ "released": "20211028",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "17600453F946D5B6",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

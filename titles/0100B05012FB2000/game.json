@@ -1,0 +1,22 @@
+{
+ "id": "0100B05012FB2000",
+ "name": "MindSeize",
+ "publisher": "First Press Games",
+ "released": "20200929",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "53EE95838A26CC41",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Invincible",
+    "Inf Energy",
+    "Walk Through Walls (Hold ZR)"
+   ]
+  }
+ ]
+}

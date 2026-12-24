@@ -1,0 +1,32 @@
+{
+ "id": "010006B018F48000",
+ "name": "MythForce",
+ "publisher": "Beamdog",
+ "released": "20230912",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F6673B1867314301",
+   "version": "1.0.1.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP",
+    "Stamina",
+    "MythForce Unlimited",
+    "Gold"
+   ]
+  },
+  {
+   "id": "957532ED0D78F681",
+   "version": "1.0.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    " HP=500 STM=500 when hit",
+    "gold x256",
+    "Off enable"
+   ]
+  }
+ ]
+}

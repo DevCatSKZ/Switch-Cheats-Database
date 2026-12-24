@@ -1,0 +1,151 @@
+{
+ "id": "0100A75005E92000",
+ "name": "Baldo The guardian owls",
+ "publisher": "Naps Team",
+ "released": "20210827",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "20A081AF923C764C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "48B35FB0D4E3FC40",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "65AFA78EC76AD94E",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "672p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "912616BBEA392349",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "985E17C3D9255F4D",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "NORMAL RUN SPEED",
+    "1.25X RUN SPEED",
+    "1.5X RUN SPEED",
+    "1.75X RUN SPEED",
+    "2X RUN SPEED",
+    "NORMAL SPEED GAME",
+    "1.25X SPEED GAME",
+    "1.5X SPEED GAME",
+    "1.75X SPEED GAME",
+    "2X SPEED GAME",
+    "5X SPEED GAME",
+    "10X SPEED GAME",
+    "1P INVINCIBLE L PAD ON R PAD OFF",
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "A2EB89C60B10B04A",
+   "version": null,
+   "cheats": 26,
+   "credits": null,
+   "names": [
+    "01# Inf life",
+    "Inf life (off)",
+    "02# Coin Multiplier x4",
+    "Coin Multiplier (off)",
+    "03# Coins Don't Decrease",
+    "Coins Don't Decrease (off)",
+    "04# Orb Multiplier x4",
+    "Orb Multiplier(off)",
+    "05# Orb Don't Decrease",
+    "Orb Don't Decrease (off)",
+    "06# Inf Items",
+    "Inf Items (off)",
+    "07# Inf Stamina",
+    "Inf Items (off)",
+    "08# Runspeed x 2",
+    "Runspeed x 2 (off)",
+    "09# Inf Dungeonkeys",
+    "Inf Dungeonkeys (off)",
+    "60 FPS",
+    "Default 30 FPS",
+    "60 FPS",
+    "Coin",
+    "Ore",
+    "HP",
+    "Stamina",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "BB096A6989EC034C",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "C39C99E807D11843",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

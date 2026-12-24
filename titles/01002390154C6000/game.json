@@ -1,0 +1,25 @@
+{
+ "id": "01002390154C6000",
+ "name": "Flame Dragon Sacred Fist Xiaomei (JP)",
+ "publisher": "ピクセル",
+ "released": "20220519",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "690F8CC19CFC6D25",
+   "version": "1.0.3",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "INF HP",
+    "No BOSS skill damage",
+    "Keep angry",
+    "INF TIME",
+    "seckill",
+    "Restore  Code BY W552122353",
+    "INF TIME",
+    "No BOSS skill damage"
+   ]
+  }
+ ]
+}

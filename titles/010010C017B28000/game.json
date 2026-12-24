@@ -1,0 +1,19 @@
+{
+ "id": "010010C017B28000",
+ "name": "Demon Turf: Neon Splash",
+ "publisher": "Playtonic Friends",
+ "released": "20220414",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "500BE42BCD41604F",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

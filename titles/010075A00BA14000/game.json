@@ -1,0 +1,63 @@
+{
+ "id": "010075A00BA14000",
+ "name": "Sniper Elite 3 Ultimate Edition",
+ "publisher": "RebellionInteract",
+ "released": "20191001",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8A49C2D4180B9477",
+   "version": "1.1.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "XP Max",
+    "Bullet is not reduced",
+    "Focus time lock-bpm does not move",
+    "Single-person survival mode unlimited hp",
+    "Set the first item to unlimited items",
+    "No need to change magazines",
+    "Battle mode unlimited hp",
+    "单人生存模式无限hp",
+    "子弹不减",
+    "无需装换弹夹",
+    "聚焦时间锁定-bpm不动",
+    "战役模式无限hp",
+    "设置物品第一项为无限物品"
+   ]
+  },
+  {
+   "id": "6888027D61CF603D",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "XP获得后最大//XP Max by Get",
+    "无限HP//Inf HP",
+    "子弹不减//Inf Ammo",
+    "定位槽0//Relocation Bar 0",
+    "XP Max",
+    "Inf HP",
+    "Inf Ammo",
+    "Relocation Bar 0"
+   ]
+  },
+  {
+   "id": "2E4798C3B2A4A9B0",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Battle mode unlimited hp",
+    "Bullet is not reduced",
+    "Focus time lock-bpm does not move",
+    "No need to change magazines",
+    "Set the first item to unlimited items",
+    "Single-person survival mode unlimited hp",
+    "XP Max"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0100B490203C4000",
+ "name": "Lone Fungus",
+ "publisher": "Clickteam",
+ "released": "20250221",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7C1FB4DAA7666BEE",
+   "version": "1.0.2",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "hp 11",
+    "boss ohk",
+    "inf double jump",
+    "Off enable",
+    "inf double jump2",
+    "inf double jump3",
+    "mp",
+    "Off enable"
+   ]
+  }
+ ]
+}

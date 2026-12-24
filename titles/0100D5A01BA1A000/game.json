@@ -1,0 +1,18 @@
+{
+ "id": "0100D5A01BA1A000",
+ "name": "Neo Sprint",
+ "publisher": "Atari",
+ "released": "20240627",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6C35BD37606C0772",
+   "version": "1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "inf retry"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100D74019A0E000",
+ "name": "AKIBA'S TRIP: Undead & Undressed Director's Cut",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20230801",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7FC49585F7145146",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Moon Jump",
+    "Speed Up (Hold ZR)",
+    "Inf HP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Max Status (2P)"
+   ]
+  }
+ ]
+}

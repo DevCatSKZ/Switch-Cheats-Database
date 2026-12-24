@@ -1,0 +1,96 @@
+{
+ "id": "010075D00E8BA000",
+ "name": "Alien: Isolation",
+ "publisher": "SEGA EUR",
+ "released": "20191205",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1FEDF6BF6D8C7392",
+   "version": null,
+   "cheats": 10,
+   "credits": "[credits: Nikolay Tenyuk]",
+   "names": [
+    "Inf HP",
+    "Instant Kill",
+    "Inf Flashlight",
+    "Flame no Overheat",
+    "Not Attack by Alien",
+    "Battery 5 Max",
+    "Get Material Max",
+    "Change 2 More Use Item Max",
+    "Inf Ammo",
+    "Inf HP"
+   ]
+  },
+  {
+   "id": "32620C385527E689",
+   "version": null,
+   "cheats": 12,
+   "credits": "Patjenova ",
+   "names": [
+    "Max Scrap",
+    "Max Sensor",
+    "Max Bonding Agent",
+    "Bonding agent",
+    "Scrap",
+    "Sensor",
+    "Ethanol",
+    "SCJ Injection",
+    "Charge Pack",
+    "power",
+    "compound b",
+    "Medikits"
+   ]
+  },
+  {
+   "id": "397C054A3D25D488",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "3F21B36EE62DDEBD",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "30 fps (default)",
+    "60 fps"
+   ]
+  },
+  {
+   "id": "EBE18862AE4ECA75",
+   "version": null,
+   "cheats": 21,
+   "credits": "Nikolay Tenyuk",
+   "names": [
+    "Inf Ammo",
+    "Inf HP",
+    "Instant Kill",
+    "Inf Flashlight",
+    "Flame no Overheat",
+    "Not Attack by Alien",
+    "Battery 5 Max",
+    "Get Material Max",
+    "Change 2 More Use Item Max",
+    "Medikits",
+    "compound b",
+    "Charge Pack",
+    "Scrap",
+    "Sensor",
+    "SCJ Injection",
+    "power",
+    "Inf Ammo",
+    "Bonding agent",
+    "Inf Ammo",
+    "Ethanol",
+    "Max Scrap"
+   ]
+  }
+ ]
+}

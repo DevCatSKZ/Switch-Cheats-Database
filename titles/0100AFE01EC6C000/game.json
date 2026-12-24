@@ -1,0 +1,21 @@
+{
+ "id": "0100AFE01EC6C000",
+ "name": "KIBORG",
+ "publisher": "Sobaka Studio",
+ "released": "20251209",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "635E7DB24F2BCD32",
+   "version": "1.0",
+   "cheats": 4,
+   "credits": "o",
+   "names": [
+    "coins 999",
+    "hp full",
+    "ammo full",
+    "Off enable"
+   ]
+  }
+ ]
+}

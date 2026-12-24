@@ -1,0 +1,48 @@
+{
+ "id": "010045800FBD0000",
+ "name": "Mushihimesama",
+ "publisher": "Live Wire",
+ "released": "20210615",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "50771111093285F8",
+   "version": "1.0.8",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "master",
+    "life normal",
+    "bomb normal",
+    "life ver1.5",
+    "bomb ver1.5",
+    "life novice",
+    "bomb novice",
+    "life arrange",
+    "bomb arrange"
+   ]
+  },
+  {
+   "id": "87D5D35AF6571D94",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "life",
+    "bomb",
+    "score"
+   ]
+  },
+  {
+   "id": "BBA1D0305B1083EB",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "score",
+    "lives",
+    "bomb"
+   ]
+  }
+ ]
+}

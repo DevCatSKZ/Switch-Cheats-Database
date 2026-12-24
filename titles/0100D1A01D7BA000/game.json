@@ -1,0 +1,28 @@
+{
+ "id": "0100D1A01D7BA000",
+ "name": "Turbo Overkill",
+ "publisher": "Apogee Entertainment",
+ "released": "20250129",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "E130BB2D9909BC63",
+   "version": "1.1.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "ammo",
+    "ammo2",
+    "instant charge 3",
+    "instant charge 3 off",
+    "ammo3",
+    "ammo4",
+    "inf hp",
+    "hp pointer",
+    "inf jump",
+    "credit 100000",
+    "properties read"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "0100D9D01D4B2000",
+ "name": "Eden Genesis",
+ "publisher": "Aeternum Game Studios",
+ "released": "20240912",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "91992983364CD179",
+   "version": "1.0.013",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    " moonjump"
+   ]
+  }
+ ]
+}

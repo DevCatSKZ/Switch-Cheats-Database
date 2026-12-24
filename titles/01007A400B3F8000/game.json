@@ -1,0 +1,22 @@
+{
+ "id": "01007A400B3F8000",
+ "name": "Anima: Gate of Memories - The Nameless Chronicles",
+ "publisher": "Anima Game Studio",
+ "released": "20180629",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A76A682EFA30847",
+   "version": null,
+   "cheats": 5,
+   "credits": "Anima: Gate of Memories - The Nameless Chronicles TID:01007A400B3F8000 BID:5a76a682efa30847 ",
+   "names": [
+    "Inf HP",
+    "Invincible",
+    "Inf Thanatos",
+    "Inf Ki",
+    "Inf Jump"
+   ]
+  }
+ ]
+}

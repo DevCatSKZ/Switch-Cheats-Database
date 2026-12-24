@@ -1,0 +1,49 @@
+{
+ "id": "010029B0118E8000",
+ "name": "Need for Speed™ Hot Pursuit Remastered",
+ "publisher": "Electronic Arts",
+ "released": "20201113",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "799D1061182C1302",
+   "version": "1.0.3",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "60 FPS offline switcher - exefs req",
+    "30 FPS online switcher",
+    "True 60 FPS",
+    "True 30 FPS (default)",
+    "scpd minus button",
+    "bounty minus button"
+   ]
+  },
+  {
+   "id": "3515E683E1D5E5A1",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "inf nitro",
+    "999999 bounty",
+    "999999 bounty press R at bounty score",
+    "L-stk 99 hidden package",
+    "01# Inf Nitro",
+    "02# Inf Health (Zr)",
+    "03# 1.999.999 Bounty (Left Stick In)",
+    "03# 1.999.999 SCPD Ranks(Right Stick In)",
+    "No car damage//Car Damage 0",
+    "Infinite Nitrogen //Inf Nitro",
+    "No Punish Time//No Punish Time",
+    "Race Time less than 7 Sec",
+    "Enemy Car Instant Break",
+    "Score and EXP Rate//Score and EXP Rate",
+    "Item Quick CD //Item Quick CD",
+    "Can Select any Cars//Can Select any Cars",
+    "99999 bounty",
+    "9999 bounty"
+   ]
+  }
+ ]
+}

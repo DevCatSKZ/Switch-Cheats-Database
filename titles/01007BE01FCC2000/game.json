@@ -1,0 +1,42 @@
+{
+ "id": "01007BE01FCC2000",
+ "name": "Achilles: Legends Untold",
+ "publisher": "Dark Point Games",
+ "released": "20250123",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "BDDD7E8FA07C8C75",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": "Achilles Legends Untold 1.0.1 TID: 01007BE01FCC2000 BID: BDDD7E8FA07C8C75",
+   "names": [
+    "health, energy, fury and one hit kill",
+    "no one hit kill",
+    "ldr potion, food, coins and more",
+    "Off enable",
+    "upgrade points 100",
+    "hp, stm, sp and ohk",
+    "no ohk",
+    "ldr potion, food, coin"
+   ]
+  },
+  {
+   "id": "6337371DBB31733C",
+   "version": null,
+   "cheats": 9,
+   "credits": "AFox",
+   "names": [
+    "Master Code",
+    "Inf HP",
+    "Inf Stamina",
+    "Inf SP",
+    "No Decrease On Use",
+    "x4 Gain",
+    "x16 Gain",
+    "999999 Gold Open Menu",
+    "1HKO"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "010023E01D94E000",
+ "name": "Beyond the Ice Palace 2",
+ "publisher": "PQube",
+ "released": "20250311",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "853D0E5ED2EEBA7D",
+   "version": "1.0.4",
+   "cheats": 19,
+   "credits": "Breeze beta99b",
+   "names": [
+    "master",
+    "HP",
+    "Stamina",
+    "Skill",
+    "Skill Points",
+    "Ohk",
+    "Moon Jump",
+    "Speed x2",
+    "Speed x4",
+    "Money Max",
+    "master",
+    "coins 1m",
+    "  hover moon jump",
+    "hp full",
+    "super ready",
+    "super no dec",
+    "crystal watch",
+    "crystal no dec",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "38D626C5EEA3DD09",
+   "version": null,
+   "cheats": 6,
+   "credits": "Sidius",
+   "names": [
+    "Inf. Gold",
+    "Inf. Life",
+    "Inf. Endurance/Stamina",
+    "Invincible",
+    "Inf. Rage",
+    "Inf. Magic Stone"
+   ]
+  },
+  {
+   "id": "630070D6DE4EC72F",
+   "version": null,
+   "cheats": 4,
+   "credits": "Sidius",
+   "names": [
+    "Inf. Gold",
+    "Inf. Life",
+    "Inf. Rage",
+    "Invincibility"
+   ]
+  }
+ ]
+}

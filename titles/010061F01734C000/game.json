@@ -1,0 +1,21 @@
+{
+ "id": "010061F01734C000",
+ "name": "Old Coin Pusher Friends",
+ "publisher": "STP WORKS",
+ "released": "20220303",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8061F16D8D8FCB47",
+   "version": "1.1.8",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "L key to restore copper coin calculation",
+    "R key Get 9,999,999 copper coin after changed",
+    "ZL key to restore copper coin calculation (challenge mode)",
+    "ZR key Get 9,999,999 copper coin after changed (challenge mode)"
+   ]
+  }
+ ]
+}

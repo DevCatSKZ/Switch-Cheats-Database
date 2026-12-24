@@ -1,0 +1,43 @@
+{
+ "id": "01006D4003BCE000",
+ "name": "Guns, Gore and Cannoli 2",
+ "publisher": "Rogueside",
+ "released": "20180802",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BBF599D8F665FF4A",
+   "version": "1.0.4",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "1p invicible chair club wrench",
+    "enemies don't attack",
+    "inf reload all arms",
+    "1p invicible enermies+stealth",
+    "1p invicible enermies+stealth off",
+    "enemies no fire",
+    "enemies no fire off",
+    "1p to enemies invicible fire,explosion,others on",
+    "1p to enemies invicible fire,explosion,others off",
+    "1p invicible chair, club, wrench",
+    "player hp full",
+    "player hp full off",
+    "unlock all weapons",
+    "clear cheats below",
+    "inf ammo",
+    "no reload"
+   ]
+  },
+  {
+   "id": "E05627B3D675904E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Inf Hp 888 Jericoss",
+    "*No Reload Gun Jericoss"
+   ]
+  }
+ ]
+}

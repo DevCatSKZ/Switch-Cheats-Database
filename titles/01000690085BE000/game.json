@@ -1,0 +1,20 @@
+{
+ "id": "01000690085BE000",
+ "name": "Little Triangle",
+ "publisher": "CottonGame",
+ "released": "20180301",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "992D2DF3EC0D134A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

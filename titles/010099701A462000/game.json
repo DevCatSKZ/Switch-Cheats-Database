@@ -1,0 +1,21 @@
+{
+ "id": "010099701A462000",
+ "name": "Protodroid DeLTA",
+ "publisher": "Humble Games .",
+ "released": "20230525",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "869EE787F171754D",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "coin 9999",
+    "energy",
+    "hp full",
+    "Off enable"
+   ]
+  }
+ ]
+}

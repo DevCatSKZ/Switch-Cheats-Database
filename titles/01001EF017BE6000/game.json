@@ -1,0 +1,53 @@
+{
+ "id": "01001EF017BE6000",
+ "name": "Rune Factory 3 Special (JP)",
+ "publisher": "マーベラス",
+ "released": "20230302",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D446B00CFA1EED5B",
+   "version": "1.0.1",
+   "cheats": 36,
+   "credits": null,
+   "names": [
+    "Master Code (includes share functions)",
+    "№ 1. Money do not decrease",
+    "№ 2. 5x Money income",
+    "№ 3. Water Pot always full",
+    "№ 4. 16x Wood Submit",
+    "№ 5. 5x Exp",
+    "№ 6. 5x Skill Exp",
+    "№ 7a Zero Damage to Player's Party",
+    "№ 7b Inf. HP for Player's Party",
+    "№ 8a 5x Damage to Enemies",
+    "№ 8b 17x Damage to Enemies",
+    "№ 8c 65x Damage to Enemies",
+    "№ 9. RP do not decrease",
+    "№10. Every Conversation Increases Friendship",
+    "№11. 8x Friendship Multiplier",
+    "№12. 8x Monster Pet Friendship Multiplier",
+    "№13. Freezing Time (Hold ZR)",
+    "№14. Monster Always Drops Item",
+    "№15. Harvest Always Drops Seed and Rune Ball",
+    "Wood x256",
+    "Wood 16",
+    "SkillExp x16",
+    "RP Quick Refill",
+    "SkillExp x2",
+    "Money x256",
+    "SkillExp x4",
+    "Money 16",
+    "SkillExp x256",
+    "Restore",
+    "Wood x4",
+    "Wood x2",
+    "MASTER CODE (INCLUDES SHARE FUNCTIONS)",
+    "Money x4",
+    "Money x2",
+    "MASTER CODE (INCLUDES SHARE FUNCTIONS)",
+    "Master Code (includes share functions)"
+   ]
+  }
+ ]
+}

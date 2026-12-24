@@ -1,0 +1,18 @@
+{
+ "id": "0100B9C0254D4000",
+ "name": "Old School Rally",
+ "publisher": "Astrolabe Games",
+ "released": null,
+ "regions": "EU",
+ "builds": [
+  {
+   "id": "DF88243BD9DE62AB",
+   "version": "1.0.987",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    " slow time"
+   ]
+  }
+ ]
+}

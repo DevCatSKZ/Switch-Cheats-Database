@@ -1,0 +1,18 @@
+{
+ "id": "0100FE901BF98000",
+ "name": "River Tails - Stronger Together",
+ "publisher": "GRAVITY GAME ARISE",
+ "released": "20240703",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "14820510AB9E2701",
+   "version": "1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "moon jump"
+   ]
+  }
+ ]
+}

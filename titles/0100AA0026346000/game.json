@@ -1,0 +1,23 @@
+{
+ "id": "0100AA0026346000",
+ "name": "Nickelodeon Extreme Tennis: Next!",
+ "publisher": "Gameloft",
+ "released": "20260528",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C27DD7AACDCA97C3",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "CharacterController _strengthMultiplier 10",
+    "CharacterController _stamina 10",
+    "CharacterController _reachMultiplier 2",
+    "For info",
+    "score",
+    "end"
+   ]
+  }
+ ]
+}

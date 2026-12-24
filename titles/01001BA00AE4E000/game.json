@@ -1,0 +1,30 @@
+{
+ "id": "01001BA00AE4E000",
+ "name": "Final Light, The Prison",
+ "publisher": "EnjoyUp Games",
+ "released": "20180727",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "352D01C0D629B74F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Unlimited money",
+    "Unlimited resurrections"
+   ]
+  },
+  {
+   "id": "45E162B5385DC449",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf SP",
+    "Inf HP"
+   ]
+  }
+ ]
+}

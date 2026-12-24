@@ -1,0 +1,18 @@
+{
+ "id": "010057D013210000",
+ "name": "Halloween Forever",
+ "publisher": "Vitei Backroom",
+ "released": "20210212",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EAD94E2DCFCC990C",
+   "version": null,
+   "cheats": 1,
+   "credits": "Sleytr",
+   "names": [
+    "Inf. Hearts"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "01009FA010848000",
+ "name": "Rogue Heroes: Ruins of Tasos",
+ "publisher": "Team17",
+ "released": "20210223",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "A066C2C4CA84AFA4",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "invinicble",
+    "Inf Class Ability usage(aka no cooldown)",
+    "flying duration(witch or Pirate special ability)"
+   ]
+  }
+ ]
+}

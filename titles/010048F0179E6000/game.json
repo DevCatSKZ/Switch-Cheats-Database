@@ -1,0 +1,19 @@
+{
+ "id": "010048F0179E6000",
+ "name": "この素晴らしい世界に祝福を！～呪いの遺物と惑いし冒険者たち～",
+ "publisher": "エンターグラム",
+ "released": "20221124",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "01CC3E5ED220355E",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max E",
+    "Max Status"
+   ]
+  }
+ ]
+}

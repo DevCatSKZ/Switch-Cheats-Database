@@ -1,0 +1,19 @@
+{
+ "id": "0100C09014530000",
+ "name": "Boomerang X",
+ "publisher": "Devolver Digital",
+ "released": "20210708",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D92F465FE9920BB6",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "01003C300B274000",
+ "name": "ふたりで！にゃんこ大戦争",
+ "publisher": "ポノス",
+ "released": "20181220",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "83ED8627CB8A9801",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "XP-up 9999",
+    "gatcha always Gao",
+    "Sniper 9999",
+    "Speed-up 9999",
+    "shop: 1 cat food for 2M XP",
+    "Stage before Moon Score - Set to 0 (Cat food + xp + silver ticket)",
+    "Energy 9999",
+    "Treasure Radar 9999",
+    "Max Worker Rate 9999",
+    "gatcha always Mitama",
+    "Cat-puter 9999"
+   ]
+  }
+ ]
+}

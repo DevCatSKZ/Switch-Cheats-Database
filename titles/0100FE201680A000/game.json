@@ -1,0 +1,32 @@
+{
+ "id": "0100FE201680A000",
+ "name": "Arise: A Simple Story - Definitive Edition",
+ "publisher": "Untold Tales",
+ "released": "20220428",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "982ACB302FBCA399",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": "Arise: A Simple Story - Definitive Edition 1.0.1 TID: 0100FE201680A000 BID: 982ACB302FBCA399",
+   "names": [
+    "master",
+    "Moon Jump",
+    "master"
+   ]
+  },
+  {
+   "id": "89D0AA352421357D",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "GPU+",
+    "GPU (Default)"
+   ]
+  }
+ ]
+}

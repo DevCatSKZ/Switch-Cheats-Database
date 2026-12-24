@@ -1,0 +1,22 @@
+{
+ "id": "01003A1010E3C000",
+ "name": "BE-A Walker",
+ "publisher": "SONKA",
+ "released": "20200228",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DC7A206287057848",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Shield",
+    "Inf O2",
+    "No Overheat ZR",
+    "No Overheat R",
+    "No Overheat L"
+   ]
+  }
+ ]
+}

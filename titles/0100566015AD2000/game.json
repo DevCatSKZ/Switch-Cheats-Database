@@ -1,0 +1,24 @@
+{
+ "id": "0100566015AD2000",
+ "name": "Arcade Archives GALAGA",
+ "publisher": "HAMSTER",
+ "released": "20230105",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "AE582FD3B0D42D1F",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Lives",
+    "Perfect Challenge Stage",
+    "All Challenge Stage",
+    "Select Start Stage(1=2,FF=255)",
+    "Always Double Ship",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

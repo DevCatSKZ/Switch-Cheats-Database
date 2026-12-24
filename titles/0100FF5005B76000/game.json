@@ -1,0 +1,50 @@
+{
+ "id": "0100FF5005B76000",
+ "name": "STRIKERS1945 for Nintendo Switch",
+ "publisher": "City Connection",
+ "released": "20170803",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "13A66415DFD9FC45",
+   "version": "1.0.5",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Inf Lives",
+    "P1 Inf Bombs",
+    "P1 Max Power",
+    "P1 Max Missile Power",
+    "P1 Invincible"
+   ]
+  },
+  {
+   "id": "349E43D4F0E71AAA",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power"
+   ]
+  },
+  {
+   "id": "FE906F0365D9DCFE",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power"
+   ]
+  }
+ ]
+}

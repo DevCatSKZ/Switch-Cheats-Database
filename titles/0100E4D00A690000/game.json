@@ -1,0 +1,19 @@
+{
+ "id": "0100E4D00A690000",
+ "name": "PixelJunk™ Monsters 2",
+ "publisher": "Spike Chunsoft US",
+ "released": "20180525",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4B171B8F549B7948",
+   "version": "1.5.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "LStick - enemy drop 1000 coins",
+    "LStick - enemy drop 50 gems"
+   ]
+  }
+ ]
+}

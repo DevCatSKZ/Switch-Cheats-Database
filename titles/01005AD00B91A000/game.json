@@ -1,0 +1,19 @@
+{
+ "id": "01005AD00B91A000",
+ "name": "Never Give Up",
+ "publisher": "Armor Games Studios",
+ "released": "20190813",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3990733A2735114C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible (OFF: ZL & ZR Not effective for thorns)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100D8800B87C000",
+ "name": "Cities: Skylines - Nintendo Switch™ Edition",
+ "publisher": "ParadoxInteractive",
+ "released": "20180913",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9C010911589C624F",
+   "version": "1.0.3.37670",
+   "cheats": 3,
+   "credits": "LuC-iTA",
+   "names": [
+    "Money MAX",
+    "Restore codes",
+    "Unlimited money and unlock milestones will not disable achievements"
+   ]
+  }
+ ]
+}

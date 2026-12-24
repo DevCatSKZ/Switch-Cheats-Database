@@ -1,0 +1,26 @@
+{
+ "id": "0100AB9013564000",
+ "name": "Boss Rush Mitologhy",
+ "publisher": "Ultimate Games",
+ "released": "20201031",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5D4EAB46AACE1242",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "*Invincible @made by Jericoss",
+    "*Inf Hp @made by Jericoss",
+    "*Inf Sp @made by Jericoss",
+    "Max Money",
+    "Moon Jump",
+    "Inf Stamina",
+    "Max Star",
+    "Inf Item",
+    "Inf Health"
+   ]
+  }
+ ]
+}

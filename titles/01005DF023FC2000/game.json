@@ -1,0 +1,19 @@
+{
+ "id": "01005DF023FC2000",
+ "name": "Dungeons of Paint",
+ "publisher": "Ratalaika Games",
+ "released": "20250627",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "15E0BF3BF963E58B",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Ammo no reduction",
+    "HP never below 1"
+   ]
+  }
+ ]
+}

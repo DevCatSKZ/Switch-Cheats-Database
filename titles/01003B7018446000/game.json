@@ -1,0 +1,35 @@
+{
+ "id": "01003B7018446000",
+ "name": "Itorah",
+ "publisher": "Assemble Entertainment",
+ "released": "20230421",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "862E0624ED693D44",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Stamina Inf",
+    "Stamina Inf Off",
+    "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "9E13CD2DA8CFCF47",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Stamina Inf",
+    "Stamina Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

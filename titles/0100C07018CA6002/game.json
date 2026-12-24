@@ -1,0 +1,22 @@
+{
+ "id": "0100C07018CA6002",
+ "name": "Baten KaitosⅡ HD Remaster",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": null,
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C6EF13A94E39D810",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "damage x4 all",
+    "hp full cd 0",
+    "exp x32",
+    "techpt x32",
+    "Off enable"
+   ]
+  }
+ ]
+}

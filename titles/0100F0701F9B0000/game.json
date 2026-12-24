@@ -1,0 +1,26 @@
+{
+ "id": "0100F0701F9B0000",
+ "name": "Lost In Random: The Eternal Die",
+ "publisher": "Thunderful",
+ "released": "20250617",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E196B85FACC2B662",
+   "version": "1.2.29036",
+   "cheats": 9,
+   "credits": "HKS DDR",
+   "names": [
+    "INFINITE HP",
+    "INFINITE SP",
+    "hp",
+    "sp",
+    "clear the room",
+    "Off enable",
+    "For info",
+    "qty",
+    "end"
+   ]
+  }
+ ]
+}

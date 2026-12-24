@@ -1,0 +1,21 @@
+{
+ "id": "0100668022DF4000",
+ "name": "Nicktoons & The Dice of Destiny",
+ "publisher": "Game Mill",
+ "released": "20250930",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "93B7C508252981BA",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp",
+    "mp",
+    "money 1M",
+    "Off enable"
+   ]
+  }
+ ]
+}

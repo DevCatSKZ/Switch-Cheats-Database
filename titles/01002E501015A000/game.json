@@ -1,0 +1,18 @@
+{
+ "id": "01002E501015A000",
+ "name": "It came from space and ate our brains",
+ "publisher": "Untold Tales",
+ "released": "20200128",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B3946E23D25C5B4C",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "inf hp"
+   ]
+  }
+ ]
+}

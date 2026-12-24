@@ -1,0 +1,37 @@
+{
+ "id": "01006BA00E652000",
+ "name": "Rise: Race The Future",
+ "publisher": "VD-DEV",
+ "released": "20190722",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "25E86D4AF2490D40",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf Boost"
+   ]
+  },
+  {
+   "id": "44A80ACE9D0681A6",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Slow On Medium Quality)"
+   ]
+  },
+  {
+   "id": "EC792EE441368F4B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf Boost"
+   ]
+  }
+ ]
+}

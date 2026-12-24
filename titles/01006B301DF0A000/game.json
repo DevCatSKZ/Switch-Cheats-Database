@@ -1,0 +1,23 @@
+{
+ "id": "01006B301DF0A000",
+ "name": "Croc's World 4",
+ "publisher": "Sprakelsoft",
+ "released": "20240209",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2245AC8614E42C82",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Star",
+    "Time Stop",
+    "Moon Jump",
+    "Walk through Walls (Hold ZL)",
+    "Invincible",
+    "Speed UP"
+   ]
+  }
+ ]
+}

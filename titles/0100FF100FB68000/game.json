@@ -1,0 +1,21 @@
+{
+ "id": "0100FF100FB68000",
+ "name": "Finding Teddy 2 : Definitive Edition",
+ "publisher": "PixelHeart",
+ "released": "20200416",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0A90F4970ABF3EDE",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Invincible",
+    "Inf HP"
+   ]
+  }
+ ]
+}

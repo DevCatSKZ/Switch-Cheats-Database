@@ -1,0 +1,28 @@
+{
+ "id": "010012800EBAE000",
+ "name": "Disney TSUM TSUM FESTIVAL",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20191108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1F7D8734CEB66148",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "65535 tsum coins",
+    "Coins MAX"
+   ]
+  },
+  {
+   "id": "62DC4BF18520B348",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Coins MAX"
+   ]
+  }
+ ]
+}

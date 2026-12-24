@@ -1,0 +1,22 @@
+{
+ "id": "0100A71018440000",
+ "name": "UnderDungeon",
+ "publisher": "REDDEER.GAMES",
+ "released": "20230113",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "21CA4BBD997FE82F",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Max",
+    "MP Max",
+    "Bombs 4",
+    "Coins 9999",
+    "60 FPS"
+   ]
+  }
+ ]
+}

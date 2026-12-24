@@ -1,0 +1,19 @@
+{
+ "id": "01001B600BC32000",
+ "name": "Stardust Galaxy Warriors: Stellar Climax",
+ "publisher": "Aksys Games",
+ "released": "20181129",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "69AA157D881DE641",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Shield",
+    "Invincible"
+   ]
+  }
+ ]
+}

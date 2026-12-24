@@ -1,0 +1,93 @@
+{
+ "id": "01001B2013D72000",
+ "name": "Evil Tonight",
+ "publisher": "DYA GAMES",
+ "released": "20211014",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "10A4A3005C5A0534",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Ammo",
+    "Inf. First Aid Kits",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "370637265ACB6A70",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Ammo",
+    "Inf. First Aid Kits",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "4AD73DA9AD3D217F",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "HP Max",
+    "Sta Max",
+    "Ammo 9 (All weapons)",
+    "Ammo 9 (All weapons) Off",
+    "Made by jhmiller",
+    "Invincible after Hit",
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Ammo",
+    "Inf. First Aid Kits",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "5BEDB46D354E6CF2",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Ammo",
+    "Inf. First Aid Kits",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "6094D142D4D7C99D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Ammo",
+    "Inf. First Aid Kits",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "A719B112B688C739",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Ammo",
+    "Inf. First Aid Kits",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

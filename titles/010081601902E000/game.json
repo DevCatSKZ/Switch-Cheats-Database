@@ -1,0 +1,20 @@
+{
+ "id": "010081601902E000",
+ "name": "Cyjin: The Cyborg Ninja",
+ "publisher": "No Gravity Games",
+ "released": "20221006",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "158DDC23BA898A4B",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "off",
+    "hp fill",
+    "shield fill"
+   ]
+  }
+ ]
+}

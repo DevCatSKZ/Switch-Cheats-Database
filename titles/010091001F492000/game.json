@@ -1,0 +1,30 @@
+{
+ "id": "010091001F492000",
+ "name": "Ninja Issen (忍者一閃) : The Scroll of Dimension",
+ "publisher": "CFK",
+ "released": "20250220",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6F28905F7D70A1AE",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "master code",
+    "INF HP",
+    "INF SP",
+    "INF Jump",
+    "INF Issen Skill",
+    "Inf Bomb Hanzo",
+    "Instant Charged Bullet Hanzo",
+    "Free Upgrade",
+    "Quick EX Skill CD",
+    "Combo x10",
+    "Walk Speed x 1",
+    "Walk Speed x 1.5",
+    "Walk Speed x 2"
+   ]
+  }
+ ]
+}

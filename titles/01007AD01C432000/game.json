@@ -1,0 +1,19 @@
+{
+ "id": "01007AD01C432000",
+ "name": "SNK VS. CAPCOM SVC CHAOS",
+ "publisher": "SNK",
+ "released": "20240722",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "19F46B583839C54E",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "P1 Full HP can not use Exceed",
+    "P1 Infinite HP can use Exceed"
+   ]
+  }
+ ]
+}

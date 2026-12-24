@@ -1,0 +1,23 @@
+{
+ "id": "010095B00DBC8000",
+ "name": "Venture Kid",
+ "publisher": "FDG Entertainment",
+ "released": "20190502",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C97DC98AA4A91C9F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible (OFF:ZL & ZR)",
+    "Inf Life",
+    "Max Lives",
+    "Max Coin",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

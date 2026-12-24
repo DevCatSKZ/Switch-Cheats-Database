@@ -1,0 +1,19 @@
+{
+ "id": "0100197008B52000",
+ "name": "GRIDD: Retroenhanced",
+ "publisher": "Antab Studio",
+ "released": "20180606",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "50ECDB66433E1D4B",
+   "version": "1.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "99 lives"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "01005F10162CA000",
+ "name": "Time on Frog Island",
+ "publisher": "Silver Lining",
+ "released": "20220712",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3F826B289EB82AB7",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  },
+  {
+   "id": "BFE039B92033E7BE",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100894011F62000",
+ "name": "Kwaidan ～Azuma manor story～",
+ "publisher": "RAINYFROG",
+ "released": "20200820",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "8A6EE4F53FCA3C44",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP"
+   ]
+  }
+ ]
+}

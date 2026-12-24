@@ -1,0 +1,19 @@
+{
+ "id": "010092E014400000",
+ "name": "Acalesia",
+ "publisher": "Victory Road",
+ "released": "20210401",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BCD8AA948BA1AFA0",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "L pad on invicible 1p",
+    "R pad off invicible 1p"
+   ]
+  }
+ ]
+}

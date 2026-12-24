@@ -1,0 +1,25 @@
+{
+ "id": "0100A0701949E000",
+ "name": "Jitsu Squad",
+ "publisher": "ININ Games",
+ "released": "20221209",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A632F96B1E43A9BC",
+   "version": "1.0.4",
+   "cheats": 8,
+   "credits": " optantic",
+   "names": [
+    "This Must Always be ON",
+    "HP",
+    "SP Bar",
+    "Fury Time",
+    "Weapon Bar",
+    "Lives 99",
+    "Quick Level Up",
+    "This Must Always be ON"
+   ]
+  }
+ ]
+}

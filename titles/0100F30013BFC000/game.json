@@ -1,0 +1,56 @@
+{
+ "id": "0100F30013BFC000",
+ "name": "Kitaria Fables",
+ "publisher": "PQube",
+ "released": "20210902",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "04E656ECEDB75A45",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "220AA80516734F4C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "2B7C360D075F7544",
+   "version": null,
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Super Damage",
+    "Invincible",
+    "Inf. Stamina",
+    "Inf. MP",
+    "One Hit Mining",
+    "10x Collect Money and Items",
+    "Free shopping (Not suggest)",
+    "Free shopping (Disable)",
+    "01# Inf Mana",
+    "Inf Mana (off)",
+    "02# Inf Items",
+    "Inf Items (off)",
+    "03# Inf Stamina",
+    "Inf Stamina (off)",
+    "04# Speed x2",
+    "05# No Cooldown",
+    "No Cooldown (off)",
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

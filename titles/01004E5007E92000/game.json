@@ -1,0 +1,31 @@
+{
+ "id": "01004E5007E92000",
+ "name": "Ice Age Scrat's Nutty Adventure!",
+ "publisher": "Outright Games",
+ "released": "20191018",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "799D52EEAAF76B47",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Free Extras"
+   ]
+  },
+  {
+   "id": "3295D9B0DA169A4F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Free Extras",
+    "Energy unlimited",
+    "Add Nuts with DOWN"
+   ]
+  }
+ ]
+}

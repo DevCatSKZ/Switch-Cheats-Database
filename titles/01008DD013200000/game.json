@@ -1,0 +1,55 @@
+{
+ "id": "01008DD013200000",
+ "name": "Ori and the Will of the Wisps",
+ "publisher": "iam8bit",
+ "released": "20200917",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "11C33C7C2DBD3C54",
+   "version": "1.2.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Spirit Light 7777777",
+    "Inf HP",
+    "Inf Energy",
+    "Inf Oxygen",
+    "Life Cell Max",
+    "Energy Cell Max",
+    "Invincible",
+    "Inf Jumps",
+    "Spirit Light 9999999"
+   ]
+  },
+  {
+   "id": "4CC9824A6383CF51",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "5FE46B8CE469468E",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# No Damage",
+    "No Damage (off)",
+    "02# Free Skill Unlocking",
+    "Free Skill Unlocking Off",
+    "Inf Health",
+    "Invincible",
+    "Inf Breathe",
+    "Inf Energy",
+    "Free Abilities",
+    "Inf Jumps"
+   ]
+  }
+ ]
+}

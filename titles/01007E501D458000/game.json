@@ -1,0 +1,27 @@
+{
+ "id": "01007E501D458000",
+ "name": "Spirit Mancer",
+ "publisher": "Plug In Digital",
+ "released": "20241122",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4F1157232A6DCA44",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "max ammo",
+    "max ammo off",
+    "max money",
+    "max money off",
+    "max life",
+    "max life off",
+    "max resource",
+    "max resource off",
+    "max item",
+    "max item off"
+   ]
+  }
+ ]
+}

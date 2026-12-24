@@ -1,0 +1,44 @@
+{
+ "id": "0100416008A12000",
+ "name": "Onimusha: Warlords",
+ "publisher": "CAPCOM",
+ "released": "20190115",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D89F30F59FB8FB77",
+   "version": "1.0.1",
+   "cheats": 12,
+   "credits": "Az91",
+   "names": [
+    "master",
+    "HP",
+    "Untouchable",
+    "Ohk (Don't use Lightning Attack)",
+    "Lightning Magic Attack",
+    "Fire Magic Attack",
+    "Wind Magic Attack",
+    "Inf Ammo",
+    "Souls Max",
+    "Items Max",
+    "Inf Time (Saito Enigma)",
+    "master"
+   ]
+  },
+  {
+   "id": "BDB65BAE30A95ABE",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": "xtatu",
+   "names": [
+    "Infinite Health",
+    "Infinite Magic",
+    "99999 Souls x99",
+    "hit range grafic crash",
+    "Infinite Magic",
+    "99999 Souls",
+    "Infinite Health"
+   ]
+  }
+ ]
+}

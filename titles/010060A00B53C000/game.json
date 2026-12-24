@@ -1,0 +1,21 @@
+{
+ "id": "010060A00B53C000",
+ "name": "Broforce",
+ "publisher": "Devolver Digital",
+ "released": "20180906",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "6AF6A293E37CDD4F",
+   "version": "1.0.903",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Special Ammo",
+    "Inf Lives",
+    "Max Inf Special Ammo"
+   ]
+  }
+ ]
+}

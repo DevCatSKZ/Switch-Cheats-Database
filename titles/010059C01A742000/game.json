@@ -1,0 +1,28 @@
+{
+ "id": "010059C01A742000",
+ "name": "Madshot",
+ "publisher": "Hook",
+ "released": "20230718",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "42B32013CB5A664D",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Gold x4 and No Decrease",
+    "Gold x4 and No Decrease Off",
+    "Eter x4 and No Decrease",
+    "Eter x4 and No Decrease Off",
+    "Insight x4 and No Decrease",
+    "Insight x4 and No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

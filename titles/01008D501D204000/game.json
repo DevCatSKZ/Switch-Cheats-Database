@@ -1,0 +1,19 @@
+{
+ "id": "01008D501D204000",
+ "name": "Evil Diary",
+ "publisher": "Ratalaika Games",
+ "released": "20231124",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7F887503B182D85D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Ammo 88 Jericoss",
+    "*HP"
+   ]
+  }
+ ]
+}

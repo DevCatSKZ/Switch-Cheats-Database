@@ -1,0 +1,23 @@
+{
+ "id": "010091E01330C000",
+ "name": "Heroes of Loot",
+ "publisher": "Orange Pixel",
+ "released": "20201208",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "567CB20694B517F3",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf XP",
+    "Inf Magic",
+    "Inf Shield",
+    "Inf Key",
+    "Inf HP",
+    "Max Gold"
+   ]
+  }
+ ]
+}

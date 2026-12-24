@@ -1,0 +1,23 @@
+{
+ "id": "01000CB01C248000",
+ "name": "Laika: Aged Through Blood",
+ "publisher": "Headup Games",
+ "released": "20240321",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "02F5547E2603338F",
+   "version": "1.0.2.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "invinsible  off",
+    "ammo full",
+    "parry no dec",
+    "coins 1m",
+    "read qty",
+    "Off enable"
+   ]
+  }
+ ]
+}

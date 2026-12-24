@@ -1,0 +1,22 @@
+{
+ "id": "010012800EE3E000",
+ "name": "Tamashii",
+ "publisher": "Digerati",
+ "released": "20191225",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "196AC2BDEBA69477",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold A)",
+    "Bomb Stop (Hold B)",
+    "Bomb 1 Explosion (Hold Up)",
+    "Bomb 2 Explosion (Hold Down)",
+    "Bomb 3 Explosion (Hold Right)"
+   ]
+  }
+ ]
+}

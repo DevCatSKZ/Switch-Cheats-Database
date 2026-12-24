@@ -1,0 +1,24 @@
+{
+ "id": "010055900FADA000",
+ "name": "Bloo Kid 2",
+ "publisher": "winterworks",
+ "released": "20191118",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "81B7D2CA1A4BA899",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Hearts unlimited",
+    "Moon Jump",
+    "Speed Up",
+    "Walk through Walls (Hold ZL)",
+    "Inf Jump",
+    "Invincible",
+    "Inf Time"
+   ]
+  }
+ ]
+}

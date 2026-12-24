@@ -1,0 +1,18 @@
+{
+ "id": "0100E20014028000",
+ "name": "Everhood",
+ "publisher": "Foreign Gnomes",
+ "released": "20210304",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5ED66AB27852D64B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "ZL HP"
+   ]
+  }
+ ]
+}

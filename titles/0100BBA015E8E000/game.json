@@ -1,0 +1,25 @@
+{
+ "id": "0100BBA015E8E000",
+ "name": "KLONOA Phantasy Reverie",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20220708",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "552FC82B89F7FC98",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "Inf health (off)",
+    "02# Max DreamStones",
+    "Max DreamStones (off)",
+    "03# Inf Lives",
+    "Inf Lives (off)",
+    "04# Moonjump (Press B)",
+    "Moonjump (off)"
+   ]
+  }
+ ]
+}

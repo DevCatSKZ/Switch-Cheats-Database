@@ -1,0 +1,21 @@
+{
+ "id": "01001E500F7FC000",
+ "name": "#Funtime",
+ "publisher": "The Quantum Astrophysicists Guild",
+ "released": "20200716",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "2495E008EAB0C34B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Bomb",
+    "Health 0 (Hold ZL and ZR)",
+    "Max Score"
+   ]
+  }
+ ]
+}

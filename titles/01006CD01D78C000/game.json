@@ -1,0 +1,35 @@
+{
+ "id": "01006CD01D78C000",
+ "name": "Knights of Grayfang",
+ "publisher": "KEMCO",
+ "released": "20240118",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0C409A26815166D7",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "KakinPoint",
+    "Gold",
+    "GuildPoint",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "6D9F4C113DC59DF3",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP (1-4P)",
+    "Inf MP (1-4P)",
+    "Max ATK (1-4P)",
+    "Max DEF (1-4P)",
+    "Max INT (1-4P)",
+    "Max SPD (1-4P)"
+   ]
+  }
+ ]
+}

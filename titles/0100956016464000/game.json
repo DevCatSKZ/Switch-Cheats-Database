@@ -1,0 +1,30 @@
+{
+ "id": "0100956016464000",
+ "name": "Kao the Kangaroo",
+ "publisher": "Tate Multimedia",
+ "released": "20220527",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "8FB0C2D2A6730D26",
+   "version": "1.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "BIG Heart",
+    "100 life",
+    "Infinite Jump",
+    "01# Inf Health",
+    "Inf Health (off)",
+    "03# Invincible",
+    "Invincible (off)",
+    "04# Inf Jump",
+    "Inf Jump (off)",
+    "05# Inf Power",
+    "Inf Power (off)",
+    "06# Increase Speed",
+    "Increase Speed (off)"
+   ]
+  }
+ ]
+}

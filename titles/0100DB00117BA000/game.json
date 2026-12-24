@@ -1,0 +1,72 @@
+{
+ "id": "0100DB00117BA000",
+ "name": "9th Dawn III",
+ "publisher": "Valorware",
+ "released": "20201006",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4785B3800D07FB41",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "Inf MP",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "B2FEB9ABA72D9B40",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Mana",
+    "Inf Stamina",
+    "Speed Up",
+    "Ability Points x99",
+    "Strength Points +100",
+    "Dexterity Points +100",
+    "Endurance Points +100",
+    "Intelligence Points +100",
+    "Wisdom Points +100",
+    "Exp Multiplier x2",
+    "Exp Multiplier x10",
+    "Exp Multiplier x100",
+    "Skill Exp Multiplier x2",
+    "Skill Exp Multiplier x10",
+    "Skill Exp Multiplier x100"
+   ]
+  },
+  {
+   "id": "E3B2230140FAAD45",
+   "version": null,
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "Inf MP",
+    "Speed Up",
+    "Inf HP",
+    "Inf Mana",
+    "Inf Stamina",
+    "Ability Points x99",
+    "Strength Points +100",
+    "Dexterity Points +100",
+    "Endurance Points +100",
+    "Intelligence Points +100",
+    "Wisdom Points +100",
+    "Exp Multiplier x2",
+    "Exp Multiplier x10",
+    "Exp Multiplier x100",
+    "Skill Exp Multiplier x2",
+    "Skill Exp Multiplier x10",
+    "Skill Exp Multiplier x100"
+   ]
+  }
+ ]
+}

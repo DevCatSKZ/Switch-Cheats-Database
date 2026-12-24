@@ -1,0 +1,19 @@
+{
+ "id": "010095C00F354000",
+ "name": "Monster Jam Steel Titans",
+ "publisher": "THQ Nordic",
+ "released": "20191126",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "92D64159071E039F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "money",
+    "999999999 money"
+   ]
+  }
+ ]
+}

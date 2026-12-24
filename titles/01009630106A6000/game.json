@@ -1,0 +1,22 @@
+{
+ "id": "01009630106A6000",
+ "name": "Gun Crazy",
+ "publisher": "Ratalaika Games",
+ "released": "20200501",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1DA05D6DFED0B4C1",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Moon Jump",
+    "Invincible",
+    "Inf Ammo",
+    "Inf Life"
+   ]
+  }
+ ]
+}

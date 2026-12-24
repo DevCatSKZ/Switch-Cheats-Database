@@ -1,0 +1,20 @@
+{
+ "id": "01001EF00BF3A000",
+ "name": "Trouserheart",
+ "publisher": "Kyy Games",
+ "released": "20181004",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1DFD2B4FE2198E4A",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Speed Up",
+    "Hit Range UP"
+   ]
+  }
+ ]
+}

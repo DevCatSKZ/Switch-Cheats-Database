@@ -1,0 +1,21 @@
+{
+ "id": "010078800869A000",
+ "name": "Super Daryl Deluxe",
+ "publisher": "Dan and Gary Games",
+ "released": "20180410",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3B7455AAA75E1B27",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible",
+    "Rapid Fire (Hold ZR)"
+   ]
+  }
+ ]
+}

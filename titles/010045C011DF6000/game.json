@@ -1,0 +1,23 @@
+{
+ "id": "010045C011DF6000",
+ "name": "Endurance - space action",
+ "publisher": "Ivan Panasenko",
+ "released": "20200917",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "768520E5EB082918",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Speed UP",
+    "Max Regeneration",
+    "Max Shield Recharge",
+    "Inf Health",
+    "Max Trap Detection",
+    "Max CR"
+   ]
+  }
+ ]
+}

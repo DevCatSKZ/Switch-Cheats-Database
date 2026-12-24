@@ -1,0 +1,22 @@
+# Harvest Moon®: Light of Hope Special Edition
+
+**Title ID:** `0100CF8003E70000` · **Publisher:** Natsume Inc. · **Region:** US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `5E5037019143C748` | 1.1.0 | 6 | [cheats/5E5037019143C748.txt](cheats/5E5037019143C748.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 5E5037019143C748 (v1.1.0)
+
+<details><summary>6 cheats</summary>
+
+- Restore Code (Use after unchecking any cheats below)
+- № 1. Items do not decrease (Hold ZL for Cancel temporarily)
+- № 2. Watering can does not decrease
+- № 3. Max Money (Press X open menu to activate)
+- № 4. Movement Speed 5x (Hold ZL)
+- № 5. HP not decrease
+
+</details>

@@ -1,0 +1,55 @@
+{
+ "id": "0100AAA017544000",
+ "name": "MARS 2120",
+ "publisher": "QUByte Interactive",
+ "released": "20240801",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "910FF901233E5DA6",
+   "version": "1.0.5",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    " one hit kill",
+    "hp read",
+    "HealthComponent CurrentHealth",
+    "HealthComponent bInvincible",
+    "HealthComponent CurrentHealth",
+    "HealthComponent bInvincible"
+   ]
+  },
+  {
+   "id": "493FAAC380DF0CB1",
+   "version": "1.0.2",
+   "cheats": 24,
+   "credits": null,
+   "names": [
+    "master code",
+    "hp inf",
+    "gun bar remain",
+    "skill cd",
+    "exp gain x 4",
+    "exp gain x 16",
+    "exp remain on use",
+    "  mj ZL B",
+    "combo time inf",
+    "ohk",
+    "Off enable",
+    "  mj",
+    "damage 999 to all",
+    "damage x4 to all",
+    "hp 1000 hero & boss",
+    "hp 10000 hero on hit",
+    "xp 1m",
+    "xp x16",
+    "bar no dec",
+    "core ncd",
+    "rate 100",
+    "Inf Jump on",
+    "Inf Jump Off",
+    "master code"
+   ]
+  }
+ ]
+}

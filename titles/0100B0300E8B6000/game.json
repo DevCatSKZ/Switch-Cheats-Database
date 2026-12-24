@@ -1,0 +1,25 @@
+{
+ "id": "0100B0300E8B6000",
+ "name": "Shinobi Spirits S: Legend of Heroes",
+ "publisher": "TOMCREATE",
+ "released": "20190801",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3E251D14861E7B4D",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Spped Up",
+    "Moon Jump",
+    "Shinobi",
+    "Red Soul",
+    "Blue Soul",
+    "Yellow Soul",
+    "Time Stop"
+   ]
+  }
+ ]
+}

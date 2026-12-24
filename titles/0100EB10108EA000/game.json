@@ -1,0 +1,34 @@
+{
+ "id": "0100EB10108EA000",
+ "name": "G.I. Joe: Operation Blackout",
+ "publisher": "Game Mill",
+ "released": "20201013",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "99C3B03AA94F9ED7",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*Invincible Jericoss",
+    "*Inf Shield 88",
+    "*Inf Bullets 88 weapon 1",
+    "*Inf Bullets 88 weapon 2",
+    "*Invincible Jericoss"
+   ]
+  },
+  {
+   "id": "E4E950730783F283",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "gi joe-inf hp",
+    "gi joe-inf sh",
+    "cobra-inf hp",
+    "cobra-inf sh"
+   ]
+  }
+ ]
+}

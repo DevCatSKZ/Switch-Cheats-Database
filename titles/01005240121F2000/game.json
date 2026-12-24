@@ -1,0 +1,18 @@
+{
+ "id": "01005240121F2000",
+ "name": "Grood",
+ "publisher": "Drageus Games",
+ "released": "20201023",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4ECBCE12E16D3048",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf HP"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "0100D2B018F5C000",
+ "name": "Hopping Girl Kohane EX",
+ "publisher": "D-O",
+ "released": "20230216",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4595B6741B93ED55",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "30 FPS",
+    "60 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

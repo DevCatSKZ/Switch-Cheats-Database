@@ -1,0 +1,28 @@
+{
+ "id": "0100849000BDA000",
+ "name": "I Am Setsuna",
+ "publisher": "SQUARE ENIX",
+ "released": "20170303",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0BBA2167AED893BE",
+   "version": "1.1.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Mastercode",
+    "01# HP is not reduced",
+    "02# MP not reduced",
+    "03# Add a lot off Money when get",
+    "04# Money is not reduced",
+    "05# Get more experience",
+    "06# Instant ATB gauge",
+    "07# Save anywere",
+    "Save anywere (off)",
+    "08# Inf Items",
+    "Mastercode"
+   ]
+  }
+ ]
+}

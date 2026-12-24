@@ -1,0 +1,33 @@
+{
+ "id": "010020C012F48000",
+ "name": "Rising Hell",
+ "publisher": "Chorus Worldwide Games",
+ "released": "20210520",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "062E5AB0B5BDA14F",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite Shields",
+    "Walk Speed 1.5x",
+    "L+B Moonjump"
+   ]
+  },
+  {
+   "id": "B667F988DAB60947",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Disable Anti Cheat Message",
+    "01# Invulnerable",
+    "02# Inf Ammo",
+    "1p invicible",
+    "Disable Anti Cheat Message"
+   ]
+  }
+ ]
+}

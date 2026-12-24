@@ -1,0 +1,20 @@
+{
+ "id": "010076000C86E000",
+ "name": "Cat Girl Without Salad: Amuse-Bouche",
+ "publisher": "WayForward",
+ "released": "20200401",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "297C61613E8D8B2C",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Change Shot (Hold D-pad, D-pad and ZL)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010008A0128C4000",
+ "name": "Tamiku",
+ "publisher": "Ratalaika Games",
+ "released": "20200918",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A437E84F0F0158E1",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Hearts unlimited",
+    "ADD Time with MINUS"
+   ]
+  }
+ ]
+}

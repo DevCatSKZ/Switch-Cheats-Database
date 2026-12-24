@@ -1,0 +1,20 @@
+{
+ "id": "01007680281C2000",
+ "name": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
+ "publisher": "Alliance Arts",
+ "released": "20260909",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EB689BC8C840245A",
+   "version": "1.03",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf lives",
+    "Inf bombs",
+    "Max power"
+   ]
+  }
+ ]
+}

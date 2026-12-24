@@ -1,0 +1,19 @@
+{
+ "id": "0100A760129A0000",
+ "name": "In rays of the Light",
+ "publisher": "Sometimes You",
+ "released": "20210317",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "AB4C861FD0C87F47",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

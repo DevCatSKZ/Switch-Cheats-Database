@@ -1,0 +1,34 @@
+{
+ "id": "010066F01A0E0000",
+ "name": "Cassette Beasts",
+ "publisher": "Raw Fury",
+ "released": "20230525",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "768428355C994280",
+   "version": "1.2.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    " inventory qty 5000",
+    " moonjump  redo pointer search",
+    "For info",
+    "qty read",
+    "qty read watch",
+    "end"
+   ]
+  },
+  {
+   "id": "C6F994E9A8F1E560",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "wip 0.01 use at own risk",
+    " qty 999",
+    "moon jump (- redo pointer search)"
+   ]
+  }
+ ]
+}

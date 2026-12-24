@@ -1,0 +1,24 @@
+{
+ "id": "01004F3025324000",
+ "name": "Atomic Owl",
+ "publisher": "eastasiasoft",
+ "released": "20260520",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A27AFF8558D58D57",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Health 1000",
+    "canDashAttackYutametaInWingFlap",
+    "invincibile after TakeDamage",
+    "off cheat",
+    "inf dash",
+    "instant recharge",
+    "health full"
+   ]
+  }
+ ]
+}

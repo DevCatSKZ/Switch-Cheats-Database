@@ -1,0 +1,34 @@
+{
+ "id": "0100E8000D5B8000",
+ "name": "Devil May Cry",
+ "publisher": "CAPCOM",
+ "released": "20190624",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "883F54C67475ABAE",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Go through ceiling",
+    "Always Devil Trigger On (Infinite)",
+    "Unlock all Achievements",
+    "Have All Moves Alastor",
+    "3/4 Blu Orbs",
+    "Infinite Devil Trigger",
+    "Unlock all Game Modes",
+    "99 Yellow Orbs",
+    "0 Times Saved",
+    "Max Red Orbs",
+    "Invincible (Press Dpad-Left to open Doors/Menus/Interact)",
+    "Dynamic Contrast Mode",
+    "Have All Moves Ifrit",
+    "Have All Enemy Files",
+    "Infinite Health",
+    "Max Red Orbs (Press L3)"
+   ]
+  }
+ ]
+}

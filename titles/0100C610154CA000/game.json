@@ -1,0 +1,23 @@
+{
+ "id": "0100C610154CA000",
+ "name": "Shadowrun: Hong Kong - Extended Edition",
+ "publisher": "ParadoxInteractive",
+ "released": "20220621",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "0165B41B30590E77",
+   "version": "1.3.0",
+   "cheats": 6,
+   "credits": "WiduraGoez",
+   "names": [
+    "Note:Activation Cheat Works For Both Enemy & Player",
+    "MASTER RESTORE/OFF CODE",
+    " (Hold R) Inf Health = 999 (When Been Hit)",
+    " (Hold L) Use/Action AP = 10",
+    "Karma 99 (View Karma Menu, After Confirm)",
+    "Max Money (View Menu)"
+   ]
+  }
+ ]
+}

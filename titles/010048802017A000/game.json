@@ -1,0 +1,22 @@
+{
+ "id": "010048802017A000",
+ "name": "AMEDAMA",
+ "publisher": "IzanagiGames",
+ "released": "20241120",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EA5B8650249A0638",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp sp 1000",
+    "focus 1000",
+    "gold 900000",
+    "soul full"
+   ]
+  }
+ ]
+}

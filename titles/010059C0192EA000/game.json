@@ -1,0 +1,33 @@
+{
+ "id": "010059C0192EA000",
+ "name": "The Bounty Huntress",
+ "publisher": "Ratalaika Games",
+ "released": "20221115",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "279C0DDF17EFEC4F",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Jump(B)",
+    "Moving speedX2",
+    "Moving speedX3",
+    "HP",
+    "MP",
+    "Vitality",
+    "Intelligence",
+    "ATTACK",
+    "DEF",
+    "GOLD",
+    "SOUL",
+    "Invincible",
+    "Invincible OFF",
+    "MP",
+    "Mtrength",
+    "HP"
+   ]
+  }
+ ]
+}

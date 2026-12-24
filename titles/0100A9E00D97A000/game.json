@@ -1,0 +1,42 @@
+{
+ "id": "0100A9E00D97A000",
+ "name": "Northgard",
+ "publisher": "Shiro Games",
+ "released": "20190926",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DE7982A1B495EC26",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HP 999",
+    "Inf Food",
+    "inf Wood"
+   ]
+  },
+  {
+   "id": "64656A05F26586E4",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "HP 999"
+   ]
+  },
+  {
+   "id": "F3777CD802F343FC",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "MAIN",
+    "Inf Food",
+    "Inf Wood",
+    "Inf Krowns",
+    "MAIN"
+   ]
+  }
+ ]
+}

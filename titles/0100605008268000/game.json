@@ -1,0 +1,63 @@
+{
+ "id": "0100605008268000",
+ "name": "Titan Quest",
+ "publisher": "THQ Nordic",
+ "released": "20180731",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "473269469145C1CF",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "99999 - Exp",
+    "Inf. 32 Skill Points",
+    "Inf. 9999 Attribute Points"
+   ]
+  },
+  {
+   "id": "5543ADDC8E6501E2",
+   "version": "1.0.5.2",
+   "cheats": 23,
+   "credits": "Arch9SK7/OblivionReign",
+   "names": [
+    "(ZL) Speed Up",
+    "Inf. Health (AMS only)",
+    "Inf. Max Health",
+    "Inf. Energy (AMS only)",
+    "Inf. Max Energy",
+    "Max Strength",
+    "Max Intelligence",
+    "Max Dexterity",
+    "←/→ Casting Speed x1/x10",
+    "←/→ Attack Speed x1/x10",
+    "Inf. Skill Points",
+    "Inf. Attribute Points",
+    "Inf. Money",
+    "(R) Increase Money by 100 (AMS only)",
+    "Max EXP (after Kill)",
+    "(R) Increase EXP by 100 (AMS only)",
+    "Credits: crazy_p, ZiT",
+    "Restore code (Use after unchecking any below)",
+    "9999 Skill Points",
+    "Max Gold",
+    "Inf Attribute Points (have 1)",
+    "Restore after max stats to return enemy speed to normal",
+    "Max stats (INFINITE) Use Att Point"
+   ]
+  },
+  {
+   "id": "8F39D37C86EA460A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Energy",
+    "Inf Skill Points",
+    "Inf Attribute Points"
+   ]
+  }
+ ]
+}

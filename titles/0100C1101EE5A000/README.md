@@ -1,0 +1,272 @@
+# High On Life
+
+**Title ID:** `0100C1101EE5A000` · **Publisher:** Squanch Games · **Region:** AU/EU/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `950FB0C3D58D6A7B` | 1.0.5 | 121 | [cheats/950FB0C3D58D6A7B.txt](cheats/950FB0C3D58D6A7B.txt) |
+| `87114BB817412454` | 1.0.2 | 127 | [cheats/87114BB817412454.txt](cheats/87114BB817412454.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 950FB0C3D58D6A7B (v1.0.5)
+
+<details><summary>121 cheats</summary>
+
+- 60 FPS
+- 45 FPS
+- Default 30 FPS
+- Default Fix Low FPS Frameskipping OFF
+- Fix Low FPS Frameskipping ON
+- Default Enable DRS (Handheld 396p\<=\>504p) (Docked 594p\<=\>756p)
+- Enable DRS (Handheld 180p\<=\>720p) (Docked 270p\<=\>1080p)
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Disable Dynamic Resolution Scaling
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 70% (504p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 80% (576p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Handheld RRS 100% (720p)
+- Handheld RRS 150% (1080p)
+- Handheld RRS 200% (1440p)
+- Docked RRS 66.66% (720p)
+- Default Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Docked RRS 133.33% (1440p)
+- Docked RRS 200% (2160p)
+- Default Image Sharpening OFF
+- Image Sharpening ON x0.5
+- Image Sharpening ON x1.0
+- Image Sharpening ON x1.5
+- Image Sharpening ON x2.0
+- Default Don't Use TAAU
+- Use TAAU Stock (For Use With TAA & AA Medium)
+- Use TAAU Plus (For Use With TAA & AA Medium)
+- AA mode = FXAA (TAA OFF & Crash If TAAU ON)
+- Default AA mode = TAA (FXAA OFF & OK With TAAU ON)
+- AA OFF (Crash If TAAU ON)
+- AA Very Low (Crash If TAAU ON)
+- AA Low (Crash If TAAU ON)
+- Default AA Medium (OK With TAAU ON)
+- AA High (Crash If TAAU ON)
+- AA Very High (Crash If TAAU ON)
+- AA Max (Crash If TAAU ON)
+- Filtering Type-0 (Nearest)
+- Default Filtering Type-1 (Simple Bilinear)
+- Filtering Type-2 (Directional Blur)
+- Filtering Type-3 (Lanczos 2)
+- Filtering Type-4 (Lanczos 3)
+- Filtering Type-5 (Gaussian-Filtered)
+- Default Film Grain OFF
+- Film Grain ON
+- Vignette OFF
+- Default Vignette ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Motion Blur OFF
+- Default Motion Blur Auto?
+- Motion Blur ON x0.2
+- Motion Blur ON x0.5
+- Motion Blur ON x1.0
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Don't Use New Film Tone Mapper
+- Default Use New Film Tone Mapper
+- DOF OFF
+- Default DOF ON
+- View Distance Scale x0.5
+- Default View Distance Scale x0.8
+- View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Shadow Distance x0.75
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.1
+- SSA0 x0.5
+- SSA0 x1
+- SSA0 x1.5
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- Default Detail Mode Low
+- Detail Mode Medium
+- Detail Mode High
+- Adaptive Exposure OFF
+- Default Adaptive Exposure ON
+- Foliage OFF (Experimental)
+- Default Foliage ON
+- Default Disable Fully Load Textures ASAP
+- Enable Fully Load Textures ASAP (Experimental, May Crash The Game)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Restore code (Use after unchecking any code below)
+- Infinite Jetpack and Slide/Dodge
+- Infinite Ammo
+- 65535 Peso on buy or pick up
+
+</details>
+
+## 87114BB817412454 (v1.0.2)
+
+<details><summary>127 cheats</summary>
+
+- 60 FPS
+- 45 FPS
+- Default 30 FPS
+- Default Enable DRS (Handheld 396p\<=\>600p) (Docked 594p\<=\>900p)
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Disable Dynamic Resolution Scaling
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 80% (576p)
+- Default Handheld RRS 83.33% (600p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Handheld RRS 100% (720p)
+- Handheld RRS 150% (1080p)
+- Handheld RRS 200% (1440p)
+- Docked RRS 66.66% (720p)
+- Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (812p)
+- Default Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Docked RRS 133.33% (1440p)
+- Docked RRS 200% (2160p)
+- Default Image Sharpening OFF
+- Image Sharpening ON x0.5
+- Image Sharpening ON x1.0
+- Image Sharpening ON x1.5
+- Image Sharpening ON x2.0
+- Default Don't Use TAAU
+- Use TAAU Stock (For Use With TAA & AA Medium)
+- Use TAAU Plus (For Use With TAA & AA Medium)
+- AA mode = FXAA (TAA OFF & Crash If TAAU ON)
+- Default AA mode = TAA (FXAA OFF & OK With TAAU ON)
+- AA OFF (Crash If TAAU ON)
+- AA Very Low (Crash If TAAU ON)
+- AA Low (Crash If TAAU ON)
+- Default AA Medium (OK With TAAU ON)
+- AA High (Crash If TAAU ON)
+- AA Very High (Crash If TAAU ON)
+- AA Max (Crash If TAAU ON)
+- Filtering Type-0 (Nearest)
+- Default Filtering Type-1 (Simple Bilinear)
+- Filtering Type-2 (Directional Blur)
+- Filtering Type-3 (Lanczos 2)
+- Filtering Type-4 (Lanczos 3)
+- Filtering Type-5 (Gaussian-Filtered)
+- Default Film Grain OFF
+- Film Grain ON
+- Vignette OFF
+- Default Vignette ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Motion Blur OFF
+- Default Motion Blur Auto?
+- Motion Blur ON x0.2
+- Motion Blur ON x0.5
+- Motion Blur ON x1.0
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Don't Use New Film Tone Mapper
+- Default Use New Film Tone Mapper
+- DOF OFF
+- Default DOF ON
+- View Distance Scale x0.5
+- Default View Distance Scale x0.8
+- View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Shadow Distance x0.75
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.1
+- SSA0 x0.5
+- SSA0 x1
+- SSA0 x1.5
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- Default Detail Mode Low
+- Detail Mode Medium
+- Detail Mode High
+- Adaptive Exposure OFF
+- Default Adaptive Exposure ON
+- Foliage OFF (Experimental)
+- Default Foliage ON
+- Default Disable Fully Load Textures ASAP
+- Enable Fully Load Textures ASAP (Experimental, May Crash The Game)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- î‚¡ moonjump
+- ammo unlimited
+- hp and shield full
+- hp and shield full minions two hit kill
+- hp and shield full all enemies two hit kill
+- buy to have 10000 coin
+- coin x4
+- Off enable
+- Restore code (Use after unchecking any code below)
+- Infinite Jetpack and Slide/Dodge
+- Infinite Ammo
+- 65535 Peso on buy or pick up
+-  moonjump
+
+</details>

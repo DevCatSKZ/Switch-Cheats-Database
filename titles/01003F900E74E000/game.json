@@ -1,0 +1,18 @@
+{
+ "id": "01003F900E74E000",
+ "name": "Evan's Remains",
+ "publisher": "Whitethorn Games",
+ "released": "20200611",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "51416F403EFAA3B9",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Moon Jump"
+   ]
+  }
+ ]
+}

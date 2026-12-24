@@ -1,0 +1,56 @@
+{
+ "id": "0100C9C00E25C000",
+ "name": "Mario Golf™: Super Rush",
+ "publisher": "Nintendo",
+ "released": "20210625",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C83882F4352BC4D9",
+   "version": "4.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS (Slow Game Speed)",
+    "Unlimited learning points (the game limit can add up to 100 points, and the total points cannot be added if the total points are higher than LV) (press and hold ZR to cancel)",
+    "Player 1's swing number will not be added (press and hold ZL to cancel)",
+    "Unlimited stamina",
+    "Unlimited Super Rush",
+    "Time does not decrease",
+    "Invincible",
+    "Money does not decrease"
+   ]
+  },
+  {
+   "id": "70617E8DAC74382A",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1M coins and 200 upgrade points for use at the upgrade screen"
+   ]
+  },
+  {
+   "id": "A7F339F38EE6B26C",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "01# Inf Stamina",
+    "02# Invincible",
+    "03# Inf Time",
+    "04# Inf Super",
+    "04# p1 stroke 0",
+    "05# p2 stroke 11",
+    "p3 stroke 11",
+    "p2 stroke 11",
+    "*Inf Stamina",
+    "*Invencible",
+    "*Inf Time Jericoss",
+    "p3 stroke 11",
+    "p1 stroke 0"
+   ]
+  }
+ ]
+}

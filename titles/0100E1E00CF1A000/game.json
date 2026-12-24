@@ -1,0 +1,25 @@
+{
+ "id": "0100E1E00CF1A000",
+ "name": "Power Rangers: Battle for the Grid - Retail Version",
+ "publisher": "nWay",
+ "released": "20190326",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CF6726CDEC67C44F",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# P1 Inf Health",
+    "02# P2 Inf Health",
+    "03# P3 Inf Health",
+    "04# Cpu 1 No Health Press left",
+    "05# Cpu 2 No Health press right",
+    "06# Cpu 3 No Health press up",
+    "07# Player inf Super",
+    "08# Cpu No Super"
+   ]
+  }
+ ]
+}

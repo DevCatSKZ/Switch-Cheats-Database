@@ -1,0 +1,20 @@
+{
+ "id": "0100085012D64000",
+ "name": "Awakening of Cthulhu",
+ "publisher": "Kodobur Yazilim",
+ "released": "20200903",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9DA80CF7E4903EC4",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Health",
+    "Invincible"
+   ]
+  }
+ ]
+}

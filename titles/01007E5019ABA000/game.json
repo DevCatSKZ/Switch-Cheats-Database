@@ -1,0 +1,18 @@
+{
+ "id": "01007E5019ABA000",
+ "name": "A Highland Song",
+ "publisher": "inkle",
+ "released": "20231205",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EA2FF41CF2409984",
+   "version": "1.1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "0100F91018628000",
+ "name": "TY the Tasmanian Tiger® 4: Bush Rescue Returns™",
+ "publisher": "Krome Studios",
+ "released": "20230926",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4786B053B8806C30",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp",
+    " mj",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "D5BB6603642C2DDD",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any codes below)",
+    "Inf Opals (Grab 1)",
+    "Infinite Health",
+    "Double Movement Speed",
+    "High Jump",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "E0AD8C25141AC915",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any codes below)",
+    "Inf Opals (Grab 1)",
+    "Infinite Health",
+    "Double Movement Speed",
+    "High Jump",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "F854382C73D2D429",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any codes below)",
+    "Inf Opals (Grab 1)",
+    "Infinite Health",
+    "Double Movement Speed",
+    "High Jump",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

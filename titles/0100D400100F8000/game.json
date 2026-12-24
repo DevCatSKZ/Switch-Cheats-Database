@@ -1,0 +1,20 @@
+{
+ "id": "0100D400100F8000",
+ "name": "Tonight We Riot",
+ "publisher": "Means Interactive",
+ "released": "20200505",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3567E82C6981424D",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Ammo",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

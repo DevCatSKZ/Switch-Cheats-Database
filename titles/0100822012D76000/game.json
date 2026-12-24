@@ -1,0 +1,43 @@
+{
+ "id": "0100822012D76000",
+ "name": "HAAK",
+ "publisher": "Blingame",
+ "released": "20220825",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E0C62608B361B344",
+   "version": "1.4.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "coins 10k",
+    "  moon jump",
+    "hp all",
+    "hp",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "758C4FC2ED63CD43",
+   "version": "1.0.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    " hover",
+    " moon jump",
+    "master",
+    " Hover2",
+    " Moon Jump2",
+    "coins",
+    "î‚¡ Moon Jump2",
+    "î‚¡ moon jump",
+    "MASTER",
+    "î‚§ Hover2",
+    "î‚§ hover",
+    "MASTER",
+    "master"
+   ]
+  }
+ ]
+}

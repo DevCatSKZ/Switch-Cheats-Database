@@ -1,0 +1,19 @@
+{
+ "id": "010019201938A000",
+ "name": "El Shaddai ASCENSION OF THE METATRON HD Remaster",
+ "publisher": "crim",
+ "released": "20240428",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "733351E6BD1FCEAD",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    " hover   up",
+    " hp fill (also fill boss)"
+   ]
+  }
+ ]
+}

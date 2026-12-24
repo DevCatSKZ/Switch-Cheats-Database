@@ -1,0 +1,24 @@
+{
+ "id": "01000AB01F9C0000",
+ "name": "Chernobylite Complete Edition",
+ "publisher": "Untold Tales",
+ "released": "20241213",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2D2065AEBF94F9AE",
+   "version": "1.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "sp/psyche",
+    "hp/health",
+    "inf item/ammo",
+    " increase item - open inventory",
+    "no reload",
+    "î‚§ increase item - open inventory"
+   ]
+  }
+ ]
+}

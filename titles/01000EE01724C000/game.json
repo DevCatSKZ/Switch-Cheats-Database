@@ -1,0 +1,21 @@
+{
+ "id": "01000EE01724C000",
+ "name": "モンスターハンターライズ",
+ "publisher": "カプコン",
+ "released": null,
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "8A68A20CC7CE59A4",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS",
+    "Game Speed x2 (Hold L3)",
+    "Game Speed x2 (Hold L3) & SlowMo (Hold L)"
+   ]
+  }
+ ]
+}

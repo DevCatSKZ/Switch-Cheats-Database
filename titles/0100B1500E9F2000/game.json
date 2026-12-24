@@ -1,0 +1,18 @@
+{
+ "id": "0100B1500E9F2000",
+ "name": "Double Dragon & Kunio-kun: Retro Brawler Bundle",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20200220",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "0D1C3B432523B045",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Double Dragon 1 Infinite Health"
+   ]
+  }
+ ]
+}

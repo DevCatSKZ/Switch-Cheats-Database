@@ -1,0 +1,40 @@
+{
+ "id": "0100755004608000",
+ "name": "Arcade Archives Mario Bros.",
+ "publisher": "HAMSTER",
+ "released": "20170927",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "CD197B478B92DAE8",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Bonus Time",
+    "Inf.POW",
+    "Mario Inf.Lives",
+    "Mario Never Slide",
+    "Mario Always Bonusx4",
+    "Luigi Inf.Lives",
+    "Luigi Never Slide",
+    "Luigi Always Bonusx4",
+    "Original Code by ネオ•グランゾン"
+   ]
+  },
+  {
+   "id": "E6565A2D8F70B84C",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite Lives",
+    "Infinite POW",
+    "Invincible (Push ZL)",
+    "Super Jump",
+    "Anywhere POW (ZR)"
+   ]
+  }
+ ]
+}

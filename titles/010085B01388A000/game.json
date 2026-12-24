@@ -1,0 +1,23 @@
+{
+ "id": "010085B01388A000",
+ "name": "The Legend of Heroes Ao no Kiseki: Kai (JP)",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20210422",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "C5F61671A83CC8B0",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max Sepith x9,999",
+    "Max Mira",
+    "P1 Max EXP After Battle",
+    "P2 Max EXP After Battle",
+    "P3 Max EXP After Battle",
+    "P4 Max EXP After Battle"
+   ]
+  }
+ ]
+}

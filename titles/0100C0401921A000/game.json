@@ -1,0 +1,21 @@
+{
+ "id": "0100C0401921A000",
+ "name": "River City: Rival Showdown",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20231012",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C3C3FCA38603EF15",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": "tomvita",
+   "names": [
+    "hp sp recover (for everybody)",
+    "ohk",
+    "buy to have max money",
+    "Off enable"
+   ]
+  }
+ ]
+}

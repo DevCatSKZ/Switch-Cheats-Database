@@ -1,0 +1,18 @@
+{
+ "id": "010087201951E000",
+ "name": "Afterthought",
+ "publisher": "Studio Moondowner",
+ "released": "20230228",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "53CCB179193DC7C3",
+   "version": "1.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    " moon jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010061400A990000",
+ "name": "Shikhondo - Soul Eater",
+ "publisher": "Digerati",
+ "released": "20180906",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "414E5441F75B234F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "inf Soul"
+   ]
+  }
+ ]
+}

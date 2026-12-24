@@ -1,0 +1,54 @@
+{
+ "id": "0100EBA004726000",
+ "name": "Huntdown",
+ "publisher": "Coffee Stain",
+ "released": "20200512",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0E4CD9323816D642",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "inf granade",
+    "inf ammo",
+    "no reload",
+    "inf hp",
+    "inf hp baddass",
+    "Invincible zit",
+    "lazer no badass",
+    "auto shootgun",
+    "Inf Dash zit",
+    "Moon Jump zit",
+    "One Hit Kill (Early Weapons) zit",
+    "L life bar fill",
+    "L ammo 1 fill",
+    "L ammo 2 fill"
+   ]
+  },
+  {
+   "id": "20BE97BE1162E647",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "Inf Health (off)",
+    "02# ADD Ammo",
+    "ADD Ammo (off)",
+    "Moon Jump",
+    "Invincible",
+    "Inf Dash",
+    "One Hit Kill (Early Weapons)",
+    "Inf HP",
+    "Moon Jump",
+    "Invincible",
+    "Inf Dash",
+    "One Hit Kill (Early Weapons)",
+    "Inf HP"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "01000B70122A2000",
+ "name": "Disjunction",
+ "publisher": "Fireshine Games",
+ "released": "20210128",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5CFDD9F0DAF0308E",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "X Speed Up",
+    "Inf HP",
+    "Max SP",
+    "Inf SP",
+    "Max HP",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

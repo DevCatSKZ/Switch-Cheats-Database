@@ -1,0 +1,22 @@
+{
+ "id": "010089B01AB44000",
+ "name": "SPY×ANYA: Operation Memories",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20240628",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "48419AE7D9BE8B45",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf pp",
+    "Inf Lightbulb (turn off on use)",
+    "Max Green Raffle Tickets",
+    "Max Gold Raffle Tickets",
+    "Inf Actions"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "0100AFE012BA2000",
+ "name": "Sea of Solitude: The Director’s Cut",
+ "publisher": "QUANTIC DREAM",
+ "released": "20210304",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1D327B699C913A47",
+   "version": "1.1.0",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "moon jump",
+    "moon jump 2",
+    "Dup x",
+    "Dright y",
+    "Ddown -x",
+    "Dleft -y",
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

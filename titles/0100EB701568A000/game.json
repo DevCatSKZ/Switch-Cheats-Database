@@ -1,0 +1,19 @@
+{
+ "id": "0100EB701568A000",
+ "name": "Death end re;Quest 2",
+ "publisher": "Idea Factory",
+ "released": "20220208",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "6A06F3A2582C0954",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

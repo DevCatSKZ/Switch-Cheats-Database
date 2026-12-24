@@ -1,0 +1,19 @@
+{
+ "id": "010028F013358000",
+ "name": "KAUIL’S TREASURE",
+ "publisher": "JanduSoft",
+ "released": "20201224",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E055F38D30BE4F42",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

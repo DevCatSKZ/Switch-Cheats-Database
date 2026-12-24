@@ -1,0 +1,20 @@
+{
+ "id": "0100B8D0163BA000",
+ "name": "Before We Leave",
+ "publisher": "Team17",
+ "released": "20220802",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "82B6B69C71EB8040",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Get resource table, press - to reset table",
+    "Get resource table off",
+    "Pointer to resource table, Add this to bookmark"
+   ]
+  }
+ ]
+}

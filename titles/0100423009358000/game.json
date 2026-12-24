@@ -1,0 +1,21 @@
+{
+ "id": "0100423009358000",
+ "name": "Death Road to Canada",
+ "publisher": "Ukiyo Publishing",
+ "released": "20180508",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4CB1DC253D230B2C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Status 2P",
+    "Inf Life 1P",
+    "Max Status 1P",
+    "Inf Life 2P"
+   ]
+  }
+ ]
+}

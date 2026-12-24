@@ -1,0 +1,23 @@
+{
+ "id": "010077E013D60000",
+ "name": "Loot Hero DX",
+ "publisher": "Ratalaika Games",
+ "released": "20210121",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FEFE79A36161F553",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max ATK",
+    "Max Money",
+    "Inf HP",
+    "Max DEF",
+    "Max CRT",
+    "Max SPD"
+   ]
+  }
+ ]
+}

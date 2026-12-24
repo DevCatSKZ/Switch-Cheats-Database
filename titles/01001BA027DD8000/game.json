@@ -1,0 +1,41 @@
+{
+ "id": "01001BA027DD8000",
+ "name": "ほの暮しの庭",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20260730",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "368BB4DE662E07B5",
+   "version": "1.3.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "pickup to sell 1000",
+    "qty 1",
+    "qty 99",
+    "qty no dec",
+    "money have 1m before spend",
+    "freeze time",
+    "stm full",
+    "hp full"
+   ]
+  },
+  {
+   "id": "42C41D8402C49086",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "pickup to sell 1000",
+    " qty 1",
+    " qty 99",
+    "qty no dec",
+    "money have 1m before spend",
+    "freeze time"
+   ]
+  }
+ ]
+}

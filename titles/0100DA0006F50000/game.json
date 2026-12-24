@@ -1,0 +1,28 @@
+{
+ "id": "0100DA0006F50000",
+ "name": "DragonFangZ - The Rose & Dungeon of Time",
+ "publisher": "toydea",
+ "released": "20171226",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0090CBFF9230C84F",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "MAX HP",
+    "MAX ATK",
+    "MAX DEF",
+    "MAX BRAVE",
+    "MAX Dragon Time",
+    "MAX Arrow",
+    "MAX Arrow Power",
+    "Inf Dragon Time",
+    "Inf BRAVE",
+    "Inf Arrow",
+    "Inf HP"
+   ]
+  }
+ ]
+}

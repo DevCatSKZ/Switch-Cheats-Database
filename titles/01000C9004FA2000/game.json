@@ -1,0 +1,29 @@
+{
+ "id": "01000C9004FA2000",
+ "name": "ACA NeoGeo: Robo Army",
+ "publisher": "HAMSTER",
+ "released": "20171019",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "10597EDB95065A24",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite HP",
+    "P1 Infinite Bombs",
+    "P2 Infinite Lives",
+    "P12 Infinite HP",
+    "P2 Infinite Bombs",
+    "P2 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Infinite HP",
+    "P1 Infinite HP"
+   ]
+  }
+ ]
+}

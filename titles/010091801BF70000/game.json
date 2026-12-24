@@ -1,0 +1,21 @@
+{
+ "id": "010091801BF70000",
+ "name": "Roots of Pacha",
+ "publisher": "Soda Den",
+ "released": "20231128",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4BD980379C105B5E",
+   "version": null,
+   "cheats": 4,
+   "credits": "YinniY",
+   "names": [
+    "ZL 255 item",
+    "ohk",
+    "stm",
+    "Off enable"
+   ]
+  }
+ ]
+}

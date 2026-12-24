@@ -1,0 +1,24 @@
+{
+ "id": "010040E00C2D2000",
+ "name": "Marenian Tavern Story: Patty and the Hungry God",
+ "publisher": "KEMCO",
+ "released": "20181129",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "E81CF49793D37844",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max G",
+    "Max Lv (1P)",
+    "Inf HP,MP (1P)",
+    "Inf HP,MP (2P)",
+    "Inf HP,MP (3P)",
+    "Max Lv (2P)",
+    "Max Lv (3P)) 000003E7"
+   ]
+  }
+ ]
+}

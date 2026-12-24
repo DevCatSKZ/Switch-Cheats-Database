@@ -1,0 +1,29 @@
+{
+ "id": "01000AA018F24000",
+ "name": "SANABI",
+ "publisher": "NEOWIZ",
+ "released": "20231108",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1C27202E57FFC144",
+   "version": "1.0.5",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    " moon jump",
+    "hp"
+   ]
+  },
+  {
+   "id": "B85CC79572D71C41",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Health off"
+   ]
+  }
+ ]
+}

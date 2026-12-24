@@ -1,0 +1,67 @@
+{
+ "id": "01008BE01E1C2000",
+ "name": "SaGa Emerald Beyond",
+ "publisher": "SQUARE ENIX",
+ "released": "20240425",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "0A796CFCF95AEC1D",
+   "version": "1.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Max Star",
+    "Inf HP (1P)",
+    "Inf HP (2P)",
+    "Inf HP (3P)",
+    "Inf HP (4P)",
+    "Inf HP (5P)",
+    "Inf LP (1P)",
+    "Inf LP (2P)",
+    "Inf LP (3P)",
+    "Inf LP (4P)",
+    "Inf LP (5P)",
+    "Please turn it on for the number of people."
+   ]
+  },
+  {
+   "id": "4F0D6BF7F4D47DE5",
+   "version": null,
+   "cheats": 11,
+   "credits": "Deletedmember610448",
+   "names": [
+    "Max Star",
+    "Inf HP (1P)",
+    "Inf HP (2P)",
+    "Inf HP (3P)",
+    "Inf HP (4P)",
+    "Inf HP (5P)",
+    "Inf LP (1P)",
+    "Inf LP (2P)",
+    "Inf LP (3P)",
+    "Inf LP (4P)",
+    "Inf LP (5P)"
+   ]
+  },
+  {
+   "id": "E5A353462E035F95",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Max Star",
+    "Inf HP (1P)",
+    "Inf HP (2P)",
+    "Inf HP (3P)",
+    "Inf HP (4P)",
+    "Inf HP (5P)",
+    "Inf LP (1P)",
+    "Inf LP (2P)",
+    "Inf LP (3P)",
+    "Inf LP (4P)",
+    "Inf LP (5P)"
+   ]
+  }
+ ]
+}

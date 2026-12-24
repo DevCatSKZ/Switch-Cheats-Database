@@ -1,0 +1,21 @@
+{
+ "id": "010046600BD0E000",
+ "name": "Crash Dummy",
+ "publisher": "Funbox Media",
+ "released": "20190228",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DC2E82A825E4B747",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Weapon 2 unlimited",
+    "Lives unlimited",
+    "Weapon 1 unlimited"
+   ]
+  }
+ ]
+}

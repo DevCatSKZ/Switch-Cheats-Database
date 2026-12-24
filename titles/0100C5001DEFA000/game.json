@@ -1,0 +1,22 @@
+{
+ "id": "0100C5001DEFA000",
+ "name": "Replik Survivors",
+ "publisher": "Waku Waku Games",
+ "released": "20240704",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "53C2F31125EF027E",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "free shop",
+    "hp 200",
+    "sp no dec",
+    "upgrade pts 1m",
+    "Off enable"
+   ]
+  }
+ ]
+}

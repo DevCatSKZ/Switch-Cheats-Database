@@ -1,0 +1,47 @@
+{
+ "id": "0100437004170000",
+ "name": "Portal Knights",
+ "publisher": "505 Games",
+ "released": "20171123",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D59D81C06F923846",
+   "version": "1.7.2",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Hearts MAX with minus",
+    "60 FPS",
+    "Default 30 FPS",
+    "Hearts MAX",
+    "add on use",
+    "add x4",
+    "exp read",
+    "bar full",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "4F3D7062D176246D",
+   "version": "1.2.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Unlimited Items (On)",
+    "Unlimited Items (Off)",
+    "Toggle Unlimited Items (Press Minus)(AMS only)",
+    "Don't fall Down (Hold ZL)",
+    "No Fall Damage (On)",
+    "No Fall Damage (Off)",
+    "Always Revive with 100% HP/Mana/Oxy (On)",
+    "Always Revive with 100% HP/Mana/Oxy (Off)",
+    "Unlimited Range in Build Mode (On)",
+    "Unlimited Range in Build Mode (Off)",
+    "Always Revive with 100% HP/Mana/Oxy (On)",
+    "Items don't decrease (On)",
+    "Items don't decrease (Off)"
+   ]
+  }
+ ]
+}

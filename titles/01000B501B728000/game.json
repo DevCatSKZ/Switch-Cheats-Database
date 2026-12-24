@@ -1,0 +1,22 @@
+{
+ "id": "01000B501B728000",
+ "name": "Elsie",
+ "publisher": "Playtonic Friends",
+ "released": "20240910",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5F8B4522E29FDB31",
+   "version": "0.10.55",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp",
+    "mp",
+    "skill 1 ncd",
+    "skill 2 ncd"
+   ]
+  }
+ ]
+}

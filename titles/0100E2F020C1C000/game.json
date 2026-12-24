@@ -1,0 +1,27 @@
+{
+ "id": "0100E2F020C1C000",
+ "name": "FINAL FORMATION",
+ "publisher": "City Connection",
+ "released": "20251029",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1CBE2AE85BEB1460",
+   "version": "1.00",
+   "cheats": 10,
+   "credits": "Final Formation cheats Nintendo Switch 1.00 TID: 0100E2F020C1C000 BID: 1CBE2AE85BEB1460",
+   "names": [
+    "Infinite HP",
+    "Invincible",
+    "Ammo No Decrease",
+    "Fuel No Decrease",
+    "Dash No Cooldown",
+    "Infinite Time Push LStick to End Time in Defend Stages",
+    "Core 9999 on Gain",
+    "Off enable",
+    "hp",
+    "bomb"
+   ]
+  }
+ ]
+}

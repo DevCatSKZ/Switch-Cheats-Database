@@ -1,0 +1,21 @@
+{
+ "id": "0100907011392000",
+ "name": "OkunoKA Madness",
+ "publisher": "Caracal Games",
+ "released": "20200908",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B9843922AFFEFB4C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Time Stop",
+    "Invincible (Hold ZL)",
+    "Speed Up",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

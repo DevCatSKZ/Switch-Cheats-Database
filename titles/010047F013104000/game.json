@@ -1,0 +1,22 @@
+{
+ "id": "010047F013104000",
+ "name": "Outbreak",
+ "publisher": "Dead Drop Studios",
+ "released": "20201119",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "319115D455581D4D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Item",
+    "Rapid fire",
+    "No Poison",
+    "Select Item X",
+    "Inf Health"
+   ]
+  }
+ ]
+}

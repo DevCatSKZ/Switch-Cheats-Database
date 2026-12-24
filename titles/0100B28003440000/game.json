@@ -1,0 +1,21 @@
+{
+ "id": "0100B28003440000",
+ "name": "Aces of the Luftwaffe - Squadron",
+ "publisher": "HandyGames",
+ "released": "20171117",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D8AE31761C6F8B4B",
+   "version": "1.0.7",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*Inf Lives @Jericoss",
+    "*Ability Medals @Jericoss",
+    "*Medals 888888 @Jericoss",
+    "*Score 888888 @Jericoss"
+   ]
+  }
+ ]
+}

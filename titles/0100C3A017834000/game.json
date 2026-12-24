@@ -1,0 +1,62 @@
+{
+ "id": "0100C3A017834000",
+ "name": "Prodeus",
+ "publisher": "Humble Games .",
+ "released": "20221028",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "33DAFA23579CD575",
+   "version": "1.0.0.9",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Health Always 100",
+    "Armour Always 100",
+    "Unlimited Bullets",
+    "Unlimited Chaos Ammo",
+    "Unlimited Energy Ammo",
+    "Unlimited Rockets",
+    "Unlimited Shotgun Shells"
+   ]
+  },
+  {
+   "id": "068605923F4D3887",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "794FC4C41EA51891",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "30 FPS"
+   ]
+  }
+ ]
+}

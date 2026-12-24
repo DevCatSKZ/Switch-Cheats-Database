@@ -1,0 +1,26 @@
+{
+ "id": "01000AA00E4DC000",
+ "name": "スチームワールドクエスト",
+ "publisher": "Thunderful",
+ "released": "20190627",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D1E6EA9384C3674B",
+   "version": "4.5.2.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "money 1 mil after spend",
+    "material inf",
+    "item after sell not reduced",
+    "our side hp inf ON",
+    "our side hp inf OFF",
+    "instant win/kill ON",
+    "instant win/kill OFF",
+    "money 999999",
+    "10 card points,only working in the battele ,press R+L"
+   ]
+  }
+ ]
+}

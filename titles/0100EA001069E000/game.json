@@ -1,0 +1,20 @@
+{
+ "id": "0100EA001069E000",
+ "name": "Gates Of Hell",
+ "publisher": "Super Icon",
+ "released": "20200507",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B662A47BDEA4DC4C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Clear Blood",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

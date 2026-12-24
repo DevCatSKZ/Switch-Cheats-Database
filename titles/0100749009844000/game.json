@@ -1,0 +1,42 @@
+{
+ "id": "0100749009844000",
+ "name": "20XX",
+ "publisher": "Batterystaple",
+ "released": "20180710",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "2E4D252AA9547F98",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Cancel Bolt Subtraction",
+    "Soul Chip 255",
+    "Bolts 255"
+   ]
+  },
+  {
+   "id": "77B806340F2AF13B",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold ZR)",
+    "Inf HP",
+    "Inf SP"
+   ]
+  },
+  {
+   "id": "6CB0E6850D9FBA3C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold ZR)",
+    "Inf HP",
+    "Inf SP"
+   ]
+  }
+ ]
+}

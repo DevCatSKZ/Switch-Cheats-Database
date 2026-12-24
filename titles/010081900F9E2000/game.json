@@ -1,0 +1,38 @@
+{
+ "id": "010081900F9E2000",
+ "name": "Wizards of Brandel",
+ "publisher": "KEMCO",
+ "released": "20191205",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "122EBF9E18E9DB4B",
+   "version": "1.0.0",
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Max ATK",
+    "Max DEF",
+    "Max VIT",
+    "Max INT",
+    "Max SPD",
+    "Inf HP (3-4P)",
+    "Inf MP (3-4P)",
+    "Max ATK (3-4P)",
+    "Max DEF (3-4P)",
+    "Max VIT (3-4P)",
+    "Max INT (3-4P)",
+    "Max SPD (3-4P)",
+    "Inf HP (5-6P)",
+    "Inf MP (5-6P)",
+    "Max ATK (5-6P)",
+    "Max DEF (5-6P)",
+    "Max VIT (5-6P)",
+    "Max INT (5-6P)",
+    "Max SPD (5-6P)"
+   ]
+  }
+ ]
+}

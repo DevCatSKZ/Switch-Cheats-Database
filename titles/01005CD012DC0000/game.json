@@ -1,0 +1,19 @@
+{
+ "id": "01005CD012DC0000",
+ "name": "Perky Little Things",
+ "publisher": "Sometimes You",
+ "released": "20200923",
+ "regions": "EU",
+ "builds": [
+  {
+   "id": "0C32E068C5AD1EBE",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Restore",
+    "Unlimited hint"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "0100BEB015604000",
+ "name": "FATAL FRAME: Maiden of Black Water",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20211028",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8BFBF5B8A7098443",
+   "version": "1.0.5",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Infinite Films",
+    "No cooldown",
+    "Infinite Items",
+    "16x Score",
+    "Free Costumes and Items",
+    "Have at least 1 ninty film",
+    "Have at least 1 zero film",
+    "Have at least 1 ink bottle"
+   ]
+  },
+  {
+   "id": "B38D51E0391187EC",
+   "version": "1.0.4",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max Score",
+    "Max Point",
+    "Infinite Health",
+    "Infinite Film",
+    "Max all items",
+    "Restore Code (Use after unchecking any codes below)",
+    "999999 Camera Points",
+    "Film Goes Up Not Down",
+    "Infinite Film"
+   ]
+  },
+  {
+   "id": "1527E76F9F184833",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "999999 points",
+    "Type-90 x99",
+    "Type-Zero x99"
+   ]
+  }
+ ]
+}

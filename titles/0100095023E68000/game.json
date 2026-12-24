@@ -1,0 +1,30 @@
+{
+ "id": "0100095023E68000",
+ "name": "Wildkeepers Rising",
+ "publisher": "Lioncode Games",
+ "released": "20251112",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D91CFC777B9A6E94",
+   "version": "1.01",
+   "cheats": 13,
+   "credits": "ake0908",
+   "names": [
+    "Off enable",
+    "upgrade points 10000",
+    "  ,  unlock sigils",
+    "For info",
+    "exp multiplier 10",
+    "reroll 100",
+    "reroll and banish 100",
+    "hps",
+    "time to recover",
+    "end",
+    "exp multiplier 10",
+    "rerolls and banishs 99",
+    "end"
+   ]
+  }
+ ]
+}

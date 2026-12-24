@@ -1,0 +1,21 @@
+{
+ "id": "010079C017F5E000",
+ "name": "The Lara Croft Collection",
+ "publisher": "Feral Interactive",
+ "released": "20230629",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BD5CD5189BC90093",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "coin x16",
+    " hp",
+    " ammo",
+    "Off enable"
+   ]
+  }
+ ]
+}

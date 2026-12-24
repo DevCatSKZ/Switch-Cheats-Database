@@ -1,0 +1,23 @@
+{
+ "id": "0100A59012070000",
+ "name": "Valentina",
+ "publisher": "QUByte Interactive",
+ "released": "20200908",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "56E1BE633E5B9F44",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)",
+    "Inf Arrow",
+    "Inf Remedy",
+    "Inf HP",
+    "Max Gold"
+   ]
+  }
+ ]
+}

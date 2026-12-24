@@ -1,0 +1,24 @@
+{
+ "id": "01009C60152B6000",
+ "name": "ANIMUS: Revenant",
+ "publisher": "TROOOZE",
+ "released": "20210610",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4EF86EE130D9AE72",
+   "version": "1.0.5",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Stamina Inf",
+    "Stamina Inf Off",
+    "Coins 999999",
+    "Coins 999999 Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

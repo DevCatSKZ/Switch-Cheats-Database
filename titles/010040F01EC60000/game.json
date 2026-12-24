@@ -1,0 +1,19 @@
+{
+ "id": "010040F01EC60000",
+ "name": "Aggelos 2",
+ "publisher": "PQube",
+ "released": "20260827",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1A58C1F5EA3D52CC",
+   "version": "1.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "ZR refill hearts lv",
+    "99999xp"
+   ]
+  }
+ ]
+}

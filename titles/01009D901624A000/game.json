@@ -1,0 +1,26 @@
+{
+ "id": "01009D901624A000",
+ "name": "The DioField Chronicle Demo",
+ "publisher": "SQUARE ENIX",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "D4771553F2B4412D",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "master code",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "gold 1M",
+    "sp 20",
+    "Press - to reset when mission is done",
+    "ZR to set HP to 1 for all"
+   ]
+  }
+ ]
+}

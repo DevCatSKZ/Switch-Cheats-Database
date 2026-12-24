@@ -1,0 +1,18 @@
+{
+ "id": "01008BB00F824000",
+ "name": "Defenders of Ekron - Definitive Edition",
+ "publisher": "Chorus Worldwide Games",
+ "released": "20191205",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E844D4D06BCEB070",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    " hp and energy full"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01005EE01C12C000",
+ "name": "Wetory",
+ "publisher": "Gravity",
+ "released": "20231026",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "662AEB56A9F4794C",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max Status",
+    "Inf Dash",
+    "Max SkillPoint",
+    "Max Coin & Key"
+   ]
+  }
+ ]
+}

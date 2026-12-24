@@ -1,0 +1,55 @@
+{
+ "id": "01005880134C2000",
+ "name": "Shadowverse: Champion's Battle",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20210810",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "C8A3A29B0BBEAE47",
+   "version": "1.3.1",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "9999999 Money",
+    "Player Points At 10/10",
+    "Lock Evolutions 3 Times (Press L STICK=ON / Press R STICK=OFF",
+    "Lock Evolutions 3 Times",
+    "Evolution Ready",
+    "Can Use Evolution Again At Current Turn",
+    "Opponent Can't Place A Card",
+    "Current battle points L+R",
+    "Max battle points ZL+R"
+   ]
+  },
+  {
+   "id": "1F936E043FB8C349",
+   "version": "1.3.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Lock Evolutions 3 Times (Press L STICK=ON / Press R STICK=OFF"
+   ]
+  },
+  {
+   "id": "01003B90136DA000",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Max battle points set to 10 ZL+R",
+    "Lock Evolutions 3 Times",
+    "60 FPS",
+    "Opponent Can't Place A Card",
+    "Can Use Evolution Again At Current Turn",
+    "9999999 Money",
+    "Evolution Ready",
+    "Player Points At 10/10",
+    "Max current battle points L+R",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

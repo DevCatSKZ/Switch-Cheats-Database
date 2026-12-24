@@ -1,0 +1,28 @@
+{
+ "id": "01002CB01ECB2000",
+ "name": "Super Woden GP II",
+ "publisher": "eastasiasoft",
+ "released": "20240724",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "33A2D4BC79A60230",
+   "version": "1.0.5",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch v0",
+    "coins 1m",
+    "credit 10",
+    "time left 99",
+    "count down stop at 1",
+    " reset time",
+    " power",
+    "For info",
+    "star",
+    "end",
+    "Off enable"
+   ]
+  }
+ ]
+}

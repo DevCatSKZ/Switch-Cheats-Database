@@ -1,0 +1,31 @@
+{
+ "id": "0100F2301BD98000",
+ "name": "SaGa Frontier 2 Remastered",
+ "publisher": "SQUARE ENIX",
+ "released": "20250327",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DDC6C9D467D63725",
+   "version": "1.0.1",
+   "cheats": 14,
+   "credits": "WiduraGoez",
+   "names": [
+    "MASTER CODE MUST BE ON",
+    "CR/Money is not reduced",
+    "Inf Party HP is not reduced",
+    "One Hit Kill (Use With Inf HP)",
+    "Escape without spending LP",
+    "WP-JP Not Decrease",
+    "Unlimited Weapon durability",
+    "Max Chips",
+    "Chips obtained Max in Chips Circulation",
+    "Chips Redemption CR free",
+    "Complete mining immediately",
+    "party stats fill and one hit kill",
+    "no ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

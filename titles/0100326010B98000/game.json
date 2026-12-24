@@ -1,0 +1,24 @@
+{
+ "id": "0100326010B98000",
+ "name": "Redout: Space Assault",
+ "publisher": "34BigThings",
+ "released": "20210122",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "606F37176B3DD269",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

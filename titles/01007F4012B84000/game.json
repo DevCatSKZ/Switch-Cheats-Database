@@ -1,0 +1,21 @@
+{
+ "id": "01007F4012B84000",
+ "name": "Arcade Archives CONTRA",
+ "publisher": "HAMSTER",
+ "released": "20200903",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "3012EB62B098D6DB",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible",
+    "Moon Jump",
+    "hitanywhere - pad"
+   ]
+  }
+ ]
+}

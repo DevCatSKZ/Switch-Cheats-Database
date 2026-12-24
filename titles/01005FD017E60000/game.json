@@ -1,0 +1,24 @@
+{
+ "id": "01005FD017E60000",
+ "name": "Warhammer 40,000: Boltgun",
+ "publisher": "Focus Entertainment",
+ "released": "20230523",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "097127CA5C4F37EC",
+   "version": "1.0.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "grenate no dec",
+    "hp no dec",
+    "ammo no dec",
+    "mag no dec",
+    "shd no dec",
+    "hp add to full",
+    "Off enable"
+   ]
+  }
+ ]
+}

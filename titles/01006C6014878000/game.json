@@ -1,0 +1,26 @@
+{
+ "id": "01006C6014878000",
+ "name": "Ayo the Clown",
+ "publisher": "Cloud M1",
+ "released": "20210728",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2CF49E4270162942",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Lives Inf",
+    "Lives Inf Off",
+    "Coins x4",
+    "Coins x8",
+    "Coins x Off",
+    "Moonjump",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

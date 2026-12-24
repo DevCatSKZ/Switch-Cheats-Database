@@ -1,0 +1,25 @@
+{
+ "id": "01000D200AC0C000",
+ "name": "Bud Spencer & Terence Hill - Slaps And Beans",
+ "publisher": "Trinity Team",
+ "released": "20180724",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A9DC352AAF1F548",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "*Inf HP P1 Jericoss",
+    "*Inf MP P1",
+    "Inf HP BUD",
+    "Inf SP BUD",
+    "Speed UP TERENCE",
+    "Inf HP TERENCE",
+    "Speed UP BUD",
+    "Inf SP TERENCE"
+   ]
+  }
+ ]
+}

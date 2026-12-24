@@ -1,0 +1,24 @@
+{
+ "id": "01003DD00D658000",
+ "name": "Bulletstorm: Duke of Switch Edition",
+ "publisher": "Gearbox Publishing",
+ "released": "20190830",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "32FC35DF1C50E1F1",
+   "version": "1.14.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Inf Skillpoints",
+    "03# no reload",
+    "04# Full Mag",
+    "05# Inf Charge",
+    "06# Full Charge",
+    "Inf Health alternate"
+   ]
+  }
+ ]
+}

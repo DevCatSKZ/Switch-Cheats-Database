@@ -1,0 +1,33 @@
+{
+ "id": "01002B400873C000",
+ "name": "Samurai Defender: Ninja Warfare",
+ "publisher": "Flyhigh Works",
+ "released": "20180607",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C1FFA39D6BEDCE46",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Endurance",
+    "Morale",
+    "Copper coin",
+    "Oval"
+   ]
+  },
+  {
+   "id": "E33E4CD60710AC4D",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "inf mp",
+    "copper",
+    "gold coins"
+   ]
+  }
+ ]
+}

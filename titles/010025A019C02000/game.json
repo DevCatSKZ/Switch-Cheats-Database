@@ -1,0 +1,26 @@
+{
+ "id": "010025A019C02000",
+ "name": "Hentai RPG: Isekai Journey",
+ "publisher": "Big Way",
+ "released": "20230203",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "7CD4B4499375D0DB",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "Max Coin",
+    "Inf Axe",
+    "Inf Portion",
+    "Inf Rotate",
+    "Inf HP",
+    "Max STR",
+    "Max INT",
+    "Max DIT"
+   ]
+  }
+ ]
+}

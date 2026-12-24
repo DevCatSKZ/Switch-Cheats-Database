@@ -1,0 +1,20 @@
+{
+ "id": "0100229019E90000",
+ "name": "Savant - Ascent REMIX",
+ "publisher": "D-pad Studio",
+ "released": "20241205",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4D1FEDF34719B5C3",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp 6",
+    "add charge .02",
+    "Off enable"
+   ]
+  }
+ ]
+}

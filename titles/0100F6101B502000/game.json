@@ -1,0 +1,21 @@
+{
+ "id": "0100F6101B502000",
+ "name": "Unalive 010",
+ "publisher": "RandomSpin Games",
+ "released": "20230518",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "BEB7DBC76531771E",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    " hp & ohk",
+    "qty hack",
+    "Ammo hack",
+    "Off enable"
+   ]
+  }
+ ]
+}

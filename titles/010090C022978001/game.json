@@ -1,0 +1,31 @@
+{
+ "id": "010090C022978001",
+ "name": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX -",
+ "publisher": "SQUARE ENIX",
+ "released": "20261008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BADF2FAF580B7124",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Sora Inf HP",
+    "Sora Str Def 99",
+    "Sora AP 99",
+    "Potions Ethers Elixirs x99",
+    "Sora Inf MP",
+    "Run Speed normal",
+    " Run Speed x2",
+    " Moon Jump (hold B)",
+    "Party Inf HP MP",
+    "One Hit Kill",
+    "   Save Anywhere (L+R+Minus)",
+    "qty read (hacking hook)",
+    "munny 90000",
+    "Freeze Timer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "0100B450130FC000",
+ "name": "Outbreak: The New Nightmare",
+ "publisher": "Dead Drop Studios",
+ "released": "20201203",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BC36FEAB084D9B4A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "No Poison",
+    "Inf Health",
+    "Select Item X",
+    "Inf Item"
+   ]
+  }
+ ]
+}

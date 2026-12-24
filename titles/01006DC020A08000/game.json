@@ -1,0 +1,20 @@
+{
+ "id": "01006DC020A08000",
+ "name": "Grit and Valor - 1949",
+ "publisher": "Megabit Publishing",
+ "released": "20250821",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A62FA1DBA6B47448",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp full",
+    "hp full and ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

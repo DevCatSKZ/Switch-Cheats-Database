@@ -1,0 +1,24 @@
+{
+ "id": "0100E9201410E000",
+ "name": "Sir Lovelot",
+ "publisher": "pixel games",
+ "released": "20210303",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "23B711B95E9F4C78",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "L moon jump weak",
+    "Dup moon jump strong",
+    "L hover",
+    "Dup",
+    "Dleft",
+    "Dright",
+    "Ddown"
+   ]
+  }
+ ]
+}

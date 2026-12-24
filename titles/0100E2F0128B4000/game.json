@@ -1,0 +1,23 @@
+{
+ "id": "0100E2F0128B4000",
+ "name": "Colossus Down",
+ "publisher": "Mango Protocol",
+ "released": "20210128",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AC6FC4429263DB45",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max HEAT",
+    "0 HEAT",
+    "Walk Through Walls (Hold ZR)",
+    "Max COOLANT",
+    "Moon Jump",
+    "Inf COOLANT"
+   ]
+  }
+ ]
+}

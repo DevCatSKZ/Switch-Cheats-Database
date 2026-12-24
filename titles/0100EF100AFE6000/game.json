@@ -1,0 +1,24 @@
+{
+ "id": "0100EF100AFE6000",
+ "name": "ACA NeoGeo: The King of Fighters 2003",
+ "publisher": "HAMSTER",
+ "released": "20190221",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B5398489C48CA2DC",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Player 1+2+3 Infinite HP",
+    "Player Infinite Super",
+    "CPU 1+2+3 1-Hit Kill",
+    "CPU NO Super",
+    "hitanywhere",
+    "hitanywhere",
+    "hitanywhere"
+   ]
+  }
+ ]
+}

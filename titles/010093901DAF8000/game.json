@@ -1,0 +1,18 @@
+{
+ "id": "010093901DAF8000",
+ "name": "The Last Shot",
+ "publisher": "Sometimes You",
+ "released": "20240918",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "CA0B35AE1742404B",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "  moon jump"
+   ]
+  }
+ ]
+}

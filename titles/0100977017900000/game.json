@@ -1,0 +1,21 @@
+{
+ "id": "0100977017900000",
+ "name": "The Walking Zombie 2",
+ "publisher": "Alda Games",
+ "released": "20221021",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C344D05E28A9063C",
+   "version": "4.2.0n",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ammo no dec",
+    "hp no dec",
+    "base damage 1000",
+    "Off enable"
+   ]
+  }
+ ]
+}

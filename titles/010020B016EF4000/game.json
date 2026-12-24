@@ -1,0 +1,19 @@
+{
+ "id": "010020B016EF4000",
+ "name": "CONV/RGENCE: A League of Legends Story™",
+ "publisher": "Riot Forge",
+ "released": "20230523",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7E25622D50D562BF",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": "CONV/RGENCE: A League of Legends Story™ 1.0.1 TID: 010020B016EF4000 BID: 7E25622D50D562BF",
+   "names": [
+    "  mj",
+    " hp fill on hit for all"
+   ]
+  }
+ ]
+}

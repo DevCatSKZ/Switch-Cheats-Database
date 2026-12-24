@@ -1,0 +1,23 @@
+{
+ "id": "01008BE0179BC000",
+ "name": "Airoheart",
+ "publisher": "Soedesco",
+ "released": "20220930",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2780AB82FEC4CF0D",
+   "version": null,
+   "cheats": 6,
+   "credits": " arismendy64",
+   "names": [
+    "money",
+    "3 hp bottle",
+    "hp 12 hearts",
+    "inf hp hearts",
+    "mana",
+    "bombs"
+   ]
+  }
+ ]
+}

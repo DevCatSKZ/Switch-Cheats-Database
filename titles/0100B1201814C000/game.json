@@ -1,0 +1,24 @@
+{
+ "id": "0100B1201814C000",
+ "name": "Gigapocalypse",
+ "publisher": "Headup Games",
+ "released": "20220804",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "54D8052277B779C3",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Rage change invert",
+    "HP add when hit",
+    "off",
+    "pts 1M",
+    "off",
+    "Have 10000",
+    "Have 10"
+   ]
+  }
+ ]
+}

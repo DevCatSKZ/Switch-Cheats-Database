@@ -1,0 +1,20 @@
+{
+ "id": "0100F7300BD8E000",
+ "name": "Double Cross",
+ "publisher": "13AM Games",
+ "released": "20190110",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "7EF6091D867F8047",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold A)",
+    "Inf HP",
+    "Inf SP"
+   ]
+  }
+ ]
+}

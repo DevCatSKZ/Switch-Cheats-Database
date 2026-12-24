@@ -1,0 +1,59 @@
+{
+ "id": "0100B28014132800",
+ "name": "SAMURAI WARRIORS 5 [DLC 800]",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20210727",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "60B4E42155E07989",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "inf use ultimate skill",
+    "inf user rage",
+    "inf use musou",
+    "speed run normal",
+    "speed run 1.25x",
+    "speed run 1.5x",
+    "speed run 1.75x",
+    "speed run 2x",
+    "hitanywhere on",
+    "hitanywhere off",
+    "1p hit kill",
+    "always ice wind lightning on",
+    "always ice wind lightning off",
+    "speed attack",
+    "enemies no attack on",
+    "enemies no attack off"
+   ]
+  },
+  {
+   "id": "AEA6B2652EA9E34B",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "inf use ultimate skill",
+    "inf user rage",
+    "inf use musou",
+    "speed run normal",
+    "speed run 1.25x",
+    "speed run 1.5x",
+    "speed run 1.75x",
+    "speed run 2x",
+    "hitanywhere on",
+    "hitanywhere off",
+    "L pad Invicible both",
+    "always ice wind lightning hit on",
+    "always ice wind lightning hit off",
+    "1p hit kill",
+    "Inf Gold",
+    "Inf Skill",
+    "INF EXP",
+    "INF MASTERY"
+   ]
+  }
+ ]
+}

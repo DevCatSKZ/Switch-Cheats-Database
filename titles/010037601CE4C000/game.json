@@ -1,0 +1,50 @@
+{
+ "id": "010037601CE4C000",
+ "name": "Koumajou Remilia Ⅱ: Stranger's Requiem",
+ "publisher": "CFK",
+ "released": "20231214",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F257B01EE2C528D8",
+   "version": "1.0.4",
+   "cheats": 9,
+   "credits": "Koumajou Remilia II Stranger's Requiem v1.0.4 TID: 010037601CE4C000 BID: F257B01EE2C528D8",
+   "names": [
+    "Master Code by crazy_p",
+    "(ZL+B) Moon Jump",
+    "(ZL) Speed Up",
+    "Invincible",
+    "Insta-Kill",
+    "Inf. Stamina",
+    "Inf. Lives",
+    "Max Score",
+    "Max Souls"
+   ]
+  },
+  {
+   "id": "BF751E545D69F2B5",
+   "version": "1.0.2",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "- Koumajou Remilia 2 Stranger's Requiem -",
+    "(ZL+B) Moonjump",
+    "(ZL) Speed Up",
+    "Invincible",
+    "Insta-Kill",
+    "Inf. Stamina",
+    "Inf. Lives",
+    "Max Score",
+    "Max Souls",
+    "Credits: crazy_p",
+    "- Koumajou Remilia 2 Stranger's Requiem -",
+    "master",
+    "HP full",
+    "MP full",
+    "flame 999",
+    "Life 99"
+   ]
+  }
+ ]
+}

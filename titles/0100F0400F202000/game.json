@@ -1,0 +1,26 @@
+{
+ "id": "0100F0400F202000",
+ "name": "No More Heroes",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20201028",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "7541670DE3A49D9F",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Electricity",
+    "Inf Money",
+    "inf battery",
+    "LB 9999999",
+    "inf hp",
+    "Walk through Walls (Hold ZL)",
+    "Quick Charge",
+    "Inf LB"
+   ]
+  }
+ ]
+}

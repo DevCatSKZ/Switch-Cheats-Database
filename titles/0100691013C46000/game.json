@@ -1,0 +1,23 @@
+{
+ "id": "0100691013C46000",
+ "name": "ARIA CHRONICLE",
+ "publisher": "HIKE",
+ "released": "20210708",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "200E842EB8C42F4A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Stamina max",
+    "enemy you just attacked HP = 1, the boss killer",
+    "Gold",
+    "Consumable items 99",
+    "Material items 99",
+    "Quest items 99"
+   ]
+  }
+ ]
+}

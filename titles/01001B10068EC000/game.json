@@ -1,0 +1,21 @@
+{
+ "id": "01001B10068EC000",
+ "name": "Urban Trial Playground",
+ "publisher": "Tate Multimedia",
+ "released": "20180405",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1CAA05A4630E7769",
+   "version": "1.4.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "0 Retries",
+    "99999 Money",
+    "Always Low Time",
+    "0 Retries and Crashes"
+   ]
+  }
+ ]
+}

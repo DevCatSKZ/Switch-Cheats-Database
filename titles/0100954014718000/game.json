@@ -1,0 +1,22 @@
+{
+ "id": "0100954014718000",
+ "name": "Ice Station Z",
+ "publisher": "Wobbly Tooth",
+ "released": "20211118",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "14F0C4AB904A3F47",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Hunger by jhmiller",
+    "Thirst by jhmiller",
+    "Temp 20 by jhmiller",
+    "Energy by jhmiller"
+   ]
+  }
+ ]
+}

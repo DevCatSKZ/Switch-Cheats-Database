@@ -1,0 +1,25 @@
+{
+ "id": "010028B00CBD0000",
+ "name": "Reigns: Game of Thrones",
+ "publisher": "Devolver Digital",
+ "released": "20190411",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "ECF24A58A58EFC40",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "days in power 100",
+    "power 50",
+    "religion 50",
+    "people 50",
+    "finances 50",
+    "For info",
+    "GameAct update",
+    "end"
+   ]
+  }
+ ]
+}

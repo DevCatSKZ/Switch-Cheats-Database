@@ -1,0 +1,21 @@
+{
+ "id": "01000FB008900000",
+ "name": "Midnight Deluxe",
+ "publisher": "Ratalaika Games",
+ "released": "20180308",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AB085264CA5A9442",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "DUp",
+    "DDown",
+    "DRight",
+    "DLeft"
+   ]
+  }
+ ]
+}

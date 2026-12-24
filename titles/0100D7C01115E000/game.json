@@ -1,0 +1,19 @@
+{
+ "id": "0100D7C01115E000",
+ "name": "One Girl Army",
+ "publisher": "Phoenixx",
+ "released": "20200702",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5A95EB5631C22043",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Heart (Hold Minus)",
+    "Movement Limit 1 (Hold Minus)"
+   ]
+  }
+ ]
+}

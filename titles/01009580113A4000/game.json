@@ -1,0 +1,23 @@
+{
+ "id": "01009580113A4000",
+ "name": "Satazius NEXT",
+ "publisher": "PixelHeart",
+ "released": "20200514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "12BE223E21FF518F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf CHARGE",
+    "Invincible",
+    "Inf Speed",
+    "Inf BONUS",
+    "Weapon Level MAX"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100F900046C4000",
+ "name": "Mercenary Kings: Reloaded Edition",
+ "publisher": "Tribute Games",
+ "released": "20180206",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E19317EE3DAF4FEA",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Ammo",
+    "Inf HP",
+    "Weapon ATK",
+    "Money 7777777 after Buy",
+    "MAX Ammo",
+    "Invincible"
+   ]
+  }
+ ]
+}

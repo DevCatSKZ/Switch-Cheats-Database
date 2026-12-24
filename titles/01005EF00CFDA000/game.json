@@ -1,0 +1,25 @@
+{
+ "id": "01005EF00CFDA000",
+ "name": "A Knight's Quest",
+ "publisher": "Curve Digital",
+ "released": "20191010",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0DF02AB1AA74AD0A",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Add Energy with UP",
+    "Moon Jump",
+    "Speed Up (Hold ZL)",
+    "Inf HP",
+    "Max HP",
+    "Max MP",
+    "Inf MP"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010033100691A000",
+ "name": "The Coma: Recut",
+ "publisher": "Devespresso Games",
+ "released": "20171221",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "AC20F6432B5CA44B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Stamina"
+   ]
+  }
+ ]
+}

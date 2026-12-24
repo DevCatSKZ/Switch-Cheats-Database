@@ -1,0 +1,19 @@
+{
+ "id": "010048F012C24000",
+ "name": "Dreaming Sarah",
+ "publisher": "Ratalaika Games",
+ "released": "20210305",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FDAA28BE827D1B9C",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "R moon jump",
+    "L hover"
+   ]
+  }
+ ]
+}

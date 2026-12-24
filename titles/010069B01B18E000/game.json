@@ -1,0 +1,19 @@
+{
+ "id": "010069B01B18E000",
+ "name": "Moonstone Island",
+ "publisher": "Raw Fury",
+ "released": "20240619",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F3E7DB983AAEE9CC",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Hold Dpad Down fish instant catch",
+    "Hold Dpad Down set time to 6am"
+   ]
+  }
+ ]
+}

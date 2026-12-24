@@ -1,0 +1,25 @@
+{
+ "id": "0100AC40038F4000",
+ "name": "ACA NEOGEO AERO FIGHTERS 2",
+ "publisher": "HAMSTER",
+ "released": "20170803",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EF700397005B93F4",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infintite Bomb",
+    "P1 Max Fire Power",
+    "P1 Invincible",
+    "P2 Infinite Lives",
+    "P2 Infintite Bomb",
+    "P2 Max Fire Power",
+    "hitanywhere"
+   ]
+  }
+ ]
+}

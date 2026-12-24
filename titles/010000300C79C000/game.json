@@ -1,0 +1,21 @@
+{
+ "id": "010000300C79C000",
+ "name": "GensokyoDefenders",
+ "publisher": "Phoenixx",
+ "released": "20181129",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "64A8DA29D4719019",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf HP",
+    "Inf MP",
+    "Inf SP"
+   ]
+  }
+ ]
+}

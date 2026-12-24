@@ -1,0 +1,22 @@
+{
+ "id": "0100C4E013E5E000",
+ "name": "Ni no Kuni II: Revenant Kingdom All in One Edition (JP)",
+ "publisher": "レベルファイブ",
+ "released": "20210916",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "5B67EF657677FD66",
+   "version": "1.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Damage 5x",
+    "EXP 5x",
+    "Inf. MP",
+    "Running Speed 2.5X"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "01005A0015A9C000",
+ "name": "飛翔鮫！鮫！鮫！ -TOAPLAN ARCADE GARAGE- (Retail Only)",
+ "publisher": "エムツー",
+ "released": "20220428",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "80CC35A1C9DA4FB5",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "Sky Shark Infinite Bombs",
+    "Sky Shark Infinite Lives",
+    "Sky Shark Invincible",
+    "Sky Shark Max Power",
+    "NES Infinite Bombs",
+    "NES Infinite Lives",
+    "NES Invincible",
+    "NES Max Power",
+    "SharkSharkShark Infinite Bombs",
+    "SharkSharkShark Infinite Lives",
+    "SharkSharkShark Invincible",
+    "SharkSharkShark Max Power",
+    "ZL+UDL SharkSharkShark Change Weapon",
+    "Genesis Infinite Bombs",
+    "Genesis Infinite Lives",
+    "Genesis Invincible",
+    "Genesis Max Power",
+    "ZL+UDL Genesis Change Weapon"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "0100FBD00ED24000",
+ "name": "MONKEY BARRELS",
+ "publisher": "Good-Feel",
+ "released": "20191107",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "611F06C0EC29B743",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Energy unlimited"
+   ]
+  },
+  {
+   "id": "FE50C0F9760F4343",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Junk at 999999",
+    "Minus Set life to 10",
+    "X down Energy at 100",
+    "life at 10"
+   ]
+  }
+ ]
+}

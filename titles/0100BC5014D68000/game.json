@@ -1,0 +1,26 @@
+{
+ "id": "0100BC5014D68000",
+ "name": "Zombo Buster Advance",
+ "publisher": "Silesia Games",
+ "released": "20210819",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6EC8ACB10D0CA14F",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Energy No Decrease",
+    "Energy No Decrease Off",
+    "Coins Max",
+    "Coins Max Off",
+    "Medals 9",
+    "Medals 9 Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

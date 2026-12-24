@@ -1,0 +1,23 @@
+{
+ "id": "010065B00B0EC000",
+ "name": "Rise and Shine",
+ "publisher": "Super Mega Team",
+ "released": "20180927",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C212C43CBCE55E4D",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Bullets don't decrease (Enable) @made by falo",
+    "Bullets don't decrease (Disable) @made by falo",
+    "inf hp @made by ary64",
+    "Moon Jump @tomvita",
+    "Bullets don't decrease (Enable)",
+    "Bullets don't decrease (Disable)"
+   ]
+  }
+ ]
+}

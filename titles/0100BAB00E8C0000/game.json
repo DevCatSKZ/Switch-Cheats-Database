@@ -1,0 +1,32 @@
+{
+ "id": "0100BAB00E8C0000",
+ "name": "Langrisser I & II",
+ "publisher": "NIS America",
+ "released": "20200310",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "06B9D4461DC8A442",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "11# All Shields",
+    "07# Volkoff Max HP",
+    "10# All Weapons",
+    "10# All Weapons",
+    "02# Ledlin Max XP",
+    "04# Ledlin Inf MP",
+    "12# All Others",
+    "05# Ledlin Max CP",
+    "01# Inf Money",
+    "11# All Shields",
+    "03# Ledlin Inf HP",
+    "12# All Others",
+    "09# Volkoff Max CP",
+    "06# Volkoff Max XP",
+    "08# Volkoff Max MP"
+   ]
+  }
+ ]
+}

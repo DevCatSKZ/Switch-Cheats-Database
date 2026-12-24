@@ -1,0 +1,24 @@
+{
+ "id": "04003F40232DE000",
+ "name": "Hyrule Warriors: Age of Imprisonment",
+ "publisher": "Nintendo",
+ "released": "20251106",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "659CB288B5C5B2B4",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Owned materials 999",
+    "Infinite health",
+    "Sync Gauge always full",
+    "Unique Skill Gauge instant fill",
+    "Battery instant recharge",
+    "Yellow Gauge always full + special ready",
+    "Yellow Gauge always full + special ready (party)"
+   ]
+  }
+ ]
+}

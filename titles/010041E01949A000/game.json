@@ -1,0 +1,20 @@
+{
+ "id": "010041E01949A000",
+ "name": "Counter Crossline: Crime War",
+ "publisher": "TROOOZE",
+ "released": "20220922",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "70A638F4BF06CA4E",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Off",
+    "Ammo no dec",
+    "Easy xp and coins"
+   ]
+  }
+ ]
+}

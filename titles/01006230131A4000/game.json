@@ -1,0 +1,42 @@
+{
+ "id": "01006230131A4000",
+ "name": "Arcade Archives GRADIUS III",
+ "publisher": "HAMSTER",
+ "released": "20201224",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "A9E99D1CFFC554C7",
+   "version": "1.0.5",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Lives",
+    "Always Cursor on Speedup",
+    "Always Cursor on Missile",
+    "Always Cursor on Double",
+    "Always Cursor on Laser",
+    "Always Cursor on Option",
+    "Always Cursor on ?",
+    "Always Cursor on !",
+    "Original Code by ネオ•グランゾン"
+   ]
+  },
+  {
+   "id": "18894B1DA8CCF481",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Option (Hold ZR)",
+    "Inf ! (Hold ZL)",
+    "invincible",
+    "Speed UP",
+    "Inf Laser (Hold L)",
+    "Inf Double (Hold R)",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

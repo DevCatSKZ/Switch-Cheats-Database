@@ -1,0 +1,25 @@
+{
+ "id": "0100946014634000",
+ "name": "Alchemist Adventure",
+ "publisher": "Supergg.com",
+ "released": "20210610",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6738915A3B98814F",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Immortal",
+    "Reduce Stamina Consumption",
+    "Increase for XP gain",
+    "One-Hit kill enemy",
+    "No dedution for Skill Point",
+    "No cooldown for using Skill",
+    "Max Ingredient when collect",
+    "Prevent Ingredient Consumption"
+   ]
+  }
+ ]
+}

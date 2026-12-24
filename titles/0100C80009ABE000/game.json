@@ -1,0 +1,18 @@
+{
+ "id": "0100C80009ABE000",
+ "name": "JackQuest: The Tale of the Sword",
+ "publisher": "Blowfish Studios",
+ "released": "20190124",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3749BFEA64DC98DF",
+   "version": "1.0.3",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Coins MAX"
+   ]
+  }
+ ]
+}

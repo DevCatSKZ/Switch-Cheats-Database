@@ -1,0 +1,77 @@
+{
+ "id": "010067301335A000",
+ "name": "GigaBash",
+ "publisher": "Passion Republic Games",
+ "released": "20230803",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E250BE553747FF31",
+   "version": "1.0.39",
+   "cheats": 2,
+   "credits": "GIGABASH 1.0.39 TID: 010067301335A000 BID: E250BE553747FF31",
+   "names": [
+    "(Hold ZR) P1 Full Health (Story & Arcade)",
+    "(Hold ZL) P1 Full Gigabash (Story & Arcade)"
+   ]
+  },
+  {
+   "id": "89CEFDEC53D581A4",
+   "version": "1.0.31",
+   "cheats": 2,
+   "credits": "Breeze beta99r GIGABASH 1.0.31 TID: 010067301335A000 BID: 89CEFDEC53D581A4",
+   "names": [
+    "(Hold ZL) Fill Full HP P1",
+    "(Hold Press ZR) Fill Full Power P1"
+   ]
+  },
+  {
+   "id": "329DEB5DDD534C60",
+   "version": "1.0.24",
+   "cheats": 2,
+   "credits": "Breeze beta99d GIGABASH 1.0.24 TID: 010067301335A000 BID: 329DEB5DDD534C60",
+   "names": [
+    "Inf Max HP",
+    "(Hold ZL) Inf Max Giga Super"
+   ]
+  },
+  {
+   "id": "A34C2F90993D5B14",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Master code",
+    "Player has unlimited blood (need to be punched first)",
+    "Player has unlimited blood + damage is high (need to be punched first)",
+    "Player accumulates Giga Energy quickly and unlimited",
+    "Maximize Giga Energy after transforming to S-Class.",
+    "Restore Code",
+    "Original Code by herowang",
+    "MASTER CODE",
+    "MASTER CODE",
+    "Master code"
+   ]
+  },
+  {
+   "id": "3ED7AB567CB162F7",
+   "version": "1.0.19",
+   "cheats": 2,
+   "credits": "GIGABASH 1.0.19 TID: 010067301335A000 BID: 3ED7AB567CB162F7",
+   "names": [
+    "Inf HP",
+    "Inf Power Max"
+   ]
+  },
+  {
+   "id": "EF72A8FCEDA36394",
+   "version": "1.0.10",
+   "cheats": 2,
+   "credits": "GIGABASH 1.0.10 TID: 010067301335A000 BID: EF72A8FCEDA36394",
+   "names": [
+    "Inf HP P1",
+    "Inf Power Max P1"
+   ]
+  }
+ ]
+}

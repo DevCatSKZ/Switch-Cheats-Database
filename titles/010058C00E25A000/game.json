@@ -1,0 +1,20 @@
+{
+ "id": "010058C00E25A000",
+ "name": "Pocket Harvest",
+ "publisher": "Kairosoft",
+ "released": "20200402",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4AFC691C3D3C9542",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf Point",
+    "Max Items"
+   ]
+  }
+ ]
+}

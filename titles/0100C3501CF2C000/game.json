@@ -1,0 +1,20 @@
+{
+ "id": "0100C3501CF2C000",
+ "name": "Nephenthesys",
+ "publisher": "eastasiasoft",
+ "released": "20240117",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "092CEB0FF59DE523",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Power Health BY DSRULES",
+    "Infinite Credits",
+    "Score 99999999"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "01009FA01FF6C000",
+ "name": "Nikoderiko: The Magical World",
+ "publisher": "MY.GAMES",
+ "released": "20241015",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "EBDE239CB7780F58",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "  mj",
+    "hp"
+   ]
+  }
+ ]
+}

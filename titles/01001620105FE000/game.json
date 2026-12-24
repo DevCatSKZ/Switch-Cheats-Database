@@ -1,0 +1,20 @@
+{
+ "id": "01001620105FE000",
+ "name": "Monster Viator",
+ "publisher": "KEMCO",
+ "released": "20200409",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "555C31C0B8C8D540",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Max Status"
+   ]
+  }
+ ]
+}

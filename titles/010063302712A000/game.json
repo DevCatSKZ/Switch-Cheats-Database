@@ -1,0 +1,25 @@
+{
+ "id": "010063302712A000",
+ "name": "Fountains",
+ "publisher": "Crunching Koalas",
+ "released": "20260917",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CCE53AD937702726",
+   "version": "2.1.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Infinite Water",
+    "Infinite Health",
+    "Infinite Stamina",
+    "Coins 999,999",
+    "Attack 100 (5x)",
+    "Attack 9999 (one hit)",
+    "Move Speed 1.5x",
+    "Move Speed 2x"
+   ]
+  }
+ ]
+}

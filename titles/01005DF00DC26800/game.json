@@ -1,0 +1,22 @@
+{
+ "id": "01005DF00DC26800",
+ "name": "SWORD ART ONLINE: FATAL BULLET Complete Edition [DLC 800]",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20190809",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "029C2837B0EEE8A9",
+   "version": "1.2.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "Inf Ammo",
+    "Max credits (on change)",
+    "SP won't decrease",
+    "Inf HP player"
+   ]
+  }
+ ]
+}

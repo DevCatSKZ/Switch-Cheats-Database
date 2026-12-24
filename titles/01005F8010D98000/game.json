@@ -1,0 +1,23 @@
+{
+ "id": "01005F8010D98000",
+ "name": "Knightin'+",
+ "publisher": "Ratalaika Games",
+ "released": "20200221",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E1F19426D584D567",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "*Inf Hp Jericoss",
+    "*Inf Hp 2",
+    "*Inf Magic",
+    "*Inf Magic 2",
+    "*Inf Magic 3",
+    "*Inf Hp"
+   ]
+  }
+ ]
+}

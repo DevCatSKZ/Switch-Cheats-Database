@@ -1,0 +1,17 @@
+# Silent World
+
+**Title ID:** `0100A32010618000` · **Publisher:** CFK · **Region:** AU/EU/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `3B2C913ACDC2D24C` | ? | 1 | [cheats/3B2C913ACDC2D24C.txt](cheats/3B2C913ACDC2D24C.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 3B2C913ACDC2D24C
+
+<details><summary>1 cheats</summary>
+
+- Matches
+
+</details>

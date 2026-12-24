@@ -1,0 +1,21 @@
+{
+ "id": "010071401A274000",
+ "name": "Astrea: Six-Sided Oracles",
+ "publisher": "Akupara Games",
+ "released": "20240926",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "B4D1E186AA400163",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "status",
+    "cost 0",
+    "heart no dec"
+   ]
+  }
+ ]
+}

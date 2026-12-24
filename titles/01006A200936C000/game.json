@@ -1,0 +1,38 @@
+{
+ "id": "01006A200936C000",
+ "name": "Shantae: Half- Genie Hero Ultimate Edition",
+ "publisher": "WayForward",
+ "released": "20180508",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "27A4723579D81133",
+   "version": "1.01",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Shantae Magic pointer",
+    "start level - full magic/health - Friends to the end",
+    "999 Gems",
+    "Max Gems - Beach,Ninja,Pj,Officer",
+    "Shantae Health Pointer",
+    "Max Gems - Friends to the end",
+    " health",
+    "magic",
+    "gem 999",
+    "Off enable",
+    " moon jump"
+   ]
+  },
+  {
+   "id": "6559C96F6A92504D",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible"
+   ]
+  }
+ ]
+}

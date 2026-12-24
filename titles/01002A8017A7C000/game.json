@@ -1,0 +1,19 @@
+{
+ "id": "01002A8017A7C000",
+ "name": "Foreign Sun",
+ "publisher": "Brian Farina",
+ "released": "20260421",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "13AA28E27D5F017F",
+   "version": "1.6",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp and stm full",
+    "moon jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0100F7F00AFA2000",
+ "name": "ACA NeoGeo: The Super Spy",
+ "publisher": "HAMSTER",
+ "released": "20180712",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F8BA90E5CF567C5B",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Pistol Ammo",
+    "Infinite Machine Gun Ammo",
+    "Knife Infinite Durability",
+    "Infinite Machine Gun Ammo",
+    "Infinite Pistol Ammo",
+    "Knife Infinite Durability",
+    "Infinite HP"
+   ]
+  }
+ ]
+}

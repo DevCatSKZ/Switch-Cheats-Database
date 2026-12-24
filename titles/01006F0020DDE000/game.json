@@ -1,0 +1,24 @@
+{
+ "id": "01006F0020DDE000",
+ "name": "Bullets & Brains",
+ "publisher": "No Gravity Games",
+ "released": "20250626",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CFF5119703DDD83F",
+   "version": "1.0",
+   "cheats": 7,
+   "credits": "Bullets & Brains 1.0 TID: 01006F0020DDE000 BID: CFF5119703DDD83F",
+   "names": [
+    "Speed Up",
+    "Inf Stamina",
+    "Inf Health",
+    "Invincible",
+    "Inf Ammo",
+    "Rapid Fire",
+    "Inf AP"
+   ]
+  }
+ ]
+}

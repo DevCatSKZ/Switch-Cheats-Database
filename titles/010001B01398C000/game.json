@@ -1,0 +1,25 @@
+{
+ "id": "010001B01398C000",
+ "name": "Spirit Arena",
+ "publisher": "JanduSoft",
+ "released": "20201224",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "4FF93BE275DCE443",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "No Dash cooldown",
+    "Max Speed",
+    "Max Spell number",
+    "Max Spell speed",
+    "Inf Health",
+    "Rapid Fire",
+    "Max Range",
+    "Max Damage"
+   ]
+  }
+ ]
+}

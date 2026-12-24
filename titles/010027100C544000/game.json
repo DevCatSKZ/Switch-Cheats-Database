@@ -1,0 +1,18 @@
+{
+ "id": "010027100C544000",
+ "name": "Dragon's Lair Trilogy",
+ "publisher": "Digital Leisure",
+ "released": "20190117",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "63D62C0424D49543",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Lives unlimited"
+   ]
+  }
+ ]
+}

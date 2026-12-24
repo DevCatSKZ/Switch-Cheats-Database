@@ -1,0 +1,5151 @@
+# Animal Crossing: New Horizons
+
+**Title ID:** `01006F8002326000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `FF1D1C05670DB602` | 3.0.3 | 70 | [cheats/FF1D1C05670DB602.txt](cheats/FF1D1C05670DB602.txt) |
+| `5D913CF71EB24CB2` | 3.0.0 | 80 | [cheats/5D913CF71EB24CB2.txt](cheats/5D913CF71EB24CB2.txt) |
+| `15765149DF53BA41` | 2.0.6 | 290 | [cheats/15765149DF53BA41.txt](cheats/15765149DF53BA41.txt) |
+| `0209750A17F48CB8` | ? | 65 | [cheats/0209750A17F48CB8.txt](cheats/0209750A17F48CB8.txt) |
+| `0400F824B4DA556E` | ? | 53 | [cheats/0400F824B4DA556E.txt](cheats/0400F824B4DA556E.txt) |
+| `0948E48778171EE6` | ? | 28 | [cheats/0948E48778171EE6.txt](cheats/0948E48778171EE6.txt) |
+| `0E36C71C08334076` | ? | 25 | [cheats/0E36C71C08334076.txt](cheats/0E36C71C08334076.txt) |
+| `1CD4B05D52E20EAA` | ? | 83 | [cheats/1CD4B05D52E20EAA.txt](cheats/1CD4B05D52E20EAA.txt) |
+| `205F55C725C16C6F` | ? | 158 | [cheats/205F55C725C16C6F.txt](cheats/205F55C725C16C6F.txt) |
+| `20CA968C082118C2` | ? | 559 | [cheats/20CA968C082118C2.txt](cheats/20CA968C082118C2.txt) |
+| `2768322A8F2F45F1` | ? | 16 | [cheats/2768322A8F2F45F1.txt](cheats/2768322A8F2F45F1.txt) |
+| `3068F51723DC1A67` | ? | 115 | [cheats/3068F51723DC1A67.txt](cheats/3068F51723DC1A67.txt) |
+| `36EEBA0C26F14216` | ? | 193 | [cheats/36EEBA0C26F14216.txt](cheats/36EEBA0C26F14216.txt) |
+| `372C5EA461D03A7D` | ? | 149 | [cheats/372C5EA461D03A7D.txt](cheats/372C5EA461D03A7D.txt) |
+| `3F5E3459BE77E565` | ? | 19 | [cheats/3F5E3459BE77E565.txt](cheats/3F5E3459BE77E565.txt) |
+| `747A5B4CBC530AED` | ? | 133 | [cheats/747A5B4CBC530AED.txt](cheats/747A5B4CBC530AED.txt) |
+| `7515E5F76D09F8A3` | ? | 182 | [cheats/7515E5F76D09F8A3.txt](cheats/7515E5F76D09F8A3.txt) |
+| `7FC1BAFF976AECA4` | ? | 29 | [cheats/7FC1BAFF976AECA4.txt](cheats/7FC1BAFF976AECA4.txt) |
+| `8379D9E90FF19B0F` | ? | 16 | [cheats/8379D9E90FF19B0F.txt](cheats/8379D9E90FF19B0F.txt) |
+| `8C81A85AA4C1990B` | ? | 28 | [cheats/8C81A85AA4C1990B.txt](cheats/8C81A85AA4C1990B.txt) |
+| `8F2CB7A9774959C8` | ? | 55 | [cheats/8F2CB7A9774959C8.txt](cheats/8F2CB7A9774959C8.txt) |
+| `9429FC5202937D7F` | ? | 95 | [cheats/9429FC5202937D7F.txt](cheats/9429FC5202937D7F.txt) |
+| `A210C7E78216E42B` | ? | 254 | [cheats/A210C7E78216E42B.txt](cheats/A210C7E78216E42B.txt) |
+| `A31F81D41E1039C5` | ? | 478 | [cheats/A31F81D41E1039C5.txt](cheats/A31F81D41E1039C5.txt) |
+| `AC5309B683630CED` | ? | 89 | [cheats/AC5309B683630CED.txt](cheats/AC5309B683630CED.txt) |
+| `B0D6D16556B61BF5` | ? | 557 | [cheats/B0D6D16556B61BF5.txt](cheats/B0D6D16556B61BF5.txt) |
+| `CBF780093C874152` | ? | 69 | [cheats/CBF780093C874152.txt](cheats/CBF780093C874152.txt) |
+| `E0A8E2D6018ED365` | ? | 89 | [cheats/E0A8E2D6018ED365.txt](cheats/E0A8E2D6018ED365.txt) |
+| `E2D890A4D19FAD02` | ? | 208 | [cheats/E2D890A4D19FAD02.txt](cheats/E2D890A4D19FAD02.txt) |
+| `E43B24AF5D84F44C` | ? | 79 | [cheats/E43B24AF5D84F44C.txt](cheats/E43B24AF5D84F44C.txt) |
+| `E4BBD879D326A0AD` | ? | 107 | [cheats/E4BBD879D326A0AD.txt](cheats/E4BBD879D326A0AD.txt) |
+| `E5759E5B7E31411B` | ? | 27 | [cheats/E5759E5B7E31411B.txt](cheats/E5759E5B7E31411B.txt) |
+| `F829A27213D46F9F` | ? | 295 | [cheats/F829A27213D46F9F.txt](cheats/F829A27213D46F9F.txt) |
+| `FDC1632048FACFBD` | ? | 116 | [cheats/FDC1632048FACFBD.txt](cheats/FDC1632048FACFBD.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## FF1D1C05670DB602 (v3.0.3)
+
+Credits: Cheat
+
+<details><summary>70 cheats</summary>
+
+- Max Stamina
+- Moonjump (Press L+B)
+- Walk through Walls (press Y)
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Text To Slot 1 (X+→:ItemID \| X+←:Modifier)
+- Chat Buffer To Slot 1 (ZR+→:ItemID \| ZR+←:Modifier)
+- DuplicateS1toS2 (Zr)
+- DuplicateS1toS20 (Zr)
+- DuplicateS1toS40 (Zr)
+- S1x10/30/50 (ZL+Dpad ↑→↓)
+- Slot1ToEmptySlot (Minus)
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Max/Min ABD (ZL+Dpad↑/↓)
+- Max/Min NookMiles (ZL+Dpad↑/↓)
+- Max/Min Poki (ZL+Dpad↑/↓)
+- Poki 5000
+- Poki 200000
+- Max Hotel Tickets
+- S1/9 UnbreakableGoldenTools
+- S1/10 UnbreakableNormalTools
+- S11 99K bells bag
+- S12 NookTickets x10
+- S1 NookTicketx10 to empty slots (Minus)
+- S13/14 Kit DIY
+- S15 Medicine X10
+- S16 Fish Bait X10
+- S17/19 Gold Armor
+- S20/26 Bunch of gold objects
+- S01/30 Autumn furniture
+- S11/19 All Trees
+- S20/27 All Bushes
+- S28/30 Wooden Branch/Bamboo X30
+- S31/33 Soft Wood/Hard Wood/Wood X30
+- S34/35 Gold/Silver nugget X10
+- S36/39 Acorn/Pine Cone/Stone/Clay x30
+- S1/40 All Flowers Part1 + Shovel
+- S1/16 All Flowers Part 2 + Shovel
+- S35/40 All Fruits x10
+- S36/40 All Mushrooms x10
+- S27/40 All Stars fragments X10
+- S1/8 Simple Wooden Fence x50
+- S9/16 Lattice Fences x50
+- S17/24 Large Lattice Fences x50
+- S25/32 Park Fences x50
+- S33/40 Iron Fences x50
+- S1/8 Vertical-Board Fences x50
+- S9/16 Corrugated Iron Fences x50
+- S17/24 Wedding Fences x50
+- S25/32 Zen Fences x50
+- S33/39 Froze Fences x50
+- S1/22 Fences with no variant x50
+- S5/40 - All Gyroids
+- 30 fps (default)
+- 60 fps
+- 120 fps
+- Instant Text Speed
+- Freeze Time
+- Unfreeze time
+- Fast Forward Time x2 (L)
+- Fast Forward Time x3 (L)
+- Fast Forward Time x4 (L)
+- Fast Forward Time x5 (L)
+- Empty 5 first slots (Zr)
+- Empty 10 first slots (Zr)
+- Empty 20 first slots (Zr)
+- Empty all 40 Slots (Zr)
+- Speed Up x4 (Press B)
+
+</details>
+
+## 5D913CF71EB24CB2 (v3.0.0)
+
+Credits: @OblivionReign / @Ruimusume / @kindren / @Breeze beta99
+
+<details><summary>80 cheats</summary>
+
+- Walk through Walls (Hold Y)
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Increased Swim Speed+Dive
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Le
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Max Poki 999,999
+- Max pocket bells 999,999
+- Max Hotel Tickets
+- 30 fps
+- 60 fps
+- 120 fps
+- Instant Text Speed
+- Max Stamina
+- Zero Knockback on Rocks
+- Unlock all Reactions + 3.0.0
+- Freeze time
+- Unfreeze time
+- Fast Forward Time x2 (L)
+- Fast Forward Time x3 (L)
+- Fast Forward Time x4 (L)
+- Fast Forward Time x5 (L)
+- Walk through Walls (ZL+Dpad→=On/ZL+Dpad↑=Off)
+- Chat Buffer To Slot 1 (ZR+→:ItemID \| ZR+←:Modifier)
+- DuplicateS1toS2 (Zr)
+- DuplicateS1toS20 (Zr)
+- DuplicateS1toS40 (Zr)
+- S1x10/30/50 (ZL+Dpad ↑→↓)
+- Slot1ToEmptySlot (Minus)
+- Max/Min ABD (ZL+Dpad↑/↓)
+- Max/Min NookMiles (ZL+Dpad↑/↓)
+- Max/Min Poki (ZL+Dpad↑/↓)
+- Poki 5000
+- Poki 200000
+- S1/9 UnbreakableGoldenTools
+- S1/10 UnbreakableNormalTools
+- S11 99K bells bag
+- S12 NookTickets x10
+- S1 NookTicketx10 to empty slots (Minus)
+- S13/14 Kit DIY
+- S15 Medicine X10
+- S16 Fish Bait X10
+- S17/19 Gold Armor
+- S20/26 Bunch of gold objects
+- S01/30 Autumn furniture
+- S11/19 All Trees
+- S20/27 All Bushes
+- S28/30 Wooden Branch/Bamboo X30
+- S31/33 Soft Wood/Hard Wood/Wood X30
+- S34/35 Gold/Silver nugget X10
+- S36/39 Acorn/Pine Cone/Stone/Clay x30
+- S1/40 All Flowers Part1 + Shovel
+- S1/16 All Flowers Part 2 + Shovel
+- S35/40 All Fruits x10
+- S36/40 All Mushrooms x10
+- S27/40 All Stars fragments X10
+- S1/8 Simple Wooden Fence x50
+- S9/16 Lattice Fences x50
+- S17/24 Large Lattice Fences x50
+- S25/32 Park Fences x50
+- S33/40 Iron Fences x50
+- S1/8 Vertical-Board Fences x50
+- S9/16 Corrugated Iron Fences x50
+- S17/24 Wedding Fences x50
+- S25/32 Zen Fences x50
+- S33/39 Froze Fences x50
+- S1/22 Fences with no variant x50
+- S5/40 - All Gyroids
+- Freeze Time
+- Empty 5 first slots (Zr)
+- Empty 10 first slots (Zr)
+- Empty 20 first slots (Zr)
+- Empty all 40 Slots (Zr)
+- Walk through Walls (Hold Y)
+- Max Poki 999,999 v2
+- Speed Up x2 (Press B)
+
+</details>
+
+## 15765149DF53BA41 (v2.0.6)
+
+Credits: rydog
+
+<details><summary>290 cheats</summary>
+
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Walk through Walls (Hold L)
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Moonjump (L)
+- Increased Swim Speed+Dive
+- Zero Knockback on Rocks
+- Freeze Time
+- Unfreeze Time
+- FastForwardTimex2 (L)
+- FastForwardTimex3 (L)
+- FastForwardTimex4 (L)
+- FastForwardTimex5 (L)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Max Poki 999,999
+- Nook Shopping App to Empty Slot (Minus)
+- Unlock all Reactions
+- Duplicate S1toS2 (Zr)
+- S1 x10/30/50 (ZL + Dpad ↑ → ↓)
+- Slot 1 to empty slot (Minus)
+- Easy DIY (Requires First Resource x1)
+- S1-40 - DIY PART1
+- S1-40 - DIY PART2
+- S1-40 - DIY PART3
+- S1-40 - DIY PART4
+- S1-40 - DIY PART5
+- S1-40 - DIY PART6
+- S1-40 - DIY PART7
+- S1-40 - DIY PART8
+- S1-40 - DIY PART9
+- S1-40 - DIY PART10
+- S1-40 - DIY PART11
+- S1-40 - DIY PART12
+- S1-40 - DIY PART13
+- S1-40 - DIY PART14
+- S1-40 - DIY PART15
+- S1-40 - DIY PART16
+- S1-40 - DIY PART17
+- S1-40 - DIY PART18
+- S1-40 - DIY PART19
+- S1-40 - DIY PART20
+- S1-40 - DIY PART21
+- S1-40 - DIY PART22
+- S1-40 - DIY PART23
+- S1-4 - DIY PART24
+- Speedx4 (B)
+- Speedx3 (B)
+- Speedx2 (B)
+- Walk thru Wall(L)
+- AnimSpeedx1
+- AnimSpeedx50
+- AnimSpeedx2
+- AnimSpeedx5
+- BigJump(L)
+- +Swim Speed
+- 0 Knockback Rock
+- Frz Time
+- Unfrz Time
+- FastFwdTimex2(L)
+- FastFwdTimex3(L)
+- FastFwdTimex4(L)
+- FastFwdTimex5(L)
+- Max ABD
+- Max Nook Miles
+- Max Poki
+- Nook App\>Empty Slot(-)
+- All Reactions
+- Dupe S1toS2(Zr)
+- S1 to empty slot(-)
+- Ez DIY(Requires 1st Resource x1)
+- DIY PT1
+- DIY PT2
+- DIY PT3
+- DIY PT4
+- DIY PT5
+- DIY PT6
+- DIY PT7
+- DIY PT8
+- DIY PT9
+- DIY PT10
+- DIY PT11
+- DIY PT12
+- DIY PT13
+- DIY PT14
+- DIY PT15
+- DIY PT16
+- DIY PT17
+- DIY PT18
+- DIY PT19
+- DIY PT20
+- DIY PT21
+- DIY PT22
+- DIY PT23
+- DIY PT24
+- Insects pt1
+- Insects pt2
+- Fish pt1
+- Fish pt2
+- Fossils pt1
+- Fossils pt2
+- Real Paintings
+- Fake Paintings
+- Real Sculptures
+- Fake Sculptures
+- Gyroids
+- Empty Slots (Zr)
+- Main Items for every Saturday
+- Spring & Summer Event Items + wasp nest
+- Autumn Event Items
+- Winter Event Items + pearl
+- DIY party - message bottles
+- Essential Items and mini DIY party
+- Flowers Plantable 01
+- Flowers Plantable 02 & Tools + Gold nugget
+- Tools party (includes Gold Tools, without wands)
+- All Star Fragments
+- plantable flowers renewed
+- Essential Items
+- DIY party RENEWED 01-GBATemp user Pikolou
+- DIY party RENEWED 02-GBATemp user Pikolou
+- DIY party RENEWED 03-GBATemp user Pikolou
+- DIY party RENEWED 04-GBATemp user Pikolou
+- DIY party RENEWED 05-GBATemp user Pikolou
+- DIY party RENEWED 06-GBATemp user Pikolou
+- DIY party RENEWED 07-GBATemp user Pikolou
+- DIY party RENEWED 08-GBATemp user Pikolou
+- DIY party RENEWED 09-GBATemp user Pikolou
+- DIY party RENEWED 10-GBATemp user Pikolou
+- DIY party RENEWED 11-GBATemp user Pikolou
+- DIY party RENEWED 12-GBATemp user Pikolou
+- DIY party RENEWED 13-GBATemp user Pikolou
+- DIY party RENEWED 14-GBATemp user Pikolou
+- DIY party RENEWED 15-GBATemp user Pikolou
+- DIY party RENEWED 16-GBATemp user Pikolou
+- DIY party RENEWED 17-GBATemp user Pikolou
+- DIY party RENEWED 18-GBATemp user Pikolou
+- DIY party RENEWED 19-GBATemp user Pikolou
+- DIY party RENEWED 20-GBATemp user Pikolou
+- DIY party RENEWED 21-GBATemp user Pikolou
+- DIY party RENEWED 22-GBATemp user Pikolou
+- DIY party RENEWED 23-GBATemp user Pikolou
+- DIY party RENEWED 24-GBATemp user Pikolou
+- Bass Chance 0%
+- Dorado All-Year/High Appear Chance
+- Pop-eyed Goldfish All-Year/High Chance
+- Stringfish All-Year/High Chance
+- Char All-Year/High Chance
+- Gar All-Year/High Chance
+- Arowana All-Year/High Chance
+- Arapaima All-Year/High Chance
+- Saddled Bichir All-Year/High Chance
+- Ranchu Goldfish All-Year/High Chance
+- Betta All-Year/High Chance
+- Ocean Sunfish All-Year/High Chance
+- Whaleshark All-Year/High Chance
+- Tuna All-Year/High Chance
+- Blue Marlin All-Year/High Chance
+- Giant Trevally All-Year/High Chance
+- Mahi-Mahi All-Year/High Chance
+- Great White Shark All-Year/High Chance
+- Hammerhead Shark All-Year/High Chance
+- Sawshark All-Year/High Chance
+- Ray All-Year/High Chance
+- Suckerfish All-Year/High Chance
+- Oarfish All-Year/High Chance
+- Barreleye All-Year/High Chance
+- Coelacanth All-Year/High Chance
+- Ribbon Eel All-Year/High Chance
+- Moray Eel All-Year/High Chance
+- Most Craft Materials
+- Slot 01 Gold Axe
+- Slot 02 Gold Rod
+- Slot 03 Gold Net
+- Slot 04 Gold Shovel
+- Slot 05 Gold Slingshot
+- Slot 06 Gold Watering Can
+- Slot 07 Gold Wand
+- Slot 08 ladder
+- Slot 09 Vaulting Pole
+- Slot 10 Tree Branches
+- Slot 11 Bamboo Piece
+- Slot 12 Softwood
+- Slot 13 Wood
+- Slot 14 Hardwood
+- Slot 15 Acorn
+- Slot 16 Pine Cone
+- Slot 17 Young Spring Bamboo
+- Slot 18 Stone
+- Slot 19 Gold Ore
+- Slot 20 Iron Ore
+- Slot 21 Clay
+- Slot 22 Star Fragment
+- Slot 23 Large Star Fragment
+- Slot 24 Capricorn Fragment
+- Slot 25 Aquarius Fragment
+- Slot 26 Pisces Fragment
+- Slot 27 Aries Fragment
+- Slot 28 Taurus Fragment
+- Slot 29 Gemini Fragment
+- Slot 30 Cancer Fragment
+- Slot 31 Leo Fragment
+- Slot 32 Virgo Fragment
+- Slot 33 Libra Fragment
+- Slot 34 Scorpio Fragment
+- Slot 35 Sagittarius Fragment
+- Slot 36 Nook Ticket
+- Empty Pockets
+- 1 turnips
+- 1-8 tools
+- Slot 9 simple DIY workbench
+- 10-22 resources
+- 23-40 seasonal resources
+- 1-14 star fragments
+- Art legit 1 L+A
+- Art legit 2 L+B
+- \#1 flowers plant
+- \#2 flower plant
+- trees and bushes
+- All Fences, 50x
+- Insects 1 L+A
+- Insects 2 L+B
+- Fossils 1 R+A
+- Fossils 2 R+B
+- Fishs 1 L+X
+- Fishs 2 L+Y
+- Wedding Items (Plus + A)
+- Craft: Tools Set
+- Craft: Wand Set
+- Craft: Space Furniture Set
+- Craft: Robot Hero Set
+- Craft: Wooden/ Block/Log Furniture Set
+- Craft: Decorations/ Iron/ Outdoor Set
+- Craft: Zen Pillow, Bear, Barrel, Piano, Money
+- Craft: Recycle and Boxes Furniture Set
+- Craft: Ironwood Furniture Set
+- Craft: Gold Furniture Set
+- Craft: Fruit/ Honey Furniture Set
+- Craft: Library Office Furniture Set
+- Craft: Bamboo Furniture Set
+- Craft: Cherry Blossom Set
+- Craft: Easter Furniture Set
+- Craft: Shell Furniture Set
+- Craft: Autumn Furniture Set
+- Frozen/ Festive Funiture Set
+- Craft: Flower Decorations
+- Craft: Windflower Wreath/ Crowns
+- Craft: Mum Wreath/ Crowns
+- Craft: Cosmo Wreath/ Crowns
+- Craft: Tulip Wreath/ Crowns
+- Craft: Rose Wreath/ Crowns
+- Craft: Pansies Wreath/ Crowns
+- Craft: Hyacinth Wreath/ Crowns
+- Craft: Lily Wreath/ Crowns
+- Change Island To Northern Hemisphere
+- Change Island To Southern Hemisphere
+- Max Stamina
+- Moonjump (L)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: ML
+- 120 FPS
+- Instant Text Speed
+- Instant Text (Hold R)
+- Max Stamina
+- Easy DIY (Requires First Resource x1) 2.0.5
+- Unlock all Reactions + 2.0.5
+- Fast Forward Time x2 (L)
+- Fast Forward Time x3 (L)
+- Fast Forward Time x4 (L)
+- Fast Forward Time x5 (L)
+- 01 Traverser les murs (maintenir ZL)
+- 01b Restaurer collisions (secours)
+- 02 Moonjump (maintenir ZL)
+- 03 Max ABD 999999999 - appliquer
+- 04 Max Nook Miles 9999999 - appliquer
+- 05 Max Poki 999999 - appliquer
+- 06 Debloquer toutes les reactions - appliquer
+- 07 Vitesse x2 - ON
+- 07b Vitesse normale - OFF / restaurer
+- 08 Nage rapide + plongee
+- 09 Aucun recul sur les rochers
+- 10 Texte instantane
+- 11 Endurance max
+- 12 Outils sans perte de durabilite
+- 13 Figer le temps - ON
+- 13b Temps normal - OFF / restaurer
+
+</details>
+
+## 0209750A17F48CB8
+
+Credits: acnh\_gameshark and those who came before me.
+
+<details><summary>65 cheats</summary>
+
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Empty Pockets (Plus+L)
+- Duplicate Slot 01 to 02-20 (ZR+X)
+- Slot 1 Item x10
+- Slot 1 Item x30
+- Slot 1 Item x50
+- Instant text speed
+- Speed X2
+- Speed X3
+- Nook Shopping App to Empty Slot (Minus)
+- Furniture you touching to Empty Slot (Minus)
+- Fitting Room All to Storage
+- Save Slot Teleporter 1.5.0
+- Unlock all Reactions
+- Gold Tools (L+up)
+- NMT x40, (ZL+ZR)
+- MONEY: Royal Crowns (L+R)
+- All Fences and Gold tools, 50x
+- Slots 1-5 fish bait x10
+- Slots 1-5 Large Star Frags x10
+- star frags x200
+- gold nuggets x30
+- Halloween 1
+- Halloween 2
+- Halloween 3
+- slot 1 Item x30
+- slot 1 Item x50
+- Walk Through Walls Hold L
+- Speed x2
+- Speed x3
+- Duplicate Slot 01 to 02-20 (ZR + X)
+- Instant Text Speed
+- Halloween Items 1
+- Halloween Items 2
+- Halloween Items 3
+- DIY Recipes \~ Part 1
+- DIY Recipes \~ Part 2
+- DIY Recipes \~ Part 3
+- DIY Recipes \~ Part 4
+- DIY Recipes \~ Part 5
+- DIY Recipes \~ Part 6
+- DIY Recipes \~ Part 7
+- DIY Recipes \~ Part 8
+- DIY Recipes \~ Part 9
+- DIY Recipes \~ Part 10
+- DIY Recipes \~ Part 11
+- DIY Recipes \~ Part 12
+- DIY Recipes \~ Part 13
+- DIY Recipes \~ Part 14
+- DIY Recipes \~ Part 15
+- DIY Recipes \~ Part 16
+- Speed x4
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Upgrade Nooks Cranny
+- Northern Hemisphere
+- Southern Hemisphere
+- Max Stamina
+- Duplicate Slot 01 to 02-40 Press LS
+- Unlock all Reactions 1.5.0
+- Save Slot Teleporter
+
+</details>
+
+## 0400F824B4DA556E
+
+Credits: ACNH editor
+
+<details><summary>53 cheats</summary>
+
+- 1.7.0 PART1
+- 1.7.0 PART2
+- 1.7.0 PART3
+- Empty Pockets
+- Golden tools
+- Golden tools DIY
+- Materials 1
+- Materials 2
+- Nook miles tickets
+- Royal crown
+- Christmas 1
+- Christmas 2
+- Christmas 3
+- Turkey Day
+- Wrapping paper
+- New Year
+- Fireworks-show
+- Party
+- Diving
+- Mermaid
+- Birthday
+- Pirate
+- Wedding 1
+- Wedding 2
+- Halloween 1
+- Halloween 2
+- Halloween 3
+- Halloween 4
+- Empty Pockets (Plus+L)
+- Golden tools & DIY
+- Materials / Matériaux 1
+- Max Stamina
+- Trees and Bushes
+- All Flowers Watered & Breed Ready (1/2)
+- All Flowers Watered & Breed Ready (2/2)
+- Walk Through Walls Hold L
+- Speed x2
+- Speed x3
+- Speed x4
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Instant Text Speed
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Duplicate Slot 01 to 02-40 Press LS
+- Duplicate Slot 01 to 02-20 (ZR + X)
+- Unlock all Reactions 1.7.0
+- Save Slot Teleporter
+
+</details>
+
+## 0948E48778171EE6
+
+<details><summary>28 cheats</summary>
+
+- Walk through Walls (Hold L)
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Increased Swim Speed+Dive
+- Moonjump (L)
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: MM
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Max Poki 999,999
+- 120 FPS
+- Instant Text Speed
+- Animation Speed x1
+- Animation Speed x2
+- Animation Speed x5
+- Animation Speed x50
+- Max Stamina
+- Zero Knockback on Rocks
+- Easy DIY (Requires First Resource x1) 2.0.7
+- Unlock all Reactions + 2.0.7
+- Freeze Time
+- Unfreeze Time
+- Fast Forward Time x2 (L)
+- Fast Forward Time x3 (L)
+- Fast Forward Time x4 (L)
+- Fast Forward Time x5 (L)
+
+</details>
+
+## 0E36C71C08334076
+
+Credits: Sunny & Nikko
+
+<details><summary>25 cheats</summary>
+
+- Das Super-Mario-Update 1.8.0
+- Super Mario Furniture Items
+- Super Mario Clothing & Outfits
+- 1.8.0 Saint Patrick's Day and Other Items
+- 1.8.0 A
+- 1.8.0 B
+- Walk Through Walls Hold L
+- Speed x2
+- Speed x3
+- Speed x4
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Instant Text Speed
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Max Stamina
+- Duplicate Slot 01 to 02-40 Press LS
+- Duplicate Slot 01 to 02-20 (ZR + X)
+- Unlock all Reactions 1.8.0
+- Save Slot Teleporter
+
+</details>
+
+## 1CD4B05D52E20EAA
+
+Credits: Pikolou
+
+<details><summary>83 cheats</summary>
+
+- S12 NookTickets x10
+- S1/16 All Flowers Part 2 + Shovel
+- S1-40 - DIY PART13
+- S1-3 - DIY PART17
+- S1/40 All Flowers Part1 + Shovel
+- S1-3 - DIY PART17
+- S34/35 Kit DIY
+- S1-40 - DIY PART12
+- S1-40 - DIY PART7
+- S1-40 - DIY PART4
+- S1-40 - DIY PART16
+- S27/40 All Stars fragments X10
+- S1-40 - 1.9 ITEM LIST 3
+- S30/33 Acorn/Pine Cone/Stone/Clay x30
+- S1-40 - DIY PART14
+- S1-40 - DIY PART6
+- S25/27 Soft Wood/Hard Wood/Wood X30
+- S1-40 - DIY PART2
+- S1-40 - DIY PART14
+- S1-40 - DIY PART11
+- S37 Fish Bait X10
+- S1-40 - 1.9 ITEM LIST 5
+- S1-40 - DIY PART6
+- S1/10 All Golden Tools
+- S1-40 - DIY PART3
+- S1-40 - DIY PART4
+- S22/24 Wooden Branch/Bamboo X30
+- S1-40 - DIY PART8
+- S1-40 - DIY PART9
+- S1-40 - 1.9 ITEM LIST 1
+- S1-40 - DIY PART15
+- S1-40 - 1.9 ITEM LIST 4
+- S1-40 - DIY PART3
+- S1/20 All Fences x50
+- S1-33 - 1.9 ITEM LIST 6
+- S1-40 - DIY PART9
+- S1-40 - DIY PART8
+- S1-40 - DIY PART10
+- S1-40 - DIY PART16
+- S28/29 Gold/Silver nugget X10
+- S11 99K bells bag
+- S1-40 - DIY PART11
+- S34/40 Bunch of gold objects
+- S1-40 - DIY PART2
+- S1-40 - DIY PART5
+- S1-40 - DIY PART1
+- S1-40 - DIY PART10
+- S1-40 - 1.9 ITEM LIST 2
+- S1-40 - DIY PART15
+- S1-40 - DIY PART5
+- S1-40 - DIY PART1
+- S35/40 All Fruits x10
+- S36 Medicine X10
+- S1-40 - DIY PART7
+- S1-40 - DIY PART13
+- S38/40 Gold Armor
+- S33/40 All Bushes
+- S13/21 All Trees
+- S1-40 - DIY PART12
+- ==== 1 PLAYER ON ISLAND ====
+- S01/30 Autumn furniture
+- S31/32 Acorn/Pine Cone x30
+- S33/37 All Mushrooms x10
+- ==== 2 PLAYERS ON ISLAND ====
+- Walk Through Walls Hold L
+- Speed x2
+- Speed x3
+- Speed x4
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Max Stamina
+- Duplicate 1 to 40 press ZR
+- Unlock all Reactions 1.11.1
+- S01/30 Autumn furniture
+- S31/32 Acorn/Pine Cone x30
+- S33/37 All Mushrooms x10
+
+</details>
+
+## 205F55C725C16C6F
+
+Credits: Pikolou
+
+<details><summary>158 cheats</summary>
+
+- IF 1P LIVING ON ISLAND
+- S1 x10
+- S1 x30
+- S1 x50
+- S1/10 All Golden Tools
+- S11 99K bells bag
+- S12 NookTickets x10
+- S13/21 All Trees
+- S22/24 Wooden Branch/Bamboo X30
+- S25/27 Soft Wood/Hard Wood/Wood X30
+- S28/29 Gold/Silver nugget X10
+- S30/33 Acorn/Pine Cone/Stone/Clay x30
+- S34/35 Kit DIY
+- S36 Medicine X10
+- S37 Fish Bait X10
+- S38/40 Gold Armor
+- S27/40 All Stars fragments X10
+- S35/40 All Fruits x10
+- S36/40 All Mushrooms x10
+- S01/30 Autumn furniture
+- S33/40 All Bushes
+- S34/40 Bunch of gold objects
+- S1/40 All Flowers Part1 + Shovel
+- S1/16 All Flowers Part 2 + Shovel
+- S1/32 All Fences x50
+- Empty Slots (Zr)
+- IF 2P LIVING ON ISLAND
+- S5/40 - All Gyroids
+- ALL NEW ITEMS - 1P ON ISLAND - PART 0-24
+- 2.0.3 - NEW ITEMS PART0
+- 2.0.3 ​- NEW ITEMS PART1
+- 2.0.3 - NEW ITEMS PART2
+- 2.0.3 - NEW ITEMS PART3
+- 2.0.3 - NEW ITEMS PART4
+- 2.0.3 - NEW ITEMS PART5
+- 2.0.3 - NEW ITEMS PART6
+- 2.0.3 - NEW ITEMS PART7
+- 2.0.3 - NEW ITEMS PART8
+- 2.0.3 - NEW ITEMS PART9
+- 2.0.3 - NEW ITEMS PART10
+- 2.0.3 - NEW ITEMS PART11
+- 2.0.3 - NEW ITEMS PART12
+- 2.0.3 - NEW ITEMS PART13
+- 2.0.3 - NEW ITEMS PART14
+- 2.0.3 - NEW ITEMS PART15
+- 2.0.3 - NEW ITEMS PART16
+- 2.0.3 - NEW ITEMS PART17
+- 2.0.3 - NEW ITEMS PART18
+- 2.0.3 - NEW ITEMS PART19
+- 2.0.3 - NEW ITEMS PART20
+- 2.0.3 - NEW ITEMS PART21
+- 2.0.3 - NEW ITEMS PART22
+- 2.0.3 - NEW ITEMS PART23
+- 2.0.3 - NEW ITEMS PART24
+- ALL NEW ITEMS - 1P ON ISLAND - PART 25-50
+- 2.0.3 - NEW ITEMS PART25
+- 2.0.3 - NEW ITEMS PART26
+- 2.0.3 - NEW ITEMS PART27
+- 2.0.3 - NEW ITEMS PART28
+- 2.0.3 - NEW ITEMS PART29
+- 2.0.3 - NEW ITEMS PART30
+- 2.0.3 - NEW ITEMS PART31
+- 2.0.3 - NEW ITEMS PART32
+- 2.0.3 - NEW ITEMS PART33
+- 2.0.3 - NEW ITEMS PART34
+- 2.0.3 - NEW ITEMS PART35
+- 2.0.3 - NEW ITEMS PART36
+- 2.0.3 - NEW ITEMS PART37
+- 2.0.3 - NEW ITEMS PART38
+- 2.0.3 - NEW ITEMS PART39
+- 2.0.3 - NEW ITEMS PART40
+- 2.0.3 - NEW ITEMS PART41
+- 2.0.3 - NEW ITEMS PART42
+- 2.0.3 - NEW ITEMS PART43
+- 2.0.3 - NEW ITEMS PART44
+- 2.0.3 - NEW ITEMS PART45
+- 2.0.3 - NEW ITEMS PART46
+- 2.0.3 - NEW ITEMS PART47
+- 2.0.3 - NEW ITEMS PART48
+- 2.0.3 - NEW ITEMS PART49
+- 2.0.3 - NEW ITEMS PART50
+- ALL NEW ITEMS - 2P ON ISLAND - PART 0-24
+- 2.0.3 - NEW ITEMS PART1
+- ALL NEW ITEMS - 2P ON ISLAND - PART 25-50
+- 2.0.0/2.0.3 NEW DIY - 1P ON ISLAND
+- S1-40 - NEW DIY PART1
+- S1-40 - NEW DIY PART2
+- S1-40 - NEW DIY PART3
+- S1-40 - NEW DIY PART4
+- S1-40 - NEW DIY PART5
+- S1-40 - NEW DIY PART6
+- S1-40 - NEW DIY PART7
+- S1 - NEW DIY PART8
+- 2.0.0/2.0.3 NEW DIY - 2P ON ISLAND
+- S1-40 - NEW DIY PART8
+- OLD DIY - Bef-2.0.0-update - 1P ON ISLAND
+- S1-40 - OLD DIY PART1
+- S1-40 - OLD DIY PART2
+- S1-40 - OLD DIY PART3
+- S1-40 - OLD DIY PART4
+- S1-40 - OLD DIY PART5
+- S1-40 - OLD DIY PART6
+- S1-40 - OLD DIY PART7
+- S1-40 - OLD DIY PART8
+- S1-40 - OLD DIY PART9
+- S1-40 - OLD DIY PART10
+- S1-40 - OLD DIY PART11
+- S1-40 - OLD DIY PART12
+- S1-40 - OLD DIY PART13
+- S1-40 - OLD DIY PART14
+- S1-40 - OLD DIY PART15
+- S1-40 - OLD DIY PART16
+- S1-3 - OLD DIY PART17
+- OLD DIY - Bef-2.0.0-update - 2P ON ISLAND
+- Empty Pockets, (ZL+ZR)
+- NMT x40, (ZL+ZR)
+- 99K Bells Bag, (ZL+ZR)
+- Insects 1, (ZL+ZR)
+- Insects 2, (ZL+ZR)
+- Fish 1, (ZL+ZR)
+- Fish 2, (ZL+ZR)
+- Fossils 1, (ZL+ZR)
+- Fossil 2, (ZL+ZR)
+- Real Paintings, (ZL+ZR)
+- Real Sculptures, (ZL+ZR)
+- 2.0.3 - Winter/Xmas Set - 1Player
+- === Random Xmas ornaments ===
+- S1/39 - Part 1
+- === Illuminated & Winter items / Candles ===
+- S1/40 - Part 1
+- === Festive items / Cookies / Frozen treat ===
+- === Xmas clothes ===
+- S1/18 - Part 2
+- === Frozen Items ===
+- S1/37 - Part 2
+- === Kiddy toys ===
+- S1/10 - Part 2
+- === Winter/Xmas Wall & Floor ===
+- S1/12 - Part 1
+- 2.0.3 - Winter/Xmas Set - 2Players
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Walk through Walls (Hold L)
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- 120 FPS
+- Instant Text Speed
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Max Stamina
+- Easy DIY (Requires First Resource x1) 2.0.3
+- Unlock all Reactions + 2.0.3
+
+</details>
+
+## 20CA968C082118C2
+
+Credits: RyDog from gbatemp
+
+<details><summary>559 cheats</summary>
+
+- Bells will not deplete
+- Miles will not deplete
+- Bells/Miles x4
+- Bells/Miles x8
+- Bells/Miles x16
+- Bells/Miles x32
+- Bells/Miles x1 (Original)
+- Movement Speed x2 (Hold B)
+- Movement Speed x3 (Hold B)
+- Walk through Walls (Hold L)
+- Normal Tools/Unbreakable Item 1-6
+- Slot 1 Item x10
+- Slot 2 Item x10
+- Slot 3 Item x10
+- Slot 4 Item x10
+- Slot 5 Item x10
+- Slot 6 Item x10
+- Slot 7 Item x10
+- Slot 8 Item x10
+- Slot 9 Item x10
+- Slot 10 Item x10
+- Slot 11 Item x10
+- Slot 12 Item x10
+- Slot 13 Item x10
+- Slot 14 Item x10
+- Slot 15 Item x10
+- Slot 16 Item x10
+- Slot 17 Item x10
+- Slot 18 Item x10
+- Slot 19 Item x10
+- Slot 20 Item x10
+- Easy DIY (Requires First Resource x1)
+- All Wedding Items (Plus + A) (First 16 Slots)
+- All Real Paintings (Plus + A) (First 27 slots)
+- All Fake Paintings (Plus + A) (First 15 slots)
+- All Real Sculptures (Plus + A) (First 15 slots)
+- All Fake Sculptures (Plus + A) (First 13 slots)
+- v.1.1.4 Slot 21 Lily of the Valley x1
+- v.1.1.4 Slot 21-29 All Roses x1 (Seed for those available)
+- v.1.1.4 Slot 21-26 All Cosmos x1 (Seed for those available)
+- v.1.1.4 Slot 21-27 All Hyacinths x1 (Seed for those available)
+- v.1.1.4 Slot 21-26 All Mums x1 (Seed for those available)
+- v.1.1.4 Slot 21-26 All Lilies x1 (Seed for those available)
+- v.1.1.4 Slot 21-26 All Pansies x1 (Seed for those available)
+- v.1.1.4 Slot 21-27 All Tulips x1 (Seed for those available)
+- v.1.1.4 Slot 21-26 All Windflowers x1 (Seed for those available)
+- v.1.1.4 Cherry Blossom DIY Recipes (Overwrites First 14 Slots!)
+- 鱸魚 Bass Chance 0%
+- 黄金河虎 Dorado All-Year/High Appear Chance
+- 龍睛金魚 Pop-eyed Goldfish All-Year/High Chance
+- 花羔紅點鮭 Char All-Year/High Chance
+- 遠東哲羅魚 Stringfish All-Year/High Chance
+- 雀鱔 Gar All-Year/High Chance
+- 骨舌魚 Arowana All-Year/High Chance
+- 巨骨舌魚 Arapaima All-Year/High Chance
+- 恩氏多鰭魚 Saddled Bichir All-Year/High Chance
+- 蘭壽金魚 Ranchu Goldfish All-Year/High Chance
+- 鬥魚 Betta All-Year/High Chance
+- 翻車魚 Ocean Sunfish All-Year/High Chance
+- 鯨鯊 Whaleshark All-Year/High Chance
+- 鮪魚 Tuna All-Year/High Chance
+- 旗魚 Blue Marlin All-Year/High Chance
+- 白面弄魚 Giant Trevally All-Year/High Chance
+- 鬼頭刀 Mahi-Mahi All-Year/High Chance
+- 鯊魚 Great White Shark All-Year/High Chance
+- 雙鬢鯊 Hammerhead Shark All-Year/High Chance
+- 鋸鯊 Sawshark All-Year/High Chance
+- 鰩魚 Ray All-Year/High Chance
+- 吸盤魚 Suckerfish All-Year/High Chance
+- 皇帶魚 Oarfish All-Year/High Chance
+- 太平洋桶眼魚 Barreleye All-Year/High Chance
+- 矛尾魚 Coelacanth All-Year/High Chance
+- 五彩鰻 Ribbon Eel All-Year/High Chance
+- 裸胸鱔 Moray Eel All-Year/High Chance
+- All Real Paintings A (Plus + A) (First 20 slots)
+- All Real Paintings (Plus + A) (First 27 slots)
+- Bells/Miles will not deplete
+- Bells/Miles will not deplete off
+- v.1.1.4 Cherry Blossom DIY Recipes (Overwrites First 14 Slots!)
+- 1-8 tools
+- 9-20 resources
+- 99k Bells, Gold, Outdoor Utilities
+- All Fruits x10
+- All Materials x30
+- \#1 flowers plant
+- \#2 flower plant
+- Insects 1 L+A
+- Insects 2 L+B
+- Fishs 1 L+X
+- Fishs 2 L+Y
+- Fossils 1 R+A
+- Fossils 2 R+B
+- All Wedding Items (Plus + A)
+- All Real Paintings(Plus + A)
+- All Fake Paintings (Plus + A)
+- All Real Sculptures (Plus + A)
+- All Fake Sculptures (Plus + A)
+- Slot 1-40 Complete wipe
+- Items 1 L+A
+- Items 2 L+B
+- Items 3 L+X
+- Tools L+Y
+- Fencis L+left
+- Flowers 1 L+Up
+- Flowers 2+ Bush L+right
+- All Slot Empty L+Down
+- DIYs 1 L+A
+- DIYs 2 L+B
+- DIYs 3 L+X
+- DIYs 4 L+Y
+- DIYs 5 L+left
+- DIYs 6 L+up
+- DIYs 7 L+right
+- DIYs 8 L+down
+- DIYs 9 R+A
+- DIYs 10 R+B
+- DIYs 11 R+X
+- DIYs 12 R+Y
+- DIYs 13 R+left
+- DIYs 14 R+up
+- DIYs 15 R+right
+- Walls 1 L+A
+- Walls 2 L+B
+- Walls 3 L+X
+- Walls 4 L+Y
+- Walls 5 L+left
+- Walls 6 L+up
+- Walls 7 / Floors 1 L+right
+- Floors 2 L+down
+- Floors 3 R+A
+- Floors 4 R+B
+- Floors 5 / Rugs 1 R+X
+- Rugs 2 R+Y
+- Rugs 3 R+left
+- Rugs 4 R+up
+- Wands 1 R+right
+- Clear Inventar Left & Right Stick Pressed
+- Insect Toys 1 L+A
+- Insect Toys 2 L+B
+- Fish Toys 1 L+X
+- Fish Toys 2 L+Y
+- K.K. Songs 1 L+left
+- K.K. Songs 2 L+up
+- K.K. Songs 3 / Fences L+right
+- Housedeco 1 L+down
+- Housedeco 1 R+A
+- Accessory 1 L+A
+- Accessory 2 L+B
+- Accessory 3 L+X
+- Accessory 4 L+Y
+- Accessory 5 L+left
+- Accessory 6 L+up
+- Bags 1 L+right
+- Bags 2 L+down
+- Bags 3 R+A
+- Bottoms 1 R+B
+- Bottoms 2 R+X
+- Bottoms 3 R+Y
+- Bottoms 4 R+left
+- Bottoms 5 R+up
+- Bottoms 6 R+right
+- Bottoms 7 R+down
+- Bottoms 8 ZL+A
+- Bottoms 9 ZL+B
+- Bottoms 10 ZL+X
+- Bottoms 11 ZL+Y
+- Bottoms 12 ZL+left
+- Bottoms 13 ZL+up
+- Bottoms 14 ZL+right
+- Bottoms 15 ZL+down
+- Bottoms 16 ZR+A
+- Bottoms 17 ZR+B
+- Bottoms 18 ZR+X
+- Bottoms 19 ZR+Y
+- Caps 1 L+A
+- Caps 2 L+B
+- Caps 3 L+X
+- Caps 4 L+Y
+- Caps 5 L+left
+- Caps 6 L+up
+- Caps 7 L+right
+- Caps 8 L+down
+- Caps 9 R+A
+- Caps 10 R+B
+- Caps 11 R+X
+- Caps 12 R+Y
+- Caps 13 R+left
+- Helmets 1 R+up
+- Helmets 2 R+right
+- Helmets 3 R+down
+- Helmets 4 ZL+A
+- Helmets 5 ZL+B
+- Helmets 6 ZL+X
+- Shoes 1 ZL+Y
+- Shoes 2 ZL+left
+- Shoes 3 ZL+up
+- Shoes 4 ZL+right
+- Shoes 5 ZL+down
+- Shoes 6 ZR+A
+- Shoes 7 ZR+B
+- Shoes 8 ZR+X
+- Shoes 9 ZR+Y
+- Shoes 10 ZR+left
+- Shoes 11 ZR+up
+- Shoes 12 ZR+right
+- Dresses 1 L+A
+- Dresses 2 L+B
+- Dresses 3 L+X
+- Dresses 4 L+Y
+- Dresses 5 L+left
+- Dresses 6 L+up
+- Dresses 7 L+right
+- Dresses 8 L+down
+- Dresses 9 R+A
+- Dresses 10 R+B
+- Dresses 11 R+X
+- Dresses 12 R+Y
+- Dresses 13 R+left
+- Dresses 14 R+up
+- Dresses 15 R+right
+- Dresses 16 R+down
+- Dresses 17 ZL+A
+- Dresses 18 ZL+B
+- Dresses 19 ZL+X
+- Dresses 20 ZL+Y
+- Dresses 21 ZL+left
+- Dresses 22 ZL+up
+- Dresses 23 ZL+right
+- Socks 1 ZL+down
+- Socks 2 ZR+A
+- Socks 3 ZR+B
+- Socks 4 ZR+X
+- Socks 5 ZR+Y
+- Socks 6 ZR+left
+- Socks 7 ZR+up
+- Socks 8 ZR+right
+- Socks 9 ZR+down
+- Tops 1 L+A
+- Tops 2 L+B
+- Tops 3 L+X
+- Tops 4 L+Y
+- Tops 5 L+left
+- Tops 6 L+up
+- Tops 7 L+right
+- Tops 8 L+down
+- Tops 9 R+A
+- Tops 10 R+B
+- Tops 11 R+X
+- Tops 12 R+Y
+- Tops 13 R+left
+- Tops 14 R+up
+- Tops 15 R+right
+- Tops 16 R+down
+- Tops 17 ZL+A
+- Tops 18 ZL+B
+- Tops 19 ZL+X
+- Tops 20 ZL+Y
+- Tops 21 ZL+left
+- Tops 22 ZL+up
+- Tops 23 ZL+right
+- Tops 24 ZL+down
+- Tops 25 ZR+A
+- Tops 26 ZR+B
+- Tops 27 ZR+X
+- Tops 28 ZR+Y
+- MasterCode
+- P2 Text to Slot 1 (X+D-Pad Right: Item ID\|X + D-Pad Left: Modifier)
+- P2 1-8 tools
+- P2 9-20 resources
+- Text to Slot 1 (X+D-Pad Right: Item ID\|X + D-Pad Left: Modifier)
+- 10/10 Power (No Decrease)
+- P2 Empty 1-8
+- P2 99k Bells, Gold, Outdoor Utilities
+- P2 All Fruits x10
+- P2 All Materials x30
+- P2 \#1 flowers plant
+- P2 \#2 flower plant
+- P2 Insects 1 L+A
+- P2 Insects 2 L+B
+- P2 Fishs 1 L+X
+- P2 Fishs 2 L+Y
+- P2 Fossils 1 R+A
+- P2 Fossils 2 R+B
+- Furniture 1 L+A
+- Furniture 2 L+B
+- Furniture 3 L+X
+- Furniture 4 L+Y
+- Furniture 5 L+left
+- Furniture 6 L+up
+- Furniture 7 L+right
+- Furniture 8 L+down
+- Furniture 9 R+A
+- Furniture 10 R+B
+- Furniture 11 R+X
+- Furniture 12 R+Y
+- Furniture 13 R+left
+- Furniture 14 R+up
+- Furniture 15 R+right
+- Furniture 16 R+down
+- Furniture 17 Plus+A
+- Furniture 18 Plus+B
+- Furniture 19 Plus+X
+- Furniture 20 Plus+Y
+- Furniture 21 Plus+left
+- Movement Speed x4 Hold B
+- Walk through Walls Hold L
+- 10/10 Power R+A
+- New Shovel in slot 1 (R+x)
+- New axe in slot 2 (R+X)
+- New net slot 3 (R+X)
+- New Rod slot 4 (R+X)
+- Give 100 Turnips in slot 27 (mash all of top buttons + Y
+- Give 99k bells in slot 30 (ZR)
+- Give 100 Turnips in slot 27 (L+ZR)
+- Raymond on Mystery Island ZL+ZR
+- Slot 1 NMTx10 (1.2.0)
+- Slot 2 NMTx10 (1.2.0)
+- Slot 3 GOLD NUGGETSX30 (1.2.0)
+- Slot 4 GOLD NUGGETSX30 (1.2.0)
+- Slot 5 GOLD WATERING CAN (1.2.0)
+- Slot 6 GOLDEN AXE(1.2.0)
+- Slot 7 GOLDEN SHOVEL(1.2.0)
+- Slot 8 GOLDEN FISHING ROD(1.2.0)
+- Slot 9 GOLDEN NET(1.2.0)
+- Slot 10 GOLDEN SLING SHOT(1.2.0)
+- Slot 11 GOLDEN WAND(1.2.0)
+- Furniture 17 ZL+A
+- Furniture 18 ZL+B
+- Furniture 19 ZL+X
+- Furniture 20 ZL+Y
+- Furniture 21 ZL+left
+- Furniture 22 ZL+up
+- Furniture 23 ZL+right
+- Furniture 24 ZL+down
+- Furniture 25 ZR+A
+- Furniture 26 L+A
+- Furniture 27 L+B
+- Furniture 28 L+X
+- Furniture 29 L+Y
+- Furniture 30 L+left
+- Furniture 31 L+up
+- Furniture 32 L+right
+- Furniture 33 L+down
+- Furniture 34 R+A
+- Furniture 35 R+B
+- Furniture 36 R+X
+- Furniture 37 R+Y
+- Furniture 38 R+left
+- Furniture 39 R+up
+- Furniture 40 R+right
+- Furniture 41 R+down
+- Furniture 42 ZL+A
+- Furniture 43 ZL+B
+- Furniture 44 ZL+X
+- Furniture 45 ZL+Y
+- Furniture 46 ZL+left
+- Furniture 47 ZL+up
+- Furniture 48 ZL+right
+- Furniture 49 ZL+down
+- Furniture 50 ZR+A
+- Furniture 51 L+A
+- Furniture 52 L+B
+- Furniture 53 L+X
+- Furniture 54 L+Y
+- Furniture 55 L+left
+- Furniture 56 L+up
+- Furniture 57 L+right
+- Furniture 58 L+down
+- Furniture 59 R+A
+- Furniture 60 R+B
+- Furniture 61 R+X
+- Furniture 62 R+Y
+- Furniture 63 R+left
+- Furniture 64 R+up
+- Furniture 65 R+right
+- Furniture 66 R+down
+- Furniture 67 ZL+A
+- Furniture 68 ZL+B
+- Furniture 69 ZL+X
+- Furniture 70 ZL+Y
+- Furniture 71 ZL+left
+- Furniture 72 ZL+up
+- Furniture 73 ZL+right
+- Furniture 74 ZL+down
+- Furniture 75 ZR+A
+- Furniture 76 L+A
+- Furniture 77 L+B
+- Furniture 78 L+X
+- Furniture 79 L+Y
+- Furniture 80 L+left
+- Furniture 81 L+up
+- Furniture 82 L+right
+- Furniture 83 L+down
+- Furniture 84 R+A
+- Furniture 85 R+B
+- Furniture 86 R+X
+- Furniture 87 R+Y
+- Furniture 88 R+left
+- Furniture 89 R+up
+- Furniture 90 R+right
+- Furniture 91 R+down
+- Furniture 92 ZL+A
+- Furniture 93 ZL+B
+- Furniture 94 ZL+X
+- Furniture 95 ZL+Y
+- Furniture 96 ZL+left
+- Furniture 97 ZL+up
+- Furniture 98 ZL+right
+- Furniture 99 ZL+down
+- Furniture 100 ZR+A
+- Furniture 101 L+A
+- Furniture 102 L+B
+- Furniture 103 L+X
+- Furniture 104 L+Y
+- Furniture 105 L+left
+- Furniture 106 L+up
+- Furniture 107 L+right
+- Furniture 108 L+down
+- Furniture 109 R+A
+- Furniture 110 R+B
+- Furniture 111 R+X
+- Furniture 112 R+Y
+- Furniture 113 R+left
+- Furniture 114 R+up
+- Furniture 115 R+right
+- Furniture 116 R+down
+- Furniture 117 ZL+A
+- Furniture 118 ZL+B
+- Furniture 119 ZL+X
+- Furniture 120 ZL+Y
+- Furniture 121 ZL+left
+- Furniture 122 ZL+up
+- Furniture 123 ZL+right
+- Speed Up (Hold B)
+- Edit Mode
+- Change Money
+- All Tool recipes 7 (press L+A)
+- Slot40 Always Empty
+- Slot01 Helmet (L+B)
+- Slot01 99,000Bells
+- Slot01 Axe unbreakable
+- Slot01 Stone Axe unbreakable
+- Slot02 Fishing Rod unbreakable
+- Slot03 Shove unbreakablel
+- Slot04 Slingshot unbreakable
+- Slot05 Watering Can unbreakable
+- Slot06 Net unbreakable
+- Slot 01 Gold Axe
+- Slot 02 Gold Rod
+- Slot 03 Gold Net
+- Slot 04 Gold Shovel
+- Slot 05 Gold Slingshot
+- Slot 06 Gold Watering Can
+- Slot 07 Gold Wand
+- Slot 08 ladder
+- Slot 09 Vaulting Pole
+- Slot 10 Tree Branches
+- Slot 11 Bamboo Piece
+- Slot 12 Softwood
+- Slot 13 Wood
+- Slot 14 Hardwood
+- Slot 15 Acorn
+- Slot 16 Pine Cone
+- Slot 17 Young Spring Bamboo
+- Slot 18 Stone
+- Slot 19 Gold Ore
+- Slot 20 Iron Ore
+- Slot 21 Clay
+- Slot 22 Star Fragment
+- Slot 23 Large Star Fragment
+- Slot 24 Capricorn Fragment
+- Slot 25 Aquarius Fragment
+- Slot 26 Pisces Fragment
+- Slot 27 Aries Fragment
+- Slot 28 Taurus Fragment
+- Slot 29 Gemini Fragment
+- Slot 30 Cancer Fragment
+- Slot 31 Leo Fragment
+- Slot 32 Virgo Fragment
+- Slot 33 Libra Fragment
+- Slot 34 Scorpio Fragment
+- Slot 35 Sagittarius Fragment
+- Slot 36 Nook Ticket
+- Slot 37 Nook Ticket
+- Slot 38 Nook Ticket
+- Slot 39 Nook Ticket
+- Slot 40 Nook Ticket
+- All Easter DIY Recipes
+- All Wedding Items L+A
+- All Real Paintings L+B
+- All Fake Paintings L+X
+- All Real Sculptures L+Y
+- All Fake Sculptures L+left
+- Fossils 1 L+Up
+- Fossils 2 L+right
+- All EASTER EGGS X 30 SLOTS 1 - 6
+- All EASTER EGGS DIYS SLOTS 1 - 40
+- Axe & Other Tools L+A
+- Fishing rods L+B
+- Wands L+X
+- Nets L+Y
+- Shovels L+left
+- Slingshots L+up
+- Watering cans L+right
+- Judy on Mystery Island
+- Raymond on Mystery Island
+- Audie on Mystery Island
+- Shep on Mystery Island
+- Rodney on Mystery Island
+- Whitney on Mystery Island
+- Slot 1 Nook Miles Ticket x10
+- Balloon Invert Direction (Hold L)
+- Change Island To Northern Hemisphere (save & restart game)
+- Change Island To Southern Hemisphere (save & restart game)
+- CamRotateOut(L+RPAD) - Enable this one only outside
+- CamRotateIn(L+RPAD) - Enable this one "only" inside
+- camo cat, katana, and pagoda (Plus+A)
+- Slot 1 Item x30
+- Slot 1 Item x50
+- Ankha Cat on Mystery Island
+- Raymond Cat on Mystery Island
+- Judy Cub on Mystery Island
+- Stitches Cub on Mystery Island
+- Beau Deer on Mystery Island
+- Diana Deer on Mystery Island
+- Fauna Deer on Mystery Island
+- Sherb Goat on Mystery Island
+- Julian Horse/Unicorn on Mystery Island
+- Marina Octopus on Mystery Island
+- Zucker Octopus on Mystery Island
+- Merengue Rhino on Mystery Island
+- Dom Sheep on Mystery Island
+- Marshal Squirrel on Mystery Island
+- Audie Wolf on Mystery Island
+- Whitney Wolf on Mystery Island
+- Coco Haniwa Rabbit on Mystery Island
+- Lucky Mummy Dog on Mystery Island
+- Nook Shopping to Slot 01 (Press Y)
+- Animation Speed x2
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x0.1
+- Furniture 1 L+A
+- Furniture 2 L+B
+- Furniture 3 L+X
+- Furniture 4 L+Y
+- Furniture 5 L+left
+- Furniture 6 L+up
+- Furniture 7 L+right
+- Furniture 8 L+down
+- Furniture 9 R+A
+- Furniture 10 R+B
+- Furniture 11 R+X
+- Furniture 12 R+Y
+- Furniture 13 R+left
+- Furniture 14 R+up
+- Furniture 15 R+right
+- Furniture 16 R+down
+- All Real Paintings(Plus + A)
+
+</details>
+
+## 2768322A8F2F45F1
+
+Credits: Arch9SK7 & SkyQueen
+
+<details><summary>16 cheats</summary>
+
+- Walk Through Walls Hold L
+- Animation Speed x5
+- Speed x4
+- Speed x3
+- Animation Speed x2
+- Animation Speed x1
+- Speed x2
+- Animation Speed x50
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Max Stamina
+- Duplicate 1 to 40 press ZR
+- Unlock all Reactions 1.11.0
+
+</details>
+
+## 3068F51723DC1A67
+
+Credits: Els - Tools, Cap, Umbrellas, Shell, Craft Material and random items like Slopes or Bridges
+
+<details><summary>115 cheats</summary>
+
+- 99k Bells & Gold/Outdoor Utilities
+- All Fruits x10
+- All Materials x30
+- Fish Bait x10 Slot 1&2
+- All Easter DIY Recipes
+- All Gold DIY Recipes
+- Bells will not deplete
+- Miles will not deplete
+- Bells/Miles x4
+- Bells/Miles x8
+- Bells/Miles x16
+- Bells/Miles x32
+- Bells/Miles x1 (Original)
+- Movement Speed x1
+- Movement Speed x2
+- Movement Speed x3
+- Movement Speed x4
+- Walk through Walls (Hold L)
+- Slot 1-6 Normal Tools + Unbreakable
+- Slot 1 Item x10
+- Slot 2 Item x10
+- Slot 3 Item x10
+- Slot 4 Item x10
+- Slot 5 Item x10
+- Slot 6 Item x10
+- Slot 7 Item x10
+- Slot 8 Item x10
+- Slot 9 Item x10
+- Slot 10 Item x10
+- Slot 11 Item x10
+- Slot 12 Item x10
+- Slot 13 Item x10
+- Slot 14 Item x10
+- Slot 15 Item x10
+- Slot 16 Item x10
+- Slot 17 Item x10
+- Slot 18 Item x10
+- Slot 19 Item x10
+- Slot 20 Item x10
+- 鱸魚 Bass Chance 0%
+- 黄金河虎 Dorado All-Year/High Appear Chance
+- 龍睛金魚 Pop-eyed Goldfish All-Year/High Chance
+- 花羔紅點鮭 Char All-Year/High Chance
+- 遠東哲羅魚 Stringfish All-Year/High Chance
+- 雀鱔 Gar All-Year/High Chance
+- 骨舌魚 Arowana All-Year/High Chance
+- 巨骨舌魚 Arapaima All-Year/High Chance
+- 恩氏多鰭魚 Saddled Bichir All-Year/High Chance
+- 蘭壽金魚 Ranchu Goldfish All-Year/High Chance
+- 鬥魚 Betta All-Year/High Chance
+- 翻車魚 Ocean Sunfish All-Year/High Chance
+- 鯨鯊 Whaleshark All-Year/High Chance
+- 鮪魚 Tuna All-Year/High Chance
+- 旗魚 Blue Marlin All-Year/High Chance
+- 白面弄魚 Giant Trevally All-Year/High Chance
+- 鬼頭刀 Mahi-Mahi All-Year/High Chance
+- 鯊魚 Great White Shark All-Year/High Chance
+- 雙鬢鯊 Hammerhead Shark All-Year/High Chance
+- 鋸鯊 Sawshark All-Year/High Chance
+- 鰩魚 Ray All-Year/High Chance
+- 吸盤魚 Suckerfish All-Year/High Chance
+- 皇帶魚 Oarfish All-Year/High Chance
+- 太平洋桶眼魚 Barreleye All-Year/High Chance
+- 矛尾魚 Coelacanth All-Year/High Chance
+- 五彩鰻 Ribbon Eel All-Year/High Chance
+- 裸胸鱔 Moray Eel All-Year/High Chance
+- Slot 40 Nook Ticket (L+B)
+- Slot 23 Large Star Fragment (L+B)
+- Slot 39 Nook Ticket (L+B)
+- Slot 21 Clay (L+B)
+- Slot 28 Taurus Fragment (L+B)
+- Event Items L+left
+- Slot 05 Gold Slingshot (L+B)
+- Slot 22 Star Fragment (L+B)
+- Slot 13 Wood (L+B)
+- Slot 02 Gold Rod (L+B)
+- Slot 33 Libra Fragment (L+B)
+- Slot 08 ladder (L+B)
+- Slot 06 Gold Watering Can (L+B)
+- Slot 17 Young Spring Bamboo (L+B)
+- Crafting Material L+Y
+- Slot 27 Aries Fragment (L+B)
+- Slot 04 Gold Shovel (L+B)
+- All Tool recipes 7(press L+A ARCH9SK7 CODE)
+- Slot 19 Gold Ore (L+B)
+- Slot 18 Stone (L+B)
+- Slot 09 Vaulting Pole (L+B)
+- Items 3 / Slopes / Bridges L+down
+- Slot 11 Bamboo Piece (L+B)
+- Slot 36 Nook Ticket (L+B)
+- Umbrella 2 / Shells L+X
+- Slot 20 Iron Ore (L+B)
+- Slot 07 Gold Wand (L+B)
+- Slot 32 Virgo Fragment (L+B)
+- Slot 24 Capricorn Fragment (L+B)
+- Items 2 L+right
+- Slot 10 Tree Branches (L+B)
+- Slot 29 Gemini Fragment (L+B)
+- Slot 34 Scorpio Fragment (L+B)
+- Slot 31 Leo Fragment (L+B)
+- Slot 12 Softwood (L+B)
+- Umbrella 1 L+B
+- Slot 26 Pisces Fragment (L+B)
+- Slot 37 Nook Ticket (L+B)
+- Slot 15 Acorn (L+B)
+- Slot 14 Hardwood (L+B)
+- Slot 25 Aquarius Fragment (L+B)
+- Slot 03 Gold Net (L+B)
+- Slot 38 Nook Ticket (L+B)
+- Slot 16 Pine Cone (L+B)
+- Tools / Cap L+A
+- Slot 35 Sagittarius Fragment (L+B)
+- Slot 01 Gold Axe (L+B)
+- Items 1 L+up
+- Slot 30 Cancer Fragment (L+B)
+
+</details>
+
+## 36EEBA0C26F14216
+
+Credits: ARCH9SK7, AC Modding Hub
+
+<details><summary>193 cheats</summary>
+
+- Duplicate Slot 01 to 02-40 Press LS
+- NMT x400, (ZL+ZR)
+- Gold Nuggets x1200, (ZL+ZR)
+- Empty Pockets (DPAD UP + PLUS)
+- Text to Slot 1 (X+D-Pad Right: Item ID\|X + D-Pad Left: Modifier)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Empty Pockets / Poches Vides
+- Golden tools & DIY
+- Materials / Matériaux 1
+- Materials / Matériaux 2
+- Nook miles tickets
+- Royal crown / Couronne royale
+- Turkey Day / Fete du partage
+- Christmas / Noel 1
+- Christmas / Noel 2
+- Christmas / Noel 3
+- Wrapping paper / Papier cadeau
+- New Year / Nouvel an
+- Diving / Plongée
+- Fireworks-show / Artifice
+- Party / Fete
+- Birthday / Anniversaire
+- Mermaid / Sirène
+- Pirate
+- Wedding / Mariage 1
+- Wedding / Mariage 2
+- Halloween 1
+- Halloween 2
+- Halloween 3
+- Halloween 4
+- Golden Tools
+- All Fences and Gold tools, 50x
+- Materials
+- TURKEY DAY DIYS
+- Fourniture 1 L+A
+- Fourniture 2 L+B
+- Fourniture 3 L+X
+- Fourniture 4 L+Y
+- Fourniture 5  L+Left / L+Gauche
+- Fourniture 6  L+Up / L+Haut
+- Fourniture 7 L+Right / L+Droit
+- Fourniture 8 L+Down / L+Bas
+- Fourniture 9 R+A
+- Fourniture 10 R+B
+- Fourniture 11 R+X
+- Fourniture 12 R+Y
+- Fourniture 13 R+Left / R+Gauche
+- Fourniture 14 R+Up / R+Haut
+- Fourniture 15 R+Right / R+Droit
+- Fourniture 16 R+Down / R+Bas
+- Fourniture 17 ZL+A
+- Fourniture 18 ZL+B
+- Fourniture 19 ZL+X
+- Fourniture 20 ZL+Y
+- Fourniture 21 ZL+Left / ZL+Gauche
+- Fourniture 22 ZL+Up / ZL+Haut
+- Fourniture 23 ZL+Right / ZL+Droit
+- Fourniture 24 ZL+Down / ZL+Bas
+- Fourniture 25 ZR+A
+- Fourniture 26 L+A
+- Fourniture 27 L+B
+- Fourniture 28 L+X
+- Fourniture 29 L+Y
+- Fourniture 30  L+Left / L+Gauche
+- Fourniture 31  L+Up / L+Haut
+- Fourniture 32 L+Right / L+Droit
+- Fourniture 33 L+Down / L+Bas
+- Fourniture 34 R+A
+- Fourniture 35 R+B
+- Fourniture 36 R+X
+- Fourniture 37 R+Y
+- Fourniture 38 R+Left / R+Gauche
+- Fourniture 39 R+Up / R+Haut
+- Fourniture 40 R+Right / R+Droit
+- Fourniture 41 R+Down / R+Bas
+- Fourniture 42 ZL+A
+- Fourniture 43 ZL+B
+- Fourniture 44 ZL+X
+- Fourniture 45 ZL+Y
+- Fourniture 46 ZL+Left / ZL+Gauche
+- Fourniture 47 ZL+Up / ZL+Haut
+- Fourniture 48 ZL+Right / ZL+Droit
+- Fourniture 49 ZL+Down / ZL+Bas
+- Fourniture 50 ZR+A
+- Fourniture 51 L+A
+- Fourniture 52 L+B
+- Fourniture 53 L+X
+- Fourniture 54 L+Y
+- Fourniture 55  L+Left / L+Gauche
+- Fourniture 56  L+Up / L+Haut
+- Fourniture 57 L+Right / L+Droit
+- Fourniture 58 L+Down / L+Bas
+- Fourniture 59 R+A
+- Fourniture 60 R+B
+- Fourniture 61 R+X
+- Fourniture 62 R+Y
+- Fourniture 63 R+Left / R+Gauche
+- Fourniture 64 R+Up / R+Haut
+- Fourniture 65 R+Right / R+Droit
+- Fourniture 66 R+Down / R+Bas
+- Fourniture 67 ZL+A
+- Fourniture 68 ZL+B
+- Fourniture 69 ZL+X
+- Fourniture 70 ZL+Y
+- Fourniture 71 ZL+Left / ZL+Gauche
+- Fourniture 72 ZL+Up / ZL+Haut
+- Fourniture 73 ZL+Right / ZL+Droit
+- Fourniture 74 ZL+Down / ZL+Bas
+- Fourniture 75 ZR+A
+- Fourniture 76 L+A
+- Fourniture 77 L+B
+- Fourniture 78 L+X
+- Fourniture 79 L+Y
+- Fourniture 80  L+Left / L+Gauche
+- Fourniture 81  L+Up / L+Haut
+- Fourniture 82 L+Right / L+Droit
+- Fourniture 83 L+Down / L+Bas
+- Fourniture 84 R+A
+- Fourniture 85 R+B
+- Fourniture 86 R+X
+- Fourniture 87 R+Y
+- Fourniture 88 R+Left / R+Gauche
+- Fourniture 89 R+Up / R+Haut
+- Fourniture 90 R+Right / R+Droit
+- Fourniture 91 R+Down / R+Bas
+- Fourniture 92 ZL+A
+- Fourniture 93 ZL+B
+- Fourniture 94 ZL+X
+- Fourniture 95 ZL+Y
+- Fourniture 96 ZL+Left / ZL+Gauche
+- Fourniture 97 ZL+Up / ZL+Haut
+- Fourniture 98 ZL+Right / ZL+Droit
+- Fourniture 99 ZL+Down / ZL+Bas
+- Fourniture 100 ZR+A
+- Fourniture 101 L+A
+- Fourniture 102 L+B
+- Fourniture 103 L+X
+- Fourniture 104 L+Y
+- Fourniture 105  L+Left / L+Gauche
+- Fourniture 106  L+Up / L+Haut
+- Fourniture 107 L+Right / L+Droit
+- Fourniture 108 L+Down / L+Bas
+- Fourniture 109 R+A
+- Fourniture 110 R+B
+- Fourniture 111 R+X
+- Fourniture 112 R+Y
+- Fourniture 113 R+Left / R+Gauche
+- Fourniture 114 R+Up / R+Haut
+- Fourniture 115 R+Right / R+Droit
+- Fourniture 116 R+Down / R+Bas
+- Fourniture 117 ZL+A
+- Fourniture 118 ZL+B
+- Fourniture 119 ZL+X
+- Fourniture 120 ZL+Y
+- Fourniture 121 ZL+Left / ZL+Gauche
+- Fourniture 122 ZL+Up / ZL+Haut
+- Fourniture 123 ZL+Right / ZL+Droit
+- DIY / Plan de bricolage 1 L+A
+- DIY / Plan de bricolage 2 L+B
+- DIY / Plan de bricolage 3 L+X
+- DIY / Plan de bricolage 4 L+Y
+- DIY / Plan de bricolage 5  L+Left / L+Gauche
+- DIY / Plan de bricolage 6  L+Up / L+Haut
+- DIY / Plan de bricolage 7 L+Right / L+Droit
+- DIY / Plan de bricolage 8 L+Down / L+Bas
+- DIY / Plan de bricolage 9 R+A
+- DIY / Plan de bricolage 10 R+B
+- DIY / Plan de bricolage 11 R+X
+- DIY / Plan de bricolage 12 R+Y
+- DIY / Plan de bricolage 13 R+Left / R+Gauche
+- DIY / Plan de bricolage 14 R+Up / R+Haut
+- DIY / Plan de bricolage 15 R+Right / R+Droit
+- DIY / Plan de bricolage 16 R+Down / R+Bas
+- Instant Text Speed
+- Max Stamina
+- Animation Speed x1
+- Animation Speed x50
+- Walk Through Walls Hold L
+- Speed x4
+- Speed x2
+- Speed x3
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Instant Text Speed
+- Animation Speed x2
+- Animation Speed x5
+- Upgrade Nooks Cranny
+- Upgrade Ables
+- Change Hemisphere Northern
+- Change Hemisphere Southern
+- Duplicate Slot 01 to 02-20 (ZR + X)
+- Unlock all Reactions 1.6.0
+- Save Slot Teleporter
+
+</details>
+
+## 372C5EA461D03A7D
+
+Credits: rafpoop
+
+<details><summary>149 cheats</summary>
+
+- 2.0.4 - RANDOM ITEMS/FURNITURES - 1 PLAYER
+- S1/10 All Golden Tools
+- S11 99K bells bag
+- S12 NookTickets x10
+- S13/21 All Trees
+- S22/24 Wooden Branch/Bamboo X30
+- S25/27 Soft Wood/Hard Wood/Wood X30
+- S28/29 Gold/Silver nugget X10
+- S30/33 Acorn/Pine Cone/Stone/Clay x30
+- S34/35 Kit DIY
+- S36 Medicine X10
+- S37 Fish Bait X10
+- S38/40 Gold Armor
+- S27/40 All Stars fragments X10
+- S35/40 All Fruits x10
+- S36/40 All Mushrooms x10
+- S01/30 Autumn furniture
+- S33/40 All Bushes
+- S34/40 Bunch of gold objects
+- S1/40 All Flowers Part1 + Shovel
+- S1/16 All Flowers Part 2 + Shovel
+- S1/32 All Fences x50
+- Empty Slots (Zr)
+- 2.0.4 - RANDOM ITEMS/FURNITURES - 2 PLAYERS
+- 2.0.4 - ALL DIY - 1PLAYER
+- S1-40 - DIY PART1
+- S1-40 - DIY PART2
+- S1-40 - DIY PART3
+- S1-40 - DIY PART4
+- S1-40 - DIY PART5
+- S1-40 - DIY PART6
+- S1-40 - DIY PART7
+- S1-40 - DIY PART8
+- S1-40 - DIY PART9
+- S1-40 - DIY PART10
+- S1-40 - DIY PART11
+- S1-40 - DIY PART12
+- S1-40 - DIY PART13
+- S1-40 - DIY PART14
+- S1-40 - DIY PART15
+- S1-40 - DIY PART16
+- S1-40 - DIY PART17
+- S1-40 - DIY PART18
+- S1-40 - DIY PART19
+- S1-40 - DIY PART20
+- S1-40 - DIY PART21
+- S1-40 - DIY PART22
+- S1-40 - DIY PART23
+- S1-4 - DIY PART24
+- 2.0.4 - ALL DIY - 2PLAYERS
+- 2.0.0 /2.0.4 - NEW ITEMS - 1PLAYER
+- S1-40 - NEW ITEMS PART0
+- S1-40 - NEW ITEMS PART1
+- S1-40 - NEW ITEMS PART2
+- S1-40 - NEW ITEMS PART3
+- S1-40 - NEW ITEMS PART4
+- S1-40 - NEW ITEMS PART5
+- S1-40 - NEW ITEMS PART6
+- S1-40 - NEW ITEMS PART7
+- S1-40 - NEW ITEMS PART8
+- S1-40 - NEW ITEMS PART9
+- S1-40 - NEW ITEMS PART10
+- S1-40 - NEW ITEMS PART11
+- S1-40 - NEW ITEMS PART12
+- S1-40 - NEW ITEMS PART13
+- S1-40 - NEW ITEMS PART14
+- S1-40 - NEW ITEMS PART15
+- S1-40 - NEW ITEMS PART16
+- S1-40 - NEW ITEMS PART17
+- S1-40 - NEW ITEMS PART18
+- S1-40 - NEW ITEMS PART19
+- S1-40 - NEW ITEMS PART20
+- S1-40 - NEW ITEMS PART21
+- S1-40 - NEW ITEMS PART22
+- S1-40 - NEW ITEMS PART23
+- S1-40 - NEW ITEMS PART24
+- S1-40 - NEW ITEMS PART25
+- S1-40 - NEW ITEMS PART26
+- S1-40 - NEW ITEMS PART27
+- S1-40 - NEW ITEMS PART28
+- S1-40 - NEW ITEMS PART29
+- S1-40 - NEW ITEMS PART30
+- S1-40 - NEW ITEMS PART31
+- S1-40 - NEW ITEMS PART32
+- S1-40 - NEW ITEMS PART33
+- S1-40 - NEW ITEMS PART34
+- S1-40 - NEW ITEMS PART35
+- S1-40 - NEW ITEMS PART36
+- S1-40 - NEW ITEMS PART37
+- S1-40 - NEW ITEMS PART38
+- S1-40 - NEW ITEMS PART39
+- S1-40 - NEW ITEMS PART40
+- S1-40 - NEW ITEMS PART41
+- S1-40 - NEW ITEMS PART42
+- S1 - NEW ITEMS PART43
+- 2.0.0 /2.0.4 - NEW ITEMS - 2PLAYERS
+- 2.0.4 - WINTER/XMAS ITEMS - 1P
+- = Random Xmas ornaments =
+- S1/39 - Part 1
+- = Illuminated & Winter items / Candles =
+- S1/40 - Part 1
+- = Festive items / Cookies / Frozen treat =
+- = Xmas clothes =
+- S1/18 - Part 2
+- = Frozen Items =
+- S1/37 - Part 2
+- = Kiddy toys =
+- S1/10 - Part 2
+- = Winter/Xmas Wall & Floor =
+- S1/12 - Part 1
+- 2.0.4 - WINTER/XMAS ITEMS - 2P
+- Inventory generator by www.tom.bargains
+- Insects 1, (ZL+ZR)
+- Insects 2, (ZL+ZR)
+- Fish 1, (ZL+ZR)
+- Fish 2, (ZL+ZR)
+- Fossils 1, (ZL+ZR)
+- Fossil 2, (ZL+ZR)
+- Real Paintings, (ZL+ZR)
+- Real Sculptures, (ZL+ZR)
+- Text to Slot 1 (X+D-Pad Right: Item ID\|X + D-Pad Left: Modifier)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Increased Swim Speed+Dive
+- Walk through Walls (Hold L)
+- Moonjump (L)
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Max Poki 999,999
+- 120 FPS
+- Instant Text Speed
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Max Stamina
+- Zero Knockback on Rocks
+- Easy DIY (Requires First Resource x1) 2.0.4
+- Unlock all Reactions + 2.0.4
+- Freeze Time
+- Unfreeze Time
+- Fast Forward Time x2 (L)
+- Fast Forward Time x3 (L)
+- Fast Forward Time x4 (L)
+- Fast Forward Time x5 (L)
+
+</details>
+
+## 3F5E3459BE77E565
+
+Credits: Speak
+
+<details><summary>19 cheats</summary>
+
+- Empty Pockets (Plus+L)
+- Walk Through Walls Hold L
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Speed x2
+- Speed x3
+- Speed x4
+- Gold Tools (L+up)
+- Most Craft Materials
+- All Flowers Watered & Breed Ready (1/2)
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Turnips 999,999,999
+- Max Stamina
+- Unlock all Reactions 1.9.0
+
+</details>
+
+## 747A5B4CBC530AED
+
+Credits: Narem12
+
+<details><summary>133 cheats</summary>
+
+- Inventory generator by www.tom.bargains
+- part 1
+- part 2
+- part 3
+- part 4
+- part 5
+- part 6
+- part 7
+- FOSSILS 1
+- FOSSILS 2
+- no decrease money
+- miles not decreased
+- money/milesx4
+- mney/milesx8
+- money/milesx16
+- money/miles x32
+- money miles return
+- bells don't decrease
+- Ring money / miles rate reduction
+- \# money/miles x100
+- 01\# Speed Up (Press B)
+- 02\# Walk through Walls (Hold L)
+- 03\# money does not decrease
+- money does not decrease (off)
+- 04\# miles does not decreased
+- miles does not decreased (off)
+- 05\# money/miles x100
+- money/miles (off)
+- Itemslot 01 Axe unbreakable
+- Itemslot 01 Stone Axe unbreakable
+- Itemslot 02 Fishing Rod unbreakable
+- Itemslot 03 Shove unbreakablel
+- Itemslot 04 Slingshot unbreakable
+- Itemslot 05 Watering Can unbreakable
+- Itemslot 06 Net unbreakable
+- Itemslot 07 Max Wood
+- Itemslot 08 Max Soft Wood
+- Itemslot 09 Max Hard Wood
+- Itemslot 10 Max Clay Lomps
+- Itemslot 11 Max Stone
+- Itemslot 12 Max Iron Lomps
+- Itemslot 12 Max Gold Lomps
+- Itemslot 12 Max Branches
+- Itemslot 12 x10
+- Itemslot 12 x30
+- Itemslot 12 x50
+- Speed x4 (Hold B)
+- Walk through Walls (Hold L)
+- Max ABD 999,999,999 Bells (Plus + L)
+- Max 999,999 Miles (Plus + L)
+- All GOLD Tool recipes 6(press L+A)
+- Slots 1-40 All tools and craft materials (Plus + A)
+- All Fruits x10 :3 (Plus + D-pad Down)
+- Movement Speed x2 (Hold B)
+- Movement Speed x3 (Hold B)
+- Normal Tools/Unbreakable
+- Slot 1 Item x10
+- Slot 2 Item x10
+- Slot 3 Item x10
+- Slot 4 Item x10
+- Slot 5 Item x10
+- Slot 6 Item x10
+- Slot 7 Item x10
+- Slot 8 Item x10
+- Slot 9 Item x10
+- Slot 10 Item x10
+- Slot 11 Item x10
+- Slot 12 Item x10
+- Slot 13 Item x10
+- Slot 14 Item x10
+- Slot 15 Item x10
+- Slot 16 Item x10
+- Slot 17 Item x10
+- Slot 18 Item x10
+- Slot 19 Item x10
+- Slot 20 Item x10
+- Easy DIY (Requires First Resource Only)
+- Cherry Blossom DIY Recipes (Overwrites First 14 Slots!)
+- Bass Chance 0%
+- Dorado All-Year/High Appear Chance
+- Pop-eyed Goldfish All-Year/High Chance
+- Char All-Year/High Chance
+- Stringfish All-Year/High Chance
+- Gar All-Year/High Chance
+- Arowana All-Year/High Chance
+- Arapaima All-Year/High Chance
+- Saddled Bichir All-Year/High Chance
+- Ranchu Goldfish All-Year/High Chance
+- Betta All-Year/High Chance
+- Ocean Sunfish All-Year/High Chance
+- Whaleshark All-Year/High Chance
+- Tuna All-Year/High Chance
+- Blue Marlin All-Year/High Chance
+- Giant Trevally All-Year/High Chance
+- Mahi-Mahi All-Year/High Chance
+- Great White Shark All-Year/High Chance
+- Hammerhead Shark All-Year/High Chance
+- Sawshark All-Year/High Chance
+- Ray All-Year/High Chance
+- Suckerfish All-Year/High Chance
+- Oarfish All-Year/High Chance
+- Barreleye All-Year/High Chance
+- Coelacanth All-Year/High Chance
+- Ribbon Eel All-Year/High Chance
+- Moray Eel All-Year/High Chance
+- Speed Up x2 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x4 (Press B)
+- Increased Swim Speed+Dive
+- Walk through Walls (Hold L)
+-  Moonjump (L)
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: ML
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Max Poki 999,999
+- 120 FPS
+- Instant Text Speed
+- Animation Speed x1
+- Animation Speed x2
+- Animation Speed x5
+- Animation Speed x50
+- Max Stamina
+- Zero Knockback on Rocks
+- Easy DIY (Requires First Resource x1) 2.0.5
+- Unlock all Reactions + 2.0.5
+- Freeze Time
+- Unfreeze Time
+- Fast Forward Time x2 (L)
+- Fast Forward Time x3 (L)
+- Fast Forward Time x4 (L)
+- Fast Forward Time x5 (L)
+
+</details>
+
+## 7515E5F76D09F8A3
+
+Credits: ACNH\_Gameshark
+
+<details><summary>182 cheats</summary>
+
+- Unused Reaction Wheel Slots 1-8
+- Redd's Appron and Jacket
+- Gold x40 All Slots, (ZL+ZR)
+- NMT x40 All Slots, (ZL+ZR)
+- Text to Slot 1 (X+D-Pad Right: Item ID\|X + D-Pad Left: Modifier)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Empty Pockets (Plus+L)
+- 1.4.0 all new added items (ZL + ZR)
+- 10/10 Stamina
+- Duplicate Slot 01 to 02-40 Press LS
+- Slot 1 Item x10
+- Slot 1 Item x30
+- Slot 1 Item x50
+- Most Craft Materials 1.4.0
+- Pirate
+- Mermaid
+- Diving
+- 1.4.0 Items
+- Art 1
+- Art 2
+- Birthday
+- Party
+- Wall 1
+- Wall 2
+- Wall 3
+- Wall 4
+- Wall 5
+- Wall 6
+- Wall 7
+- Floor 1
+- Floor 2
+- Floor 3
+- Floor 4
+- Floor 5
+- Rug 1
+- Rug 2
+- Rug 3
+- Rug 4
+- 1.4.0 all new added items (ZL + ZR)
+- All Gold Tool DIYS (Plus+B)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Unlock All Reactions
+- Save Slot Teleporter LS save location \|\| RS return to location
+- Walk through walls Hold L
+- Speed X2
+- Speed X3
+- Speed X4
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Unused Reaction Wheel part 1
+- Unusued Reaction Wheel part 2
+- Unused Reaction Wheel part 3
+- Craft: Mermaid Set
+- Craft: Tools Set
+- Craft: Wand Set
+- Craft: Space Furniture Set
+- Craft: Robot Hero Set
+- Craft: Wooden/ Block/Log Furniture Set
+- Craft: Decorations/ Iron/ Outdoor Set
+- Craft: Zen Pillow, Bear, Barrel, Piano, Money
+- Craft: Recycle and Boxes Furniture Set
+- Craft: Ironwood Furniture Set
+- Craft: Gold Furniture Set
+- Craft: Fruit/ Honey Furniture Set
+- Craft: Library Office Furniture Set
+- Craft: Bamboo Furniture Set
+- Craft: Cherry Blossom Set
+- Craft: Easter Furniture Set
+- Craft: Shell Furniture Set
+- Craft: Autumn Furniture Set
+- Frozen/ Festive Funiture Set
+- Craft: Flower Decorations
+- Craft: Windflower Wreath/ Crowns
+- Craft: Mum Wreath/ Crowns
+- Craft: Cosmo Wreath/ Crowns
+- Craft: Tulip Wreath/ Crowns
+- Craft: Rose Wreath/ Crowns
+- Craft: Pansies Wreath/ Crowns
+- Craft: Hyacinth Wreath/ Crowns
+- Craft: Lily Wreath/ Crowns
+- Trees and Bushes 1.4.0
+- MONEY: Royal Crowns (L+R)
+- Gold Tools (L+up)
+- All Flowers Watered & Breed Ready (1/2) 1.4.0
+- All Flowers Watered & Breed Ready (2/2) 1.4.0
+- All Fences, 50x
+- Fish Bait (L+R)
+- Slots 1-10 gold nugget x30 (1.4.0)
+- Slots 1-5 pearl x30 (1.4.0)
+- P2 Text to Slot 1 (X+D-Pad Right: Item ID\|X + D-Pad Left: Modifier)
+- P2 1-8 tools
+- P2 9-20 resourcCes
+- P2 \#1 flowers plant
+- Fossils 1/2
+- Fossils 2/2
+- Creatures 1/7
+- Creatures 2/7
+- Creatures 3/7
+- Creatures 4/7
+- Creatures 5/7
+- Creatures 6/7
+- Creatures 7/7
+- Raymond on Mystery Island
+- Marshal on Mystery Island
+- Judy on Mystery Island
+- Stitches on Mystery Island
+- Bob on Mystery Island
+- Fauna on Mystery Island
+- Apollo on Mystery Island
+- Agent S on Mystery Island
+- Julian on Mystery Island
+- Material + Fragments
+- Construction
+- Tickets & Vouchers
+- Real Art 1/2
+- Real Art 2/2
+- Outfits
+- Outfits \#2
+- Lily of the Valley
+- Royal Crowns (L+R)
+- Roses & LOTV
+- All Clothing Part 1 (ZL+ZR)
+- All Clothing Part 2 (ZL+ZR)
+- All Clothing Part 3 (ZL+ZR)
+- All Clothing Part 4 (ZL+ZR)
+- All Clothing Part 5 (ZL+ZR)
+- All Clothing Part 6 (ZL+ZR)
+- All Clothing Part 7 (ZL+ZR)
+- All Clothing Part 8 (ZL+ZR)
+- All Clothing Part 9 (ZL+ZR)
+- All Clothing Part 10 (ZL+ZR)
+- All Clothing Part 11 (ZL+ZR)
+- All Clothing Part 12 (ZL+ZR)
+- All Clothing Part 13 (ZL+ZR)
+- All Clothing Part 14 (ZL+ZR)
+- All Clothing Part 15 (ZL+ZR)
+- All Clothing Part 16 (ZL+ZR)
+- All Clothing Part 17 (ZL+ZR)
+- All Clothing Part 18 (ZL+ZR)
+- All Clothing Part 19 (ZL+ZR)
+- All Clothing Part 20 (ZL+ZR)
+- All Clothing Part 21 (ZL+ZR)
+- All Clothing Part 22 (ZL+ZR)
+- All Clothing Part 23 (ZL+ZR)
+- All Clothing Part 24 (ZL+ZR)
+- All Clothing Part 25 (ZL+ZR)
+- All Clothing Part 26 (ZL+ZR)
+- All Clothing Part 27 (ZL+ZR)
+- All Clothing Part 28 (ZL+ZR)
+- All Clothing Part 29 (ZL+ZR)
+- All Clothing Part 30 (ZL+ZR)
+- All Clothing Part 31 (ZL+ZR)
+- All Clothing Part 32 (ZL+ZR)
+- All Clothing Part 33 (ZL+ZR)
+- All Clothing Part 34 (ZL+ZR)
+- All Clothing Part 35 (ZL+ZR)
+- All Clothing Part 36 (ZL+ZR)
+- All Clothing Part 37 (ZL+ZR)
+- All Clothing Part 38 (ZL+ZR)
+- All Clothing Part 39 (ZL+ZR)
+- All Clothing Part 40 (ZL+ZR)
+- All Clothing Part 41 (ZL+ZR)
+- All Clothing Part 42 (ZL+ZR)
+- All Clothing Part 43 (ZL+ZR)
+- All Clothing Part 44 (ZL+ZR)
+- All Clothing Part 45 (ZL+ZR)
+- All Clothing Part 46 (ZL+ZR)
+- All Clothing Part 47 (ZL+ZR)
+- All Clothing Part 48 (ZL+ZR)
+- All Clothing Part 49 (ZL+ZR)
+- All Clothing Part 50 (ZL+ZR)
+- Instant text speed
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Change Island To Northern Hemisphere
+- Change Island To Southern Hemisphere
+- Save Slot Teleporter
+
+</details>
+
+## 7FC1BAFF976AECA4
+
+Credits: ZIT866
+
+<details><summary>29 cheats</summary>
+
+- Speed Up
+- Walk through Walls (Hold L)
+- Jump (Hold ZR)
+- no decrease money
+- miles not decreased
+- money/milesx4
+- mney/milesx8
+- money/milesx16
+- money/miles x32
+- money miles return
+- Moon Jump (Hold ZR)
+- Itemslot 1 x30
+- Itemslot 2 x30
+- Itemslot 3 x30
+- Itemslot 1 wood
+- Itemslot 2 Hard wood
+- Itemslot 3 Soft wood
+- Itemslot 1 Claylomps
+- Itemslot 1 Stone
+- Itemslot 1 Iron
+- Itemslot 1 Gold Lumps
+- \# money/miles x100
+- Ring money / miles rate reduction
+- bells don't decrease
+- Itemslot 1 wood
+- Itemslot 1 x30
+- Itemslot 2 Hard wood
+- Itemslot 2 x30
+- Itemslot 3 Soft wood
+
+</details>
+
+## 8379D9E90FF19B0F
+
+Credits: SkyQueen
+
+<details><summary>16 cheats</summary>
+
+- Instant Text Speed
+- Nook Shopping App to Empty Slot (Minus)
+- Walk Through Walls Hold L
+- Speed x2
+- Speed x3
+- Speed x4
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Max Stamina
+- Unlock all Reactions 1.10.0
+
+</details>
+
+## 8C81A85AA4C1990B
+
+Credits: DarkLoki / Loki Hayabusa
+
+<details><summary>28 cheats</summary>
+
+- Empty Pockets, (ZL+ZR)
+- NMT x40, (ZL+ZR)
+- 99K Bells Bag, (ZL+ZR)
+- Insects 1, (ZL+ZR)
+- Insects 2, (ZL+ZR)
+- Fish 1, (ZL+ZR)
+- Fish 2, (ZL+ZR)
+- Fossils 1, (ZL+ZR)
+- Fossil 2, (ZL+ZR)
+- Real Paintings, (ZL+ZR)
+- Real Sculptures, (ZL+ZR)
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Walk through Walls (Hold L)
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Instant Text Speed
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Max Stamina
+- Easy DIY (Requires First Resource x1) 2.0.1
+- Unlock all Reactions + 2.0.1
+
+</details>
+
+## 8F2CB7A9774959C8
+
+Credits: Arch9SK7
+
+<details><summary>55 cheats</summary>
+
+- Restore Code (Use after unchecking any cheats below)
+- Speed/Movement
+- № 1. Walk through Walls
+- № 2. Speed Up x4 (Press B)
+- № 3. Speed Up x3 (Press B)
+- № 4. Speed Up x2 (Press B)
+- № 5. Increased Swim Speed+Dive
+- Speed/Movement
+- Text-to-Cheat
+- № 6. Nook Shopping App to Empty Slot (Minus)
+- № 7. furniture you touch to empty slot (Minus)
+- № 8. Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left
+- Text-to-Cheat
+- Currency
+- № 9. Max ABD 999,999,999
+- №10. Max Nook Miles 9,999,999
+- №11. Max Poki 999,999
+- №12. Max Pocket bells 999,999
+- №13. Max Hotel Tickets
+- Currency
+- Animation
+- №14. 30 fps
+- №15. 60 fps
+- №16. 120 fps
+- №17. Instant Text Speed
+- Animation
+- Uncategorized
+- №18. Max Stamina
+- №19. Zero Knockback on Rocks
+- №20. Unlock all Reactions + 3.0.0
+- Uncategorized
+- Time Manipulation
+- №21. Freeze time
+- №22. Unfreeze time
+- №23. Fast Forward Time x2 (L)
+- №24. Fast Forward Time x3 (L)
+- №25. Fast Forward Time x4 (L)
+- №26. Fast Forward Time x5 (L)
+- Time Manipulation
+- № 5. Increased Swim Speed+Dive
+- № 6. Nook Shopping App to Empty Slot (Minus)
+- № 7. furniture you touch to empty slot (Minus)
+- № 8. Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left
+- № 9. Max ABD 999,999,999
+- №10. Max Nook Miles 9,999,999
+- №11. Max Poki 999,999
+- №12. Max Pocket bells 999,999
+- №13. Max Hotel Tickets
+- №14. 30 fps
+- №15. 60 fps
+- №16. 120 fps
+- №17. Instant Text Speed
+- №18. Max Stamina
+- №19. Zero Knockback on Rocks
+- №20. Unlock all Reactions + 3.0.0
+
+</details>
+
+## 9429FC5202937D7F
+
+<details><summary>95 cheats</summary>
+
+- Save Slot Teleporter
+- Unused Reaction Wheel(Plus+A)
+- Unused Reaction Wheel 2 (Plus+A)
+- Unused Reaction Wheel 3 (Plus+A)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Duplicate Slot 01 to 02-40 Press LS
+- Max speed x4 (Hold B)
+- Max speed x3 (Hold B)
+- Max speed x2 (Hold B)
+- Animation Speed x2
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x0.1
+- Walk Through Walls (Hold L)
+- Always Max Energy
+- Max Bells all Slots (Plus + B)
+- All Wedding Items (Plus + A)
+- Slot 1-40 Empty
+- All Art legit only \~ Part 1
+- All Art legit only \~ Part 2
+- All Gold Tool DIYS (Plus+B)
+- Insects 1 L+A
+- Insects 2 L+B
+- Fishs 1 L+X
+- Fishs 2 L+Y
+- Fossils 1 R+A
+- Fossils 2 R+B
+- Slot 1 Streetlamp Green
+- Slot 1 Streetlamp Brown
+- Slot 1 Streetlamp White
+- Slot 1 Streetlamp Black
+- ALL TOOL
+- MATERIAL
+- ALL CORAL
+- FRAGMMENT AND SPRING(press A+L)
+- all fence
+- Mush set (L + R + A)
+- ALL MATERIAL
+- japan Decoration(press L+D-pad Left)
+- Gymnastic
+- Instrument Music
+- All Iron Furniture
+- wedding item
+- 10x fruit
+- Empty Pockets (Plus+L)
+- All Fences, 50x
+- NMT x40, (ZL+ZR)
+- Gold Tools(L+up)
+- Trees and Bushes
+- MONEY: Royal Crowns (L+R)
+- Craft: Tools Set
+- Craft: Wand Set
+- Craft: Space Furniture Set
+- Craft: Robot Hero Set
+- Craft: Wooden/ Block/Log Furniture Set
+- Craft: Decorations/ Iron/ Outdoor Set
+- Craft: Zen Pillow, Bear, Barrel, Piano, Money
+- Craft: Recycle and Boxes Furniture Set
+- Craft: Ironwood Furniture Set
+- Craft: Gold Furniture Set
+- Craft: Fruit/ Honey Furniture Set
+- Craft: Library Office Furniture Set
+- Craft: Bamboo Furniture Set
+- Craft: Cherry Blossom Set
+- Craft: Easter Furniture Set
+- Craft: Shell Furniture Set
+- Craft: Autumn Furniture Set
+- Frozen/ Festive Funiture Set
+- Craft: Flower Decorations
+- Craft: Windflower Wreath/ Crowns
+- Craft: Mum Wreath/ Crowns
+- Craft: Cosmo Wreath/ Crowns
+- Craft: Tulip Wreath/ Crowns
+- Craft: Rose Wreath/ Crowns
+- Craft: Pansies Wreath/ Crowns
+- Craft: Hyacinth Wreath/ Crowns
+- Craft: Lily Wreath/ Crowns
+- All Flowers Watered & Breed Ready (L+LS) (1/2)
+- All Flowers Watered & Breed Ready (L+RS) (2/2)
+- Bells / Miles will not deplete
+- Bells / Miles will not deplete off
+- Bells / Miles x32
+- Bells / Miles Normal
+- Fast Forward Time x2 (L)
+- Fast Forward Time x3 (L)
+- Fast Forward Time x4 (L)
+- Fast Forward Time x5 (L)
+- Nook Shopping App to Empty Slot (Press Y FAST)
+- Change Island To Northern Hemisphere
+- Change Island To Southern Hemisphere
+- 10/10 Power
+- Lily-of-the-Valleys
+- Fish Bait Maxed (LS aka L3)
+- Easy DIY (1st item needed)
+- Animation Speed x1
+
+</details>
+
+## A210C7E78216E42B
+
+Credits: Myself, with use of the Animal Crossing New Horizons editor
+
+<details><summary>254 cheats</summary>
+
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Empty Pockets (Plus+L)
+- Duplicate Slot 01 to 02-20 (ZR+X)
+- Slot 1 Item x10
+- Slot 1 Item x30
+- Slot 1 Item x50
+- Instant text speed
+- Speed X2
+- Speed X3
+- Nook Shopping App to Empty Slot (Minus)
+- Furniture you touching to Empty Slot (Minus)
+- Fitting Room All to Storage
+- Save Slot Teleporter 1.5.0
+- Unlock all Reactions
+- Slot 1 Item x10
+- Gold Tools (L+up)
+- NMT x40, (ZL+ZR)
+- MONEY: Royal Crowns (L+R)
+- Empty Pockets (Plus+L)
+- All Fences and Gold tools, 50x
+- Slots 1-5 fish bait x10
+- Slots 1-5 Large Star Frags x10
+- star frags x200
+- gold nuggets x30
+- Halloween 1
+- Halloween 2
+- Halloween 3
+- Fourniture 1 L+A
+- Fourniture 2 L+B
+- Fourniture 3 L+X
+- Fourniture 4 L+Y
+- Fourniture 5  L+Left / L+Gauche
+- Fourniture 6  L+Up / L+Haut
+- Fourniture 7 L+Right / L+Droit
+- Fourniture 8 L+Down / L+Bas
+- Fourniture 9 R+A
+- Fourniture 10 R+B
+- Fourniture 11 R+X
+- Fourniture 12 R+Y
+- Fourniture 13 R+Left / R+Gauche
+- Fourniture 14 R+Up / R+Haut
+- Fourniture 15 R+Right / R+Droit
+- Fourniture 16 R+Down / R+Bas
+- Fourniture 17 ZL+A
+- Fourniture 18 ZL+B
+- Fourniture 19 ZL+X
+- Fourniture 20 ZL+Y
+- Fourniture 21 ZL+Left / ZL+Gauche
+- Fourniture 22 ZL+Up / ZL+Haut
+- Fourniture 23 ZL+Right / ZL+Droit
+- Fourniture 24 ZL+Down / ZL+Bas
+- Fourniture 25 ZR+A
+- Fourniture 26 L+A
+- Fourniture 27 L+B
+- Fourniture 28 L+X
+- Fourniture 29 L+Y
+- Fourniture 30  L+Left / L+Gauche
+- Fourniture 31  L+Up / L+Haut
+- Fourniture 32 L+Right / L+Droit
+- Fourniture 33 L+Down / L+Bas
+- Fourniture 34 R+A
+- Fourniture 35 R+B
+- Fourniture 36 R+X
+- Fourniture 37 R+Y
+- Fourniture 38 R+Left / R+Gauche
+- Fourniture 39 R+Up / R+Haut
+- Fourniture 40 R+Right / R+Droit
+- Fourniture 41 R+Down / R+Bas
+- Fourniture 42 ZL+A
+- Fourniture 43 ZL+B
+- Fourniture 44 ZL+X
+- Fourniture 45 ZL+Y
+- Fourniture 46 ZL+Left / ZL+Gauche
+- Fourniture 47 ZL+Up / ZL+Haut
+- Fourniture 48 ZL+Right / ZL+Droit
+- Fourniture 49 ZL+Down / ZL+Bas
+- Fourniture 50 ZR+A
+- Fourniture 51 L+A
+- Fourniture 52 L+B
+- Fourniture 53 L+X
+- Fourniture 54 L+Y
+- Fourniture 55  L+Left / L+Gauche
+- Fourniture 56  L+Up / L+Haut
+- Fourniture 57 L+Right / L+Droit
+- Fourniture 58 L+Down / L+Bas
+- Fourniture 59 R+A
+- Fourniture 60 R+B
+- Fourniture 61 R+X
+- Fourniture 62 R+Y
+- Fourniture 63 R+Left / R+Gauche
+- Fourniture 64 R+Up / R+Haut
+- Fourniture 65 R+Right / R+Droit
+- Fourniture 66 R+Down / R+Bas
+- Fourniture 67 ZL+A
+- Fourniture 68 ZL+B
+- Fourniture 69 ZL+X
+- Fourniture 70 ZL+Y
+- Fourniture 71 ZL+Left / ZL+Gauche
+- Fourniture 72 ZL+Up / ZL+Haut
+- Fourniture 73 ZL+Right / ZL+Droit
+- Fourniture 74 ZL+Down / ZL+Bas
+- Fourniture 75 ZR+A
+- Fourniture 76 L+A
+- Fourniture 77 L+B
+- Fourniture 78 L+X
+- Fourniture 79 L+Y
+- Fourniture 80  L+Left / L+Gauche
+- Fourniture 81  L+Up / L+Haut
+- Fourniture 82 L+Right / L+Droit
+- Fourniture 83 L+Down / L+Bas
+- Fourniture 84 R+A
+- Fourniture 85 R+B
+- Fourniture 86 R+X
+- Fourniture 87 R+Y
+- Fourniture 88 R+Left / R+Gauche
+- Fourniture 89 R+Up / R+Haut
+- Fourniture 90 R+Right / R+Droit
+- Fourniture 91 R+Down / R+Bas
+- Fourniture 92 ZL+A
+- Fourniture 93 ZL+B
+- Fourniture 94 ZL+X
+- Fourniture 95 ZL+Y
+- Fourniture 96 ZL+Left / ZL+Gauche
+- Fourniture 97 ZL+Up / ZL+Haut
+- Fourniture 98 ZL+Right / ZL+Droit
+- Fourniture 99 ZL+Down / ZL+Bas
+- Fourniture 100 ZR+A
+- Fourniture 101 L+A
+- Fourniture 102 L+B
+- Fourniture 103 L+X
+- Fourniture 104 L+Y
+- Fourniture 105  L+Left / L+Gauche
+- Fourniture 106  L+Up / L+Haut
+- Fourniture 107 L+Right / L+Droit
+- Fourniture 108 L+Down / L+Bas
+- Fourniture 109 R+A
+- Fourniture 110 R+B
+- Fourniture 111 R+X
+- Fourniture 112 R+Y
+- Fourniture 113 R+Left / R+Gauche
+- Fourniture 114 R+Up / R+Haut
+- Fourniture 115 R+Right / R+Droit
+- Fourniture 116 R+Down / R+Bas
+- Fourniture 117 ZL+A
+- Fourniture 118 ZL+B
+- Fourniture 119 ZL+X
+- Fourniture 120 ZL+Y
+- Fourniture 121 ZL+Left / ZL+Gauche
+- Fourniture 122 ZL+Up / ZL+Haut
+- Fourniture 123 ZL+Right / ZL+Droit
+- DIY / Plan de bricolage 1 L+A
+- DIY / Plan de bricolage 2 L+B
+- DIY / Plan de bricolage 3 L+X
+- DIY / Plan de bricolage 4 L+Y
+- DIY / Plan de bricolage 5  L+Left / L+Gauche
+- DIY / Plan de bricolage 6  L+Up / L+Haut
+- DIY / Plan de bricolage 7 L+Right / L+Droit
+- DIY / Plan de bricolage 8 L+Down / L+Bas
+- DIY / Plan de bricolage 9 R+A
+- DIY / Plan de bricolage 10 R+B
+- DIY / Plan de bricolage 11 R+X
+- DIY / Plan de bricolage 12 R+Y
+- DIY / Plan de bricolage 13 R+Left / R+Gauche
+- DIY / Plan de bricolage 14 R+Up / R+Haut
+- DIY / Plan de bricolage 15 R+Right / R+Droit
+- DIY / Plan de bricolage 16 R+Down / R+Bas
+- Wall / Papier peint 1 L+A
+- Wall / Papier peint 2 L+B
+- Wall / Papier peint 3 L+X
+- Wall / Papier peint 4 L+Y
+- Wall / Papier peint 5 L+Left / L+Gauche
+- Wall / Papier peint 6 L+Up / L+Haut
+- Wall / Papier peint 7 L+Right / L+Droit
+- Floor / Sol 1 L+Down / L+Bas
+- Floor / Sol 2 R+A
+- Floor / Sol 3 R+B
+- Floor / Sol 4 R+X
+- Floor / Sol 5 R+Y
+- Rug / Tapis 1 R+Left / R+Gauche
+- Rug / Tapis 2 R+Up / R+Haut
+- Rug / Tapis 3 R+Right / R+Droit
+- Rug / Tapis 4 R+Down / R+Bas
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Walk Through Walls Hold L
+- Speed x2
+- Speed x3
+- Speed x4
+- Northern Hemisphere
+- Southern Hemisphere
+- Max Stamina
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Duplicate Slot 01 to 02-40 Press LS
+- Duplicate Slot 01 to 02-20 (ZR + X)
+- Airport Blue
+- Airport Yellow
+- Airport Orange
+- Airport Green
+- Save Slot Teleporter LS = Save RS = Return
+- Unused Reaction Wheel + Halloween
+- Most Craft Materials 1.4.0
+- Pirate
+- Mermaid
+- Diving
+- 1.4.0 all new added items (ZL + ZR)
+- 1.4.0 Items
+- Birthday
+- Party
+- Trees and Bushes 1.4.0
+- All Flowers Watered & Breed Ready (1/2) 1.4.0
+- All Flowers Watered & Breed Ready (2/2) 1.4.0
+- NMT x40 All Slots, (ZL+ZR)
+- All Fences, 50x
+- Craft: Mermaid Set
+- Craft: Tools Set
+- Craft: Wand Set
+- Craft: Space Furniture Set
+- Craft: Robot Hero Set
+- Craft: Wooden/ Block/Log Furniture Set
+- Craft: Decorations/ Iron/ Outdoor Set
+- Craft: Zen Pillow, Bear, Barrel, Piano, Money
+- Craft: Recycle and Boxes Furniture Set
+- Craft: Ironwood Furniture Set
+- Craft: Gold Furniture Set
+- Craft: Fruit/ Honey Furniture Set
+- Craft: Library Office Furniture Set
+- Craft: Bamboo Furniture Set
+- Craft: Cherry Blossom Set
+- Craft: Easter Furniture Set
+- Craft: Shell Furniture Set
+- Craft: Autumn Furniture Set
+- Frozen/ Festive Funiture Set
+- Craft: Flower Decorations
+- Craft: Windflower Wreath/ Crowns
+- Craft: Mum Wreath/ Crowns
+- Craft: Cosmo Wreath/ Crowns
+- Craft: Tulip Wreath/ Crowns
+- Craft: Rose Wreath/ Crowns
+- Craft: Pansies Wreath/ Crowns
+- Craft: Hyacinth Wreath/ Crowns
+- Craft: Lily Wreath/ Crowns
+- Halloween Items 3
+- Raymond Photos
+- All Sea Creatures
+- Instant Text Speed
+- Upgrade Nooks Cranny
+- Southern Hemisphere
+- Unlock all Reactions 1.5.1
+- Save Slot Teleporter
+- Southern Hemisphere
+- ant Text Speed
+
+</details>
+
+## A31F81D41E1039C5
+
+Credits: -
+
+<details><summary>478 cheats</summary>
+
+- MasterCode
+- Bells will not deplete
+- Miles will not deplete
+- Speed Up (Press B)
+- Walk through Walls (Hold L)
+- Bells/Miles x4
+- Bells/Miles x8
+- Bells/Miles x16
+- Bells/Miles x32
+- Bells/Miles x1 (Original)
+- Movement Speed x2 (Hold B)
+- Movement Speed x3 (Hold B)
+- Normal Tools/Unbreakable
+- Slot 1 Item x10
+- Slot 2 Item x10
+- Slot 3 Item x10
+- Slot 4 Item x10
+- Slot 5 Item x10
+- Slot 6 Item x10
+- Slot 7 Item x10
+- Slot 8 Item x10
+- Slot 9 Item x10
+- Slot 10 Item x10
+- Slot 11 Item x10
+- Slot 12 Item x10
+- Slot 13 Item x10
+- Slot 14 Item x10
+- Slot 15 Item x10
+- Slot 16 Item x10
+- Slot 17 Item x10
+- Slot 18 Item x10
+- Slot 19 Item x10
+- Slot 20 Item x10
+- Easy DIY (Requires First Resource Only)
+- Cherry Blossom DIY Recipes (Overwrites First 14 Slots!)
+- 鱸魚 Bass Chance 0%
+- 黄金河虎 Dorado All-Year/High Appear Chance
+- 龍睛金魚 Pop-eyed Goldfish All-Year/High Chance
+- 花羔紅點鮭 Char All-Year/High Chance
+- 遠東哲羅魚 Stringfish All-Year/High Chance
+- 雀鱔 Gar All-Year/High Chance
+- 骨舌魚 Arowana All-Year/High Chance
+- 巨骨舌魚 Arapaima All-Year/High Chance
+- 恩氏多鰭魚 Saddled Bichir All-Year/High Chance
+- 蘭壽金魚 Ranchu Goldfish All-Year/High Chance
+- 鬥魚 Betta All-Year/High Chance
+- 翻車魚 Ocean Sunfish All-Year/High Chance
+- 鯨鯊 Whaleshark All-Year/High Chance
+- Tuna All-Year/High Chance
+- Blue Marlin All-Year/High Chance
+- Giant Trevally All-Year/High Chance
+- Mahi-Mahi All-Year/High Chance
+- Great White Shark All-Year/High Chance
+- Hammerhead Shark All-Year/High Chance
+- Sawshark All-Year/High Chance
+- Ray All-Year/High Chance
+- Suckerfish All-Year/High Chance
+- Oarfish All-Year/High Chance
+- Barreleye All-Year/High Chance
+- Coelacanth All-Year/High Chance
+- Ribbon Eel All-Year/High Chance
+- Moray Eel All-Year/High Chance
+- 01. Crucian carp Easy Catch
+- 02. Goldfish Easy Catch
+- 03. Bitterling Easy Catch
+- 04. Pale chub Easy Catch
+- 05. Dace chub Easy Catch
+- 06. Carp chub Easy Catch
+- 07. Koi chub Easy Catch
+- 08. Pop-eyed Goldfish Easy Catch
+- 09. Killifish Easy Catch
+- 10. Crawfish Easy Catch
+- 11. Soft-Shelled Turtle Easy Catch
+- 12. Tadpole Easy Catch
+- 13. Frog Easy Catch
+- 14. Freshwater Goby Easy Catch
+- 15. loach Easy Catch
+- 16. Catfish Easy Catch
+- 17. Giant Snakehead Easy Catch
+- 18. Bluegill Easy Catch
+- 19. Yellow Perch Easy Catch
+- 20. Black Bass Easy Catch
+- 21. Pike Easy Catch
+- 22. Pond Smelt Easy Catch
+- 23. Sweetfish Easy Catch
+- 24. Cherry Salmon Easy Catch
+- 25. Char Easy Catch
+- 26. Stringfish Easy Catch
+- 27. Salmon Easy Catch
+- 28. king Salmon Easy Catch
+- 29. Mitten Crab Easy Catch
+- 30. Guppy Easy Catch
+- 31. Nibble Fish Easy Catch
+- 32. Angelfish Easy Catch
+- 33. Neon Tetra Easy Catch
+- 34. Piranha Easy Catch
+- 35. Arowana Easy Catch
+- 36. Dorado Easy Catch
+- 37. Gar Easy Catch
+- 38. Arapaima Easy Catch
+- 39. Saddled Bichir Easy Catch
+- 40. Sea Butterfly Easy Catch
+- 41. Sea Horse Easy Catch
+- 42. Clown Fish Easy Catch
+- 43. Surgeonfish Easy Catch
+- 44. Butterfly fish Easy Catch
+- 45. Napoleonfish Easy Catch
+- 46. Zebra Turkeyfish Easy Catch
+- 47. Blowfish Easy Catch
+- 48. Puffer Fish Easy Catch
+- 49. Horse Mackerel Easy Catch
+- 50. Barrel Knifejaw Easy Catch
+- 51. sea bass does not appear
+- 52. Red Snapper Easy Catch
+- 53. Dab Easy Catch
+- 54. Olive Flounder Easy Catch
+- 55. Squid Easy Catch
+- 56. Moray Eel Easy Catch
+- 57. Ribbon Eel Easy Catch
+- 58. Football Fish Easy Catch
+- 59. Tuna Easy Catch
+- 60. Blue Marlin Easy Catch
+- 61. Giant Trevally Easy Catch
+- 62. Ray Easy Catch
+- 63. Ocean Sunfish Easy Catch
+- 64. Hammerhead Shark Easy Catch
+- 65. Great White Shark Easy Catch
+- 66. Saw shark Easy Catch
+- 67. Whaleshark Easy Catch
+- 68. Oarfish Easy Catch
+- 69. Coelacanth Easy Catch
+- 70. Sturgeon Easy Catch
+- 71. Tilapia Easy Catch
+- 72. Betta Easy Catch
+- 73. snapping turtle Easy Catch
+- 74. Golden Trout Easy Catch
+- 75. Rainbowfish Easy Catch
+- 76. Anchovy Easy Catch
+- 77. Mahi-Mahi Easy Catch
+- 78. Suckerfish Easy Catch
+- 79. Barreleye Easy Catch
+- 80. Ranchu Goldfish Easy Catch
+- 200 Fishing Challenge Points
+- Slot1 purple roses
+- Fish Bait, Seasonal collections x10
+- Shoes 2 ZL+left
+- Slot 18 Stone (L+B)
+- Slot 17 Young Spring Bamboo (L+B)
+- DIY Recipes 3 L+X
+- Slot03 Shove unbreakablel
+- 10x Nook Miles Tickets Slot 1 & 2
+- Slot1 pink lilies
+- All Golden DIY Recipes L+X
+- Slot04 Slingshot unbreakable
+- Dresses 23 ZL+right
+- Celeste DIYs 2 L+Y
+- Char All-Year/High Chance
+- Dorado All-Year/High Appear Chance
+- DIY Recipes 4 L+Y
+- DIY Recipes 8 L+down
+- Slot1 gold roses
+- Rare fish/shark 17 whole year & chance increase
+- Ocean Sunfish All-Year/High Chance
+- Rare fish 4 whole year & chance increase
+- MasterCode
+- Socks 1 ZL+down
+- Tops 25 ZR+A
+- Slot 1-5 Outdoorsy Tools
+- Sky Egg
+- Slot 29 Gemini Fragment (L+B)
+- All Golden DIY Recipes L+X
+- Shoes 11 ZR+up
+- Tops 21 ZL+left
+- Tops 2 L+B
+- Slot01 99,000Bells
+- Socks 9 ZR+down
+- Rare fish/shark 18 whole year & chance increase
+- Slot 15 Acorn (L+B)
+- Slot1 blue pansies
+- Rare fish/shark 18 whole year & chance increase
+- Tops 6 L+up
+- All Easter DIY Recipes
+- Slot10 Apple
+- All Celeste DIY Recipes L+B
+- Dresses 4 L+Y
+- Slot1 purple tulips
+- Socks 3 ZR+B
+- Caps 10 R+B
+- Earth Egg
+- Helmets 1 R+up
+- Rare fish 15 whole year & chance increase
+- Items 3 L+X
+- Dresses 19 ZL+X
+- Caps 5 L+left
+- Slot 40 Nook Ticket (L+B)
+- Dresses 7 L+right
+- Bass Chance 0%
+- Saddled Bichir All-Year/High Chance
+- Caps 1 L+A
+- Slot1 blue hyacinths
+- Rare fish 6 whole year & chance increase
+- All Tool recipes 7 (press L+A)
+- Slot 12 Softwood (L+B)
+- Socks 4 ZR+X
+- Tops 23 ZL+right
+- Tools L+Y
+- Leaf Egg
+- Tops 12 R+Y
+- Shoes 3 ZL+up
+- Slot 31 Leo Fragment (L+B)
+- All GOLD Tool recipes 6(press L+A)
+- Slot1 purple mums
+- Caps 11 R+X
+- All Materials x30
+- Slot 05 Gold Slingshot (L+B)
+- Bass (common fish) won't appear
+- Rare fish 8 whole year & chance increase
+- Slot02 Fishing Rod unbreakable
+- Slot1 pink mums
+- Dresses 10 R+B
+- DIY Recipes L+right
+- Dresses 16 R+down
+- Slot 06 Gold Watering Can (L+B)
+- Rare fish 25 whole year & chance increase
+- Max ABD 999,999,999 Bells (Plus + L)
+- Tops 24 ZL+down
+- Shoes 8 ZR+X
+- DIY Recipes 10 R+B
+- DIY Recipes 9 R+A
+- DIY Recipes 1 L+A
+- Slot 16 Pine Cone (L+B)
+- Rare fish/shark 12 whole year & chance increase
+- Rare fish 2 whole year & chance increase
+- Slot1 black roses
+- All Easter Eggs x10
+- Socks 7 ZR+up
+- Shoes 9 ZR+Y
+- Caps 3 L+X
+- Caps 12 R+Y
+- Socks 8 ZR+right
+- Tops 27 ZR+X
+- Dresses 2 L+B
+- DIY Recipes 11 R+X
+- Slot 07 Gold Wand (L+B)
+- Slot 39 Nook Ticket (L+B)
+- Slot 11 Bamboo Piece (L+B)
+- Tops 8 L+down
+- Slot 36 Nook Ticket (L+B)
+- Edit Mode
+- Dresses 8 L+down
+- Tops 26 ZR+B
+- Tops 7 L+right
+- Tops 22 ZL+up
+- Full belly & No Decrease
+- Rare fish 11 whole year & chance increase
+- Slot 25 Aquarius Fragment (L+B)
+- Slot1 black lilies
+- Helmets 5 ZL+B
+- Walk Through Walls (Hold L)
+- Slot 2 10x Nook Miles Tickets
+- Socks 2 ZR+A
+- Dresses 14 R+up
+- DIY Recipes 13 R+left
+- Whaleshark All-Year/High Chance
+- Slot1 black tulips
+- Helmets 4 ZL+A
+- Slot1 purple hyacinths
+- Slot 27 Aries Fragment (L+B)
+- Slot05 Watering Can unbreakable
+- Rare fish 24 whole year & chance increase
+- Slot 09 Vaulting Pole (L+B)
+- Slot1 pink cosmos
+- Speed x4 Hold B
+- Slot 10 Tree Branches (L+B)
+- Flowers 1 L+Up
+- Shoes 6 ZR+A
+- Bells & Miles x32
+- Rare fish 20 whole year & chance increase
+- Socks 5 ZR+Y
+- Shoes 10 ZR+left
+- Socks 6 ZR+left
+- Tops 1 L+A
+- Rare fish 9 whole year & chance increase
+- Slot1 black cosmos
+- All Celeste DIY Recipes L+B
+- Shoes 4 ZL+right
+- Caps 8 L+down
+- Rare fish 13 whole year & chance increase
+- Arowana All-Year/High Chance
+- Rare fish 10 whole year & chance increase
+- Slot1 purple pansies
+- Rare fish 16 whole year & chance increase
+- Rare fish 5 whole year & chance increase
+- Slot01 Tarantula
+- Slot 20 Iron Ore (L+B)
+- Flowers 2 L+right
+- Slot1 lily-of-the-valley
+- Dresses 1 L+A
+- Cherry Blossom DIY Recipes
+- Dresses 12 R+Y
+- 99k Bells, Gold, Outdoor Utilities
+- Rare fish 3 whole year & chance increase
+- Tops 5 L+left
+- Tops 20 ZL+Y
+- Slot 28 Taurus Fragment (L+B)
+- Tops 9 R+A
+- Slot 34 Scorpio Fragment (L+B)
+- Tops 19 ZL+X
+- Bells don't decrease
+- Rare fish 1 whole year & chance increase
+- Dresses 6 L+up
+- DIY Recipes 5 L+left
+- Slot 38 Nook Ticket (L+B)
+- Slot1 purple windflowers
+- Dresses 13 R+left
+- Dresses 18 ZL+B
+- Slot1 pink hyacinths
+- All K.K. Songs 2
+- Dresses 9 R+A
+- Stringfish All-Year/High Chance
+- Dresses 3 L+X
+- Slot 32 Virgo Fragment (L+B)
+- Items 2 L+B
+- Slot01 Axe
+- Stone Egg
+- Max Miles With Purchase
+- Dresses 21 ZL+left
+- Slot1 blue windflowers
+- All K.K. Songs 3
+- Slots 1-40 All tools and craft materials (Plus + A)
+- Wood Egg
+- Tops 13 R+left
+- Slot 08 ladder (L+B)
+- Slot 35 Sagittarius Fragment (L+B)
+- Slot 23 Large Star Fragment (L+B)
+- Fencis L+left
+- Tops 11 R+X
+- Tops 10 R+B
+- Shoes 12 ZR+right
+- Helmets 6 ZL+X
+- Dresses 15 R+right
+- DIY Recipes 14 R+up
+- 10/10 Power R+A
+- Dresses 20 ZL+Y
+- Slot 02 Gold Rod (L+B)
+- DIY Recipes 15 R+right
+- Gold DIY Recipes
+- Tops 4 L+Y
+- Slot 22 Star Fragment (L+B)
+- Caps 9 R+A
+- Slot1 blue roses
+- Slot 21 Clay (L+B)
+- Slot 14 Hardwood (L+B)
+- Slot 30 Cancer Fragment (L+B)
+- DIY Recipes 6 L+up
+- Caps 7 L+right
+- Slot 19 Gold Ore (L+B)
+- Max 999,999 Miles (Plus + L)
+- Slot06 Net unbreakable
+- Dresses 5 L+left
+- Shoes 1 ZL+Y
+- Tops 14 R+up
+- Slot 03 Gold Net (L+B)
+- All Fruits x10 :3 (Plus + D-pad Down)
+- Slot1 pink tulips
+- Slot 04 Gold Shovel (L+B)
+- Slot1 pink windflowers
+- All Slot Empty (L+X)
+- Tops 3 L+X
+- Helmets 3 R+down
+- Slot01 Stone Axe
+- Caps 13 R+left
+- Shoes 5 ZL+down
+- Slot 01 Gold Axe (L+B)
+- Helmets 2 R+right
+- Slot 13 Wood (L+B)
+- Tops 28 ZR+Y
+- Caps 4 L+Y
+- Slot 24 Capricorn Fragment (L+B)
+- Rare fish 22 whole year & chance increase
+- Dresses 22 ZL+up
+- Water Egg
+- All K.K. Songs 1
+- Ranchu Goldfish All-Year/High Chance
+- All Slot Empty L+Down
+- Pop-eyed Goldfish All-Year/High Chance
+- Slot01 Helmet (L+B)
+- Tops 18 ZL+B
+- Rare fish 19 whole year & chance increase
+- Caps 2 L+B
+- Tops 15 R+right
+- All Fruits x10
+- Dresses 11 R+X
+- Items 1 L+A
+- DIY Recipes 12 R+Y
+- Dresses 17 ZL+A
+- Arapaima All-Year/High Chance
+- Rare fish 7 whole year & chance increase
+- Slot 26 Pisces Fragment (L+B)
+- Tops 17 ZL+A
+- Rare fish 21 whole year & chance increase
+- Betta All-Year/High Chance
+- Rare fish 23 whole year & chance increase
+- Tops 16 R+down
+- Slot 33 Libra Fragment (L+B)
+- Rare fish 14 whole year & chance increase
+- Super Run (Hold B)
+- Slots 1-40 All tools and craft materials Plus + A
+- Caps 6 L+up
+- Shoes 7 ZR+B
+- Slot 37 Nook Ticket (L+B)
+- Gar All-Year/High Chance
+- DIY Recipes 2 L+B
+- All Easter DIY Recipes
+- Cherry Blossom DIY Recipes (Overwrites First 14 Slots!)
+- DIY Recipes 1 L+A
+- DIY Recipes 4 L+Y
+- DIY Recipes 9 R+A
+- DIY Recipes 9 R+A
+- DIY Recipes 9 R+A
+- 鮪魚 Tuna All-Year/High Chance
+- 旗魚 Blue Marlin All-Year/High Chance
+- 白面弄魚 Giant Trevally All-Year/High Chance
+- 鬼頭刀 Mahi-Mahi All-Year/High Chance
+- 鯊魚 Great White Shark All-Year/High Chance
+- 雙鬢鯊 Hammerhead Shark All-Year/High Chance
+- 鋸鯊 Sawshark All-Year/High Chance
+- 鰩魚 Ray All-Year/High Chance
+- 吸盤魚 Suckerfish All-Year/High Chance
+- 皇帶魚 Oarfish All-Year/High Chance
+- 太平洋桶眼魚 Barreleye All-Year/High Chance
+- 矛尾魚 Coelacanth All-Year/High Chance
+- 五彩鰻 Ribbon Eel All-Year/High Chance
+- 裸胸鱔 Moray Eel All-Year/High Chance
+- Items 1(L+A)
+- Speed x4 (Hold B)
+- Walk through Walls Hold L
+- Speed Up (Hold B)
+- Miles don't decrease
+- Slot01 Axe unbreakable
+- Slot01 Stone Axe unbreakable
+- Slot 1&2 10x Nook Miles Tickets
+- 10/10 Power (No Decrease)
+- No Sea Bass spawns
+- Fish spawns incr. + avail. anytime - Dorado
+- Fish spawns incr. + avail. anytime - Pop-Eyed Goldfish
+- Fish spawns incr. + avail. anytime - Char
+- Fish spawns incr. + avail. anytime - Stringfish
+- Fish spawns incr. + avail. anytime - Gar
+- Fish spawns incr. + avail. anytime - Arowana
+- Fish spawns incr. + avail. anytime - Arapaima
+- Fish spawns incr. + avail. anytime - Saddled Bichir
+- Fish spawns incr. + avail. anytime - Ranchu Goldfish
+- Fish spawns incr. + avail. anytime - Betta
+- Fish spawns incr. + avail. anytime - Ocean Sunfish
+- Fish spawns incr. + avail. anytime - Whale Shark
+- Fish spawns incr. + avail. anytime - Tuna
+- Fish spawns incr. + avail. anytime - Blue Marlin
+- Fish spawns incr. + avail. anytime - Great Trevally
+- Fish spawns incr. + avail. anytime - Mahi-Mahi
+- Fish spawns incr. + avail. anytime - Great White Shark
+- Fish spawns incr. + avail. anytime - Hammerhead Shark
+- Fish spawns incr. + avail. anytime - Saw Shark
+- Fish spawns incr. + avail. anytime - Ray
+- Fish spawns incr. + avail. anytime - Suckerfish
+- Fish spawns incr. + avail. anytime - Oarfish
+- Fish spawns incr. + avail. anytime - Barreleye
+- Fish spawns incr. + avail. anytime - Coelacanth
+- Fish spawns incr. + avail. anytime - Ribbon Eel
+- Fish spawns incr. + avail. anytime - Moray Eel
+- Cherry Blossom DIY Recipes (Needs 14 slots free!)
+- Bambus DIYs L+A
+- Cherry Blossom DIY Recipes L+A
+- Iron Garden DIYs L+A
+- Shell DIYs L+A
+- Frozen DIYs L+A
+- Lamp DIYs L+A
+- Mushroom DIYs L+A
+
+</details>
+
+## AC5309B683630CED
+
+Credits: ARCH9SK7 (SkyQueen)
+
+<details><summary>89 cheats</summary>
+
+- NEW 1.4.0 Items
+- Speed up x4
+- Speed up x3
+- Speed up x2
+- Walk Through Walls Hold L
+- Animation Speed x50
+- Animation Speed x1
+- Animation Speed x2
+- Animation Speed x5
+- Empty Pockets (Plus+L)
+- 1.4.0 all new added items (ZL + ZR)
+- 10/10 Stamina
+- Duplicate Slot 01 to 02-40 Press LS
+- Slot 1 Item x10
+- Slot 1 Item x30
+- Slot 1 Item x50
+- Most Craft Materials 1.4.0
+- Trees and Bushes 1.4.0
+- MONEY: Royal Crowns (L+R)
+- Gold Tools (L+up)
+- All Flowers Watered & Breed Ready (1/2) 1.4.0
+- All Flowers Watered & Breed Ready (2/2) 1.4.0
+- NMT x40 All Slots, (ZL+ZR)
+- All Fences, 50x
+- Fish Bait (L+R)
+- Slots 1-10 gold nugget x30 (1.4.0)
+- Slots 1-5 pearl x30 (1.4.0)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- All Gold Tool DIYS (Plus+B)
+- Unused Reaction Wheel part 1
+- Unusued Reaction Wheel part 2
+- Unused Reaction Wheel part 3
+- Pirate
+- Mermaid
+- Diving
+- 1.4.0 Items
+- Art 1
+- Art 2
+- Birthday
+- Party
+- Wall 1
+- Wall 2
+- Wall 3
+- Wall 4
+- Wall 5
+- Wall 6
+- Wall 7
+- Floor 1
+- Floor 2
+- Floor 3
+- Floor 4
+- Floor 5
+- Rug 1
+- Rug 2
+- Rug 3
+- Rug 4
+- Craft: Mermaid Set
+- Craft: Tools Set
+- Craft: Wand Set
+- Craft: Space Furniture Set
+- Craft: Robot Hero Set
+- Craft: Wooden/ Block/Log Furniture Set
+- Craft: Decorations/ Iron/ Outdoor Set
+- Craft: Zen Pillow, Bear, Barrel, Piano, Money
+- Craft: Recycle and Boxes Furniture Set
+- Craft: Ironwood Furniture Set
+- Craft: Gold Furniture Set
+- Craft: Fruit/ Honey Furniture Set
+- Craft: Library Office Furniture Set
+- Craft: Bamboo Furniture Set
+- Craft: Cherry Blossom Set
+- Craft: Easter Furniture Set
+- Craft: Shell Furniture Set
+- Craft: Autumn Furniture Set
+- Frozen/ Festive Funiture Set
+- Craft: Flower Decorations
+- Craft: Windflower Wreath/ Crowns
+- Craft: Mum Wreath/ Crowns
+- Craft: Cosmo Wreath/ Crowns
+- Craft: Tulip Wreath/ Crowns
+- Craft: Rose Wreath/ Crowns
+- Craft: Pansies Wreath/ Crowns
+- Craft: Hyacinth Wreath/ Crowns
+- Craft: Lily Wreath/ Crowns
+- Unlock all Reactions
+- Full Set equipped
+- Unlock all Reactions 1.4.0
+
+</details>
+
+## B0D6D16556B61BF5
+
+<details><summary>557 cheats</summary>
+
+- 01\# Speed Up (Press B)
+- 02\# Walk through Walls (Hold L)
+- 03\# money does not decrease
+- money does not decrease (off)
+- 04\# miles does not decreased
+- miles does not decreased (off)
+- 05\# money/miles x100
+- money/miles (off)
+- Itemslot 1 x30
+- Itemslot 2 x30
+- Itemslot 3 x30
+- Itemslot 1 wood
+- Itemslot 2 Hard wood
+- Itemslot 3 Soft wood
+- Itemslot 1 Claylomps
+- Itemslot 1 Stone
+- Itemslot 1 Iron
+- Itemslot 1 Gold Lumps
+- Itemslot 01 Axe unbreakable
+- Itemslot 01 Stone Axe unbreakable
+- Itemslot 02 Fishing Rod unbreakable
+- Itemslot 03 Shove unbreakablel
+- Itemslot 04 Slingshot unbreakable
+- Itemslot 05 Watering Can unbreakable
+- Itemslot 06 Net unbreakable
+- Itemslot 07 Max Wood
+- Itemslot 08 Max Soft Wood
+- Itemslot 09 Max Hard Wood
+- Itemslot 10 Max Clay Lomps
+- Itemslot 11 Max Stone
+- Itemslot 12 Max Iron Lomps
+- Itemslot 12 Max Gold Lomps
+- Itemslot 12 Max Branches
+- Itemslot 12 x10
+- Itemslot 12 x30
+- Itemslot 12 x50
+- All DIY recipes 1(press down)
+- All DIY recipes 2(press down)
+- All DIY recipes 3(press down)
+- All DIY recipes 4(press down)
+- All DIY recipes 5(press down)
+- All DIY recipes 6(press down)
+- All DIY recipes 7(press down)
+- All DIY recipes 8(press down)
+- All DIY recipes 9(press down)
+- All DIY recipes 10(press down)
+- All DIY recipes 11(press down)
+- All DIY recipes 12(press down)
+- All DIY recipes 13(press down)
+- All DIY recipes 14(press down)
+- All DIY recipes 15(press down)
+- 21 - Customization Kits (Infinite)
+- 22 - Weeds (Infinite)
+- 23 - Peaches (Infinite)
+- 24 - Peach Trees (Infinite)
+- 25 - Apple Trees (Infinite)
+- 26 - Pear Trees (Infinite)
+- 27 - Orange Trees (Infinite)
+- 28 - Cherry Trees (Infinite)
+- 29 - Coconut Trees (Infinite)
+- 30 - Money Trees (Infinite)
+- 31 - Bamboo (Infinite)
+- 32 - Pitfall Seed
+- 33 - Egg Message Bottle
+- 34 - Communicator Parts
+- 35 - Rusted Parts
+- 36 - Wisp Spirit Pieces
+- 37 - Tambourine
+- 38 - Pan Flute
+- 39 - Rounded Beard
+- 40 - KK Slider
+- Game Speed Up (UP & B : ON ,Down & B : OFF)
+- Size Up (Left & B : ON ,Right & B : OFF)
+- 38 - robust cicada
+- 22
+- Itemslot 1 Rustic WP
+- Slot 1: Bunny DIY Recipe 2
+- Slot 1: nook miles ticket
+- Itemslot 1 Hang Terrarium
+- 28
+- 37 - agrias butterfly
+- 1- (Fossil part 1)
+- Money/Miles x100 (off)
+- Itemslot 1 PC
+- Itemslot 1 Fossil Rug
+- 21
+- 6 - walking stick
+- 11
+- 14
+- 20
+- Slot 1: Bunny DIY Recipe 11
+- 11 - Timer
+- 17
+- 31 - earth-boring dung beetle
+- 4 - red dragonfly
+- 13
+- 2 - white-cosmos plant
+- 1 Golden Slingshot
+- Slot 1: Bunny DIY Recipe 22
+- 26 - violin beetle
+- 3
+- 37 - blue weevil beetle
+- 21
+- Itemslot 1 IRW Dresser
+- 3
+- Fossils 1 R+A
+- 4
+- 33 - walking leaf
+- 9 - Vaulting Pole
+- 18
+- 9 - yellow-mum plant
+- 38 - pink-windflower plant
+- 21 - dung beetle
+- Slot 1: Gold net
+- Speed Up
+- Set speed 2x
+- 31
+- Itemslot 1 Stately WP
+- 40
+- Slot 1: Bunny DIY Recipe 19
+- 12 - purple-tulip plant
+- 24
+- 40 - purple-windflower plant
+- 12 - darner dragonfly
+- 19 - cyclommatus stag
+- 24
+- 27 - peacock butterfly
+- 35 - man-faced stink bug
+- 29 - horned elepant
+- 34 - giraffe stag
+- 6 - pondskater
+- Itemslot 1 BlackBrick FLR
+- Slot 4: Item x30
+- 8
+- 21
+- Slot 1: Golden Rod
+- 20 - Gold Nuggets (Infinite)
+- 37 - blue-windflower plant
+- 13 - black-tulip plant
+- 38
+- 18 - purple-pansy plant
+- 4 - orange-hyacinth plant
+- 9 - wharf roach
+- Slot 1: Golden Slingshot
+- 27 - blue-rose plant
+- 28
+- 8
+- 20
+- 31
+- 19
+- 13 - Tree Branches (Infinite)
+- 27
+- 25
+- 2 - yellow-hyacinth plant
+- 13 - goliath beetle
+- 35
+- 8 - saw stag
+- Itemslot 1 WhiteChoc WP
+- 29
+- Itemslot 1 Ladder
+- 23 - pink-rose plant
+- 32x Bell/Miles multiplier
+- 02\# Walk through Walls (Hold L)
+- Slot 1: Item x30
+- 17
+- 31 - paper kite butterfly
+- 32 - pink-lily plant
+- 4x Bell/Miles multiplier
+- ON - Miles Don't Decrease
+- 6
+- 4 - emperor butterfly
+- 24
+- Slot 3: Item x30
+- 4 - pink-cosmos plant
+- 6 - blue-hyacinth plant
+- 11
+- Insects 2 L+B
+- 17 - horned hercules
+- 29
+- 20 - firefly
+- Slot 1: Golden Net Recipe
+- 11
+- 23 - mosquito
+- Itemslot 1 Basket Hoop
+- Slot 1: money tree
+- 24 - mantis
+- 27
+- 18 - evening cicada
+- 19 - wasp
+- 36 - spider
+- 5 - red-hyacinth plant
+- Itemslot 1 DIY Workbench
+- Set speed 3x
+- 29
+- 12 - Nook Miles Ticket (Infinite)
+- Slot 1: Bunny DIY Recipe 14
+- 29 - white-lily plant
+- 7
+- 32
+- 3 - common butterfly
+- Itemslot 1 ModernWood FLR
+- 24\# Itemslot 12 Max Cherry
+- 25 - walker cicada
+- 10
+- 23\# Itemslot 12 Max Peach
+- 3 - Gold Shovel (Unbreakable)
+- 12 - monarch butterfly
+- 22 - yellow-rose plant
+- 12
+- 34 - cricket
+- 30
+- Set speed normal
+- Slot 1: Golden Water Can
+- 14 - Wood (Infinite)
+- Money/Miles x100
+- Slot 1: Bunny DIY Recipe 5
+- 28 - atlas moth
+- 33 - orange-lily plant
+- Slot 1: Bunny DIY Recipe 18
+- 12
+- 32 - horned atlas
+- 1- (part 2) white-hyacinth plant
+- Itemslot 1 Imperial FLR
+- 32
+- 8 - white-mum plant
+- 37
+- 40 - damselfly
+- 9
+- Slot 1: Golden Shovel
+- 20\# Itemslot 12 Max Apples
+- 1 - miyama stag
+- Itemslot 1 IRW Chair
+- 14
+- Itemslot 1 Light Parkett
+- 5
+- 5 - Stone Axe (Unbreakable)
+- 35
+- 39
+- 10
+- 10 - purple-mum plant
+- Moon Jump (Hold ZR)
+- Itemslot 1 Laptop
+- Bell money / miles are not reduced (off)
+- 19
+- 7
+- 7 - rainbow stag
+- 32
+- Itemslot 1 wood
+- Slot 1: Golden Axe
+- 30 - grasshopper
+- 3 - Rajah Brooke's birdwing
+- 39 - red-windflower plant
+- Slot 1: Bunny DIY Recipe 17
+- 36
+- 5
+- 2
+- 14
+- 3
+- 01\# Speed Up (Press B)
+- Slot 1: Bunny DIY Recipe 9
+- 39 - bag worm
+- Itemslot 1 Wall TV 50
+- Itemslot 1 Wallclock
+- Slot 1: Bunny DIY Recipe 21
+- 34
+- 37
+- Itemslot 1 DarkWood FLR
+- 19
+- Slot 1: Bunny DIY Recipe 24
+- 10
+- 4
+- Itemslot 1 50in TV
+- 21
+- 3 - pink-hyacinth plant
+- 33
+- Itemslot 1 Hi-Fi
+- Slot 1: Gold nugget
+- 26
+- 16 - scorpion
+- 2 - tiger butterfly
+- 18
+- 15
+- Slot 1: Bunny DIY Recipe 8
+- 23
+- 40
+- 1- (fish part 1)
+- 25\# Itemslot 12 Max Bait
+- 20 - long locust
+- money/miles (off)
+- 5
+- ON - Bell's Don't Decrease
+- 28 - snail
+- 31
+- 22
+- Itemslot 1 IRW Bed
+- 15 - orchid mantis
+- 10 - pink-tulip plant
+- 20
+- 22
+- 24 - migratory locust
+- 7
+- 6 - black-cosmos plant
+- Itemslot 1 LightWood FLR
+- 35 - white-windflower plant
+- 11 - banded dragonfly
+- Slot 1: 99000 bells
+- Itemslot 1 Path Permit
+- 16x Bell/Miles multiplier
+- Itemslot 1 NatWood Rug
+- 11 - diving beetle
+- Itemslot 2 x30
+- Walk Through Walls (L)
+- 6
+- Slot 1: Bunny DIY Recipe 15
+- Slot 1: Bunny DIY Recipe 27
+- Game Speed Up (UP & B : ON ,Down & B : OFF)
+- 36
+- 36
+- 28
+- 10
+- Itemslot 1 IRW Kitchen
+- 34
+- Slot 1: Bunny DIY Recipe 26
+- Itemslot 1 Soccer Goal
+- 28
+- 25 - purple-rose plant
+- 18
+- 16 - Hardwood (Infinite)
+- Itemslot 1 IRW Clock
+- 8x Bell/Miles multiplier
+- 11 - orange-tulip plant
+- 7
+- 2
+- 6
+- 3
+- 38
+- Itemslot 1 Ancient WP
+- 35 - giant cicada
+- Slot 1: Bunny DIY Recipe 20
+- Itemslot 3 Soft wood
+- 17 - orange-pansy plant
+- 22\# Itemslot 12 Max Pear
+- Itemslot 1 WhiteBrick WP
+- 03\# Bell money / miles are not reduced
+- 2 - yellow butterfly
+- 24
+- 30 - red-lily plant
+- 22
+- Slot 1: Bunny DIY Recipe 13
+- 1- (Fossil part 2)
+- 39
+- 2
+- 22 - rice grasshopper
+- 27 - hermit crab
+- Slot 1: Gold rod
+- Slot 1: Bunny DIY Recipe 4
+- 25
+- 26 - black-rose plant
+- 14 - golden stag
+- Slot 1: Bunny DIY Recipe 1
+- 5 - Queen Alexandra's birdwing
+- 4
+- Itemslot 1 ShipDeck FLR
+- 17
+- 19
+- 25 - stinkbug
+- 18
+- Itemslot 2 Hard wood
+- 7 - purple-hyacinth plant
+- 35
+- OFF - Miles Don't Decrease
+- 15 - scrab beetle
+- 18 - Clay (Infinite)
+- Itemslot 1 WhiteWood Rug
+- 19 - blue-pansy plant
+- 30
+- 1 Golden Axe
+- 21 - red-rose plant
+- 29
+- 11
+- 9 - yellow-tulip plant
+- Slot 1: Bunny DIY Recipe 16
+- 15
+- 1 - brown cicada
+- 36 - orange-windflower plant
+- 31 - yellow-lily plant
+- Itemslot 1 Out Bath
+- 26
+- 38 - rosalia batesi beetle
+- 8 - red-tulip plant
+- 15
+- 8
+- 16
+- 22 - tarantula
+- 33 - drone beetle
+- 32 - great purple emperor
+- 12
+- 17 - Stone (Infinite)
+- 16 - yellow-pansy plant
+- 21 - jewel beetle
+- 9 - flea
+- Itemslot 1 StoneTile FLR
+- Slot 1: Gold shovel
+- Slot 1: pitfall seed
+- 30
+- 10 - mole cricket
+- 15
+- 33
+- 34
+- 37
+- 31
+- 9999x Bell/Miles multiplier
+- 04\# money/miles x100
+- 5 - orange-cosmos plant
+- 21\# Itemslot 12 Max Orange
+- Itemslot 1 Birch FLR
+- 1- (fish part 2)
+- 18 - bell cricket
+- 7 - ant
+- 33
+- 17 - cicada shell
+- 19\# Itemslot 12 Max Diy Packing
+- 14 - fly
+- 30 - common bluebottal
+- 24 - orange-rose plant
+- 23
+- 17
+- Slot 1: Gold watering can
+- Itemslot 1 PalaceTile FLR
+- Itemslot 1 Fireplace
+- 14 - white-pansy plant
+- Itemslot 1 Retro Hi-Fi
+- 14
+- Fossils 2 R+B
+- 28 - gold-rose plant
+- 39
+- 16
+- 1 - red-cosmos plant
+- Slot 1: Bunny DIY Recipe 12
+- 9
+- 1 - Gold Net (Unbreakable)
+- 8 - Wand
+- 5
+- 5 - centipede
+- Itemslot 1 IRW CB
+- Walk through walls L + Y
+- Slot 1: Gold axe
+- 34
+- 6 - Gold Slingshot (Unbreakable)
+- 27
+- 14 - lily-of-the-valley plant
+- 9
+- 39 - giant water bug
+- 4
+- Slot 1: Bunny DIY Recipe 7
+- Itemslot 1 x30
+- 29 - horned dynastid
+- Itemslot 1 FishingRod Stand
+- 100x Bell/Miles multiplier
+- Fishs 2 L+Y
+- 10 - Ladder
+- 23 - ladybug
+- Itemslot 1 IRW DIY Bench
+- Speed Up (B)
+- 13 - green-mum plant
+- 16 - tiger beetle
+- 23
+- Slot 1: Bunny DIY Recipe 6
+- 34 - black-lily plant
+- 30
+- Fishs 1 L+X
+- 40 - honeybee
+- Slot 1: Bunny DIY Recipe 23
+- 27
+- OFF - Bells Don't Decrease
+- 25
+- 1 Golden Net
+- 13
+- 1 Golden Rod
+- 13
+- 12
+- 13
+- 8 - pill bug
+- 20 - white-rose plant
+- 32
+- 12 - red-mum plant
+- 16
+- 25
+- Itemslot 1 Ironwood Table
+- 33
+- 8
+- 38
+- 16
+- Insects 1 L+A
+- 26 - citrus long horned beetle
+- 26
+- 1 Golden Watering Can
+- 6
+- Slot 1: Gold slingshot
+- 23
+- 26
+- Slot 2: Item x30
+- 1 Golden Shovel
+- Itemslot 1 BLKWood Rug
+- Speed Up (Press B)
+- 10 - moth
+- Slot 1: Bunny DIY Recipe 3
+- 9
+- Itemslot 1 Foosball Table
+- 20
+- 7 - Gold Watering Can (Unbreakable)
+- Slot 1: Bunny DIY Recipe 10
+- 19 - Iron Nuggets (Infinite)
+- Itemslot 1 HE Hi-Fi
+- 2 - Gold Rod (Unbreakable)
+- Slot 1: Bunny DIY Recipe 25
+- Set speed 4x
+- 11 - pink-mum plant
+- 13 - giant stag
+- 7 - white-tulip plant
+- 2
+- 36 - Madagascan sunset moth
+- 15 - red-pansy plant
+- 15 - Softwood (Infinite)
+- Walk through Walls (Hold L)
+- 4 - Gold Axe (Unbreakable)
+- 3 - yellow-cosmos plant
+- Itemslot 1 Stone WP
+- 19 - Iron Nuggets (Infinite)
+- 25 - stinkbug
+- All DIY recipes 1(press down)
+- All DIY recipes 11(press down)
+- All DIY recipes 14(press down)
+- All DIY recipes 3(press down)
+- All DIY recipes 6(press down)
+- All DIY recipes 8(press down)
+- All DIY recipes 9(press down)
+- Itemslot 1 FishingRod Stand
+- money does not decrease
+- miles does not decreased
+- money/miles x100
+- Itemslot 1 Axe
+- Itemslot 1 Rod
+- Itemslot 1 Net
+- Itemslot 1 Shovel
+- Itemslot 1 Slingshot
+- Itemslot 1 Watering Can
+- Itemslot 1 BrownDeck Rug
+- Money does not decrease
+- Money does not decrease (off)
+- Miles does not decreased
+- Miles does not decreased (off)
+- Speed 1x (normal)
+- Speed 2x
+- Speed 3x
+- Speed 4x
+- 9999x Bell/Miles
+
+</details>
+
+## CBF780093C874152
+
+Credits: James45 
+
+<details><summary>69 cheats</summary>
+
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Walk through Walls (Hold L)
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Moonjump (L)
+- Increased Swim Speed+Dive
+- Zero Knockback on Rocks
+- Freeze Time
+- Unfreeze Time
+- FastForwardTimex2 (L)
+- FastForwardTimex3 (L)
+- FastForwardTimex4 (L)
+- FastForwardTimex5 (L)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Max Poki 999,999
+- Nook Shopping App to Empty Slot (Minus)
+- Unlock all Reactions
+- Duplicate S1toS2 (Zr)
+- S1 x10/30/50 (ZL + Dpad ↑ → ↓)
+- Slot 1 to empty slot (Minus)
+- Easy DIY (Requires First Resource x1)
+- S1-40 - DIY PART1
+- S1-40 - DIY PART2
+- S1-40 - DIY PART3
+- S1-40 - DIY PART4
+- S1-40 - DIY PART5
+- S1-40 - DIY PART6
+- S1-40 - DIY PART7
+- S1-40 - DIY PART8
+- S1-40 - DIY PART9
+- S1-40 - DIY PART10
+- S1-40 - DIY PART11
+- S1-40 - DIY PART12
+- S1-40 - DIY PART13
+- S1-40 - DIY PART14
+- S1-40 - DIY PART15
+- S1-40 - DIY PART16
+- S1-40 - DIY PART17
+- S1-40 - DIY PART18
+- S1-40 - DIY PART19
+- S1-40 - DIY PART20
+- S1-40 - DIY PART21
+- S1-40 - DIY PART22
+- S1-40 - DIY PART23
+- S1-4 - DIY PART24
+- Walk through Walls (Hold L)
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Moonjump (L)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: MM
+- test
+- 120 FPS
+- Instant Text Speed
+- Max Stamina
+- Easy DIY (Requires First Resource x1) 2.0.8
+- Unlock all Reactions + 2.0.8
+- Freeze Time
+- Unfreeze Time
+- Fast Forward Time x2 (L)
+- Fast Forward Time x3 (L)
+- Fast Forward Time x4 (L)
+- Fast Forward Time x5 (L)
+
+</details>
+
+## E0A8E2D6018ED365
+
+Credits: All those before me
+
+<details><summary>89 cheats</summary>
+
+- Chat Buffer to Slot 1
+- Duplicate Slot 01 to 02-20 (ZR+X)
+- Slot 1 Item x10
+- Slot 1 Item x30
+- Slot 1 Item x50
+- Instant text speed
+- Furniture you touching to Empty Slot (Minus)
+- Unlock all Reactions
+- Empty Pockets (Plus+L)
+- Speed X2
+- Trees and Bushes 1.4.0
+- Slots 1-10 gold nugget x30 (1.4.0)
+- Slots 1-5 pearl x30 (1.4.0)
+- NMT x40 All Slots, (ZL+ZR)
+- Text to Slot 1 (X+D-Pad Right: Item ID\|X + D-Pad Left: Modifier)
+- 10/10 Stamina
+- Duplicate Slot 01 to 02-40 Press LS
+- Most Craft Materials 1.4.0
+- Pirate
+- Mermaid
+- Diving
+- 1.4.0 Items
+- Material + Fragments
+- Construction
+- Tickets & Vouchers
+- Real Art 1/2
+- Real Art 2/2
+- Outfits
+- Outfits \#2
+- Lily of the Valley
+- Birthday
+- Party
+- Gold Tools (L+up)
+- All Gold Tool DIYS (Plus+B)
+- All Flowers Watered & Breed Ready (1/2) 1.4.0
+- All Flowers Watered & Breed Ready (2/2) 1.4.0
+- Furniture Misc
+- Furniture Shell
+- Furniture Beach, Arcade, Wooden
+- Furniture Mush, Ratten, Bunny, Garden
+- Furniture Wooden-Block, Ratten, Stone
+- Furniture Diner, Imperial, Cute
+- Furniture Antique, Bamboo, Frozen
+- Roses & LOTV
+- Max ABD 999,999,999
+- All Fences, 50x
+- Fossils 1/2
+- Fossils 2/2
+- Creatures 1/7
+- Creatures 2/7
+- Creatures 3/7
+- Creatures 4/7
+- Creatures 5/7
+- Creatures 6/7
+- Creatures 7/7
+- DIY Recipes \~ Part 1
+- DIY Recipes \~ Part 2
+- DIY Recipes \~ Part 3
+- DIY Recipes \~ Part 4
+- DIY Recipes \~ Part 5
+- DIY Recipes \~ Part 6
+- DIY Recipes \~ Part 7
+- DIY Recipes \~ Part 8
+- DIY Recipes \~ Part 9
+- DIY Recipes \~ Part 10
+- DIY Recipes \~ Part 11
+- DIY Recipes \~ Part 12
+- DIY Recipes \~ Part 13
+- DIY Recipes \~ Part 14
+- DIY Recipes \~ Part 15
+- Light Up & Photos
+- Partition & Fences
+- Creatures AAA-DAB
+- Creatures DAC-HON
+- Creatures HOR-PAP
+- Creatures PEA-SEA
+- Creatures SEA-ZZZ
+- Inventory generator (press y) by www.cheatslips.com
+- Increment from item 1 (ZR and +)
+- Walk through walls Hold L
+- Speed X3
+- Speed X4
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Change Island To Northern Hemisphere
+- Change Island To Southern Hemisphere
+- Save Slot Teleporter
+
+</details>
+
+## E2D890A4D19FAD02
+
+Credits: Els - All Outfits Part 1/4
+
+<details><summary>208 cheats</summary>
+
+- Bells will not deplete
+- Miles will not deplete
+- Movement Speed x1
+- Movement Speed x2
+- Movement Speed x3
+- Movement Speed x4
+- Walk through Walls (Hold L)
+- Slot 34 Scorpio Fragment (L+B)
+- Bags 3 R+A
+- DIY Recipes 3 L+X
+- Bottoms 15 ZL+down
+- Miles don't decrease
+- Slot 23 Large Star Fragment (L+B)
+- Bags 1 L+right
+- Slot 31 Leo Fragment (L+B)
+- Fish spawns incr. + avail. anytime - Barreleye
+- Bottoms 9 ZL+B
+- Fish spawns incr. + avail. anytime - Ribbon Eel
+- 99k Bells, Gold, Outdoor Utilities
+- All K.K. Songs 3
+- Bottoms 2 R+X
+- Bottoms 17 ZR+B
+- Fish spawns incr. + avail. anytime - Tuna
+- Bottoms 12 ZL+left
+- Gold DIY Recipes
+- Slot 25 Aquarius Fragment (L+B)
+- Fish spawns incr. + avail. anytime - Moray Eel
+- DIY Recipes 4 L+Y
+- All Easter DIY Recipes
+- Slot 16 Pine Cone (L+B)
+- Bottoms 14 ZL+right
+- Tools L+Y
+- Fish spawns incr. + avail. anytime - Saw Shark
+- Fish spawns incr. + avail. anytime - Great White Shark
+- Bottoms 3 R+Y
+- Slot 21 Clay (L+B)
+- Slot 35 Sagittarius Fragment (L+B)
+- Accessory 4 L+Y
+- Fish spawns incr. + avail. anytime - Dorado
+- Slot 02 Gold Rod (L+B)
+- Fish spawns incr. + avail. anytime - Stringfish
+- No Sea Bass spawns
+- Bottoms 6 R+right
+- Slot 32 Virgo Fragment (L+B)
+- Slot 26 Pisces Fragment (L+B)
+- Accessory 1 L+A
+- Slot 14 Hardwood (L+B)
+- Fish spawns incr. + avail. anytime - Ocean Sunfish
+- Slot 27 Aries Fragment (L+B)
+- Bells & Miles x32
+- Slot 03 Gold Net (L+B)
+- Super Run (Hold B)
+- Accessory 5 L+left
+- Bottoms 10 ZL+X
+- Slot 39 Nook Ticket (L+B)
+- Slot 28 Taurus Fragment (L+B)
+- Slot 33 Libra Fragment (L+B)
+- Slot 36 Nook Ticket (L+B)
+- Fish spawns incr. + avail. anytime - Arapaima
+- Fish spawns incr. + avail. anytime - Mahi-Mahi
+- DIY Recipes 5 L+left
+- Fish spawns incr. + avail. anytime - Hammerhead Shark
+- Slot 18 Stone (L+B)
+- DIY Recipes 12 R+Y
+- Bells don't decrease
+- DIY Recipes 10 R+B
+- Fish spawns incr. + avail. anytime - Gar
+- Flowers 2 L+right
+- All Fruits x10
+- Slot 19 Gold Ore (L+B)
+- Slot 24 Capricorn Fragment (L+B)
+- Fish spawns incr. + avail. anytime - Great Trevally
+- Fish spawns incr. + avail. anytime - Coelacanth
+- Accessory 6 L+up
+- Slot 38 Nook Ticket (L+B)
+- DIY Recipes 2 L+B
+- DIY Recipes 14 R+up
+- Accessory 3 L+X
+- Slot 04 Gold Shovel (L+B)
+- Slot 07 Gold Wand (L+B)
+- Fish spawns incr. + avail. anytime - Char
+- Accessory 2 L+B
+- Bottoms 5 R+up
+- 10 of All Fruits (Plus + D-pad Down)
+- Slot 13 Wood (L+B)
+- Slot 08 ladder (L+B)
+- Slot 37 Nook Ticket (L+B)
+- Fish spawns incr. + avail. anytime - Suckerfish
+- Bottoms 7 R+down
+- All Materials x30
+- DIY Recipes 1 L+A
+- Slot 30 Cancer Fragment (L+B)
+- Bottoms 13 ZL+up
+- DIY Recipes 11 R+X
+- Fish spawns incr. + avail. anytime - Saddled Bichir
+- 10x Nook Miles Tickets Slot 1 & 2
+- Bags 2 L+down
+- Walk Through Walls (Hold L)
+- DIY Recipes 15 R+right
+- Slot 40 Nook Ticket (L+B)
+- Fish spawns incr. + avail. anytime - Betta
+- Slot 09 Vaulting Pole (L+B)
+- Slot 10 Tree Branches (L+B)
+- DIY Recipes 9 R+A
+- Bottoms 1 R+B
+- Fish spawns incr. + avail. anytime - Pop-Eyed Goldfish
+- All K.K. Songs 1
+- L+A Walk Through Walls off
+- Bottoms 16 ZR+A
+- Items 3 L+X
+- Fish spawns incr. + avail. anytime - Blue Marlin
+- Slot 12 Softwood (L+B)
+- Slot 20 Iron Ore (L+B)
+- Slot 22 Star Fragment (L+B)
+- Items 2 L+B
+- Slot 06 Gold Watering Can (L+B)
+- Slot 17 Young Spring Bamboo (L+B)
+- Slot 15 Acorn (L+B)
+- Flowers 1 L+Up
+- Slot 29 Gemini Fragment (L+B)
+- Slot 01 Gold Axe (L+B)
+- All K.K. Songs 2
+- All GOLD Tool recipes 6(press L+A)
+- Fish spawns incr. + avail. anytime - Whale Shark
+- DIY Recipes 6 L+up
+- DIY Recipes 8 L+down
+- DIY Recipes L+right
+- All Tools and 30 Crafting Materials (Plus + A)
+- 10/10 Power (No Decrease)
+- Fish spawns incr. + avail. anytime - Ray
+- Fences L+left
+- Fish spawns incr. + avail. anytime - Oarfish
+- Bottoms 19 ZR+Y
+- Items 1(L+A)
+- Bottoms 4 R+left
+- Fish spawns incr. + avail. anytime - Arowana
+- Fish Bait, Seasonal collections x10
+- Bottoms 8 ZL+A
+- Slot 11 Bamboo Piece (L+B)
+- Bottoms 18 ZR+X
+- DIY Recipes 13 R+left
+- Slot 05 Gold Slingshot (L+B)
+- Bottoms 11 ZL+Y
+- Fish spawns incr. + avail. anytime - Ranchu Goldfish
+- L+Y Walk Through Walls on
+- DIY Recipes 9 R+A
+- Fish spawns incr. + avail. anytime - Betta
+- Fish spawns incr. + avail. anytime - Pop-Eyed Goldfish
+- Bells&Milesx32 - change multipler if you want to
+- Full belly&no decrease
+- 10x Nook Miles Tickets Slot 1&2
+- 99k Bells&Gold/Outdoor Utilities
+- All Fruitsx10
+- All Materialsx30
+- Fish bait&seasonal collections x10
+- Bass (common fish) won't appear
+- Rare fish 1 whole year & chance increase
+- Rare fish 2 whole year & chance increase
+- Rare fish 3 whole year & chance increase
+- Rare fish 4 whole year & chance increase
+- Rare fish 5 whole year & chance increase
+- Rare fish 6 whole year & chance increase
+- Rare fish 7 whole year & chance increase
+- Rare fish 8 whole year & chance increase
+- Rare fish 9 whole year & chance increase
+- Rare fish 10 whole year & chance increase
+- Rare fish 11 whole year & chance increase
+- Rare fish/shark 12 whole year & chance increase
+- Rare fish 13 whole year & chance increase
+- Rare fish 14 whole year & chance increase
+- Rare fish 15 whole year & chance increase
+- Rare fish 16 whole year & chance increase
+- Rare fish/shark 17 whole year & chance increase
+- Rare fish/shark 18 whole year & chance increase
+- Rare fish 19 whole year & chance increase
+- Rare fish 20 whole year & chance increase
+- Rare fish 21 whole year & chance increase
+- Rare fish 22 whole year & chance increase
+- Rare fish 23 whole year & chance increase
+- Rare fish 24 whole year & chance increase
+- Rare fish 25 whole year & chance increase
+- Bells&Milesx32
+- DIYs 1 L+A
+- DIYs 2 L+B
+- DIYs 3 L+X
+- DIYs 4 L+Y
+- DIYs 5 L+left
+- DIYs 6 L+up
+- DIYs 7 L+right
+- DIYs 8 L+down
+- DIYs 9 R+A
+- DIYs 10 R+B
+- DIYs 11 R+X
+- DIYs 12 R+Y
+- DIYs 13 R+left
+- DIYs 14 R+up
+- DIYs 15 R+right
+- Speed Up (Hold B)
+- Slots 1-40 All tools and craft materials (Plus + A)
+- All Fruits x10 :3 (Plus + D-pad Down)
+- Full belly & No Decrease
+- 10 of All Fruits
+- 30 of All Materials
+- 10 Nook Miles Tickets in Slot 1 & 2
+- 20 Fish bait & 10 Seasonal Collections
+- 99 Bell Bags, Gold Tools & Outdoor Utilities
+- Max Bells With Purchase
+- Max Miles With Purchase
+
+</details>
+
+## E43B24AF5D84F44C
+
+Credits: Nintendo
+
+<details><summary>79 cheats</summary>
+
+- Empty Pockets (Plus+L)
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Max speed x4 (Hold B)
+- Max speed x3 (Hold B)
+- Max speed x2 (Hold B)
+- Walk Through Walls (Hold L)
+- All Gold Tool DIYS (Plus+B)
+- Gold Tools (L+up)
+- Most Craft Materials
+- All Flowers Watered & Breed Ready (1/2)
+- All Flowers Watered & Breed Ready (2/2)
+- Trees and Bushes
+- All Fences, 50x
+- NMT x40, (ZL+ZR)
+- MONEY: Royal Crowns (L+R)
+- Fish Bait (L+R)
+- Craft: Mermaid Set
+- Craft: Tools Set
+- Craft: Wand Set
+- Craft: Space Furniture Set
+- Craft: Robot Hero Set
+- Craft: Wooden/ Block/Log Furniture Set
+- Craft: Decorations/ Iron/ Outdoor Set
+- Craft: Zen Pillow, Bear, Barrel, Piano, Money
+- Craft: Recycle and Boxes Furniture Set
+- Craft: Ironwood Furniture Set
+- Craft: Gold Furniture Set
+- Craft: Fruit/ Honey Furniture Set
+- Craft: Library Office Furniture Set
+- Craft: Bamboo Furniture Set
+- Craft: Cherry Blossom Set
+- Craft: Easter Furniture Set
+- Craft: Shell Furniture Set
+- Craft: Autumn Furniture Set
+- Frozen/ Festive Funiture Set
+- Craft: Flower Decorations
+- Craft: Windflower Wreath/ Crowns
+- Craft: Mum Wreath/ Crowns
+- Craft: Cosmo Wreath/ Crowns
+- Craft: Tulip Wreath/ Crowns
+- Craft: Rose Wreath/ Crowns
+- Craft: Pansies Wreath/ Crowns
+- Craft: Hyacinth Wreath/ Crowns
+- Craft: Lily Wreath/ Crowns
+- DIYs 1 L+A
+- DIYs 2 L+B
+- DIYs 3 L+X
+- DIYs 4 L+Y
+- DIYs 5 L+left
+- DIYs 6 L+up
+- DIYs 7 L+right
+- DIYs 8 L+down
+- DIYs 9 R+A
+- DIYs 10 R+B
+- DIYs 11 R+X
+- DIYs 12 R+Y
+- DIYs 13 R+left
+- DIYs 14 R+up
+- DIYs 15 R+right
+- Photo part 1
+- Photos Part2
+- Photos Part3
+- Photos part4
+- Photos Part5
+- Photos Part6
+- Photos Part7
+- Photos Part8
+- Photos Part9
+- Photos Part10
+- Art1(press l)
+- Art2 (press r)
+- Fossil 1/2 (press zl)
+- Fossil 2/2(press zr)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+
+</details>
+
+## E4BBD879D326A0AD
+
+Credits: Defracture
+
+<details><summary>107 cheats</summary>
+
+- === NEW 2.0.0 DIY - 1 PLAYER ===
+- S1-40 - NEW DIY PART1
+- S1-40 - NEW DIY PART2
+- S1-40 - NEW DIY PART3
+- S1-40 - NEW DIY PART4
+- S1-40 - NEW DIY PART5
+- S1-40 - NEW DIY PART6
+- S1-40 - NEW DIY PART7
+- S1 - NEW DIY PART8
+- === OLD DIY - 1 PLAYER ===
+- S1-40 - OLD DIY PART1
+- S1-40 - OLD DIY PART2
+- S1-40 - OLD DIY PART3
+- S1-40 - OLD DIY PART4
+- S1-40 - OLD DIY PART5
+- S1-40 - OLD DIY PART6
+- S1-40 - OLD DIY PART7
+- S1-40 - OLD DIY PART8
+- S1-40 - OLD DIY PART9
+- S1-40 - OLD DIY PART10
+- S1-40 - OLD DIY PART11
+- S1-40 - OLD DIY PART12
+- S1-40 - OLD DIY PART13
+- S1-40 - OLD DIY PART14
+- S1-40 - OLD DIY PART15
+- S1-40 - OLD DIY PART16
+- S1-3 - OLD DIY PART17
+- === NEW 2.0.0 DIY - 2 PLAYER ===
+- === OLD DIY - 2 PLAYER ===
+- === 2.0.0 - IF 1 PLAYER ===
+- S1 x10
+- S1 x30
+- S1 x50
+- S1/10 All Golden Tools
+- S11 99K bells bag
+- S12 NookTickets x10
+- S13/21 All Trees
+- S22/24 Wooden Branch/Bamboo X30
+- S25/27 Soft Wood/Hard Wood/Wood X30
+- S28/29 Gold/Silver nugget X10
+- S30/33 Acorn/Pine Cone/Stone/Clay x30
+- S34/35 Kit DIY
+- S36 Medicine X10
+- S37 Fish Bait X10
+- S38/40 Gold Armor
+- S27/40 All Stars fragments X10
+- S35/40 All Fruits x10
+- S36/37 All Mushrooms x10
+- S01/30 Autumn furniture
+- S33/40 All Bushes
+- S34/40 Bunch of gold objects
+- S1/40 All Flowers Part1 + Shovel
+- S1/16 All Flowers Part 2 + Shovel
+- S1/32 All Fences x50
+- Empty Slots (Zr)
+- === 2.0.0 - IF 2 PLAYERS ===
+- S36/40 All Mushrooms x10
+- Insects 1
+- Insects 2
+- Fishs 1
+- Fishs 2
+- Fossils 1
+- Fossils 2
+- All Real Paintings
+- All Real Sculptures
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Walk through Walls (Hold L)
+- Nook Shopping App to Empty Slot (Minus)
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- Instant Text Speed
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Max Stamina
+- Easy DIY (Requires First Resource x1) 2.0.0
+- Unlock all Reactions + 2.0.0
+- S1-40 - NEW DIY PART1
+- S1-40 - NEW DIY PART2
+- S1-40 - NEW DIY PART3
+- S1-40 - NEW DIY PART4
+- S1-40 - NEW DIY PART5
+- S1-40 - NEW DIY PART6
+- S1-40 - NEW DIY PART7
+- S1 - NEW DIY PART8
+- S1-40 - OLD DIY PART1
+- S1-40 - OLD DIY PART2
+- S1-40 - OLD DIY PART3
+- S1-40 - OLD DIY PART4
+- S1-40 - OLD DIY PART5
+- S1-40 - OLD DIY PART6
+- S1-40 - OLD DIY PART7
+- S1-40 - OLD DIY PART8
+- S1-40 - OLD DIY PART9
+- S1-40 - OLD DIY PART10
+- S1-40 - OLD DIY PART11
+- S1-40 - OLD DIY PART12
+- S1-40 - OLD DIY PART13
+- S1-40 - OLD DIY PART14
+- S1-40 - OLD DIY PART15
+- S1-40 - OLD DIY PART16
+- S1-3 - OLD DIY PART17
+
+</details>
+
+## E5759E5B7E31411B
+
+Credits: SkyQueen
+
+<details><summary>27 cheats</summary>
+
+- Nook Shopping App to Empty Slot (Minus)
+- Duplicate S1toS2 (Zr)
+- S1 x10
+- S1 x30
+- S1 x50
+- Speed Up x4 (Press B)
+- Speed Up x3 (Press B)
+- Speed Up x2 (Press B)
+- Walk through Walls (Hold L)
+- Instant Text Speed
+- Max Stamina
+- Max ABD 999,999,999
+- Max Nook Miles 9,999,999
+- S1/10 All Golden Tools
+- S11 99K bells bag
+- S12 NookTickets x10
+- S28/29 Gold/Silver nugget X10
+- S27/40 All Stars fragments X10
+- furniture you touch to empty slot (Minus)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- 120 FPS
+- Animation Speed x1
+- Animation Speed x50
+- Animation Speed x2
+- Animation Speed x5
+- Easy DIY (Requires First Resource x1) 2.0.2
+- Unlock all Reactions + 2.0.2
+
+</details>
+
+## F829A27213D46F9F
+
+Credits: All people contributed to make it ?
+
+<details><summary>295 cheats</summary>
+
+- 01\# Speed Up (Press B)
+- 02\# Walk through Walls (Hold L)
+- 03\# Bell money / miles are not reduced
+- Bell money / miles are not reduced (off)
+- 04\# money/miles x100
+- money/miles (off)
+- 05\# Itemslot 01 Axe unbreakable
+- Itemslot 01 Stone Axe unbreakable
+- 06\# Itemslot 02 Fishing Rod unbreakable
+- 07\# Itemslot 03 Shove unbreakablel
+- 08\# Itemslot 04 Slingshot unbreakable
+- 09\# Itemslot 05 Watering Can unbreakable
+- 10\# Itemslot 06 Net unbreakable
+- 11\# Itemslot 07 Max Wood
+- 12\# Itemslot 08 Max Soft Wood
+- 13\# Itemslot 09 Max Hard Wood
+- 14\# Itemslot 10 Max Clay Lomps
+- 15\# Itemslot 11 Max Stone
+- 16\# Itemslot 12 Max Iron Lomps
+- 17\# Itemslot 12 Max Gold Lomps
+- 18\# Itemslot 12 Max Branches
+- 19\# Itemslot 12 Max Diy Packing
+- 20\# Itemslot 12 Max Apples
+- 21\# Itemslot 12 Max Orange
+- 22\# Itemslot 12 Max Pear
+- 23\# Itemslot 12 Max Peach
+- 24\# Itemslot 12 Max Cherry
+- 25\# Itemslot 12 Max Bait
+- 26\# Itemslot 12 x10
+- 27\# Itemslot 12 x30
+- 28\# Itemslot 12 x50
+- All Fossils 1(press down)
+- All Fossils 2(press down)
+- 21 - star fragment (Infinite)
+- All Easter DIY Recipes
+- KK part 3(L+X)
+- Walls 6 L+up
+- Furniture 7 L+right
+- Slot 31 Leo Fragment (L+B)
+- Slot 26 coconut (unlimited)
+- Furniture 21 Plus+left
+- Floors 2 L+down
+- Slot 36 Nook Ticket (L+B)
+- KK part 2(L+A)
+- Box 12 props are changed to travel bags
+- Furniture 20 Plus+Y
+- All Tool recipes 7 (press L+A)
+- Slot 04 Gold Shovel (unlimited)
+- Furniture 8 L+down
+- Slot 04 Gold Shovel (L+B)
+- Slot 32 Virgo Fragment (L+B)
+- Clear Inventar Left & Right Stick Pressed
+- Slot 16 iron (unlimited)
+- Slot1 x10
+- Slot 09 Vaulting Pole (L+B)
+- Rugs 2 R+Y
+- Slot 28 max cash stack (unlimited)
+- Slot 21 apple (unlimited)
+- Furniture 13 R+left
+- Slot 19 Gold Ore (L+B)
+- Walls 4 L+Y
+- Rugs 4 R+up
+- Slot 10 nook tickets (unlimited)
+- KK part 1(L+B)
+- Slot 14 Hardwood (L+B)
+- Floors 4 R+B
+- Slot1 Gold rod
+- Fish Toys 1 L+X
+- Slot 02 Gold Rod (L+B)
+- Furniture 1 L+A
+- Walls 1 L+A
+- Slot 29 gold rose (unlimited)
+- Walls 3 L+X
+- Furniture 10 R+B
+- Furniture 19 Plus+X
+- Slot03 Gold Shovel (Unbreakable)
+- Furniture 15 R+right
+- Slot01 Gold Net (Unbreakable)
+- Slot 13 Wood (L+B)
+- Slot1 nook miles ticket
+- Box 19 props are changed to dry bags
+- Slot2 x10
+- Slot 06 Gold Watering Can (L+B)
+- Slot 25 Aquarius Fragment (L+B)
+- Insect Toys 1 L+A
+- Change the second item to a hard shell backpack
+- Furniture 4 L+Y
+- Slot 05 Gold Slingshot (unlimited)
+- Furniture 12 R+Y
+- Furniture 12 R+Y
+- (Slots 1 - 40) fossil part 1(R+A)
+- Slot 14 Hardwood (unlimited)
+- Slot 27 Aries Fragment (L+B)
+- Bells & Miles x16
+- Furniture 18 Plus+B
+- Slot 11 Tree Branches (unlimited)
+- Set speed 2x
+- Slot1 99000 bells
+- Box 14 props are changed to travel bags
+- Furniture 13 R+left
+- Slot1 Gold nugget
+- Bells & Miles x4
+- Slot 10 Tree Branches (L+B)
+- Slot 21 Clay (L+B)
+- Furniture 11 R+X
+- KK part 2(L+A)
+- Slot 17 stone (unlimited)
+- Slot1 money tree
+- Slot1 Golden Net Recipe
+- Slot 37 Nook Ticket (L+B)
+- Slot 17 Young Spring Bamboo (L+B)
+- Slot 03 Gold Net (L+B)
+- Change the fifth box item to Nook Inc. backpack
+- Box 15 props are changed to travel bags
+- Wands 1 R+right
+- Box 11 props changed to town backpack
+- Slots 1-7 Gold tools (L+X)
+- Furniture 4 L+Y
+- Slot 18 Stone (L+B)
+- KK part 1(L+B)
+- Slot 33 Libra Fragment (L+B)
+- Slot 30 Cancer Fragment (L+B)
+- Slot 15 Acorn (L+B)
+- Slot05 Gold Watering Can (Unbreakable)
+- Furniture 17 Plus+A
+- Walls 2 L+B
+- Slot1 Saharah Ticket
+- Furniture 17 Plus+A
+- Change the third item to a hard shell backpack
+- Slot 18 clay (unlimited)
+- Slot 29 Gemini Fragment (L+B)
+- Furniture 5 L+left
+- Slot2 x50
+- Bags 3 L+X
+- Slot 24 Capricorn Fragment (L+B)
+- Slot1 x30
+- Slot 01 Gold Axe (L+B)
+- Slot 07 Gold Wand (unlimited)
+- Slot1 Switch Console
+- Slot 30 nursery money tree (unlimited)
+- Floors 3 R+A
+- Bells & Miles x8
+- Slot 20 Iron Ore (L+B)
+- Slot1 Gold watering can
+- Slot 24 peach (unlimited)
+- Furniture 9 R+A
+- Slot 28 Taurus Fragment (L+B)
+- Slot 08 ladder (L+B)
+- Slot 20 Large Star Fragment (unlimited)
+- Slot 02 Gold Rod (unlimited)
+- Change the first item to a knitted straw backpack
+- Slot1 Gold axe
+- K.K. Songs 1 L+left
+- Floors 5 / Rugs 1 R+X
+- Slot 13 Wood (unlimited)
+- Slot 16 Pine Cone (L+B)
+- Change the 16th item to a messenger bag
+- Speed Up (B)
+- KK part 3(L+X)
+- Furniture 20 Plus+Y
+- Furniture 16 R+down
+- Walls 5 L+left
+- Furniture 6 L+up
+- Slot 01 Gold Axe (unlimited)
+- Bags 4 L+Y
+- Furniture 14 R+up
+- Furniture 3 L+X
+- Slot02 Gold Rod (Unbreakable)
+- Slot 09 Vaulting Pole (unlimited)
+- (Slots 1 - 40) bugs part 2(L+y)
+- (Slots 1 - 40) bugs part 1(L+X)
+- Box 13 props are changed to travel bags
+- Box 17 prop changed to messenger bag
+- Slot 05 Gold Slingshot (L+B)
+- Furniture 8 L+down
+- Slot 03 Gold Net (unlimited)
+- Slots 1 - 40 flowers part 1 (L+B)
+- Change the sixth item to a DAL backpack
+- Box 9 props changed to town backpack
+- Furniture 9 R+A
+- Acc 2 L+B
+- Box 20 props are changed to dry bags
+- Slot1 Gold shovel
+- Slot1 Gold slingshot
+- KK part 2(L+A)
+- Box 10 props changed to town backpack
+- Slot 08 ladder (unlimited)
+- Slot 38 Nook Ticket (L+B)
+- Furniture 6 L+up
+- Furniture 3 L+X
+- Furniture 2 L+B
+- Slot 34 Scorpio Fragment (L+B)
+- Insect Toys 2 L+B
+- (Slots 1 - 40) Fish part 1(L+B)
+- Furniture 10 R+B
+- Slot 22 Star Fragment (L+B)
+- Rugs 3 R+left
+- Slot 25 cherry (unlimited)
+- Furniture 11 R+X
+- Slot 40 Nook Ticket (L+B)
+- Furniture 5 L+left
+- K.K. Songs 2 L+up
+- Slot 23 pear (unlimited)
+- Change the 7th item to a rabbit day pack
+- Slot1 Rusted Part
+- Furniture 14 R+up
+- Slot1 Royal Crown
+- Change the 8th item to a town backpack
+- Slot2 x30
+- Slot 35 Sagittarius Fragment (L+B)
+- Box 18 props changed to messenger bag
+- KK part 1(L+B)
+- Slot 22 orange (unlimited)
+- Furniture 7 L+right
+- Slot 26 Pisces Fragment (L+B)
+- Acc 1 L+A
+- Slot1 Golden Water Can
+- Furniture 1 L+A
+- Furniture 2 L+B
+- Slot1 pitfall seed
+- Furniture 21 Plus+left
+- Slot 11 Bamboo Piece (L+B)
+- K.K. Songs 3 / Fences L+right
+- Slot 12 Softwood (unlimited)
+- Slot04 Gold Axe (Unbreakable)
+- Slot1 x50
+- Slot 23 Large Star Fragment (L+B)
+- Wreaths 2 / Mailboxs R+A
+- (Slots 1 - 34) fossil part 2(R+B)
+- Fish Toys 2 L+Y
+- Slot 06 Gold Watering Can (unlimited)
+- Furniture 16 R+down
+- (Slots 1 - 39) Fish part 2(L+A)
+- Slot 27 bamboo shoot (unlimited)
+- Slot06 Gold Slingshot (Unbreakable)
+- Walls 7 / Floors 1 L+right
+- Slot 07 Gold Wand (L+B)
+- Slots 1-14 flowers part 2 (L+A)
+- Slot 19 star fragment (unlimited)
+- Slot 15 Gold nuggets (unlimited)
+- Change the fourth item to a hard shell backpack
+- Wreaths 1 L+down
+- Slot 12 Softwood (L+B)
+- Slot1 Gold net
+- KK part 3(L+X)
+- Furniture 18 Plus+B
+- Furniture 19 Plus+X
+- Furniture 15 R+right
+- Slot 39 Nook Ticket (L+B)
+- 01\# Speed Up (Press B)
+- Floors 5 / Rugs 1 R+X
+- Furniture 9 R+A
+- KK part 2(L+A)
+- Slot1 Saharah Ticket
+- Speed Up (Press B)\#Tested
+- Walk through Walls (Hold L)\#Tested
+- ON Bells/Miles are not reduced\#Tested
+- OFF Bells/Miles are not reduced\#Tested
+- ON Money/Miles x100\#Tested
+- OFF Money/Miles x100\#Tested
+- Slot01 Axe unbreakable
+- Slot01 Stone Axe unbreakable
+- Slot02 Fishing Rod unbreakable
+- Slot03 Shove unbreakablel
+- Slot04 Slingshot unbreakable
+- Slot05 Watering Can unbreakable
+- Slot06 Net unbreakable
+- Slot07 Max Wood
+- Slot08 Max Soft Wood
+- Slot09 Max Hard Wood
+- Slot10 Max Clay Lomps
+- Slot11 Max Stone
+- Slot12 Max Iron Lomps
+- Slot12 Max Gold Lomps
+- Slot12 Max Branches
+- Slot12 Max Diy Packing
+- Slot12 Max Apples
+- Slot12 Max Orange
+- Slot12 Max Pear
+- Slot12 Max Peach
+- Slot12 Max Cherry
+- Slot12 Max Bait
+- Slot12 x10
+- Slot12 x30
+- Slot12 x50
+- Royal Crown in Slot1\#Tested
+- Walk through Walls (Hold L)
+- Speed up (B)
+- Walk through Walls (L)
+- ON Bells/Miles are not reduced
+- Slot 31 Max Bait
+- Slot 32 Max Diy Packing
+- No Lost Money/Miles
+- Lost Money/Miles
+- Bells & Miles normal
+
+</details>
+
+## FDC1632048FACFBD
+
+Credits: https://pastebin.com/VSD1jaaB
+
+<details><summary>116 cheats</summary>
+
+- 01\# Speed Up x4 (Press B)
+- 02\# Walk through Walls (Hold L)
+- 03\# Bells / Miles will not deplete
+- Bells / Miles will not deplete off
+- Money Dont Decrease
+- Miles Dont Decrease
+- Money/Miles Decrease (off)
+- Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
+- Duplicate Slot 01 to 02-20 (ZR + X)
+- MONEY: Royal Crowns L+R
+- Empty Pockets (Plus+L)
+- ALL TOOLS
+- ALL TOOL
+- Materials
+- Aquarius Fragment Trees
+- Pisces Fragment Trees
+- Aries Fragment Trees
+- Taurus Fragment Trees
+- Gemini Fragment Trees
+- Cancer Fragment Trees
+- Leo Fragment Trees
+- Virgo Fragment Trees
+- Libra Fragment Trees
+- Scorpius Fragment Trees
+- Sagittarius Fragment Trees
+- Capricorn Fragment Trees
+- Large Star Fragment Trees
+- Star Fragment Trees
+- Heart Crystal Trees
+- DIY Recipes \~ Part 1
+- DIY Recipes \~ Part 2
+- Nook Miles Items 1
+- Nook Miles Items 2
+- K.K. Album 1 L+A
+- K.K. Album 2 L+B
+- K.K. Album 3 L+X
+- Gulliver Items 1 L+A
+- Gulliver Items 2 L+B
+- All Art legit 1 L+A
+- All Art legit 2 L+B
+- Insects 1 L+A
+- Insects 2 L+B
+- Fishs 1 L+X
+- Fishs 2 L+Y
+- Fossils 1 R+A
+- Fossils 2 R+B
+- All Wedding Items (Plus + A)
+- Slot 1-40 Empty
+- 1.3.0 Items \#1
+- 1.3.0 Items \#2
+- 1.3.0 Items \#3
+- Empty Pockets
+- 1 turnips
+- 1-8 tools
+- Slot 9 simple DIY workbench
+- 10-22 resources
+- 23-40 seasonal resources
+- 1-14 star fragments
+- Art legit 1 L+A
+- Art legit 2 L+B
+- \#1 flowers plant
+- \#2 flower plant
+- trees and bushes
+- All Fences, 50x
+- Wedding Items (Plus + A)
+- Craft: Tools Set
+- Craft: Wand Set
+- Craft: Space Furniture Set
+- Craft: Robot Hero Set
+- Craft: Wooden/ Block/Log Furniture Set
+- Craft: Decorations/ Iron/ Outdoor Set
+- Craft: Zen Pillow, Bear, Barrel, Piano, Money
+- Craft: Recycle and Boxes Furniture Set
+- Craft: Ironwood Furniture Set
+- Craft: Gold Furniture Set
+- Craft: Fruit/ Honey Furniture Set
+- Craft: Library Office Furniture Set
+- Craft: Bamboo Furniture Set
+- Craft: Cherry Blossom Set
+- Craft: Easter Furniture Set
+- Craft: Shell Furniture Set
+- Craft: Autumn Furniture Set
+- Frozen/ Festive Funiture Set
+- Craft: Flower Decorations
+- Craft: Windflower Wreath/ Crowns
+- Craft: Mum Wreath/ Crowns
+- Craft: Cosmo Wreath/ Crowns
+- Craft: Tulip Wreath/ Crowns
+- Craft: Rose Wreath/ Crowns
+- Craft: Pansies Wreath/ Crowns
+- Craft: Hyacinth Wreath/ Crowns
+- Craft: Lily Wreath/ Crowns
+- Mermaid DIY Set
+- Zodiac Series Furniture Recipes
+- Mermaid DIY Set + Materials
+- DIY Recipes \~ Part 3
+- NMT x40, (ZL+ZR)
+- DIY Recipes \~ Part 4
+- DIY Recipes \~ Part 5
+- DIY Recipes \~ Part 6
+- DIY Recipes \~ Part 7
+- DIY Recipes \~ Part 8
+- DIY Recipes \~ Part 9
+- DIY Recipes \~ Part 10
+- DIY Recipes \~ Part 11
+- DIY Recipes \~ Part 12
+- DIY Recipes \~ Part 13
+- DIY Recipes \~ Part 14
+- DIY Recipes \~ Part 15
+- 10/10 Stamina
+- Walk Faster x2 (B)
+- Walk Faster x4 (B)
+- Most Craft Materials
+- evrithing of the museum
+- Text to Slot 1 (X+D-Pad Right: Item ID\|X + D-Pad Left: Modifier)
+- Duplicate Slot 01 to 02 (ZR)
+
+</details>

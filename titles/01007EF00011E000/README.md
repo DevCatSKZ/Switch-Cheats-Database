@@ -1,0 +1,887 @@
+# The Legend of Zelda: Breath of the Wild
+
+**Title ID:** `01007EF00011E000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `CD57B23FA4BBAD65` | 1.9.0 | 150 | [cheats/CD57B23FA4BBAD65.txt](cheats/CD57B23FA4BBAD65.txt) |
+| `DE0B6AC4EFC1DDA7` | 1.8.2 | 206 | [cheats/DE0B6AC4EFC1DDA7.txt](cheats/DE0B6AC4EFC1DDA7.txt) |
+| `A12F75F49B36F4B8` | 1.8.1 | 47 | [cheats/A12F75F49B36F4B8.txt](cheats/A12F75F49B36F4B8.txt) |
+| `8E9978D50BDD20B4` | 1.6.0 | 359 | [cheats/8E9978D50BDD20B4.txt](cheats/8E9978D50BDD20B4.txt) |
+| `16A91992BBA71201` | 1.11.0 | 22 | [cheats/16A91992BBA71201.txt](cheats/16A91992BBA71201.txt) |
+| `219B2D4EB9D25961` | ? | 19 | [cheats/219B2D4EB9D25961.txt](cheats/219B2D4EB9D25961.txt) |
+| `34FB6DEF8F659B43` | ? | 10 | [cheats/34FB6DEF8F659B43.txt](cheats/34FB6DEF8F659B43.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## CD57B23FA4BBAD65 (v1.9.0)
+
+Credits: breezer
+
+<details><summary>150 cheats</summary>
+
+- mastercode
+- Desert Heat and Cold regions
+- have zora skills set
+- Be Iceproof
+- Be fireproof
+- Be Thunderproof
+- gale
+- fury
+- protect
+- mipha
+- arrow
+- stamina
+- speed boost
+- bombs have very quick CD
+- gravity
+- HP doesnt decrease
+- Experimental Health "blocker"?
+- stasis lasts forever(use Dpad Down to cancel)
+- stasis has no cooldown
+- durability doesnt decrease
+- Inf Zero cycle fuel
+- sword spin lvl 3
+- one-click Kill All\*
+- speed boost
+- mastercode
+- Master Code
+- Moonjump ZL+X
+- Speed x4 ZL+B
+- Infinite Health
+- Max Hearts
+- Infinite Stamina
+- Infinite Powers
+- Current Arrow 999 Enter Equipment Menu to Refill
+- 999999 Rupees
+- R+L+A To Recharge Master Sword
+- Moonjump R+B
+- Speed x4
+- Speed x1 Activate to reset Speed x4
+- Current Weapon Dur
+- Current Bow Dur
+- Current Shield Dur
+- Current Weapon damage plus 1000
+- Current Bow Really Quick +dmg
+- Current Bow damage plus 1000
+- Current Shield damage plus 1000
+- Current Weapon to Bliz rod
+- Current Weapon to Boulder Breaker
+- Current Weapon to Wind Cleaver
+- Current Weapon to Ancient Battle Axe+
+- Current Weapon to Moblin Club
+- Current Weapon to 999 Hearts use dpad
+- Current Weapon to 999 Stamina use dpad
+- Current Weapon to 999 Faries
+- Current Weapon to O.H.O.
+- Current Weapon to Master Sword
+- Current Weapon to Travelers Sword
+- Current Weapon to Fire Rod
+- Current Weapon to Ancient Sword
+- Current Bow to Lynel
+- Current Bow to Bow of Light
+- Current Bow to Ancient
+- Current Bow to Golden
+- Current Bow to Great Eagle
+- Current Bow to Twilight
+- Current Bow Really Quick
+- Current Bow 5 shot + 5dmg
+- Current Shield to S. Lynel
+- Current Shield to M. Lynel
+- Current Shield to Ancient
+- Current Weapon to Beedle type:Npc
+- Current Weapon to Branli type:Npc
+- Current Weapon to Hestu in Korok Forest type:Npc
+- Current Weapon to Lord of the Mountain type:Unknown
+- Current Weapon to Cooking Pot type:Item
+- Current Weapon to Dinraal's Claw type:Item
+- Current Weapon to Dinraal's Scale type:Item
+- Current Weapon to Electric Keese Wing type:Item
+- Current Weapon to Farosh's Claw type:Item
+- Current Weapon to Farosh's Scale type:Item
+- Current Weapon to Smotherwing Butterfly type:Animal
+- Current Weapon to Fire Keese Wing type:Item
+- Current Weapon to Flint type:Item
+- Current Weapon to Goron Spice type:Item
+- Current Weapon to Hearty Bass type:Item
+- Current Weapon to Ice Arrow type:Item
+- Current Weapon to Ice Keese Wing type:Item
+- Current Weapon to Star Fragment type:Item
+- Current Weapon to Stealthfin Trout type:Item
+- Current Weapon to Keese Eyeball type:Item
+- Current Weapon to Sidon type:Npc
+- Current Weapon to Luminous Stone type:Item
+- Current Weapon to Mighty Porgy type:Item
+- Current Weapon to Milk type:Item
+- Current Weapon to Molduga Fin type:Item
+- Current Weapon to Molduga Guts type:Item
+- Current Weapon to Monster Extract type:Item
+- Current Weapon to Naydra's Claw type:Item
+- Current Weapon to Naydra's Scale type:Item
+- Current Weapon to Octorok Eyeball type:Item
+- Current Weapon to Red Lizalfos Tail type:Item
+- Current Weapon to Shard of Dinraal's Fang type:Item
+- Current Weapon to Shard of Dinraal's Horn type:Item
+- Current Weapon to Shard of Farosh's Fang type:Item
+- Current Weapon to Shard of Farosh's Horn type:Item
+- Current Weapon to Shard of Naydra's Fang type:Item
+- Current Weapon to Shard of Naydra's Horn type:Item
+- Current Weapon to Shock Arrow type:Item
+- Current Weapon to Sneaky River Snail type:Item
+- Current Weapon to Spicy Pepper type:Item
+- Current Weapon to Chuchu Jelly type:Item
+- Current Weapon to Staminoka Bass type:Item
+- Current Weapon to Sunshroom type:Item
+- Current Weapon to Swift Carrot type:Item
+- Current Weapon to Swift Violet type:Item
+- Current Weapon to Tabantha Wheat type:Item
+- Current Weapon to Wildberry type:Item
+- Current Weapon to Yellow Lizalfos Tail type:Item
+- Current Weapon to Zapshroom type:Item
+- Current Weapon to Ancient Arrow type:Weapon
+- Current Weapon to Ancient Bladesaw type:Weapon
+- Current Weapon to Ancient Spear type:Weapon
+- Current Weapon to Biggoron's Sword type:Weapon
+- Current Weapon to 999 Ancient giant cores
+- Current Weapon to 999 Ancient gear
+- Current Weapon to 999 Ancient Screw
+- Current Weapon to 999 Ancient Spring
+- Current Weapon to 999 Ancient Shaft
+- Current Weapon to 999 Ancient cores
+- Current Weapon to 999 Wood
+- Current Weapon to Mountain Buck type:Animal
+- Current Weapon to Sand Seal1 type:Animal
+- Current Weapon to Stalhorse type:Unknown
+- Current Weapon to Blupee1 type:Animal
+- Current Weapon to Epona type:Unknown
+- Current Weapon to Wolf Link type:Unknown
+- Current Weapon to Iron Box type:Obj
+- Current Weapon to Korok type:Npc
+- Current Weapon to Kilton type:Npc
+- Current Weapon to Jini type:Npc
+- Current Weapon to Mipha's Diary type:TwnObj
+- Current Weapon to Gold Rupee type:PutRupee
+- Current Weapon to Treasure Chest type:TBox
+- Current Weapon to Zora Armor4 type:Armor
+- Current Weapon to Vah Medoh Divine Helm4 type:Armor
+- Current Weapon to Vah Ruta Divine Helm4 type:Armor
+- Current Weapon to Majora's Mask type:Armor
+- Current Weapon to Sand Boots5 type:Armor
+- Current Weapon to Zant's Helmet type:Armor
+- Current Weapon to Master Cycle Zero type:Obj
+- Current Weapon to Thunder Helm1 type:Armor
+
+</details>
+
+## DE0B6AC4EFC1DDA7 (v1.8.2)
+
+Credits: Gamerjin
+
+<details><summary>206 cheats</summary>
+
+- Master Code
+- Moonjump ZL+X
+- Speed x4 ZL+B
+- Infinite Health
+- Max Hearts
+- Infinite Stamina
+- Infinite Powers
+- Current Arrow 999 Enter Equipment Menu to Refill
+- 999999 Rupees
+- R+L+A To Recharge Master Sword
+- Moonjump R+B
+- Speed x4
+- Speed x1 Activate to reset Speed x4
+- Current Weapon Dur
+- Current Bow Dur
+- Current Shield Dur
+- Current Weapon damage plus 1000
+- Current Bow Really Quick +dmg
+- Current Bow damage plus 1000
+- Current Shield damage plus 1000
+- Current Weapon to Bliz rod
+- Current Weapon to Boulder Breaker
+- Current Weapon to Wind Cleaver
+- Current Weapon to Ancient Battle Axe+
+- Current Weapon to Moblin Club
+- Current Weapon to 999 Hearts use dpad
+- Current Weapon to 999 Stamina use dpad
+- Current Weapon to 999 Faries
+- Current Weapon to O.H.O.
+- Current Weapon to Master Sword
+- Current Weapon to Travelers Sword
+- Current Weapon to Fire Rod
+- Current Weapon to Ancient Sword
+- Current Bow to Lynel
+- Current Bow to Bow of Light
+- Current Bow to Ancient
+- Current Bow to Golden
+- Current Bow to Great Eagle
+- Current Bow to Twilight
+- Current Bow Really Quick
+- Current Bow 5 shot + 5dmg
+- Current Shield to S. Lynel
+- Current Shield to M. Lynel
+- Current Shield to Ancient
+- Current Weapon to Beedle type:Npc
+- Current Weapon to Branli type:Npc
+- Current Weapon to Hestu in Korok Forest type:Npc
+- Current Weapon to Lord of the Mountain type:Unknown
+- Current Weapon to Cooking Pot type:Item
+- Current Weapon to Dinraal's Claw type:Item
+- Current Weapon to Dinraal's Scale type:Item
+- Current Weapon to Electric Keese Wing type:Item
+- Current Weapon to Farosh's Claw type:Item
+- Current Weapon to Farosh's Scale type:Item
+- Current Weapon to Smotherwing Butterfly type:Animal
+- Current Weapon to Fire Keese Wing type:Item
+- Current Weapon to Flint type:Item
+- Current Weapon to Goron Spice type:Item
+- Current Weapon to Hearty Bass type:Item
+- Current Weapon to Ice Arrow type:Item
+- Current Weapon to Ice Keese Wing type:Item
+- Current Weapon to Star Fragment type:Item
+- Current Weapon to Stealthfin Trout type:Item
+- Current Weapon to Keese Eyeball type:Item
+- Current Weapon to Sidon type:Npc
+- Current Weapon to Luminous Stone type:Item
+- Current Weapon to Mighty Porgy type:Item
+- Current Weapon to Milk type:Item
+- Current Weapon to Molduga Fin type:Item
+- Current Weapon to Molduga Guts type:Item
+- Current Weapon to Monster Extract type:Item
+- Current Weapon to Naydra's Claw type:Item
+- Current Weapon to Naydra's Scale type:Item
+- Current Weapon to Octorok Eyeball type:Item
+- Current Weapon to Red Lizalfos Tail type:Item
+- Current Weapon to Shard of Dinraal's Fang type:Item
+- Current Weapon to Shard of Dinraal's Horn type:Item
+- Current Weapon to Shard of Farosh's Fang type:Item
+- Current Weapon to Shard of Farosh's Horn type:Item
+- Current Weapon to Shard of Naydra's Fang type:Item
+- Current Weapon to Shard of Naydra's Horn type:Item
+- Current Weapon to Shock Arrow type:Item
+- Current Weapon to Sneaky River Snail type:Item
+- Current Weapon to Spicy Pepper type:Item
+- Current Weapon to Chuchu Jelly type:Item
+- Current Weapon to Staminoka Bass type:Item
+- Current Weapon to Sunshroom type:Item
+- Current Weapon to Swift Carrot type:Item
+- Current Weapon to Swift Violet type:Item
+- Current Weapon to Tabantha Wheat type:Item
+- Current Weapon to Wildberry type:Item
+- Current Weapon to Yellow Lizalfos Tail type:Item
+- Current Weapon to Zapshroom type:Item
+- Current Weapon to Ancient Arrow type:Weapon
+- Current Weapon to Ancient Bladesaw type:Weapon
+- Current Weapon to Ancient Spear type:Weapon
+- Current Weapon to Biggoron's Sword type:Weapon
+- Current Weapon to 999 Ancient giant cores
+- Current Weapon to 999 Ancient gear
+- Current Weapon to 999 Ancient Screw
+- Current Weapon to 999 Ancient Spring
+- Current Weapon to 999 Ancient Shaft
+- Current Weapon to 999 Ancient cores
+- Current Weapon to 999 Wood
+- Current Weapon to Mountain Buck type:Animal
+- Current Weapon to Sand Seal1 type:Animal
+- Current Weapon to Stalhorse type:Unknown
+- Current Weapon to Blupee1 type:Animal
+- Current Weapon to Epona type:Unknown
+- Current Weapon to Wolf Link type:Unknown
+- Current Weapon to Iron Box type:Obj
+- Current Weapon to Korok type:Npc
+- Current Weapon to Kilton type:Npc
+- Current Weapon to Jini type:Npc
+- Current Weapon to Mipha's Diary type:TwnObj
+- Current Weapon to Gold Rupee type:PutRupee
+- Current Weapon to Treasure Chest type:TBox
+- Current Weapon to Zora Armor4 type:Armor
+- Current Weapon to Vah Medoh Divine Helm4 type:Armor
+- Current Weapon to Vah Ruta Divine Helm4 type:Armor
+- Current Weapon to Majora's Mask type:Armor
+- Current Weapon to Sand Boots5 type:Armor
+- Current Weapon to Zant's Helmet type:Armor
+- Current Weapon to Master Cycle Zero type:Obj
+- Current Weapon to Thunder Helm1 type:Armor
+- Current Weapon Dur
+- Current Bow Dur
+- Current Shield Dur
+- Current Weapon damage plus 1000
+- Current Bow damage plus 1000
+- Current Shield damage plus 1000
+- Current Weapon to Bliz rod
+- Current Weapon to O.H.O.
+- Current Weapon to Master Sword
+- Current Weapon to Travelers Sword
+- Current Weapon to Fire Rod
+- Current Weapon to Ancient Sword
+- Current Bow to Lynel
+- Current Bow to Bow of Light
+- Current Bow to Ancient
+- Current Bow to Golden
+- Current Bow to Great Eagle
+- Current Bow to Twilight
+- Current Shield to S. Lynel
+- Current Shield to M. Lynel
+- Current Shield to Ancient
+- Master on
+- Pause to set
+- remove hot/cold temp.
+- have zora skills set
+- iceproof
+- fireproof
+- thunderproof.
+- inf usage(must have 1 to trigger)
+- gale
+- fury
+- protect
+- mipha.
+- arrow.
+- Misc
+- stamina\*
+- speed boost(LSC)
+- Rune bomb no cooldown
+- Moonjump(via gravity)
+- Hp doesnt decrease.
+- experimental hp block \* warning use
+- stasis no cooldown
+- stasis lasts forever(use D-Down to cancel)
+- master
+- temp
+- thunderproof
+- mipha
+- arrow
+- stamina
+- î speed boost
+- bomb have very quick CD
+- î  î¢ gravity
+- health no decrease
+- Experimental Health "blocker"?
+- stasis lasts forever(use Dpad Down to cancel)
+- stasis has no cooldown
+- durability doesnt decrease
+- Inf Zero cycle fuel
+- sword spin lvl 3
+- one-click Kill All
+- Desert Heat and Cold regions
+- Be Iceproof
+- Be fireproof
+- Be Thunderproof
+- speed boost
+- bombs have very quick CD
+- gravity
+- HP doesnt decrease
+- one-click Kill All\*
+-  speed boost
+-   gravity
+-  one-click Kill All
+- rupees is 9999
+- money
+- money off
+- master
+- speed boost
+- Speed x4 ZL+B
+- Experimental Health "blocker"?
+- durability doesnt decrease
+- sword spin lvl 3
+
+</details>
+
+## A12F75F49B36F4B8 (v1.8.1)
+
+Credits: Crypy45
+
+<details><summary>47 cheats</summary>
+
+- Master Code
+- Moonjump ZL+X
+- Speed x4 ZL+B
+- Infinite Health
+- Max Hearts
+- Infinite Stamina
+- Infinite Powers
+- Current Arrow 999 Enter Equipment Menu to Refill
+- 999999 Rupees
+- R+L+A To Recharge Master Sword
+- Moonjump R+B
+- Speed x4
+- Speed x1 Activate to reset Speed x4
+- Current Weapon Dur
+- Current Bow Dur
+- Current Shield Dur
+- Current Weapon damage plus 1000
+- Current Bow Really Quick +dmg
+- Current Bow damage plus 1000
+- Current Shield damage plus 1000
+- Current Weapon Dur
+- Current Bow Dur
+- Current Shield Dur
+- Current Weapon damage plus 1000
+- Current Bow damage plus 1000
+- Current Shield damage plus 1000
+- Master On
+- remove hot/cold temp.
+- have zora skills set
+- iceproof
+- fireproof
+- thunderproof.
+- inf usage(must have 1 to trigger)
+- gale
+- fury
+- protect
+- mipha.
+- arrow.
+- Misc
+- stamina\*
+- speed boost(LSC)
+- Rune bomb no cooldown
+- Moonjump(via gravity)
+- Hp doesnt decrease.
+- experimental hp block \* warning use
+- stasis no cooldown
+- stasis lasts forever(use D-Down to cancel)
+
+</details>
+
+## 8E9978D50BDD20B4 (v1.6.0)
+
+Credits: SUB to legacy gaming
+
+<details><summary>359 cheats</summary>
+
+- Infinite Health
+- Max Hearts
+- Infinite Stamina
+- Infinite Powers
+- Current Arrow 999 Enter Equipment Menu to Refill
+- 999999 Rupee
+- L+R+A To Recharge Master Sword
+- other
+- Moonjump R+B
+- moony temp m
+- moony temp ma
+- Speed x4
+- Speed x1
+- Moonjump B
+- 01\#Moonjump B
+- 02\#Moonjump B
+- moon temp m1 outside and In shrine
+- Unlimited Amiibo Usage (on)
+- Unlimited Amiibo Usage (off)
+- Current Weapon damage plus 1000
+- Max Item (highlight item and close inventory and reopen)
+- Current Shield to Ancient
+- Current Bow to Bow of Light
+- BEST Moonjump Hold X No need to reactivate
+- Speed x4 Hold B (Only When Running) No need to reactivate
+- Speed x2 Hold B (Only When Running) No need to reactivate
+- Current Shield to Hylian Shield
+- Current Shield to Gold Rupee
+- Current Shield to Enemy\_Guardian\_A
+- Current Shield to GameRomHorseBone\_AllDay Stalhorse
+- Any Materials x300 (highlight item and close inventory and reopen)
+- Current Arrow Number x300 (highlight item and close inventory and reopen)
+- 无限刷Amiibo-开启
+- 无限刷Amiibo-关闭
+- 大师模式编码 (切换然后关闭)
+- 超级跳 按住ZL+X
+- 四倍速度 按住ZL+B
+- 无限生命
+- 心心最大值
+- 无限精力
+- 无限蓄力
+- 当前弓箭变成999(进入装备界面重新装备生效)
+- 999999 卢比
+- 按住 R+L+A 重新充能大师剑
+- 超级跳 按住R+B
+- 4倍速度
+- 恢复1倍速度
+- 当前武器耐久最大
+- 当前弓箭耐久最大
+- 当前盾牌耐久最大
+- 当前武器伤害变成1000倍
+- 当前弓箭变快,伤害增加
+- 当前弓箭伤害变成1000倍
+- 当前盾牌伤害变成1000倍
+- 当前武器变成Bliz rod
+- 当前武器变成 碎岩剑
+- 当前武器变成 风刃
+- 当前武器变成 古代斧+
+- 当前武器变成 莫力布林棒
+- 当前武器变成 999 颗心
+- 当前武器变成 999 精力
+- 当前武器变成  999 小精灵
+- 当前武器变成  一击必杀剑
+- 当前武器变成 大师剑
+- 当前武器变成  旅人之剑
+- 当前武器变成  火焰杖
+- 当前武器变成 古代剑
+- 当前武器变成 莱尼尔
+- 当前弓变成 光之弓
+- 当前弓变成 古代弓
+- 当前弓变成 格鲁特弓
+- 当前弓变成 Great Eagle
+- 当前弓变成 Twilight
+- 当前弓变快
+- 当前弓变成 5连击+5倍伤害
+- 当前盾变成 兽王盾
+- 当前盾变成 兽神盾
+- 当前盾变成 古代盾
+- 当前武器变成 Beedle type:Npc
+- 当前武器变成 Branli type:Npc
+- 当前武器变成 Hestu 在克洛洛森林:Npc
+- 当前武器变成 Lord of the Mountain type:Unknown
+- 当前武器变成 汤勺
+- 当前武器变成 Dinraal's Claw type:Item
+- 当前武器变成 Dinraal's Scale type:Item
+- 当前武器变成 Electric Keese Wing type:Item
+- 当前武器变成 Farosh's Claw type:Item
+- 当前武器变成 Farosh's Scale type:Item
+- 当前武器变成 Smotherwing Butterfly type:Animal
+- 当前武器变成 Fire Keese Wing type:Item
+- 当前武器变成 Flint type:Item
+- 当前武器变成 Goron Spice type:Item
+- 当前武器变成 Hearty Bass type:Item
+- 当前武器变成 Ice Arrow type:Item
+- 当前武器变成 Ice Keese Wing type:Item
+- 当前武器变成 Star Fragment type:Item
+- 当前武器变成 Stealthfin Trout type:Item
+- 当前武器变成 Keese Eyeball type:Item
+- 当前武器变成 Sidon type:Npc
+- 当前武器变成 Luminous Stone type:Item
+- 当前武器变成 Mighty Porgy type:Item
+- 当前武器变成 Milk type:Item
+- 当前武器变成 Molduga Fin type:Item
+- 当前武器变成 Molduga Guts type:Item
+- 当前武器变成 Monster Extract type:Item
+- 当前武器变成 Naydra's Claw type:Item
+- 当前武器变成 Naydra's Scale type:Item
+- 当前武器变成 Octorok Eyeball type:Item
+- 当前武器变成 Red Lizalfos Tail type:Item
+- 当前武器变成 Shard of Dinraal's Fang type:Item
+- 当前武器变成 Shard of Dinraal's Horn type:Item
+- 当前武器变成 Shard of Farosh's Fang type:Item
+- 当前武器变成 Shard of Farosh's Horn type:Item
+- 当前武器变成 Shard of Naydra's Fang type:Item
+- 当前武器变成 Shard of Naydra's Horn type:Item
+- 当前武器变成 Shock Arrow type:Item
+- 当前武器变成 Sneaky River Snail type:Item
+- 当前武器变成 Spicy Pepper type:Item
+- 当前武器变成 Chuchu Jelly type:Item
+- 当前武器变成 Staminoka Bass type:Item
+- 当前武器变成 Sunshroom type:Item
+- 当前武器变成 Swift Carrot type:Item
+- 当前武器变成 Swift Violet type:Item
+- 当前武器变成 Tabantha Wheat type:Item
+- 当前武器变成 Wildberry type:Item
+- 当前武器变成 Yellow Lizalfos Tail type:Item
+- 当前武器变成 酥麻蘑菇
+- 当前武器变成 古代弓
+- 当前武器变成 古代刃锯
+- 当前武器变成 古代矛
+- 当前武器变成 大鼓隆之剑
+- 当前武器变成 999 古代巨大核心
+- 当前武器变成 999 古代齿轮
+- 当前武器变成 999 古代螺丝
+- 当前武器变成 999 古代 弹簧
+- 当前武器变成 999 古代轴
+- 当前武器变成 999 古代核心
+- 当前武器变成 999 木头
+- 当前武器变成 山鹿
+- 当前武器变成 沙豹
+- 当前武器变成 Stalhorse
+- 当前武器变成 卢咪
+- 当前武器变成 伊波拉
+- 当前武器变成 林科狼
+- 当前武器变成 铁盒
+- 当前武器变成 呀哈哈 type:Npc
+- 当前武器变成 Kilton type:Npc
+- 当前武器变成 Jini
+- 当前武器变成 米法的日记
+- 当前武器变成 金卢比
+- 当前武器变成 财宝箱
+- 当前武器变成 佐拉盔甲
+- 当前武器变成 潜水头盔4
+- 当前武器变成 潜水头盔5
+- 当前武器变成 梅祖拉的面具
+- 当前武器变成 沙鞋 type:Armor
+- 当前武器变成 Zant's 头盔 type:Armor
+- 当前武器变成 摩托车
+- 当前武器变成 雷电王冠
+- 60 FPS
+- Default 30 FPS
+- Disable RRS Lock (Re-enable DRS 80% \<=\> 100%)
+- Handheld RRS 50% (360p) v2
+- Handheld RRS 67% (480p) v2
+- Handheld RRS 75% (540p) v2
+- Handheld RRS 85% (612p) v2
+- Handheld RRS 90% (648p) v2
+- Handheld RRS 95% (684p) v2
+- Handheld RRS 100% (720p) v2
+- Docked RRS 80% (720p) v2
+- Docked RRS 90% (810p) v2
+- Docked RRS 100% (900p) v2
+- Docked RRS 112% (1008p) v2
+- Docked RRS 120% (1080p) v2
+- Contrast 50%
+- Contrast 75%
+- Default Contrast 99%
+- Contrast 100%
+- Contrast 125%
+- Contrast 150%
+- Contrast 175%
+- Contrast 200%
+- Saturation 50%
+- Saturation 75%
+- Saturation 100%
+- Default Saturation 117%
+- Saturation 125%
+- Saturation 150%
+- Saturation 175%
+- Saturation 200%
+- 60 FPS + FMV Cutscenes Speed Fix v1
+- 60 FPS + FMV Cutscenes Speed Fix v1 + DR Fix
+- Main FOV Default (50 deg)
+- Main FOV 1 radian
+- Current FOV Main (50 deg)
+- Current FOV Bow (30 deg)
+- Current FOV 1 radian
+- Current Weapon damage plus 1000
+- Current Weapon to Travelers Sword
+- Current Weapon to Ancient Arrow type:Weapon
+- Current Weapon to Naydra's Scale type:Item
+- Current Weapon to Zant's Helmet type:Armor
+- Current Weapon to Sidon type:Npc
+- Current Bow Really Quick
+- Current Weapon to Naydra's Claw type:Item
+- Current Weapon to Electric Keese Wing type:Item
+- Current Weapon to 999 Wood
+- Current Weapon to 999 Ancient Spring
+- Current Weapon to Keese Eyeball type:Item
+- Current Bow damage plus 1000
+- Current Weapon to Sand Seal1 type:Animal
+- Current Bow to Twilight
+- Current Weapon to Zapshroom type:Item
+- Current Weapon to Sunshroom type:Item
+- Current Weapon to 999 Ancient Shaft
+- Current Weapon to Milk type:Item
+- Current Weapon to Shard of Naydra's Fang type:Item
+- Current Weapon to Hearty Bass type:Item
+- Current Shield damage plus 1000
+- Current Weapon to Staminoka Bass type:Item
+- Current Weapon to Ancient Sword
+- Moonjump ZL+X
+- Current Weapon to Mountain Buck type:Animal
+- Current Bow to Great Eagle
+- Current Bow Really Quick +dmg
+- Current Weapon to Flint type:Item
+- Current Weapon to Chuchu Jelly type:Item
+- Current Shield to S. Lynel
+- Current Weapon to Wind Cleaver
+- Current Weapon to Mipha's Diary type:TwnObj
+- Current Weapon to Shard of Farosh's Horn type:Item
+- Current Weapon to Lord of the Mountain type:Unknown
+- Current Weapon to Spicy Pepper type:Item
+- Current Weapon to Jini type:Npc
+- Current Weapon to Tabantha Wheat type:Item
+- Current Weapon to Kilton type:Npc
+- Current Weapon to 999 Ancient giant cores
+- Current Weapon to Luminous Stone type:Item
+- Current Weapon to Ancient Spear type:Weapon
+- Current Weapon to Vah Medoh Divine Helm4 type:Armor
+- Inf Fang and Bone Money
+- Current Weapon to 999 Faries
+- Current Weapon to Korok type:Npc
+- Current Weapon to Shock Arrow type:Item
+- Current Weapon to Blupee1 type:Animal
+- Current Bow 5 shot + 5dmg
+- Current Bow Dur
+- Current Weapon to Moblin Club
+- Current Weapon to Boulder Breaker
+- Current Weapon to Mighty Porgy type:Item
+- Current Weapon to Swift Carrot type:Item
+- Current Weapon to Vah Ruta Divine Helm4 type:Armor
+- Current Weapon to Shard of Dinraal's Horn type:Item
+- Infinite Powers
+- Current Bow to Golden
+- Current Weapon to Gold Rupee type:PutRupee
+- Current Weapon to 999 Ancient gear
+- Current Weapon to Swift Violet type:Item
+- Current Bow to Lynel
+- Speed x1 Activate to reset Speed x4
+- Current Weapon to Master Cycle Zero type:Obj
+- Current Weapon to Monster Extract type:Item
+- Current Weapon to O.H.O.
+- Current Weapon to Sand Boots5 type:Armor
+- Current Weapon to 999 Ancient Screw
+- Current Weapon to Bliz rod
+- Current Weapon to Molduga Fin type:Item
+- Current Weapon to Goron Spice type:Item
+- Current Weapon to Majora's Mask type:Armor
+- Current Weapon to Zora Armor4 type:Armor
+- Current Weapon to Shard of Dinraal's Fang type:Item
+- Current Weapon to Ice Keese Wing type:Item
+- Current Weapon to Treasure Chest type:TBox
+- Current Weapon to Red Lizalfos Tail type:Item
+- Current Weapon to 999 Ancient cores
+- R+L+A To Recharge Master Sword
+- Current Weapon to Stealthfin Trout type:Item
+- Speed x4 ZL+B
+- Current Weapon to Ice Arrow type:Item
+- Current Weapon to Sneaky River Snail type:Item
+- Current Weapon to Farosh's Scale type:Item
+- Current Weapon to Hestu in Korok Forest type:Npc
+- Current Weapon to Wolf Link type:Unknown
+- Current Weapon to Smotherwing Butterfly type:Animal
+- Current Weapon to Epona type:Unknown
+- Current Weapon to Molduga Guts type:Item
+- Current Weapon Dur
+- Current Weapon to Cooking Pot type:Item
+- Current Weapon to Ancient Battle Axe+
+- Current Weapon to Dinraal's Scale type:Item
+- Current Weapon to Master Sword
+- Current Weapon to Biggoron's Sword type:Weapon
+- Current Weapon to Fire Keese Wing type:Item
+- Current Bow to Ancient
+- Current Weapon to Branli type:Npc
+- Current Weapon to 999 Stamina use dpad
+- Current Weapon to Iron Box type:Obj
+- L+R+A To Recharge Master Sword
+- Current Weapon to Dinraal's Claw type:Item
+- Current Weapon to Thunder Helm1 type:Armor
+- Current Weapon to 999 Hearts use dpad
+- Current Shield to M. Lynel
+- 999999 Rupees
+- Current Weapon to Ancient Bladesaw type:Weapon
+- Current Weapon to Shard of Farosh's Fang type:Item
+- 01\# Moonjump B
+- Current Weapon to Fire Rod
+- Current Weapon to Wildberry type:Item
+- Current Weapon to Beedle type:Npc
+- Current Shield Dur
+- Current Weapon to Yellow Lizalfos Tail type:Item
+- Master Code (TOGGLE ON THEN OFF)
+- Current Weapon to Shard of Naydra's Horn type:Item
+- Current Weapon to Octorok Eyeball type:Item
+- Current Weapon to Farosh's Claw type:Item
+- Current Weapon to Stalhorse type:Unknown
+- Current Weapon to Star Fragment type:Item
+- Any Materials x300 (highlight item and close inventory and reopen)
+- 当前武器伤害变成1000倍
+- 当前弓箭伤害变成1000倍
+- 当前武器变成Bliz rod
+- 当前武器变成  一击必杀剑
+- 当前武器变成 大师剑
+- 当前武器变成  旅人之剑
+- 当前武器变成  火焰杖
+- 当前武器变成 古代剑
+- 当前武器变成 莱尼尔
+- 当前弓变成 光之弓
+- 当前弓变成 古代弓
+- 当前弓变成 格鲁特弓
+- 当前弓变成 Great Eagle
+- 当前弓变成 Twilight
+- 当前盾变成 兽王盾
+- 当前盾变成 古代盾
+- 当前武器变成 酥麻蘑菇
+- 当前武器变成 Jini
+- Unlimited Amiibo Usage
+- Docked 1080p
+- Current Weapon Dur
+- Current Bow Dur
+- Current Shield Dur
+- Current Bow damage plus 1000
+- Current Shield damage plus 1000
+- Current Weapon to Bliz rod
+- Current Weapon to O.H.O.
+- Current Weapon to Master Sword
+- Current Weapon to Travelers Sword
+- Current Weapon to Fire Rod
+- Current Weapon to Ancient Sword
+- Current Bow to Lynel
+- Current Bow to Bow of Light
+- Current Bow to Ancient
+- Current Bow to Golden
+- Current Bow to Great Eagle
+- Current Bow to Twilight
+- Current Shield to S. Lynel
+- Current Shield to M. Lynel
+- Current Shield to Ancient
+- Paraglider x3 (Hold A)
+
+</details>
+
+## 16A91992BBA71201 (v1.11.0)
+
+<details><summary>22 cheats</summary>
+
+- Max - Infinite Health
+- Max - Infinite Stamina
+- Infinite Rupies
+- Infinite Special Powers
+- Arrows x999
+- 9999 Bows (Slot5)
+- 999999 Rupee
+- Max Hearts
+- Infinite Powers
+- 9999 Bows (Slot6)
+- Infinite Health
+- 9999 Bows (Slot1)
+- Infinite Stamina
+- 9999 Bows (Slot2)
+- Infinite Health by DD
+- 9999 Bows (Slot3)
+- Current Arrow 999 Enter Equipment Menu to Refill
+- 99999 Rupees
+- 9999 Bows (Slot4)
+- Max & Infinite Health
+- Max & Infinite Stamina
+- Infinite Special Power
+
+</details>
+
+## 219B2D4EB9D25961
+
+<details><summary>19 cheats</summary>
+
+- 9999 Bows (Slot1)
+- 9999 Bows (Slot2)
+- 9999 Bows (Slot3)
+- 9999 Bows (Slot4)
+- 9999 Bows (Slot5)
+- 9999 Bows (Slot6)
+- 99999 Rupees
+- 999999 Rupee
+- Arrows x999
+- Current Arrow 999 Enter Equipment Menu to Refill
+- Infinite Health by DD
+- Infinite Health
+- Infinite Powers
+- Infinite Rupies
+- Infinite Special Powers
+- Infinite Stamina
+- Max - Infinite Health
+- Max - Infinite Stamina
+- Max Hearts
+
+</details>
+
+## 34FB6DEF8F659B43
+
+Credits: https://youtu.be/jNBXbhBGRpo?si=kKUq5hZKVqqSfk\_w
+
+<details><summary>10 cheats</summary>
+
+- Infinite HP
+- Infinite Stamina
+- L+X Moonjump
+- Invincible
+- Infinite Durability
+- Infinite Arrows
+- Elemental Weapons No Cooldown
+- Infinite Powers
+- Miphas Grace No Cooldown
+- Rupee 999999
+
+</details>

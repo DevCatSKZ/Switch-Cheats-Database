@@ -1,0 +1,46 @@
+{
+ "id": "0100B4700BFC6000",
+ "name": "Call of Juarez: Gunslinger",
+ "publisher": "Techland",
+ "released": "20191210",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EBF7DE558D554C7E",
+   "version": "1.0.5",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf Ammo",
+    "Inf HP",
+    "No Reload",
+    "Inf Bullet Time",
+    "Instant Kill",
+    "Invicible",
+    "Inf Dynamite",
+    "Combo 99 by Get",
+    "Skill Point Max"
+   ]
+  },
+  {
+   "id": "6BA63EBC3BA1B4DA",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# Inf Bullets",
+    "02# Inf Slomotime",
+    "03# 999999 exp",
+    "Inf Ammo FREE CODE SPEEDFLY",
+    "Infinite Ammo Reserve",
+    "Infinite Ammo Reserve",
+    "Infinite Ammo Reserve",
+    "Infinite Health",
+    "Infinite Ammo Reserve",
+    "01 # Inf Bullets",
+    "02 # Inf Slomotime",
+    "03 # 999999 exp"
+   ]
+  }
+ ]
+}

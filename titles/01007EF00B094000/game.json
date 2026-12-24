@@ -1,0 +1,59 @@
+{
+ "id": "01007EF00B094000",
+ "name": "FINAL FANTASY IX",
+ "publisher": "SQUARE ENIX",
+ "released": "20190213",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A49A739C07989244",
+   "version": "1.0.1",
+   "cheats": 28,
+   "credits": null,
+   "names": [
+    "999999 GP after battle",
+    "999999 EXP after battle",
+    "99 AP after battle",
+    "p1 inf hp",
+    "99 Ultima Weapon",
+    "99 Excalibur II",
+    "99 Reflect Ring",
+    "99 Rebirth Ring",
+    "99 Dark Matter",
+    "99 Protect Ring",
+    "99 Running shoes",
+    "P3 inf hp - mp",
+    "P2 inf hp - mp",
+    "P4 inf hp - mp",
+    "99X Running shoes",
+    "99X Reflect Ring",
+    "99X Dark Matter",
+    "99x Excalibur II",
+    "99X Ultima Weapon",
+    "99X Rebirth Ring",
+    "99X Protect Ring",
+    "99X Ribbon",
+    "99X Ragnarok",
+    "99X Zeus Mace",
+    "99X Gastro Fork",
+    "99X Tiger Racket",
+    "99X Rune Claws",
+    "99X Dragons Hair"
+   ]
+  },
+  {
+   "id": "EADA9F7AD4D3BA41",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "999999 GP after battle",
+    "999999 EXP after battle",
+    "99 AP after battle",
+    "999999 GP después de la batalla",
+    "999999 EXP después de la batalla",
+    "99 AP después de la batalla"
+   ]
+  }
+ ]
+}

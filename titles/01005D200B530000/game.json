@@ -1,0 +1,31 @@
+{
+ "id": "01005D200B530000",
+ "name": "Capcom Beat 'Em Up Bundle",
+ "publisher": "CAPCOM",
+ "released": "20180918",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "DEAB38CED1AC0D22",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Invincible",
+    "Inf HP",
+    "Invincible",
+    "Inf HP",
+    "Invincible",
+    "Inf HP",
+    "Invincible",
+    "Inf HP",
+    "Invincible",
+    "Inf HP",
+    "Invincible",
+    "Inf HP",
+    "Invincible"
+   ]
+  }
+ ]
+}

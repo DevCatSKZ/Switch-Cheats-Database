@@ -1,0 +1,22 @@
+{
+ "id": "010012F00B6F2000",
+ "name": "Yomawari: The Long Night Collection",
+ "publisher": "NIS America",
+ "released": "20181030",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "345F918E2934551A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "1 Inf Stamina",
+    "1 Walk Through Walls (Hold ZL)",
+    "2 Inf Stamina",
+    "2 Speed Up",
+    "2 Walk Through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "0100DA801624E000",
+ "name": "TUNIC",
+ "publisher": "Finji",
+ "released": "20220927",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0909B4AC280D9D77",
+   "version": "1.0.3",
+   "cheats": 8,
+   "credits": "apsnowD7",
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "Master Code (include shared functions)",
+    "Restore Code (Use after unchecking any cheats below)",
+    "#1. Invulnerable",
+    "#2. Inf. Health",
+    "#3. Inf. Stamina",
+    "#4. Inf. Ammo"
+   ]
+  },
+  {
+   "id": "7FF1CE75DE313BBA",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": "Breeze beta47 ",
+   "names": [
+    "60FPS",
+    "30FPS (Default)",
+    "off One hit kill enemy and player won't die",
+    "One hit kill enemy and player won't die",
+    "ZL HP=1000 for all who got hit"
+   ]
+  },
+  {
+   "id": "EFE9C44348FFAA09",
+   "version": "1.0.1",
+   "cheats": 14,
+   "credits": "Leonel",
+   "names": [
+    "Master Code (include shared functions)",
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Invulnerable",
+    "#02. Inf. Health",
+    "#03. Inf. Stamina",
+    "#04. Inf. Ammo",
+    "#05. Walk Speed Modifier (3x)",
+    "Master Code (include shared functions)",
+    "off",
+    "Player won't die from abadidea, this code is used in One hit kill",
+    "One hit kill",
+    "Upgrade HP don't consume resource",
+    "Throwable don't decrease",
+    "ZL HP=1000 for all who got hit"
+   ]
+  }
+ ]
+}

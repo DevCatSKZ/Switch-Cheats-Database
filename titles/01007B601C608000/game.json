@@ -1,0 +1,20 @@
+{
+ "id": "01007B601C608000",
+ "name": "Shin chan: Shiro and the Coal Town",
+ "publisher": "ネオス",
+ "released": "20240222",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "11551A9526D6EC67",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "shinchan speed 2x",
+    "Money not reduced",
+    "Inventory Qty 88"
+   ]
+  }
+ ]
+}

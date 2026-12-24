@@ -1,0 +1,45 @@
+{
+ "id": "01004A10198F2000",
+ "name": "Souls of Chronos",
+ "publisher": "Astrolabe Games",
+ "released": "20230214",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "996CBC51C60633B8",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Max ATK (1P)",
+    "Max Dod (1P)",
+    "Max Res (1P)",
+    "Max Power Gage (1P)",
+    "Inf HP (2P)",
+    "Max ATK (2P)",
+    "Max Dod (2P)",
+    "Max Res (2P)",
+    "Max Power Gage (2P)"
+   ]
+  },
+  {
+   "id": "E180E5031463A391",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

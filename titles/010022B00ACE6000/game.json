@@ -1,0 +1,33 @@
+{
+ "id": "010022B00ACE6000",
+ "name": "BLACK BIRD",
+ "publisher": "Onion Games",
+ "released": "20181018",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "59D3AEC4B3C1F9C6",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Inf Bomb",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "8512CE4F95DFD443",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Inf Bomb",
+    "Speed Up"
+   ]
+  }
+ ]
+}

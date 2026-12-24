@@ -1,0 +1,32 @@
+{
+ "id": "010069801BC8E000",
+ "name": "Chrome Wolf",
+ "publisher": "KEMCO",
+ "released": "20230817",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9338C61E58873CE7",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf SP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf SP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf SP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Inf SP (4P)",
+    "Max Status (4P)",
+    "Inf HP (5P)",
+    "Inf SP (5P)",
+    "Max Status (5P)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010051E012302000",
+ "name": "112th Seed",
+ "publisher": "eastasiasoft",
+ "released": "20200806",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "68F342EE56D16D4B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up (Hold ZR)"
+   ]
+  }
+ ]
+}

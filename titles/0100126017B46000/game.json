@@ -1,0 +1,23 @@
+{
+ "id": "0100126017B46000",
+ "name": "Fights in Tight Spaces",
+ "publisher": "Raw Fury",
+ "released": "20230525",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "022403A800E4434B",
+   "version": "1.2.9196",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "enable",
+    " HP full",
+    " AP full",
+    " Combo 10",
+    " Enemy no move",
+    "Off enable"
+   ]
+  }
+ ]
+}

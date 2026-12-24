@@ -1,0 +1,23 @@
+{
+ "id": "0100A0800EA9C000",
+ "name": "Bite the Bullet",
+ "publisher": "Graffiti Games",
+ "released": "20200813",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1DE026588EBA8442",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Walk Through Walls (Hold ZL)",
+    "Inf HP",
+    "Inf Eat",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

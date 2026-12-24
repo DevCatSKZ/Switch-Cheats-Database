@@ -1,0 +1,24 @@
+{
+ "id": "01006CA00E9FA000",
+ "name": "XIII",
+ "publisher": "Microids",
+ "released": "20220913",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "643E6D877544B598",
+   "version": "1.6.8166",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "- XIII -",
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Armor",
+    "Inf. Ammo",
+    "Credits: crazy_p",
+    "- XIII -"
+   ]
+  }
+ ]
+}

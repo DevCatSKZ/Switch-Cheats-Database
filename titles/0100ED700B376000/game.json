@@ -1,0 +1,25 @@
+{
+ "id": "0100ED700B376000",
+ "name": "Cursed Castilla",
+ "publisher": "Abylight",
+ "released": "20190124",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D8014DA69CAF4D6C",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Lives",
+    "Moon Jump",
+    "Time Stop",
+    "Invincible",
+    "Lives Unlimited",
+    "Energy unlimited",
+    "Score 999999"
+   ]
+  }
+ ]
+}

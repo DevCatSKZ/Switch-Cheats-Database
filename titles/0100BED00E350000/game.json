@@ -1,0 +1,23 @@
+{
+ "id": "0100BED00E350000",
+ "name": "Panty Party",
+ "publisher": "COSEN",
+ "released": null,
+ "regions": "CN",
+ "builds": [
+  {
+   "id": "828197C1DA25EA47",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Jump & Dash",
+    "Inf Passion",
+    "Inf Weapon Y",
+    "Inf Weapon X",
+    "Inf Weapon A"
+   ]
+  }
+ ]
+}

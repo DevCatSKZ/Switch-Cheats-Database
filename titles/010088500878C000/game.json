@@ -1,0 +1,18 @@
+{
+ "id": "010088500878C000",
+ "name": "ACA NEOGEO REAL BOUT FATAL FURY SPECIAL",
+ "publisher": "HAMSTER",
+ "released": "20180419",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "05F3E162D09C4C5B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "HITANYWHERE BOTH"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "010039F01FF3A000",
+ "name": "Minishoot' Adventures",
+ "publisher": "Seaven Studio",
+ "released": "20260303",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E527AD413FD4F6F1",
+   "version": "1.0.5",
+   "cheats": 24,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "pointers",
+    "hp 5",
+    "energy : PlayerEnergy curr",
+    "dashDuration 10s",
+    "dashCooldown 0",
+    "Normal dashDuration",
+    "Normal dashCooldown",
+    "Stats pts 100",
+    "XP 10000",
+    "Scarab 99",
+    "Lore 99",
+    "SuperCrystal 500",
+    "MapRegion Green Scanned",
+    "DungeonKeys",
+    "BossKey",
+    "pointers end",
+    "ASM",
+    "XP x10",
+    "ASM end",
+    "For info",
+    "player hp read",
+    "pts change",
+    "end"
+   ]
+  }
+ ]
+}

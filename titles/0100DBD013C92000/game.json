@@ -1,0 +1,19 @@
+{
+ "id": "0100DBD013C92000",
+ "name": "DOTORI",
+ "publisher": "CFK",
+ "released": "20210225",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B559CDE7BC2AD148",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "ZL Hover @tomvita",
+    "ZR Jump"
+   ]
+  }
+ ]
+}

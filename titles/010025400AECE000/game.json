@@ -1,0 +1,27 @@
+{
+ "id": "010025400AECE000",
+ "name": "Fortnite",
+ "publisher": "Epic Games",
+ "released": "20180612",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "20A7DA8968B2BE43",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "60FPS"
+   ]
+  },
+  {
+   "id": "ED68B450593ED2D6",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "60 FPS"
+   ]
+  }
+ ]
+}

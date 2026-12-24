@@ -1,0 +1,24 @@
+{
+ "id": "0100B97002B44000",
+ "name": "ACA NeoGeo: The King of Fighters 2000",
+ "publisher": "HAMSTER",
+ "released": "20170810",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E1E188AA898B0AC6",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P1 Infinite Strikers",
+    "P2 NO HP",
+    "P2 NO Super",
+    "P2 NO Strikers",
+    "hitanywhere"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "01000BC020674000",
+ "name": "Heroine Anthem Zero 2 : Scalescars Oath",
+ "publisher": "Winking",
+ "released": "20260520",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D4194F5E7394E499",
+   "version": "1.0",
+   "cheats": 15,
+   "credits": "Heroine Anthem Zero 2 cheats Nintendo Switch 1.0 TID: 01000bc020674000 BID: D4194F5E7394E499",
+   "names": [
+    "Invincible",
+    "ATK Lv 100",
+    "Infinite Jump and Air Dash",
+    "SP No Decrease",
+    "Money 999999",
+    "Marbles 999999",
+    "exp x4",
+    "PlayerController2D jumpCount",
+    "PlayerController2D isInvincible",
+    "FullGameData CurrentExp",
+    "PlayerController2D HP",
+    "For info",
+    "exp",
+    "hp",
+    "end"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "0100D10018340000",
+ "name": "Vernal Edge",
+ "publisher": "Plug In Digital",
+ "released": "20230314",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "3AA7CD294EAABF20",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "sp does not decrease",
+    "HP does not decrease",
+    "Maximum money after use",
+    "Money is the biggest directly",
+    "Skill slot is not loaded"
+   ]
+  },
+  {
+   "id": "4DE55C9786289279",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "off",
+    "spark full",
+    "hp full",
+    "instant refuel",
+    "off",
+    "HP = 1000",
+    "Enemy HP = 100 aka one hit kill",
+    "Make above code Kill Enemy"
+   ]
+  }
+ ]
+}

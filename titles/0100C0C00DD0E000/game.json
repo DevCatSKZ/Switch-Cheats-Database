@@ -1,0 +1,23 @@
+{
+ "id": "0100C0C00DD0E000",
+ "name": "Frane: Dragons' Odyssey",
+ "publisher": "KEMCO",
+ "released": "20190509",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "09B846AEBE22FE44",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Max Status (1P)",
+    "Inf SP(1P)",
+    "Inf MP (2P)",
+    "Max Status (2P)",
+    "Quick Charge (2P) (Hold:ZL)"
+   ]
+  }
+ ]
+}

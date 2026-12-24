@@ -1,0 +1,19 @@
+{
+ "id": "01007210128C0000",
+ "name": "Astro Aqua Kitty",
+ "publisher": "Tikipod",
+ "released": "20210408",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B5F6DE166AD55D7E",
+   "version": "1.0.5",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "1p invicible on",
+    "1p invicible off"
+   ]
+  }
+ ]
+}

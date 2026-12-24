@@ -1,0 +1,29 @@
+{
+ "id": "01009D3008D20000",
+ "name": "Furi",
+ "publisher": "The Game Bakers",
+ "released": "20180111",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "83FB796D7B625E42",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "4FEEEE035BD05141",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Speed Up"
+   ]
+  }
+ ]
+}

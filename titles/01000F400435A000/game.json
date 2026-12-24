@@ -1,0 +1,23 @@
+{
+ "id": "01000F400435A000",
+ "name": "Immortal Redneck",
+ "publisher": "CremaGames",
+ "released": "20180510",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "DB367E57EDA9E84F",
+   "version": "1.3.5",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)",
+    "60 FPS (Alternative 2)",
+    "30 FPS (Default, Alternative 2)"
+   ]
+  }
+ ]
+}

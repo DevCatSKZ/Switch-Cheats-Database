@@ -1,0 +1,20 @@
+{
+ "id": "0100710013ABA000",
+ "name": "Spelunky",
+ "publisher": "Mossmouth",
+ "released": "20210826",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5197521A3EED9A81",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Moon jump Jericoss",
+    "*HP",
+    "*Inf Bombs"
+   ]
+  }
+ ]
+}

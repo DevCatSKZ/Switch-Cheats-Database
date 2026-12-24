@@ -1,0 +1,21 @@
+{
+ "id": "010008901C208000",
+ "name": "ハココロV",
+ "publisher": "アムジー",
+ "released": "20240404",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "1C2CB78E4C194BAE",
+   "version": "1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Time Stop",
+    "Enemy Stop",
+    "Invincible",
+    "Inf Vacuum cleaner"
+   ]
+  }
+ ]
+}

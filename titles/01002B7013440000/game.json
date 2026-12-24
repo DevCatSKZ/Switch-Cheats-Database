@@ -1,0 +1,19 @@
+{
+ "id": "01002B7013440000",
+ "name": "New Tales from the Borderlands",
+ "publisher": "Take-Two Interactive",
+ "released": "20221021",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A19E113723E5C32E",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. 60FPS"
+   ]
+  }
+ ]
+}

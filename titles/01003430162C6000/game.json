@@ -1,0 +1,21 @@
+{
+ "id": "01003430162C6000",
+ "name": "Dyna Bomb 2",
+ "publisher": "7 Raven Studios",
+ "released": "20220818",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9B469F8A055CC727",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "diamon on stage",
+    "diamon on shop",
+    "star sphere on shop",
+    "Bomb"
+   ]
+  }
+ ]
+}

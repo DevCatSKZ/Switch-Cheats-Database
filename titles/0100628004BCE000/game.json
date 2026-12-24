@@ -1,0 +1,25 @@
+{
+ "id": "0100628004BCE000",
+ "name": "Nights of Azure 2: Bride of the New Moon",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20171024",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "81DA4F9E1E961CA6",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "400HP and 300MP(R+Left)",
+    "Press L&RTS Timer = 99:59",
+    "Blood",
+    "Libra",
+    "Blood - ability points",
+    "Servan Evo. pts",
+    "Libra Max",
+    "Blood Max"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "010091F014E5C000",
+ "name": "WitchSpring3 [Re:Fine] - The Story of Eirudy",
+ "publisher": "KIWIWALKS",
+ "released": "20210813",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EA6AA4D862265741",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Max MAG",
+    "Max STR",
+    "Max AGI",
+    "Max DEF",
+    "Inf Soul Stone",
+    "Max Training Count",
+    "Max Gold",
+    "Speed Up"
+   ]
+  }
+ ]
+}

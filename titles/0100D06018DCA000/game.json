@@ -1,0 +1,22 @@
+{
+ "id": "0100D06018DCA000",
+ "name": "Trouble Witches Final!",
+ "publisher": "ロケットエンジン",
+ "released": "20230706",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "69DCBA3B11E93C99",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "(Restore Code)",
+    "MP unlimited",
+    "Keep 5 Hearts after the crash",
+    "Money Accumulates Fastest",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

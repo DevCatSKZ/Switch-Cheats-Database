@@ -1,0 +1,19 @@
+{
+ "id": "0100777018812000",
+ "name": "Marmoset",
+ "publisher": "Nerd Games",
+ "released": "20220813",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "470020F9248C6527",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Money",
+    "Moon jump"
+   ]
+  }
+ ]
+}

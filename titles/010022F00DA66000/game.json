@@ -1,0 +1,48 @@
+{
+ "id": "010022F00DA66000",
+ "name": "Yooka-Laylee and the Impossible Lair",
+ "publisher": "Team17",
+ "released": "20191008",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8432CEC51F882448",
+   "version": "1.0.4",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# Never get attacked (On)",
+    "Never get attacked (Off)",
+    "02# Super Jump (Press B)",
+    "03# 2D Inf Jump (Press B)",
+    "04# Add Quils when you buy",
+    "Add Quils when you buy(off)",
+    "05# Ignore Paywall Cost",
+    "Ignore Paywall Cost(off)",
+    "06# No Tonic Reduce",
+    "No Tonic Reduce(off)"
+   ]
+  },
+  {
+   "id": "CB788AA9E4E02D49",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Jump hold b"
+   ]
+  },
+  {
+   "id": "EA84F555E2D0BC41",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Gravity hold b",
+    "#Never get attacked (On)",
+    "#Never get attacked (Off)",
+    "Infinite Jump hold b"
+   ]
+  }
+ ]
+}

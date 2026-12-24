@@ -1,0 +1,22 @@
+{
+ "id": "010060B0129CC000",
+ "name": "Robotech: The Macross Saga HD Edition",
+ "publisher": "GPC Games",
+ "released": "20210304",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6A57EC49B5438344",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*Inf Lives 88 Jericoss",
+    "*Inf HP",
+    "*Inf HP Max",
+    "*Inf Lives 88 Mission 3,6",
+    "*Inf Lives 88 Jericoss"
+   ]
+  }
+ ]
+}

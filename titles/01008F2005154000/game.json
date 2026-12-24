@@ -1,0 +1,36 @@
+{
+ "id": "01008F2005154000",
+ "name": "South Park™: The Fractured but Whole™ - Standard Edition",
+ "publisher": "Ubisoft",
+ "released": "20180424",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DF15EDAAF603E00C",
+   "version": "1.05",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "01# Inf Charge",
+    "02# Inf Money",
+    "03# P1 Inf Health and armor",
+    "04# P2 Inf Health and armor",
+    "05# P3 Inf Health and armor",
+    "06# P4 Inf Health and armor",
+    "07# Max Level 3 (L+D-pad left)",
+    "08# Max Level 4 (L+D-pad Up)",
+    "09# Max Level 5 (L+D-pad Right)",
+    "10# Max Level 6 (L+D-pad Down)",
+    "11# Max Level 7 (R+D-pad Left)",
+    "12# Max Level 8 (R+D-pad Up)",
+    "13# Max Level 9 (R+D-pad Right)",
+    "14# Max Level 14 (R+D-pad Down)",
+    "60 FPS",
+    "Default 30 FPS",
+    "Infinite PP",
+    "Updated Infinite Health"
+   ]
+  }
+ ]
+}

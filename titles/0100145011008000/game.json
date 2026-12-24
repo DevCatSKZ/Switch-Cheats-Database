@@ -1,0 +1,21 @@
+{
+ "id": "0100145011008000",
+ "name": "Trollhunters: Defenders of Arcadia",
+ "publisher": "Outright Games",
+ "released": "20200925",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F65C6060142FC64F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold X)",
+    "Speed UP",
+    "Inf Life",
+    "Invincible"
+   ]
+  }
+ ]
+}

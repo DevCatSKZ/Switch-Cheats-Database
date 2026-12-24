@@ -1,0 +1,23 @@
+{
+ "id": "0100BC60099FE000",
+ "name": "Iconoclasts",
+ "publisher": "Bifrost Ent.",
+ "released": "20180802",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4E1C499387103542",
+   "version": "1.1.5p",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "*Inf Jump",
+    "*Inf Jump And Float",
+    "*Inf Hp Jericoss",
+    "*Inf Jump and Float 2",
+    "Inf Health SP STD",
+    "*Inf Jump and Hold B to Float"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "0100B1400CD50000",
+ "name": "Atelier Lulua ~The Scion of Arland~",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20190521",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CA7FACAEC708311C",
+   "version": "1.0.3",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Lulua max exp",
+    "Eva Max Exp",
+    "Niko max exp",
+    "Piana max exp",
+    "Aurel Max exp",
+    "Ficus ma exp",
+    "max money"
+   ]
+  },
+  {
+   "id": "789E7B6351D8C862",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "999999 Inf Money"
+   ]
+  }
+ ]
+}

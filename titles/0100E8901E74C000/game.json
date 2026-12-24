@@ -1,0 +1,24 @@
+{
+ "id": "0100E8901E74C000",
+ "name": "Tokyo Xanadu eX+",
+ "publisher": "Aksys Games",
+ "released": "20240725",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "41050FC21706A282",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "coins 1m",
+    "cube 1000",
+    "qty 99",
+    "hp full",
+    "exp x4",
+    "sp full"
+   ]
+  }
+ ]
+}

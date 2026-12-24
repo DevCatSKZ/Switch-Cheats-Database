@@ -1,0 +1,21 @@
+{
+ "id": "0100391015642000",
+ "name": "Trifox",
+ "publisher": "Glowfish Interactive",
+ "released": "20221013",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C79C211A4AEED94D",
+   "version": "1.0.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off",
+    "coin 1000000 in hub",
+    "hero health full",
+    "Damage X 3 to hero too"
+   ]
+  }
+ ]
+}

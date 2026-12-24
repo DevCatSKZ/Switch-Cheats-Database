@@ -1,0 +1,23 @@
+{
+ "id": "010000100FB62000",
+ "name": "Willy Jetman: Astromonkey's Revenge",
+ "publisher": "Badland Publishing",
+ "released": "20200131",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "55EE1A69145DE04E",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf Jet",
+    "Speed Up",
+    "Shield MAX",
+    "Inf Money"
+   ]
+  }
+ ]
+}

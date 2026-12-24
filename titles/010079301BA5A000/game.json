@@ -1,0 +1,20 @@
+{
+ "id": "010079301BA5A000",
+ "name": "Zoo Park Story",
+ "publisher": "Kairosoft",
+ "released": "20230727",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B898AC3FD964E624",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Money",
+    "Inf Animal Ap",
+    "Inf Treats"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "0100D32015A52000",
+ "name": "Etrian Odyssey III HD (JP)",
+ "publisher": "アトラス",
+ "released": "20230601",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "E148A730C3F49770",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "№ 1. Coin 9999999",
+    "№ 2. All Character MaxHP 9999",
+    "№ 3. All Character MaxTP 9999",
+    "№ 4. All Character STR 999",
+    "№ 5. All Character TEC 999",
+    "№ 6. All Character VIT 999",
+    "№ 7. All Character AGI 999",
+    "№ 8. All Character LUC 999",
+    "№ 9. All Character PAD 999",
+    "№10. All Character SKILL POINT 99",
+    "№11. All Character LIMIT 99",
+    "№12. Inf Ship Turns"
+   ]
+  }
+ ]
+}

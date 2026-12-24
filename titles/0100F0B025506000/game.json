@@ -1,0 +1,22 @@
+{
+ "id": "0100F0B025506000",
+ "name": "Blood: Refreshed Supply",
+ "publisher": "Nightdive Studios",
+ "released": "20251204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7E8EC9604BEB5C1D",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    " ammo 100",
+    "ammo no dec",
+    " hp 200",
+    "hp no dec",
+    "Off enable"
+   ]
+  }
+ ]
+}

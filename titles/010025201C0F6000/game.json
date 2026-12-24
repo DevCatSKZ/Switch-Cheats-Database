@@ -1,0 +1,18 @@
+{
+ "id": "010025201C0F6000",
+ "name": "New York Mysteries: Power of Art",
+ "publisher": "FIVE-BN STUDIO",
+ "released": "20230720",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "7503C0916E511CBC",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hint"
+   ]
+  }
+ ]
+}

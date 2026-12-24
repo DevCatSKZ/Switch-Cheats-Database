@@ -1,0 +1,28 @@
+{
+ "id": "0100DF9022E0E000",
+ "name": "CybeRage",
+ "publisher": "YABAI.GAMES",
+ "released": "20250502",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F7A9E93C88BE92B3",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "hp full",
+    "recharger",
+    "exp x4",
+    "gold 90k",
+    "Off enable",
+    "For info",
+    "hp",
+    "level add",
+    "level",
+    "value",
+    "end"
+   ]
+  }
+ ]
+}

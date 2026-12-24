@@ -1,0 +1,23 @@
+{
+ "id": "0100B2600A398000",
+ "name": "TENGAI for Nintendo Switch",
+ "publisher": "City Connection",
+ "released": "20180329",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F11440ABC24DEB09",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power"
+   ]
+  }
+ ]
+}

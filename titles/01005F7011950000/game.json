@@ -1,0 +1,50 @@
+{
+ "id": "01005F7011950000",
+ "name": "ScourgeBringer",
+ "publisher": "Plug In Digital",
+ "released": "20201021",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A5E278A9102D445",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)",
+    "Invincible",
+    "Inf HP",
+    "Inf Shield",
+    "Inf Ammo"
+   ]
+  },
+  {
+   "id": "BF34BBC69AB7C936",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Shield",
+    "Inf Ammo",
+    "Moon Jump ZiT",
+    "Walk Through Walls (Hold ZL)",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "EDEF023BA60C527F",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Shield",
+    "Inf Ammo",
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

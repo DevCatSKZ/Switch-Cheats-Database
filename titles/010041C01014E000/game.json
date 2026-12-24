@@ -1,0 +1,18 @@
+{
+ "id": "010041C01014E000",
+ "name": "Skybolt Zack",
+ "publisher": "TyGAMES",
+ "released": "20191107",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D51712A8CEDE1542",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Energy unlimited"
+   ]
+  }
+ ]
+}

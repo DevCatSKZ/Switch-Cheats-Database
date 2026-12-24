@@ -1,0 +1,21 @@
+{
+ "id": "01003A30012C0000",
+ "name": "LEGO® CITY Undercover",
+ "publisher": "WB Games",
+ "released": "20170404",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "669F6E70C268F748",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "999999999 Building Lego",
+    "999999999 Lego City Studs not level",
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

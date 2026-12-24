@@ -1,0 +1,33 @@
+{
+ "id": "0100774009CF6000",
+ "name": "ONE PIECE: PIRATE WARRIORS 3 - Deluxe Edition",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20180510",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "3865DE04C2F35FEB",
+   "version": null,
+   "cheats": 16,
+   "credits": "ZeemExodia",
+   "names": [
+    "HITANYWHERE ALL",
+    "HIT RANGE 30X",
+    "255 coins",
+    "HITANYWHERE ALL",
+    "Berry does not diminish",
+    "Coins are not reduced",
+    "16 times increase in coins",
+    "Maximum number of KOs",
+    "2x moving speed / attack speed",
+    "8x attack range",
+    "HP is not reduced",
+    "Endurance does not decrease",
+    "Skill without cooling",
+    "inf HP",
+    "Luffy special",
+    "special 2"
+   ]
+  }
+ ]
+}

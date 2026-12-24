@@ -1,0 +1,24 @@
+{
+ "id": "0100FD501F95A000",
+ "name": "Viractal",
+ "publisher": "スティング",
+ "released": "20261001",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D49165C05EAD8AE1",
+   "version": "1.4.5",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Party HP always full",
+    "Party gold 9999",
+    "Party DP max 12",
+    "Days never pass",
+    "Cards cost no Will",
+    "Enemies HP 1 (hold ZL+ZR)",
+    "Run soul points 9999"
+   ]
+  }
+ ]
+}

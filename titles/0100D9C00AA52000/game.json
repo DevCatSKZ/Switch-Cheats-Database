@@ -1,0 +1,22 @@
+{
+ "id": "0100D9C00AA52000",
+ "name": "Mother Russia Bleeds",
+ "publisher": "Devolver Digital",
+ "released": "20181115",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "3B1F3C4E8D93B74A",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*Inf Hp",
+    "*Rage last more",
+    "*Inf Jump B",
+    "Inf syringe",
+    "Inf Hp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "010055E00CA68000",
+ "name": "Trine: Ultimate Collection",
+ "publisher": "Frozenbyte",
+ "released": "20191008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B70F06EAC87FA2AF",
+   "version": "1.0.3",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "call at fight time 1p invicible only enemies plus pad on",
+    "1p invicible only enemies minus pad off",
+    "call only in game never dead L on pad R pad off change player"
+   ]
+  }
+ ]
+}

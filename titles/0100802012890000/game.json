@@ -1,0 +1,46 @@
+{
+ "id": "0100802012890000",
+ "name": "Songs for a Hero: Definitive Edition",
+ "publisher": "Nuuvem",
+ "released": "20210708",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F20687CC1EACD0E2",
+   "version": "1.0.4",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "16 heats",
+    "Moon jump"
+   ]
+  },
+  {
+   "id": "DD1D3E2EEB0EA969",
+   "version": null,
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "9999 gold",
+    "99 life",
+    "Lots of hearts, may crash game?",
+    "4 heats",
+    "Moon jump",
+    "Infinite Dash",
+    "Infinite Lives",
+    "Infinite MP",
+    "Infinite Double Jump",
+    "Walk Speed 1.25x",
+    "Hook Ability",
+    "Fireball Ability",
+    "Have all Abilities icons",
+    "Invincible",
+    "Crossbowmerang Ability",
+    "ZR+B Moonjump",
+    "Invisible Ability",
+    "GP 9999",
+    "Infinite HP optantic"
+   ]
+  }
+ ]
+}

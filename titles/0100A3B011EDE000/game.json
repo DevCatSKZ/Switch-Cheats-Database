@@ -1,0 +1,33 @@
+{
+ "id": "0100A3B011EDE000",
+ "name": "Battle Hunters",
+ "publisher": "Phase Two Games",
+ "released": "20201105",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "6A6737F9CF9EEF0B",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Speed Up 1P",
+    "Max XP 3P (Next +40)",
+    "Inf HP 2P",
+    "UG Point 1P",
+    "Walk through Walls (Hold ZL)",
+    "Speed Up 3P",
+    "Speed Up 2P",
+    "Max XP 1P",
+    "Max HP 3P",
+    "Inf HP 3P",
+    "Max HP 2P",
+    "Max HP 1P",
+    "Inf HP 1P",
+    "UG Point 2P",
+    "UG Point 3P (Next +40)",
+    "Max XP 2P"
+   ]
+  }
+ ]
+}

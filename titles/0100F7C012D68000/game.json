@@ -1,0 +1,22 @@
+{
+ "id": "0100F7C012D68000",
+ "name": "Juiced!",
+ "publisher": "TimothyvanderHoeven",
+ "released": "20201008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7AF131133CEC43FB",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf Ammo",
+    "Inf Life",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

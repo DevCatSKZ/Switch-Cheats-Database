@@ -1,0 +1,41 @@
+{
+ "id": "0100EEA018BAC000",
+ "name": "Scrap Riders",
+ "publisher": "Microids",
+ "released": "20230109",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "37592C90377408DB",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "One Hit Kill",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Special Inf",
+    "Special Inf Off",
+    "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "E3969DF69EE5DA5A",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "One Hit Kill",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Special Inf",
+    "Special Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

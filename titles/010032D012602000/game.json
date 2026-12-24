@@ -1,0 +1,20 @@
+{
+ "id": "010032D012602000",
+ "name": "Gas Station: Highway Services",
+ "publisher": "BoomHits",
+ "released": "20200710",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EE18A97637D15740",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Durabillity",
+    "Time 0 (Hold L)",
+    "Max Money"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100EEA0184C6000",
+ "name": "Alice Gear Aegis CS",
+ "publisher": "PQube",
+ "released": "20230316",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D9F3E7F3E9F4E328",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Freeze Time",
+    " hit fill HP (fill enemy too) v2"
+   ]
+  }
+ ]
+}

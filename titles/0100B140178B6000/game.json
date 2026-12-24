@@ -1,0 +1,23 @@
+{
+ "id": "0100B140178B6000",
+ "name": "Risen",
+ "publisher": "THQ Nordic",
+ "released": "20230124",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "94EA2A7C7EE32EEF",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "hp full",
+    "mana full",
+    "damage 200",
+    "gold 10000",
+    "item qty 100",
+    "off"
+   ]
+  }
+ ]
+}

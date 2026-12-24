@@ -1,0 +1,23 @@
+{
+ "id": "01004B001058C000",
+ "name": "Zero Strain",
+ "publisher": "eastasiasoft",
+ "released": "20200813",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "F3D71B69AAE71376",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Primary Shot Energy",
+    "Inf Shield",
+    "Inf HP",
+    "Inf Weapon A",
+    "Inf Weapon B",
+    "Inf Weapon Y"
+   ]
+  }
+ ]
+}

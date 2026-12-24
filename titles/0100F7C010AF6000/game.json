@@ -1,0 +1,20 @@
+{
+ "id": "0100F7C010AF6000",
+ "name": "Tin & Kuna",
+ "publisher": "Aksys Games",
+ "released": "20200910",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "3764CE647410824A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Health",
+    "Invincible"
+   ]
+  }
+ ]
+}

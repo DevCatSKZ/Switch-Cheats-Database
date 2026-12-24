@@ -1,0 +1,22 @@
+{
+ "id": "0100900023DBE000",
+ "name": "Samurai Academy: Paws of Fury",
+ "publisher": "MAXIMUM ENT FRANCE",
+ "released": "20251120",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F492EF27B5FCFE22",
+   "version": "1.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "health full, dog and village",
+    "For info",
+    "int value read, coins and others",
+    "end"
+   ]
+  }
+ ]
+}

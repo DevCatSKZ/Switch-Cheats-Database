@@ -1,0 +1,23 @@
+{
+ "id": "01007B0017C90000",
+ "name": "Morbid: The Lords of Ire",
+ "publisher": "Max Ent Games",
+ "released": "20240517",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A5386A3ED05C3A39",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "Speed Up",
+    "Invincible",
+    "Moon Jump (Hold:A)",
+    "Free Run"
+   ]
+  }
+ ]
+}

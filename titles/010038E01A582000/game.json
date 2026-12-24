@@ -1,0 +1,24 @@
+{
+ "id": "010038E01A582000",
+ "name": "Vaccine Rebirth",
+ "publisher": "RNC",
+ "released": "20230525",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F3634475DBAD773A",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Time Inf",
+    "Time Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

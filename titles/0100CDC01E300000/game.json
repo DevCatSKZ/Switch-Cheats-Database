@@ -1,0 +1,23 @@
+{
+ "id": "0100CDC01E300000",
+ "name": "Potion Permit",
+ "publisher": "PQube",
+ "released": "20240530",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CBCA93D536E0C141",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "OFF | All",
+    "HP",
+    "Stamina",
+    "OHK",
+    "Items Max",
+    "Resources"
+   ]
+  }
+ ]
+}

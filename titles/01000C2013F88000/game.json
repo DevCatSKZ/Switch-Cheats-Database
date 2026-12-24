@@ -1,0 +1,27 @@
+{
+ "id": "01000C2013F88000",
+ "name": "Reverie Knights Tactics",
+ "publisher": "Fulqrum Publishing",
+ "released": "20220125",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "0FDE23AED2BEA344",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": "[Reverie Knights Tactics v1.0.2 TID: 01000C2013F88000 BID: 0FDE23AED2BEA344",
+   "names": [
+    "Mastercode",
+    "(ON) Max Money",
+    "(ON) Inf. Health",
+    "(ON) One Hit Kill",
+    "(ON) Inf. Action Points",
+    "(OFF) Max Money",
+    "(OFF) Inf. Health",
+    "(OFF) One Hit Kill",
+    "(OFF) Inf. Action Points",
+    "Mastercode"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "010051301BEC8000",
+ "name": "GENSEISUIKODEN PLUS",
+ "publisher": "DAEWON MEDIA",
+ "released": "20231130",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "36421B01AFFC7A56",
+   "version": "1.01.01223807",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf MP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf MP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf MP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Inf MP (4P)",
+    "Max Status (4P)",
+    "Inf HP (5P)",
+    "Inf MP (5P)",
+    "Max Status (5P)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "010072B00BDDE000",
+ "name": "Narcos: Rise of the Cartels",
+ "publisher": "Curve Digital",
+ "released": "20191121",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "188F1ED1673FACBD",
+   "version": "1.0.4",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "01# P1 Inf Health and points(L stick)",
+    "02# P2 Inf Health and points(L stick)",
+    "03# P3 Inf Health and points(L stick)",
+    "04# P4 Inf Health and points(L stick)",
+    "05# P5 Inf Health and points(L stick)",
+    "06# max Money",
+    "07# Max Sp points"
+   ]
+  },
+  {
+   "id": "2E6FA6FAE12D8085",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "01# 9999999 money",
+    "02# 9999999 Skill points"
+   ]
+  }
+ ]
+}

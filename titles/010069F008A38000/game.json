@@ -1,0 +1,23 @@
+{
+ "id": "010069F008A38000",
+ "name": "Arcade Archives STAR FORCE",
+ "publisher": "HAMSTER",
+ "released": "20180301",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "17BDA7A970B681FF",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Select Start Area(1=1,6D=99)",
+    "Invivcibility",
+    "P1 Inf.Lives",
+    "P2 Inf.Lives",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

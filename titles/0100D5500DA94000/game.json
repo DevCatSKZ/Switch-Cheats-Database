@@ -1,0 +1,18 @@
+{
+ "id": "0100D5500DA94000",
+ "name": "Shadow Blade: Reload",
+ "publisher": "Dead Mage",
+ "released": "20190403",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E03782D850353F40",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "*Inf Shuriken Jericoss"
+   ]
+  }
+ ]
+}

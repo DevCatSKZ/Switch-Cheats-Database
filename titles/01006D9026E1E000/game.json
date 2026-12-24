@@ -1,0 +1,32 @@
+{
+ "id": "01006D9026E1E000",
+ "name": "Croc 2 Kingdom of Gobbos",
+ "publisher": "Argonaut Games",
+ "released": "20261029",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B5201EB3D57D5931",
+   "version": "1.0.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "  Moon jump (hold ZL+B)",
+    "Move speed x2 (player)",
+    "Infinite hearts",
+    "Infinite hearts OFF (turn on once then off)",
+    "Hearts 9 of 9",
+    "Total crystals 9999",
+    "Crystals in level 100",
+    "Keys 9",
+    "Jellies 9 (red blue green)",
+    "Clockwork gobbos 9",
+    "Binoculars",
+    "code cave",
+    "Move speed x2 (player)",
+    "Move speed x2 (player) (off)",
+    "code cave end"
+   ]
+  }
+ ]
+}

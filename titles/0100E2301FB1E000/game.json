@@ -1,0 +1,43 @@
+{
+ "id": "0100E2301FB1E000",
+ "name": "BEYBLADE X XONE",
+ "publisher": "FURYU Corporation",
+ "released": "20241114",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8B1DB18B88FF70A8",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "max EP after 1 upgrade",
+    "Max Coins after 1 upgrade",
+    "max money",
+    "max money off",
+    "max ep",
+    "max ep off",
+    "max exp",
+    "max exp off"
+   ]
+  },
+  {
+   "id": "FB5890C7BF9090A2",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "max EP after 1 upgrade",
+    "Max Coins after 1 upgrade",
+    "max money",
+    "max money off",
+    "max ep",
+    "max ep off",
+    "max exp",
+    "max exp off"
+   ]
+  }
+ ]
+}

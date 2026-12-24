@@ -1,0 +1,18 @@
+{
+ "id": "0100BDB02A694000",
+ "name": "Top Down Rally Racing",
+ "publisher": "Pix Arts",
+ "released": "20261016",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "C9EDA986679A626A",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "acc x2 ZR x4 R"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100F3A00FB78000",
+ "name": "Mononoke Slashdown",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20191031",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6911A0B8B685E532",
+   "version": "1.1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf Health",
+    "Invincible",
+    "Inf Kunai",
+    "Inf Ninjutsu"
+   ]
+  }
+ ]
+}

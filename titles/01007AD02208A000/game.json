@@ -1,0 +1,21 @@
+{
+ "id": "01007AD02208A000",
+ "name": "魔法司書アリアナ ～七英傑の書～",
+ "publisher": "アイディアファクトリー",
+ "released": "20250821",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4FA50D71D41AC77D",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp",
+    "ohk",
+    "coins 1m",
+    "Off enable"
+   ]
+  }
+ ]
+}

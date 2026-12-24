@@ -1,0 +1,53 @@
+{
+ "id": "010016A00AEC0000",
+ "name": "WARRIORS OROCHI 4 Ultimate - Retail Only",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20181016",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5C9CCD358BE85FC9",
+   "version": "1.0.13",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "999.999 Gems",
+    "999.999 Growth Points",
+    "999 Skill Orbs",
+    "9999 Might Affix",
+    "9999 Judgement Affix",
+    "9999 Bolt Affix",
+    "9999 Belltoll Affix",
+    "9999 Harmony Affix",
+    "9999 Confluence Affix",
+    "9999 Brawn Affix",
+    "9999 Agility Affix",
+    "9999 Reach Affix",
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "C99DA50E73027754",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "999 Courage Affix",
+    "999 Flame Affix",
+    "999 Diligence Affix",
+    "999 Harmony Affix",
+    "77215 Hits",
+    "77215 Ko",
+    "6000 Hp",
+    "6000 Atk",
+    "9999 Def",
+    "6000 Hp",
+    "6000 Atk",
+    "9999 Def",
+    "9999 Def",
+    "9999 Def"
+   ]
+  }
+ ]
+}

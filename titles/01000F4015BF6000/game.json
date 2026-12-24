@@ -1,0 +1,26 @@
+{
+ "id": "01000F4015BF6000",
+ "name": "Justice Chronicles",
+ "publisher": "KEMCO",
+ "released": "20220106",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "16E3B566D8AAD580",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf SP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf SP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf SP (3P)",
+    "Max Status (3P)"
+   ]
+  }
+ ]
+}

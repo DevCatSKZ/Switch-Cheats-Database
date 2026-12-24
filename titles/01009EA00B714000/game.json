@@ -1,0 +1,135 @@
+{
+ "id": "01009EA00B714000",
+ "name": "Horizon Chase Turbo",
+ "publisher": "AQUIRIS",
+ "released": "20181128",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "DC0392FB78995746",
+   "version": "1.7.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "All Cars Unlocked",
+    "UNL Nitro",
+    "UNL Fuel"
+   ]
+  },
+  {
+   "id": "0FD4CFFBE940D846",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "UNL Nitro",
+    "UNL Fuel",
+    "All Cars Unlocked",
+    "Race Pos1",
+    "All Race Coins Collected*",
+    "No Speed loss"
+   ]
+  },
+  {
+   "id": "54FF7713DD6DF145",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "UNL Nitro - ON",
+    "UNL Nitro - OFF",
+    "UNL Fuel - ON",
+    "UNL Fuel - OFF",
+    "All Cars Unlocked - ON",
+    "All Cars Unlocked - OFF",
+    "Race Pos1 - ON",
+    "Race Pos1 - OFF",
+    "No Collision - ON",
+    "No Collision - OFF"
+   ]
+  },
+  {
+   "id": "819E5FAED7CB2E4C",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "UNL Nitro - OFF",
+    "No Collision - OFF",
+    "UNL Nitro - ON",
+    "UNL Fuel - ON",
+    "All Cars Unlocked - OFF",
+    "No Collision - ON",
+    "All Cars Unlocked - ON",
+    "UNL Fuel - OFF",
+    "Race Pos1 - ON",
+    "Race Pos1 - OFF"
+   ]
+  },
+  {
+   "id": "C4155F1414558E45",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Infinite Nitro (ON)",
+    "Infinite Nitro (OFF)",
+    "Infinite Fuel (ON)",
+    "Infinite Fuel (OFF)",
+    "Always first place (ON)",
+    "Always first place (OFF)",
+    "Unlock all cars",
+    "Ghostization (ON)",
+    "Ghostization (OFF)"
+   ]
+  },
+  {
+   "id": "E807E56DB799DA40",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "UNL Nitro",
+    "UNL Fuel",
+    "All Cars Unlocked",
+    "Race Pos1",
+    "No Collision",
+    "All Race Coins Collected*",
+    "No Speed loss"
+   ]
+  },
+  {
+   "id": "FC03E9C290B99944",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Infinite Nitro (ON)",
+    "Infinite Nitro (OFF)",
+    "Infinite Fuel (ON)",
+    "Infinite Fuel (OFF)",
+    "Always first place (ON)",
+    "Always first place (OFF)",
+    "All Race Coins Collected (ON)",
+    "All Race Coins Collected (OFF)",
+    "Unlock all cars",
+    "Ghostization (ON)",
+    "Ghostization (OFF)"
+   ]
+  },
+  {
+   "id": "FD04FC9F3849184D",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "No Speed loss",
+    "UNL Fuel",
+    "UNL Nitro",
+    "Race Pos1",
+    "All Race Coins Collected*",
+    "All Cars Unlocked"
+   ]
+  }
+ ]
+}

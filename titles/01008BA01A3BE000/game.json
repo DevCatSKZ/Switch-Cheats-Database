@@ -1,0 +1,24 @@
+{
+ "id": "01008BA01A3BE000",
+ "name": "転生したらスライムだった件 テンペストストーリーズ",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20240808",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "FB971E69C5ED730B",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "damage x16",
+    "gp 100000",
+    "hero hp",
+    "qty 100",
+    "gold 1m",
+    "full hp sp current character",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100DBF01000A000",
+ "name": "Burnout Paradise Remastered",
+ "publisher": "Electronic Arts",
+ "released": "20200619",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "74570FA2709ED714",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Press B inf nitro",
+    "Off enable",
+    "nitro",
+    "stunt run 10M pts",
+    "takedowns 99",
+    "unlim taken down",
+    "showtime x50 mult"
+   ]
+  }
+ ]
+}

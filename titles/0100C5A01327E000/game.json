@@ -1,0 +1,25 @@
+{
+ "id": "0100C5A01327E000",
+ "name": "The Legend of Ninja",
+ "publisher": "Prison Games",
+ "released": "20201008",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3BF0514D5FC82E4E",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf Life",
+    "Invincible",
+    "Invincible2 (Hold ZL)",
+    "Inf Lives",
+    "Inf Shuriken",
+    "Inf Coin"
+   ]
+  }
+ ]
+}

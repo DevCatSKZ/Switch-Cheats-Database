@@ -1,0 +1,24 @@
+{
+ "id": "0100967012972000",
+ "name": "Super Dragonfly Chronicles",
+ "publisher": "Marco Ayala Games",
+ "released": "20201017",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "54E6066BD8697D47",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Lives Energy unlimited",
+    "Weapons Energy unlimited",
+    "Inf HP",
+    "Inf Weapons",
+    "Invincible",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "01000110103E4000",
+ "name": "RICO: London",
+ "publisher": "Numskull Games",
+ "released": "20210909",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "99EC18AEA1CB664B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

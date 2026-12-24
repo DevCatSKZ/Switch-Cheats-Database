@@ -1,0 +1,34 @@
+{
+ "id": "0100A8E016236000",
+ "name": "Kirby's Dream Buffet",
+ "publisher": "Nintendo",
+ "released": "20220817",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "82AF4E16BBC0BEC8",
+   "version": "1.0.0",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Handheld RRS 360p",
+    "Handheld RRS 480p",
+    "Handheld RRS 540p",
+    "Handheld RRS 612p",
+    "Handheld RRS 720p",
+    "Docked RRS 720p",
+    "Docked RRS 810p",
+    "Docked RRS 900p",
+    "Docked RRS 1080p",
+    "Disable RRS Lock (Re-Enable D.R.S.)",
+    "score",
+    "score",
+    "Score 999",
+    "Max EXP LV 135",
+    "ZL+UDLR ZR+UDLR ZL+ZR Change Item"
+   ]
+  }
+ ]
+}

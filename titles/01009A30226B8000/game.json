@@ -1,0 +1,22 @@
+{
+ "id": "01009A30226B8000",
+ "name": "Decline's Drops",
+ "publisher": "Moulin aux Bulles",
+ "released": "20260508",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3A26B2CB66038C18",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "water 99",
+    "fan 200 bee 6",
+    "Freeze Game",
+    "Resume Game"
+   ]
+  }
+ ]
+}

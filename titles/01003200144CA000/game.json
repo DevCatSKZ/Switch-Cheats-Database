@@ -1,0 +1,20 @@
+{
+ "id": "01003200144CA000",
+ "name": "Arcade Archives TIME PILOT '84",
+ "publisher": "HAMSTER",
+ "released": "20210527",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "F215A4A152BA0C0A",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Lives",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

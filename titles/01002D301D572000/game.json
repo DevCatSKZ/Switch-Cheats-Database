@@ -1,0 +1,22 @@
+{
+ "id": "01002D301D572000",
+ "name": "Ufouria 2: The Saga",
+ "publisher": "サンソフト",
+ "released": "20240229",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "76C878B6AFE786A9",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold L)",
+    "Speed UP",
+    "Inf Heart",
+    "Invincible"
+   ]
+  }
+ ]
+}

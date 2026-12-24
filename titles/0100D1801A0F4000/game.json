@@ -1,0 +1,22 @@
+{
+ "id": "0100D1801A0F4000",
+ "name": "Risk of Rain Returns",
+ "publisher": "Gearbox Publishing",
+ "released": "20231108",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "6966BABBA2654F12",
+   "version": "1.0.4",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "    hp max 100k (all near hero)",
+    "  hp 500 (all near hero)",
+    "money 1m",
+    "level 99",
+    "Off enable"
+   ]
+  }
+ ]
+}

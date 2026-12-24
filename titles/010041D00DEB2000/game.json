@@ -1,0 +1,18 @@
+{
+ "id": "010041D00DEB2000",
+ "name": "Amoeba Battle - Microscopic RTS Action",
+ "publisher": "Grab",
+ "released": "20200303",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FAC657E2A78DA428",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Energy 200"
+   ]
+  }
+ ]
+}

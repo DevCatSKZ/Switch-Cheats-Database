@@ -1,0 +1,41 @@
+{
+ "id": "0100ECA01904C000",
+ "name": "NINJA KAMUI: SHINOBI ORIGINS",
+ "publisher": "Rainmaker Productions",
+ "released": "20240530",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "5F8D2CB5B7509C11",
+   "version": "1.1.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "ammo",
+    "ammo2",
+    "hp",
+    "sp",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "F7C9A1C51BA1A307",
+   "version": null,
+   "cheats": 11,
+   "credits": "Nasir ",
+   "names": [
+    "Infinite HP",
+    "Full Boost Bar",
+    "Faster Movement and Attack Speed",
+    "Infinite Fire Wheel",
+    "Infinite Dash",
+    "Infinite Time",
+    "Infinite Dagger",
+    "Infinite Bullets",
+    "Infinite HP fps mode",
+    "Boost Bar No Decrease fps mode",
+    "Infinite Bullets fps mode"
+   ]
+  }
+ ]
+}

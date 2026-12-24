@@ -1,0 +1,22 @@
+{
+ "id": "01003CC020BA6000",
+ "name": "Star Trek: Legends",
+ "publisher": "QubicGames",
+ "released": "20241225",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DD290B29BFEF9CB0",
+   "version": "1.1.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "coins 1m",
+    "hp fill off enable",
+    "hp fill (first 4 characters)",
+    "Reset hp pointer",
+    "Pointer to list of hp pointer"
+   ]
+  }
+ ]
+}

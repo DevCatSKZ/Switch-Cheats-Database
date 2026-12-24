@@ -1,0 +1,18 @@
+{
+ "id": "01008390136FC000",
+ "name": "Negative: The Way of Shinobi",
+ "publisher": "Art Games Studio",
+ "released": "20210211",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "81C77252A08B20AA",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "moon jump"
+   ]
+  }
+ ]
+}

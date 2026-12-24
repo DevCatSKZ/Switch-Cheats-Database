@@ -1,0 +1,19 @@
+{
+ "id": "010048501F73E000",
+ "name": "X-Out: Resurfaced",
+ "publisher": "ININ Games",
+ "released": "20250220",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "66F8CBB7E736B06A",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp off",
+    "hp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "010088A01C628000",
+ "name": "Crystal Project",
+ "publisher": "River Running Games",
+ "released": "20240112",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4B5C9F19A2FC266A",
+   "version": "1.4.10",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "hp mp ap full v2",
+    "enemy hp 0",
+    "enemy hp 1",
+    "mj",
+    "1000 gold",
+    "consumable qty 20",
+    " exp+",
+    " lxp+",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "01004EE0104F6000",
+ "name": "Shinsekai Into the Depths",
+ "publisher": "CAPCOM",
+ "released": "20200326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A94795507E338446",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "01# Refill Air (press ZR)",
+    "02# No damage(press ZR)",
+    "03# Moonjump (press B)",
+    "04# Inf Hold on Rocks",
+    "01# Refill Air (press ZR)",
+    "02# No damage(press ZR)",
+    "04# Inf Hold on Rocks"
+   ]
+  }
+ ]
+}

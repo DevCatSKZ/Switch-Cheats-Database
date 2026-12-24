@@ -1,0 +1,19 @@
+{
+ "id": "0100101011ED2000",
+ "name": "진·여신전생3 NOCTURNE HD REMASTER",
+ "publisher": "SEGA",
+ "released": "20201029",
+ "regions": "KR",
+ "builds": [
+  {
+   "id": "E10A809EC3FDB44D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

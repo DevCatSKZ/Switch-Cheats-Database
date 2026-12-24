@@ -1,0 +1,18 @@
+{
+ "id": "010021F00AD76000",
+ "name": "My Farm",
+ "publisher": "Plug In Digital",
+ "released": "20180823",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A18D105404DA2C47",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "money 999.999"
+   ]
+  }
+ ]
+}

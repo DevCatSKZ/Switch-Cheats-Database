@@ -1,0 +1,21 @@
+{
+ "id": "01003A8019D74000",
+ "name": "R-Type Tactics I • II Cosmos",
+ "publisher": "グランゼーラ",
+ "released": "20260312",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "99CAD61C03B609F4",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    " weapon 1000 and charged",
+    " fuel 100, hp full, unit 5, move 12 on cursor",
+    "resource 2000"
+   ]
+  }
+ ]
+}

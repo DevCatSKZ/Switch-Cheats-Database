@@ -1,0 +1,26 @@
+{
+ "id": "01000BF012920000",
+ "name": "Jets'n'Guns 2",
+ "publisher": "Rake in Grass",
+ "released": "20200826",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FF756020D95B3EC5",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "P1 Energy unlimited",
+    "P2 Energy unlimited",
+    "999999money",
+    "Speed Up",
+    "Inf Barrier",
+    "No Overheat",
+    "Inf Bomb",
+    "Heal when damaged",
+    "Inf HP"
+   ]
+  }
+ ]
+}

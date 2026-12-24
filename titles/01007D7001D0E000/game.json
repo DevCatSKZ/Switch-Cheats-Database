@@ -1,0 +1,32 @@
+{
+ "id": "01007D7001D0E000",
+ "name": "Oceanhorn - Monster of Uncharted Seas",
+ "publisher": "FDG Entertainment",
+ "released": "20170622",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3AD80BD8CFCB3423",
+   "version": "1.0.1",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Inf Stamina",
+    "Inf HP",
+    "Speed Up",
+    "Invincible",
+    "Key",
+    "Master Key",
+    "Coin",
+    "Exp",
+    "Arrows",
+    "Bombs",
+    "Arrows x99",
+    "EXP x50.000",
+    "Hearts x10",
+    "Money x999999",
+    "Bombs x99"
+   ]
+  }
+ ]
+}

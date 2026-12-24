@@ -1,0 +1,19 @@
+{
+ "id": "010055201822E000",
+ "name": "Wylde Flowers",
+ "publisher": "Studio Drydock",
+ "released": "20220920",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "278579B3D53EAC48",
+   "version": "1.2.14804",
+   "cheats": 2,
+   "credits": " tomvita from GBATEMP",
+   "names": [
+    "set qty 100",
+    "set qty 10000"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "010050400BD38000",
+ "name": "Roman Rumble in Las Vegum - Asterix & Obelix XXL 2",
+ "publisher": "Microids",
+ "released": "20181129",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "18E851C890FB050F",
+   "version": "1.2.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Hearts unlimited"
+   ]
+  },
+  {
+   "id": "6834F132C82C8580",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf. Hearts",
+    "Inf. Hearts",
+    "Inf. Hearts",
+    "Inf. Hearts"
+   ]
+  },
+  {
+   "id": "54B68B533375C472",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Hearts unlimited"
+   ]
+  },
+  {
+   "id": "98569F4E50AF13EC",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Hearts unlimited"
+   ]
+  },
+  {
+   "id": "C7D8C40CE277EE1D",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Hearts unlimited"
+   ]
+  }
+ ]
+}

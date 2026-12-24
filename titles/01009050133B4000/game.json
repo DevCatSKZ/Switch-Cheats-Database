@@ -1,0 +1,25 @@
+{
+ "id": "01009050133B4000",
+ "name": "サムライフォース：斬！",
+ "publisher": "ナツメアタリ",
+ "released": "20210121",
+ "regions": "JP/KR",
+ "builds": [
+  {
+   "id": "432BCA17C1EEF64E",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Hold ZR to perform one hit kill, be careful you die with one hit too",
+    "combo",
+    "Inf HP",
+    "Inf Dash",
+    "Speed Up",
+    "Moon Jump",
+    "Invincible",
+    "Inf SP"
+   ]
+  }
+ ]
+}

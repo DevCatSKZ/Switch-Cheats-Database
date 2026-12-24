@@ -1,0 +1,30 @@
+{
+ "id": "010013800BE2C000",
+ "name": "Magic Scroll Tactics (JP)",
+ "publisher": "メディアスケープ",
+ "released": "20181025",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "E4473CEEDCC3CC4F",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Money 999999",
+    "P1 Nash Lv 99",
+    "P1 Nash AP 99",
+    "P2 Lv 99",
+    "P2 AP 99",
+    "P3 Lv 99",
+    "P3 AP 99",
+    "P4 Lv 99",
+    "P4 AP 99",
+    "P5 Lv 99",
+    "P5 AP 99",
+    "P6 Lv 99",
+    "P6 AP 99"
+   ]
+  }
+ ]
+}

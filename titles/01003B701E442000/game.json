@@ -1,0 +1,19 @@
+{
+ "id": "01003B701E442000",
+ "name": "Wild Bastards",
+ "publisher": "Maximum Entertainment",
+ "released": "20240912",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CD71E05C7D9350BB",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*HP Jericoss",
+    "*Ammo"
+   ]
+  }
+ ]
+}

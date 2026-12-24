@@ -1,0 +1,47 @@
+{
+ "id": "010091201605A000",
+ "name": "Kirby™ and the Forgotten Land",
+ "publisher": "Nintendo",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "D9BA7DB72FFAFECD",
+   "version": "1.0.0",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Mastercode",
+    "01# Inf Health",
+    "Inf Health (off)",
+    "02# Max Coins",
+    "03# Change To Bomb",
+    "04# Change To Kaboem",
+    "05# Change To Disc Throw",
+    "06# Change To Drill",
+    "07# Change To Fire",
+    "08# Change To Hammer",
+    "09# Change To Ice",
+    "10# Change To Spike",
+    "11# Change To Adventure",
+    "12# Change To Sleep",
+    "13# Change To Sword",
+    "14# Change To Tornado",
+    "15# Max Stars",
+    "16# Resets Treasure Road Time (ZL+Y)",
+    "17# movement speed (Press X1.5 Press L+X 2.0)",
+    "Mastercode"
+   ]
+  },
+  {
+   "id": "3C5F1E198A79FBA2",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Invincible off"
+   ]
+  }
+ ]
+}

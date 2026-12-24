@@ -1,0 +1,88 @@
+{
+ "id": "01005EA01C0FC000",
+ "name": "SONIC X SHADOW GENERATIONS",
+ "publisher": "SEGA",
+ "released": "20241025",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C8CDBFD621A6B29B",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Disable Dynamic Resolution (fixed 720p)",
+    "Enable Dynamic Resolution 75%-100% (Default docked)",
+    "Enable Dynamic Resolution 50%-100% (Default handheld)"
+   ]
+  },
+  {
+   "id": "3AEBA262CC1D26D3",
+   "version": "1.01",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ring",
+    "boost",
+    " mj",
+    " chaos control freeze",
+    "chaos control full",
+    "freeze time",
+    "Disable Dynamic Resolution (fixed 720p)",
+    "Enable Dynamic Resolution 75%-100% (Default docked)",
+    "Enable Dynamic Resolution 50%-100% (Default handheld)",
+    "î‚¡ mj",
+    "î‚¦ chaos control freeze"
+   ]
+  },
+  {
+   "id": "CF18321E388FE490",
+   "version": "1.01",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ring",
+    " mj",
+    "boost",
+    "î‚¡ mj",
+    "Off enable",
+    "freeze time"
+   ]
+  },
+  {
+   "id": "D91C67509C6AED8D",
+   "version": "1.01",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ring",
+    " mj",
+    "boost",
+    "freeze time",
+    "î‚¡ mj"
+   ]
+  },
+  {
+   "id": "29245E5BFA9BC355",
+   "version": "1.00",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ring",
+    "boost",
+    " mj",
+    " chaos control freeze",
+    "chaos control full",
+    "î‚¡ mj",
+    "î‚¦ chaos control freeze",
+    "freeze time",
+    " fly jump",
+    "Off enable"
+   ]
+  }
+ ]
+}

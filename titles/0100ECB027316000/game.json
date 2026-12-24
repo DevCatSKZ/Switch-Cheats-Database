@@ -1,0 +1,93 @@
+{
+ "id": "0100ECB027316000",
+ "name": "Japanese Rural Life Adventure",
+ "publisher": "G-MODE",
+ "released": "20260305",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "46EA33662E6ED4D0",
+   "version": "1.2.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "Item quantity 999 after use",
+    "Inf item use",
+    "Material item collection rate x2",
+    "Material item collection rate x4",
+    "Inf. hearts",
+    "Sell items with one-click multi-select, maximum 99",
+    "Stamina is always full while fishing",
+    "100% success rate, instant catch when fishing",
+    "No stamina required when casting a fishing rod",
+    "inf heart",
+    "inf item use",
+    "set item to max (read note)",
+    "Gain Materials /items must be 99 pspmaster"
+   ]
+  },
+  {
+   "id": "4F1A2FC252D20A25",
+   "version": "1.1.4",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "Item quantity 999 after use",
+    "Inf item use",
+    "Material item collection rate x2",
+    "Material item collection rate x4",
+    "Inf. hearts",
+    "Sell items with one-click multi-select, maximum 99",
+    "Stamina is always full while fishing",
+    "100% success rate, instant catch when fishing",
+    "No stamina required when casting a fishing rod",
+    "inf heart",
+    "inf item use",
+    "set item to max (read note)",
+    "Gain Materials /items must be 99 pspmaster"
+   ]
+  },
+  {
+   "id": "86966D4DCB125FE0",
+   "version": "1.1.0",
+   "cheats": 14,
+   "credits": "Japanese Rural Life Adventure 1.1.0 TID: 0100ECB027316000 BID: 86966D4DCB125FE0",
+   "names": [
+    "0ff",
+    "inf heart",
+    "inf item use",
+    " set item to max (read note)",
+    "  set specific time (read note)",
+    "  freeze time (ZR - = 0n, ZR + = 0ff)",
+    " time fast 4ward",
+    "fishing+bugcatching+photography exp multp x2",
+    "fishing+bugcatching+photography exp multp x4",
+    "fishing+bugcatching+photography exp multp x8",
+    "pet growth multp x4",
+    "pet trust max",
+    "inf water",
+    "inf water"
+   ]
+  },
+  {
+   "id": "6FEFBE929CD94406",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": "Japanese Rural Life Adventure 1.0.2 TID: 0100ECB027316000 BID: 6FEFBE929CD94406",
+   "names": [
+    "0ff",
+    "inf heart",
+    "inf item use",
+    "set item to max (read note)",
+    "set specific time (read note)",
+    "freeze time (ZR - = 0n, ZR + = 0ff)",
+    "fishing+bugcatching exp multp x2",
+    "fishing+bugcatching exp multp x4",
+    "fishing+bugcatching exp multp x8",
+    "inf heart"
+   ]
+  }
+ ]
+}

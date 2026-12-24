@@ -1,0 +1,19 @@
+{
+ "id": "0100CDB01E606000",
+ "name": "Mika and the Witch's Mountain",
+ "publisher": "CHIBIG",
+ "released": "20240821",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EA8FD077ED0F740E",
+   "version": null,
+   "cheats": 2,
+   "credits": "@Kindren gbatemp",
+   "names": [
+    "max charm",
+    "max charm off"
+   ]
+  }
+ ]
+}

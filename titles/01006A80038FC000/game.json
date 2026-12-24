@@ -1,0 +1,22 @@
+{
+ "id": "01006A80038FC000",
+ "name": "ACA NEOGEO ART OF FIGHTING",
+ "publisher": "HAMSTER",
+ "released": "20170921",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3F175CD5303104D9",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Power",
+    "P2 NO HP",
+    "P2 NO Power",
+    "hitanywhere"
+   ]
+  }
+ ]
+}

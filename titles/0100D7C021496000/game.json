@@ -1,0 +1,46 @@
+{
+ "id": "0100D7C021496000",
+ "name": "Twilight Monk",
+ "publisher": "GRAVITY GAME ARISE",
+ "released": "20250327",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "23E85FEDEC96439C",
+   "version": "1.4.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "gold 9000",
+    "key 10",
+    "gem 100",
+    "exp 1000",
+    " hover moon jump",
+    "ammo",
+    "hp 28 (press +, main display no update)",
+    "hp 28 Off"
+   ]
+  },
+  {
+   "id": "5D63D46226DB106F",
+   "version": "1.4.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Cheat OFF",
+    "Inf. HP",
+    "Inf Ammo",
+    "Moon Jump",
+    "Moon Jump ASM",
+    "Speed x2 (Hold R)",
+    "Max XP",
+    "Max Money",
+    " mj",
+    "sp hack",
+    "hp hack on being hit and ohk",
+    "no ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

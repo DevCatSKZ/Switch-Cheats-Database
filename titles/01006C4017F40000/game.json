@@ -1,0 +1,25 @@
+{
+ "id": "01006C4017F40000",
+ "name": "Eastern Exorcist",
+ "publisher": "BILIBILI HK",
+ "released": "20230608",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2A82F213D5BCCC4B",
+   "version": "1.09.1",
+   "cheats": 8,
+   "credits": "EASTERN EXORCIST v1.09.1 Tid: 01006C4017F40000 Bid: 2A82F213D5BCCC4B",
+   "names": [
+    "inf Potion",
+    "inf Stamina",
+    "Spirituality 999999",
+    "Item 999",
+    " med 1k",
+    "spirit x16",
+    "qty 1k",
+    "Off enable"
+   ]
+  }
+ ]
+}

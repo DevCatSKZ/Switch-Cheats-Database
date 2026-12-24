@@ -1,0 +1,18 @@
+{
+ "id": "0100224004004000",
+ "name": "Slain: Back From Hell",
+ "publisher": "Silver Lining",
+ "released": "20171207",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9C150C477F6F7344",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1hit 1p invicible"
+   ]
+  }
+ ]
+}

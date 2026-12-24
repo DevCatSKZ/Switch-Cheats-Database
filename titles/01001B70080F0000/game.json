@@ -1,0 +1,23 @@
+{
+ "id": "01001B70080F0000",
+ "name": "HEROINE ANTHEM ZERO episode 1",
+ "publisher": "Winking",
+ "released": "20190523",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "45B257C493EEB045",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf HP",
+    "Invincible",
+    "Inf SP",
+    "Quick Charge"
+   ]
+  }
+ ]
+}

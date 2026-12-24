@@ -1,0 +1,31 @@
+{
+ "id": "010083A018262000",
+ "name": "Hitman: Blood Money — Reprisal",
+ "publisher": "Feral Interactive",
+ "released": "20240125",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "59AF76C13F680B7C",
+   "version": null,
+   "cheats": 2,
+   "credits": "Crypy45",
+   "names": [
+    "Inf. Health",
+    "Inf. Ammo"
+   ]
+  },
+  {
+   "id": "688C23D524730AB8",
+   "version": null,
+   "cheats": 4,
+   "credits": "Deadqool",
+   "names": [
+    "Inf. Health",
+    "Inf. Health off",
+    "Inf. Ammo",
+    "Inf. Ammo off"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100CFA0138C8000",
+ "name": "Missile Dancer",
+ "publisher": "MoonGlass",
+ "released": "20210121",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BD89832DCE35BD0B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "invincible (Hold ZL)",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

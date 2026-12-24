@@ -1,0 +1,20 @@
+{
+ "id": "0100C5D01D8AC000",
+ "name": "Crystal Project Demo",
+ "publisher": "River Running Games",
+ "released": null,
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F89E4DFA72CF1B10",
+   "version": "1.4.10",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp mp ap full",
+    "  enemy hp 1",
+    " mj"
+   ]
+  }
+ ]
+}

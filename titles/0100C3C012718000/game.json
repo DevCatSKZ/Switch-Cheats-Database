@@ -1,0 +1,99 @@
+{
+ "id": "0100C3C012718000",
+ "name": "Grand Theft Auto III – The Definitive Edition",
+ "publisher": "ROCKSTAR GAMES",
+ "released": "20211111",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "BB2DDA80E83D0B2F",
+   "version": "1.0.8",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "hp 900",
+    "hp 900 off (kill all can kill hero)",
+    "ammo no dec",
+    "ammo no dec off",
+    "  kill civilian",
+    "  kill all",
+    "wanted level 0",
+    "wanted level 6",
+    "wanted level hack off",
+    "money 1m",
+    "car damage 1000  super health on hit",
+    "car damage hack off"
+   ]
+  },
+  {
+   "id": "138F0C0421E3EE22",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "2CF52C8DA4468946",
+   "version": null,
+   "cheats": 24,
+   "credits": null,
+   "names": [
+    "01# Inf Health And Armor",
+    "Inf Health And Armor (off)",
+    "02# Wanted Level 0",
+    "02# Wanted Level 6",
+    "Wanted Level (off)",
+    "03# Inf Task Time",
+    "Inf Task Time (off)",
+    "04# money X16",
+    "money X16 (off)",
+    "05# Inf Ammo And Grenades",
+    "Inf Ammo And Grenades (off)",
+    "06# Inf Car Health",
+    "Inf Car Health (off)",
+    "07# Keep Weapons After Death",
+    "Keep Weapons After Death (off)",
+    "08# weapons (Press R)",
+    "09# tank (Press R)",
+    "10# car (Press R)",
+    "11# FBI car (Press R)",
+    "12# ship (Press R)",
+    "13# police boat (Press R)",
+    "14# glider (Press R)",
+    "15# explode nearby vehicles (Press R)",
+    "Cheat functions(off)"
+   ]
+  },
+  {
+   "id": "7263A54A1E58DD45",
+   "version": null,
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "100 armor",
+    "255 9mm Ammo",
+    "255 Rocket Ammo",
+    "255 Shotgun Ammo",
+    "255 Sniper Ammo",
+    "900 AK Ammo",
+    "900 M16 Ammo",
+    "900 smg Ammo",
+    "99999999 Money",
+    "Ambulance Time stuck to 10:00",
+    "Ambulance Time stuck to 15sec",
+    "car inf health",
+    "Fire time stuck to 15sec",
+    "Inf Grenades",
+    "Inf Molotov",
+    "Infinite Armor",
+    "Infinite Health",
+    "Set FireMission Row to 19 - Enable and disable - 1 to Achieve lvl 20",
+    "Set PoliceMission Row to 19 - 1 to Achieve lvl 20",
+    "Set Taxi to 99 - Enable and disable - 1 to Unlock Red Taxi"
+   ]
+  }
+ ]
+}

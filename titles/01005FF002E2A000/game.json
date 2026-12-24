@@ -1,0 +1,19 @@
+{
+ "id": "01005FF002E2A000",
+ "name": "Rayman® Legends Definitive Edition",
+ "publisher": "Ubisoft",
+ "released": "20170912",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "F466DA1D713533C2",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Lums MAX",
+    "Immortal"
+   ]
+  }
+ ]
+}

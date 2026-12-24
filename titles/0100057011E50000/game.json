@@ -1,0 +1,19 @@
+{
+ "id": "0100057011E50000",
+ "name": "Zengeon",
+ "publisher": "PQube",
+ "released": "20210806",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "11AC5288EA1BB24E",
+   "version": "1.6.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*HP Jericoss",
+    "*HP Jericoss"
+   ]
+  }
+ ]
+}

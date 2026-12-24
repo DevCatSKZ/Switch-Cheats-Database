@@ -1,0 +1,39 @@
+{
+ "id": "010037A01F96C000",
+ "name": "Shadows of the Damned: Hella Remastered",
+ "publisher": "Grasshopper Manufacture",
+ "released": "20241031",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "5B863A6EFCE084B0",
+   "version": "1.0.1",
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "120 FPS (Recommended for Emu)",
+    "60 FPS",
+    "45 FPS",
+    "Default 30 FPS",
+    "RRS 50% (360p)",
+    "RRS 66.66% (480p)",
+    "RRS 75% (540p)",
+    "RRS 80% (576p)",
+    "RRS 85% (612p)",
+    "RRS 90% (648p)",
+    "Default RRS 100% (720p)",
+    "master code",
+    "setup",
+    "hp inf",
+    "no reload",
+    "heal items 9",
+    "white gems 999",
+    "red gems 999",
+    "ohk",
+    "ammo",
+    "ammo off",
+    " have 999"
+   ]
+  }
+ ]
+}

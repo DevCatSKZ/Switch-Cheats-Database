@@ -1,0 +1,19 @@
+[www.cheatslips.com]
+
+[credits: https://gbatemp.net/threads/cheat-codes-ams-and-sx-os-add-and-request.520293/page-3282#post-10563417]
+
+[life no dec]
+04000000 004537BC 51000129
+
+[bomb no dec]
+04000000 0041BFEC D503201F
+
+[turn off asm cheats]
+04000000 004537BC 51000529
+04000000 0041BFEC 51000508
+
+[life 3]
+01000000 00A1BF6E 00000003
+
+[bomb 3]
+01000000 00A1BF75 00000003

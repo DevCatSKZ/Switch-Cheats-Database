@@ -1,0 +1,37 @@
+{
+ "id": "01005D001AE48000",
+ "name": "Double Dragon Gaiden: Rise of the Dragons",
+ "publisher": "Maximum Entertainment",
+ "released": "20230727",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "5D072C126CE0DBA1",
+   "version": "1.0.1",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Double Dragon Gaiden Rise of the Dragons v1.0.1 BY-Monster B",
+    "invincible",
+    "HP does not decrease",
+    "2x damage",
+    "4x damage",
+    "Damage Restoration",
+    "Energy Unlimited",
+    "money doubled",
+    "Money 4x",
+    "money 8 times",
+    "Tokens will not decrease",
+    "combo number 5 times",
+    "Weapon durability does not decrease",
+    "Available for all characters",
+    "Movement speed increased",
+    "Run speed boost",
+    "Collect gold coin energy in full screen",
+    "Pick up food purse in full screen",
+    "Combo gauge decay speed is halved",
+    "Double Dragon Gaiden Rise of the Dragons v1.0.1 BY-Monster B"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100AE0003424000",
+ "name": "Shantae: Half-Genie Hero",
+ "publisher": "WayForward",
+ "released": "20170608",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E0551154AB7AB947",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Invincible"
+   ]
+  }
+ ]
+}

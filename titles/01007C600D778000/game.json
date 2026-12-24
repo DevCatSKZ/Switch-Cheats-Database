@@ -1,0 +1,18 @@
+{
+ "id": "01007C600D778000",
+ "name": "Creature in the Well",
+ "publisher": "Flight School Studio",
+ "released": "20190906",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4329F538F6A82A49",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": "Creature in the Well v1.0.1",
+   "names": [
+    "infinite health"
+   ]
+  }
+ ]
+}

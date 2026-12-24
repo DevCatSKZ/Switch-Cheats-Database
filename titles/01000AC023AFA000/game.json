@@ -1,0 +1,27 @@
+{
+ "id": "01000AC023AFA000",
+ "name": "Dosa Divas",
+ "publisher": "Outerloop Games",
+ "released": "20260414",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D87978EDACBCE01D",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "PersistentPlayerStats battleContinues 10",
+    "PersistentPlayerStats currency 1m",
+    "qty 100",
+    "invulnerable",
+    "boost max",
+    "For info",
+    "money",
+    "sp",
+    "end"
+   ]
+  }
+ ]
+}

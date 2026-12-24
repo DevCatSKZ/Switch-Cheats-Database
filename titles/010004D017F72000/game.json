@@ -1,0 +1,21 @@
+{
+ "id": "010004D017F72000",
+ "name": "TamarakTrail",
+ "publisher": "Versus Evil",
+ "released": "20240229",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "91E862F907339F76",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "resolve free dice use",
+    "resolve fill",
+    "heart fill"
+   ]
+  }
+ ]
+}

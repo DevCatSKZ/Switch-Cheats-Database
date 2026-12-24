@@ -1,0 +1,26 @@
+{
+ "id": "01008E100E416000",
+ "name": "PowerSlave Exhumed",
+ "publisher": "Nightdive Studios",
+ "released": "20220210",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B5F1F98B1822FE7F",
+   "version": "1.0.1624",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Max",
+    "Weapon Power Infinite",
+    "Weapon Power Infinite Off",
+    "Air Infinite",
+    "Air Infinite Off",
+    "ZL Moonjump",
+    "HP No Decrease",
+    "HP No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

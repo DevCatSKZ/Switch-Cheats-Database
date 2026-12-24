@@ -1,0 +1,29 @@
+{
+ "id": "0100C3701C19A000",
+ "name": "Rogue Glitch Ultra",
+ "publisher": "Rarebyte",
+ "released": "20231114",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6217CC99805A4701",
+   "version": "2.3.549",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "damage",
+    "fire rate",
+    "shoot speed",
+    "some enhancement on",
+    "Off enable",
+    "upgrade pts",
+    "NoDmg",
+    "read float",
+    "read int set 25",
+    "coin add x10",
+    "bomb 99",
+    "heart 10 on hit"
+   ]
+  }
+ ]
+}

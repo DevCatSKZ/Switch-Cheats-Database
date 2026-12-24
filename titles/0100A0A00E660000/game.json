@@ -1,0 +1,20 @@
+{
+ "id": "0100A0A00E660000",
+ "name": "Blackmoor 2",
+ "publisher": "Four Fats",
+ "released": "20200106",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "F6168D6C148C8949",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Quick Ability"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100DFE00F002000",
+ "name": "GREEN The Life Algorithm",
+ "publisher": "ESTACION PI",
+ "released": "20191121",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "52B45AB71E411B4D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Invincible"
+   ]
+  }
+ ]
+}

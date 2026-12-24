@@ -1,0 +1,23 @@
+{
+ "id": "0100C1700A9F0000",
+ "name": "Streets of Red - Devil's Dare Deluxe",
+ "publisher": "Secret Base",
+ "released": "20180412",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C7E03551B705BA49",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "MAX Gold",
+    "Inf HP",
+    "Inf SP",
+    "Invincible",
+    "Speed Up",
+    "One Hit Kill"
+   ]
+  }
+ ]
+}

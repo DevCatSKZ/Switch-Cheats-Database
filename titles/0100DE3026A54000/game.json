@@ -1,0 +1,44 @@
+{
+ "id": "0100DE3026A54000",
+ "name": "Realm of Ink",
+ "publisher": "4Divinity",
+ "released": "20260526",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "744AFDD55CA8B4E0",
+   "version": "1.0.3",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Restore Code",
+    "current HP",
+    "HP",
+    "HP Max",
+    "MP",
+    "MP Max",
+    "Add money x16",
+    "ZL ncd",
+    "ZR ncd",
+    "Pet ncd",
+    "pspmaster created on 2026.09.25 credits to TomSwitch"
+   ]
+  },
+  {
+   "id": "F0B678CDDA601D3C",
+   "version": "1.0.2",
+   "cheats": 8,
+   "credits": "Realm of Ink 1.0.2 TID: 0100DE3026A54000 BID: F0B678CDDA601D3C",
+   "names": [
+    "hp",
+    "max hp base",
+    "mp",
+    "max mp base",
+    "add money x16",
+    "zl ncd",
+    "zr ncd",
+    "pet ncd"
+   ]
+  }
+ ]
+}

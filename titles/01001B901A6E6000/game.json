@@ -1,0 +1,22 @@
+{
+ "id": "01001B901A6E6000",
+ "name": "Armored Lab Force VULVEHICLES",
+ "publisher": "Sanuk",
+ "released": "20230720",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0F3BA570C1244902",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "HP unlimited",
+    "Energy unlimited",
+    "OMEGA weapon unlimited",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100C0D019F74000",
+ "name": "ZUMIMAN",
+ "publisher": "Akira Sugihara",
+ "released": "20230119",
+ "regions": "JP/US",
+ "builds": [
+  {
+   "id": "C3B4FBD6A558669C",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Heart",
+    "Max Coin",
+    "Inf Bomb",
+    "Walk through Walls",
+    "Speed Up"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100006013A4A000",
+ "name": "Shinobi Blade",
+ "publisher": "Max Interactive Studio",
+ "released": "20210119",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "020C7008B8751C4D",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Moon Jump (Hold B)",
+    "Inf HP",
+    "Inf Shuriken",
+    "Invincible",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "01006C3011C56000",
+ "name": "Feathery Ears",
+ "publisher": "Ultimate Games",
+ "released": "20200508",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1C7C2B75926D0947",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "3EE273CEB6829739",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf SHIELD",
+    "Inf Life",
+    "Inf CHARGE (Hold ZL)"
+   ]
+  }
+ ]
+}

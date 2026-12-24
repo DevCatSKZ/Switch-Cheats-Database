@@ -1,0 +1,22 @@
+{
+ "id": "0100706005B6A000",
+ "name": "Anima: Gate of Memories",
+ "publisher": "Anima Game Studio",
+ "released": "20180629",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A76A682EFA30847",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Jump",
+    "Inf Thanatos",
+    "Inf HP",
+    "Inf Ki",
+    "Invincible"
+   ]
+  }
+ ]
+}

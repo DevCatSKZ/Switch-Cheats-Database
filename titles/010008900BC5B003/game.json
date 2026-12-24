@@ -1,0 +1,22 @@
+{
+ "id": "010008900BC5B003",
+ "name": "DYSMANTLE: Pets & Dungeons",
+ "publisher": "10tons",
+ "released": "20240117",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E4EDD119A02D5B79",
+   "version": "1.2.1.2",
+   "cheats": 5,
+   "credits": "Null",
+   "names": [
+    "Exp x16",
+    "999 in storage",
+    "full energy",
+    "unlimited use",
+    "x10 capacity 1000"
+   ]
+  }
+ ]
+}

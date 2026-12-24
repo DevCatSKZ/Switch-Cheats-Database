@@ -1,0 +1,29 @@
+{
+ "id": "01005EA01C0FC001",
+ "name": "Sonic Generations",
+ "publisher": "SEGA",
+ "released": null,
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D91C67509C6AED8D",
+   "version": "1.1.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Docked 1080p (Default)",
+    "Docked 990p",
+    "Docked 900p",
+    "Docked 810p",
+    "Docked 720p",
+    "Handheld 720p (Default)",
+    "Handheld 630p",
+    "Handheld 576p",
+    "Handheld 540p",
+    "Handheld 504p",
+    "Always Update Resolution (Turn On Always",
+    "Always Update Resolution (Turn On Always)"
+   ]
+  }
+ ]
+}

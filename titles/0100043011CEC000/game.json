@@ -1,0 +1,19 @@
+{
+ "id": "0100043011CEC000",
+ "name": "Arcade Archives LIGHTNING FIGHTERS",
+ "publisher": "HAMSTER",
+ "released": "20200820",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "9965D21EE9EA2969",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Enemy Annihilation (Hold X)"
+   ]
+  }
+ ]
+}

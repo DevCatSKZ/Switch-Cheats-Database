@@ -1,0 +1,22 @@
+{
+ "id": "010025B0106D4000",
+ "name": "Zombie Army Trilogy",
+ "publisher": "RebellionInteract",
+ "released": null,
+ "regions": null,
+ "builds": [
+  {
+   "id": "2AF552CC09E0B42D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "INF HP",
+    "INF AMMO",
+    "The gun doesn't load",
+    "Unlimited focus time60",
+    "INF AMMO"
+   ]
+  }
+ ]
+}

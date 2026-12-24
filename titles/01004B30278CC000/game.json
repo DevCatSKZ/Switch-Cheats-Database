@@ -1,0 +1,24 @@
+{
+ "id": "01004B30278CC000",
+ "name": "Kingdom's Return: Time-Eating Fruit and the Ancient Monster",
+ "publisher": "Inti Creates",
+ "released": null,
+ "regions": "HK/JP/US",
+ "builds": [
+  {
+   "id": "F952953E3A5DF209",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": "Kingdom's Return: Time-Eating Fruit and the Ancient Monster Demo ver: 1.0.0 TID: 01004B30278CC000 BID: F952953E3A5DF209",
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "Attack Distance Multiplier x1.7 (Affects player and enemies)",
+    "Attack Distance Multiplier x2 (Affects player and enemies)",
+    "Attack Distance Multiplier x2.5 (Affects player and enemies)",
+    "Attack Distance Multiplier x62 (Affects player and enemies)",
+    "Upgrade skills without CP",
+    "HP inf"
+   ]
+  }
+ ]
+}

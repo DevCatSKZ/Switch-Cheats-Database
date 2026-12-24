@@ -1,0 +1,21 @@
+{
+ "id": "0100FC700F942000",
+ "name": "Megabyte Punch",
+ "publisher": "Team Reptile",
+ "released": "20200508",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "74E0C0485919C342",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "No DMG",
+    "Invincible",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

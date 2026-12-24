@@ -1,0 +1,36 @@
+{
+ "id": "010017E012888000",
+ "name": "Wallachia: Reign of Dracula",
+ "publisher": "PixelHeart",
+ "released": "20231019",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "314E0BD3BC855594",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Stage 4",
+    "Stage 1",
+    "Stage 5",
+    "Stage 6",
+    "Stage 3,7",
+    "Stage 2"
+   ]
+  },
+  {
+   "id": "56E7B8F33024D194",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "All Stages Infinite Health",
+    "All Stages Infinite Double Jump",
+    "All Stages Infinite Orbs",
+    "All Stages Invincible",
+    "All Stages Infinite Lives"
+   ]
+  }
+ ]
+}

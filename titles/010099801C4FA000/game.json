@@ -1,0 +1,29 @@
+{
+ "id": "010099801C4FA000",
+ "name": "METAL GEAR SOLID: Peace Walker - Master Collection Version",
+ "publisher": "KONAMI",
+ "released": "20260827",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "BCA1A793E41A4836",
+   "version": "1.3.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "01# Inf Health",
+    "03# Inf Ammo",
+    "04# No Reload",
+    "05# Infinite Suppressor",
+    "06# Inf Stun Rod",
+    "07# Inf Items",
+    "08# Invicible",
+    "09# Max Heroism",
+    "10# Freeze Mission Timer",
+    "11# Infinite Weapon Exp",
+    "12# Infinite GMP"
+   ]
+  }
+ ]
+}

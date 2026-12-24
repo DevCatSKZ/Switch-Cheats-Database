@@ -1,0 +1,35 @@
+{
+ "id": "010045E012ECE000",
+ "name": "Greak: Memories of Azur",
+ "publisher": "Team17",
+ "released": "20210817",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BE65AF4DFE4A9941",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "01# Inf Double Jump",
+    "02# Invincible",
+    "03# Inf Health",
+    "03# Inf Arrows",
+    "04# Inf Mana",
+    "05# Instant Kill",
+    "Invincible",
+    "inf. Arrows",
+    "Greak inf. Jump",
+    "Adara inf. Mana",
+    "inf. Cribe",
+    "inf. use of Item",
+    "inf. use of Item - off",
+    "Fly (hold ZL to activate Lstick to fly)",
+    "HP",
+    "Arrow",
+    "MP",
+    "06# Adara Inf Mana"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "01003A8018E60000",
+ "name": "Moonrider: Vengeful Guardian: Moonrider (JP)",
+ "publisher": "H2 INTERACTIVE",
+ "released": "20230112",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "8091B025BE103491",
+   "version": "1.0.1",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Energy does not decrease",
+    "HP (motorcycle)",
+    "Energy (motorcycle)",
+    "Invencible",
+    "HP 2D",
+    "MP 2D",
+    "HP 3D",
+    "MP 3D",
+    "life",
+    "HP & MP (ASM)",
+    "hp 2d",
+    "mp 2d",
+    "hp 3d",
+    "mp 3d",
+    "asm 3d hp & mp"
+   ]
+  }
+ ]
+}

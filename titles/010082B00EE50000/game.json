@@ -1,0 +1,19 @@
+{
+ "id": "010082B00EE50000",
+ "name": "Freedom Finger",
+ "publisher": "Wide Right Interactive",
+ "released": "20190927",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8E500D494507154C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Stealth always low"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "010082200AFBE000",
+ "name": "ACA NEOGEO CYBER-LIP",
+ "publisher": "HAMSTER",
+ "released": "20180920",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "95F1724B8C468D93",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Ammo",
+    "P1 Invincible",
+    "P2 Infinite Lives",
+    "P2 Infinite Ammo",
+    "P2 Invincible",
+    "P1 Infinite Lives",
+    "P2 Infinite Lives",
+    "P1 Invincible",
+    "P2 Infinite Ammo",
+    "P1 Infinite Ammo",
+    "P2 Invincible"
+   ]
+  }
+ ]
+}

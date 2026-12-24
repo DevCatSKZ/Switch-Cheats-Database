@@ -1,0 +1,35 @@
+{
+ "id": "01008CA00CF34000",
+ "name": "Skellboy",
+ "publisher": "Fabraz",
+ "released": "20200130",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8CA43E408D847247",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "no damage - inf health",
+    "Inf Life",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "FCE8993D4423A144",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Life",
+    "Inf Life",
+    "Inf Life",
+    "Moon Jump",
+    "Inf Life alternate",
+    "Inf Life alternate 2"
+   ]
+  }
+ ]
+}

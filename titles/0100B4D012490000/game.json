@@ -1,0 +1,39 @@
+{
+ "id": "0100B4D012490000",
+ "name": "Garden Story",
+ "publisher": "Rose City Games",
+ "released": "20210811",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "722ADBB54278776D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Money 999999",
+    "Sta 2",
+    "HP Max - Atmosphere Only",
+    "HP 3",
+    "Sta Max - Atmosphere Only"
+   ]
+  },
+  {
+   "id": "DEED081549EB305B",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Max - Atmosphere Only by jhmiller",
+    "HP 3 by jhmiller",
+    "Money 999999 by jhmiller",
+    "Stamina Max - Atmosphere Only by jhmiller",
+    "Stamina 2 by jhmiller",
+    "Storage Items 14 by jhmiller",
+    "Village Status Bar Max by jhmiller",
+    "Village Wood and Stone 999 by jhmiller",
+    "Storage Items 14 by jhmiller"
+   ]
+  }
+ ]
+}

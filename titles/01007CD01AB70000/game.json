@@ -1,0 +1,35 @@
+{
+ "id": "01007CD01AB70000",
+ "name": "Knight vs Giant : The Broken Excalibur",
+ "publisher": "PQube",
+ "released": "20231005",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "879FF5A94A16ECFF",
+   "version": "1.0.8",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "ncd",
+    "orb x1000",
+    "coins x256",
+    "freeze hp",
+    "hp 31",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "4990DC8D09790D73",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ncd",
+    "hp full",
+    "coins",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "010018B022CCC000",
+ "name": "Wings of Endless",
+ "publisher": "JanduSoft",
+ "released": "20250508",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9B926B70AE06F731",
+   "version": "1.0.2",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Master Code (includes share functions)",
+    "Restore Code",
+    "health hack",
+    "Stamina hack",
+    "Mana hack",
+    "Ammo hack",
+    "Item hack",
+    "Gold hack",
+    "Skill Feather hack",
+    "inf dbl jump*",
+    "inf air dash*",
+    "Cheats by TomSwitch(enable to restore ASM)",
+    "stamina",
+    "hp",
+    "hp2",
+    "ammo",
+    "gold 1m",
+    "exp 2k",
+    "inf jump pointer search",
+    "inf jump"
+   ]
+  }
+ ]
+}

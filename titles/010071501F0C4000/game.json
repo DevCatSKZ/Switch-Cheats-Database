@@ -1,0 +1,21 @@
+{
+ "id": "010071501F0C4000",
+ "name": "Hatch Tales: A Heroic Hookshot Adventure",
+ "publisher": "Limited Run Games",
+ "released": "20241022",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FA25FB5B096F956F",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp",
+    "ZL+B I believe I can fly",
+    "time"
+   ]
+  }
+ ]
+}

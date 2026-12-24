@@ -1,0 +1,34 @@
+{
+ "id": "01008D100DE46000",
+ "name": "Cyber Shadow",
+ "publisher": "Yacht Club Games",
+ "released": "20210126",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7AB40E8A9691C2C3",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "PE",
+    "Money",
+    "Jumping power increase",
+    "Fine Soul 8 times",
+    "HP",
+    "Character stays in the air ZL open",
+    "SP does not decrease",
+    "Fine Soul 6 times",
+    "Invincible",
+    "Fine Soul 4 times",
+    "MoonJump",
+    "Terrain damage is invalid",
+    "Character stays in the air ZR closes",
+    "Moon Jump",
+    "Speed Up",
+    "Invincible (OFF ZR)",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

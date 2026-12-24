@@ -1,0 +1,19 @@
+{
+ "id": "010013001BD62000",
+ "name": "Teenage Mutant Ninja Turtles: Mutants Unleashed",
+ "publisher": "Outright Games",
+ "released": "20241018",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "16BF0562795FA80B",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "auto asm hp",
+    "Off enable"
+   ]
+  }
+ ]
+}

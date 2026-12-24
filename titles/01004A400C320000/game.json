@@ -1,0 +1,30 @@
+{
+ "id": "01004A400C320000",
+ "name": "Momodora: Reverie Under the Moonlight",
+ "publisher": "DANGEN Entertainment",
+ "released": "20190110",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "1FA6EDE0487EDAFD",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "D9C5D440EA56B37B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Add Energy with ZR"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100FB0029F3E000",
+ "name": "Shikhondo: BluePieta",
+ "publisher": "CFK",
+ "released": "20261210",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "336A031E50ADDEA3",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Bomb 6",
+    "Life 7"
+   ]
+  }
+ ]
+}

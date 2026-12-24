@@ -1,0 +1,21 @@
+{
+ "id": "0100CB2001DB8000",
+ "name": "ACA NEOGEO GAROU: MARK OF THE WOLVES",
+ "publisher": "HAMSTER",
+ "released": "20170511",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BC47AD4E7BED34E3",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Maximum Power",
+    "P2 NO HP",
+    "P2 NO Maximum Power"
+   ]
+  }
+ ]
+}

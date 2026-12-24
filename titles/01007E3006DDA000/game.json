@@ -1,0 +1,36 @@
+{
+ "id": "01007E3006DDA000",
+ "name": "Kirby Star Allies",
+ "publisher": "Nintendo",
+ "released": "20180316",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D55608916FA56C18",
+   "version": "4.0.0",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Infinite Health Kirby",
+    "Infinite Lives",
+    "Kirby Ultimate Infinite Health",
+    "60 FPS",
+    "30 FPS Default",
+    "Max Power-Up Heart",
+    "P1 Infinite HP",
+    "Buddy1 Infinite HP",
+    "Buddy2 Infinite HP",
+    "Buddy3 Infinite HP",
+    "ZL+UP Sword Ability",
+    "ZL+DOWN Fire Ability",
+    "ZL+LEFT Hammer Ability",
+    "ZL+RIGHT Ice Ability",
+    "Play Banana As Waddle Dee Enable on Map",
+    "Play As King Dedede Enable on Map",
+    "Play As Dark Meta Knight Enable on Map",
+    "Play As Magolor Enable on Map",
+    "Play as Kirby Enable on Map"
+   ]
+  }
+ ]
+}

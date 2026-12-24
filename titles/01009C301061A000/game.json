@@ -1,0 +1,24 @@
+{
+ "id": "01009C301061A000",
+ "name": "One Dog Story",
+ "publisher": "Big Way",
+ "released": "20200717",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "17D0CA29336DD042",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf O2",
+    "Invincible",
+    "Max HP",
+    "Speed Up",
+    "Inf HP"
+   ]
+  }
+ ]
+}

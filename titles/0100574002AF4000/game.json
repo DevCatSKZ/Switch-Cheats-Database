@@ -1,0 +1,45 @@
+{
+ "id": "0100574002AF4000",
+ "name": "ONE PIECE Unlimited World Red Deluxe Edition",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20170929",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F1546B842FCF9D6C",
+   "version": "1.0.0",
+   "cheats": 28,
+   "credits": null,
+   "names": [
+    "Inf 999,999,999 Belly",
+    "Luffy Inf HP",
+    "Luffy Inf SP",
+    "Luffy MAX EXP",
+    "Zoro Inf HP",
+    "Zoro Inf SP",
+    "Zoro MAX EXP",
+    "Nami Inf HP",
+    "Nami Inf SP",
+    "Nami MAX EXP",
+    "Usopp Inf HP",
+    "Usopp Inf SP",
+    "Usopp MAX EXP",
+    "Sanji Inf HP",
+    "Sanji Inf SP",
+    "Sanji MAX EXP",
+    "Chopper Inf HP",
+    "Chopper Inf SP",
+    "Chopper MAX EXP",
+    "Robin Inf HP",
+    "Robin Inf SP",
+    "Robin MAX EXP",
+    "Franky Inf HP",
+    "Franky Inf SP",
+    "Franky MAX EXP",
+    "Brook Inf HP",
+    "Brook Inf SP",
+    "Brook MAX EXP"
+   ]
+  }
+ ]
+}

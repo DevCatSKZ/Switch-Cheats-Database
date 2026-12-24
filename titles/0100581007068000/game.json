@@ -1,0 +1,30 @@
+{
+ "id": "0100581007068000",
+ "name": "Lost Castle",
+ "publisher": "Neon Doctrine",
+ "released": "20190919",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "83F63A18C3490647",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "gold Max",
+    "Soul points 4 times",
+    "Soul points 8 times",
+    "16 times the soul points",
+    "Soul point effect is off",
+    "MAX HP",
+    "Inf HP",
+    "Max ATK",
+    "Max DEF",
+    "Max Critical",
+    "MAX Gold",
+    "Max Soul",
+    "Inf Special"
+   ]
+  }
+ ]
+}

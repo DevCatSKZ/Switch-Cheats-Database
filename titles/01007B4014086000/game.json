@@ -1,0 +1,43 @@
+{
+ "id": "01007B4014086000",
+ "name": "룬 팩토리 5",
+ "publisher": "SEGA",
+ "released": "20210902",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "082815456F5BD744",
+   "version": "1.1.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "BFD5BD430097654C",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf. Money",
+    "Inf HP",
+    "Inf RP",
+    "Hit Range UP",
+    "Inf. MP",
+    "Inf. Stone",
+    "Inf. Lumber",
+    "Inf. HP"
+   ]
+  }
+ ]
+}

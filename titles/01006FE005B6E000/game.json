@@ -1,0 +1,63 @@
+{
+ "id": "01006FE005B6E000",
+ "name": "Sky Force Reloaded",
+ "publisher": "Infinite Dreams",
+ "released": "20180201",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F35D3DF7CC780649",
+   "version": "1.1.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "P1 Infinite Health",
+    "P2 Infinite Health",
+    "Infinite Stars",
+    "Infinite Lasers",
+    "Infinite Mega Bombs",
+    "Infinite Shields",
+    "Stars",
+    "Start with full Laser",
+    "No Damage on",
+    "No Damage on",
+    "No Damage off",
+    "Start with full Mega Bombs",
+    "No Damage off",
+    "Start with full Shield"
+   ]
+  },
+  {
+   "id": "98ABC1AFA513404A",
+   "version": "1.1.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "P1 Infinite Health",
+    "P2 Infinite Health",
+    "Infinite Stars",
+    "Infinite Lasers",
+    "Infinite Mega Bombs",
+    "Infinite Shields",
+    "Stars",
+    "Start with full Laser",
+    "Start with full Mega Bombs",
+    "Start with full Shield"
+   ]
+  },
+  {
+   "id": "7EF14F11EA37D414",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Health",
+    "P2 Infinite Health",
+    "Infinite Stars",
+    "Infinite Lasers",
+    "Infinite Mega Bombs",
+    "Infinite Shields"
+   ]
+  }
+ ]
+}

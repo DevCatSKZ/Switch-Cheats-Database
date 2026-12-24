@@ -1,0 +1,27 @@
+{
+ "id": "01004EC00E634000",
+ "name": "Arcade Archives VS. GRADIUS",
+ "publisher": "HAMSTER",
+ "released": "20190815",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5052C4B099581AE2",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "P1 Ships unlimited",
+    "P2 Ships unlimited",
+    "Invincible (ON = ZL , OFF = ZR)",
+    "Infinite Lives",
+    "AUTO SHOT",
+    "Speed",
+    "MISSILE",
+    "LASER",
+    "OPTION",
+    "Barrier"
+   ]
+  }
+ ]
+}

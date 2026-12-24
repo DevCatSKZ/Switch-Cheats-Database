@@ -1,0 +1,39 @@
+{
+ "id": "01001A5014220000",
+ "name": "Atelier Lydie & Suelle ~The Alchemists and the Mysterious Paintings~",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20210422",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "32EB581C7D9BE094",
+   "version": "1.0.3",
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "Max Cole",
+    "Damage x16 and One Hit KO off",
+    "Hold ZL to One Hit KO",
+    "Hold ZL to damage x16",
+    "EXP disabler",
+    "EXP boost and disabler off",
+    "EXP boost x2",
+    "EXP boost x4",
+    "EXP boost x8",
+    "EXP boost x16",
+    "Alchemy EXP boost off",
+    "Alchemy EXP x2",
+    "Alchemy EXP x4",
+    "Alchemy EXP x8",
+    "Alchemy EXP x16",
+    "Cole multiplier off",
+    "Cole x2",
+    "Cole x4",
+    "Cole x8",
+    "Cole x16"
+   ]
+  }
+ ]
+}

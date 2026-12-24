@@ -1,0 +1,51 @@
+{
+ "id": "01004D5023B32000",
+ "name": "Atelier Ryza 2: Lost Legends & the Secret Fairy DX",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20251113",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "733604C8B4C5AD73",
+   "version": null,
+   "cheats": 34,
+   "credits": "WiduraGoez",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "HP Not Decrease",
+    "Inf Stun Gauge 0%",
+    "Max AP Obtain",
+    "AP Use Not Decrease",
+    "Max Tech Lv 5 (When Get/Obtain)",
+    "Gather Item = 10 qty",
+    "Max Cole (View Menu)",
+    "î‚¥ (Hold L) Money/Cole Not Decrease (Effect Money Obtain)",
+    "Max Gold Coin (View Menu)",
+    "Max SP obtain",
+    "SP Not Decrease (When Use)",
+    "SP Not Decrease But Increase (When Use)",
+    "Quality Item 100 (Blending Alchemy)",
+    "Money/Cole Get x2 (Effect Sell)",
+    "Money/Cole Get x4 (Effect Sell)",
+    "Money/Cole Get x8 (Effect Sell)",
+    "Money/Cole Get x16 (Effect Sell)",
+    "Money/Cole Get x32 (Effect Sell)",
+    "Money/Cole Get x64 (Effect Sell)",
+    "SP gain x2",
+    "SP gain x4",
+    "SP gain x8",
+    "SP gain x16",
+    "SP gain x32",
+    "Tech Lv Get x2",
+    "Tech Lv Get x4",
+    "Exp Get x2",
+    "Exp Get x4",
+    "Exp Get x8",
+    "Exp Get x16",
+    "Exp Get x32",
+    "Exp Get x64",
+    "Exp Get x128"
+   ]
+  }
+ ]
+}

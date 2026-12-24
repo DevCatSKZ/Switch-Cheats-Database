@@ -1,0 +1,18 @@
+{
+ "id": "010070B01260C000",
+ "name": "Pool Pro GOLD",
+ "publisher": "No Gravity Games",
+ "released": "20200813",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "8505A0A7D6727449",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money MAX"
+   ]
+  }
+ ]
+}

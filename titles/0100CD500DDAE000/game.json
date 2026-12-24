@@ -1,0 +1,23 @@
+{
+ "id": "0100CD500DDAE000",
+ "name": "The Bard's Tale ARPG: Remastered and Resnarkled",
+ "publisher": "inXile Entertainment",
+ "released": "20200617",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CD98CC2621A30F51",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Moon Jump(Hold Y)",
+    "Walk through Walls (Hold LSP)",
+    "Speed Up",
+    "Inf Mana",
+    "Max Status"
+   ]
+  }
+ ]
+}

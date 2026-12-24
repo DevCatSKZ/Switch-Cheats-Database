@@ -1,0 +1,31 @@
+{
+ "id": "0100EB60202C8000",
+ "name": "Kalanoro",
+ "publisher": "New Tales",
+ "released": "20260924",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "671DB2118A8BBCB5",
+   "version": "1.02.2021",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    " Moon Jump (Hold L to Float Up)",
+    "Moon Jump (High Jump & Low Gravity)",
+    "Moon Jump OFF (Normal Jump & Gravity)",
+    " Faster Movement Speed",
+    "Full HP",
+    "God Mode",
+    "God Mode OFF",
+    "Infinite Resources (no decrease)",
+    "Infinite Resources OFF",
+    "Max Electric Charge 999",
+    "Max Electric Charge OFF",
+    "All Inventory Items 80",
+    "All Inventory Items 0",
+    "coins 10000"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "0100B3901324A000",
+ "name": "Danger Gazers",
+ "publisher": "Ultimate Games",
+ "released": "20201204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EEC8E7475D2B06C0",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "Inf SP",
+    "Inf Ammo",
+    "Inf HP"
+   ]
+  }
+ ]
+}

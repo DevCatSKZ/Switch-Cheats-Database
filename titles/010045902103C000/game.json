@@ -1,0 +1,23 @@
+{
+ "id": "010045902103C000",
+ "name": "Ruffy and the Riverside",
+ "publisher": "Phiphen Games LLC",
+ "released": "20250626",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9810773F69369BAD",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    " moon jump",
+    "coin add x4",
+    "coin 9999",
+    "texture full",
+    "heart 10",
+    "Off enable"
+   ]
+  }
+ ]
+}

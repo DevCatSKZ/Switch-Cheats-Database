@@ -1,0 +1,47 @@
+{
+ "id": "0100E0D01F224000",
+ "name": "Tales of Berseria Remastered",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20260226",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "F4DB705AA11D45F3",
+   "version": "1.0.2",
+   "cheats": 30,
+   "credits": "WiduraGoez @GBAtemp.net",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Inf HP",
+    "Max Soul Gauge/SG",
+    "Inf Use Soul Gauge/SG",
+    "Max Gald 1M (Get/Buy/Sell)",
+    "Maximum Gald (Get/Buy/Sell)",
+    "Item = 30 Qty (Get/Use/Sell/Buy)",
+    " (Hold L) Item = 30 Qty (Get/Use/Sell/Buy)",
+    " (Hold L) Use Item Not Decrease (Effect Not Get Items)",
+    "Katz Spirit Obtain Maximum",
+    "Max Arte Learn Mastered",
+    "Katz Spirit Get x2",
+    "Katz Spirit Get x4",
+    "Katz Spirit Get x8",
+    "Katz Spirit Get x16",
+    "Katz Spirit Get x32",
+    "Katz Spirit Get x64",
+    "Skill Arte Learn x2",
+    "Skill Arte Learn x4",
+    "Skill Arte Learn x8",
+    "Skill Arte Learn x16",
+    "Skill Arte Learn x32",
+    "Skill Arte Learn x64",
+    "EXP Get x2",
+    "EXP Get x4",
+    "EXP Get x8",
+    "EXP Get x16",
+    "EXP Get x32",
+    "EXP Get x64",
+    "EXP Get x128"
+   ]
+  }
+ ]
+}

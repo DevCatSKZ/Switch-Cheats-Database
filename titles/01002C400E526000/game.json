@@ -1,0 +1,23 @@
+{
+ "id": "01002C400E526000",
+ "name": "Gigantosaurus The Game",
+ "publisher": "Outright Games",
+ "released": "20200327",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EF7B49570430043E",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Moonjump",
+    "02# Health Tiny",
+    "03# Health Bill",
+    "04# Health Rocky",
+    "05# Health Mazu",
+    "06# Seeds (zl)"
+   ]
+  }
+ ]
+}

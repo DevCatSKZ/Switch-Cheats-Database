@@ -1,0 +1,21 @@
+{
+ "id": "010054B014BC8000",
+ "name": "Sofia (JP)",
+ "publisher": "レジスタ",
+ "released": "20210506",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "EBE31096AB13ED43",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf.Lives",
+    "Inf.Hearts",
+    "Inf.Candles",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

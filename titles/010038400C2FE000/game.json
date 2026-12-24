@@ -1,0 +1,99 @@
+{
+ "id": "010038400C2FE000",
+ "name": "TY the Tasmanian Tiger® HD",
+ "publisher": "Krome Studios",
+ "released": "20200331",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D8261850CF552890",
+   "version": "1.0.3",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "Invincible on",
+    "Inf HP",
+    "Speed x3.2",
+    "Moonjump",
+    "Debug level Select Menu",
+    "Highlight All Collectables LS/RS",
+    "Inf Lives",
+    "300 Opals/Scales"
+   ]
+  },
+  {
+   "id": "965107E5A2CE0A3D",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "99 Lives",
+    "Max Health",
+    "Moon Jump Press B",
+    "300 Opals/Rainbow Scales",
+    "Infinite Air",
+    "Speed up press LS",
+    "Big Messy World (LS = ON / RS = OFF)",
+    "Shadow TY"
+   ]
+  },
+  {
+   "id": "985EA0225C2D2AE3",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Moonjump (press B)",
+    "02# 99 Lifes",
+    "03# 999 orbs",
+    "04# Max health",
+    "05# Speed up (press X)",
+    "06# Inf Air"
+   ]
+  },
+  {
+   "id": "BAE5C2E836DF8E72",
+   "version": null,
+   "cheats": 35,
+   "credits": null,
+   "names": [
+    "Beyond The Black Stump Complete",
+    "Unlock Infrarang",
+    "Unlock Megarang",
+    "Have All 5 Talismans",
+    "Unlock Multirang",
+    "Unlock Swim Ability",
+    "Max/Infinite Health/Air",
+    "300 Opals/Rainbow Scales",
+    "Unlock Multirang",
+    "Big Mess World ON/OFF",
+    "Unlock Doomerang",
+    "Outback Safari Complete",
+    "Two Up Complete",
+    "Unlock Chronorang",
+    "Lyre Lyre Pants On Fire Complete",
+    "Unlock Zoomerang",
+    "99 Lives",
+    "Snow Worries Complete",
+    "Rex Marks The Spot Complete",
+    "Unlock Flamerang",
+    "Ship Rex Complete",
+    "Moon Jump Press B",
+    "Walk In The Park Complete",
+    "Bridge On The River Ty Complete",
+    "Unlock Aquarang",
+    "Unlock Kaboomerang",
+    "Unlock Frostyrang",
+    "Debug Level Select Unlock",
+    "Unlock Boomerang",
+    "Speed up x2 (press LS)",
+    "300 Opals/Rainbow Scales",
+    "Unlock Second Boomerang + Wheel",
+    "Zero Total Game Time",
+    "Highlight All Collectables",
+    "Invincible"
+   ]
+  }
+ ]
+}

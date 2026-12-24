@@ -1,0 +1,39 @@
+{
+ "id": "010045B00C496000",
+ "name": "ダングリード",
+ "publisher": "Pikii",
+ "released": "20200924",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "5DB69691DDC47B45",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Energy Unlimited",
+    "Money MAX",
+    "Moon Jump",
+    "Speed Up",
+    "Inf Stamina",
+    "Inf HP",
+    "Max Status",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "CFD9AB668979EA45",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "Max Status",
+    "Moon Jump (Hold B)",
+    "Speed Up",
+    "Invincible"
+   ]
+  }
+ ]
+}

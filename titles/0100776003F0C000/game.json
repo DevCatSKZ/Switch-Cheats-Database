@@ -1,0 +1,30 @@
+{
+ "id": "0100776003F0C000",
+ "name": "Morphite",
+ "publisher": "Blowfish Studios",
+ "released": "20171102",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A757CC723F059240",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "inf health",
+    "pistol ammo 50",
+    "ion granade",
+    "L-stick chunks",
+    "clylogen 9999",
+    "lumite 9999",
+    "Ferrgen 9999",
+    "brycol 9999",
+    "fezium 9999",
+    "Giocol 9999",
+    "Quantium 9999",
+    "xenite 9999",
+    "L-stick chunks"
+   ]
+  }
+ ]
+}

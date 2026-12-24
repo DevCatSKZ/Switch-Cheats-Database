@@ -1,0 +1,29 @@
+{
+ "id": "010081D0100F0000",
+ "name": "Rhythm of the Gods",
+ "publisher": "Nellyvision",
+ "released": "20200323",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "6290D08CEB02EA4D",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Heart",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "CFF50AFDA441CC05",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Heart"
+   ]
+  }
+ ]
+}

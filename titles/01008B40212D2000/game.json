@@ -1,0 +1,32 @@
+{
+ "id": "01008B40212D2000",
+ "name": "KAMiBAKO - Mythology of Cube -",
+ "publisher": "Gravity",
+ "released": "20250130",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "91925CB98ED597AB",
+   "version": "1.1.1",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "mana fill in combat",
+    "hero hp fill in combat",
+    "food 1000",
+    "coins 9999999",
+    "For info",
+    "qty read",
+    "food read",
+    "hp read (all)",
+    "exp npc read",
+    "hero exp",
+    "exp npc 2",
+    "exp npc 1",
+    "end",
+    "end"
+   ]
+  }
+ ]
+}

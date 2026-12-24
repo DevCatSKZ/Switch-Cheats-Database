@@ -1,0 +1,23 @@
+{
+ "id": "0100DF401249C000",
+ "name": "AstroWings: Space War",
+ "publisher": "Toward",
+ "released": "20201008",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "161D40765906024C",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Coins MAX",
+    "Inf Life",
+    "Invincible",
+    "Inf Laser",
+    "Inf Super Shot",
+    "Inf Shield"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "01008DD006C52000",
+ "name": "A Magical High School Girl",
+ "publisher": "Sekai Games",
+ "released": "20180607",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3615878EA54C0043",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Max Lv"
+   ]
+  }
+ ]
+}

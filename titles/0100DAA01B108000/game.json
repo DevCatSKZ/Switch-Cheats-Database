@@ -1,0 +1,25 @@
+{
+ "id": "0100DAA01B108000",
+ "name": "One More Gate : A Wakfu Legend Complete Edition",
+ "publisher": "Ankama Games",
+ "released": "20240521",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D292CFAE2F8B7F37",
+   "version": "1.1.3",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Command",
+    "Inf Perfect",
+    "Max Gold",
+    "Max Point1",
+    "Max Point2",
+    "Max Point3",
+    "Max XP"
+   ]
+  }
+ ]
+}

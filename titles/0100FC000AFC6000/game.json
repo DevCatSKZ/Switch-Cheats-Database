@@ -1,0 +1,25 @@
+{
+ "id": "0100FC000AFC6000",
+ "name": "ACA NEOGEO 3 COUNT BOUT",
+ "publisher": "HAMSTER",
+ "released": "20181011",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9EA96E90474DEA51",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP English Version",
+    "P2 HP 0 English Version",
+    "P1 Infinite HP Japanese Version",
+    "P2 HP 0 Japanese Version",
+    "P2 HP 0 Japanese Version",
+    "P2 HP 0 English Version",
+    "P1 Infinite HP Japanese Version",
+    "P1 Infinite HP English Version"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100DA70137B6000",
+ "name": "Haiku, the Robot",
+ "publisher": "MisterMorrisGames",
+ "released": "20220909",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7043957168D38C49",
+   "version": "1.1.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    " hover",
+    " Moon Jump",
+    "Gears 1000",
+    "HP 12",
+    "Dash"
+   ]
+  }
+ ]
+}

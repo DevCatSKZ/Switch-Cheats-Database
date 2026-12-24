@@ -1,0 +1,88 @@
+{
+ "id": "01002D100EF3A000",
+ "name": "Vigil: The Longest Night",
+ "publisher": "Glass Heart Games",
+ "released": "20201014",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B141C61C6036E247",
+   "version": "1.0.4",
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "No hurt by enemies attack",
+    "No hurt by trap",
+    "No hurt by falling down",
+    "No hurt by buff effect",
+    "No hurt by fall rock",
+    "Inf SP",
+    "16x EXP",
+    "16x Money",
+    "16x Damage to Enemies",
+    "Unlimited use of Potions",
+    "Unlimited use of Throw Items",
+    "Unlimited use of Arrows",
+    "Unlimited takeout Items from Warehouse",
+    "Unlimited upgrading skill",
+    "Free Shopping",
+    "Free Upgrade weapon in Forge",
+    "Upgrade weapon without consuming item",
+    "Free Enchant weapon in Forge",
+    "Enchant weapon without consuming item",
+    "Easy Drop Items",
+    "Right stick IN to Speed Run (not suggest)",
+    "Left stick UP to Moon Jump (not suggest)",
+    "Left stick IN Through Walls (not suggest)"
+   ]
+  },
+  {
+   "id": "92E26D68DC4D1D40",
+   "version": null,
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls: (Hold R)",
+    "Inf HP",
+    "Inf Mana",
+    "Inf Stamina",
+    "*Inf Knives 8 Jericoss",
+    "*Inf Money 88888888",
+    "Speed Up",
+    "Inf. Money",
+    "Inf. EXP",
+    "Inf. Using item",
+    "MAX_HP +999",
+    "ATK +999",
+    "SP_COST +999",
+    "BLOCK_DMG +999",
+    "BACKSTAB +999",
+    "DMG_MAX_HP +999",
+    "MAGIC_POWER +999",
+    "MAGIC_COOLDOWN +999",
+    "Item damage - 9999",
+    "Item damage - reset"
+   ]
+  },
+  {
+   "id": "B288C9ECB6BF4C4A",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls:(Hold R)",
+    "Inf HP",
+    "Inf Mana",
+    "Inf Stamina",
+    "*Inf Knives 8 Jericoss",
+    "*Inf Money 88888888",
+    "Inf Mana",
+    "Inf HP",
+    "Inf Stamina",
+    "*Inf Knives 8"
+   ]
+  }
+ ]
+}

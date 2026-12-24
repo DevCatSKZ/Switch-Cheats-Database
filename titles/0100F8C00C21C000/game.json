@@ -1,0 +1,18 @@
+{
+ "id": "0100F8C00C21C000",
+ "name": "Omega Strike",
+ "publisher": "Digerati",
+ "released": "20181224",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "199AEE8CFFFD5E73",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "inf hp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "01007EF00CB88000",
+ "name": "Duke Nukem 3D: 20th Anniversary World Tour",
+ "publisher": "Gearbox Publishing",
+ "released": "20200623",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "68EA5BFA8DAA9371",
+   "version": "1.2.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "HP x999",
+    "ARMOR x999",
+    "All KeyCards",
+    "Holoduke x100",
+    "Portable Medkit x999",
+    "Scuba Gear x100",
+    "Jetpack x100",
+    "Steroids x100",
+    "Protective Boots x200",
+    "Night Vision Goggles x100",
+    "AMMO x99",
+    "Moon Jump @made by spiderman for gbatemp"
+   ]
+  },
+  {
+   "id": "49A4A5CFF8450314",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Ammo",
+    "Inf Armor",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

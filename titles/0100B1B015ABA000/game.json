@@ -1,0 +1,22 @@
+{
+ "id": "0100B1B015ABA000",
+ "name": "The Good Life",
+ "publisher": "PLAYISM",
+ "released": "20211015",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "4B7C5DE5DE1B9F5B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Hungry by jhmiller",
+    "Awake by jhmiller",
+    "Stamina by jhmiller",
+    "Money by jhmiller"
+   ]
+  }
+ ]
+}

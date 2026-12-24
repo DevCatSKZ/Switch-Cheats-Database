@@ -1,0 +1,19 @@
+{
+ "id": "01001F101289A000",
+ "name": "Skatemasta Tcheco",
+ "publisher": "eastasiasoft",
+ "released": "20201008",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "F84540A3289FAF62",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

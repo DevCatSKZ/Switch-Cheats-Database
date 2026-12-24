@@ -1,0 +1,20 @@
+{
+ "id": "01000C1011960000",
+ "name": "Pinstripe (JP)",
+ "publisher": "Beep",
+ "released": "20200924",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "802040931B870548",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Invincible"
+   ]
+  }
+ ]
+}

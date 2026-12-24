@@ -1,0 +1,27 @@
+{
+ "id": "0100CC401A16C000",
+ "name": "イースX -NORDICS-",
+ "publisher": "日本ファルコム",
+ "released": "20230928",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "14026324C6864D20",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS + Speed Fix",
+    "30 FPS",
+    "DR Level 0",
+    "DR Level 1",
+    "DR Level 2",
+    "DR Level 3",
+    "DR Level 4",
+    "DR Level 5",
+    "DR Level 6",
+    "DR Level 7"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100CE4026B60000",
+ "name": "Farming Camp",
+ "publisher": "Soedesco",
+ "released": "20260924",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E79AB62C40B79E6C",
+   "version": "1.0.3",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Player speed x2",
+    "Player speed x4",
+    "Player speed normal"
+   ]
+  }
+ ]
+}

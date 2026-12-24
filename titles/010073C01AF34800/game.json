@@ -1,0 +1,24 @@
+{
+ "id": "010073C01AF34800",
+ "name": "LEGO® Horizon Adventures™ [DLC 800]",
+ "publisher": "PlayStation Publishing",
+ "released": "20241114",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C6F56735E3837278",
+   "version": "1.4.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "Exp Multiplier",
+    "Max Studs (grab1)",
+    "Inf Boosts",
+    "Max Health",
+    "Invisibility",
+    "Moonjump (Hold B)"
+   ]
+  }
+ ]
+}

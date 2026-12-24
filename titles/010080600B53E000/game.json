@@ -1,0 +1,19 @@
+{
+ "id": "010080600B53E000",
+ "name": "Evil Defenders",
+ "publisher": "Crazy Panda",
+ "released": "20190514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F82F507FB0C82B4D",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "999999 coins",
+    "hearts 20"
+   ]
+  }
+ ]
+}

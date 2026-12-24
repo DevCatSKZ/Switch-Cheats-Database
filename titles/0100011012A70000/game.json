@@ -1,0 +1,21 @@
+{
+ "id": "0100011012A70000",
+ "name": "WeakWood Throne",
+ "publisher": "Drageus Games",
+ "released": "20200911",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CE353AD90855EC51",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "Inf HP",
+    "Max MP",
+    "Inf MP"
+   ]
+  }
+ ]
+}

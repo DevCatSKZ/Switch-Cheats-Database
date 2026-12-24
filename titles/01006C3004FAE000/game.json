@@ -1,0 +1,21 @@
+{
+ "id": "01006C3004FAE000",
+ "name": "ACA NeoGeo: World Heroes 2 Jet",
+ "publisher": "HAMSTER",
+ "released": "20180322",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "6A68DC16168178FE",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P2 NO HP",
+    "P2 NO HP",
+    "P1 Infinite HP"
+   ]
+  }
+ ]
+}

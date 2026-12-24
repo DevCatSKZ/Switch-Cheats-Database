@@ -1,0 +1,45 @@
+{
+ "id": "01006040110AE000",
+ "name": "Yes, Your Grace",
+ "publisher": "No More Robots",
+ "released": "20200626",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "02BF2264596E6C42",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*Inf Gold Jericoss",
+    "*Inf Supplies",
+    "*Inf Sword",
+    "*Inf faces"
+   ]
+  },
+  {
+   "id": "34595D4A89892B43",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*Inf Gold Jericoss",
+    "*Inf Supplies",
+    "*Inf Sword",
+    "*Inf Faces"
+   ]
+  },
+  {
+   "id": "DD0B39252695D247",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "gold",
+    "resource",
+    "army",
+    "happy"
+   ]
+  }
+ ]
+}

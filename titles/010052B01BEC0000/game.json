@@ -1,0 +1,35 @@
+{
+ "id": "010052B01BEC0000",
+ "name": "Bandle Tale: A League of Legends Story",
+ "publisher": "Riot Forge",
+ "released": "20240221",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8BF051A6E3110A30",
+   "version": "1.062",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "Max Stamina",
+    "Max Stamina off",
+    "Max Star Skill Points",
+    "Max Star Skill Points off",
+    "inv qty 30  qty 1",
+    "inv qty off",
+    "stats",
+    "stats off",
+    "stats hack modifier",
+    "happiness 20",
+    "friendliness 20",
+    "demand 20",
+    "points 100",
+    "stars 100",
+    "stats research",
+    "Activate  stats",
+    "Clear buffer  stats",
+    "Pointer to buffer  stats"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "0100BC2004FF4000",
+ "name": "Owlboy",
+ "publisher": "D-pad Studio",
+ "released": "20180213",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "24487B6E21E48EEC",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Speed Up",
+    "Inf HP"
+   ]
+  }
+ ]
+}

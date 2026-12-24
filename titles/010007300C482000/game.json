@@ -1,0 +1,32 @@
+{
+ "id": "010007300C482000",
+ "name": "Sydney Hunter and the Curse of the Mayan",
+ "publisher": "CollectorVision Games",
+ "released": "20190912",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1D9B0B8D64487D43",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invulnerable On",
+    "Invulnerable Off",
+    "Gems 999999",
+    "5 keys of each",
+    "MoonJump"
+   ]
+  },
+  {
+   "id": "70852B805BBF7B4A",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Invulnerable",
+    "Gems MAX"
+   ]
+  }
+ ]
+}

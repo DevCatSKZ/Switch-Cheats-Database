@@ -1,0 +1,21 @@
+{
+ "id": "01009C200D60E000",
+ "name": "Super Meat Boy Forever",
+ "publisher": "Team Meat",
+ "released": "20201223",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EBB3AB15544F5DF7",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Dpad Left",
+    "Dpad Right",
+    "Dpad Left"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "01009C9019DB6000",
+ "name": "Arcade Archives PHELIOS",
+ "publisher": "HAMSTER",
+ "released": "20230202",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0FB01096C008B3AC",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Lives",
+    "Inf.Energy",
+    "Always Max Weapon",
+    "Always Max Orbs",
+    "Always Max Speed",
+    "Always PHELIOS",
+    "Always Auto Shot",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0100F3D00B032000",
+ "name": "GOD WARS The Complete Legend",
+ "publisher": "NIS America",
+ "released": "20180904",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3A0835D09F6D1544",
+   "version": "1.1.0",
+   "cheats": 8,
+   "credits": "Someonereposted",
+   "names": [
+    "On",
+    "Experience multiplier x 2",
+    "Experience multiplier x 4",
+    "Experience multiplier x 8",
+    "Level MAX after career experience change",
+    "MP does not decrease",
+    "No loss of HP",
+    "After JP change 9999"
+   ]
+  }
+ ]
+}

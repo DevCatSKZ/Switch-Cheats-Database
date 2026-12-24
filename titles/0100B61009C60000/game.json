@@ -1,0 +1,26 @@
+{
+ "id": "0100B61009C60000",
+ "name": "STAY COOL, KOBAYASHI-SAN!: A RIVER CITY RANSOM STORY",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20191107",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9B3795D79E82816F",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Special Items",
+    "First Character Status",
+    "Second Character Status",
+    "Third Character Status",
+    "4th Character Status",
+    "First Character  Moon Jump",
+    "Second Character  Moon Jump",
+    "Third Character  Moon Jump",
+    "4th Character  Moon Jump"
+   ]
+  }
+ ]
+}

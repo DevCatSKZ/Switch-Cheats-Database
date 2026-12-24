@@ -1,0 +1,25 @@
+{
+ "id": "0100BE3013A38000",
+ "name": "Landflix Odyssey",
+ "publisher": "Fantastico Studio",
+ "released": "20201222",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "C55DF60AEBBB4EAE",
+   "version": "1.0.2",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "heart",
+    "moon jump",
+    "Inf Life",
+    "Speed Up",
+    "Max Ticket",
+    "Inf Oxygen",
+    "Max Coin",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

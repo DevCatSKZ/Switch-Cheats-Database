@@ -1,0 +1,24 @@
+{
+ "id": "0100F9800EDFA000",
+ "name": "KATANA KAMI: A Way of the Samurai Story",
+ "publisher": "Spike Chunsoft US",
+ "released": "20200220",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8B562B57837A3D48",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "ATK MAX",
+    "DEF MAX",
+    "Sword Durability",
+    "Oub Max (Push -)",
+    "hit range30x"
+   ]
+  }
+ ]
+}

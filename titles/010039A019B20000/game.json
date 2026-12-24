@@ -1,0 +1,32 @@
+{
+ "id": "010039A019B20000",
+ "name": "Sunwards",
+ "publisher": "xiaoxiao",
+ "released": "20230126",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3672353F008DECD7",
+   "version": "0.1",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "move speedX2",
+    "move speedX3",
+    "jump",
+    "HP MP Endurance",
+    "Skills 1CD",
+    "Money",
+    "Attack Power",
+    "Magic Attack Power",
+    "Storm rate",
+    "Physical Defense",
+    "Magic Defense",
+    "Skill cooling reduction",
+    "Life Recovery per second",
+    "Magic recovery per second",
+    "HP MP Endurance"
+   ]
+  }
+ ]
+}

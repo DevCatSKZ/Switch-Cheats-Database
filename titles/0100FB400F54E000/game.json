@@ -1,0 +1,19 @@
+{
+ "id": "0100FB400F54E000",
+ "name": "スーパー・ストリート: Racer",
+ "publisher": "ケムコ",
+ "released": "20191114",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "72971EF198D7792B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9999999 money",
+    "9999999 xp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100BF5024286000",
+ "name": "Deathless. The Hero Quest",
+ "publisher": "Fulqrum Publishing",
+ "released": "20251016",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "71275A2C1A4373B9",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    " ap 10",
+    " hp full",
+    "gold 10k"
+   ]
+  }
+ ]
+}

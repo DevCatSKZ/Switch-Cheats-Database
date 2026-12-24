@@ -1,0 +1,23 @@
+{
+ "id": "010027100BD16000",
+ "name": "Crashlands",
+ "publisher": "Butterscotch",
+ "released": "20181108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E0CD6EFF3A1A3D5A",
+   "version": "100.0.93.0",
+   "cheats": 6,
+   "credits": "Breeze beta19 Crashlands 100.0.93.0 TID: 010027100BD16000 BID: E0CD6EFF3A1A3D5A",
+   "names": [
+    "HP hack w one hit kill",
+    "one hit kill off",
+    "HP hack off",
+    "Clear memory",
+    "Pointer",
+    "BL and The codes cave for item"
+   ]
+  }
+ ]
+}

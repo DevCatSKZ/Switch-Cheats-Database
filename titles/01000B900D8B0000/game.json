@@ -1,0 +1,120 @@
+{
+ "id": "01000B900D8B0000",
+ "name": "Cadence of Hyrule: Crypt of the NecroDancer featuring The Legend of Zelda",
+ "publisher": "Nintendo",
+ "released": "20190613",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "0B56C9667B592EB4",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "999x Rupees",
+    "999x Diamonds",
+    "10x Keys",
+    "Inf Bombs",
+    "Inf Bow/Arrows",
+    "Inf Bombchu",
+    "P1 Health",
+    "P2 Health",
+    "P1 magic",
+    "P2 magic"
+   ]
+  },
+  {
+   "id": "58D659D1017E8350",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Hearts unlimited",
+    "Green Gems unlimited",
+    "10x Keys",
+    "Inf Bombchu",
+    "999x Diamonds",
+    "5x Gears",
+    "P1 HP Inf Health",
+    "P2 HP Inf Health",
+    "999x Rupees",
+    "5x Deku Seeds",
+    "Inf Magic",
+    "Inf Bombs",
+    "Inf Bow/Arrows"
+   ]
+  },
+  {
+   "id": "7179A4BD112B6C65",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Max Hearts",
+    "02# Max coins",
+    "03# Max keys",
+    "04# Max Diamonds",
+    "05# Max durability",
+    "06# Max Arrows",
+    "07# Max Bombs",
+    "08# Big jump (hold R)"
+   ]
+  },
+  {
+   "id": "B2C7C52E52FA468F",
+   "version": null,
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "Rupee",
+    "Diamond",
+    "Key",
+    "Inf HP - Max 3 Hearts",
+    "Inf Magic",
+    "999x Rupees",
+    "999x Diamonds",
+    "10x Keys",
+    "Inf Bombs",
+    "Inf Bow/Arrows",
+    "Inf Bombchu",
+    "5x Gears",
+    "5x Deku Seeds",
+    "Walk Through Walls (Hold ZR)",
+    "Height UP (Hold ZL)",
+    "Infinite Health",
+    "Inf Health",
+    "P2 HP Inf Health",
+    "P1 HP Inf Health",
+    "Rupee 9999",
+    "Diamond 999",
+    "Walk Through Walls (ON:Hold ZR)"
+   ]
+  },
+  {
+   "id": "BD63F1CDF679829E",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Max Hearts",
+    "02# Max coins",
+    "03# Max keys",
+    "04# Max Diamonds",
+    "05# Max durability",
+    "06# Max Arrows",
+    "07# Max Bombs",
+    "08# Big jump (hold R)"
+   ]
+  },
+  {
+   "id": "DC18649D072E8743",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Hearts unlimited",
+    "Green Gems MAX"
+   ]
+  }
+ ]
+}

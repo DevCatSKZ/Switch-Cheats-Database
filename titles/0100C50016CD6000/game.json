@@ -1,0 +1,29 @@
+{
+ "id": "0100C50016CD6000",
+ "name": "MistWorld the after2",
+ "publisher": "レジスタ",
+ "released": "20220127",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "FD2E38E8DCAADC46",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf MP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf MP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf MP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Inf MP (4P)",
+    "Max Status (4P)"
+   ]
+  }
+ ]
+}

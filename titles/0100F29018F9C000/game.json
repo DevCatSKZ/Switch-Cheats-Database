@@ -1,0 +1,25 @@
+{
+ "id": "0100F29018F9C000",
+ "name": "Hatchwell",
+ "publisher": "Adrian Corpuz",
+ "released": "20221020",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "8E5E5BD4A33BC647",
+   "version": "2.0.17",
+   "cheats": 8,
+   "credits": "jhmiller",
+   "names": [
+    "HP Player Max",
+    "HP Pet Max",
+    "Coins 999",
+    "Treasure Keys 100",
+    "Bombs Inf",
+    "Soul Orb Instant Refill",
+    "Swarp Orb  Instant Refill",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "010081D00A480000",
+ "name": "Ninja Striker!",
+ "publisher": "Flyhigh Works",
+ "released": "20180419",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EF1E15AF5EF000E1",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf Life"
+   ]
+  }
+ ]
+}

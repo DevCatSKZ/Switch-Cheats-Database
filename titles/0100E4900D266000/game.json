@@ -1,0 +1,25 @@
+{
+ "id": "0100E4900D266000",
+ "name": "Jet Kave Adventure",
+ "publisher": "7Levels",
+ "released": "20190917",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "55EE3667931F2A4E",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf Life",
+    "Max Shell",
+    "Inf Meat",
+    "Inf Jump",
+    "Inf Jet",
+    "Inf Stone"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "0100DC0012E48000",
+ "name": "Wreckfest",
+ "publisher": "THQ Nordic",
+ "released": "20220621",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7BCD694B69C98104",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "9926F51221C28212",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "01009B301BA84000",
+ "name": "Class of Heroes: Anniversary Edition",
+ "publisher": "PQube",
+ "released": "20240426",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C2E0CB8BC3568A39",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max G",
+    "Max Status"
+   ]
+  }
+ ]
+}

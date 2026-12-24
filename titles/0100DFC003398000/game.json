@@ -1,0 +1,21 @@
+{
+ "id": "0100DFC003398000",
+ "name": "ACA NeoGeo: Blazing Star",
+ "publisher": "HAMSTER",
+ "released": "20170502",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D17185A3FADE4AFA",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Max Power"
+   ]
+  }
+ ]
+}

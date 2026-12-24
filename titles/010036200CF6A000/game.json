@@ -1,0 +1,40 @@
+{
+ "id": "010036200CF6A000",
+ "name": "The Ninja Warriors Once Again (ザ・ニンジャウォーリアーズ ワンスアゲイン)",
+ "publisher": "タイトー",
+ "released": "20190725",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "61D93CE7139CD44E",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Quick Charge Power",
+    "Instant Power - beta - ON",
+    "No Damage",
+    "Stop Time",
+    "Instant Power - beta - OFF",
+    "Max Battery",
+    "Instant Power"
+   ]
+  },
+  {
+   "id": "A19F68759121AF43",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "No Damage",
+    "Stop Time",
+    "Quick Charge Power",
+    "Moon Jump",
+    "Speed UP (Hold ZL)",
+    "Invincible",
+    "Inf Armour",
+    "Inf Battery"
+   ]
+  }
+ ]
+}

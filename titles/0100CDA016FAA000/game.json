@@ -1,0 +1,22 @@
+{
+ "id": "0100CDA016FAA000",
+ "name": "Super Bullet Break",
+ "publisher": "PQube",
+ "released": "20220812",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "298D25F9E6102A4B",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "off one hit kill",
+    "one hit kill",
+    "coins 10000",
+    "hp = 1100 max hp =1100",
+    "scout"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "01004A001E32E000",
+ "name": "S.T.A.L.K.E.R.: Shadow Of Chornobyl",
+ "publisher": "GSC Game World",
+ "released": "20241031",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0214CA2211DE8313",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "money 1m",
+    " mag rounds no dec",
+    "mag has 1000 rounds",
+    "load 999 rounds",
+    "î‚£ mag rounds no dec"
+   ]
+  }
+ ]
+}

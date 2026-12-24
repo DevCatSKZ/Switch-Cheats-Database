@@ -1,0 +1,21 @@
+{
+ "id": "0100355002CBE000",
+ "name": "Johnny Turbo's Arcade Joe and Mac Caveman Ninja",
+ "publisher": "Golem Entertainment",
+ "released": "20180531",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "980FB826274C0947",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "Inf HP",
+    "Moon Jump",
+    "Invincible"
+   ]
+  }
+ ]
+}

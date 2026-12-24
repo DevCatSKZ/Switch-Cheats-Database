@@ -1,0 +1,25 @@
+{
+ "id": "0100BD2009A1C000",
+ "name": "Damsel",
+ "publisher": "Screwtape Studios",
+ "released": "20190807",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F6B9D27B867F2B4F",
+   "version": "1.1.2.453",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Lives x9",
+    "Invulnerable",
+    "Moon Jump",
+    "Inf Heart",
+    "Invincible",
+    "Inf Combo Gage",
+    "Invulnerable",
+    "Lives x9"
+   ]
+  }
+ ]
+}

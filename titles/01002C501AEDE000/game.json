@@ -1,0 +1,23 @@
+{
+ "id": "01002C501AEDE000",
+ "name": "Skull Island: Rise of Kong",
+ "publisher": "Game Mill",
+ "released": "20231017",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3D1A93CBD8783C7D",
+   "version": "1.1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    " hover   moonjump",
+    "hp rage full enemy ohk",
+    "hp full off",
+    "rage full off",
+    "enemy ohk off",
+    "Off enable"
+   ]
+  }
+ ]
+}

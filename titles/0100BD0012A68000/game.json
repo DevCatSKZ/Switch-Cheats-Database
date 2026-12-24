@@ -1,0 +1,32 @@
+{
+ "id": "0100BD0012A68000",
+ "name": "Vampire's Fall: Origins",
+ "publisher": "Ultimate Games",
+ "released": "20200917",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F0F1F7C836290C48",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "600000 Money When get (off)",
+    "Exp x32 (off)",
+    "02# 600000 Money When get",
+    "invulnerable",
+    "05# Exp x4",
+    "06# Ignore Dark Shards",
+    "04# 600000 Bloodstones When get",
+    "03# Ignore Skill Points & Skill Cap",
+    "Ignore Skill Points & Skill Cap (off)",
+    "600000 Bloodstones When get (off)",
+    "Ignore Dark Shards (off)",
+    "05# Exp x2",
+    "05# Exp x32",
+    "coin 10000000",
+    "05# Exp x8"
+   ]
+  }
+ ]
+}

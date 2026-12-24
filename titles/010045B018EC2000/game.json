@@ -1,0 +1,19 @@
+{
+ "id": "010045B018EC2000",
+ "name": "WarioWare: Move It!",
+ "publisher": "Nintendo",
+ "released": "20231103",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "79649021424C00FC",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "unlimited chance",
+    "Off enable"
+   ]
+  }
+ ]
+}

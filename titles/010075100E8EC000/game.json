@@ -1,0 +1,25 @@
+{
+ "id": "010075100E8EC000",
+ "name": "马力欧卡丁车8 豪华版",
+ "publisher": "Nintendo",
+ "released": null,
+ "regions": "CN",
+ "builds": [
+  {
+   "id": "C2FD606DDEDAAA8B",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Can use all Parts and Characters without Unlock",
+    "#02. 1000 Upper limited Coins",
+    "#03. 5x Coins Collected (for Player 1)",
+    "#04. No Coins Dropped (for Player 1)",
+    "#05. Double Size (original by @Optantic)",
+    "#06. Confuse Enemies (original by @xtatu)",
+    "#07. Speed Up Acceleration (original by @xtatu)"
+   ]
+  }
+ ]
+}

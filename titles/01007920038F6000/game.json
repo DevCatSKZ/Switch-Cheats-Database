@@ -1,0 +1,21 @@
+{
+ "id": "01007920038F6000",
+ "name": "ACA NEOGEO MAGICIAN LORD",
+ "publisher": "HAMSTER",
+ "released": "20171123",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8945FC868C858831",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite HP",
+    "P1 Max Power",
+    "P1 Invincible"
+   ]
+  }
+ ]
+}

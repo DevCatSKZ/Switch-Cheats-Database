@@ -1,0 +1,25 @@
+{
+ "id": "010070A00E9CE000",
+ "name": "The Witcher 3: Wild Hunt — Complete Edition",
+ "publisher": "CD PROJEKT",
+ "released": "20191015",
+ "regions": "AU",
+ "builds": [
+  {
+   "id": "4BC4A8A814FD46A4",
+   "version": "4.04",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Inf Stamina",
+    "03# No ToxiCity",
+    "04# Max ToxiCity",
+    "05# Max Adrenaline",
+    "06# Inf Air",
+    "07# Inf Horse Stamina",
+    "08# Inf Point"
+   ]
+  }
+ ]
+}

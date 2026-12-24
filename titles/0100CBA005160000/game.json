@@ -1,0 +1,30 @@
+{
+ "id": "0100CBA005160000",
+ "name": "クエストオブダンジョンズ",
+ "publisher": "フライハイワークス",
+ "released": "20170810",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4AB92853F8551341",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "MAX HP",
+    "MAX MP",
+    "MAX ATK",
+    "MAX DEF",
+    "MAX ATK2",
+    "Max HP2",
+    "Max MP2",
+    "Max ATK3",
+    "Max MAG",
+    "Max DEF2",
+    "Max ATK4"
+   ]
+  }
+ ]
+}

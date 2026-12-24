@@ -1,0 +1,63 @@
+{
+ "id": "01002AB007FD2000",
+ "name": "ゼルダ無双 ハイラルオールスターズ DX",
+ "publisher": "コーエーテクモゲームス",
+ "released": "20180322",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "3F8FFAD9352A760A",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Rupee 9,999,998",
+    "Material 998",
+    "Infinite Special 1p",
+    "Infinite Magic 1p",
+    "Infinite Special 2p",
+    "Infinite Magic 2p",
+    "Infinite Magic 3p",
+    "Infinite Special 3p",
+    "Infinite Magic 4p",
+    "Infinite Special 4p"
+   ]
+  },
+  {
+   "id": "00C2155000000000",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hitanywhere off",
+    "hitanywhere mode"
+   ]
+  },
+  {
+   "id": "6DA232F1929A838E",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "hitanywhere+invelcible",
+    "hitanywhere off",
+    "hitanywhere+invelcible padZR off",
+    "hitanywhere2",
+    "Infinite Magic",
+    "Infinite Special",
+    "hitanywhere2 ZR off",
+    "Infinite Magic 1p",
+    "Infinite Special 1p",
+    "Infinite Magic 2p",
+    "Infinite Special 2p",
+    "Infinite Magic 3p",
+    "Infinite Special 3p",
+    "Infinite Magic 4p",
+    "Infinite Special 4p",
+    "hitanywhere2 ZR off",
+    "Lincle Crossbows rapid inf Y",
+    "Infinite Specia"
+   ]
+  }
+ ]
+}

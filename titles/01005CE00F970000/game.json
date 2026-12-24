@@ -1,0 +1,19 @@
+{
+ "id": "01005CE00F970000",
+ "name": "Sacred Stones",
+ "publisher": "CFK",
+ "released": "20191223",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EDAD5C13E9F926F3",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Shield",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

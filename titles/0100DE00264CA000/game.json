@@ -1,0 +1,20 @@
+{
+ "id": "0100DE00264CA000",
+ "name": "CASSETTE BOY",
+ "publisher": "Forever Entertainment",
+ "released": "20260115",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DA181A37FA97957B",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "get exp",
+    "hp no dec",
+    "hp no dec off"
+   ]
+  }
+ ]
+}

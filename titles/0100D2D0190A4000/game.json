@@ -1,0 +1,21 @@
+{
+ "id": "0100D2D0190A4000",
+ "name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20231117",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "D9C42D45D9850C58",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Health not decrease",
+    "Chakra Not Decrease",
+    "Health not decrease",
+    "Chakra Not Decrease"
+   ]
+  }
+ ]
+}

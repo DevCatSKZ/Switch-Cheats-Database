@@ -1,0 +1,32 @@
+{
+ "id": "0100417007F78000",
+ "name": "Danmaku Unlimited 3",
+ "publisher": "Doragon",
+ "released": "20180313",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "35177D3968ACA808",
+   "version": "1.1.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "1p invicible L pad on",
+    "1p invicible R pad off",
+    "1p invicible"
+   ]
+  },
+  {
+   "id": "CF4207220D0ADA5B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Boms",
+    "Invincible",
+    "Inf Special"
+   ]
+  }
+ ]
+}

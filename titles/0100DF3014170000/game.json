@@ -1,0 +1,24 @@
+{
+ "id": "0100DF3014170000",
+ "name": "Danganronpa S: Ultimate Summer Camp",
+ "publisher": "Spike Chunsoft US",
+ "released": "20211203",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AE447162B398E86D",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Set Day to 50",
+    "9999 Red Flower",
+    "9999 Blue Flower",
+    "9999 Green Flower",
+    "999 Grey Coins",
+    "999 Gold Coins",
+    "999 Pink Coins"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "010034400CB5E000",
+ "name": "Candleman",
+ "publisher": "Candleman Games",
+ "released": "20191003",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "55AA8D007FAEC044",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Candles unlimited"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "010011100DBF2000",
+ "name": "僕のヒーローアカデミア One 's Justice2",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20200312",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "7CC9CC284127A24F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Plusultra",
+    "Inf Side Kick",
+    "Inf Time"
+   ]
+  }
+ ]
+}

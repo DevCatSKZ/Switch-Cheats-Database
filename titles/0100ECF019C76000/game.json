@@ -1,0 +1,29 @@
+{
+ "id": "0100ECF019C76000",
+ "name": "Magin: The Rat Project",
+ "publisher": "Daedalic Entertainment",
+ "released": "20260429",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EAC912BD53550A3B",
+   "version": "1.1",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "CombatPlayer _actionPoint = 9",
+    "HealthSystem maxHealth",
+    "HealthSystem currentHealth",
+    "HealthSystem currentHealth = maxHealth",
+    "EsseneceSystem maxEssence",
+    "EsseneceSystem currentExistanceEssence",
+    "EsseneceSystem currentOblivionEssence",
+    "For info",
+    "hp dec",
+    "ap",
+    "health",
+    "end"
+   ]
+  }
+ ]
+}

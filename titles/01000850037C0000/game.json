@@ -1,0 +1,21 @@
+{
+ "id": "01000850037C0000",
+ "name": "The Count Lucanor",
+ "publisher": "Silver Lining",
+ "released": "20171019",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2EAAF5F168F363D9",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP",
+    "Gold Coins 99",
+    "Candles 99",
+    "Apples 99"
+   ]
+  }
+ ]
+}

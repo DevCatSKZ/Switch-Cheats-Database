@@ -1,0 +1,20 @@
+{
+ "id": "010070F017872000",
+ "name": "WrestleQuest",
+ "publisher": "Skybound Games",
+ "released": "20230822",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "2BF421C87EA41B18",
+   "version": "0.2.1.89",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "ap",
+    "hp",
+    "Off enable"
+   ]
+  }
+ ]
+}

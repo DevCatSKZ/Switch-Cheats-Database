@@ -1,0 +1,30 @@
+{
+ "id": "01001C6014772000",
+ "name": "Steel Assault",
+ "publisher": "Tribute Games",
+ "released": "20210928",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "077E6C9060518627",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Special",
+    "Credits: crazy_p, dsrules, Jericoss"
+   ]
+  },
+  {
+   "id": "0CE7EE14A2CBB718",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "*HP Jericoss"
+   ]
+  }
+ ]
+}

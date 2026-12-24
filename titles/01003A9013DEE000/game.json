@@ -1,0 +1,23 @@
+{
+ "id": "01003A9013DEE000",
+ "name": "NEW Joe & Mac - Caveman Ninja",
+ "publisher": "Microids",
+ "released": "20221124",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "274132861EAA8465",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": "New Joe & Mac: Caveman Ninja 1.0.1 TID: 01003A9013DEE000 BID: 274132861EAA8465",
+   "names": [
+    "life no dec",
+    "off",
+    "ZL fill HP (boss too)",
+    "ZL the one who got hit gets lots of HP (don't hit enemy)",
+    "ZR powerful attack (enemy's too)",
+    "Infinite Life"
+   ]
+  }
+ ]
+}

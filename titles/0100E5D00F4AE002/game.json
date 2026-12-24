@@ -1,0 +1,23 @@
+{
+ "id": "0100E5D00F4AE002",
+ "name": "LA MULANA 2",
+ "publisher": "NIS America",
+ "released": null,
+ "regions": "US",
+ "builds": [
+  {
+   "id": "A73E8BF6D692314A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Walk through Walls (Hold ZR)",
+    "Invincible",
+    "Coin MAX",
+    "Weight MAX"
+   ]
+  }
+ ]
+}

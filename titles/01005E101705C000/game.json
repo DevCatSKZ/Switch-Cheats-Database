@@ -1,0 +1,48 @@
+{
+ "id": "01005E101705C000",
+ "name": "River City Saga: Three Kingdoms",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20220721",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "13FA46E424B80EA3",
+   "version": "1.0.2",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "Focus",
+    "Stat Points 99",
+    "Experience x4",
+    "Experience x4 Off",
+    "Coins x4 and No Decrease",
+    "Tactics Gauge",
+    "Reputation x4 and No Decrease"
+   ]
+  },
+  {
+   "id": "CBB1A5CCEB75C544",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Focus",
+    "Focus Off",
+    "Coins x4 and No Decrease",
+    "Coins x4 and No Decrease Off",
+    "Experience x4",
+    "Experience x4 Off",
+    "Stat Points",
+    "Stat Points Off",
+    "Reputation x4 and No Decrease",
+    "Reputation x4 and No Decrease Off",
+    "Tactics Gauge",
+    "Tactics Gauge Off",
+    "Made by: jhmiller"
+   ]
+  }
+ ]
+}

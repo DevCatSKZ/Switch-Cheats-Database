@@ -1,0 +1,19 @@
+{
+ "id": "0100CD500E706000",
+ "name": "Ziggurat",
+ "publisher": "Milkstone Studios",
+ "released": "20190705",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A8CB9F8EBBFB0D4E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

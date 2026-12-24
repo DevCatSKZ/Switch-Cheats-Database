@@ -1,0 +1,26 @@
+{
+ "id": "0100E060102AA000",
+ "name": "Blood will be Spilled",
+ "publisher": "Attu Games",
+ "released": "20200220",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7C02CA59F9D3F54A",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf HP jericoss arismendy64",
+    "Inf HP arismendy64",
+    "Inf HP 255 L+R button",
+    "Inf AP 255 push UP",
+    "money 99999 arismendy64",
+    "Inf Hp",
+    "*Inf HP",
+    "*Inf HP 255 L+R button",
+    "*Inf AP 255 push UP"
+   ]
+  }
+ ]
+}

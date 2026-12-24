@@ -1,0 +1,19 @@
+{
+ "id": "01002C900A302000",
+ "name": "ACA NEOGEO RIDING HERO",
+ "publisher": "HAMSTER",
+ "released": "20180607",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B8A596E19E7EB74C",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Infinite Turbo for W.G.P Mode",
+    "Infinite Time for W.G.P Mode"
+   ]
+  }
+ ]
+}

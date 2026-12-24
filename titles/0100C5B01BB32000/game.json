@@ -1,0 +1,22 @@
+{
+ "id": "0100C5B01BB32000",
+ "name": "Faerie Afterlight",
+ "publisher": "Mastiff",
+ "released": "20230928",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "873BAE47AC0093C3",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by WinBom",
+    "Get urself killed 1 or 2 times to activate cheats",
+    "9999 Diamonds",
+    "Max Lives",
+    "Instand Max Energy when gaining one"
+   ]
+  }
+ ]
+}

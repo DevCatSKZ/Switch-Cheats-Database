@@ -1,0 +1,43 @@
+{
+ "id": "0100879019212000",
+ "name": "Clunky Hero",
+ "publisher": "chaosmonger studio",
+ "released": "20230125",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "050847C027473AE3",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "mp",
+    "coinsx4",
+    "conins",
+    "hp",
+    "MP",
+    "币x4",
+    "币不减",
+    "无敌",
+    "MP"
+   ]
+  },
+  {
+   "id": "69A91B92A8C21DC2",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "MP Inf",
+    "MP Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

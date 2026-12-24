@@ -1,0 +1,24 @@
+{
+ "id": "010099A0235F0000",
+ "name": "Traveler's Refrain",
+ "publisher": "indie.io",
+ "released": "20251211",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "06C0F43A17CCB5B8",
+   "version": "1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "stm",
+    "verve",
+    "hp",
+    "Off enable",
+    "For info",
+    "coin + somthing else",
+    "end"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "010029D01AC4C000",
+ "name": "Ninja or Die: Shadow of the Sun",
+ "publisher": "Marvelous Europe",
+ "released": "20231101",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E963A7FB5CB18C40",
+   "version": "0.4.37",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "mj enable",
+    "hp",
+    "ammo",
+    "scroll",
+    "coins x16",
+    "Off enable",
+    "up",
+    "left",
+    "right"
+   ]
+  }
+ ]
+}

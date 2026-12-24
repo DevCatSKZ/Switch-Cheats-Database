@@ -1,0 +1,20 @@
+{
+ "id": "01005FC010EB2000",
+ "name": "Potata: Fairy Flower",
+ "publisher": "OverGamez",
+ "released": "20200606",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "42F4F5085262684B",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Max Gold"
+   ]
+  }
+ ]
+}

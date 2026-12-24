@@ -1,0 +1,19 @@
+{
+ "id": "010014200BD02000",
+ "name": "Ice Cream Surfer (JP)",
+ "publisher": "スターサイン",
+ "released": "20180906",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "266CEB07B8A88F4B",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Power"
+   ]
+  }
+ ]
+}

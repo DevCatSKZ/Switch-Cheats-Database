@@ -1,0 +1,18 @@
+{
+ "id": "01009EA00E2B8000",
+ "name": "Toon War",
+ "publisher": "Lemondo Games",
+ "released": "20190530",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "13EF97853A0CAA46",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "buy a rocket in garage gives max money"
+   ]
+  }
+ ]
+}

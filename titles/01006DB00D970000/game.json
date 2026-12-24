@@ -1,0 +1,19 @@
+{
+ "id": "01006DB00D970000",
+ "name": "OMG Zombies!",
+ "publisher": "Ghostlight",
+ "released": "20190326",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4291F2AE3B78C2DE",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max Money (Hold ZL and ZR)",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

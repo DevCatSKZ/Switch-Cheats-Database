@@ -1,0 +1,27 @@
+{
+ "id": "01008E2013144000",
+ "name": "Paw Paw Paw",
+ "publisher": "Ratalaika Games",
+ "released": "20201204",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B0DB8A9E370B6A48",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "Quick Attack R",
+    "Invincible",
+    "Inf SP",
+    "Max SP",
+    "Quick Attack L",
+    "Moon Jump",
+    "Speed Up",
+    "Max ATK",
+    "Inf HP"
+   ]
+  }
+ ]
+}

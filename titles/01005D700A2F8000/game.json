@@ -1,0 +1,25 @@
+{
+ "id": "01005D700A2F8000",
+ "name": "ACA NeoGeo: Ghost Pilots",
+ "publisher": "HAMSTER",
+ "released": "20180426",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1F6DB096BF36FB72",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infintite Bomb",
+    "P1 Always Maximum Stars",
+    "P1 Max Fire Power",
+    "P2 Infinite Lives",
+    "P2 Infintite Bomb",
+    "P2 Always Maximum Stars",
+    "P2 Max Fire Power"
+   ]
+  }
+ ]
+}

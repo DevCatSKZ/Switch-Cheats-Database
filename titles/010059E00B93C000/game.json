@@ -1,0 +1,20 @@
+{
+ "id": "010059E00B93C000",
+ "name": "Forgotton Anne",
+ "publisher": "ThroughLine Games",
+ "released": "20230213",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "60798EAF949E504C",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Left - Arca Empty",
+    "Right - Arca Full",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

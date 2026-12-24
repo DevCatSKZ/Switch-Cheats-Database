@@ -1,0 +1,26 @@
+{
+ "id": "0100F7300B24E000",
+ "name": "SEGA® Mega Drive Classics™",
+ "publisher": "SEGA",
+ "released": "20181206",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "60B7597943D57B4B",
+   "version": "1.0.2",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Shadow Dancer Invincible",
+    "Shadow Dancer Lives",
+    "Shadow Dancer Infinite Ninja Magic",
+    "Golden Axe Full Potions",
+    "Golden Axe Infinite HP",
+    "Golden Axe 2 Full Potions",
+    "Golden Axe 2 Infinite HP",
+    "Golden Axe 3 Full Potions",
+    "Golden Axe 3 Infinite HP"
+   ]
+  }
+ ]
+}

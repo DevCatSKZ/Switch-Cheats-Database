@@ -1,0 +1,25 @@
+{
+ "id": "0100E5C00DC46000",
+ "name": "Ultracore",
+ "publisher": "ININ Games",
+ "released": "20200623",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "13082AAB64BDB509",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Time",
+    "Invincible",
+    "Inf Energy",
+    "Inf Ammo",
+    "Inf Lives",
+    "Inf Bombs",
+    "Inf Coins"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "01001FA0034E2000",
+ "name": "Dark Witch Music Episode: Rudymical",
+ "publisher": "Flyhigh Works",
+ "released": "20170511",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9F751801449B6D7A",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "One Hit Kill (Hold ZL and ZR)",
+    "Max Combo",
+    "Max Score"
+   ]
+  }
+ ]
+}

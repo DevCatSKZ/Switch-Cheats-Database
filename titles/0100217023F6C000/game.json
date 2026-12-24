@@ -1,0 +1,45 @@
+{
+ "id": "0100217023F6C000",
+ "name": "Well Dweller",
+ "publisher": "Top Hat Studios",
+ "released": "20260922",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3C16607B927ECAE3",
+   "version": "1.0.2",
+   "cheats": 28,
+   "credits": null,
+   "names": [
+    "Player pointers (needed by moonjump and speed)",
+    "Player pointers off",
+    "Infinite HP",
+    "One hit kill",
+    "One hit kill off",
+    "Moonjump",
+    "Speed x2",
+    "Speed x1.5",
+    "Currency 99999",
+    "Golden feathers 99",
+    "Upgrade tokens 99",
+    "Trinket slot 99",
+    "Oil vials 5",
+    "Ability climb",
+    "Ability hover",
+    "Ability sling",
+    "Ability wall_sling",
+    "Ability wind_ride",
+    "Ability fly",
+    "Ability boat",
+    "Ability unlimited_stamina",
+    "All abilities",
+    "Bought Vessel 0",
+    "Bought Trinket slot 0",
+    "Vessel 10",
+    "Vessel refill 10",
+    "Trinket Slots 1000",
+    "Free Trinket slots 1000"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "01004920105FC000",
+ "name": "KonoSuba: God's Blessing on this Wonderful World! Labyrinth of Hope and the Gathering Adventurers Plus (JP)",
+ "publisher": "エンターグラム",
+ "released": "20200827",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D1CBD97F27390104",
+   "version": "1.0.0",
+   "cheats": 26,
+   "credits": null,
+   "names": [
+    "Money",
+    "Kazuma  Skill Point",
+    "HP/MP",
+    "Status",
+    "All Skill",
+    "Anomaly Disable",
+    "Aqua  Skill Point",
+    "HP/MP",
+    "Status",
+    "All Skill",
+    "Anomaly Disable",
+    "Megumin  Skill Point",
+    "HP/MP",
+    "Status",
+    "All Skill",
+    "Anomaly Disable",
+    "Darknese  Skill Point",
+    "HP/MP",
+    "Status",
+    "All Skill",
+    "Anomaly Disable",
+    "Yunyun  Skill Point",
+    "HP/MP",
+    "Status",
+    "All Skill",
+    "Anomaly Disable"
+   ]
+  }
+ ]
+}

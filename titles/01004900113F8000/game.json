@@ -1,0 +1,21 @@
+{
+ "id": "01004900113F8000",
+ "name": "RollerCoaster Tycoon 3 Complete Edition",
+ "publisher": "Atari",
+ "released": "20200924",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D44DC01DFF9FA2F2",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Money MAX",
+    "Money Max test",
+    "money",
+    "Money Max #2"
+   ]
+  }
+ ]
+}

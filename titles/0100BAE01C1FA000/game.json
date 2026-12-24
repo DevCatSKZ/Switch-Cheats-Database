@@ -1,0 +1,25 @@
+{
+ "id": "0100BAE01C1FA000",
+ "name": "Aquarium Land",
+ "publisher": "QubicGames",
+ "released": "20231006",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "03DBF7F74D2AA2B5",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "gem 1000",
+    "money 1m",
+    "bag empty",
+    "fish",
+    "fish list size",
+    "spend 0",
+    "have enough money",
+    "Off enable"
+   ]
+  }
+ ]
+}

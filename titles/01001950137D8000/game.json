@@ -1,0 +1,23 @@
+{
+ "id": "01001950137D8000",
+ "name": "The Hong Kong Massacre",
+ "publisher": "Untold Tales",
+ "released": "20201226",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "02A312797DEB284E",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "Inf Health (off)",
+    "02# Inf Ammo",
+    "Inf Ammo (off)",
+    "03# Inf Slomo",
+    "Inf Slomo (off)"
+   ]
+  }
+ ]
+}

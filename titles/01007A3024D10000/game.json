@@ -1,0 +1,21 @@
+{
+ "id": "01007A3024D10000",
+ "name": "THE HOUSE OF THE DEAD 2: Remake",
+ "publisher": "Forever Entertainment",
+ "released": "20250807",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "EEEC059C5078A5BD",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ammo",
+    "hp",
+    "ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

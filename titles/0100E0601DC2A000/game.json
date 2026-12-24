@@ -1,0 +1,22 @@
+{
+ "id": "0100E0601DC2A000",
+ "name": "Bō: Path of the Teal Lotus",
+ "publisher": "Humble Games .",
+ "released": "20240717",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A7035D5597F9987",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    " hover moon jump",
+    "hp",
+    "For info",
+    "hp read",
+    "end"
+   ]
+  }
+ ]
+}

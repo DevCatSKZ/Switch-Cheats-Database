@@ -1,0 +1,25 @@
+{
+ "id": "01006FA018D40000",
+ "name": "Infinity Strash: DRAGON QUEST The Adventure of Dai",
+ "publisher": "SQUARE ENIX",
+ "released": "20230928",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DB7E474BEFABB6A0",
+   "version": "1.0.2",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. Invincible",
+    "№ 2. 4x EXP",
+    "№ 3. Skill Gauges Max",
+    "№ 4. Special Move Gauges Max",
+    "№ 5. Awake Gauge Max",
+    "№ 6. 5x Attack Damage",
+    "№ 7. 5x Items & Coins"
+   ]
+  }
+ ]
+}

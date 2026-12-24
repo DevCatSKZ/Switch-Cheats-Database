@@ -1,0 +1,22 @@
+{
+ "id": "0100A2F00EEFC000",
+ "name": "Disney Classic Games Collection",
+ "publisher": "Disney Electronic Content",
+ "released": "20191029",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6DACEF3FD1431455",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Lion King S Infinite Health",
+    "Lion King N infinite health 1",
+    "Lion King Japan Infinite health 1",
+    "Aladdin S Infinite Health",
+    "Aladdin Special Cut"
+   ]
+  }
+ ]
+}

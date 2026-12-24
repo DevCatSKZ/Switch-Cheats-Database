@@ -1,0 +1,23 @@
+{
+ "id": "01006B400C178000",
+ "name": "Blacksea Odyssey",
+ "publisher": "Digerati",
+ "released": "20181224",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9ABBFB8ABCA4A14F",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Invincible",
+    "Inf Boost",
+    "Always Boost (Hold A)",
+    "Inf Health",
+    "Always Boost"
+   ]
+  }
+ ]
+}

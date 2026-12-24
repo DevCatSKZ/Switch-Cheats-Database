@@ -1,0 +1,37 @@
+{
+ "id": "0100DC7013938000",
+ "name": "NASCAR Heat Ultimate Edition+",
+ "publisher": "Motorsport Games",
+ "released": "20211119",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E0E11E95C0DE34D3",
+   "version": "1.0.5",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "E75A371D6C1DA9B0",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

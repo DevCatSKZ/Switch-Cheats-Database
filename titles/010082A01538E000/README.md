@@ -1,0 +1,52 @@
+# Atelier Sophie 2: The Alchemist of the Mysterious Dream
+
+**Title ID:** `010082A01538E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `4A1B406278346C2B` | 1.0.8 | 14 | [cheats/4A1B406278346C2B.txt](cheats/4A1B406278346C2B.txt) |
+| `4F49BD851B16182C` | ? | 2 | [cheats/4F49BD851B16182C.txt](cheats/4F49BD851B16182C.txt) |
+| `BF8FD76564319AB3` | ? | 2 | [cheats/BF8FD76564319AB3.txt](cheats/BF8FD76564319AB3.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 4A1B406278346C2B (v1.0.8)
+
+Credits: WindmillMirage2019
+
+<details><summary>14 cheats</summary>
+
+- Max cole
+- Damage mod and One Hit KO off
+- Hold ZL to One Hit KO
+- Hold ZL for damage mod
+- Certificates
+- EXP multiplier and disabler off
+- EXP x2
+- EXP x4
+- EXP x8
+- No EXP
+- Alchemy EXP
+- Alchemy EXP x4
+- Alchemy EXP x8
+- Alchemy EXP x32
+
+</details>
+
+## 4F49BD851B16182C
+
+<details><summary>2 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+
+</details>
+
+## BF8FD76564319AB3
+
+<details><summary>2 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+
+</details>

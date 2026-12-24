@@ -1,0 +1,32 @@
+{
+ "id": "0100F18023E72000",
+ "name": "System Shock",
+ "publisher": "Atari",
+ "released": "20251218",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "14A66A472139D638",
+   "version": "2.0.3",
+   "cheats": 15,
+   "credits": "System Shock 2.0.3 TID: 0100F18023E72000 BID: 14A66A472139D638 v2",
+   "names": [
+    "v2 from tomswitch",
+    " hp hack",
+    " energy hack",
+    "pickup inventory to have max qty, ammo 99",
+    "For info",
+    "hp and more",
+    "caller to hp",
+    "caller to ammo",
+    "caller to energy",
+    "end",
+    "v1 from tomswitch",
+    " pickup inventory to have max qty, ammo 99",
+    "end",
+    "v0 from tomswitch",
+    "hp hack"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100D6E0234F0000",
+ "name": "Kusan: City of Wolves",
+ "publisher": "PQube",
+ "released": "20260730",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E705A7F301F62A61",
+   "version": "1.0.3",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "score",
+    "ammo no dec",
+    "Weapon _currentAmmo",
+    "PlayerController _health",
+    "PlayerController _isAttackable",
+    "UpgradeData _bolt",
+    "UpgradeData _core"
+   ]
+  }
+ ]
+}

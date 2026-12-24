@@ -1,0 +1,26 @@
+{
+ "id": "0100FFB01889E000",
+ "name": "Keeper's Toll",
+ "publisher": "Stingbot Games",
+ "released": "20241028",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9D4F4760A92C75B0",
+   "version": "1.0.4",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "reroll 6",
+    "hp 200",
+    "stm 2",
+    "potion no dec",
+    "For info",
+    "stats read",
+    "coins write",
+    "hp read",
+    "end"
+   ]
+  }
+ ]
+}

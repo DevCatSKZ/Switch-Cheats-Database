@@ -1,0 +1,19 @@
+{
+ "id": "0100B1600E9AE000",
+ "name": "CARRION",
+ "publisher": "Devolver Digital",
+ "released": "20200723",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8C63DC11B503FF79",
+   "version": "1.0.12",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "infinite hp",
+    "infinite hp off"
+   ]
+  }
+ ]
+}

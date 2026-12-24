@@ -1,0 +1,22 @@
+{
+ "id": "010082301754C000",
+ "name": "Inukari - Chase of Deception",
+ "publisher": "REDDEER.GAMES",
+ "released": "20220318",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E19678E5F9E6D466",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

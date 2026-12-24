@@ -1,0 +1,21 @@
+{
+ "id": "01002800117EE000",
+ "name": "Mystery Mine",
+ "publisher": "Big Way",
+ "released": "20200805",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CBF01F0658EADE4E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Heart",
+    "Speed Up",
+    "Invincible"
+   ]
+  }
+ ]
+}

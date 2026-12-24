@@ -1,0 +1,85 @@
+{
+ "id": "01004AB00A260000",
+ "name": "DARK SOULS™: REMASTERED",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20181019",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "9985B82CC518FFAF",
+   "version": "1.2.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Humanity",
+    "HP",
+    "Faith",
+    "SP",
+    "Vitality",
+    "Resistance",
+    "Intelligence",
+    "Strength",
+    "Soul",
+    "Dexterity",
+    "Endurance",
+    "Attonement"
+   ]
+  },
+  {
+   "id": "F4B72C9EF704CA64",
+   "version": "1.1.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "HP",
+    "Strength",
+    "Soul",
+    "Resistance",
+    "Faith",
+    "SP",
+    "Vitality",
+    "Endurance",
+    "Attonement",
+    "Dexterity",
+    "Humanity",
+    "Intelligence"
+   ]
+  },
+  {
+   "id": "DF3766A2BB651A3E",
+   "version": "1.0.3",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Human 99",
+    "Inf Use Magic",
+    "Change Item Max",
+    "Inf Stamina",
+    "Speed 1.5x",
+    "Weight 1",
+    "Weapon Durable",
+    "Drop Rate 100",
+    "60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "5A797A3A5DA6C4F3",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Human 99",
+    "Inf Use Magic",
+    "Change Item Max",
+    "Inf Stamina",
+    "Speed 1.5x",
+    "Weight 1",
+    "Weapon Durable",
+    "Drop Rate 100"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "01004B301415A000",
+ "name": "FINAL FANTASY IV",
+ "publisher": "SQUARE ENIX",
+ "released": "20230419",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "820F132913929855",
+   "version": "1.2.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "EXP x999",
+    "Set Gil to 9,999,999 - Save to Keep",
+    "Global Game Speed x2 - Enable One Only",
+    "Global Game Speed x3 - Enable One Only",
+    "Global Game Speed x4 - Enable One Only",
+    "Restore Global Game Speed x1 - Enable Briefly",
+    "Hold ZR to Walk Through Walls - Release to Restore"
+   ]
+  },
+  {
+   "id": "627B2080FAF2D5F3",
+   "version": "1.0.2",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "№ 1. Always Full HP",
+    "№ 2. EXP rate 10x",
+    "№ 3. Gil rate 10x",
+    "№ 4. Item does not decrease",
+    "№ 5. MP does not decrease",
+    "№ 6. 5x Attack Damage",
+    "№ 7. 100% Drop Rate",
+    "Off enable",
+    "hp fill",
+    "Take care to not kill what you are not suppose to be able to kil\u0001",
+    " all hp 1",
+    "gil 1M",
+    "point to qty and also other stuff",
+    "point to hp and other good stuff, open menu to get",
+    "use add instead of sub"
+   ]
+  }
+ ]
+}

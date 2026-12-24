@@ -1,0 +1,29 @@
+{
+ "id": "0100034019A9A000",
+ "name": "Flame Keeper",
+ "publisher": "Untold Tales",
+ "released": "20230317",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4B4A72D51461E41A",
+   "version": "1.0.1",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "№ 1. Invincible",
+    "№ 2. Inf HP",
+    "№ 3. Stamina does not decrease",
+    "№ 4. No cooldown Skills",
+    "№ 5. Inf Weapon Durability",
+    "№ 6. Speed or Attack boost effect doesn't go away",
+    "№ 7. Soft Currency 99999",
+    "№ 8. Resources 999",
+    "stamina",
+    "hp",
+    "ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

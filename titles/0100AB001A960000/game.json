@@ -1,0 +1,22 @@
+{
+ "id": "0100AB001A960000",
+ "name": "Gothic II",
+ "publisher": "THQ Nordic",
+ "released": "20231129",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EB4FA0AADD60FEE1",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "gold 100k",
+    "qty read",
+    "level up on gaining exp",
+    "hp full",
+    "Off enable"
+   ]
+  }
+ ]
+}

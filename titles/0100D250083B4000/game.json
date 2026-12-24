@@ -1,0 +1,64 @@
+{
+ "id": "0100D250083B4000",
+ "name": "Salt and Sanctuary",
+ "publisher": "Ska Studios",
+ "released": "20180802",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "56E611CAC30AED49",
+   "version": "1.2.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "专注保持最大",
+    "秒杀",
+    "Salt Max",
+    "技能宝珠使用不减",
+    "Gold Max",
+    "消费类道具使用不减",
+    "按住B键飘浮",
+    "气力不减",
+    "无敌",
+    "HP不减"
+   ]
+  },
+  {
+   "id": "51156CAC4DD69C27",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf Stamina",
+    "Inf Focus",
+    "Inf Salt & Gold",
+    "Invincible",
+    "Status Max",
+    "Salt Max",
+    "Gold Max"
+   ]
+  },
+  {
+   "id": "ECF47ADE11877035",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Pick or Use Salt Max",
+    "Pick or Use Gold Max",
+    "捡取或使用金钱后777777777//Pick or Use Gold 777777777",
+    "捡取或使用盐后777777777//Pick or Use Salt 777777777",
+    "HP不减//Inf HP",
+    "气力不减//Inf Stamina",
+    "专注保持最大//Focus Max",
+    "秒杀//Instant Kill",
+    "无敌//Invicible",
+    "消费类道具使用不减//Inf Use Item",
+    "技能宝珠使用不减//Inf Skill Orb",
+    "按住B键飘浮//Hold B Floating"
+   ]
+  }
+ ]
+}

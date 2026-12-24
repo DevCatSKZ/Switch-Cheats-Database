@@ -1,0 +1,20 @@
+{
+ "id": "0100A50018D38000",
+ "name": "Pulling no Punches",
+ "publisher": "QUByte Interactive",
+ "released": "20230525",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D2138FAC3769A5FA",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    " fill hp & ohk",
+    "no ohk",
+    "î‚¦ fill hp & ohk"
+   ]
+  }
+ ]
+}

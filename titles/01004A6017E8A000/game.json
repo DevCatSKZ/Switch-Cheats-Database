@@ -1,0 +1,25 @@
+{
+ "id": "01004A6017E8A000",
+ "name": "Romancing SaGa -Minstrel Song- Remastered",
+ "publisher": "SQUARE ENIX",
+ "released": "20221201",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "07A2419DE0A62D94",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": "TomSwitch",
+   "names": [
+    "HP LP BP fill",
+    "Attr 99",
+    "Money 9999999",
+    "Jewels 10000",
+    "Off",
+    "DP no dec",
+    "HP LP BP FULL",
+    "Attributes 99"
+   ]
+  }
+ ]
+}

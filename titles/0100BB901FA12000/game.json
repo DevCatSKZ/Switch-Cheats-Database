@@ -1,0 +1,27 @@
+{
+ "id": "0100BB901FA12000",
+ "name": "Little Big Adventure - Twinsen's Quest",
+ "publisher": "Microids",
+ "released": "20241114",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E289B89376302CB6",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Off Enable",
+    "Add Coin x256",
+    "Hp Full",
+    "One Hit Kill vulnerable enemy",
+    "Four-Leave Clover free use",
+    "Four-Leave Clover 10",
+    "Watch ASM for info",
+    "Four-Leave Clover",
+    "Boingball count(maybe other count too)",
+    "Watch ASM for info end"
+   ]
+  }
+ ]
+}

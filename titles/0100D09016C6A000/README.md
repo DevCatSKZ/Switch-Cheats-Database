@@ -1,0 +1,444 @@
+# CRISIS CORE –FINAL FANTASY VII– REUNION DIGITAL DELUXE EDITION
+
+**Title ID:** `0100D09016C6A000` · **Publisher:** Square Enix · **Region:** HK/KR
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `4710B51EB3A3C05C` | 1.0.4 | 103 | [cheats/4710B51EB3A3C05C.txt](cheats/4710B51EB3A3C05C.txt) |
+| `713113ADC7B15DF9` | ? | 106 | [cheats/713113ADC7B15DF9.txt](cheats/713113ADC7B15DF9.txt) |
+| `730E0602A06BDA77` | ? | 90 | [cheats/730E0602A06BDA77.txt](cheats/730E0602A06BDA77.txt) |
+| `FBBC0547B10349D6` | ? | 105 | [cheats/FBBC0547B10349D6.txt](cheats/FBBC0547B10349D6.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 4710B51EB3A3C05C (v1.0.4)
+
+<details><summary>103 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Default Upscale Quality Type-2
+- Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Default Enable Dynamic Resolution
+- Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Default Docked RRS 100% (720p)
+- Docked RRS 112.5% (812p)
+- Docked RRS 125% (900p)
+- Docked RRS 150% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Vignette OFF
+- Default Vignette ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- SSA0 x0.5
+- Default SSA0 x0.8
+- SSA0 x1
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Bloom Medium
+- Bloom High
+- Default Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+- № 1a 60 FPS
+- № 2. Movement Speed 2x (Hold ZR)
+- № 3. Invincible to Player
+- № 4. 5x Attack Damage to Foes
+- № 5. One-Hit-Kill
+- № 6. Money and Items 5x increase and not decrease
+- № 7. SP 5x increase and not decrease
+- № 8. MP 5x increase and not decrease
+- № 9. AP 5x increase and not decrease
+- №10. EXP 5x increase
+- №11. Unlock DMW charaters
+- №12. DMW charaters Max Break Reach
+- №13. Max Buster Sword Proficiency
+
+</details>
+
+## 713113ADC7B15DF9
+
+<details><summary>106 cheats</summary>
+
+- Restore Code (Use after unchecking any cheats below)
+- \#01a 60 FPS ★
+- \#01b 30 FPS
+- \#02. Movement Speed 2x (Hold ZR)
+- \#03. Invincible to Player
+- \#04. 5x Attack Damage to Foes
+- \#05. One-Hit-Kill
+- \#06. Money and Items 5x increase and not decrease
+- \#07. SP 5x increase and not decrease
+- \#08. MP 5x increase and not decrease
+- \#09. AP 5x increase and not decrease
+- \#10. EXP 5x increase
+- \#11. Unlock DMW charaters
+- \#12. DMW charaters Max Break Reach
+- \#13. Max Buster Sword Proficiency
+- 60 FPS (Cutscene)
+- 30 FPS (Cutscene, Default)
+- 60 FPS (VSYNC OFF)
+- 30 FPS (VSYNC ON, Default)
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Default Upscale Quality Type-2
+- Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Default Enable Dynamic Resolution
+- Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Handheld RRS 100% (720p)
+- Handheld RRS 150% (1080p)
+- Docked RRS 66.66% (480p)
+- Docked RRS 75% (540p)
+- Docked RRS 83.33% (600p)
+- Default Docked RRS 100% (720p)
+- Docked RRS 150% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Vignette OFF
+- Default Vignette ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- SSA0 x0.5
+- Default SSA0 x0.75
+- SSA0 x1
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Bloom Medium
+- Bloom High
+- Default Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+
+</details>
+
+## 730E0602A06BDA77
+
+<details><summary>90 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Default Upscale Quality Type-2
+- Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Default Enable Dynamic Resolution
+- Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Default Docked RRS 100% (720p)
+- Docked RRS 112.5% (812p)
+- Docked RRS 125% (900p)
+- Docked RRS 150% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Vignette OFF
+- Default Vignette ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- SSA0 x0.5
+- Default SSA0 x0.8
+- SSA0 x1
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Bloom Medium
+- Bloom High
+- Default Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+
+</details>
+
+## FBBC0547B10349D6
+
+<details><summary>105 cheats</summary>
+
+- Restore Code (Use after unchecking any cheats below)
+- \#01a 60 FPS ★
+- \#01b 30 FPS
+- \#02. Movement Speed 2x (Hold ZR)
+- \#03. Invincible to Player
+- \#04. 5x Attack Damage to Foes
+- \#05. One-Hit-Kill
+- \#06. Money and Items 5x increase and not decrease
+- \#07. SP 5x increase and not decrease
+- \#08. MP 5x increase and not decrease
+- \#09. AP 5x increase and not decrease
+- \#10. EXP 5x increase
+- \#11. Unlock DMW charaters
+- \#12. DMW charaters Max Break Reach
+- \#13. Max Buster Sword Proficiency
+- 60 FPS
+- Default 30 FPS
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Default Upscale Quality Type-2
+- Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Default Enable Dynamic Resolution
+- Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Default Docked RRS 100% (720p)
+- Docked RRS 112.5% (812p)
+- Docked RRS 125% (900p)
+- Docked RRS 150% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Vignette OFF
+- Default Vignette ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- SSA0 x0.5
+- Default SSA0 x0.8
+- SSA0 x1
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Bloom Medium
+- Bloom High
+- Default Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+
+</details>

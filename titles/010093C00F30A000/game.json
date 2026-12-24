@@ -1,0 +1,21 @@
+{
+ "id": "010093C00F30A000",
+ "name": "Eldest Souls",
+ "publisher": "United Label",
+ "released": "20210729",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2F726D926695A220",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Skill points_999",
+    "Dash",
+    "HP_999",
+    "HPmax_999"
+   ]
+  }
+ ]
+}

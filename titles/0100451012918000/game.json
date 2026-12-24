@@ -1,0 +1,29 @@
+{
+ "id": "0100451012918000",
+ "name": "The Coma: Recut",
+ "publisher": "Headup Games",
+ "released": "20201016",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5136F141B1639F4E",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Stamina"
+   ]
+  },
+  {
+   "id": "AC20F6432B5CA44B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Stamina"
+   ]
+  }
+ ]
+}

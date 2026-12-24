@@ -1,0 +1,21 @@
+{
+ "id": "0100795011D68000",
+ "name": "Space Robinson",
+ "publisher": "Crytivo",
+ "released": "20200910",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2BDBDEED272BB826",
+   "version": "1.0.31",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Crystals unlimited",
+    "Ammunition Reloads unlimited",
+    "Energy unlimited"
+   ]
+  }
+ ]
+}

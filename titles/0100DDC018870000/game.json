@@ -1,0 +1,23 @@
+{
+ "id": "0100DDC018870000",
+ "name": "Funtasia",
+ "publisher": "indie.io",
+ "released": "20220929",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "97E5BE4FDDBB6E2C",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Off",
+    "Msytry",
+    "Bounce no dec",
+    "accleration",
+    "coins x256",
+    "fuel no dec"
+   ]
+  }
+ ]
+}

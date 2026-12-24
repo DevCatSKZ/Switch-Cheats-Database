@@ -1,0 +1,24 @@
+{
+ "id": "01009C100A8AA000",
+ "name": "ピカちんキット ゲームでピラメキ大作戦！",
+ "publisher": "フリュー",
+ "released": "20181108",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "21BB89DE67757849",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max Sale P1-3",
+    "Max Development P1-3",
+    "Max Collect P1-3",
+    "Max Money",
+    "Max Luck P1-3",
+    "Max Stamina P1-3",
+    "Inf Stamina P1-3"
+   ]
+  }
+ ]
+}

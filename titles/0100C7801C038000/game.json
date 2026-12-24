@@ -1,0 +1,18 @@
+{
+ "id": "0100C7801C038000",
+ "name": "RollerCoaster Tycoon Adventures Deluxe",
+ "publisher": "Atari",
+ "released": "20231101",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "59F61F463D800891",
+   "version": "2.4.762",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Coins 8,888,888 (spend some)"
+   ]
+  }
+ ]
+}

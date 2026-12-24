@@ -1,0 +1,20 @@
+{
+ "id": "0100BA5013E52000",
+ "name": "The Falconeer: Warrior Edition",
+ "publisher": "Wired Productions",
+ "released": "20210805",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "450F1E06CB093F4E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HP Max by jhmiller",
+    "Speed Bar Max by jhmiller",
+    "Money 9999999 by jhmiller"
+   ]
+  }
+ ]
+}

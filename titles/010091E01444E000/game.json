@@ -1,0 +1,23 @@
+{
+ "id": "010091E01444E000",
+ "name": "Heaven Dust 2",
+ "publisher": "indienova",
+ "released": "20220106",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DE0B0B4EFD81E24D",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "生命",
+    "跑步速度",
+    "手槍子彈",
+    "衝鋒槍子彈",
+    "火焰雷(入手才可使用",
+    "(按住L)背包物品轉移昌庫後變動9999個{把你想轉物品放到背包隨便一格放到昌庫在拿出來"
+   ]
+  }
+ ]
+}

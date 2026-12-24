@@ -1,0 +1,37 @@
+{
+ "id": "0100C4D0093EA000",
+ "name": "Battle Princess Madelyn",
+ "publisher": "Causal Bit Games",
+ "released": "20181220",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8C853C65D7FF824F",
+   "version": "1.0.5",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max Inf HP",
+    "Money x9999",
+    "Armor Shards x999",
+    "Weapon Shards x999",
+    "HP not decrease",
+    "Money x9999",
+    "Armor Shards x999",
+    "Weapon Shards x999",
+    "Weapon Shards x999"
+   ]
+  },
+  {
+   "id": "18D0D1ABA92C624D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Speed Up"
+   ]
+  }
+ ]
+}

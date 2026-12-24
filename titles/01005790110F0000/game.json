@@ -1,0 +1,47 @@
+{
+ "id": "01005790110F0000",
+ "name": "Cobra Kai: The Karate Kid Saga Continues",
+ "publisher": "Game Mill",
+ "released": "20201027",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "97E45918D2113640",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Energy Unlimited",
+    "P2 Energy Unlimited",
+    "Money MAX",
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  },
+  {
+   "id": "B686E3C2AC685A41",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Invincible",
+    "Inf SP",
+    "Money MAX",
+    "Inf Health",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "E8A03ACD481A0D48",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "P1 Energy Unlimited",
+    "P2 Energy Unlimited",
+    "Money MAX"
+   ]
+  }
+ ]
+}

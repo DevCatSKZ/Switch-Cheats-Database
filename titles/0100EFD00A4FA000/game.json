@@ -1,0 +1,21 @@
+{
+ "id": "0100EFD00A4FA000",
+ "name": "Shantae and the Pirate's Curse",
+ "publisher": "WayForward",
+ "released": "20180320",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1AE49F909F236EF2",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Keep 2 Hearts",
+    "999 gems"
+   ]
+  }
+ ]
+}

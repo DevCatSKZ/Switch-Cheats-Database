@@ -1,0 +1,20 @@
+{
+ "id": "0100A3500B4EC000",
+ "name": "Polandball: Can Into Space",
+ "publisher": "AlienPixelStudios",
+ "released": "20200618",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DD522C070476294A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf Armor",
+    "Inf Fugl"
+   ]
+  }
+ ]
+}

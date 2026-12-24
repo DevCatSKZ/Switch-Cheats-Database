@@ -1,0 +1,53 @@
+{
+ "id": "0100A130109B2000",
+ "name": "Summer in Mara",
+ "publisher": "CHIBIG",
+ "released": "20200616",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "01ECF7C70A87804C",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "03# Inf Water energy",
+    "Inf Hunger (off)",
+    "02# Inf Hunger",
+    "Have current Items x100 (off)",
+    "Inf Stamina",
+    "06# Give all items x100",
+    "01# inf energy",
+    "04# Inf Oxygen",
+    "Inf Oxygen",
+    "05# Have current Items x100",
+    "Moon Jump",
+    "Inf Heart",
+    "Inf ???",
+    "Give all items x100 (off)",
+    "Inf Oxygen (off)",
+    "Inf Water energy (off)",
+    "Walk through Walls (Hold ZL)",
+    "inf energy (off)"
+   ]
+  },
+  {
+   "id": "497BF9528E83E64B",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "ZR Weapon No Overheat",
+    "ZL Weapon No Overheat",
+    "R Weapon No Overheat",
+    "L Weapon No Overheat",
+    "Max Iron",
+    "Max Sin",
+    "sin",
+    "ZL Weapon alt code",
+    "ZR Weapon alt code"
+   ]
+  }
+ ]
+}

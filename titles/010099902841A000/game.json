@@ -1,0 +1,19 @@
+{
+ "id": "010099902841A000",
+ "name": "BOMCAT",
+ "publisher": "Regista",
+ "released": "20260723",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A1C3134464886A6F",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "GameManager remainingTime",
+    "GameManager playerRest"
+   ]
+  }
+ ]
+}

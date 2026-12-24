@@ -1,0 +1,29 @@
+{
+ "id": "010094001DB1C000",
+ "name": "Turbo Kid",
+ "publisher": "Outerminds",
+ "released": "20250805",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "162182FD0AD92938",
+   "version": "1.0",
+   "cheats": 12,
+   "credits": "m",
+   "names": [
+    "Jump in Midair",
+    "Infinite Health",
+    "Max Scraps on Pickup",
+    "HP",
+    "Junk ZL+ZR",
+    "Moon Jump L+B Hover R",
+    " hover   up",
+    " fast",
+    "hp",
+    "hp off",
+    "coins 10k",
+    "coins 10k off"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "0100A73016576000",
+ "name": "Tinykin",
+ "publisher": "tinyBuild Games",
+ "released": "20220830",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "4E2AA28721AFF2C1",
+   "version": "1.1.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  },
+  {
+   "id": "ED8EC53AA035B196",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

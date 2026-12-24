@@ -1,0 +1,24 @@
+{
+ "id": "0100C5701A876000",
+ "name": "Roadwarden",
+ "publisher": "Assemble Entertainment",
+ "released": "20250825",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "71B007206E740458",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Vitality 4",
+    "Nourishment 4",
+    "Armor 3",
+    "Coins 250",
+    "Mana 5",
+    "Rations 9",
+    "Crossbow quarrels 9"
+   ]
+  }
+ ]
+}

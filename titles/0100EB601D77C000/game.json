@@ -1,0 +1,26 @@
+{
+ "id": "0100EB601D77C000",
+ "name": "Doll Explorer",
+ "publisher": "Waku Waku Games",
+ "released": "20240404",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "8551F33A28808C97",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Inf Power of Bonds",
+    "Max G",
+    "Max Weapon Lv",
+    "Inf Cost",
+    "Not Hungry",
+    "Inf Fine",
+    "Max Point"
+   ]
+  }
+ ]
+}

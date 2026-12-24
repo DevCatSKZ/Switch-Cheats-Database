@@ -1,0 +1,24 @@
+{
+ "id": "010018F021CB2000",
+ "name": "Lou's Lagoon",
+ "publisher": "Megabit Publishing",
+ "released": "20260827",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9808E5E4055A16A5",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "enable moonjump and hover",
+    " moonjump",
+    " hover",
+    " hold and move cursor to item and have qty 999",
+    "For info",
+    "has item",
+    "end"
+   ]
+  }
+ ]
+}

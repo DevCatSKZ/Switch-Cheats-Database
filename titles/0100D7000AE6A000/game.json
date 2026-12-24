@@ -1,0 +1,20 @@
+{
+ "id": "0100D7000AE6A000",
+ "name": "Star Story: The Horizon",
+ "publisher": "Forever Entertainment",
+ "released": "20180712",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "101279C95BF61B40",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Inf HP Jericoss",
+    "*Max Hp 20",
+    "*Guns 888"
+   ]
+  }
+ ]
+}

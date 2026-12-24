@@ -1,0 +1,32 @@
+{
+ "id": "0100F0700CD8E000",
+ "name": "Alvastia Chronicles",
+ "publisher": "KEMCO",
+ "released": "20190214",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "47F64E0A2EBFF34C",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max ATK",
+    "Max DEF",
+    "Max INT",
+    "Max SPD",
+    "Inf HP (2P)",
+    "Max ATK (2P)",
+    "Max DEF (2P)",
+    "Max INT (2P)",
+    "Max SPD (2P)",
+    "Inf HP (3P)",
+    "Max ATK (3P)",
+    "Max DEF (3P)",
+    "Max INT (3P)",
+    "Max SPD (3P)"
+   ]
+  }
+ ]
+}

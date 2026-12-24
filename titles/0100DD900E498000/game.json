@@ -1,0 +1,21 @@
+{
+ "id": "0100DD900E498000",
+ "name": "DOUBLE DRAGON Ⅱ: The Revenge",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20200416",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "6A71DC9407B10148",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf HP",
+    "Invincible (OFF:ZR & ZL)",
+    "Moon Jump (Hold R)"
+   ]
+  }
+ ]
+}

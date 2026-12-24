@@ -1,0 +1,20 @@
+{
+ "id": "01004C301D956000",
+ "name": "Apex Heroines",
+ "publisher": "Happy Player",
+ "released": "20240222",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DD5EE45AAAACB548",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Heart",
+    "Inf Skill"
+   ]
+  }
+ ]
+}

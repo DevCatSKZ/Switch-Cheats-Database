@@ -1,0 +1,34 @@
+{
+ "id": "01002C70149B4000",
+ "name": "Mayhem Brawler",
+ "publisher": "HERO CONCEPT",
+ "released": "20210819",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "833B93270803234E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*HP Jericoss",
+    "*Special",
+    "*HP Jericoss",
+    "*Special"
+   ]
+  },
+  {
+   "id": "9F158D0CDD74440B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*HP Jericoss",
+    "*Special",
+    "*Enemies No Attack",
+    "*HP Jericoss",
+    "*Special"
+   ]
+  }
+ ]
+}

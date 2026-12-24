@@ -1,0 +1,58 @@
+{
+ "id": "01002F0011DD4000",
+ "name": "HARDCORE MECHA",
+ "publisher": "Lightning Games",
+ "released": "20201015",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6100FC7C12FD8E47",
+   "version": null,
+   "cheats": 31,
+   "credits": null,
+   "names": [
+    "Master Code by Eiffel",
+    "9999 max health",
+    "9999 max energy",
+    "Invincible",
+    "9999 SkillPower (press X+A)",
+    "999 Ammo (press Y)",
+    "stage money (press + & -)",
+    "total money (press + & -)",
+    "Invincible",
+    "Invincible - cancel",
+    "stage money (press -)",
+    "total money",
+    "01# Invincible",
+    "Invincible (off)",
+    "02# Inf Boost",
+    "Inf Boost (off)",
+    "03# Inf Ammo",
+    "Inf Ammo (off)",
+    "04# Inf Melee Moves",
+    "Inf Melee Moves (off)",
+    "05# 99 Items",
+    "99 Items (off)",
+    "06# 7777777 Credits When Pickup",
+    "7777777 Credits (off)",
+    "07# Instant level 20",
+    "Instant level 20 (off)",
+    "life 220",
+    "boost 150",
+    "credits 1000000",
+    "Master Code",
+    "Master Code by Eiffel"
+   ]
+  },
+  {
+   "id": "B0A374EC18548849",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Life Energy MAX",
+    "Boost Energy MAX"
+   ]
+  }
+ ]
+}

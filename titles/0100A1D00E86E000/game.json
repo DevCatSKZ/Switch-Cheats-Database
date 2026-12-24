@@ -1,0 +1,28 @@
+{
+ "id": "0100A1D00E86E000",
+ "name": "魔界戦記ディスガイア４ Return",
+ "publisher": "日本一ソフトウェア",
+ "released": "20191031",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "9CD9F2F0034FDE6B",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Max HL",
+    "Max Customer Rank",
+    "Char 1-8 Max Mana",
+    "Char 1-8 Max HP",
+    "Char 1-8 Max SP",
+    "Char 1-8 Max ATK",
+    "Char 1-8 Max DEF",
+    "Char 1-8 Max INT",
+    "Char 1-8 Max HIT",
+    "Char 1-8 Max RES",
+    "Char 1-8 Max SPD"
+   ]
+  }
+ ]
+}

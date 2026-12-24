@@ -1,0 +1,18 @@
+{
+ "id": "0100D9500FC66000",
+ "name": "Apex Legends™",
+ "publisher": "Electronic Arts",
+ "released": "20210309",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "699FACA6F9EC8DE9",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "60FPS"
+   ]
+  }
+ ]
+}

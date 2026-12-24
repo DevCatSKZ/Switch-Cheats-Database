@@ -1,0 +1,25 @@
+{
+ "id": "010080B00AD66000",
+ "name": "Undertale",
+ "publisher": "8-4",
+ "released": "20180918",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "24DB41FCD513D080",
+   "version": "1.11",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "#01# Inf Coins",
+    "#02# Inf HP",
+    "#03# Lots of AT",
+    "#04# Lots of DF",
+    "Inf Coins",
+    "Inf HP",
+    "Lots of AT",
+    "Lots of DF"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "010050101127C000",
+ "name": "The Persistence",
+ "publisher": "Firesprite",
+ "released": "20200521",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4D1C7699D3FE0E32",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "o Infinite Health",
+    "o Infinite Dark Matter",
+    "o Infinite/Max Fab Chips",
+    "o Infinite/Max Stem Cells",
+    "o Infinite/Max Erubus Tokens",
+    "o Super Fast Run",
+    "o Normal Run"
+   ]
+  }
+ ]
+}

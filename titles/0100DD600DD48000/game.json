@@ -1,0 +1,22 @@
+{
+ "id": "0100DD600DD48000",
+ "name": "Stranger Things 3: The Game",
+ "publisher": "BonusXP",
+ "released": "20190704",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5DDDF2EC1683C444",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "#inf Inventory 1 (on)",
+    "#inf Inventory 1 (off)",
+    "No Damage 01",
+    "No Damage 01 (off)",
+    "cpu partner no damage"
+   ]
+  }
+ ]
+}

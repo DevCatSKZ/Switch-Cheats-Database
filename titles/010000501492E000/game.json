@@ -1,0 +1,35 @@
+{
+ "id": "010000501492E000",
+ "name": "The Last Dragon Slayer",
+ "publisher": "Ignatios Productions",
+ "released": "20230420",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "C8A261F5EF9CCB88",
+   "version": "1.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf Hp"
+   ]
+  },
+  {
+   "id": "D43CC23791BFF3E4",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "One Hit Kill (Must be enabled the HP cheat)",
+    "One Hit Kill (Must be enabled the HP cheat) Off",
+    "Energy Inf",
+    "Energy Inf Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

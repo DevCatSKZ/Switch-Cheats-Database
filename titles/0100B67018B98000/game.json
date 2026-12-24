@@ -1,0 +1,38 @@
+{
+ "id": "0100B67018B98000",
+ "name": "アーケードアーカイブス マーベルランド",
+ "publisher": "ハムスター",
+ "released": "20221215",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "EDB7D47483CD6F10",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Time",
+    "Select Starting Round(0=World 1 Area 1,14=Escape from Castle)",
+    "Invincibility",
+    "P1 Inf.Lives",
+    "P2 Inf.Lives",
+    "Original Code by ネオ•グランゾン"
+   ]
+  },
+  {
+   "id": "99E862C3E5C8B6C6",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Time",
+    "Invincibility",
+    "P1 Inf.Lives",
+    "P2 Inf.Lives",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

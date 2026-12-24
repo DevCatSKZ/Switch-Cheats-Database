@@ -1,0 +1,26 @@
+{
+ "id": "010079901C898000",
+ "name": "Legacy of Kain™ Soul Reaver 1&2 Remastered",
+ "publisher": "Aspyr",
+ "released": "20241210",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "468CB48665C6E82D",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "master",
+    "modue",
+    "data",
+    "hp sr1",
+    "hp sr1 asm",
+    "hp sr2",
+    "î‚¥ hp sr2 asm",
+    "Off enable",
+    " hp sr2 asm"
+   ]
+  }
+ ]
+}

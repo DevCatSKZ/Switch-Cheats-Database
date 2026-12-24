@@ -1,0 +1,25 @@
+{
+ "id": "01003A901A94E000",
+ "name": "7 Horizons",
+ "publisher": "REDDEER.GAMES",
+ "released": "20230602",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DCC5A9D6EE5BB7D8",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "A Moonjump",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

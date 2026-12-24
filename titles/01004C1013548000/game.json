@@ -1,0 +1,45 @@
+{
+ "id": "01004C1013548000",
+ "name": "Apple Knight",
+ "publisher": "Limitless",
+ "released": "20210909",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "769F21BB2405DB89",
+   "version": "2.2.6",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Double Jumps",
+    "Inf. Health",
+    "Inf. Abilities",
+    "All Chests Found (AMS only)",
+    "Inf. Lives",
+    "Max Money",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "DF94E49FD45C0188",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Double Jumps",
+    "Inf. Health",
+    "Inf. Abilities",
+    "All Chests Found (AMS only)",
+    "Inf. Lives",
+    "Max Money",
+    "Credits: crazy_p",
+    "Apple",
+    "Heart",
+    "Coins",
+    "Moon jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100EAF00E32E000",
+ "name": "Bacon Man: An Adventure",
+ "publisher": "Skymap Games",
+ "released": "20200929",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3FF8FE0CCFB2348B",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Inf SP",
+    "Max POW",
+    "Max Gold",
+    "Invincible",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "0100623017A58000",
+ "name": "Alan Wake Remastered",
+ "publisher": "Epic Games",
+ "released": "20221020",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6520258D00AEA915",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "hp",
+    "99 Bullets",
+    "no Reload",
+    "Flash L",
+    "999 Flash L",
+    "shootgun no reload",
+    "99 shootgun bullets",
+    "60 FPS",
+    "60 FPS alternative"
+   ]
+  },
+  {
+   "id": "E3D4C44D41E65899",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS",
+    "60 FPS alternative",
+    "30 FPS alternative",
+    "hp",
+    "99 Bullets",
+    "no Reload",
+    "Flash L",
+    "shootgun no reload",
+    "99 shootgun bullets"
+   ]
+  }
+ ]
+}

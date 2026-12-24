@@ -1,0 +1,68 @@
+{
+ "id": "01007E100456C000",
+ "name": "Guacamelee! 2",
+ "publisher": "DrinkBox Studios",
+ "released": "20181210",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "536E86A461401F9F",
+   "version": "1.1.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP v101",
+    "P1 Infinite Super",
+    "P2 Infinite HP",
+    "P2 Infinite Super",
+    "P3 Infinite HP",
+    "P3 Infinite Super",
+    "P4 Infinite HP",
+    "P4 Infinite Super",
+    "Max Coins",
+    "99999 money",
+    "P1 Infinite HP"
+   ]
+  },
+  {
+   "id": "09B0D1846CC99974",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP v100",
+    "P1 Infinite Super",
+    "P2 Infinite HP",
+    "P2 Infinite Super",
+    "P3 Infinite HP",
+    "P3 Infinite Super",
+    "P4 Infinite HP",
+    "P4 Infinite Super",
+    "99999 Coins",
+    "99999 money"
+   ]
+  },
+  {
+   "id": "FBE5462B68407E75",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "99999 Coins",
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P2 Infinite HP",
+    "P2 Infinite Super",
+    "P3 Infinite HP",
+    "P3 Infinite Super",
+    "P4 Infinite HP",
+    "P4 Infinite Super",
+    "Infinite Jump",
+    "Timer at 20 secs",
+    "Timer at 49 secs",
+    "Infinite Jump B button",
+    "99999 money"
+   ]
+  }
+ ]
+}

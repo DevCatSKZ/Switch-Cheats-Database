@@ -1,0 +1,23 @@
+{
+ "id": "0100DE70085E8000",
+ "name": "Outlast 2",
+ "publisher": "Red Barrels",
+ "released": "20180327",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F18ACDA7A11CB287",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "battery full",
+    "battery off",
+    "badage 4",
+    "badage off"
+   ]
+  }
+ ]
+}

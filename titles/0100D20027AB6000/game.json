@@ -1,0 +1,25 @@
+{
+ "id": "0100D20027AB6000",
+ "name": "亰都幻都 -櫻花幻舞-",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20260716",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "45BFC9E681BE8A02",
+   "version": "1.0.3",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "hero hack enable",
+    "hp full",
+    "atk 10000",
+    "For info",
+    "money",
+    "all hp",
+    "end"
+   ]
+  }
+ ]
+}

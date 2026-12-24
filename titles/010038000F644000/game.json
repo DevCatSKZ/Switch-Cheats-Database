@@ -1,0 +1,39 @@
+{
+ "id": "010038000F644000",
+ "name": "LA-MULANA 2",
+ "publisher": "NIS America",
+ "released": "20200317",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "582B12EA6FC34845",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Walk through Walls (Hold ZR)",
+    "Invincible",
+    "Coin MAX",
+    "Weight MAX",
+    "Gold Coins Unlimited",
+    "Brown Stones Unlimited"
+   ]
+  },
+  {
+   "id": "C22C6B213D9F9C40",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Walk through Walls (Hold ZR)",
+    "Invincible",
+    "Coin MAX",
+    "Weight MAX"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "010016A0252C4000",
+ "name": "Night Swarm",
+ "publisher": "NAISU",
+ "released": "20260528",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "19B3877DD7FF4AD4",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hp=hp max",
+    "PlayerBehaviour collectRange 100",
+    "PlayerBehaviour _isImperviousCounter 1000",
+    "PlayerBehaviour xpBoost 5",
+    "currency multiplier 32",
+    "For info",
+    "Hp _currentHp",
+    "PlayerBehaviour experience",
+    "end"
+   ]
+  }
+ ]
+}

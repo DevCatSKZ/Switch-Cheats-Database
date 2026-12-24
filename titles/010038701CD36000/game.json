@@ -1,0 +1,20 @@
+{
+ "id": "010038701CD36000",
+ "name": "Dreamcutter",
+ "publisher": "eastasiasoft",
+ "released": "20240202",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "1A1EA3EEEDF3AA7F",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "coins 8000",
+    " hp 8000",
+    "Off enable"
+   ]
+  }
+ ]
+}

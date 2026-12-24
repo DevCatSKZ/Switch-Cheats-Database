@@ -1,0 +1,20 @@
+{
+ "id": "0100DA000D71A000",
+ "name": "Straimium Immortaly",
+ "publisher": "Digerati",
+ "released": "20191225",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "1CC83AEA9778D972",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Special Fire",
+    "Inf Heart",
+    "Quick Ninja Power"
+   ]
+  }
+ ]
+}

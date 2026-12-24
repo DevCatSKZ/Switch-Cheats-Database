@@ -1,0 +1,21 @@
+{
+ "id": "010009400DD38000",
+ "name": "룬 팩토리 4 스페셜",
+ "publisher": "SEGA",
+ "released": "20191205",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "2CEC14B73753CF62",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf. PP",
+    "Inf. Stone",
+    "Inf. Money",
+    "Inf. Lumber"
+   ]
+  }
+ ]
+}

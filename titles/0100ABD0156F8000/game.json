@@ -1,0 +1,20 @@
+{
+ "id": "0100ABD0156F8000",
+ "name": "Company of Heroes Collection",
+ "publisher": "Feral Interactive",
+ "released": "20231012",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F2C994AB5CA5A756",
+   "version": null,
+   "cheats": 3,
+   "credits": "Company of Heroes Collection 1.5_66915 TID: 0100ABD0156F8000 BID: F2C994AB5CA5A756",
+   "names": [
+    "Restore",
+    "Resources 999999",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

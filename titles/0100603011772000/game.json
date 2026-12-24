@@ -1,0 +1,21 @@
+{
+ "id": "0100603011772000",
+ "name": "Azur Lane: Crosswave (JP)",
+ "publisher": "アイディアファクトリー",
+ "released": "20200917",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "8003A997EAAD2A11",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Money/A Point Max",
+    "Drop Item Max",
+    "Inf HP",
+    "Max Status"
+   ]
+  }
+ ]
+}

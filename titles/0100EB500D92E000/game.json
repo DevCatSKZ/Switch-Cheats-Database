@@ -1,0 +1,50 @@
+{
+ "id": "0100EB500D92E000",
+ "name": "GROOVE COASTER WAI WAI PARTY!!!!",
+ "publisher": "TAITO",
+ "released": "20191114",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "CFB78C2488245FF6",
+   "version": "1.0.22",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Cheats by tomswitch v0",
+    "Off enable",
+    "no miss",
+    "coin x4"
+   ]
+  },
+  {
+   "id": "2C0A1EF7F60C432E",
+   "version": "1.0.19",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by tomswitch v0",
+    "Off enable",
+    "max coins",
+    "no miss",
+    "coin x4"
+   ]
+  },
+  {
+   "id": "5E462A2E7FA7136C",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Max GROOVE",
+    "Max Life",
+    "Max Score",
+    "Max Chain",
+    "Miss 0",
+    "Max Good",
+    "Max Cool",
+    "Max Great"
+   ]
+  }
+ ]
+}

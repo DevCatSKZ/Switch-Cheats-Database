@@ -1,0 +1,22 @@
+{
+ "id": "01008DF00B78E000",
+ "name": "Gunbrick: Reloaded",
+ "publisher": "Nitrome",
+ "released": "20200409",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5D956D4949715A4E",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Walk through Walls (Hold ZL)",
+    "Moon Jump (Hold B)",
+    "Invincible (Only bullets are valid)",
+    "3D Walk through Walls (Hold ZL)",
+    "3D Moon Jump (Hold B)"
+   ]
+  }
+ ]
+}

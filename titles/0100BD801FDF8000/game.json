@@ -1,0 +1,24 @@
+{
+ "id": "0100BD801FDF8000",
+ "name": "Kamikaze Lassplanes",
+ "publisher": "Crunching Koalas",
+ "released": "20250307",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "78D000E719B86266",
+   "version": "1.3.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "life no dec",
+    " beam ready",
+    "hp full",
+    "weapon level 5",
+    " autoAimActive",
+    " fast shooting",
+    "Off enable"
+   ]
+  }
+ ]
+}

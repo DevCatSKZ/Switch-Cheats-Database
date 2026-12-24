@@ -1,0 +1,27 @@
+{
+ "id": "010020F014DBE000",
+ "name": "Sherlock Holmes: The Devil’s Daughter",
+ "publisher": "Frogwares",
+ "released": "20220407",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "2B37ED2A971948F3",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "480p Locked",
+    "540p Locked",
+    "648p Locked",
+    "720p Locked",
+    "810p Locked",
+    "900p Locked",
+    "1080p Locked",
+    "Disable Resolution Lock(Re-enable D RES)"
+   ]
+  }
+ ]
+}

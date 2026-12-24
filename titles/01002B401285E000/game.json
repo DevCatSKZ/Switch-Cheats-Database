@@ -1,0 +1,37 @@
+{
+ "id": "01002B401285E000",
+ "name": "Asterix & Obelix: Slap them All!",
+ "publisher": "Microids",
+ "released": "20211202",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BCC166A5D45BE1A0",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "HP full off",
+    "ZR HP full"
+   ]
+  },
+  {
+   "id": "D136486BD8BA89E2",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

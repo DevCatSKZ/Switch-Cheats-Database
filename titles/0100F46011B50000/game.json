@@ -1,0 +1,21 @@
+{
+ "id": "0100F46011B50000",
+ "name": "Asterix & Obelix XXL: Romastered",
+ "publisher": "Microids",
+ "released": "20201022",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AD1D1E92D1BD38D5",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Moon Jump 2P",
+    "Inf Life",
+    "Inf Combo (Hold ZL)"
+   ]
+  }
+ ]
+}

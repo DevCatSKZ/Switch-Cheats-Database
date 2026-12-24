@@ -1,0 +1,24 @@
+{
+ "id": "0100E1402792A000",
+ "name": "Verho - Curse of Faces",
+ "publisher": "CobraTekku Games",
+ "released": "20260730",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "A59441C82FE72733",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "off cheat",
+    " hover  move up",
+    " move faster",
+    "hp full",
+    "Progress gold",
+    "Progress currentExp",
+    "Progress health"
+   ]
+  }
+ ]
+}

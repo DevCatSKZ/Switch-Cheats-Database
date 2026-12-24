@@ -1,0 +1,21 @@
+{
+ "id": "0100E07006C84000",
+ "name": "Earth Atlantis",
+ "publisher": "Headup Games",
+ "released": "20171005",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5AB9630ECF782342",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Speed UP",
+    "Power UP"
+   ]
+  }
+ ]
+}

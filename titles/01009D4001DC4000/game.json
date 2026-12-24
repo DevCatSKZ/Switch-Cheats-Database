@@ -1,0 +1,21 @@
+{
+ "id": "01009D4001DC4000",
+ "name": "ACA NEOGEO WORLD HEROES PERFECT",
+ "publisher": "HAMSTER",
+ "released": "20170309",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "CE31F943F1E25699",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Maximum Power",
+    "P2 NO HP",
+    "P2 NO Maximum Power"
+   ]
+  }
+ ]
+}

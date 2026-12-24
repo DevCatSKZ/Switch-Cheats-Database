@@ -1,0 +1,23 @@
+{
+ "id": "010042100BAA6000",
+ "name": "Valthirian Arc: Hero School Story",
+ "publisher": "PQube",
+ "released": "20181002",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "27214FD55A2C6C4B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Max ATK/DEF",
+    "Inf MP",
+    "Inf HP",
+    "Max Money",
+    "Max DEX/LCK"
+   ]
+  }
+ ]
+}

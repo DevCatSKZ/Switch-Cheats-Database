@@ -1,0 +1,49 @@
+{
+ "id": "010083100B5CA000",
+ "name": "Sky Force Anniversary",
+ "publisher": "Infinite Dreams",
+ "released": "20181108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "883F60906915D348",
+   "version": "1.0.1",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "P1 Infinite Health",
+    "P2 Infinite Health",
+    "Infinite Laser pointer",
+    "Infinite Stars",
+    "Infinite Mega Bombs",
+    "Infinite Shields",
+    "No Damage on",
+    "No Damage off",
+    "No Damage Off",
+    "Start with full Laser",
+    "Start with full  Lasers",
+    "No Damage On",
+    "Stars",
+    "Start with full  MegaBombs",
+    "Start with full  Shield",
+    "Stars",
+    "Start with full Shield",
+    "Start with full Mega Bombs"
+   ]
+  },
+  {
+   "id": "5AF4DDBEC5670D4A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Health",
+    "P2 Infinite Health",
+    "Infinite Laser pointer",
+    "Infinite Stars",
+    "Infinite Mega Bombs",
+    "Infinite Shields"
+   ]
+  }
+ ]
+}

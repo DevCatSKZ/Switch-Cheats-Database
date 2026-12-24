@@ -1,0 +1,25 @@
+{
+ "id": "010021701C45E000",
+ "name": "DRAGON QUEST VII Reimagined Demo",
+ "publisher": "SQUARE ENIX",
+ "released": null,
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7EBC493F993AED1D",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch v0",
+    "Off enable",
+    "hp mp 500",
+    "damage x4",
+    "exp x4",
+    "coin 10000 on update",
+    "have max qty",
+    "pointer to coins"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "010069A010606000",
+ "name": "Arkham Horror: Mother's Embrace",
+ "publisher": "Twin Sails",
+ "released": "20210323",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3B60E2E7E6D1F348",
+   "version": "1.0.0",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "DpadLeft to refresh Charactor pointers",
+    "Item no decrease",
+    "bullet no decrease",
+    "P1 HP",
+    "P1 HP max",
+    "P1 Sanity",
+    "P1 Sanity max",
+    "P2 HP",
+    "P2 HP max",
+    "P2 Sanity",
+    "P2 Sanity max",
+    "P3 HP",
+    "P3 HP max",
+    "P3 Sanity",
+    "P3 Sanity max",
+    "DPADLEFT TO REFRESH CHARACTOR POINTERS",
+    "DPADLEFT TO REFRESH CHARACTOR POINTERS",
+    "DpadLeft to refresh Charactor pointers"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100DC2020C50000",
+ "name": "Call Of Sentinels",
+ "publisher": "OverGamez",
+ "released": "20250215",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "4A64A3713EEA60CA",
+   "version": "1.0.1.7",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Cipher off",
+    "hp hack enable",
+    "hero hp full on hit",
+    "one hit kill",
+    "inf dash",
+    "have 1m coins",
+    "Off enable"
+   ]
+  }
+ ]
+}

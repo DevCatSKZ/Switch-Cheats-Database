@@ -1,0 +1,24 @@
+{
+ "id": "010022D0089AE000",
+ "name": "Labyrinth of the Witch",
+ "publisher": "ORANGE CUBE",
+ "released": "20191114",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5FC92359462FAD47",
+   "version": "1.3.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Hunger No Decrease",
+    "Hunger No Decrease Off",
+    "Arrows Inf",
+    "Arrows Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

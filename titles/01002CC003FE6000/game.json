@@ -1,0 +1,41 @@
+{
+ "id": "01002CC003FE6000",
+ "name": "Starlink: Battle for Atlas™ Digital Edition",
+ "publisher": "Ubisoft",
+ "released": "20181016",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "13C816F2A273653C",
+   "version": "1.0.6",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "01# Inf Health",
+    "02# inf Energy",
+    "03# Exp Multiplier",
+    "04# Weapons No Cooldown",
+    "05# get 99 Skillpoints",
+    "06# Always Special",
+    "07# Currency Multiplier"
+   ]
+  },
+  {
+   "id": "630DC5DE0776E6E8",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Inf Energy",
+    "03# Left Gun No Cooldown",
+    "04# Right Gun No Cooldown",
+    "05# Inf Money",
+    "06# Inf Nova",
+    "07# Inf Crimson"
+   ]
+  }
+ ]
+}

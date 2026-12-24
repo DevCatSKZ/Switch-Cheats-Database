@@ -1,0 +1,37 @@
+{
+ "id": "01005AF004DBC000",
+ "name": "ACA NeoGeo: Zed Blade",
+ "publisher": "HAMSTER",
+ "released": "20170831",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "CC39C06BF1194EB6",
+   "version": "1.0.0",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Max Power",
+    "P1 Infinite Bombs",
+    "P1 has H Bomb",
+    "P1 Invincible",
+    "P2 Infinite Lives",
+    "P2 Max Power",
+    "P2 Infinite Bombs",
+    "P2 has H Bomb",
+    "P2 Invincible",
+    "P2 Invincible",
+    "P1 has H Bomb",
+    "P1 Infinite Bombs",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P1 Infinite Lives",
+    "P1 Max Power",
+    "P1 Invincible",
+    "P2 has H Bomb",
+    "P2 Max Power"
+   ]
+  }
+ ]
+}

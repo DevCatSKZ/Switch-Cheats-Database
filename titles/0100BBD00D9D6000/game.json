@@ -1,0 +1,22 @@
+{
+ "id": "0100BBD00D9D6000",
+ "name": "The Pyraplex",
+ "publisher": "Kairosoft",
+ "released": "20190808",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BF59A5D4241B924E",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf Stone",
+    "Inf Heart",
+    "Max Item",
+    "Max Status (1-7)"
+   ]
+  }
+ ]
+}

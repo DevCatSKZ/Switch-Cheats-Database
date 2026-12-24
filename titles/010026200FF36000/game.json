@@ -1,0 +1,22 @@
+{
+ "id": "010026200FF36000",
+ "name": "Jets'n'Guns",
+ "publisher": "Rake in Grass",
+ "released": "20191216",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "49B81BB7A4A30917",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "99999999",
+    "*Inf Hp",
+    "*No Overheat",
+    "*Inf Hp 88888",
+    "Invulnerable"
+   ]
+  }
+ ]
+}

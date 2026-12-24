@@ -1,0 +1,21 @@
+{
+ "id": "01001C801E82C000",
+ "name": "RetroRealms",
+ "publisher": "Boss Team Games",
+ "released": "20241018",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F6528E5CF4D52569",
+   "version": "1.0.892068",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "money x16",
+    "heart",
+    "bar"
+   ]
+  }
+ ]
+}

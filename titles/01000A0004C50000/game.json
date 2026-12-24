@@ -1,0 +1,18 @@
+{
+ "id": "01000A0004C50000",
+ "name": "FLASHBACK™",
+ "publisher": "Microids",
+ "released": "20180731",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4427C1B4902C4449",
+   "version": "1.0.3",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "shield"
+   ]
+  }
+ ]
+}

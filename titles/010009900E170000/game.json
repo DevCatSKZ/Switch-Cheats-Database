@@ -1,0 +1,24 @@
+{
+ "id": "010009900E170000",
+ "name": "ボイド・テラリウム",
+ "publisher": "日本一ソフトウェア",
+ "released": "20200123",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4A40B29138017EE8",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf EN",
+    "ATK Max",
+    "DEF Max",
+    "ETC Max",
+    "Toriko Satiety",
+    "Toriko Pollution 0%"
+   ]
+  }
+ ]
+}

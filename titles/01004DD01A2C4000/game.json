@@ -1,0 +1,21 @@
+{
+ "id": "01004DD01A2C4000",
+ "name": "Bleak Sword DX",
+ "publisher": "Devolver Digital",
+ "released": "20230608",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "56CA7A237771DDB6",
+   "version": "1.01",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "master code",
+    " hp no dec",
+    "  fill hp",
+    " stm no dec"
+   ]
+  }
+ ]
+}

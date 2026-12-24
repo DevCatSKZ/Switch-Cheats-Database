@@ -1,0 +1,23 @@
+{
+ "id": "010013F009B88000",
+ "name": "Xeno Crisis",
+ "publisher": "Bitmap Bureau",
+ "released": "20191028",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2AD00F3D29D8674F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Speed Up",
+    "Walk through Walls (Hold ZR)",
+    "MAX Power",
+    "Walk through Walls (Hold ZR)",
+    "Weapon Change (Up or Right or Down or Left & A  Up or Right or Down or Left & B )"
+   ]
+  }
+ ]
+}

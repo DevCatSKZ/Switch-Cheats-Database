@@ -1,0 +1,23 @@
+{
+ "id": "0100ED401918A000",
+ "name": "Sea Horizon",
+ "publisher": "eastasiasoft",
+ "released": "20221020",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CE013D6A859D0911",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Food",
+    "Inf HP (Field)",
+    "Inf HP (Battle)",
+    "Inf Block",
+    "Inf Command",
+    "Always My Turn"
+   ]
+  }
+ ]
+}

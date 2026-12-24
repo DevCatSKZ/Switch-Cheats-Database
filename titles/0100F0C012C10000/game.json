@@ -1,0 +1,30 @@
+{
+ "id": "0100F0C012C10000",
+ "name": "Space Invaders Forever",
+ "publisher": "ININ Games",
+ "released": "20201215",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2E9D4A761AB93843",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Both Modes - Inf Lives ON",
+    "Both Modes - Inf Lives ON",
+    "Arcade Mode - Inf Lives ON",
+    "Arcade Mode - Inf Lives OFF",
+    "Free Play - Inf Lives ON",
+    "Free Play - Inf Lives OFF",
+    "Master code",
+    "Y ShotType BombL",
+    "X ShotType LaserL",
+    "B ShotType TLaser",
+    "MASTER CODE",
+    "MASTER CODE",
+    "Master code"
+   ]
+  }
+ ]
+}

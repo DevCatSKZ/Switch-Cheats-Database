@@ -1,0 +1,370 @@
+# FINAL FANTASY RESONANCE
+
+**Title ID:** `0100606026F12000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `84E182F72EE1DA4F` | 1.0.1 | 335 | [cheats/84E182F72EE1DA4F.txt](cheats/84E182F72EE1DA4F.txt) |
+| `DD0DC94DA6F6E6D7` | 1.0.0 | 11 | [cheats/DD0DC94DA6F6E6D7.txt](cheats/DD0DC94DA6F6E6D7.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 84E182F72EE1DA4F (v1.0.1)
+
+<details><summary>335 cheats</summary>
+
+- Master Code
+- Player
+- ♯ 1. Infinite HP
+- ♯ 2. Infinite MP
+- ♯ 3. Full Limit Gauge
+- ♯ 4a Player Speed 2x
+- ♯ 4b Player Speed 3x
+- Player end
+- Battle
+- ♯ 5. Instant Break
+- ♯ 6. One-Punch Man (OHK)
+- ♯ 7a Damage 2x
+- ♯ 7b Damage 5x
+- ♯ 7c Damage 10x
+- ♯ 8. No Random Encounters
+- ♯ 9. Always Flee
+- ♯10a Encounter Rate 0.25x
+- ♯10b Encounter Rate 0.5x
+- ♯10c Encounter Rate 2x
+- ♯10d Encounter Rate 3x
+- ♯10e Encounter Rate 4x
+- Battle end
+- Money
+- ♯11. Gil 8008135
+- ♯12a Battle Gil 2x
+- ♯12b Battle Gil 5x
+- ♯12c Battle Gil 10x
+- Money end
+- Rewards
+- ♯13. Max EXP
+- ♯14. Max Items
+- ♯15. 100% Drop Rate
+- ♯16a Battle EXP 2x
+- ♯16b Battle EXP 5x
+- ♯16c Battle EXP 10x
+- ♯17a Enemy Drops Elixir
+- ♯17b Enemy Drops Megalixir
+- ♯17c Enemy Drops Phoenix Down
+- ♯17d Enemy Drops Turbo Ether
+- ♯17e Enemy Drops Excalibur
+- ♯17f Enemy Drops Crystal Armor
+- ♯17g Enemy Drops Genji Armor
+- ♯17h Enemy Drops Ribbon
+- ♯17i Enemy Drops Super Ribbon
+- ♯17j Enemy Drops Ultima Reactor
+- Rewards end
+- Speed
+- ♯18a Game Speed 0.5x (Stays After Unticking)
+- ♯18b Game Speed 1x
+- ♯18c Game Speed 2x (Stays After Unticking)
+- ♯18d Game Speed 3x (Stays After Unticking)
+- ♯18e Game Speed 4x (Stays After Unticking)
+- ♯18f Game Speed 5x (Stays After Unticking)
+- Speed end
+- Unlocks
+- ♯19. Unlock All Party Members (Stays After Unticking)
+- ♯20. Unlock All Visions (Stays After Unticking)
+- ♯21. Max Vision Ranks and Awakening (Stays After Unticking)
+- ♯22. Unlock All Summons
+- ♯23. Unlock All World Map Locations
+- ♯24. Unlock Fast Travel
+- ♯25. Fast Travel During Story Events
+- Unlocks end
+- - khuong ツ -
+- Master Code
+- ♯ 1. Infinite HP
+- ♯ 2. Infinite MP
+- ♯ 3. Full Limit Gauge
+- ♯ 4a Ability AP Limit +50
+- ♯ 4b Ability AP Limit +100
+- ♯ 4c Ability AP Limit +250
+- ♯ 4d Ability AP Limit +999
+- ♯ 5a Player Speed 1x
+- ♯ 5b Player Speed 2x (Stays After Unticking)
+- ♯ 5c Player Speed 3x (Stays After Unticking)
+- ♯ 6. Instant Break
+- ♯ 7. One-Punch Man (OHK)
+- ♯ 8a Damage 2x
+- ♯ 8b Damage 5x
+- ♯ 8c Damage 10x
+- ♯ 9. No Random Encounters
+- ♯10. Instant Encounter (Hold L3+R3)
+- ♯11. Always Flee
+- ♯12a Encounter Rate 0.25x
+- ♯12b Encounter Rate 0.5x
+- ♯12c Encounter Rate 2x
+- ♯12d Encounter Rate 3x
+- ♯12e Encounter Rate 4x
+- ♯13. Gil 8008135
+- ♯14a Battle Gil 2x
+- ♯14b Battle Gil 5x
+- ♯14c Battle Gil 10x
+- ♯15. Max EXP
+- ♯16. Max Items
+- ♯17. 100% Drop Rate
+- ♯18a Battle EXP 2x
+- ♯18b Battle EXP 5x
+- ♯18c Battle EXP 10x
+- ♯19a Battle MRP 2x
+- ♯19b Battle MRP 5x
+- ♯19c Battle MRP 10x
+- ♯20a Enemy Drops Elixir
+- ♯20b Enemy Drops Megalixir
+- ♯20c Enemy Drops Phoenix Down
+- ♯20d Enemy Drops Turbo Ether
+- ♯20e Enemy Drops Excalibur
+- ♯20f Enemy Drops Crystal Armor
+- ♯20g Enemy Drops Genji Armor
+- ♯20h Enemy Drops Ribbon
+- ♯20i Enemy Drops Super Ribbon
+- ♯20j Enemy Drops Ultima Reactor
+- ♯21a Game Speed 0.5x (Stays After Unticking)
+- ♯21b Game Speed 1x
+- ♯21c Game Speed 2x (Stays After Unticking)
+- ♯21d Game Speed 3x (Stays After Unticking)
+- ♯21e Game Speed 4x (Stays After Unticking)
+- ♯21f Game Speed 5x (Stays After Unticking)
+- ♯22. Unlock All Party Members (Stays After Unticking)
+- ♯23. Unlock All Visions (Stays After Unticking)
+- ♯24. Max Vision Ranks and Awakening (Stays After Unticking)
+- ♯25. Unlock All Summons
+- ♯26. Unlock All World Map Locations
+- ♯27. Unlock Fast Travel
+- ♯28. Fast Travel During Story Events
+- Pre Order
+- Enemy Drops Knights Greatsword (ID 10130)
+- Enemy Drops Chestplate of Preparation (ID 11034)
+- Enemy Drops Blessed Cuirass (ID 11035)
+- Enemy Drops Mastery Ring (ID 12090)
+- Enemy Drops Magitek Armor Key (ID 29500)
+- Enemy Drops Archwitchs Grimoire (ID 29510)
+- Enemy Drops Magitek Airship Passkey (ID 29520)
+- Pre Order
+- MASTER RESTORE/OFF CODE ENABLE
+- HP Not Decrease
+- MP Not Decrease
+- Inf HP Full (After Turn)
+- Inf MP Full (After Turn)
+- Full Limit Gauge
+- Get Limit Burst Full
+- Instant Break For Enemy
+- One Hit Kill Enemy
+- 100% Drop Rate Always
+- Always Flee Success
+- Money 1M (View Menu)
+- Maximum Money (Use/Get/Buy/Sell)
+- Al Exist Have Item = 80 Qty (View Menu)
+- Get Item Max Qty
+- Item Not Decrease (Use/Drop/Equip/Sell)
+- Max/Infinite AP (Ability Equip Capacity = 999)
+- Use AP Not Decrease (Equip Abilities Cost 0 AP)
+- No Random Encounter
+- No Random Encounter (Hold R3 For Encounters)
+- Get Money x2
+- Get Money x4
+- Get Money x8
+- Get Money x16
+- Get Money x32
+- Get Money x64
+- Get Money x128
+- Get Item x2
+- Get Item x4
+- Get Item x8
+- Get Item x16
+- Get Item x32
+- Get Item x64
+- Get Item x128
+- Damage Enemy x2
+- Damage Enemy x4
+- Damage Enemy x8
+- Damage Enemy x16
+- Damage Enemy x32
+- Damage Enemy x64
+- Damage Enemy x128
+- EXP Visions' Mastery Point (MR) Rank x2
+- EXP Visions' Mastery Point (MR) Rank x4
+- EXP Visions' Mastery Point (MR) Rank x8
+- EXP Visions' Mastery Point (MR) Rank x16
+- EXP Visions' Mastery Point (MR) Rank x32
+- EXP Visions' Mastery Point (MR) Rank x64
+- EXP Visions' Mastery Point (MR) Rank x128
+- Battle EXP Multi x2 (After Battle)
+- Battle EXP Multi x4 (After Battle)
+- Battle EXP Multi x8 (After Battle)
+- Battle EXP Multi x16 (After Battle)
+- Battle EXP Multi x32 (After Battle)
+- Battle EXP Multi x64 (After Battle)
+- Battle EXP Multi x128 (After Battle)
+- Get Player EXP x2 (Reward Battle)
+- Get Player EXP x4 (Reward Battle)
+- Get Player EXP x8 (Reward Battle)
+- Get Player EXP x16 (Reward Battle)
+- Get Player EXP x32 (Reward Battle)
+- Get Player EXP x64 (Reward Battle)
+- Get Player EXP x128 (Reward Battle)
+- Movement Speed x2
+- Movement Speed x4
+- Unlock All Party Members (Permanent)
+- Unlock All Visions (Permanent)
+- Max Vision Ranks and Awakening (Permanent)
+- Unlock All Summons
+- Unlock All World Map Locations
+- Unlock Fast Travel
+- Fast Travel During Story Events
+- HP and one-hit kill
+- Full HP (party)
+- One-hit kill off (default)
+- One-hit kill on
+- HP and one-hit kill end
+- Full MP (party)
+- Full limit gauge at battle start (party)
+- Full limit gauge on gain (party)
+- Escape always allowed
+- EXP multiplier
+- EXP multiplier hook
+- EXP x1 (default)
+- EXP x2
+- EXP x4
+- EXP x10
+- EXP multiplier end
+- Gil multiplier
+- Gil multiplier hook
+- Gil earned x1 (default)
+- Gil earned x2
+- Gil earned x4
+- Gil earned x10
+- Gil multiplier end
+- MR points multiplier
+- MR points multiplier hook
+- MR points x1 (default)
+- MR points x2
+- MR points x4
+- MR points x10
+- MR points multiplier end
+- Damage dealt multiplier
+- Damage dealt multiplier hook
+- Damage dealt x1 (default)
+- Damage dealt x2
+- Damage dealt x10
+- Damage dealt x100
+- Damage dealt multiplier end
+- Damage taken multiplier
+- Damage taken multiplier hook
+- Damage taken x1 (default)
+- Damage taken x0.5
+- Damage taken none
+- Damage taken multiplier end
+- Damage cap 99999
+- Damage cap 99999 (party)
+- Damage cap 99999 (party) second function
+- Damage cap 99999 end
+- Movement
+- Encounter rate
+- Encounter rate hook
+- Encounter rate x1 (default)
+- Encounter rate none
+- Encounter rate x0.5
+- Encounter rate x2
+- Encounter rate x4
+- Encounter rate immediate
+- Encounter rate end
+- Move speed
+- Move speed hook
+- Move speed x1 (default)
+- Move speed x1.5
+- Move speed x2
+- Move speed x3
+- Move speed end
+- Teleport
+- Teleport capture (player)
+- Teleport map hook
+- Teleport to map cursor (ZR+X)
+- Teleport end
+- Moon jump hook
+- Moon jump (hold ZL+B)
+- Movement end
+- Item count
+- Item quantity
+- Item quantity = 100 (default)
+- Item quantity = 9
+- Item count end
+- Gil hook
+- Gil = 1000000 (default)
+- Gil = 9999999
+- code cave
+- Full HP (party)
+- Full HP (party) (off)
+- Full MP (party)
+- Full MP (party) (off)
+- Item quantity
+- Item quantity (off)
+- EXP multiplier hook
+- EXP multiplier hook (off)
+- Gil multiplier hook
+- Gil multiplier hook (off)
+- MR points multiplier hook
+- MR points multiplier hook (off)
+- Damage dealt multiplier hook
+- Damage dealt multiplier hook (off)
+- Damage taken multiplier hook
+- Damage taken multiplier hook (off)
+- Damage cap 99999 (party)
+- Damage cap 99999 (party) (off)
+- Damage cap 99999 (party) second function
+- Damage cap 99999 (party) second function (off)
+- Escape always allowed
+- Escape always allowed (off)
+- Full limit gauge on gain (party)
+- Full limit gauge on gain (party) (off)
+- Encounter rate hook
+- Encounter rate hook (off)
+- Move speed hook
+- Move speed hook (off)
+- Full limit gauge at battle start (party)
+- Full limit gauge at battle start (party) (off)
+- Teleport map hook
+- Teleport map hook (off)
+- Teleport capture (player)
+- Teleport capture (player) (off)
+- Moon jump hook
+- Moon jump hook (off)
+- Gil hook
+- Gil hook (off)
+- code cave end
+- Damage dealt x3
+- Item quantity = 50
+- Gil
+- Save anywhere
+- Give item hook (needed by Give cheats)
+- Gil
+- Gil (off)
+- Save anywhere
+- Save anywhere (off)
+- Give item hook (needed by Give cheats)
+- Give item hook (needed by Give cheats) (off)
+
+</details>
+
+## DD0DC94DA6F6E6D7 (v1.0.0)
+
+<details><summary>11 cheats</summary>
+
+- off cheat
+- hp full
+-  Enemy hp = 5 to enable kill
+-  hold while loading battle ohk
+- mp full
+-  qty 100
+- gold 1M
+- level cap 99
+- level cap 15 restore
+- vision MR cap 99
+- vision MR cap 5 restore
+
+</details>

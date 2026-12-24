@@ -1,0 +1,21 @@
+{
+ "id": "0100D1501ABAE000",
+ "name": "SOUTH PARK: SNOW DAY!",
+ "publisher": "THQ Nordic",
+ "released": "20240326",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "13FD81A199D01431",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    " Hover   MoonJump",
+    "Coins 10000",
+    "  Hp Ep full v2",
+    "Off enable"
+   ]
+  }
+ ]
+}

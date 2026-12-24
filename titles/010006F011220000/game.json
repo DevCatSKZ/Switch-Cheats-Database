@@ -1,0 +1,23 @@
+{
+ "id": "010006F011220000",
+ "name": "Megadimension Neptunia VII",
+ "publisher": "Idea Factory",
+ "released": "20200728",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "77EC9787856BCB07",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf&Max EXE Drive Gauge",
+    "Max Exp All Characters",
+    "Inf.HP&SP All Characters",
+    "Max Status All Characters",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

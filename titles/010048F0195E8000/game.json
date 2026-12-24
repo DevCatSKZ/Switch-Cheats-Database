@@ -1,0 +1,39 @@
+{
+ "id": "010048F0195E8000",
+ "name": "Quake II",
+ "publisher": "Bethesda",
+ "released": "20230810",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7C8300554B47A1FF",
+   "version": "1.1.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Ammo",
+    "Have all Weapons",
+    "Have all Items",
+    "Credits: crazy_p",
+    "Inf. Ammo",
+    "Inf. Health",
+    "Inf. Shield",
+    "Moonjump"
+   ]
+  },
+  {
+   "id": "CF05E98D9E7B8AA4",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp",
+    "ammo",
+    "Off enable",
+    " hover   moon jump"
+   ]
+  }
+ ]
+}

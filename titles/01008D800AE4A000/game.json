@@ -1,0 +1,20 @@
+{
+ "id": "01008D800AE4A000",
+ "name": "FullBlast",
+ "publisher": "Ratalaika Games",
+ "released": "20180907",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C2D7A3622913C742",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Boms",
+    "Invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0100F8D01A06E000",
+ "name": "ASTLIBRA Revision",
+ "publisher": "WhisperGames",
+ "released": "20231116",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "3887EA9C5969F3E1",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf.Money",
+    "Lv99",
+    "Inf.Max HP",
+    "Max Status",
+    "Inf.Max ST",
+    "Inf.Items",
+    "Inf.Blue Crystals",
+    "Inf.All Grow Materials"
+   ]
+  }
+ ]
+}

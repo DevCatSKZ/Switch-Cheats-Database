@@ -1,0 +1,62 @@
+{
+ "id": "01002DF00F76C000",
+ "name": "SAMURAI SHODOWN",
+ "publisher": "SNK",
+ "released": "20200225",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "0670FFE5088A2139",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "1P Inf Anger Gauge ( Push - )",
+    "1P Inf HP"
+   ]
+  },
+  {
+   "id": "5483793EB35775A1",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 HP FULL",
+    "P1 have Anger Gauge ( Push - )",
+    "P1 Inf Anger Gauge Full ( Push - )",
+    "P2 one hit kill",
+    "P2 Anger Gauge won't fill up",
+    "P1 HP FULL v2"
+   ]
+  },
+  {
+   "id": "81CD4E0887E05420",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 HP FULL",
+    "P1 have Anger Gauge ( Push - )",
+    "P1 Inf Anger Gauge Full ( Push - )",
+    "P2 one hit kill",
+    "P2 Anger Gauge won't fill up",
+    "P1 HP FULL v2"
+   ]
+  },
+  {
+   "id": "881D373ADF68A62E",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "P1 HP FULL",
+    "P1 have Anger Gauge ( Push - )",
+    "P1 Anger Gauge Full ( Push - )",
+    "P2 one hit kill",
+    "P2 Anger Gauge won't fill up",
+    "P1 HP FULL v2",
+    "P1 Inf Anger Gauge Full ( Push - )"
+   ]
+  }
+ ]
+}

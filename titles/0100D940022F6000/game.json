@@ -1,0 +1,21 @@
+{
+ "id": "0100D940022F6000",
+ "name": "Tiny Barbarian DX",
+ "publisher": "Nicalis",
+ "released": "20171010",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "069B9A025B219E56",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Invincible",
+    "P2 Infinite HP",
+    "P2 Invincible"
+   ]
+  }
+ ]
+}

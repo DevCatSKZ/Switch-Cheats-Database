@@ -1,0 +1,38 @@
+{
+ "id": "01004A2013ACE000",
+ "name": "Astalon: Tears of the Earth",
+ "publisher": "DANGEN Entertainment",
+ "released": "20210603",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "288BF9BA0877DC40",
+   "version": "1.1.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Gold Max",
+    "Gold Max Off",
+    "9 Keys",
+    "9 Keys Off",
+    "Moonjump Thanks to TomSwitch",
+    "R Hover Thanks to TomSwitch",
+    "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "09EB22EB60E85649",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "moon Jump",
+    "HP",
+    "GOLD",
+    "blue key the other two types are nearby"
+   ]
+  }
+ ]
+}

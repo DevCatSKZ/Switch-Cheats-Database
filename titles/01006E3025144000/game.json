@@ -1,0 +1,26 @@
+{
+ "id": "01006E3025144000",
+ "name": "デモンキルデモン ～黄泉１９８４～",
+ "publisher": "エクスペリエンス",
+ "released": "20260528",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "69115DF98357F107",
+   "version": "1.6.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Attribute bonus points = 32",
+    "Infinite MP (players)",
+    "Skill points rest = 999",
+    "EXP x8",
+    "Battle money x8",
+    "Free shopping",
+    "Free shopping off",
+    "God mode (party takes no HP loss)",
+    "One hit kills (enemies)"
+   ]
+  }
+ ]
+}

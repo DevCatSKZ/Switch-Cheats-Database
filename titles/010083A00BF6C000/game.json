@@ -1,0 +1,24 @@
+{
+ "id": "010083A00BF6C000",
+ "name": "Dark Devotion",
+ "publisher": "The Arcade Crew",
+ "released": "20191024",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4F93698A5605676B",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf. HP",
+    "Inf. Stamina",
+    "Inf. Arrow's",
+    "Faith don't decrease",
+    "Purple Ord multiplier x128 (hold ZL when receiving)",
+    "Get Purple Orb when spend (hold ZL)",
+    "Cheats by: Deadqool"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010049E00BA34000",
+ "name": "Townsmen - A Kingdom Rebuilt",
+ "publisher": "HandyGames",
+ "released": "20181109",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A130EDF8DB0DA94",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "01# Max Exp",
+    "02# Inf Crones",
+    "03# Inf Gold",
+    "04# Inf Items When Remove",
+    "05# Instant Research"
+   ]
+  }
+ ]
+}

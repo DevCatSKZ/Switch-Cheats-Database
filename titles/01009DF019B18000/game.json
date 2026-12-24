@@ -1,0 +1,33 @@
+{
+ "id": "01009DF019B18000",
+ "name": "Spirit Hunters: Infinite Horde",
+ "publisher": "subSilico",
+ "released": "20230719",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7BFE779FAC47A755",
+   "version": "1.2",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "exp x4",
+    "coin x256",
+    "time x10",
+    "weapon base damage 1000 cool down 0.5 sec",
+    "rank 25",
+    "pet rank 3",
+    "ControllableCharacter godMode off",
+    "ControllableCharacter godMode",
+    "ControllableCharacter currentHealth",
+    "ControllableCharacter currentXP",
+    "ControllableCharacter healthRegenPerSecondStat",
+    "ControllableCharacter finalDamageMultiplyerStat",
+    "CollectableManager redSoulsThisRun",
+    "CollectableManager crystalsThisRun",
+    "CollectableManager skull2ThisRun"
+   ]
+  }
+ ]
+}

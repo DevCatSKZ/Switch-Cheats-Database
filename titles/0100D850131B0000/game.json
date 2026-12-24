@@ -1,0 +1,40 @@
+{
+ "id": "0100D850131B0000",
+ "name": "Touhou Luna Nights",
+ "publisher": "PLAYISM",
+ "released": "20201217",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "FE5B26032BFC9289",
+   "version": "1.0.1",
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "MAX HP",
+    "MAX MP",
+    "INF HP",
+    "INF MP",
+    "MAX Time",
+    "MAX Knife",
+    "MAX AMETHYST",
+    "MAX AQUAMARINE",
+    "MAX TOPAZ",
+    "MAX RUBY",
+    "MAX SAPPIRE",
+    "MAX EMERALD",
+    "MAX DIAMOND",
+    "MAX EXP",
+    "MAX Gold",
+    "Moon Jump (HOLD ZR+A)",
+    "SPEED UP (HOLD ZL)",
+    "Invisible (HOLD ZR after hurt)",
+    "Invincible",
+    "Moon Jump",
+    "Inf HP",
+    "Inf MP",
+    "Speed UP"
+   ]
+  }
+ ]
+}

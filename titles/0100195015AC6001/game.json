@@ -1,0 +1,20 @@
+{
+ "id": "0100195015AC6001",
+ "name": "Prinny 1•2: Exploded and Reloaded Update",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": null,
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "98F71CDD354E7A63",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf money",
+    "hp",
+    "will"
+   ]
+  }
+ ]
+}

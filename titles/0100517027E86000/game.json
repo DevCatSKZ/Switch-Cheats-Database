@@ -1,0 +1,28 @@
+{
+ "id": "0100517027E86000",
+ "name": "FINAL FANTASY RESONANCE DEMO",
+ "publisher": "SQUARE ENIX",
+ "released": null,
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "DD0DC94DA6F6E6D7",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "hp full",
+    " Enemy hp = 5 to enable kill",
+    " hold while loading battle ohk",
+    "mp full",
+    " qty 100",
+    "gold 1M",
+    "level cap 99",
+    "level cap 15 restore",
+    "vision MR cap 99",
+    "vision MR cap 5 restore"
+   ]
+  }
+ ]
+}

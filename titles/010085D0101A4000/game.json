@@ -1,0 +1,18 @@
+{
+ "id": "010085D0101A4000",
+ "name": "Infinite - Beyond the Mind",
+ "publisher": "Blowfish Studios",
+ "released": "20200507",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E2962AF45DE03F8C",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "L life bar fill 8"
+   ]
+  }
+ ]
+}

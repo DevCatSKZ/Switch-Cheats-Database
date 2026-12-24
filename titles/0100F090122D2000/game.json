@@ -1,0 +1,33 @@
+{
+ "id": "0100F090122D2000",
+ "name": "Ring of Pain",
+ "publisher": "Humble Games .",
+ "released": "20201015",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3C9CF3FC790DE947",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "999 Souls"
+   ]
+  },
+  {
+   "id": "5BBA076ED7573D40",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Soul 999",
+    "HP 99",
+    "Attack 99",
+    "Defence 99",
+    "Speed 99",
+    "Clarity 99"
+   ]
+  }
+ ]
+}

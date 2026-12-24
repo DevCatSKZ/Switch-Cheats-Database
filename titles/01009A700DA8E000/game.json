@@ -1,0 +1,20 @@
+{
+ "id": "01009A700DA8E000",
+ "name": "Oh!Edo Towns",
+ "publisher": "Kairosoft",
+ "released": "20190808",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "38430AC28C4ECD4C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Max Status",
+    "Inf Items"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100A86018CA8001",
+ "name": "Baten Kaitos I HD Remaster (Asia)",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20230914",
+ "regions": "HK",
+ "builds": [
+  {
+   "id": "7FB85C6328A6F9F3",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP does not decrease",
+    "Money does not decrease",
+    "Experience value 2x",
+    "Experience value 4x",
+    "Experience value 8x",
+    "Magnus does not disappear after use"
+   ]
+  }
+ ]
+}

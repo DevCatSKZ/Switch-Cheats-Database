@@ -1,0 +1,22 @@
+{
+ "id": "01006590187FC000",
+ "name": "DARK MINUTE: Kira's Adventure",
+ "publisher": "Feardemic",
+ "released": "20220630",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A869308E69CF3308",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Freeze Time",
+    " Hover",
+    " Up",
+    "î‚¥ Up",
+    "î‚¤ Hover"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "0100C7D00E730000",
+ "name": "Fight'N Rage",
+ "publisher": "BlitWorks",
+ "released": "20190926",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1A9F7090D7FFFABC",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "P1 Lives unlimited",
+    "P2 Lives unlimited",
+    "P3 Lives unlimited"
+   ]
+  },
+  {
+   "id": "1F8C627626069B69",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "Invincible",
+    "Damage Multiplier x2",
+    "Damage Multiplier x4",
+    "Damage Multiplier x8",
+    "Inf Hp",
+    "score x4",
+    "score x8",
+    "Inf Lives",
+    "Inf Token",
+    "Special skill no reduce hp",
+    "Unlock all Characters",
+    "Restore Code",
+    "MASTER CODE",
+    "MASTER CODE",
+    "Master Code"
+   ]
+  },
+  {
+   "id": "591CA4B00E5D84DD",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "P1 Lives unlimited",
+    "P2 Lives unlimited",
+    "P3 Lives unlimited"
+   ]
+  }
+ ]
+}

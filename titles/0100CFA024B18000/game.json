@@ -1,0 +1,26 @@
+{
+ "id": "0100CFA024B18000",
+ "name": "THE GOOD OLD DAYS",
+ "publisher": "Aksys Games",
+ "released": "20251023",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "5A655760FAB424C3",
+   "version": "1.0.7",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "zl Hover zl y Up",
+    "HealthCustom ImmuneToDamage",
+    "HealthCustom CurrentHealth",
+    "have 99 (check inventory to hack)",
+    "For info",
+    "GameManager Points",
+    "Inventory GetQuantity",
+    "end"
+   ]
+  }
+ ]
+}

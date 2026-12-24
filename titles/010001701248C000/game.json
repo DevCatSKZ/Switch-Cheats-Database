@@ -1,0 +1,18 @@
+{
+ "id": "010001701248C000",
+ "name": "Super Monkey Ball Banana Mania",
+ "publisher": "SEGA",
+ "released": "20211005",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0E563A7FF32784EC",
+   "version": "1.0.3",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1million bananas"
+   ]
+  }
+ ]
+}

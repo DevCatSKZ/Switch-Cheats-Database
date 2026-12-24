@@ -1,0 +1,22 @@
+{
+ "id": "010085300314E000",
+ "name": "KAMIKO",
+ "publisher": "Flyhigh Works",
+ "released": "20170427",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "20C625AC27190391",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invulnerable On",
+    "Invulnerable Off",
+    "Inf HP",
+    "Inf SP",
+    "Invincible"
+   ]
+  }
+ ]
+}

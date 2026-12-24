@@ -1,0 +1,20 @@
+{
+ "id": "0100D4E01E49E000",
+ "name": "The Thing: Remastered",
+ "publisher": "Nightdive Studios",
+ "released": "20241205",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3E2473BD100BBD50",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp",
+    "ammo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "01009BF0072D4000",
+ "name": "Captain Toad™: Treasure Tracker",
+ "publisher": "Nintendo",
+ "released": "20180713",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8F75C9B8B7FF69D9",
+   "version": "1.3.0",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Jump1",
+    "Down1",
+    "Invincible1",
+    "Jump2",
+    "Down2",
+    "Invincible2",
+    "999 coins",
+    "99 lives",
+    "03 seconds",
+    "toad can survive a hit",
+    "toad invincible",
+    "toadette can survive hits",
+    "toadette invincible",
+    "99 Lives",
+    "9999 Coins",
+    "inv",
+    " Pickaxe",
+    "no hit to Brigade and can't pick mushroom off",
+    "no hit to Brigade and can't pick mushroom",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "72710A5310A06266",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "New code",
+    "Get Coin Max in Stage",
+    "Inf Item Time"
+   ]
+  },
+  {
+   "id": "41EAE379C103E9A5",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Jump1",
+    "Down1",
+    "Invincible1",
+    "Jump2",
+    "Down2",
+    "Invincible2",
+    "999 coins",
+    "99 lives",
+    "03 seconds",
+    "toad can survive a hit",
+    "toad invincible",
+    "toadette can survive hits",
+    "toadette invincible"
+   ]
+  },
+  {
+   "id": "464A579132BB5A4C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Invencibilidad",
+    "99 Vidas",
+    "9999 Monedas"
+   ]
+  },
+  {
+   "id": "F829A27213D46F9F",
+   "version": null,
+   "cheats": 33,
+   "credits": null,
+   "names": [
+    "01# Speed Up (Press B)",
+    "02# Walk through Walls (Hold L)",
+    "03# Bell money / miles are not reduced",
+    "Bell money / miles are not reduced (off)",
+    "04# money/miles x100",
+    "money/miles (off)",
+    "05# Itemslot 01 Axe unbreakable",
+    "Itemslot 01 Stone Axe unbreakable",
+    "06# Itemslot 02 Fishing Rod unbreakable",
+    "07# Itemslot 03 Shove unbreakablel",
+    "08# Itemslot 04 Slingshot unbreakable",
+    "09# Itemslot 05 Watering Can unbreakable",
+    "10# Itemslot 06 Net unbreakable",
+    "11# Itemslot 07 Max Wood",
+    "12# Itemslot 08 Max Soft Wood",
+    "13# Itemslot 09 Max Hard Wood",
+    "14# Itemslot 10 Max Clay Lomps",
+    "15# Itemslot 11 Max Stone",
+    "16# Itemslot 12 Max Iron Lomps",
+    "17# Itemslot 12 Max Gold Lomps",
+    "18# Itemslot 12 Max Branches",
+    "19# Itemslot 12 Max Diy Packing",
+    "20# Itemslot 12 Max Apples",
+    "21# Itemslot 12 Max Orange",
+    "22# Itemslot 12 Max Pear",
+    "23# Itemslot 12 Max Peach",
+    "24# Itemslot 12 Max Cherry",
+    "25# Itemslot 12 Max Bait",
+    "26# Itemslot 12 x10",
+    "27# Itemslot 12 x30",
+    "28# Itemslot 12 x50",
+    "All Fossils 1(press down)",
+    "All Fossils 2(press down)"
+   ]
+  },
+  {
+   "id": "F87603933ACAA161",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9999 and Infinity Money",
+    "99 and Infinity Lives"
+   ]
+  }
+ ]
+}

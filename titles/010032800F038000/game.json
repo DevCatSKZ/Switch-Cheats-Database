@@ -1,0 +1,19 @@
+{
+ "id": "010032800F038000",
+ "name": "M.A.C.E. Tower Defense",
+ "publisher": "EntwicklerX",
+ "released": "20190801",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9EAA0A8818EA8546",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "999999",
+    "9 lives"
+   ]
+  }
+ ]
+}

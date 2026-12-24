@@ -1,0 +1,22 @@
+{
+ "id": "01000990277CA000",
+ "name": "Marsupilami 2 - Salsa Palombia DEMO",
+ "publisher": "Microids",
+ "released": null,
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "477A358D8CA4B41A",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "  moonjump",
+    " hp",
+    "fruit x1(normal)",
+    "fruit x2",
+    "fruit x4"
+   ]
+  }
+ ]
+}

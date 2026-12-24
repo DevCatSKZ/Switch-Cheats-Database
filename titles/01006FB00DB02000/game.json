@@ -1,0 +1,24 @@
+{
+ "id": "01006FB00DB02000",
+ "name": "Yaga",
+ "publisher": "Versus Evil",
+ "released": "20191112",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "898CB70F55C96045",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max Body Lv",
+    "Max Mind Lv",
+    "Max Fate Lv",
+    "Inf Stamina",
+    "Inf Willpower",
+    "Max Kopeks",
+    "Max Body Parts"
+   ]
+  }
+ ]
+}

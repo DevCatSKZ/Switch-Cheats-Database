@@ -1,0 +1,23 @@
+{
+ "id": "010092901203A000",
+ "name": "Escape From Tethys",
+ "publisher": "Sometimes You",
+ "released": "20200812",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "F65F17EA16C29146",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "SP (Hold ZR)",
+    "Inf HP",
+    "Max HP",
+    "Invincible"
+   ]
+  }
+ ]
+}

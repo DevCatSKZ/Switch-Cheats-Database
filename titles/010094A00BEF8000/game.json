@@ -1,0 +1,20 @@
+{
+ "id": "010094A00BEF8000",
+ "name": "バトルプリンセス マデリーン",
+ "publisher": "Causal Bit Games",
+ "released": "20181220",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "18D0D1ABA92C624D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Speed Up"
+   ]
+  }
+ ]
+}

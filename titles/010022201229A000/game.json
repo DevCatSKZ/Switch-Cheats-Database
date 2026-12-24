@@ -1,0 +1,73 @@
+{
+ "id": "010022201229A000",
+ "name": "スーパーロボット大戦30",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20211028",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "8606D491B3218EDB",
+   "version": "1.3.4",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Stage Turn 0",
+    "Total Turn 0",
+    "Inf.Credits",
+    "Inf.PP",
+    "Inf.MxP",
+    "Inf.All Skill",
+    "Max Score for All",
+    "Inf.EN for All",
+    "Inf.SP for All",
+    "Inf.SP for All",
+    "Original Code by ネオ•グランゾン"
+   ]
+  },
+  {
+   "id": "B3A483DC896A379A",
+   "version": "1.3.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Stage Turns 0",
+    "Total Turns 0",
+    "Inf.Credit",
+    "Inf.PP",
+    "Inf.MxP",
+    "Total Credits",
+    "Total PP",
+    "Total MxP",
+    "Inf.All Skill"
+   ]
+  },
+  {
+   "id": "2277B2804ED2C1C6",
+   "version": "1.2.3",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Stage Moves 0",
+    "Inf.Money",
+    "Inf.PP",
+    "Inf.MxP",
+    "Max Strength",
+    "Inf.Skill"
+   ]
+  },
+  {
+   "id": "E1A7BAF96C0B02F6",
+   "version": "1.2.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Stage Moves 0",
+    "Inf.Money",
+    "Inf.PP",
+    "Inf.MxP",
+    "Max Strength",
+    "Inf.All Skill"
+   ]
+  }
+ ]
+}

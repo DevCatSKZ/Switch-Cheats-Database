@@ -1,0 +1,46 @@
+{
+ "id": "0100EB600A4DA000",
+ "name": "A Robot Named Fight",
+ "publisher": "Hitcents",
+ "released": "20180426",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6000AF1CAD24F24B",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Speed Up",
+    "Inf Item",
+    "Inf Magic",
+    "Rapid Fire",
+    "Super Beam",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "A67D7D431B0ABA41",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Inf Item",
+    "Inf Magic",
+    "Rapid Fire",
+    "Super Beam",
+    "Moon Jump",
+    "Inf Item",
+    "Inf Magic",
+    "Rapid Fire",
+    "Speed Up",
+    "Super Beam",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

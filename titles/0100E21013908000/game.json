@@ -1,0 +1,19 @@
+{
+ "id": "0100E21013908000",
+ "name": "RWBY: Grimm Eclipse - Definitive Edition",
+ "publisher": "Aspyr",
+ "released": "20210513",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "443720D367E15543",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "0100CEC01F28E000",
+ "name": "Cat Warrior",
+ "publisher": "Sadi Makes Games",
+ "released": "20240525",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "7BAB90C1D4103503",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf Lives",
+    "Invincible"
+   ]
+  }
+ ]
+}

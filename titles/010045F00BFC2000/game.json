@@ -1,0 +1,31 @@
+{
+ "id": "010045F00BFC2000",
+ "name": "GIGA WRECKER ALT.",
+ "publisher": "Thunderful Games",
+ "released": "20190502",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "00828465529FEE46",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold ZL)",
+    "Inf HP",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "8704D866D10EB543",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Invincible (On)",
+    "Invincible (Off)"
+   ]
+  }
+ ]
+}

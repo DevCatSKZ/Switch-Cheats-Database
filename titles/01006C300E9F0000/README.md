@@ -1,0 +1,713 @@
+# DRAGON QUEST® XI S: Echoes of an Elusive Age – Definitive Edition
+
+**Title ID:** `01006C300E9F0000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `191270F5ED4DB907` | 1.1.0 | 353 | [cheats/191270F5ED4DB907.txt](cheats/191270F5ED4DB907.txt) |
+| `1719AABFA5EAE42B` | 1.0.4 | 222 | [cheats/1719AABFA5EAE42B.txt](cheats/1719AABFA5EAE42B.txt) |
+| `0237ABE1EE27DA42` | ? | 106 | [cheats/0237ABE1EE27DA42.txt](cheats/0237ABE1EE27DA42.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 191270F5ED4DB907 (v1.1.0)
+
+<details><summary>353 cheats</summary>
+
+- 2\#Moon Jump
+- Speed Up Press zr
+- Player 1 inf HP
+- Player 1 Inf Mp
+- Player 1 max attack
+- Player 1 Max defence
+- Player 1 easy escape
+- Player 1 max charm
+- Player 2 Max hp
+- Player 2 Max mp
+- Player 2 Max attack
+- Player 2 Max defence
+- Player 2 easy escape
+- Player 2 max Charm
+- Player 3 Max Hp
+- Player 3 Max mp
+- Player 3 Max Attack
+- Player 3 Max Defence
+- PLayer 3 Easy escape
+- Player 3 max Charm
+- Player 4 Max Hp
+- Player 4 Max Mp
+- Player 4 Max Attack
+- Player 4 Max Defence
+- Player 4 Easy Escape
+- Player 4 Max Charm
+- Open Status to gain Max EXP (on)
+- Open Status to gain Max EXP (off)
+- Open Skill Window to Gain 999 Skill points (on)
+- Open Skill Window to Gain 999 Skill points (off)
+- Gold never decreases
+- Gold increases instead of decrease
+- Gold changes like normal
+- Obtain 1x Gold
+- Obtain 2x Gold
+- Obtain 4x Gold
+- Obtain 8x Gold
+- Obtain 16x Gold
+- Obtain 32x Gold
+- Obtain a lot of Gold
+- Gold x1
+- Gold x2
+- Gold x4
+- Gold x8
+- Gold x16
+- Gold x32
+- Gold xLots
+- Luminary Max HP
+- Luminary Max MP
+- Luminary Max Attack
+- Luminary Max Defense
+- Luminary Easy Escape
+- Luminary Max Charm
+- Erik Max HP
+- Erik Max MP
+- Erik Max Attack
+- Erik Max Defense
+- Erik Easy Escape
+- Erik Max Charm
+- Veronica Max HP
+- Veronica Max MP
+- Veronica Max Attack
+- Veronica Max Defence
+- Veronica Easy Escape
+- Veronica Max Charm
+- Serena Max HP
+- Serena Max MP
+- Serena Max Attack
+- Serena Max Defence
+- Serena Easy Escape
+- Serena Max Charm
+- Sylvando Max HP
+- Sylvando Max MP
+- Sylvando Max Attack
+- Sylvando Max Defence
+- Sylvando Easy Escape
+- Sylvando Max Charm
+- Jade Max HP
+- Jade Max MP
+- Jade Max Attack
+- Jade Max Defence
+- Jade Easy Escape
+- Jade Max Charm
+- Rab Max HP
+- Rab Max MP
+- Rab Max Attack
+- Rab Max Defence
+- Rab Easy Escape
+- Rab Max Charm
+- Player 1 Status Max
+- Player 2 Status Max
+- Player 3 Status Max
+- Player 4 Status Max
+- Player 5 Status Max
+- Player 6 Status Max
+- Player 7 Status Max
+- Player 8 Status Max
+- Obtain 1x Exp
+- Obtain 2x Exp
+- Obtain 4x Exp
+- Obtain 8x Exp
+- Obtain 16x Exp
+- Obtain 32x Exp
+- Max Casino Tokens
+- Mini Medal Max
+- Equipment Bag 1st slot -2D ONLY
+- Equipment Bag 2nd slot -2D ONLY
+- Equipment Bag 3rd slot -2D ONLY
+- Small shield
+- BIG shield
+- clothes
+- armor
+- robe
+- hat
+- helmet
+- Facial accessories
+- Hand accessories
+- Leg accessories
+- Portable accessories
+- Weapon one handed sword
+- Weapon short sword
+- Weapon axe
+- Weapon short stick
+- Weapons
+- Weapon two-handed sword
+- Weapon spear
+- Weapon hand wand
+- Weapons claws
+- Weapons whip
+- Equipment Bag best sets -2D ONLY
+- 1st itembag Medicinal Herb -2D ONLY
+- Moon Jump Press b
+- Perfectionist pearls 100000
+- Max Casino Tokens
+- Mini Medals 9999999
+- Player 1 Status Max
+- Player 2 Status Max
+- Player 3 Status Max
+- Player 4 Status Max
+- Player 5 Status Max
+- Player 6 Status Max
+- Player 7 Status Max
+- Player 8 Status Max
+- Maximum after full attribute change
+- 2D Player 1 Status Max
+- 2D Player 2 Status Max
+- 2D Player 3 Status Max
+- 2D Player 4 Status Max
+- 2D Player 5 Status Max
+- 2D Player 6 Status Max
+- 2D Player 7 Status Max
+- 2D Player 8 Status Max
+- All Items x80 -2d
+- Pink Pine x80 - 2D
+- Seed of Magic x80 - 2D
+- Serpent's Soul x80 - 2D
+- Player 8 Easy Escape
+- Magic Beast Horn x80 - 2D
+- Dragon Hide x80 - 2D
+- Horse Manure x80 - 2D
+- Fire Ball x80 - 2D
+- Kitty Litter x80 - 2D
+- Yggdrasil Dew x80 - 2D
+- Chronocrystal x80 - 2D
+- Duneberry x80 - 2D
+- Material-stone
+- Wing of Bat x80 - 2D
+- Medicinal Herb x80 - 2D
+- Beast Bone x80 - 2D
+- Warmaline x80 - 2D
+- Flurry Feather x80 - 2D
+- Drasilian Guinea x80 - 2D
+- Mystifying Mixture x80 - 2D
+- Silkblossom x80 - 2D
+- Thunderball x80 - 2D
+- Pink Pearl x80 - 2D
+- Strong Antidote x80 - 2D
+- Super Seed of Defence x80 - 2D
+- Night Stick x80 - 2D
+- Iron Ore x80 - 2D
+- Cumulonimbough x80 - 2D
+- Ethereal Stone x80 - 2D
+- Cherry Blossom Petal x80 - 2D
+- Copper Ore x80 - 2D
+- Slime Crown x80 - 2D
+- Big Bone x80 - 2D
+- Colourful Cocoon x80 - 2D
+- Gold Ore x80 - 2D
+- Seed of Deftness x80 - 2D
+- Flaxen Thread x80 - 2D
+- Water Sedge x80 - 2D
+- Elfin Elixir x80 - 2D
+- Player 8 Max Mp
+- Hand accessories
+- Red Wood x80 - 2D
+- Seed of Defence x80 - 2D
+- Gold Bar x80 - 2D
+- Lambswool x80 - 2D
+- Gold Nuglet x80 - 2D
+- Witherwood x80 - 2D
+- Panacea x80 - 2D
+- Perfect Panacea x80 - 2D
+- Special Antidote x80 - 2D
+- Seed of Skill x80 - 2D
+- Helmet
+- Crimsonite x80 - 2D
+- Glass Frit x80 - 2D
+- Fatalstick x80 - 2D
+- Diemend x80 - 2D
+- Thinkincense x80 - 2D
+- Angel Bell x80 - 2D
+- Antidotal Herb x80 - 2D
+- Pep Pip x80 - 2D
+- Pitch Pearl x80 - 2D
+- Hat
+- Sainted Soma x80 - 2D
+- Pale Pearl x80 - 2D
+- Cowpat x80 - 2D
+- Flintstone x80 - 2D
+- Twisted Talons x80 - 2D
+- Holy Water x80 - 2D
+- Yggdrasil Leaf x80 - 2D
+- Butterfly Wing x80 - 2D
+- Fire Wood x80 - 2D
+- Finnessence x80 - 2D
+- Perfectionist's Pearl x80 - 2D
+- Seed of Strength x80 - 2D
+- Fine Fur x80 - 2D
+- Seed of Therapeusis x80 - 2D
+- Sage's Stone x80 - 2D
+- Rockbomb Shard x80 - 2D
+- Coagulant x80 - 2D
+- Serpent Skin x80 - 2D
+- Material-Leather
+- Super Seed of Life x80 - 2D
+- 1st item in bag Yggdrasil Dew x80 - 2D
+- Tiny Tortoise Shell x80 - 2D
+- Softwort x80 - 2D
+- Clothes
+- Glimmergrass x80 - 2D
+- Carry accessories
+- Molten Globules x80 - 2D
+- Player 8 Max Hp
+- Mirrorstone x80 - 2D
+- Silver Ore x80 - 2D
+- Avabranche x80 - 2D
+- Lucida Shard x80 - 2D
+- Player 8 Max Charm
+- Belle Cap x80 - 2D
+- Narspicious x80 - 2D
+- Maiden's Favour x80 - 2D
+- Tangleweb x80 - 2D
+- Fresh Water x80 - 2D
+- Rippledrops x80 - 2D
+- Kaleidocloth x80 - 2D
+- Seed of Life x80 - 2D
+- Yellow Eye x80 - 2D
+- Small Scale x80 - 2D
+- Black Tear x80 - 2D
+- Mini Medal Max
+- Single Phial x80 - 2D
+- Orichalcum x80 - 2D
+- Waveweed x80 - 2D
+- Material and cloth
+- Oasis Water x80 - 2D
+- Large Scale x80 - 2D
+- Technicolour Dreamcloth x80 - 2D
+- Special Medicine x80 - 2D
+- Sparkly Sap x80 - 2D
+- Lamplight x80 - 2D
+- Player 8 Max Attack
+- Extra Mural x80 - 2D
+- Uber Agate of Evolution x80 - 2D
+- Face accessories
+- Super Seed of Strength x80 - 2D
+- Robe
+- Drasilian Shilling x80 - 2D
+- Royal Ruby x80 - 2D
+- Spellbound Bough x80 - 2D
+- Material-wood
+- Player 8 Max Defence
+- Sage's Elixir x80 - 2D
+- Wyrmwood x80 - 2D
+- Equable Emerald x80 - 2D
+- Cheat Sheet x80 - 2D
+- Faerie Fluff x80 - 2D
+- Hardy Hide x80 - 2D
+- Dracolyte x80 - 2D
+- Platinum Ore x80 - 2D
+- Cottontop x80 - 2D
+- War Drum x80 - 2D
+- Goobricant x80 - 2D
+- Brighten Rock x80 - 2D
+- Pretty Betsy x80 - 2D
+- Sunny Sitrine x80 - 2D
+- 1st item in bag Strong Medicine x80 - 2D
+- Snakeskin x80 - 2D
+- Slimedrop x80 - 2D
+- Ice Crystal x80 - 2D
+- Material-other
+- Savvy Sapphire x80 - 2D
+- Magic Water x80 - 2D
+- Royal Soil x80 - 2D
+- Love Potion x80 - 2D
+- Sleeping Hibiscus x80 - 2D
+- Material-ore
+- Mini Medal Max/999 Pearls
+- Wakerobin x80 - 2D
+- Casino Token x80 - 2D
+- Magic Beast Hide x80 - 2D
+- Super Seed of Magic x80 - 2D
+- Red Eye x80 - 2D
+- Pep Pop x80 - 2D
+- Mini Medal x80 - 2D
+- Green Eye x80 - 2D
+- Walk through Walls ( hold R )2D ONLY
+- Moonwort Bulb x80 - 2D
+- Grubby Bandage x80 - 2D
+- Armor
+- Enchanted Stone x80 - 2D
+- Seed of Sorcery x80 - 2D
+- Sun-Bleached Seashell x80 - 2D
+- Speed Up
+- Leg acessories
+- Benevolessence x80 - 2D
+- 1st slot Brilliant Blade -2D ONLY
+- Toad Oil x80 - 2D
+- Lava Lump x80 - 2D
+- Seed of Agility x80 - 2D
+- Dragon Horn x80 - 2D
+- Densinium x80 - 2D
+- Material-gems
+- Mythril Ore x80 - 2D
+- Permasnow x80 - 2D
+- Spectralite x80 - 2D
+- Superior Medicine x80 - 2D
+- Saint's Ashes x80 - 2D
+- Buzzberries x80 - 2D
+- Material-bone material
+- Slipweed x80 - 2D
+- Chimaera Wing x80 - 2D
+- Evencloth x80 - 2D
+- Agate of Evolution x80 - 2D
+- Lunaria x80 - 2D
+- Drasilian Sovereign x80 - 2D
+- Obtain a lot of EXP
+- Blue Eye x80 - 2D
+- Serpant Bone x80 - 2D
+- Crimson Coral x80 - 2D
+- Artful Amtehyst x80 - 2D
+- Purple Eye x80 - 2D
+- Clestial Skein x80 - 2D
+- Mini Medal Max
+
+</details>
+
+## 1719AABFA5EAE42B (v1.0.4)
+
+<details><summary>222 cheats</summary>
+
+- Max Gold
+- Max Bank Gold
+- Max Perfectionist Pearls
+- Mini Medal Max
+- Casino Coin Max
+- First item Max
+- Second item Max
+- 3rd item Max
+- P1 MAX HP
+- P1 MAX MP
+- Moon Jump
+- Speed Up V2 (Push ZL)
+- Walking Speed Up (Push ZL)
+- Skill points no reduction(on)
+- Skill points no reduction(off)
+- Obtain 1x Exp
+- Obtain 8x Exp
+- Obtain 16x Exp
+- Obtain 32x Exp
+- Obtain 1x Gold
+- Obtain 8x Gold
+- Obtain 16x Gold
+- Obtain 32x Gold
+- Max Bank Gold
+- Casino Coin Max
+- First item 1
+- Second item 1
+- inf health A pad button inf health off
+- 01\# Moon Jump Press b
+- 02\# Speed Up Press zr
+- 03\# Player 1 Status Max
+- 04\# Player 2 Status Max
+- 05\# Player 3 Status Max
+- 06\# Player 4 Status Max
+- 07\# Player 5 Status Max
+- 08\# Player 6 Status Max
+- 09\# Player 7 Status Max
+- 10\# Player 8 Status Max
+- 11\# Gold never decreases
+- 12\# Gold increases instead of decrease
+- Gold changes (off)
+- 13\# Open Status to gain Max EXP (on)
+- Open Status to gain Max EXP (off)
+- 14\# Open Skill Window to Gain 999 Skill points (on)
+- Open Skill Window to Gain 999 Skill points (off)
+- 15\# Maximum after full attribute change
+- 16\# 2d Walk through Walls ( hold R )
+- 17\# 2D Speed Up ( hold L )
+- 18\# 2D Equipment Bag best sets
+- 19\# 2D Player 1 Status Max
+- 20\# 2D Player 2 Status Max
+- 21\# 2D Player 3 Status Max
+- 22\# 2D Player 4 Status Max
+- 23\# 2D Player 5 Status Max
+- 24\# 2D Player 6 Status Max
+- 25\# 2D Player 7 Status Max
+- 26\# 2D Player 8 Status Max
+- 27\# 2D All Items x80
+- 28\# Blacksmith - Concentration of consumption
+- 29\# Blacksmith - Always +3
+- only 1p attacks
+- only 1p attacks off
+- 60 FPS
+- Default 30 FPS
+- Default Enable Dynamic Resolution
+- Disable Dynamic Resolution
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Default Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Docked RRS 66.66% (720p)
+- Docked RRS 75% (812p)
+- Default Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Vignette OFF
+- Default Vignette ON
+- Motion Blur OFF
+- Default Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- CHROM AB OFF
+- Default CHROM AB ON
+- Lens Flare OFF
+- Default Lens Flare ON
+- Default Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- Default DOF OFF
+- DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Anisotropic Filtering x1
+- Default Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- Default AA Low (FXAA)
+- AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- SSA0 x0.5
+- Default SSA0 x1
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Default Bloom Medium
+- Bloom High
+- Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+- Dynamic Resolution Target 60 FPS
+- Default Dynamic Resolution Target 30 FPS
+- Default Don't Use New Film Tone Mapper
+- Use New Film Tone Mapper
+- Material Quality Low
+- Default Material Quality High
+- Material Quality Medium
+- Material Quality Epic
+- Detail Mode Low
+- Default Detail Mode Medium
+- Detail Mode High
+- Foliage OFF (Experimental)
+- Default Foliage ON
+- Default Disable Fully Load Textures ASAP
+- Enable Fully Load Textures ASAP (Experimental)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Filtering Type-0 (Nearest)
+- Default Filtering Type-1 (Simple Bilinear)
+- Filtering Type-2 (Directional Blur)
+- VSync OFF
+- Default VSync ON
+- Default Perks From TAAU Stock (For Use With TAA & AA Medium)
+- Perks From TAAU Plus (For Use With TAA & AA Medium)
+- Default AA mode = FXAA (TAA OFF)
+- AA mode = TAA (FXAA OFF)
+- Default AA Very Low
+- AA Low
+- AA Medium
+- AA High
+- Player 3 Max Mp
+- Player 3 Max Attack
+- Player 1 Max Attack
+- All Ore Materials x80 2D
+- Player 2 Max Hp
+- Gold Max 2D
+- Mini Medal x109 2D
+- Gold Deposit Max 2D
+- Player 3 Max Defence
+- Equipment Bag Best Sets 2D
+- Casino Coin Max
+- 3rd bag item Max
+- Player 2 Max Charm
+- Player 4 Max Mp
+- Perfectionist Pearls Max 2D
+- Casino Coin Max 2D
+- All Bone Materials x80 2D
+- Player 4 Easy Escape
+- Player 4 Max Charm
+- All Stone Materials x80 2D
+- All Other Materials x80 2D
+- First bag Important Items Max
+- Player 1 Max Charm
+- Player 1 Max Defence
+- Player 4 Max Defence
+- 3rd bag Important Items Max
+- Max Perfectionist Pearls
+- Player 2 Max Attack
+- All Fabric Materials x80 2D
+- second bag item Max
+- Player 3 Easy Escape
+- Player 2 Max Defence
+- Player 4 Max Attack
+- All Wood Materials x80 2D
+- second bag Important Items Max
+- Player 2 Max Mp
+- Player 3 Max Hp
+- All Jewel Materials x80 2D
+- Player 1 Easy Escape
+- Player 2 Easy Escape
+- Player 3 Max Charm
+- First bag item Max
+- Player 4 Max Hp
+- All Leather Materials x80 2D
+- All Consumables x80 2D
+- 17\# 2D Speed Up ( hold L )
+- Skill points no reduction
+- AA OFF
+- AA Very High
+- AA Max
+
+</details>
+
+## 0237ABE1EE27DA42
+
+<details><summary>106 cheats</summary>
+
+- 2\#Moon Jump
+- Speed Up Press zr
+- Player 1 inf HP
+- Player 1 Inf Mp
+- Player 1 max attack
+- Player 1 Max defence
+- Player 1 easy escape
+- Player 1 max charm
+- Player 2 Max hp
+- Player 2 Max mp
+- Player 2 Max attack
+- Player 2 Max defence
+- Player 2 easy escape
+- Player 2 max Charm
+- Player 3 Max Hp
+- Player 3 Max mp
+- Player 3 Max Attack
+- Player 3 Max Defence
+- PLayer 3 Easy escape
+- Player 3 max Charm
+- Player 4 Max Hp
+- Player 4 Max Mp
+- Player 4 Max Attack
+- Player 4 Max Defence
+- Player 4 Easy Escape
+- Player 4 Max Charm
+- Open Status to gain Max EXP (on)
+- Open Status to gain Max EXP (off)
+- Open Skill Window to Gain 999 Skill points (on)
+- Open Skill Window to Gain 999 Skill points (off)
+- Gold never decreases
+- Gold increases instead of decrease
+- Gold changes like normal
+- Obtain 1x Gold
+- Obtain 2x Gold
+- Obtain 4x Gold
+- Obtain 8x Gold
+- Obtain 16x Gold
+- Obtain 32x Gold
+- Obtain a lot of Gold
+- Gold x1
+- Gold x2
+- Gold x4
+- Gold x8
+- Gold x16
+- Gold x32
+- Gold xLots
+- Luminary Max HP
+- Luminary Max MP
+- Luminary Max Attack
+- Luminary Max Defense
+- Luminary Easy Escape
+- Luminary Max Charm
+- Erik Max HP
+- Erik Max MP
+- Erik Max Attack
+- Erik Max Defense
+- Erik Easy Escape
+- Erik Max Charm
+- Veronica Max HP
+- Veronica Max MP
+- Veronica Max Attack
+- Veronica Max Defence
+- Veronica Easy Escape
+- Veronica Max Charm
+- Serena Max HP
+- Serena Max MP
+- Serena Max Attack
+- Serena Max Defence
+- Serena Easy Escape
+- Serena Max Charm
+- Sylvando Max HP
+- Sylvando Max MP
+- Sylvando Max Attack
+- Sylvando Max Defence
+- Sylvando Easy Escape
+- Sylvando Max Charm
+- Jade Max HP
+- Jade Max MP
+- Jade Max Attack
+- Jade Max Defence
+- Jade Easy Escape
+- Jade Max Charm
+- Rab Max HP
+- Rab Max MP
+- Rab Max Attack
+- Rab Max Defence
+- Rab Easy Escape
+- Rab Max Charm
+- Player 1 Status Max
+- Player 2 Status Max
+- Player 3 Status Max
+- Player 4 Status Max
+- Player 5 Status Max
+- Player 6 Status Max
+- Player 7 Status Max
+- Player 8 Status Max
+- Obtain 1x Exp
+- Obtain 2x Exp
+- Obtain 4x Exp
+- Obtain 8x Exp
+- Obtain 16x Exp
+- Obtain 32x Exp
+- Max Casino Tokens
+- Mini Medal Max
+- inf health A pad button inf health off
+
+</details>

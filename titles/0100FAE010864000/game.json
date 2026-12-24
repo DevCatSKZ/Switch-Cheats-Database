@@ -1,0 +1,26 @@
+{
+ "id": "0100FAE010864000",
+ "name": "Minoria",
+ "publisher": "DANGEN Entertainment",
+ "released": "20200910",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "22F902EA52FB9449",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Invincible",
+    "Max HP",
+    "Max DEF",
+    "Max MDEF",
+    "Max ATK",
+    "Max MATK",
+    "health"
+   ]
+  }
+ ]
+}

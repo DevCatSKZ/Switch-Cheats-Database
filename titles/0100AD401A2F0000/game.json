@@ -1,0 +1,21 @@
+{
+ "id": "0100AD401A2F0000",
+ "name": "Wargroove 2",
+ "publisher": "Chucklefish",
+ "released": "20231005",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "86ACA42E44CCB7CA",
+   "version": "1.2.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    " cursor 10",
+    "cursor 100",
+    " gold 10k",
+    "gold 0"
+   ]
+  }
+ ]
+}

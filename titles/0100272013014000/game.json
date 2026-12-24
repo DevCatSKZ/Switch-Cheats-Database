@@ -1,0 +1,26 @@
+{
+ "id": "0100272013014000",
+ "name": "Airhead",
+ "publisher": "HandyGames",
+ "released": "20240607",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D1D421137AAE1A5E",
+   "version": "1.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "enable add gas (asm)",
+    "activate add gas",
+    "gas full",
+    "gas half",
+    "air",
+    "he",
+    "wip",
+    "p",
+    "wip end"
+   ]
+  }
+ ]
+}

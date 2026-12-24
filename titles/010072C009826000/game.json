@@ -1,0 +1,26 @@
+{
+ "id": "010072C009826000",
+ "name": "Arcade Archives Mutant Night",
+ "publisher": "HAMSTER",
+ "released": "20211230",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "3E18B0A894AA54BB",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Time",
+    "Lose Remaining Time Now",
+    "Select Act(0=Act 1,5C=Act 93 Last)",
+    "P1 Inf.Lives",
+    "P2 Inf.Lives",
+    " Select Size(0=Normal,2=Big Invincible,3=Small)",
+    "Always Multiway Shot",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

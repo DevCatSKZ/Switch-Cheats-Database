@@ -1,0 +1,86 @@
+{
+ "id": "0100C7600F654000",
+ "name": "Juicy Realm",
+ "publisher": "SpaceCan",
+ "released": "20191107",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1CC0F472AAA0CB44",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Health ON",
+    "Inf Health OFF",
+    "Instant Item CoolDown",
+    "Money x55555 on update",
+    "No Reload *wip*"
+   ]
+  },
+  {
+   "id": "5EB90226E5A2AA45",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Health ON",
+    "Inf Health OFF",
+    "Instant Item CoolDown",
+    "Money x55555 on update",
+    "No Reload *wip*"
+   ]
+  },
+  {
+   "id": "9040949BEE1A224B",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Money",
+    "Rapid Shot",
+    "Money 7777 by Get",
+    "No Reload",
+    "Skill no CD",
+    "Instant Kill",
+    "Inf HP",
+    "Inf Dash"
+   ]
+  },
+  {
+   "id": "C72372C4BD3F9E47",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "money x2",
+    "money x4",
+    "money x8",
+    "hp inf",
+    "money inf",
+    "mp inf",
+    "cooldown fast",
+    "ammo inf"
+   ]
+  },
+  {
+   "id": "CD13D3722E4EA24A",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf Health ON",
+    "Inf Health OFF",
+    "Instant Item CoolDown",
+    "Money x55555 on update",
+    "No Reload *wip*",
+    "Inf Health ON",
+    "No Reload *wip*",
+    "Money x55555 on update",
+    "Instant Item CoolDown",
+    "No Reload *wip*",
+    "Inf Health OFF"
+   ]
+  }
+ ]
+}

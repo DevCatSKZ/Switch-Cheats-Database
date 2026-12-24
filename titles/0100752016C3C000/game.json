@@ -1,0 +1,28 @@
+{
+ "id": "0100752016C3C000",
+ "name": "Arcade Archives ORIUS",
+ "publisher": "HAMSTER",
+ "released": "20211223",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "3D498AD484C9FBC0",
+   "version": "1.0.1",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "P1 Invincibility",
+    "P1 Inf.Energy",
+    "P1 Always Max Bullet Power",
+    "P1 Always Max Probe-Flint Power",
+    "P1 Always Max Homing Missile Power",
+    "P2 Inf.Energy",
+    "P2 Invincibility",
+    "P2 Always Max Bullet Power",
+    "P2 Always Max Probe-Flint Power",
+    "P2 Always Max Homing Missile Power"
+   ]
+  }
+ ]
+}

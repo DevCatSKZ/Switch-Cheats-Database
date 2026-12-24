@@ -1,0 +1,26 @@
+{
+ "id": "01001930175D4000",
+ "name": "JellyCar Worlds",
+ "publisher": "Walaber Entertainment",
+ "released": "20221208",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "349733674F10BFB2",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "RRS% 100",
+    "RRS% 90",
+    "RRS% 83.3",
+    "RRS% 80 - Default",
+    "RRS% 75",
+    "RRS% 70",
+    "RRS% 66.6",
+    "RRS% 60",
+    "RRS% 50"
+   ]
+  }
+ ]
+}

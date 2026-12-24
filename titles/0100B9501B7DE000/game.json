@@ -1,0 +1,22 @@
+{
+ "id": "0100B9501B7DE000",
+ "name": "Luna & Monsters Tower Defense -The deprived magical kingdom-",
+ "publisher": "Luna's Tail Creative",
+ "released": "20230727",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A1CC011D984F2167",
+   "version": "2.3.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code",
+    "Spells have no cooldown",
+    "Coins will increase when the spell is strengthened",
+    "Level's score surge",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

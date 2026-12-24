@@ -1,0 +1,47 @@
+{
+ "id": "0100E6E01A0BA000",
+ "name": "Silent Hope",
+ "publisher": "Marvelous Europe",
+ "released": "20231003",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "B9E717477E09DDCD",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hp 1000",
+    "hp full",
+    "dmg x8 everybody",
+    "ohk",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "6E7ADC5714437430",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Attack speed x2.5",
+    "↑x10",
+    "↑x100",
+    "EXP x5",
+    "Infinite HP",
+    "Max attack x5",
+    "Max weapon attack x10",
+    "Min attack x5",
+    "Min weapon attack x10",
+    "Movement speed x2",
+    "Open cheats",
+    "Runes x10",
+    "Skill Point5431",
+    "Skill without CD",
+    "The manufacture of props does not require materials",
+    "Unlimited enhancement materials",
+    "Unlimited weapon enhancement"
+   ]
+  }
+ ]
+}

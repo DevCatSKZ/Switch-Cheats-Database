@@ -1,0 +1,21 @@
+{
+ "id": "010042900A8CC000",
+ "name": "Robonauts ロボノーツ (JP)",
+ "publisher": "QubicGames",
+ "released": "20180621",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "894D7DEB7C212365",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Moon Jump",
+    "Speed Up",
+    "Inf Weapon"
+   ]
+  }
+ ]
+}

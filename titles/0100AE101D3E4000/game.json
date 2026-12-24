@@ -1,0 +1,24 @@
+{
+ "id": "0100AE101D3E4000",
+ "name": "不思議の国の冒険酒場",
+ "publisher": "ライドオンジャパン",
+ "released": "20231221",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "381EC011EC77CF29",
+   "version": "1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max G",
+    "Inf HP,MP (1P)",
+    "Inf HP,MP (2P)",
+    "Inf HP,MP (3P)",
+    "Max Lv (1P)",
+    "Max Lv (2P)",
+    "Max Lv (3P)"
+   ]
+  }
+ ]
+}

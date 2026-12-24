@@ -1,0 +1,19 @@
+{
+ "id": "01008BE019266000",
+ "name": "The Zombie Smasher",
+ "publisher": "Midnight Works",
+ "released": "20220922",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E10CEB2C751F5183",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "HP",
+    "money"
+   ]
+  }
+ ]
+}

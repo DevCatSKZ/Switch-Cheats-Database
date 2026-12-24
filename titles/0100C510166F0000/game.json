@@ -1,0 +1,150 @@
+{
+ "id": "0100C510166F0000",
+ "name": "Chained Echoes",
+ "publisher": "Deck 13",
+ "released": "20221208",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "03864696D3CAFDCC",
+   "version": "1.345",
+   "cheats": 16,
+   "credits": "TomSwitch/tomvita",
+   "names": [
+    "hp tp full",
+    "overdrive 60",
+    "qty 99",
+    "damage to hero 0",
+    "damage to enemy x4",
+    "ohk",
+    "sp 100 star 100",
+    "first item in inventory qty 100",
+    "next items in inventory qty 100",
+    "ultra move available",
+    "Off enable",
+    "For info",
+    "usable item slot 1 qty 80",
+    "gold time star",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "F4DD98453C4F0755",
+   "version": "1.31",
+   "cheats": 12,
+   "credits": "Yuki",
+   "names": [
+    "♯ 1. Inf. Health",
+    "♯ 2. Inf. TP",
+    "♯ 3. Always In Overdrive (After Action)",
+    "♯ 4. Ultra Move Always Available (Ignore UM Bar)",
+    "♯ 5. Always Critical Hits",
+    "♯ 6. Inf. Item Usage",
+    "♯ 7. Inf. Grimoire Shards Usage",
+    "♯ 8. Show All Deals",
+    "♯ 9. Ignore Deal(s) Requirement(s)",
+    "♯10. Ignore Crafting Required Material",
+    "♯11. All Crystal(s) Quality X, Purity 5, Small (View Crystal Inventory)",
+    "♯12. Steal Rate 100%"
+   ]
+  },
+  {
+   "id": "53AECA8D764401D4",
+   "version": "1.1.8",
+   "cheats": 29,
+   "credits": null,
+   "names": [
+    "♯ 1. Inf. Health",
+    "♯ 2. Inf. TP",
+    "♯ 3. Always In Overdrive (After Action)",
+    "♯ 4. Ultra Move Always Available (Ignore UM Bar)",
+    "♯ 5. Always Critical Hits",
+    "♯ 6. Inf. Item Usage",
+    "♯ 7. Inf. Grimoire Shards Usage",
+    "♯ 8. Show All Deals",
+    "♯ 9. Ignore Deal(s) Requirement(s)",
+    "♯10. Ignore Crafting Required Material",
+    "♯11. All Crystal(s) Quality X, Purity 5, Small (View Crystal Inventory)",
+    "♯12. Steal Rate 100%",
+    "♯13. Monsters Always Drop Loot",
+    "♯14. Fast Level Up (Skills)",
+    "♯15. Max Gold (Open Menu)",
+    "♯16. One Punch Man (OHK)",
+    "♯17a Damage Multiplier (2x)",
+    "♯17b Damage Multiplier (4x)",
+    "♯17c Damage Multiplier (5x)",
+    "♯18a SP Multiplier (2x)",
+    "♯18b SP Multiplier (4x)",
+    "♯18c SP Multiplier (8x)",
+    "♯18d SP Multiplier (32x)",
+    "♯19a Gold Multiplier (2x)",
+    "♯19b Gold Multiplier (4x)",
+    "♯19c Gold Multiplier (8x)",
+    "♯20. Allow Mech Anywhere",
+    "♯21. Allow Flying Anywhere",
+    "♯22. Allow Airship Anywhere (Buggy - Press Twice to Enter Airship)"
+   ]
+  },
+  {
+   "id": "0917C85904AC7BC9",
+   "version": "1.1.6",
+   "cheats": 7,
+   "credits": "Breeze beta67",
+   "names": [
+    "Gold 1M",
+    "HP & TP 1000",
+    "Overdrive",
+    "Star no dec",
+    "A damage x256",
+    "off",
+    "item 99 when view in menu"
+   ]
+  },
+  {
+   "id": "143439C462629F4D",
+   "version": "1.1.1",
+   "cheats": 9,
+   "credits": "TomSwitch",
+   "names": [
+    "Gold 1M",
+    "off",
+    "Hp 1000 (in battle)",
+    "Tp 1000 (in battle)",
+    "A damage x 8 (for all)",
+    "Overdrive",
+    "View sell screen to have 98",
+    "star no dec",
+    "off"
+   ]
+  },
+  {
+   "id": "274DA4381C51113A",
+   "version": null,
+   "cheats": 20,
+   "credits": "khuong",
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Inf. Health",
+    "#02. Inf. TP",
+    "#03. Always in Overdrive (After Action)",
+    "#04a One Punch Man (OHK)",
+    "#04b Damage Multiplier (2x)",
+    "#04c Damage Multiplier (4x)",
+    "#04d Damage Multiplier (5x)",
+    "#05a SP Multiplier (2x)",
+    "#05b SP Multiplier (4x)",
+    "#05c SP Multiplier (8x)",
+    "#06. Inf. Item Usage",
+    "#07. Inf. Grimoire Shards",
+    "#08. Max Gold (Open Menu)",
+    "#09a Gold Multiplier (2x)",
+    "#09b Gold Multiplier (4x)",
+    "#09c Gold Multiplier (8x)",
+    "#10a Item Pickup Multiplier (2x)",
+    "#10b Item Pickup Multiplier (4x)",
+    "#10c Item Pickup Multiplier (10x)"
+   ]
+  }
+ ]
+}

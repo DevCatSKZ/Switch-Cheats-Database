@@ -1,0 +1,41 @@
+{
+ "id": "010071800BA74000",
+ "name": "Aragami: Shadow Edition",
+ "publisher": "Silver Lining",
+ "released": "20190221",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F3315F8027A9B24A",
+   "version": "1.0.1",
+   "cheats": 24,
+   "credits": null,
+   "names": [
+    "01# Inf Energy",
+    "Inf Energy (off)",
+    "02# No Damage",
+    "No Damage (off)",
+    "03# Inf Shadow",
+    "Inf Shadow (off)",
+    "04# Enemies Cant Chase",
+    "Enemies Cant Chase (off)",
+    "05# Enemies Cant Chase Or Attack",
+    "Enemies Cant Chase Or Attack (off)",
+    "Default 60 FPS",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "630p Overall Resolution (Handheld's Default)",
+    "720p Overall Resolution",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution",
+    "use",
+    "99 upgrade points",
+    "ess"
+   ]
+  }
+ ]
+}

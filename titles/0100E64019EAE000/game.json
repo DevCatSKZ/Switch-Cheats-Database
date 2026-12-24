@@ -1,0 +1,19 @@
+{
+ "id": "0100E64019EAE000",
+ "name": "Ugly",
+ "publisher": "Graffiti Games",
+ "released": "20230918",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5D0E78AAB810757D",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "master",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

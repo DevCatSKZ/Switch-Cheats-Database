@@ -1,0 +1,20 @@
+{
+ "id": "0100DB20107BE000",
+ "name": "Boulder Dash 30th Anniversary",
+ "publisher": "BBG Entertainment",
+ "released": "20200227",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3AC8A3DB96D5D843",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Disable Code",
+    "Item / Gold / Chests not decreasing",
+    "999 Item / Gold / Chest at Use / Buy"
+   ]
+  }
+ ]
+}

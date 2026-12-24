@@ -1,0 +1,18 @@
+{
+ "id": "0100A27018ED0000",
+ "name": "Rise of Fox Hero",
+ "publisher": "2Awesome Studio",
+ "released": "20230217",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3B63BF929B5163D7",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "*Moon Jump Jericoss"
+   ]
+  }
+ ]
+}

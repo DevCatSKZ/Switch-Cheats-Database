@@ -1,0 +1,26 @@
+{
+ "id": "01001F401F6CA000",
+ "name": "Rugrats: Adventures in Gameland",
+ "publisher": "The MIX Games",
+ "released": "20240910",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0E2063003976C8B4",
+   "version": "1.0.3",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "hack enable",
+    "hp full",
+    "TOMMY",
+    "CHUCKIE",
+    "PHIL",
+    "LIL",
+    "For info",
+    "hp ptr",
+    "end"
+   ]
+  }
+ ]
+}

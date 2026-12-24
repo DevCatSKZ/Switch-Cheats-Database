@@ -1,0 +1,31 @@
+{
+ "id": "01002A0012A0A000",
+ "name": "Chinese Parents（チャイニーズペアレンツ）",
+ "publisher": "PLAYISM",
+ "released": "20200820",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "53938BCEA352EC42",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Comprehension",
+    "Dynamic Power",
+    "Max Status"
+   ]
+  },
+  {
+   "id": "A0B9997A5D7CA848",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Comprehension",
+    "Dynamic Power",
+    "Max Status"
+   ]
+  }
+ ]
+}

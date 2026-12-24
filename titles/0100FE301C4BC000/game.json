@@ -1,0 +1,21 @@
+{
+ "id": "0100FE301C4BC000",
+ "name": "神次次元ゲイム ネプテューヌRe;Birth3 V CENTURY",
+ "publisher": "アイディアファクトリー",
+ "released": "20240523",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D8B02B6F4739B8F4",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Credit",
+    "Moon Jump",
+    "Inf Max HP,SP",
+    "Max Status"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "0100B0400EBC4000",
+ "name": "Cris Tales",
+ "publisher": "Maximum Entertainment",
+ "released": "20210720",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8A1DF79432172B4D",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "30 FPS Default",
+    "60 FPS",
+    "Cris Max HP MP CP 1000",
+    "all Max HP MP CP 1000",
+    "All Max HP MP CP 1000"
+   ]
+  },
+  {
+   "id": "9D1C31C1E9270643",
+   "version": "1.0.1",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Cris Max HP MP CP 1000",
+    "Have max Krisbei Life Magic CP",
+    "Have max Christopher Life Magic CP",
+    "Have max Life Magic CP",
+    "Have max Attack power",
+    "Have max Defense",
+    "Have max Magic Attack",
+    "Have max Magic Defense",
+    "Have max speed",
+    "Have max Marbles"
+   ]
+  }
+ ]
+}

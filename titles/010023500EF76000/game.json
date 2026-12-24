@@ -1,0 +1,19 @@
+{
+ "id": "010023500EF76000",
+ "name": "Galaxy Champions TV",
+ "publisher": "Silesia Games",
+ "released": "20191003",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7C392AF48783654C",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "credit",
+    "live"
+   ]
+  }
+ ]
+}

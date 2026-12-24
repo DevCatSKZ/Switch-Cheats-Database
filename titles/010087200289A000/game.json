@@ -1,0 +1,19 @@
+{
+ "id": "010087200289A000",
+ "name": "Riverbond",
+ "publisher": "Cococucumber",
+ "released": "20191210",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0CEC3CF278065941",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP"
+   ]
+  }
+ ]
+}

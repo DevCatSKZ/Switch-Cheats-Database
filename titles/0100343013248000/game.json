@@ -1,0 +1,20 @@
+{
+ "id": "0100343013248000",
+ "name": "Nubarron: The adventure of an unlucky gnome",
+ "publisher": "Ultimate Games",
+ "released": "20201001",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B2B4207363638E49",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up (Hold L)",
+    "Walk Through Walls (Hold R)"
+   ]
+  }
+ ]
+}

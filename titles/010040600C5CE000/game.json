@@ -1,0 +1,27 @@
+{
+ "id": "010040600C5CE000",
+ "name": "Tetris 99 Retail Bundle",
+ "publisher": "Nintendo",
+ "released": "20190213",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "07B0A65F53280FC8",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Ticket 999x"
+   ]
+  },
+  {
+   "id": "3F63328F03AAF417",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "999 Tickets"
+   ]
+  }
+ ]
+}

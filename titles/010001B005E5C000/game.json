@@ -1,0 +1,24 @@
+{
+ "id": "010001B005E5C000",
+ "name": "Double Dragon 4",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20170907",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "FE9DDB64D10BF747",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Crediti infiniti",
+    "Vite infinite Giocatore 1",
+    "Vite infinite Giocatore 2",
+    "Inf Life",
+    "Speed Up",
+    "Invincible",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010041200A40E000",
+ "name": "Wonder Boy: The Dragon's Trap",
+ "publisher": "Dotemu",
+ "released": null,
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D2B0D0B0A6045847",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible"
+   ]
+  }
+ ]
+}

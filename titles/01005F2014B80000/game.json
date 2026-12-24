@@ -1,0 +1,74 @@
+{
+ "id": "01005F2014B80000",
+ "name": "Flynn: Son of Crimson",
+ "publisher": "Humble Games .",
+ "released": "20210915",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "0570324E7DC2D797",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "(ZR) Speed Up",
+    "Inf. Health (AMS only)",
+    "Inf. Air",
+    "Inf. Healing Orbs (AMS only)",
+    "Inf. Crimson Power usage (AMS only)",
+    "Always Crimson Power (AMS only)",
+    "Invincible (On)",
+    "Invincible (Off)",
+    "9999 Red Crystals",
+    "Max Red Crystals",
+    "- SXOS Version -",
+    "Inf. Health",
+    "Inf. Healing Orbs",
+    "Inf. Crimson Power usage",
+    "Always Crimson Power",
+    "Credits: crazy_p, Jericoss"
+   ]
+  },
+  {
+   "id": "4B2DB08F6277D771",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "(ZR) Moon Jump",
+    "(ZR) Speed Up",
+    "Inf. Health",
+    "Inf. Air",
+    "Inf. Healing Orbs",
+    "Inf. Crimson Power usage",
+    "Always Crimson Power",
+    "Invincible (On)",
+    "Invincible (Off)",
+    "9999 Red Crystals",
+    "Max Red Crystals",
+    "Credits: crazy_p, Jericoss"
+   ]
+  },
+  {
+   "id": "5730DCF4C2DD8EBA",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "(ZR) Moon Jump",
+    "(ZR) Speed Up",
+    "Inf. Health",
+    "Inf. Air",
+    "Inf. Healing Orbs",
+    "Inf. Crimson Power usage",
+    "Always Crimson Power",
+    "Invincible (On)",
+    "Invincible (Off)",
+    "9999 Red Crystals",
+    "Max Red Crystals",
+    "Credits: crazy_p, Jericoss"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "01006290179AC000",
+ "name": "Meg's Monster",
+ "publisher": "Odencat",
+ "released": "20230302",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BA9A4C46E424D676",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

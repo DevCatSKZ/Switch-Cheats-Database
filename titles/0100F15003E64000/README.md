@@ -1,0 +1,363 @@
+# Fire Emblem Warriors
+
+**Title ID:** `0100F15003E64000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `1953770037ACC52A` | 1.5.0 | 338 | [cheats/1953770037ACC52A.txt](cheats/1953770037ACC52A.txt) |
+| `43FC559A975DD485` | ? | 1 | [cheats/43FC559A975DD485.txt](cheats/43FC559A975DD485.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 1953770037ACC52A (v1.5.0)
+
+<details><summary>338 cheats</summary>
+
+- MAX Money
+- 999 Rowans Buckle
+- 999 Rowans Cape
+- 999 Liannas Hairpin
+- 999 Liannas Cape
+- 999 Chroms Leather Belt
+- 999 Chroms Pauldron
+- 999 Lucinas Cuffs
+- 999 Lucinas Mask
+- HIT RANGUE 30X
+- 60 FPS
+- 30 FPS
+- 999x Hinokas Essence
+- 999x Elises Essence
+- 999 Fredericks Pebbles
+- 999 Lucinas Cuffs
+- 999x Chaos Dragons Barbs
+- 999x Tharjas Liver-and-Eel Pie
+- 999x Azuras Essence
+- 999 Chroms Leather Belt
+- 999x Fredericks Axes Opus
+- 999x Cordelias Essence
+- 999x Oboros Lances Opus
+- 999x Moonlights Opus
+- 999 Rowans Buckle
+- 999x Exalted Falchions Scroll
+- Inf. Money
+- 999x Tikis Anklet
+- 999x Olivias Model Theater
+- 999 Corrins Hair Clasp
+- 999x Leos Collar
+- 999x Lindes Essence
+- 999x Leos Tomato
+- 999x Enlirons Scroll
+- 999x Takumis Essence
+- 999x Captains Sword
+- 999x Hinokas Lances Opus
+- 999x Archers Shoulder Pad
+- 999x Tharjas Hexs Opus
+- 999 Robins Primer
+- 999x Parallel Falchions Scroll
+- 999x Raijintos Scroll
+- 999 Lissas Nest-Egg Purse
+- 999x Niless Eye Patch
+- 999x Hinokas Tassels
+- 999x Lissas Axes Scroll
+- 999 Corrins Brooch
+- 999x Liannas Essence
+- 999x Camillas Axes Scroll
+- 999x Divinestones Opus
+- 999x Elises Flowers
+- 999x Soldiers Waist Guard
+- 999x Celicas Essence
+- 999x Auras Opus
+- 999x Azuras Opera Gloves
+- 999x Thorons Scroll
+- 999x Siegfrieds Scroll
+- 999x Hinokas Scroll
+- 999x Owains Essence
+- 999x Minervas Whip
+- 999x Camillas Axes Opus
+- 999x Annas Bows Opus
+- 999x Missiletainns Scroll
+- 999x Outlaws Bracer
+- 999x Wo Daos Scroll
+- 999x Lady Swords Scroll
+- 999x Olivias Hair Band
+- 999x Takumis Fur Wrap
+- 999x Sakuras Headband
+- 999x Validars Necklace
+- 999x Xanders Shield
+- 999x Tharjas Hexs Scroll
+- 999x Ryomas Battle Coat
+- 999x Darioss Shield
+- 999x Yatos Scroll
+- 999x Xanders Plate Armor
+- 999 Lucinas Mask
+- 999x Spellbane Yumis Scroll
+- 999x Hauteclaires Opus
+- 999x Wing Spears Opus
+- 999x Exalted Falchions Opus
+- 999x Lissas Axes Opus
+- 999x Thorons Opus
+- 999 Liannas Cape
+- 999 Liannas Hairpin
+- 999x Enlirons Opus
+- 999x Corrins Essence
+- 999x Annas Essence
+- 999x Camillas Essence
+- 999x Lyns Essence
+- 999x Oboros Sleeve Sash
+- 999x Niles Bows Opus
+- 999x Knights Pauldron
+- 999x Marths Essence
+- 999x Tikis Essence
+- 999x Archers Breastplate
+- 999x Tikis Hairpin
+- 999x Niless Hood
+- 999x Fujin Yumis Opus
+- 999x Brynhildrs Scroll
+- 999x Leos Essence
+- 999x Azuras Pendant
+- 999x Linde Charm
+- 999x Wing Spears Scroll
+- 999x Great Knights Barding
+- 999x Siegfrieds Opus
+- 999x Soldiers Helmet
+- 999x Wyvern Riders Talon
+- 999x Iagos Dark Instrument
+- 999x Annas Bows Scroll
+- 999x Pegasus Knights Visor
+- 999x Minervas Red Armor
+- 999x Celicas Circlet
+- 999x Sol Kattis Opus
+- 999x Olivias Blades Opus
+- 999x Wyvern Riders Tasses
+- 999x Raijintos Opus
+- 999x Rowans Essence
+- 999x Navarres Essence
+- 999x Blessed Lances Opus
+- 999x Manaketes Scale
+- 999x Ryomas Essence
+- 999x Missiletainns Opus
+- 999x Falchions Opus
+- 999x Annas Cap
+- 999x Moonlights Scroll
+- 999x Wo Daos Opus
+- 999x Elises Ribbon
+- 999x Takumis History Book
+- 999x Facinnas Scroll
+- 999x Captains Bow
+- 999x Sakuras Sash
+- 999x Caedas Essence
+- 999x Olivias Blade Scroll
+- 999x Camillas Tasses
+- 999x Mages Mask
+- 999x Lady Swords Opus
+- 999x Validars Bracelet
+- 999x Olivias Essence
+- 999x Monsters Claw
+- 999x Fujin Yumis Scroll
+- 999x Cavaliers Saddle
+- 999x Lyns Glove
+- 999x Camillas Belt
+- 999x Captains Axe
+- 999x Mages Robe
+- 999x Auras Scroll
+- 999 Rowans Cape
+- 999x Monsters Fang
+- 999x Lissas Essence
+- 999x Manaketes Tail
+- 999x Divinestones Scroll
+- 999x Myrmidon Head Guard
+- 999x Outlaws Mask
+- 999x Fredericks Axes Scroll
+- 999x Tharjas Essence
+- 999x Niless Essence
+- 999x Cordelias Axes Opus
+- 999x Marths Brooch
+- 999x Fredericks Essence
+- 999x Gharnefs Ring
+- 999x Parallel Falchions Opus
+- 999 Owains Belt Sash
+- 999x Sol Kattis Scroll
+- 999x Blessed Lances Scroll
+- 999x Robins Essence
+- 999x Hauteclaires Scroll
+- 999 Lissas Crinoline
+- 999x Gharnefs Orb
+- 999x Celicas Shield
+- 999 Ryomas Headpiece
+- 999x Great Knights Gauntlet
+- 999x Spellbane Yumis Opus
+- 999x Captains Tome
+- 999x Myrmidon breechcloth
+- 999x Navarres Sword Strap
+- 999x Xanders Essence
+- 999x Chroms Essence
+- 999x Knights Shield
+- 999x Tharjas Crystal Ball
+- 999x Cordelias Lances Scroll
+- 999x Caedas Breastplate
+- 999x Marths Tiara
+- 999x Facinnas Opus
+- 999 Fredericks Ribbon Tie
+- 999x Oboros Spears Scroll
+- 999x Niless Bows Scroll
+- 999x Brynhildrs Opus
+- 999x Oboros Essence
+- 999x Minervas Essence
+- 999x Axe Fighters Glove
+- 999x Chaos Dragons Jewel
+- 999 Owains Divine Names
+- 999x Falchions Scroll
+- 999x Lyns Cord Belt
+- 999x Lucinas Essence
+- 999x Annas Purse
+- 999x Sakuras Essence
+- 999x Pegasus Knights Dwon
+- 999x Yatos Opus
+- 999 Cordelias Book on Love
+- 999x Lindes Bangle
+- 999x Monsters Horns
+- 999x Cavaliers Greaves
+- 999 Cordelias Wing Hairpins
+- 999x Darioss Circlet
+- 999x Caedas Bracelet
+- 999x Iagos Half Mask
+- 999 Chroms Pauldron
+- 999x Axe Fighters Helmet
+- 999x Captains Lance
+- 999x Hinokas Scarf
+- 999x Master Seal
+- 999x Oboros Chest Guard
+- 999 Robins Robes
+- 999x Navarres Cord Belt
+- 999 Chrom's Leather Belt
+- 999 Chrom's Pauldron
+- 999 Cordelia's Book on Love
+- 999 Cordelia's Wing Hairpins
+- 999 Corrin's Brooch
+- 999 Corrin's Hair Clasp
+- 999 Frederick's Pebbles
+- 999 Frederick's Ribbon Tie
+- 999 Lianna's Cape
+- 999 Lianna's Hairpin
+- 999 Lissa's Crinoline
+- 999 Lissa's Nest-Egg Purse
+- 999 Lucina's Cuffs
+- 999 Lucina's Mask
+- 999 Owain's Belt Sash
+- 999 Owain's Divine Names
+- 999 Robin's Primer
+- 999 Robin's Robes
+- 999 Rowan's Buckle
+- 999 Rowan's Cape
+- 999 Ryoma's Headpiece
+- Inf Crest stuffs
+- HIT RANGE X30
+- 999 All Crest
+- Rowan Items
+- Lianna Items
+- Anna Items
+- Marth Items
+- Caeda Items
+- Tiki Items
+- Celica Items
+- Lyn Items
+- Chrom Items
+- Robin Items
+- Lissa Items
+- Frederick Items
+- Cordelia Items
+- Lucina Items
+- Corrin Items
+- Ryoma Items
+- Hinoka Items
+- Takumi Items
+- Sakura Items
+- Xander Items
+- Camilla Items
+- Leo Items
+- Elise Items
+- Navarre Items
+- Linde Items
+- Minerva Items
+- Tharja Items
+- Olivia Items
+- Owain Items
+- Azura Items
+- Oboro Items
+- Niles Items
+- Darios Items
+- Gharnef Items
+- Validar Items
+- Iago Items
+- Archer Items
+- Aura Items
+- Axe Fighter Items
+- Blessed Lance Items
+- Brynhildr Items
+- Captain Items
+- Cavalier Items
+- Chaos Dragon Items
+- Divinestone Items
+- Enliron Items
+- Exalted Falchion
+- Facinna Items
+- Falchion Items
+- Fujin Yumi Items
+- Great Knight Items
+- Hauteclaire Items
+- Knight Items
+- Lady Swords Items
+- Mage Items
+- Master Seal
+- Manakete Items
+- Missiletainn Items
+- Monster Items
+- Moonlight Items
+- Myrmidon Items
+- Outlaw Items
+- Paralel Falchion Items
+- Pegasus Knight Items
+- Raijinto Items
+- Siegfried Items
+- Sol Kattis Items
+- Soldier Items
+- Spellbane Yumi Items
+- Thoron Items
+- Wing Spears Items
+- Wo Daos Items
+- Wyvern Rider Items
+- Yato Items
+- MASTER RESTORE/OFF ENABLE
+- Inf HP P1 Character Not Decrease
+- Inf HP Partner Not Decrease
+- Get Max Special Power/Musou
+- Inf Max Special Power/Musou (When Use)
+- Use Battle Item Not Decrease
+- Use Battle Item Increase Qty
+- Obtain Maximum Gold
+- Gold Obtain x2
+- Gold Obtain x4
+- Gold Obtain x8
+- Gold Obtain x16
+- Gold Obtain x32
+- Gold Obtain x64
+- KO Hit Enemy x2
+- KO Hit Enemy x4
+- KO Hit Enemy x8
+- KO Hit Enemy x16
+- KO Hit Enemy x32
+- KO Hit Enemy x64
+- Maximum K.O HIT Enemy
+- Gold Not Decrease
+- View Item Material 800 Qty
+- Use Item Material Maximum
+
+</details>
+
+## 43FC559A975DD485
+
+<details><summary>1 cheats</summary>
+
+- HIT RANGUE 30X
+
+</details>

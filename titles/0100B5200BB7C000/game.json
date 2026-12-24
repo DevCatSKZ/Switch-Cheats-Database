@@ -1,0 +1,31 @@
+{
+ "id": "0100B5200BB7C000",
+ "name": "ToeJam & Earl: Back in the Groove!",
+ "publisher": "HumaNature Studios",
+ "released": "20190301",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9386AB7FD676D747",
+   "version": "1.7.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inifnite Money",
+    "Inifnite Lives",
+    "Inifnite Health"
+   ]
+  },
+  {
+   "id": "8E06E89604736B46",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "money",
+    "life",
+    "health"
+   ]
+  }
+ ]
+}

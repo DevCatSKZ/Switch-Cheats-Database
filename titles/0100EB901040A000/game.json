@@ -1,0 +1,41 @@
+{
+ "id": "0100EB901040A000",
+ "name": "Shantae and the Seven Sirens",
+ "publisher": "WayForward",
+ "released": "20200528",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "54DB023D61D80C4E",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max Gems",
+    "Have All Fusions",
+    "Have All Dance",
+    "Have All Relics",
+    "Moon Jump",
+    "Inf Life",
+    "Inf SP",
+    "Invincible",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "5E4BC2F68FD39749",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max HP",
+    "Inf Energy",
+    "Max Energy",
+    "Max Status",
+    "Speed Up",
+    "Max Gold"
+   ]
+  }
+ ]
+}

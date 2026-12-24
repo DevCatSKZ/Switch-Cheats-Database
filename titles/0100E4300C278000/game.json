@@ -1,0 +1,21 @@
+{
+ "id": "0100E4300C278000",
+ "name": "Hell is Other Demons",
+ "publisher": "Cuddle Monster",
+ "released": "20190418",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "32821B95B7B08A42",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf HP",
+    "Max Money"
+   ]
+  }
+ ]
+}

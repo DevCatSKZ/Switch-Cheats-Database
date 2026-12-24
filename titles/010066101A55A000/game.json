@@ -1,0 +1,20 @@
+{
+ "id": "010066101A55A000",
+ "name": "Little Nightmares III",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20251010",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "338C569A607B7C30",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": "2K417",
+   "names": [
+    "Moon Jump B v1",
+    "Moon Jump B v2",
+    "  hover moonjump"
+   ]
+  }
+ ]
+}

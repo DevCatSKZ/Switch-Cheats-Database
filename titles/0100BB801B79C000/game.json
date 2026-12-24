@@ -1,0 +1,23 @@
+{
+ "id": "0100BB801B79C000",
+ "name": "Hauntii",
+ "publisher": "Firestoke",
+ "released": "20240523",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "96C6B9C2240EBD4D",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max Coin",
+    "Inf Heart",
+    "OK Darkness",
+    "Inf Shot",
+    "Inf Dash",
+    "Speed Up"
+   ]
+  }
+ ]
+}

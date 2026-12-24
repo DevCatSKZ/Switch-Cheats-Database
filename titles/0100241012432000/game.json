@@ -1,0 +1,21 @@
+{
+ "id": "0100241012432000",
+ "name": "Swords and Sandals: Spartacus",
+ "publisher": "Ultimate Games",
+ "released": "20200622",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8729A8DF5ADF0646",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Heart",
+    "Invincible",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

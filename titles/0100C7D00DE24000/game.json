@@ -1,0 +1,21 @@
+{
+ "id": "0100C7D00DE24000",
+ "name": "Azuran Tales: TRIALS",
+ "publisher": "Tiny Trinket Games",
+ "released": "20190624",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "834B06427856BF44",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Stamina",
+    "Inf HP",
+    "Invincible",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

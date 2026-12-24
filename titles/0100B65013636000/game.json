@@ -1,0 +1,18 @@
+{
+ "id": "0100B65013636000",
+ "name": "Super Toy Cars Offroad",
+ "publisher": "Eclipse Games",
+ "released": "20220527",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "664244C1CBABE8B7",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Get 16x credit when you buy"
+   ]
+  }
+ ]
+}

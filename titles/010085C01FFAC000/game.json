@@ -1,0 +1,22 @@
+{
+ "id": "010085C01FFAC000",
+ "name": "Son of a Gun",
+ "publisher": "Untold Tales",
+ "released": "20241011",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B2B452A95C2BC712",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "one hit kill",
+    "bullet",
+    "bomb",
+    "cc money x4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100F3C021D42000",
+ "name": "Through the Nightmares",
+ "publisher": "Pingle Studio",
+ "released": "20250619",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "261B050AA05CF06D",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "  hover moon jump",
+    "  faster x",
+    "death count no inc",
+    "check point recover no dec",
+    "can place check point",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010064001A6EE000",
+ "name": "Knights of Braveland",
+ "publisher": "Ellada Games",
+ "released": "20240201",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "38B7A8F05F3D31BB",
+   "version": "1.1.7",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hp",
+    "sp",
+    "coins and food",
+    "gear",
+    "Off enable"
+   ]
+  }
+ ]
+}

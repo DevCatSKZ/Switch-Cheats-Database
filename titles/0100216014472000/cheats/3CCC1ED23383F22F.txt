@@ -1,0 +1,9 @@
+[www.cheatslips.com]
+
+[credits: InfinityTom]
+
+[Unlimited Money]
+041F0000 5F3EC6E8 4E6E6B28
+
+[Unlimited Salaries]
+041F0000 5F3EC6E4 4E6E6B28

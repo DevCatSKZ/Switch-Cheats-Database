@@ -1,0 +1,37 @@
+{
+ "id": "0100340009736000",
+ "name": "Jotun: Valhalla Edition",
+ "publisher": "Thunder Lotus Games",
+ "released": "20180427",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1487C206EDF65B45",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Invincible",
+    "View Change (Hold ZL)",
+    "Inf Recovery Power",
+    "Inf Speed Up Power",
+    "Inf Etc Power"
+   ]
+  },
+  {
+   "id": "6593D6D07B08024B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Invincible",
+    "View Change (Hold ZL)",
+    "Inf Recovery Power",
+    "Inf Speed Up Power",
+    "Inf Etc Power"
+   ]
+  }
+ ]
+}

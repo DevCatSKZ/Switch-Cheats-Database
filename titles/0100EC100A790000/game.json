@@ -1,0 +1,21 @@
+{
+ "id": "0100EC100A790000",
+ "name": "サイヴァリア デルタ",
+ "publisher": "シティコネクション",
+ "released": "20180830",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "F89CC6C0AE94744C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Max Level",
+    "Inf Bomb",
+    "Invincible (Hold X)"
+   ]
+  }
+ ]
+}

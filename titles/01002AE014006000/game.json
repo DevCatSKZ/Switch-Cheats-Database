@@ -1,0 +1,24 @@
+{
+ "id": "01002AE014006000",
+ "name": "Ashwalkers",
+ "publisher": "Plug In Digital",
+ "released": "20220310",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "19DA9CDFDD52EA4A",
+   "version": "1.0.0.6",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Change inventory",
+    "To med",
+    "To food",
+    "To wood",
+    "Change inventory off",
+    "Stats fill",
+    "Stats fill off"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "0100CAC01C2E4000",
+ "name": "Mighty Morphin Power Rangers: Rita's Rewind",
+ "publisher": "Digital Eclipse",
+ "released": "20241210",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "15A2A70FBB56C2B1",
+   "version": "1.0.3",
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "Inf. Lives",
+    "Inf HP",
+    "Inf. Power attack",
+    "Invincible p-1 (hold L+ZL when stuck)",
+    "Invincible p-2 (hold L+ZL when stuck)",
+    "Inf. Ammo",
+    "Easy Sword Charge Boss Battle",
+    "One Hit Kill (hold R)",
+    "Cheat off (Use after disabling cheats)",
+    "Cheats by: Deadqool",
+    "Restore Code",
+    "Infinite HP",
+    "Infinite Power Bar",
+    "Hits x10",
+    "Infinite HP",
+    "Infinite Super",
+    "Infinite Lives",
+    "Infinite Double Jump",
+    "Infinite Speed Up Time",
+    "Infinite Missiles",
+    "Low Time",
+    "Infinite Continues"
+   ]
+  },
+  {
+   "id": "26441C1A9F62CFDC",
+   "version": "1.0.2",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf. Lives (all players)",
+    "Inf. Lives off",
+    "Inf. HP (all players)",
+    "Inf. Power attack (all players)",
+    "Invincible (player 1)",
+    "Invincible (player 2)",
+    "Cheats by: Deadqool",
+    "Restore Code",
+    "Infinite HP",
+    "Infinite Power Bar",
+    "Hits x10"
+   ]
+  }
+ ]
+}

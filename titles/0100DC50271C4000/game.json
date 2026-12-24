@@ -1,0 +1,26 @@
+{
+ "id": "0100DC50271C4000",
+ "name": "HYPERWIRED",
+ "publisher": "Beep",
+ "released": "20260702",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "C6A2E52D93F3B282",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "energy",
+    "hp",
+    "ammo",
+    "laser",
+    "bomb",
+    "For info",
+    "off cheat",
+    "energy1",
+    "end"
+   ]
+  }
+ ]
+}

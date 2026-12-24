@@ -1,0 +1,71 @@
+{
+ "id": "0100EBF00E702000",
+ "name": "STAR OCEAN First Departure R",
+ "publisher": "SQUARE ENIX",
+ "released": "20191205",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5EC132F471291B7E",
+   "version": "1.0.0",
+   "cheats": 41,
+   "credits": null,
+   "names": [
+    "P1 Max Hp",
+    "P1 Inf Hp",
+    "2p Inf HP",
+    "2p Max HP",
+    "3P max HP",
+    "3P Inf HP",
+    "1p Inf MP",
+    "1p Max MP",
+    "2p Max MP",
+    "2p Inf MP",
+    "3P Inf MP",
+    "3P Inf MP",
+    "1P max exp",
+    "2P max exp",
+    "3P max exp",
+    "Max Hp and INF HP all char",
+    "Max MP and INF MP all char",
+    "MAX exp all char",
+    "LVL 255 all char",
+    "999 max Skill point all char",
+    "PLAYTIME always 00",
+    "999999 Fol",
+    "999 max Skill point all char",
+    "Max MP and INF MP all char",
+    "MAX exp all char",
+    "PLAYTIME always 00",
+    "999 max Skill point all char",
+    "Max Hp and INF HP all char",
+    "9999999 exp all char",
+    "Max Hp and INF HP all char",
+    "Refill HP when viewed",
+    "Refill MP when viewed",
+    "skill point don't decrease",
+    "skill point becomes 200 when used",
+    "P1 exp x 4",
+    "P2 exp x 4",
+    "P3 exp x 4",
+    "hp1",
+    "hp2",
+    "hp3",
+    "sol"
+   ]
+  },
+  {
+   "id": "23F96033817361EA",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Hp and INF HP all char",
+    "Max MP and INF MP all char",
+    "9999999 exp all char",
+    "999 max Skill point all char",
+    "PLAYTIME always 00"
+   ]
+  }
+ ]
+}

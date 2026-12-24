@@ -1,0 +1,26 @@
+{
+ "id": "0100B8A01F9B8000",
+ "name": "Macross -Shooting Insight-",
+ "publisher": "RED ART GAMES",
+ "released": "20250207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5FDF47F8E487BFD1",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": "https://gbatemp.net/threads/macross-shooting-insight-1-0-1-tid-0100b8a01f9b8000-bid-5fdf47f8e487bfd1-us-version.677599/",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Invincible",
+    "Assist Attack Not Decrease",
+    "Max Weapon Lv",
+    "Timer Not Decrease",
+    "Gold & Silver Medal x2",
+    "Gold & Silver Medal x5",
+    "Gold & Silver Medal x10",
+    "Gold & Silver Medal x25"
+   ]
+  }
+ ]
+}

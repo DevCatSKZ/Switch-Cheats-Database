@@ -1,0 +1,113 @@
+{
+ "id": "0100BD400DC52000",
+ "name": "Spiritfarer",
+ "publisher": "Thunder Lotus Games",
+ "released": "20200818",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "482B575F4CCE512B",
+   "version": "1.15",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  },
+  {
+   "id": "173156D7823BF145",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Money MAX",
+    "Add 100 Item to stack when get (Off)",
+    "03# Instant cooking",
+    "02# Add 100 Item to stack when get",
+    "01# Can Craft",
+    "Can Craft (off)",
+    "Instant cooking (off)"
+   ]
+  },
+  {
+   "id": "241262DA79EB9E4E",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money MAX"
+   ]
+  },
+  {
+   "id": "5C59F135645F9846",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Unlocked FPS (30~45) default",
+    "30 FPS",
+    "99,999 Glim",
+    "Infinite Jump"
+   ]
+  },
+  {
+   "id": "899AC6D046E76345",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money MAX"
+   ]
+  },
+  {
+   "id": "D368BC1E9495514A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Money MAX",
+    "Moon Jump",
+    "Inf Jump",
+    "Speed Up (Hold ZR)",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  },
+  {
+   "id": "E3061FEBC48C144D",
+   "version": null,
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "01# Can Craft",
+    "Can Craft (off)",
+    "02# Add 100 Item to stack when get",
+    "Add 100 Item to stack when get (Off)",
+    "03# Instant cooking",
+    "Instant cooking (off)",
+    "04# 99 Items in inventory (Press R)",
+    "99 Items in inventory (Off)",
+    "05# Spirits Always Ecstatic",
+    "Spirits Always Ecstatic (off)",
+    "06# Plants Grow Instantly Field/Garden",
+    "Plants Grow Instantly Field/Garden (off)",
+    "07# unlock boat improvements",
+    "unlock boat improvements (off)",
+    "08# Smithy can craft",
+    "Smithy can craft (off)",
+    "09# Instant Travel",
+    "Instant Travel (off)",
+    "10# Inf Jump",
+    "Inf Jump (off)"
+   ]
+  }
+ ]
+}

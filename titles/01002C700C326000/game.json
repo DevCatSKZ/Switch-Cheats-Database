@@ -1,0 +1,27 @@
+{
+ "id": "01002C700C326000",
+ "name": "Riddled Corpses EX",
+ "publisher": "COWCAT",
+ "released": "20190302",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4E87ACAD6E878C33",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "P1 Lives 9",
+    "P1 Time Clock 9",
+    "P1 Dynamite 9",
+    "P1 Turret",
+    "P2 Lives 9",
+    "P2 Time Clock 9",
+    "P2 Dynamite 9",
+    "P2 Turret",
+    "Gold 99999 - Story",
+    "Gold 99999 - Arcade"
+   ]
+  }
+ ]
+}

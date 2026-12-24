@@ -1,0 +1,42 @@
+{
+ "id": "010071400F204000",
+ "name": "No More Heroes 2: Desperate Struggle",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20201028",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "29ACA13A1DCBECBB",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Tension Gage",
+    "Quick Charge (Hold X)",
+    "Quick Charge (Hold Y)",
+    "Inf Electricity",
+    "Max LB",
+    "Have Flying Jump",
+    "Walk through Walls (Hold L Stick)",
+    "Quick Charge",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "D3CCE4E8B8AA4A39",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Tension Gage",
+    "Quick Charge",
+    "Inf Electricity",
+    "Max LB",
+    "Moon Jump",
+    "Walk through Walls (Hold L Stick)"
+   ]
+  }
+ ]
+}

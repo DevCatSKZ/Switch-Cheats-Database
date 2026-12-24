@@ -1,0 +1,45 @@
+{
+ "id": "0100B51020B68000",
+ "name": "Terminator 2D: NO FATE",
+ "publisher": "Reef Entertainment",
+ "released": "20251212",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2A5AFA507F906AB0",
+   "version": "1.0.3",
+   "cheats": 28,
+   "credits": "Terminator 2D: NO FATE 1.0.3",
+   "names": [
+    "master code",
+    "invincible",
+    "hp inf",
+    "continue inf",
+    "pipebomb inf",
+    "time level inf",
+    "weapon timer inf",
+    "jump high x 2",
+    "chain combo x5",
+    "chain combo not reset",
+    "infinite mode unlock",
+    "boss rush mode unlock",
+    "mother of future mode unlock",
+    "judgment day unlock unlock",
+    "cheat menu unlock",
+    "score gain x2",
+    "score gain x4",
+    "damage x4",
+    "ohk",
+    "inf. life",
+    "inf. grenade",
+    "master code",
+    "Off enable",
+    "hp no dec",
+    "continue 99",
+    "continue 99",
+    "hp 9 of 9",
+    "score x2"
+   ]
+  }
+ ]
+}

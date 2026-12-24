@@ -1,0 +1,19 @@
+{
+ "id": "010015F018C3C000",
+ "name": "From Space",
+ "publisher": "Curve Digital",
+ "released": "20221103",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "593BD545295A65FB",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

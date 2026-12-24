@@ -1,0 +1,34 @@
+{
+ "id": "0100216025F8C000",
+ "name": "Morkull Ascend to the Gods",
+ "publisher": "Pdpartid@games",
+ "released": "20260402",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0A48F84C66806A05",
+   "version": "1.0.1",
+   "cheats": 17,
+   "credits": "Morkull Ascend to the Gods 1.0.1 TID: 0100216025F8C000 BID: 0A48F84C66806A05",
+   "names": [
+    "master code",
+    "invincible",
+    "hp inf",
+    "rp inf",
+    "potions inf",
+    "poisoned immune",
+    "jump inf R",
+    "dash ncd",
+    "free upgrade",
+    "speed x2",
+    "damage x5",
+    "damage x10",
+    "ohk",
+    "master code",
+    "PlayerStats currentHP 500",
+    "DataGameSaves dataMaxHP 500",
+    "DataGameSaves dataSoulsObtained 1000"
+   ]
+  }
+ ]
+}

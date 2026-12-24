@@ -1,0 +1,21 @@
+{
+ "id": "01000C301457C000",
+ "name": "Moon Raider",
+ "publisher": "Drageus Games",
+ "released": "20210423",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "2206455C8DEBC1FD",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "HITANYWHERE+INVICIBLE ALL HIT A PAD A DISABLE ATTACK",
+    "HITANYWHERE DISABLE",
+    "B PAD MOOM JUMP"
+   ]
+  }
+ ]
+}

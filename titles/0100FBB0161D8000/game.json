@@ -1,0 +1,47 @@
+{
+ "id": "0100FBB0161D8000",
+ "name": "Ziggurat 2",
+ "publisher": "Milkstone Studios",
+ "released": "20220207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5C459E80B2D8E348",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "5E7E352FD2D75646",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "8056D212374F4D43",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

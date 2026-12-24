@@ -1,0 +1,22 @@
+{
+ "id": "010040502453E000",
+ "name": "Vampire Crawlers",
+ "publisher": "poncle",
+ "released": "20260421",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8EBF2DDF238E0AFC",
+   "version": "1.4.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP",
+    "mana",
+    "deal count",
+    "reroll",
+    "coins 1m in store"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010024E01DC6A000",
+ "name": "Sorry We're Closed",
+ "publisher": "Akupara Games",
+ "released": "20250306",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7880D932C45795CF",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp",
+    "ammo",
+    "sp",
+    "money999"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "01002B000D97E000",
+ "name": "Raiden V: Director's Cut",
+ "publisher": "UFO Interactive",
+ "released": "20190725",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "941057A850E286DF",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "P1 Infinite Bombs v100",
+    "P1 Infinite HP",
+    "P1 Infinite Shield",
+    "P1 Main Weapon Rapid Fire",
+    "P1 Missiles Rapid Fire",
+    "P1 Cheer Bar Special Rapid Fire",
+    "Flash Lv 5",
+    "Infinite Cheer Bar",
+    "P1 ZL stop Cheer Bar Special",
+    "P2 Infinite HP",
+    "P2 Infinite Shield",
+    "P2 Main Weapon Rapid Fire",
+    "P2 Missiles Rapid Fire",
+    "P2 Cheer Bar Special Rapid Fire"
+   ]
+  }
+ ]
+}

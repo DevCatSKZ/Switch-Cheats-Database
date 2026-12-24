@@ -1,0 +1,24 @@
+{
+ "id": "01002350196EA000",
+ "name": "SHINOBI NON GRATA",
+ "publisher": "Flyhigh Works",
+ "released": "20230817",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6064A722673D68EF",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Invincible",
+    "Infinite Soul",
+    "Infinite Jump",
+    "Infinite Soul OFF",
+    "Infinite Jump OFF",
+    "Infinite Jump OFF"
+   ]
+  }
+ ]
+}

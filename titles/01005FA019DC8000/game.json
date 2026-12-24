@@ -1,0 +1,23 @@
+{
+ "id": "01005FA019DC8000",
+ "name": "Little Witch Nobeta",
+ "publisher": "Reef Entertainment",
+ "released": "20230307",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "AA429D4DC7181C96",
+   "version": "1.0.5",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "fill all bars",
+    "soul essences no dec",
+    "soul essences 1000",
+    "soul essences earned x4",
+    "Off enable",
+    "soul essences no decrease"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100AEC010052000",
+ "name": "Biolab Wars",
+ "publisher": "Forever Entertainment",
+ "released": "20191115",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A0F1E0EAE07D8446",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Moon Jump",
+    "Invincible",
+    "Inf Ammo",
+    "Inf Bomb",
+    "Inf Time"
+   ]
+  }
+ ]
+}

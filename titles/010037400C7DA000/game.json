@@ -1,0 +1,45 @@
+{
+ "id": "010037400C7DA000",
+ "name": "Eagle Island Twist",
+ "publisher": "Screenwave Media",
+ "released": "20190711",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "092E5781403F9625",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP",
+    "Golden Seeds 250",
+    "Silver Coins 99",
+    "Manaroc 6",
+    "Hits Received 0 - For stats at the end of a level"
+   ]
+  },
+  {
+   "id": "64D3B49F38C60F55",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Hearts unlimited"
+   ]
+  },
+  {
+   "id": "F0E3BD5E823C6145",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP",
+    "Manaroc 6. With L3 0",
+    "Semillas de Oro 255",
+    "Monedas de Plata 99. With R3 0",
+    "Golpes recibidos 0",
+    "Combos a 99"
+   ]
+  }
+ ]
+}

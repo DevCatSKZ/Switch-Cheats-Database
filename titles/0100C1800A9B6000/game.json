@@ -1,0 +1,19 @@
+{
+ "id": "0100C1800A9B6000",
+ "name": "Go Vacation™",
+ "publisher": "Nintendo",
+ "released": "20180727",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "174471C5192F8647",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

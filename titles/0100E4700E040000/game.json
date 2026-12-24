@@ -1,0 +1,25 @@
+{
+ "id": "0100E4700E040000",
+ "name": "Ages of Mages: The last keeper",
+ "publisher": "YFC games",
+ "released": "20190530",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0DBA20EEDD60D347",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Energy unlimited",
+    "P1 Spell unlimited",
+    "Inf Health",
+    "Inf Mana",
+    "Higher Attack",
+    "*Inf Hp Jericoss",
+    "*Inf Mana",
+    "Buy Ticket to get max Gold"
+   ]
+  }
+ ]
+}

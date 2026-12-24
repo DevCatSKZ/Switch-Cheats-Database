@@ -1,0 +1,22 @@
+{
+ "id": "0100F18024020000",
+ "name": "SHINOBI: Art of Vengeance DEMO",
+ "publisher": "SEGA",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "800C268AA89270E5",
+   "version": "1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    " hover   up",
+    "ammo 100",
+    "hp full",
+    "ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "0100189018E56000",
+ "name": "GrimGrimoire OnceMore",
+ "publisher": "NIS America",
+ "released": "20230404",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3020D5D465C0C4B7",
+   "version": "1.00",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "cheat off",
+    "mana x 4",
+    "no mana cost",
+    "mana"
+   ]
+  }
+ ]
+}

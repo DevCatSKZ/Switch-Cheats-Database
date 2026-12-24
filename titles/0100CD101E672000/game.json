@@ -1,0 +1,22 @@
+{
+ "id": "0100CD101E672000",
+ "name": "Beauties Unveiled 2",
+ "publisher": "Somequest",
+ "released": "20240229",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "410B74BBB164C344",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Enemy Stop ON (Press ZR)",
+    "Enemy Stop OFF (Press ZL)",
+    "Inf Life",
+    "Time Stop",
+    "Semi Invincible"
+   ]
+  }
+ ]
+}

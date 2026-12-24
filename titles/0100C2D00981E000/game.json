@@ -1,0 +1,30 @@
+{
+ "id": "0100C2D00981E000",
+ "name": "Arcade Archives RYGAR",
+ "publisher": "HAMSTER",
+ "released": "20180913",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5B2E5BD36B0A27BA",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Invincibility",
+    "Rapid Fire",
+    "Infinite Lives",
+    "Always Barrier All Powers PL1",
+    "Inf.Time",
+    "Next Star always 70000pts PL1",
+    "Enemy on the ground does not appear (Hold ZL)",
+    "Rapid Fire",
+    "hitanywhere",
+    "Infinite Lives",
+    "Moon Jump",
+    "Time Stop"
+   ]
+  }
+ ]
+}

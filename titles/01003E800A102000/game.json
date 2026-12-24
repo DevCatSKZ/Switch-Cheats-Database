@@ -1,0 +1,25 @@
+{
+ "id": "01003E800A102000",
+ "name": "Trials Rising",
+ "publisher": "Ubisoft",
+ "released": "20190226",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "283095029A5AB467",
+   "version": "1.0.13",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "60FPS",
+    "30FPS",
+    "Cheats by TomSwitch",
+    "exp x16",
+    "gold x16",
+    "retry 0",
+    "no time panalty",
+    "time freeze"
+   ]
+  }
+ ]
+}

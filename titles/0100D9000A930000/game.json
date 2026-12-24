@@ -1,0 +1,21 @@
+{
+ "id": "0100D9000A930000",
+ "name": "Trine Enchanted Edition",
+ "publisher": "Frozenbyte",
+ "released": "20181109",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "32B4BBE0D88214D3",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "1p inf heath all player",
+    "moom jump L &R pad off",
+    "enermy speed normal",
+    "enermy speed 2x"
+   ]
+  }
+ ]
+}

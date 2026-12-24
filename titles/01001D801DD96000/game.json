@@ -1,0 +1,25 @@
+{
+ "id": "01001D801DD96000",
+ "name": "Zombiewood: Survival Shooter",
+ "publisher": "Gameloft",
+ "released": "20240328",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "357203C6AFBF9CB7",
+   "version": "2.0.0d",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "ammo no dec",
+    "For info",
+    "add",
+    "add2",
+    "1",
+    "a1",
+    "2",
+    "end"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100AAC00E692000",
+ "name": "Zenith",
+ "publisher": "Badland Publishing",
+ "released": "20190920",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D7E8F09623A6E544",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP"
+   ]
+  }
+ ]
+}

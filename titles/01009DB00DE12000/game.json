@@ -1,0 +1,24 @@
+{
+ "id": "01009DB00DE12000",
+ "name": "Croc's World 2",
+ "publisher": "Sprakelsoft",
+ "released": "20190418",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "934946857AE782C7",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Stone",
+    "Time Stop",
+    "Moon Jump",
+    "Inf Item",
+    "Invincible",
+    "Inf Diamond"
+   ]
+  }
+ ]
+}

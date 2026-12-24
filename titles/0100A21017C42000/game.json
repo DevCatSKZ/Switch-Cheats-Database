@@ -1,0 +1,72 @@
+{
+ "id": "0100A21017C42000",
+ "name": "Another Crab's Treasure",
+ "publisher": "Aggro Crab Games",
+ "released": "20240425",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3980F76403AE4CF2",
+   "version": "1.0.101.1",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "ported from ZiT",
+    " Moon Jump",
+    "Inf Heart",
+    "Max ATK",
+    "Max MSG",
+    "Max DEF",
+    "Max Heart",
+    "ported from ZiT end",
+    "+menu hacks",
+    "qty 1",
+    "coins 1000 10000",
+    "Off enable",
+    "+menu hacks end",
+    " shell health full when hit",
+    "Y fill energy",
+    "ZR attack dont use energy"
+   ]
+  },
+  {
+   "id": "01CBDFDED43B80F5",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Enable DRS 360p<=>540p)",
+    "Enable DRS 360p<=>720p (Docked's Default)",
+    "Enable DRS 540p<=>1080p",
+    "Default Handheld RRS 50% (360p)",
+    "Handheld RRS 66.66% (480p)",
+    "Handheld RRS 75% (540p)",
+    "Handheld RRS 80% (576p)",
+    "Handheld RRS 85% (612p)",
+    "Handheld RRS 90% (648p)",
+    "Handheld RRS 100% (720p)",
+    "Docked RRS 66.66% (720p)",
+    "Docked RRS 70% (756p)",
+    "Docked RRS 71.11% (768p)",
+    "Docked RRS 75% (810p)",
+    "Docked RRS 80% (864p)",
+    "Docked RRS 83.33% (900p)",
+    "Docked RRS 100% (1080p)"
+   ]
+  },
+  {
+   "id": "E4F2410588417D4A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Heart",
+    "Max ATK",
+    "Max MSG",
+    "Max DEF",
+    "Max Heart"
+   ]
+  }
+ ]
+}

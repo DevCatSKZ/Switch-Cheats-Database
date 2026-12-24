@@ -1,0 +1,25 @@
+{
+ "id": "0100B6D016EE6000",
+ "name": "Lone Ruin",
+ "publisher": "Super Rare Games",
+ "released": "20230112",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5166D09C4FD1825D",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "have at least max coins",
+    "HP full",
+    "off",
+    "MAX coin",
+    "Inf health",
+    "One hit kill",
+    "Skills without CD",
+    "Inf ammo"
+   ]
+  }
+ ]
+}

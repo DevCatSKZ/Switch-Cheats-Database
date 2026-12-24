@@ -1,0 +1,45 @@
+{
+ "id": "0100A9801180E000",
+ "name": "KAMEN RIDER memory of heroez Premium Sound Edition",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20201029",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "B0ADB498E82BC644",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "3DDC1E43A0C36D40",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf RP",
+    "Inf HP",
+    "Max EX",
+    "Moon Jump",
+    "Speed Up (Push ZL)"
+   ]
+  },
+  {
+   "id": "912318946167DC48",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "(ZL) Speed Up",
+    "Inf HP",
+    "Inf RP",
+    "Max EX"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "0100EF200DA60000",
+ "name": "The Survivalists",
+ "publisher": "Team17",
+ "released": "20201009",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "69A45110D07F0442",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS",
+    "02# No Hunger",
+    "No Hunger (off)",
+    "03# Remove Item Durability",
+    "Remove Item Durability (off)",
+    "04# Can Craft",
+    "Can Craft (off)",
+    "05# inf Energy",
+    "inf Energy (off)",
+    "07# Instant Kill and Inf Health (L)",
+    "Instant Kill and Inf Health (off)",
+    "08# Max Money When Sell",
+    "Max Money When Sell (off)",
+    "09# Buy everything for free",
+    "Buy everything for free (off)",
+    "10# Runspeed x10",
+    "Runspeed x10 (off)"
+   ]
+  },
+  {
+   "id": "9237D917928AEB4A",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# Remove Item Durability",
+    "Remove Item Durability (off)",
+    "02# Can Craft",
+    "Can Craft (off)",
+    "03# inf Energy",
+    "inf Energy (off)",
+    "04# Add 99 items (Press L)",
+    "05# Inf Health (for everything so look out)",
+    "Inf Health (off)",
+    "06# Inf Hunger"
+   ]
+  }
+ ]
+}

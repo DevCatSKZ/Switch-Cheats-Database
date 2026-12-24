@@ -1,0 +1,18 @@
+{
+ "id": "0100C5500E7AE000",
+ "name": "STURMWIND EX",
+ "publisher": "b-alive",
+ "released": "20191108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B529A461F3A7D61C",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Bombs unlimited"
+   ]
+  }
+ ]
+}

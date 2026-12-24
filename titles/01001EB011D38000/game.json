@@ -1,0 +1,48 @@
+{
+ "id": "01001EB011D38000",
+ "name": "Miden Tower",
+ "publisher": "KEMCO",
+ "released": "20200625",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "0D5D07181F8BE84C",
+   "version": "1.0.0",
+   "cheats": 31,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Max ATK",
+    "Max DEF",
+    "Max SPD",
+    "Max ATK",
+    "Max DEF",
+    "Max INT (2P)",
+    "Inf MP",
+    "Inf MP (4P)",
+    "Inf MP (3P)",
+    "Max INT",
+    "Max INT (3P)",
+    "Inf HP (3P)",
+    "Inf HP (4P)",
+    "Inf HP (2P)",
+    "Max ATK (4P)",
+    "Max ATK (2P)",
+    "Inf HP",
+    "Inf MP (2P)",
+    "Inf HP",
+    "Max SPD (2P)",
+    "Max ATK (3P)",
+    "Max DEF (3P)",
+    "Max SPD",
+    "Inf MP",
+    "Max SPD (3P)",
+    "Max DEF (2P)",
+    "Max DEF (4P)",
+    "Max SPD (4P)",
+    "Max INT (4P)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "010073000FE18000",
+ "name": "eBASEBALLパワフルプロ野球2020",
+ "publisher": "KONAMI",
+ "released": "20200709",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "5CB8F3E19852F4C1",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Coins MAX",
+    "Success Mode Hp Max and Exp Max"
+   ]
+  },
+  {
+   "id": "5D82D7F60D6DED46",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Success HP Exp MAX",
+    "Success Money MAX",
+    "Ball x4 (ZL + Up)",
+    "Strike x3 (ZL + Right)",
+    "Out x3 (ZL + Down)",
+    "All Reset (ZL + L)"
+   ]
+  },
+  {
+   "id": "CB946F6AE634F5F9",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Success HP Exp Max",
+    "Success Money MAX"
+   ]
+  }
+ ]
+}

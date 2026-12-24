@@ -1,0 +1,20 @@
+{
+ "id": "0100C3E00D68E000",
+ "name": "Deep Sky Derelicts: Definitive Edition",
+ "publisher": "Fulqrum Publishing",
+ "released": "20200324",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CB90194ECED68B43",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Inf Money jericoss v 1.0.0",
+    "*Inf Energy Cells",
+    "*Inf Money"
+   ]
+  }
+ ]
+}

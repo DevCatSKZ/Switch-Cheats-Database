@@ -1,0 +1,22 @@
+{
+ "id": "01001EB00E9FE000",
+ "name": "Beast Quest",
+ "publisher": "Maximum Entertainment",
+ "released": "20191011",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1DD68BEFB8B47446",
+   "version": "1.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "gold 999999",
+    "ap 999999",
+    "99999 Ap",
+    "99999 money"
+   ]
+  }
+ ]
+}

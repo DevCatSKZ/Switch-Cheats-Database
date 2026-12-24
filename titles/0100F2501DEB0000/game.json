@@ -1,0 +1,27 @@
+{
+ "id": "0100F2501DEB0000",
+ "name": "Nordic Ashes: The Complete Saga",
+ "publisher": "Noxfall Studios",
+ "released": "20251219",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "50D257B4A78AB9E2",
+   "version": "2.0.7.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "pts no dec",
+    "super ready",
+    "exp x4",
+    "pts 99",
+    "crystal 99",
+    "coins 99",
+    "heart no damage",
+    "on damage fill heart",
+    "leaves 100"
+   ]
+  }
+ ]
+}

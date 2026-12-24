@@ -1,0 +1,21 @@
+{
+ "id": "01003000097FE000",
+ "name": "Arcade Archives MOON PATROL",
+ "publisher": "HAMSTER",
+ "released": "20180322",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C8FADC5AF4CD1DFC",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Tme",
+    "Inf.Lives",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

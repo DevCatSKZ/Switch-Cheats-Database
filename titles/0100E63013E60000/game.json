@@ -1,0 +1,28 @@
+{
+ "id": "0100E63013E60000",
+ "name": "ASTRONEER",
+ "publisher": "System Era Softworks",
+ "released": "20220113",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "828E3F510E5075E6",
+   "version": "1.27.301.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "№ 1a 60 FPS",
+    "№ 1b 30 FPS",
+    "№ 2. Infinite Oxygen",
+    "№ 3. Infinite Backpack Power",
+    "№ 4. Invincible",
+    "№ 5. Research Points Never Decrease",
+    "№ 6. Infinite Fuel",
+    "№ 7. Invisible To Hazards",
+    "№ 8. Probe Unlocked",
+    "№ 9. Gravity Simulation",
+    "№10. Items Unlocked"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "01006E1004404000",
+ "name": "Ben 10",
+ "publisher": "Outright Games",
+ "released": "20171114",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "312A6760655AC64A",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "alien boost point",
+    "inf special",
+    "inf hp"
+   ]
+  }
+ ]
+}

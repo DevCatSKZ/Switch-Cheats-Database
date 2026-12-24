@@ -1,0 +1,31 @@
+{
+ "id": "010011600C946000",
+ "name": "Travis Strikes Again: No More Heroes",
+ "publisher": "Grasshopper Manufacture",
+ "released": "20190118",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EF72A4B5BF1973F3",
+   "version": "1.2.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Money",
+    "Infinite Battery",
+    "9999999 Exp",
+    "Infinite Health"
+   ]
+  },
+  {
+   "id": "2FF317A1828BC0FC",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "SPEED ATTACK 2X",
+    "1P INVICIBLE"
+   ]
+  }
+ ]
+}

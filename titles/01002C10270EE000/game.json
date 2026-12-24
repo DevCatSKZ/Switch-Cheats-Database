@@ -1,0 +1,22 @@
+{
+ "id": "01002C10270EE000",
+ "name": "Wrack: Reclamation",
+ "publisher": "REDDEER.GAMES",
+ "released": "20260310",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A554E3DFAB96AF86",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": "Wrack: Reclamation 1.0.0 TID: 01002C10270EE000 BID: A554E3DFAB96AF86",
+   "names": [
+    "Cheats by TomSwitch",
+    "ammo",
+    "ammo and hp",
+    "ammo and hp",
+    "mj"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "0100D050135B6000",
+ "name": "スターレネゲード",
+ "publisher": "DMM GAMES",
+ "released": "20210428",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "19C0219A57C5E241",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Camp actions 5",
+    "Wynn HP",
+    "Xurx HP",
+    "Nodo HP"
+   ]
+  }
+ ]
+}

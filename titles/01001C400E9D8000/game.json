@@ -1,0 +1,60 @@
+{
+ "id": "01001C400E9D8000",
+ "name": "ペルソナ５ スクランブル ザ ファントム ストライカーズ",
+ "publisher": "アトラス",
+ "released": "20200220",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "737E56D43D2C0B38",
+   "version": "1.0.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "3F57F096B84C7CFB",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "hit range",
+    "2 times money",
+    "4 times money",
+    "8 times money",
+    "Maximum after PT change",
+    "SP is not reduced",
+    "Seckill while shooting",
+    "10 times increase in kill slot",
+    "20 times increase in kill slot",
+    "9999 Money",
+    "999999 Point persona Updrage LVL",
+    "ALL Weapon",
+    "consume item 99",
+    "skill Item 99",
+    "1p invicible",
+    "Moon Jump",
+    "ALL Weapon"
+   ]
+  },
+  {
+   "id": "740094A857A59066",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (hold A)",
+    "Jump Mod (Push or Hold ZL)",
+    "hit range x31",
+    "Invincible",
+    "Enemy Freeze(OFF: +button&LEFT ON: +button&RIGHT)",
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010029A00AEB0000",
+ "name": "Survive! MR.CUBE",
+ "publisher": "Intragames",
+ "released": "20180628",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E982392825A0B048",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Stamina",
+    "Inf HP",
+    "Max HP",
+    "Inf Stamina",
+    "Speed Up"
+   ]
+  }
+ ]
+}

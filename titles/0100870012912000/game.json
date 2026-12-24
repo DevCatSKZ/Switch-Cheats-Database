@@ -1,0 +1,19 @@
+{
+ "id": "0100870012912000",
+ "name": "Burst Shooter",
+ "publisher": "Funalter Games",
+ "released": "20201015",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "983E28B1198AE349",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Energy",
+    "Inf HP"
+   ]
+  }
+ ]
+}

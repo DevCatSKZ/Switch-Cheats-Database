@@ -1,0 +1,25 @@
+{
+ "id": "010039A02230E000",
+ "name": "Earthion",
+ "publisher": "Limited Run Games",
+ "released": "20250918",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E1FADE9CAD24F023",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": "Optantic",
+   "names": [
+    "Infinite Lives",
+    "Max Fire Power",
+    "Shot Bars Full",
+    "Shield Bars Full",
+    "Sub Weapon Bars Full",
+    "Max Sub Weapon Level",
+    "Have 7 Sub Weapons",
+    "Invincible Flashing"
+   ]
+  }
+ ]
+}

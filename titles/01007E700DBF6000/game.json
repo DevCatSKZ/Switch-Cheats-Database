@@ -1,0 +1,47 @@
+{
+ "id": "01007E700DBF6000",
+ "name": "MY HERO ONE'S JUSTICE 2",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20200313",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "29E1CD0FBB24697E",
+   "version": "1.1.5",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Plusultra",
+    "Inf Side Kick",
+    "Inf Time"
+   ]
+  },
+  {
+   "id": "445A7E604FA1A98B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Side Kick",
+    "Inf Time",
+    "Inf Plusultra",
+    "Inf Health"
+   ]
+  },
+  {
+   "id": "6B8A78EA6780099A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Inf Money",
+    "02# Inf Time",
+    "03# Inf Health",
+    "04# Inf Plusultra",
+    "05# CPU no health",
+    "06# CPU No Plusultra"
+   ]
+  }
+ ]
+}

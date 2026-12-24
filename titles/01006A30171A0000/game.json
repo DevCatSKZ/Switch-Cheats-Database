@@ -1,0 +1,30 @@
+{
+ "id": "01006A30171A0000",
+ "name": "Floppy Knights",
+ "publisher": "Rose City Games",
+ "released": "20221219",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "54DC897A78AA4375",
+   "version": "1.2.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Off",
+    "Unlimited action points",
+    "Add instead of subtract coins",
+    "Press - use L or R to navagate to hero then X to enable hero stats code",
+    "speed 99",
+    "hp 99",
+    "atk 99",
+    "range 1",
+    "Press - use L or R to navagate to hero then X to enable hero stats code",
+    "hp 99",
+    "atk 99",
+    "speed 99",
+    "range 1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "01009A902207A000",
+ "name": "FAIRY TAIL: DUNGEONS",
+ "publisher": "KODANSHA",
+ "released": "20260107",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BC4E330977D29CC5",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch v0",
+    "HP full MP 10",
+    "lacrima 1000"
+   ]
+  }
+ ]
+}

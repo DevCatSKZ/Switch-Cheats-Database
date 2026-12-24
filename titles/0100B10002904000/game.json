@@ -1,0 +1,22 @@
+{
+ "id": "0100B10002904000",
+ "name": "Shakedown: Hawaii",
+ "publisher": "Vblank Entertainment",
+ "released": "20190507",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "82092DF70410F821",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Time Stop",
+    "No Over Heat & Rapid Fire",
+    "Moon Jump",
+    "Inf HP",
+    "Have All Weapon"
+   ]
+  }
+ ]
+}

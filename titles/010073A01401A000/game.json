@@ -1,0 +1,22 @@
+{
+ "id": "010073A01401A000",
+ "name": "Anuchard",
+ "publisher": "indie.io",
+ "released": "20220421",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "5BA3D9721E853DD4",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Esencia Max",
+    "Esencia Max Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

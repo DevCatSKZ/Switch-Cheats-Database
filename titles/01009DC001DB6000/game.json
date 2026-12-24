@@ -1,0 +1,30 @@
+{
+ "id": "01009DC001DB6000",
+ "name": "ACA NEOGEO THE KING OF FIGHTERS '95",
+ "publisher": "HAMSTER",
+ "released": "20171012",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BA81650BEC0CBD54",
+   "version": "1.0.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Inf Time Smoker1",
+    "Enable Hidden Characters Smoker1",
+    "P1 Infinite HP Optantic",
+    "P1 Infinite Super Optantic",
+    "P2 NO HP Optantic",
+    "P2 NO Super Optantic",
+    "hitanywhere",
+    "hitanywhere",
+    "hitanywhere",
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P2 NO HP",
+    "P2 NO Super"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010025B01585A000",
+ "name": "DEATHRUN TV",
+ "publisher": "Silver Lining",
+ "released": "20220601",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B7115DE9A751F050",
+   "version": "1.2.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Bomb no dec",
+    "off",
+    "life",
+    "Bomb no decrease",
+    "Inf life"
+   ]
+  }
+ ]
+}

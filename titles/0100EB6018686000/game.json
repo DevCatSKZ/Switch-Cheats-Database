@@ -1,0 +1,20 @@
+{
+ "id": "0100EB6018686000",
+ "name": "The Rumble Fish 2",
+ "publisher": "3goo",
+ "released": "20260121",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6DB781A57AB0DCF6",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "L hp1 full",
+    "L+R hp2 quarter",
+    "Player one HP full"
+   ]
+  }
+ ]
+}

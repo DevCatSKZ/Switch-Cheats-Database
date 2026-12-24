@@ -1,0 +1,35 @@
+{
+ "id": "01009FA024E6A000",
+ "name": "Nuclear Gladiators 3000",
+ "publisher": "REDDEER.GAMES",
+ "released": "20251030",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A86FEFBE2A227A0A",
+   "version": "1.0.0",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "exp x2",
+    "gold gain x4",
+    " speed up",
+    "player invincible",
+    "life regen",
+    "are you sure you want to cheat so much?",
+    "use upgrade points add 1000",
+    "buy Lucky day add 1000 gold",
+    "are you sure you want to cheat so much end",
+    "discarded",
+    "max life",
+    "hp off",
+    "SessionGlobalStats iTotalSavedMaterials",
+    "SessionGlobalStats fPlayerSpeed",
+    "SessionGlobalStats bPlayerInvincible",
+    "Clear Pointer ( provide some protection againt crash )",
+    "discarded end"
+   ]
+  }
+ ]
+}

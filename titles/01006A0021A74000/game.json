@@ -1,0 +1,22 @@
+{
+ "id": "01006A0021A74000",
+ "name": "West Escape",
+ "publisher": "QubicGames",
+ "released": "20250214",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D7A845A9230AC97E",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "value read",
+    "item x16",
+    "item no dec",
+    "instant salvage",
+    "Off enable"
+   ]
+  }
+ ]
+}

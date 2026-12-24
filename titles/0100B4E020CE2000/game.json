@@ -1,0 +1,26 @@
+{
+ "id": "0100B4E020CE2000",
+ "name": "Atelier Resleriana: The Red Alchemist & the White Guardian",
+ "publisher": "KOEI TECMO GAMES",
+ "released": "20250926",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "9CC2FD3032D9C166",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "HP",
+    "AP",
+    "SP",
+    "Multi Action",
+    "Ohk (Hold R)",
+    "One Hit Stunned",
+    "High Jump",
+    "Speed x2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "01002AF014F4C000",
+ "name": "Ninja Gaiden 3: Razor's Edge",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20210610",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F20FDC280AF01CBE",
+   "version": "1.0.1",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Crazy jump (ZL+B)",
+    "hitanywhere",
+    "hitanywhere off",
+    "speed attack normal",
+    "speed attack 2x",
+    "speed attack 3x",
+    "(PRESS L STICK) Enter Hero Mode",
+    "Enter Hero Mode Always",
+    "Maintain FPS Limit to 60",
+    "*Crazy Speed Jericoss",
+    "1p invicible on",
+    "1p invicible off",
+    "60 FPS On Cutscenes Too",
+    "30 FPS",
+    "Inf. Karma for upgrade",
+    "Inf. MP",
+    "Inf. HP",
+    "1p invicible off",
+    "1p invicible on"
+   ]
+  }
+ ]
+}

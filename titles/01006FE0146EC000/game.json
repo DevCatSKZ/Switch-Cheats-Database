@@ -1,0 +1,22 @@
+{
+ "id": "01006FE0146EC000",
+ "name": "Demon Skin",
+ "publisher": "ESDigital Games",
+ "released": "20230505",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D9A0DAA12C2B4B2D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "Max Status",
+    "Moon Jump",
+    "Speed Up"
+   ]
+  }
+ ]
+}

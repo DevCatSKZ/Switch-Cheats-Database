@@ -1,0 +1,39 @@
+{
+ "id": "010071E0145F8000",
+ "name": "Rustler",
+ "publisher": "Maximum Entertainment",
+ "released": "20210831",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CF6371F1A91BCB4D",
+   "version": null,
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "Gold 10M",
+    "Skill points 100",
+    "HP 292",
+    "Arrow 1000",
+    "Stamina",
+    "01# Inf Health",
+    "Inf Health (off)",
+    "02# Inf Stamina",
+    "Inf Stamina (off)",
+    "03# Inf Arrows and no Reload",
+    "Inf Arrows and no Reload (off)",
+    "04# No Wanted Level",
+    "No Wanted Level (off)",
+    "05# One Hit Kill",
+    "One Hit Kill (off)",
+    "06# 99 Skillpoints",
+    "99 Skillpoints (off)",
+    "07# Godmode",
+    "Godmode (off)",
+    "08# Inf Money",
+    "Inf Money (off)",
+    "Wanted level 0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "010039501F11C000",
+ "name": "Wobbly Life",
+ "publisher": "Curve Digital",
+ "released": "20250529",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B174F363C2823CBE",
+   "version": "1.0.0.3",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "money 1m",
+    " fly",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "6307805569FDFD22",
+   "version": "0.9.6.5",
+   "cheats": 3,
+   "credits": "tomvita",
+   "names": [
+    "money 1m",
+    " fly",
+    "Off enable"
+   ]
+  }
+ ]
+}

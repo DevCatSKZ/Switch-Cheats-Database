@@ -1,0 +1,21 @@
+{
+ "id": "0100DF100B97C000",
+ "name": "X-Morph: Defense",
+ "publisher": "EXOR Studios",
+ "released": "20190221",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B0D911BC4C9A3760",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Dpad < resources",
+    "99 tech-upgrades",
+    "ship heath some areas?",
+    "base hp some areas?"
+   ]
+  }
+ ]
+}

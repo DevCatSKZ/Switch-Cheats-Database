@@ -1,0 +1,21 @@
+{
+ "id": "01001E001C772000",
+ "name": "Beauties Unveiled",
+ "publisher": "Somequest",
+ "released": "20240118",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E7017E228677B2D8",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Item Effects",
+    "Inf Life",
+    "Time Stop",
+    "Semi Invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "010001E00A5F6000",
+ "name": "AngerForce: Reloaded for Nintendo Switch",
+ "publisher": "indienova",
+ "released": "20190402",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C80EF6E755322446",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "No Damage On - press R-Stick to get vulnerable",
+    "No Damage Off",
+    "Unlimited Upgrade Points",
+    "No Damage On"
+   ]
+  }
+ ]
+}

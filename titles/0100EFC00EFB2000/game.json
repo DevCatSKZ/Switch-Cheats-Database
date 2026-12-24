@@ -1,0 +1,44 @@
+{
+ "id": "0100EFC00EFB2000",
+ "name": "Dragon Quest",
+ "publisher": "SQUARE ENIX",
+ "released": "20190927",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "4C1E8F555E6B88DA",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Infinite Hp",
+    "Infinite Mp",
+    "Keys x9",
+    "Gold",
+    "999 HP",
+    "999 MP",
+    "50000 Gold",
+    "65535 EXP"
+   ]
+  },
+  {
+   "id": "F3845D78427CB893",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Strength MAX",
+    "Agility MAX",
+    "Protection MAX",
+    "Max. HP",
+    "Max. MP",
+    "Attack MAX",
+    "Defence MAX",
+    "Keys",
+    "Gold"
+   ]
+  }
+ ]
+}

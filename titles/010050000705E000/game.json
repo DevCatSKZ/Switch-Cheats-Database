@@ -1,0 +1,176 @@
+{
+ "id": "010050000705E000",
+ "name": "ドラゴンクエストビルダーズ２ 破壊神シドーとからっぽの島",
+ "publisher": "スクウェア・エニックス",
+ "released": "20181220",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "3EBF22ED97873D1F",
+   "version": "1.8.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Cions",
+    "Inf. tp",
+    "Inf. Item",
+    "Inf. gem",
+    "Inf. 999 Hp"
+   ]
+  },
+  {
+   "id": "B54DACD6EAB84AC3",
+   "version": "1.7.3",
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "01# Moon Jump (Press B)",
+    "02# Infinite HP",
+    "03# Max HP",
+    "04# Hunger Always 100%",
+    "05#Stamina Gauge 100%",
+    "Stamina Gauge 125%",
+    "Stamina Gauge 150%",
+    "Stamina Gauge 175%",
+    "06# 0 Gratitude Points",
+    "9999 Gratitude Points",
+    "99999 Gratitude Points",
+    "07# Itemslot 00 x99",
+    "Itemslot 01 x99",
+    "Itemslot 02 x01",
+    "08# Itemslot 00 - Life Seed",
+    "Itemslot 00 - Storage Bay",
+    "Itemslot 00 - Builder's Workbench (Lv5)",
+    "Itemslot 00 - Erdrick's Sword",
+    "Itemslot 00 - Falcon Blade (3 Stars)",
+    "Itemslot 00 - War Hammer",
+    "Itemslot 00 - Ultimallet",
+    "Itemslot 00 - Wrecking Ball",
+    "Itemslot 00 - Freshwater",
+    "Itemslot 00 - Thermalwater",
+    "Itemslot 00 - Lava"
+   ]
+  },
+  {
+   "id": "F847DF7905274EF5",
+   "version": "1.7.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. 999 Hp",
+    "Inf Cions",
+    "Inf. gem",
+    "Inf. tp",
+    "Inf. Item"
+   ]
+  },
+  {
+   "id": "A93EF5C9C956AC1F",
+   "version": "1.6.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. gem",
+    "Inf Cions",
+    "Inf. Item",
+    "Inf. tp",
+    "Inf. 999 Hp"
+   ]
+  },
+  {
+   "id": "43D3724D70A32464",
+   "version": "1.5.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. gem",
+    "Inf. 999 Hp",
+    "Inf. tp",
+    "Inf. Item",
+    "Inf Cions"
+   ]
+  },
+  {
+   "id": "79A11FD138520490",
+   "version": "1.3.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Cions",
+    "Inf. 999 Hp",
+    "Inf. gem",
+    "Inf. Item",
+    "Inf. tp"
+   ]
+  },
+  {
+   "id": "D58E985F267B9ABD",
+   "version": "1.10.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. Item",
+    "Inf. 999 Hp",
+    "Inf. gem",
+    "Inf Cions",
+    "Inf. tp"
+   ]
+  },
+  {
+   "id": "4E1A22C61868D4C0",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "inf. HP",
+    "Invincible",
+    "Invinceble off",
+    "Inf. Full Stomach",
+    "Inf. Stamina",
+    "Inf. Item",
+    "Speed Up(Push ZL:OFF L+R:v1 L+ZL:v2)",
+    "Moon Jump(R+B)",
+    "Ranaruuta Morning(+button + LEFT)",
+    "Ranaruuta Night(+button + RIGHT)",
+    "Heart 99,999",
+    "Medal 99,999",
+    "hit range 30x",
+    "Walk Through Wall (OFF:R3+LEFT Button ON:R3+RIGHT Button)"
+   ]
+  },
+  {
+   "id": "ABB2AC36C4D38805",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf. tp",
+    "Inf. 999 Hp",
+    "Inf. gem",
+    "Inf Cions",
+    "Inf. Item",
+    "Inf. 999 Hp"
+   ]
+  },
+  {
+   "id": "D29DC85061688483",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf. Cions CHN",
+    "Inf. Cions JPN",
+    "Inf. tp CHN",
+    "Inf. 999 HP CHN",
+    "Inf. tp JPN",
+    "Inf. gem CHN",
+    "Inf. Hearts CHN",
+    "Inf. gem JPN",
+    "Inf. 999 Hp JPN",
+    "Inf. Hearts JPN",
+    "Inf. Item JPN",
+    "Inf. Item CHN"
+   ]
+  }
+ ]
+}

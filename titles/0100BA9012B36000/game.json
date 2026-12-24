@@ -1,0 +1,19 @@
+{
+ "id": "0100BA9012B36000",
+ "name": "Firework",
+ "publisher": "Fantastico Studio",
+ "released": "20200911",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3885A17F2D28B1E7",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Health"
+   ]
+  }
+ ]
+}

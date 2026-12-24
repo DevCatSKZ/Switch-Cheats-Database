@@ -1,0 +1,44 @@
+{
+ "id": "0100059012BAE000",
+ "name": "Crown Trick",
+ "publisher": "Team17",
+ "released": "20201016",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "3D7FCD24D5EE4042",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max HP",
+    "Inf MP",
+    "Max MP",
+    "Max ATK",
+    "Max DEF",
+    "Max ???",
+    "Max MDEF",
+    "Critical Rate",
+    "Max Critical Damage",
+    "Evasion Rate"
+   ]
+  },
+  {
+   "id": "D54A9E2CC4BA2947",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Max MP",
+    "Max ATK",
+    "Max DEF",
+    "Max ???",
+    "Max MDEF",
+    "Critical Rate",
+    "Max Critical Damage",
+    "Evasion Rate"
+   ]
+  }
+ ]
+}

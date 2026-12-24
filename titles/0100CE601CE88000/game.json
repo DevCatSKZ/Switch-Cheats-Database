@@ -1,0 +1,21 @@
+{
+ "id": "0100CE601CE88000",
+ "name": "Rainbow Cotton",
+ "publisher": "ININ Games",
+ "released": "20240509",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0588F26188CFFE0F",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Credits",
+    "Inf HP",
+    "Max Beam",
+    "Inf SP"
+   ]
+  }
+ ]
+}

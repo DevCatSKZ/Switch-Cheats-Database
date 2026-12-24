@@ -1,0 +1,26 @@
+{
+ "id": "01004E902034E000",
+ "name": "Kemono Heroes",
+ "publisher": "JanduSoft",
+ "released": "20250327",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "903196324D35DB4E",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Mastercode",
+    "55555 Coins",
+    "Invincible",
+    "No Damage",
+    "Moon Jump",
+    "Inf SP",
+    "Max Money",
+    "Inf HP",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "010078D00E8F4000",
+ "name": "Stranded Sails - Explorers of the Cursed Islands",
+ "publisher": "Rokaplay",
+ "released": "20191017",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BE0C58A3AE69EB4F",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Speed Up",
+    "Water place Speed"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "01001180021FA000",
+ "name": "Shovel Knight: Specter of Torment",
+ "publisher": "Yacht Club Games",
+ "released": "20170303",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5EABC1E307D28486",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Size Up",
+    "Invincible",
+    "ATK Speed",
+    "Moon Jump",
+    "99999 GP",
+    "Max HP Upgrade",
+    "Best Weapons",
+    "Have all Curios",
+    "All Challenges Completed",
+    "Max Darkness Upgrade",
+    "Unlock Challenge, Sound Test Mode"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "010062300E0D4000",
+ "name": "少女地獄のドクムス〆",
+ "publisher": "日本一ソフトウェア",
+ "released": "20200625",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "A156CD049516BB48",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Poison Purification Mode",
+    "Inf Attack",
+    "Inf Ammo",
+    "Max Status",
+    "Max Status2",
+    "Max Lv",
+    "Max Gold"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0100F76014D7C000",
+ "name": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+ "publisher": "MY.GAMES",
+ "released": "20220413",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "92980BD0EEE9A849",
+   "version": "1.0.2",
+   "cheats": 8,
+   "credits": "Blast Brigade vs the Evil Legion of Dr Cread TID 0100F76014D7C000 BID 92980bd0eee9a849 v 1.0.0",
+   "names": [
+    "HP and Ammo Inf",
+    "HP and Ammo Inf Off",
+    "Coins and Kits Max",
+    "Coins and Kits Max Off",
+    "Made by jhmiller",
+    "*Invencible Jericoss",
+    "*Moon Jump B Jericoss",
+    "*Fly R Jericoss"
+   ]
+  }
+ ]
+}

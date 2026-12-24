@@ -1,0 +1,34 @@
+{
+ "id": "0100F05027506000",
+ "name": "Dracamar",
+ "publisher": "Petoons Studio",
+ "released": "20260430",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "524D8F5F92E9320A",
+   "version": "1.0.7",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "Movement Speed 1.5x",
+    "Movement Speed 2.0x",
+    "Movement Speed 3.0x",
+    "Movement Speed OFF",
+    " Hover, L+A up",
+    "darkness point x4",
+    "gold x4",
+    "jump to hack time before death",
+    "jump fill hp",
+    "hp fill on loose coin",
+    "May get stuck not able to die",
+    "Infinite Health (God Mode)",
+    "Infinite Health OFF",
+    "No Airborne Death (Disable Fall Timer)",
+    "No Airborne Death OFF",
+    "1 end"
+   ]
+  }
+ ]
+}

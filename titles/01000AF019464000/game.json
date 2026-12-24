@@ -1,0 +1,20 @@
+{
+ "id": "01000AF019464000",
+ "name": "Kukoos: Lost Pets",
+ "publisher": "PetitFabrik",
+ "released": "20221206",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F6E93F2192062A44",
+   "version": "1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "jump",
+    "Movement Speed",
+    "Movement Speed Restore"
+   ]
+  }
+ ]
+}

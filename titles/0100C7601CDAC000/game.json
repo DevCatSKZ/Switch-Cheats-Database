@@ -1,0 +1,22 @@
+{
+ "id": "0100C7601CDAC000",
+ "name": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants",
+ "publisher": "Game Mill",
+ "released": "20240423",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "84C85544EA2071E8",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Speed Up",
+    "Moon Jump",
+    "Enemy No Attack",
+    "Inf Turtle Power"
+   ]
+  }
+ ]
+}

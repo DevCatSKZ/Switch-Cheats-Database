@@ -1,0 +1,33 @@
+{
+ "id": "0100CD901E498000",
+ "name": "System Shock 2: 25th Anniversary Remaster",
+ "publisher": "Atari",
+ "released": "20260603",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7473EE6CC65B8772",
+   "version": "1.0.0",
+   "cheats": 16,
+   "credits": "TomSwitch/tomvita",
+   "names": [
+    "î‚¦ hover î‚¦ î‚¡ move up",
+    "î‚¦ + î‚¥ î‚± î‚¯ î‚² î‚° move in air",
+    "hp 1000",
+    "psi full",
+    "ammo and condition 100 on firing",
+    "î‚¦ î‚´ qty 9999",
+    "î‚¦ î‚´ qty 9999 charge 100",
+    "Off enable",
+    "For info",
+    "pointer",
+    "end",
+    " hover   move up",
+    " +      move in air",
+    "  qty 9999",
+    "Off enable",
+    "end"
+   ]
+  }
+ ]
+}

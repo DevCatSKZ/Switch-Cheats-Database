@@ -1,0 +1,47 @@
+{
+ "id": "010029D00E740000",
+ "name": "DOOM 3",
+ "publisher": "Bethesda",
+ "released": "20190726",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "28B88C3BDF442EBB",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "Inf Ammo Total",
+    "Inf Clip Pistol",
+    "Inf Flashlight",
+    "Inf Health",
+    "Inf Armor",
+    "Inf Oxygen",
+    "Inf ShotGun",
+    "Inf Machine Gun",
+    "Full Clip on switch",
+    "o Infinite Health",
+    "o Infinite Armour",
+    "o Infinite Oxygen",
+    "o Infinite Ammo",
+    "o Infinite Stamina",
+    "o Infinite Flashlight",
+    "Inf Ammo Plasma",
+    "Inf Ammo Gattling Gun",
+    "Inf Ammo Grenade"
+   ]
+  },
+  {
+   "id": "9408AAA62605D822",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "infinite shotgun 3",
+    "infinite pistol 3",
+    "Infinite Assault"
+   ]
+  }
+ ]
+}

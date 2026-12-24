@@ -1,0 +1,23 @@
+{
+ "id": "01006E8011C1E000",
+ "name": "Ailment",
+ "publisher": "Ultimate Games",
+ "released": "20200527",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F66CF247527E8B42",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Speed UP",
+    "Inf Health",
+    "Max P",
+    "Unlock Gun Shop",
+    "Shield ON",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

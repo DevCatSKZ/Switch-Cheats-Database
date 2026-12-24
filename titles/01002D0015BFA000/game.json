@@ -1,0 +1,52 @@
+{
+ "id": "01002D0015BFA000",
+ "name": "Legend of Ixtona",
+ "publisher": "KEMCO",
+ "released": "20220407",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A7720F3FC4254385",
+   "version": null,
+   "cheats": 35,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf MP (1P)",
+    "Inf SP (1P)",
+    "Max ATK (1P)",
+    "Max DEF (1P)",
+    "Max MOV (1P)",
+    "Max EVA (1P)",
+    "Inf HP (2P)",
+    "Inf MP (2P)",
+    "Inf SP (2P)",
+    "Max ATK (2P)",
+    "Max DEF (2P)",
+    "Max MOV (2P)",
+    "Max EVA (2P)",
+    "Inf HP (3P)",
+    "Inf MP (3P)",
+    "Inf SP (3P)",
+    "Max ATK (3P)",
+    "Max DEF (3P)",
+    "Max MOV (3P)",
+    "Max EVA (3P)",
+    "Inf HP (4P)",
+    "Inf MP (4P)",
+    "Inf SP (4P)",
+    "Max ATK (4P)",
+    "Max DEF (4P)",
+    "Max MOV (4P)",
+    "Max EVA (4P)",
+    "Inf HP (5P)",
+    "Inf MP (5P)",
+    "Inf SP (5P)",
+    "Max ATK (5P)",
+    "Max DEF (5P)",
+    "Max MOV (5P)",
+    "Max EVA (5P)"
+   ]
+  }
+ ]
+}

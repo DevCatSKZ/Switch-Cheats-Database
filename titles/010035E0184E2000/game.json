@@ -1,0 +1,25 @@
+{
+ "id": "010035E0184E2000",
+ "name": "Gloomhaven",
+ "publisher": "Twin Sails",
+ "released": "20230918",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C4748E5EB7F6E0C9",
+   "version": "1.0.3.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. Invincible",
+    "№ 2. No penalty  when redraw",
+    "№ 3. One Hit Kill",
+    "№ 4. XP Multiplier 5x",
+    "№ 5. Perk Points do not decrease",
+    "№ 6. Gold Multiplier 5x",
+    "№ 7. Gold does not decrease"
+   ]
+  }
+ ]
+}

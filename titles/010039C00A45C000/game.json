@@ -1,0 +1,22 @@
+{
+ "id": "010039C00A45C000",
+ "name": "Operation Hardcore",
+ "publisher": "Cosmocat Games",
+ "released": "20180608",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "35C56D941EB3D44A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "1 Player Mode - Lives by jhmiller",
+    "1 Player Mode - HP by jhmiller",
+    "1 Player Mode - Money by jhmiller",
+    "1 Player Mode - Armor by jhmiller",
+    "1 Player Mode - Whiskey by jhmiller"
+   ]
+  }
+ ]
+}

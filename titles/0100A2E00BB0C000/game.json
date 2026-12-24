@@ -1,0 +1,21 @@
+{
+ "id": "0100A2E00BB0C000",
+ "name": "EarthNight",
+ "publisher": "Cleaversoft",
+ "released": "20191203",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0C2192B8DDC2DD48",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Hit Gage",
+    "Moon Jump",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

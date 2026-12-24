@@ -1,0 +1,31 @@
+{
+ "id": "01008EA008712000",
+ "name": "ACA NeoGeo: Pulstar",
+ "publisher": "HAMSTER",
+ "released": "20171221",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BE7FB58267BB4D4E",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "P1 Inf.Lives",
+    "P2 Inf.Lives",
+    "Invincibility",
+    "Always Max Speed",
+    "Always Have Homing Missile",
+    "Always All Pods",
+    "Always Full Charge",
+    "Extra Weapon Normal Max Shot",
+    "Extra Weapon Rear Shot",
+    "Extra Weapon Flames",
+    "Extra Weapon Laser",
+    "Extra Weapon Wave Shot",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "01008A7018472000",
+ "name": "Bat Boy",
+ "publisher": "DANGEN Entertainment",
+ "released": "20230525",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "763CFE0F0F29B813",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Sta Inf",
+    "Sta Inf Off",
+    "Coins Max",
+    "Coins Max Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

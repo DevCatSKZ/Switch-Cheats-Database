@@ -1,0 +1,18 @@
+{
+ "id": "01007D200D3FC000",
+ "name": "Arcade Archives ICE CLIMBER",
+ "publisher": "HAMSTER",
+ "released": "20190222",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "DFB5E9BED275BC83",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Vite infinite"
+   ]
+  }
+ ]
+}

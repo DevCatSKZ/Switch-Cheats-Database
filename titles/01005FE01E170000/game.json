@@ -1,0 +1,24 @@
+{
+ "id": "01005FE01E170000",
+ "name": "Elrentaros Wanderings",
+ "publisher": "RED ART GAMES",
+ "released": "20240816",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D88F4E55D129A034",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "MASTER CODE / Restore code",
+    "Health does not decrease",
+    "Skill No CoolDown",
+    "Enhancement Time of Labyrinth Drop Items Does Not Decrease",
+    "Maximum gold coins after shopping",
+    "Max After Spending Coins",
+    "Max After Seed Consumption"
+   ]
+  }
+ ]
+}

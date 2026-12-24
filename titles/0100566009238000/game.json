@@ -1,0 +1,22 @@
+{
+ "id": "0100566009238000",
+ "name": "DragoDino",
+ "publisher": "Plug In Digital",
+ "released": "20180427",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "114F5A2D5FE04446",
+   "version": "1.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Lives 99 by jhmiller",
+    "Coins 99 by jhmiller",
+    "Stones 149 by jhmiller",
+    "ZL+B Moonjump by jhmiller - Use with Caution. You can get stuck"
+   ]
+  }
+ ]
+}

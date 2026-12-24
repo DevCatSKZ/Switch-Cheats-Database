@@ -1,0 +1,18 @@
+{
+ "id": "0100D4D00AC62000",
+ "name": "SEGA AGES Out Run",
+ "publisher": "SEGA",
+ "released": "20190110",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4449CEB401F9D642",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "ADD Time with DOWN"
+   ]
+  }
+ ]
+}

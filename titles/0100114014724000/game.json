@@ -1,0 +1,22 @@
+{
+ "id": "0100114014724000",
+ "name": "Pathway",
+ "publisher": "Chucklefish",
+ "released": "20210527",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4620F3BB04D55348",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "Ammo",
+    "Fuel",
+    "Supplies",
+    "Money"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "0100BF401AF9C000",
+ "name": "御伽活劇 豆狸のバケル ～オラクル祭太郎の祭難！！～",
+ "publisher": "グッド・フィール",
+ "released": "20231130",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4E8FC28D9BD4D10C",
+   "version": "1.1.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore",
+    "Gold 99999",
+    "HP no damage",
+    "Henge energy unlimited",
+    "Move speed 2.5x、Push R button 5x、L button 1x",
+    "Push R button can High Jump(recovery after attack)",
+    "HP no damage at race",
+    "Race's Timer stop",
+    "Original Code by herowang"
+   ]
+  },
+  {
+   "id": "08FBE5643C971B51",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore",
+    "Gold 99999",
+    "HP no damage",
+    "Henge energy unlimited",
+    "Move speed 2.5x、Push R button 5x、L button 1x",
+    "Push R button can High Jump(recovery after attack)",
+    "HP no damage at race",
+    "Race's Timer stop",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

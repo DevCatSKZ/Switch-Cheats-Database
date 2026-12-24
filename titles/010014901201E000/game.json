@@ -1,0 +1,38 @@
+{
+ "id": "010014901201E000",
+ "name": "Reflex Unit 2",
+ "publisher": "ROBOSARU Games",
+ "released": "20200917",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "139ABE52F6FA0748",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Ammo",
+    "Inf SP",
+    "Inf HP",
+    "Speed UP"
+   ]
+  },
+  {
+   "id": "FDEA726242B49448",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Speed UP",
+    "Inf HP",
+    "Inf SP",
+    "Inf Ammo",
+    "Invincible",
+    "Inf SP",
+    "Inf Ammo",
+    "Invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "01004EB0119AC000",
+ "name": "Moero Crystal H",
+ "publisher": "eastasiasoft",
+ "released": "20200917",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "F386B1AED15C029C",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Max Rup P"
+   ]
+  }
+ ]
+}

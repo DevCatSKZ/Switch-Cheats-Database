@@ -1,0 +1,25 @@
+{
+ "id": "0100DFB00D808000",
+ "name": "Dandy Dungeon -Legend of Brave Yamada",
+ "publisher": "Onion Games",
+ "released": "20190627",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "29410CA2711A4145",
+   "version": "2.0.3",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf. HP",
+    "Inf. Time",
+    "(ZL) 9'999 Dungeon Coins",
+    "Inf. Rice Balls",
+    "Inf. Golden Keys",
+    "Inf. Golden Fragments",
+    "Inf. Money",
+    "Inf. Happy Clovers"
+   ]
+  }
+ ]
+}

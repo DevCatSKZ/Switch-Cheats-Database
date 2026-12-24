@@ -1,0 +1,36 @@
+{
+ "id": "0100D680194B2000",
+ "name": "Pikmin™ 2",
+ "publisher": "Nintendo",
+ "released": "20230621",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9A257FAB83444214",
+   "version": "1.1.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS Gameplay + 30 FPS Cutscene v2",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "B23A43495191E7AD",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Push R button sets time back to dawn",
+    "Push D-Pad Right + R button sets time go to dusk",
+    "Inf. sprays",
+    "Original Code by herowang",
+    "60 FPS Gameplay + 30 FPS Cutscene v1",
+    "30 FPS",
+    "60 FPS Gameplay + 30 FPS Cutscene v2",
+    "100 in onion",
+    "Off enable"
+   ]
+  }
+ ]
+}

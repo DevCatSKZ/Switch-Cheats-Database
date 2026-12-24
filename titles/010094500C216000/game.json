@@ -1,0 +1,18 @@
+{
+ "id": "010094500C216000",
+ "name": "Mercenaries Wings: The False Phoenix",
+ "publisher": "CIRCLE Ent.",
+ "released": "20181108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FEA1E2AF77833E40",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "9999999 gold"
+   ]
+  }
+ ]
+}

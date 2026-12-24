@@ -1,0 +1,22 @@
+{
+ "id": "01005370123D0000",
+ "name": "Arcade Archives KOUTETSU YOUSAI STRAHL",
+ "publisher": "HAMSTER",
+ "released": "20200722",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "4C32B4F0CDC19592",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible",
+    "Inf Missile",
+    "Inf kg",
+    "Quick Charge"
+   ]
+  }
+ ]
+}

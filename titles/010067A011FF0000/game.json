@@ -1,0 +1,19 @@
+{
+ "id": "010067A011FF0000",
+ "name": "Arcade Archives P-47",
+ "publisher": "HAMSTER",
+ "released": "20200702",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "71FF1076B315216C",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible"
+   ]
+  }
+ ]
+}

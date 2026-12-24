@@ -1,0 +1,35 @@
+{
+ "id": "0100A86014332000",
+ "name": "Transiruby",
+ "publisher": "Flyhigh Works",
+ "released": "20220428",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0ADF2CFA6CA22A81",
+   "version": "1.0.5",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "EP No Decrease",
+    "EP No Decrease Off",
+    "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "9E0B8DE6C9132EF8",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "EP No Decrease",
+    "EP No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

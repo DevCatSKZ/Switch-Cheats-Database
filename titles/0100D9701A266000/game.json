@@ -1,0 +1,21 @@
+{
+ "id": "0100D9701A266000",
+ "name": "NASCAR Arcade Rush",
+ "publisher": "Game Mill",
+ "released": "20230915",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "902C6F8BFCB2E06F",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "nitro",
+    "Others no nitro",
+    "player nitro full",
+    "reset nitro"
+   ]
+  }
+ ]
+}

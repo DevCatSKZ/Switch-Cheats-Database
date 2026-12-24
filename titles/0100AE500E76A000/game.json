@@ -1,0 +1,29 @@
+{
+ "id": "0100AE500E76A000",
+ "name": "AeternoBlade II: Infinity",
+ "publisher": "CORECELL",
+ "released": "20191011",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "921240AC4565CA44",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf MP",
+    "MAX MIND",
+    "MAX ASPD",
+    "Moon Jump",
+    "Speed Up",
+    "MAX CRIT",
+    "Inf HP",
+    "MAX LUCK",
+    "Inf Dash",
+    "Inf SP",
+    "MAX B.CD",
+    "MAX ATK"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0100195015AC6000",
+ "name": "Monster Rancher 1 & 2 DX",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20211209",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "9F608961B7C657C2",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "max money",
+    "inf. energy quest",
+    "max life",
+    "max str",
+    "max int",
+    "max ski",
+    "max spd",
+    "max def"
+   ]
+  }
+ ]
+}

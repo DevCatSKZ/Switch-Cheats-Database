@@ -1,0 +1,18 @@
+{
+ "id": "01005B901F8EE000",
+ "name": "LEGO® Voyagers",
+ "publisher": "Annapurna Interactive",
+ "released": "20250915",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0DCCABFC7B4EEACE",
+   "version": "1.0.4",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    " moonjump"
+   ]
+  }
+ ]
+}

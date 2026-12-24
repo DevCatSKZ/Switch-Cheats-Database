@@ -1,0 +1,19 @@
+{
+ "id": "0100A1100B70E000",
+ "name": "ソードアート・オンライン -ホロウ・リアリゼーション- DELUXE EDITION",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20190425",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "7C8571B3F244B6DC",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

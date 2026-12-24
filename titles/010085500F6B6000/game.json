@@ -1,0 +1,18 @@
+{
+ "id": "010085500F6B6000",
+ "name": "HAUNTED: Halloween '86",
+ "publisher": "Mega Cat Studios",
+ "released": "20191024",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "021E57FE033A4343",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Invulnerable"
+   ]
+  }
+ ]
+}

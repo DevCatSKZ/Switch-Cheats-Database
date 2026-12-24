@@ -1,0 +1,261 @@
+# LIVE A LIVE
+
+**Title ID:** `0100CF801776C000` · **Publisher:** Nintendo · **Region:** AU/EU/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `CF22083371DDACB2` | 1.0.1 | 134 | [cheats/CF22083371DDACB2.txt](cheats/CF22083371DDACB2.txt) |
+| `6E1059ADB083B99F` | ? | 103 | [cheats/6E1059ADB083B99F.txt](cheats/6E1059ADB083B99F.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## CF22083371DDACB2 (v1.0.1)
+
+<details><summary>134 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Default Upscale Quality Type-2
+- Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Enable Dynamic Resolution
+- Default Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Default Handheld RRS 100% (720p)
+- Docked RRS 66.66% (720p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Default Docked RRS 100% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Vignette OFF
+- Default Vignette ON
+- Fog OFF
+- Default Fog ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- CHROM AB OFF
+- Default CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x0.8
+- View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.5
+- SSA0 x1
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+- Active Code
+- Restore Code(To cancel all cheats)
+- \#01. Unlimited HP
+- \#02. 1Hit KO
+- \#03a Exp Multiplier (2x)
+- \#03b Exp Multiplier (3x)
+- \#03c Exp Multiplier (4x)
+- \#03d Exp Multiplier (5x)
+- \#03e Level up after battle
+- \#04a LVL Up abilities multiplier (2x)
+- \#04b LVL Up abilities multiplier (4x)
+- \#04c LVL Up abilities multiplier (8x)
+- \#05a Move speed (1.5x) Long press ZR
+- \#05b Move speed (2x) Long press ZR
+- \#05c Move speed (2.5x) Long press ZR
+- \#06. Hit chance 100%
+- \#07. Damage 99999
+- \#08. HP Limit 19999
+- \#09. Abilities limit 9999
+- \#10a Damage multiplier (2.5x)
+- \#10b Damage multiplier (5x)
+- \#10c Damage multiplier (10x)
+- \#10d Damage multiplier (30x)
+- \#01. Inf HP
+- \#02. One Hit Kill
+- \#03a EXP Multiplier (2x)
+- \#03b EXP Multiplier (3x)
+- \#03c EXP Multiplier (4x)
+- \#03d EXP Multiplier (5x)
+- \#03e Level Up After Every Battle
+- \#04a Lv Up Abilities Multiplier (2x)
+- \#04b Lv Up Abilities Multiplier (4x)
+- \#04c Lv Up Abilities Multiplier (8x)
+- \#05a Movement Speed (1.5x) Hold ZR
+- \#05b Movement Speed (2x) Hold ZR
+- \#05c Movement Speed (2.5x) Hold ZR
+- \#06. Character Accuracy Value 100%
+- \#07. Damage UpperLimit 99999
+- \#08. HP UpperLimit 19999
+- \#09. Abilities UpperLimit 9999
+- \#10a Damage Multiplier (2.5x)
+- \#10b Damage Multiplier (5x)
+- \#10c Damage Multiplier (10x)
+- \#10d Damage Multiplier (30x)
+- \#11a 60 FPS ★
+- \#11b 30 FPS
+
+</details>
+
+## 6E1059ADB083B99F
+
+<details><summary>103 cheats</summary>
+
+- Master Code 關鍵碼
+- Restore Code 還原碼
+- \#01. Inf HP 無限生命
+- \#02. One Hit Kill 秒殺
+- \#03(a) EXP Multiplier 經驗倍率 (2x)
+- \#03(b) EXP Multiplier 經驗倍率 (3x)
+- \#03(c) EXP Multiplier 經驗倍率 (4x)
+- \#03(d) EXP Multiplier 經驗倍率 (5x)
+- \#03(e) Level Up After Every Battle 每戰升級
+- \#04(a) Lv Up Abilities Multiplier 升級能力倍率 (2x)
+- \#04(b) Lv Up Abilities Multiplier 升級能力倍率 (4x)
+- \#04(c) Lv Up Abilities Multiplier 升級能力倍率 (8x)
+- \#05(a) Movement Speed 移動倍率 (1.5x) Hold ZR
+- \#05(b) Movement Speed 移動倍率 (2.0x) Hold ZR
+- \#05(c) Movement Speed 移動倍率 (2.5x) Hold ZR
+- \#06. Character Accuracy Value 擊中機率 100%
+- \#07. Damage UpperLimit 傷害上限 99999
+- \#08. HP UpperLimit 生命上限 19999
+- \#09. Abilities UpperLimit 屬性上限 9999
+- \#10(a) Damage Multiplier 攻擊傷害倍率 (2x)
+- \#10(b) Damage Multiplier 攻擊傷害倍率 (5x)
+- \#10(c) Damage Multiplier 攻擊傷害倍率 (10x)
+- \#10(d) Damage Multiplier 攻擊傷害倍率 (30x)
+- 60 FPS
+- Default 30 FPS
+- Enable Dynamic Resolution
+- Default Disable Dynamic Resolution
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Default Handheld RRS 100% (720p)
+- Docked RRS 66.66% (720p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Default Docked RRS 100% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Vignette OFF
+- Default Vignette ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- CHROM AB OFF
+- Default CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x0.8
+- View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.5
+- SSA0 x1
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+- Master Code 關鍵碼
+
+</details>

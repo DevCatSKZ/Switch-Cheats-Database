@@ -1,0 +1,25 @@
+{
+ "id": "0100A5000F7AA000",
+ "name": "DEAD OR SCHOOL",
+ "publisher": "Marvelous Europe",
+ "released": "20200313",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D29FA0C8B15E7842",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "INF HP MAX",
+    "INF ST MAX",
+    "Speed Up",
+    "INF Jump",
+    "Money 65535",
+    "ReinForCement Gear 9999",
+    "ModiFiCation Gear 9999",
+    "9999 Durability or Ammo"
+   ]
+  }
+ ]
+}

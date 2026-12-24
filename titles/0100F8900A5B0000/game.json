@@ -1,0 +1,21 @@
+{
+ "id": "0100F8900A5B0000",
+ "name": "The Way Remastered",
+ "publisher": "SONKA",
+ "released": "20180420",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "45D613AEBD45AF46",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (ON:Hold L)",
+    "Walk Through Walls (OFF:Hold R)",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

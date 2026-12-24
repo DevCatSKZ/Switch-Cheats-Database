@@ -1,0 +1,25 @@
+{
+ "id": "0100A0902789A000",
+ "name": "SpongeBob SquarePants: Titans of the Tide",
+ "publisher": "THQ Nordic",
+ "released": "20261013",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "0C8E5002675F7F2C",
+   "version": "1.4.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Infinite health",
+    "Infinite glide",
+    "Money 999999",
+    "Moon jump (hold ZL+B)",
+    "Run speed x1",
+    "Run speed x1.5",
+    "Run speed x2",
+    "Run speed x2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "0100750001C70000",
+ "name": "Duck Game",
+ "publisher": "LANDON J PODBIELSKI",
+ "released": "20190502",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D5446193E5BC2E4C",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Tickets"
+   ]
+  }
+ ]
+}

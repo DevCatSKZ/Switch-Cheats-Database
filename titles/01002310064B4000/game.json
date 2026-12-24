@@ -1,0 +1,19 @@
+{
+ "id": "01002310064B4000",
+ "name": "OF MICE AND SAND -REVISED-",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20180111",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "ED461DD4749922FF",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "infinite fuel",
+    "inf max money"
+   ]
+  }
+ ]
+}

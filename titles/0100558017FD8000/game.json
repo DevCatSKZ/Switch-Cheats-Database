@@ -1,0 +1,26 @@
+{
+ "id": "0100558017FD8000",
+ "name": "Light Fairytale Episode 1",
+ "publisher": "neko.works",
+ "released": "20220428",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "FBD60E9240C3F26D",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "MP Inf",
+    "MP Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

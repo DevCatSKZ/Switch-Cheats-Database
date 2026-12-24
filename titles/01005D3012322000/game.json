@@ -1,0 +1,18 @@
+{
+ "id": "01005D3012322000",
+ "name": "Roulette at Aces Casino",
+ "publisher": "Digital Game Group",
+ "released": "20200612",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C9FE7052AA82234C",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money MAX"
+   ]
+  }
+ ]
+}

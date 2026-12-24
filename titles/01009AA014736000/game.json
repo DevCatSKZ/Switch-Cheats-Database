@@ -1,0 +1,20 @@
+{
+ "id": "01009AA014736000",
+ "name": "Return of the Heir",
+ "publisher": "PrimeBit Games",
+ "released": "20210319",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9DFCEF719FC2C633",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Lives 4",
+    "Hearts 3",
+    "Points 9999"
+   ]
+  }
+ ]
+}

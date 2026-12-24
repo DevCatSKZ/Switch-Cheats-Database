@@ -1,0 +1,36 @@
+{
+ "id": "010089700F30C000",
+ "name": "Valfaris",
+ "publisher": "Silver Lining",
+ "released": "20191010",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C0A75CFE9B9B814A",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Health - Hold RStick to be vulnerable",
+    "Inf Energy",
+    "no deadly damage",
+    "Upgrade to get 99 Blood Medal",
+    "Low GameTime",
+    "L+B Superjump",
+    "Inf Health"
+   ]
+  },
+  {
+   "id": "3F4477107AB9B84C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health - Hold RStick to be vulnerable",
+    "Inf Energy",
+    "Upgrade to get 99 Blood Medal",
+    "Low GameTime"
+   ]
+  }
+ ]
+}

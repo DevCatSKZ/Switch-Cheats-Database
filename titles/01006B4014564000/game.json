@@ -1,0 +1,37 @@
+{
+ "id": "01006B4014564000",
+ "name": "Aztech Forgotten Gods",
+ "publisher": "Lienzo",
+ "released": "20220310",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "65EF4BC77B974E05",
+   "version": "1.0.8",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "EE5B01D270102C92",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

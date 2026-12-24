@@ -1,0 +1,18 @@
+{
+ "id": "0100317014B7C000",
+ "name": "Bomb Rush Cyberfunk",
+ "publisher": "Team Reptile",
+ "released": "20230818",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4F3A19BB05A452F4",
+   "version": "1.0.19615",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    " hover   mj"
+   ]
+  }
+ ]
+}

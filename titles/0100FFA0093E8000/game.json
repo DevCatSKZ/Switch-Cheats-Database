@@ -1,0 +1,18 @@
+{
+ "id": "0100FFA0093E8000",
+ "name": "FIFA 19",
+ "publisher": "Electronic Arts",
+ "released": "20180928",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "907A0C5BB38C865F",
+   "version": "1.1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "999999999 Punkte Training"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "010043F013044000",
+ "name": "Dariusburst: Another Chronicle EX+",
+ "publisher": "ININ Games",
+ "released": "20210727",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FF3B532334E35F08",
+   "version": "1.0.2",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Invinicble",
+    "inf lives method 2(custom number load)",
+    "inf lives method 1(subtraction cancellation)",
+    "Inf lives (off)",
+    "inf shielding method 2(reading)",
+    "inf shielding Method 1(writing)",
+    "inf shielding M2",
+    "inf shielding M1",
+    "Created By Gamerjin"
+   ]
+  }
+ ]
+}

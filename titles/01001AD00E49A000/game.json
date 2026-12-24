@@ -1,0 +1,21 @@
+{
+ "id": "01001AD00E49A000",
+ "name": "DOUBLE DRAGON Ⅲ: The Sacred Stones",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20200416",
+ "regions": "HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C4994905D081354C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Invincible",
+    "Moon Jump (Hold R)",
+    "Inf Weapon"
+   ]
+  }
+ ]
+}

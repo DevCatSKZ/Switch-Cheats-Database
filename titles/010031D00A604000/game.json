@@ -1,0 +1,21 @@
+{
+ "id": "010031D00A604000",
+ "name": "Songbringer",
+ "publisher": "Double Eleven",
+ "released": "20180531",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "6D863B684DB5BD73",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Hit Range UP",
+    "Quick Charge (Hold ZL)"
+   ]
+  }
+ ]
+}

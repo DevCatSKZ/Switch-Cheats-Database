@@ -1,0 +1,18 @@
+{
+ "id": "05BE1C0259DE0000",
+ "name": "Grand Theft Auto: Vice City Native Port",
+ "publisher": "Rockstar Games (fan port)",
+ "released": "20021029",
+ "regions": "Homebrew",
+ "builds": [
+  {
+   "id": "56E7B8F33024D194",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "999999 Money"
+   ]
+  }
+ ]
+}

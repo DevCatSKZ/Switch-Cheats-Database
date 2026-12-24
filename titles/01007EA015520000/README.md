@@ -1,0 +1,615 @@
+# Digimon World: Next Order
+
+**Title ID:** `01007EA015520000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `002190DECA0E9A4B` | 1.0.0 | 217 | [cheats/002190DECA0E9A4B.txt](cheats/002190DECA0E9A4B.txt) |
+| `018F3A9582C69140` | 1.0.0 | 49 | [cheats/018F3A9582C69140.txt](cheats/018F3A9582C69140.txt) |
+| `1F983D0615CC3D47` | ? | 313 | [cheats/1F983D0615CC3D47.txt](cheats/1F983D0615CC3D47.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 002190DECA0E9A4B (v1.0.0)
+
+Credits: Eiffel2018
+
+<details><summary>217 cheats</summary>
+
+- Max Stat On
+- Max Stat Off
+- Max Bits after purchase On
+- Max Bits after purchase Off
+- Max Tamer Exp On
+- Max Tamer Exp Off
+- Max TP On
+- Max TP Off
+- 99 item on transfer
+- 99 item on transfer off
+- Max Bond
+- Max Bond Off
+- 0 fatique
+- 0 fatique off
+- 100 fatique
+- instant kill digimon by feeding devil chip
+- instant kill digimon by feeding devil chip off
+- unlimited mining
+- unlimited mining off
+- 99 tent durability
+- 99 tent durability off
+- Max Town Resources
+- Max Town Resources off
+- building time 0
+- building time 0 off
+- Evolutionary condition display
+- Evolutionary condition display off
+- Running speed 2x
+- Running speed 3x
+- Running speed 10x
+- Running speed off
+- Always learn unlearned moves at the end of a battle
+- Always learn unlearned moves at the end of a battle off
+- Max bits
+- Max Tamer XP
+- Max TP
+- Max Friendship
+- L Max Order Points
+- R Max Order Points
+- L Max SPD
+- L Max WIS
+- L Max STA
+- L Max STR
+- L Max Current MP
+- L Max MP
+- L Max Current HP
+- L Max HP
+- L Weight Modifier
+- L Personality Modifier
+- L Never Tired
+- L Max Happiness
+- L Max Discipline
+- L No Curse (Poop meter)
+- L Max Victories
+- L Max Bond
+- L Age Modifier
+- R Max SPD
+- R Max WIS
+- R Max STA
+- R Max STR
+- R Max Current MP
+- R Max MP
+- R Max Current HP
+- R Max HP
+- R Weight Modifier
+- R Personality Modifier
+- R Never Tired
+- R Max Happiness
+- R Max Discipline
+- R No Curse (Poop Meter)
+- R Max Victories
+- R Max Bond
+- R Age Modifier
+- Warehouse Slot 1 Max Colorful Meat
+- Warehouse Slot 2 Max HP Chip
+- Warehouse Slot 3 Max MP Chip
+- Warehouse Slot 4 Max Strength Chip
+- Warehouse Slot 5 Max Stamina Chip
+- Warehouse Slot 6 Max Wisdom Chip
+- Warehouse Slot 7 Max Speed Chip
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a Running Speed 2x (Hold B)
+- № 1b Running Speed 4x (Hold B) ★
+- № 2. Quantity does not decrease when using items ★
+- № 3a Number of meals needed to be full = 1
+- № 3b Number of meals needed to be full = 2
+- № 3c Number of meals needed to be full = 3 ★
+- № 3d Clear Partners' Satiety Value (non-stop eating)
+- № 4. Partners' Mood always Max ★
+- № 5. Partners' Curse value never increase ★
+- № 6. Fatigue value never increase ★
+- № 7a Customize Partners' Bonds = 0
+- № 7b Customize Partners' Bonds = 50
+- № 7c Customize Partners' Bonds = 100 ★
+- № 8a Customize Partners' Trust = 0
+- № 8b Customize Partners' Trust = 50
+- № 8c Customize Partners' Trust = 100 ★
+- № 9. Customize Player Training Points (Max-1)
+- №10. Town Dev Points (Max-1)
+- №11. Player's Bit (Max-1000) ★
+- №12. Customize Daily Quest Points NWP (Max-1000) ★
+- №13. Dimensional Box can be opened offline ★
+- №14. Exchangeable items change every time (6 sets) ★
+- №15a Order Power Consumption is Halved
+- №15b Order Power Never decrease
+- №15c Infinite Order Powder (Keep 999) ★
+- №16. Action Interval Timer = 1s ★
+- №17. Unlock Limitation of ExE ★
+- №18a Attack Damage 1x
+- №18b Attack Damage 3x ★
+- №18c Attack Damage 5x
+- №18d Attack Damage 10x
+- №19a Half our Damage Received ★
+- №19b Partners' HP Never Decrease
+- №20. MP Never Decrease ★
+- №21a Player's Exp Multiplier 2x
+- №21b Player's Exp Multiplier 5x ★
+- №21c Player's Exp Multiplier 10x
+- №22. 100% Drop Rate ★
+- №23a Status Training Multiplier 2x
+- №23b Status Training Multiplier 3x
+- №23c Status Training Multiplier 5x ★
+- №23d Status Training Multiplier 10x
+- №24a Training Machine's Exp Multiplier 2x
+- №24b Training Machine's Exp Multiplier 4x ★
+- №24c Training Machine's Exp Multiplier 8x
+- №24d Training Machine's Exp Multiplier 16x
+- №25. Half the time required to evolve a digimon
+- №26a Customize Partners' Lifetime Left = 0 days (R3+L3)
+- №26b Customize Partners' Lifetime Left = 1 days (R3+L3)
+- №26c Customize Partners' Lifetime Left = 7 days (R3+L3)
+- №26d Customize Partners' Lifetime Left = 99 days (R3+L3)
+- №27a Customize Partners' Current Age = 0 days (R3+L3)
+- №27b Customize Partners' Current Age = 1 days (R3+L3)
+- №27c Customize Partners' Current Age = 4 days (R3+L3)
+- №27d Customize Partners' Current Age = 7 days (R3+L3)
+- №27e Customize Partners' Current Age = 11 days (R3+L3)
+- №27f Customize Partners' Current Age = 15 days (R3+L3)
+- №27g Customize Partners' Current Age = 99 days (R3+L3)
+- №28. Show Evolution Conditions (Hold ZL on History page) ★
+- №29a Customize Partners' basic HP = 999
+- №29b Customize Partners' basic HP = 9999
+- №29c Customize Partners' basic HP = 99999
+- №30a Customize Partners' basic MP = 999
+- №30b Customize Partners' basic MP = 9999
+- №30c Customize Partners' basic MP = 99999
+- №31a Customize Partners' basic Strength = 99
+- №31b Customize Partners' basic Strength = 999
+- №31c Customize Partners' basic Strength = 9999
+- №32a Customize Partners' basic Sturdiness = 99
+- №32b Customize Partners' basic Sturdiness = 999
+- №32c Customize Partners' basic Sturdiness = 9999
+- №33a Customize Partners' basic Intelligence = 99
+- №33b Customize Partners' basic Intelligence = 999
+- №33c Customize Partners' basic Intelligence = 9999
+- №34a Customize Partners' basic Speed = 99
+- №34b Customize Partners' basic Speed = 999
+- №34c Customize Partners' basic Speed = 9999
+- №35a Customize Partner L's Weight = 10
+- №35b Customize Partner L's Weight = 50
+- №35c Customize Partner L's Weight = 999
+- №36a Customize Partner R's Weight = 10
+- №36b Customize Partner R's Weight = 50
+- №36c Customize Partner R's Weight = 999
+- №37a Customize Partners' Training missure = 0 ★
+- №37b Customize Partners' Training missure = 99
+- №38a Partner L's Discipline = 1
+- №38b Partner L's Discipline = 50
+- №38c Partner L's Discipline = 100
+- №39a Partner R's Discipline = 1
+- №39b Partner R's Discipline = 50
+- №39c Partner R's Discipline = 100
+- №40a Customize Partners' Winning Battles = 0
+- №40b Customize Partners' Winning Battles = 99
+- №40c Customize Partners' Winning Battles = 999
+- №41. Construction Resources do not decrease ★
+- №42. Resource requirements are ignored ★
+- №43. Upgrade buildings with zero construction time ★
+- №44. Easy Fishing ★
+- №45. Adjust Fishing Rare Rate ★
+- №46. Customize Lucy Coins for Casino (Max-1) ★
+- №47. Inf. Tent HP ★
+- №48. Cooking ingredients are not reduced ★
+- №49. Always Great Success when Cooking ★
+- №50. Easy to learn attack skill after battles ★
+- №51. Field Guide all unlocked ★
+- №52. Old Digicards all unlocked ★
+- №53. All Digimons return (Hold ZL)
+- №54. Unlock all attack skills (Hold ZL) ★
+- №55. Can evolve into non-qualified Digimon (Hold ZL) ★
+- Have all building Materials
+- Have 9999 building Materials you have
+- Warehouse Slot 8 Max Full Recovery Holo-Disc
+- Warehouse Slot 9 Max Medicine
+- Warehouse Slot 10 Max Super Recovery Holo-Disc
+- Warehouse Slot 11 Max Super Double Holo-Disc
+- № 2. Items do not decrease ★
+- №28. Show Evolution Conditions (Hold ZL on History page) ★
+- №31a Customize Partners' basic Forcefulness = 99
+- №31b Customize Partners' basic Forcefulness = 999
+- №31c Customize Partners' basic Forcefulness = 9999
+- №32a Customize Partners' basic Robustness = 99
+- №32b Customize Partners' basic Robustness = 999
+- №32c Customize Partners' basic Robustness = 9999
+- №33a Customize Partners' basic Cleverness = 99
+- №33b Customize Partners' basic Cleverness = 999
+- №33c Customize Partners' basic Cleverness = 9999
+- №34a Customize Partners' basic Rapidity = 99
+- №34b Customize Partners' basic Rapidity = 999
+- №34c Customize Partners' basic Rapidity = 9999
+- №38a Partner L's Breeding Value = 1
+- №38b Partner L's Breeding Value = 50
+- №38c Partner L's Breeding Value = 100
+- №39a Partner R's Breeding Value = 1
+- №39b Partner R's Breeding Value = 50
+- №39c Partner R's Breeding Value = 100
+
+</details>
+
+## 018F3A9582C69140 (v1.0.0)
+
+<details><summary>49 cheats</summary>
+
+- Max Money
+- 9999 Tamer Points
+- L Max Intelligence
+- L Max Lucky
+- L Never exhausted
+- L Max Tamer Bond
+- L Never poop
+- L Age 99 Days
+- R Max Tamer Bond
+- R Age 99 Days
+- R Never Poop
+- R Max Intelligence
+- R Max Lucky
+- First 27 Item´s in Warehouse to 99
+- Hp Chip
+- Mp Chip
+- Strenght Chip
+- Stamina Chip
+- Wisdom Chip
+- Speed Chip
+- Devil Chip A
+- Devil Chip D
+- Devil Chip E
+- Hp Chip Mini
+- Mp Chip Mini
+- Strength Chip Mini
+- Stamina Chip Mini
+- Wisdom Chip Mini
+- Speed Chip Mini
+- Meat
+- Hunk of Meat
+- Best Meat
+- Well Done Meat
+- Rotten Meat
+- Marbled Beef
+- Cube Meat
+- Steel Meat
+- Colorful Meat
+- Digifry
+- Digicrucian
+- Digikoi
+- 99 item on transfer
+- 99 item on transfer off
+- L Partner Max HP
+- L Partner Max MP
+- L Partner Max STR
+- L Partner Max STA
+- L Partner Max WIS
+- L Partner Max SPD
+
+</details>
+
+## 1F983D0615CC3D47
+
+Credits: Eiffel2018
+
+<details><summary>313 cheats</summary>
+
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a Running Speed 2x (Hold B)
+- № 1b Running Speed 4x (Hold B)
+- № 2. Quantity does not decrease when using items
+- № 3a Number of meals needed to be full = 1
+- № 3b Number of meals needed to be full = 2
+- № 3c Number of meals needed to be full = 3
+- № 3d Clear Partners' Satiety Value (non-stop eating)
+- № 4. Partners' Mood always Max
+- № 5. Partners' Curse value never increase
+- № 6. Fatigue value never increase
+- № 7a Customize Partners' Bonds = 0
+- № 7b Customize Partners' Bonds = 50
+- № 7c Customize Partners' Bonds = 100
+- № 8a Customize Partners' Trust = 0
+- № 8b Customize Partners' Trust = 50
+- № 8c Customize Partners' Trust = 100
+- № 9. Customize Player Training Points (Max-1)
+- №10. Town Dev Points (Max-1)
+- №11. Player's Bit (Max-1000)
+- №12. Customize Daily Quest Points NWP (Max-1000)
+- №13. Dimensional Box can be opened offline
+- №14. Exchangeable items change every time (6 sets)
+- №15a Order Power Consumption is Halved
+- №15b Order Power Never decrease
+- №15c Infinite Order Powder (Keep 999)
+- №16. Action Interval Timer = 1s
+- №17. Unlock Limitation of ExE
+- №18a Attack Damage 1x
+- №18b Attack Damage 3x
+- №18c Attack Damage 5x
+- №18d Attack Damage 10x
+- №19a Half our Damage Received
+- №19b Partners' HP Never Decrease
+- №20. MP Never Decrease
+- №21a Player's Exp Multiplier 2x
+- №21b Player's Exp Multiplier 5x
+- №21c Player's Exp Multiplier 10x
+- №22. 100% Drop Rate
+- №23a Status Training Multiplier 2x
+- №23b Status Training Multiplier 3x
+- №23c Status Training Multiplier 5x
+- №23d Status Training Multiplier 10x
+- №24a Training Machine's Exp Multiplier 2x
+- №24b Training Machine's Exp Multiplier 4x
+- №24c Training Machine's Exp Multiplier 8x
+- №24d Training Machine's Exp Multiplier 16x
+- №25. Half the time required to evolve a digimon
+- №26a Customize Partners' Lifetime Left = 0 days (R3+L3)
+- №26b Customize Partners' Lifetime Left = 1 days (R3+L3)
+- №26c Customize Partners' Lifetime Left = 7 days (R3+L3)
+- №26d Customize Partners' Lifetime Left = 99 days (R3+L3)
+- №27a Customize Partners' Current Age = 0 days (R3+L3)
+- №27b Customize Partners' Current Age = 1 days (R3+L3)
+- №27c Customize Partners' Current Age = 4 days (R3+L3)
+- №27d Customize Partners' Current Age = 7 days (R3+L3)
+- №27e Customize Partners' Current Age = 11 days (R3+L3)
+- №27f Customize Partners' Current Age = 15 days (R3+L3)
+- №27g Customize Partners' Current Age = 99 days (R3+L3)
+- №28. Show Evolution Conditions (Hold ZL on History page)
+- №29a Customize Partners' basic HP = 999
+- №29b Customize Partners' basic HP = 9999
+- №29c Customize Partners' basic HP = 99999
+- №30a Customize Partners' basic MP = 999
+- №30b Customize Partners' basic MP = 9999
+- №30c Customize Partners' basic MP = 99999
+- №31a Customize Partners' basic Strength = 99
+- №31b Customize Partners' basic Strength = 999
+- №31c Customize Partners' basic Strength = 9999
+- №32a Customize Partners' basic Sturdiness = 99
+- №32b Customize Partners' basic Sturdiness = 999
+- №32c Customize Partners' basic Sturdiness = 9999
+- №33a Customize Partners' basic Intelligence = 99
+- №33b Customize Partners' basic Intelligence = 999
+- №33c Customize Partners' basic Intelligence = 9999
+- №34a Customize Partners' basic Speed = 99
+- №34b Customize Partners' basic Speed = 999
+- №34c Customize Partners' basic Speed = 9999
+- №35a Customize Partner L's Weight = 10
+- №35b Customize Partner L's Weight = 50
+- №35c Customize Partner L's Weight = 999
+- №36a Customize Partner R's Weight = 10
+- №36b Customize Partner R's Weight = 50
+- №36c Customize Partner R's Weight = 999
+- №37a Customize Partners' Training missure = 0
+- №37b Customize Partners' Training missure = 99
+- №38a Partner L's Discipline = 1
+- №38b Partner L's Discipline = 50
+- №38c Partner L's Discipline = 100
+- №39a Partner R's Discipline = 1
+- №39b Partner R's Discipline = 50
+- №39c Partner R's Discipline = 100
+- №40a Customize Partners' Winning Battles = 0
+- №40b Customize Partners' Winning Battles = 99
+- №40c Customize Partners' Winning Battles = 999
+- №41. Construction Resources do not decrease
+- №42. Resource requirements are ignored
+- №43. Upgrade buildings with zero construction time
+- №44. Easy Fishing
+- №45. Adjust Fishing Rare Rate
+- №46. Customize Lucy Coins for Casino (Max-1)
+- №47. Inf. Tent HP
+- №48. Cooking ingredients are not reduced
+- №49. Always Great Success when Cooking
+- №50. Easy to learn attack skill after battles
+- №51. Field Guide all unlocked
+- №52. Old Digicards all unlocked
+- №53. All Digimons return (Hold ZL)
+- №54. Unlock all attack skills (Hold ZL)
+- №55. Can evolve into non-qualified Digimon (Hold ZL)
+- Max Stat On
+- Max Stat Off
+- Max Bond
+- Max Bond Off
+- 0 fatique
+- 0 fatique off
+- 100 fatique
+- instant kill digimon by feeding devil chip
+- instant kill digimon by feeding devil chip off
+- unlimited mining
+- unlimited mining off
+- Max Bits after purchase On
+- Max Bits after purchase Off
+- 99 item on transfer
+- 99 item on transfer off
+- 99 tent durability
+- 99 tent durability off
+- Max Town Resources
+- Max Town Resources off
+- Max Tamer Exp On
+- Max Tamer Exp Off
+- Max TP On
+- Max TP Off
+- building time 0
+- building time 0 off
+- Evolutionary condition display
+- Evolutionary condition display off
+- Running speed 2x
+- Running speed 3x
+- Running speed 10x
+- Running speed off
+- Always learn unlearned moves at the end of a battle
+- Always learn unlearned moves at the end of a battle off
+- Max bits
+- Max Tamer XP
+- Max TP
+- Max Friendship
+- L Max Order Points
+- R Max Order Points
+- L Max SPD
+- L Max WIS
+- L Max STA
+- L Max STR
+- L Max Current MP
+- L Max MP
+- L Max Current HP
+- L Max HP
+- L Weight Modifier
+- L Personality Modifier
+- L Never Tired
+- L Max Happiness
+- L Max Discipline
+- L No Curse (Poop meter)
+- L Max Victories
+- L Max Bond
+- L Age Modifier
+- R Max SPD
+- R Max WIS
+- R Max STA
+- R Max STR
+- R Max Current MP
+- R Max MP
+- R Max Current HP
+- R Max HP
+- R Weight Modifier
+- R Personality Modifier
+- R Never Tired
+- R Max Happiness
+- R Max Discipline
+- R No Curse (Poop Meter)
+- R Max Victories
+- R Max Bond
+- R Age Modifier
+- Warehouse Slot 1 Max Colorful Meat
+- Warehouse Slot 2 Max HP Chip
+- Warehouse Slot 3 Max MP Chip
+- Warehouse Slot 4 Max Strength Chip
+- Warehouse Slot 5 Max Stamina Chip
+- Warehouse Slot 6 Max Wisdom Chip
+- Warehouse Slot 7 Max Speed Chip
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a Running Speed 2x (Hold B)
+- № 1b Running Speed 4x (Hold B) ★
+- № 2. Quantity does not decrease when using items ★
+- № 3c Number of meals needed to be full = 3 ★
+- № 4. Partners' Mood always Max ★
+- № 5. Partners' Curse value never increase ★
+- № 6. Fatigue value never increase ★
+- № 7c Customize Partners' Bonds = 100 ★
+- № 8c Customize Partners' Trust = 100 ★
+- №11. Player's Bit (Max-1000) ★
+- №12. Customize Daily Quest Points NWP (Max-1000) ★
+- №13. Dimensional Box can be opened offline ★
+- №14. Exchangeable items change every time (6 sets) ★
+- №15a Order Power Consumption is Halved
+- №15b Order Power Never decrease
+- №15c Infinite Order Powder (Keep 999) ★
+- №16. Action Interval Timer = 1s ★
+- №17. Unlock Limitation of ExE ★
+- №18a Attack Damage 1x
+- №18b Attack Damage 3x ★
+- №18c Attack Damage 5x
+- №18d Attack Damage 10x
+- №19a Half our Damage Received ★
+- №19b Partners' HP Never Decrease
+- №20. MP Never Decrease ★
+- №21a Player's Exp Multiplier 2x
+- №21b Player's Exp Multiplier 5x ★
+- №21c Player's Exp Multiplier 10x
+- №22. 100% Drop Rate ★
+- №23a Status Training Multiplier 2x
+- №23b Status Training Multiplier 3x
+- №23c Status Training Multiplier 5x ★
+- №23d Status Training Multiplier 10x
+- №24a Training Machine's Exp Multiplier 2x
+- №24b Training Machine's Exp Multiplier 4x ★
+- №24c Training Machine's Exp Multiplier 8x
+- №24d Training Machine's Exp Multiplier 16x
+- №25. Half the time required to evolve a digimon
+- №26b Customize Partners' Lifetime Left = 1 days (R3+L3)
+- №28. Show Evolution Conditions (Hold ZL on History page) ★
+- №37a Customize Partners' Training missure = 0 ★
+- №41. Construction Resources do not decrease ★
+- №42. Resource requirements are ignored ★
+- №43. Upgrade buildings with zero construction time ★
+- №44. Easy Fishing ★
+- №45. Adjust Fishing Rare Rate ★
+- №46. Customize Lucy Coins for Casino (Max-1) ★
+- №47. Inf. Tent HP ★
+- №48. Cooking ingredients are not reduced ★
+- №49. Always Great Success when Cooking ★
+- №50. Easy to learn attack skill after battles ★
+- №51. Field Guide all unlocked ★
+- №52. Old Digicards all unlocked ★
+- №53. All Digimons return (Hold ZL)
+- №54. Unlock all attack skills (Hold ZL) ★
+- №55. Can evolve into non-qualified Digimon (Hold ZL) ★
+- Have all building Materials
+- Have 9999 building Materials you have
+- Warehouse Slot 8 Max Full Recovery Holo-Disc
+- Warehouse Slot 9 Max Medicine
+- Warehouse Slot 10 Max Super Recovery Holo-Disc
+- Warehouse Slot 11 Max Super Double Holo-Disc
+- L Max Intelligence
+- L Max Lucky
+- L Never exhausted
+- L Max Tamer Bond
+- L Never poop
+- L Age 99 Days
+- R Max Tamer Bond
+- R Age 99 Days
+- R Never Poop
+- R Max Intelligence
+- R Max Lucky
+- 9999 Tamer Points
+- Max Money
+- First 27 Item´s in Warehouse to 99
+- L Partner Max HP
+- L Partner Max MP
+- L Partner Max STR
+- L Partner Max STA
+- L Partner Max WIS
+- L Partner Max SPD
+- № 1b Running Speed 4x (Hold B)
+- № 2. Quantity does not decrease when using items
+- № 3c Number of meals needed to be full = 3
+- № 4. Partners' Mood always Max
+- № 5. Partners' Curse value never increase
+- № 6. Fatigue value never increase
+- № 7c Customize Partners' Bonds = 100
+- № 8c Customize Partners' Trust = 100
+- №11. Player's Bit (Max-1000)
+- №12. Customize Daily Quest Points NWP (Max-1000)
+- №13. Dimensional Box can be opened offline
+- №14. Exchangeable items change every time (6 sets)
+- №15c Infinite Order Powder (Keep 999)
+- №16. Action Interval Timer = 1s
+- №17. Unlock Limitation of ExE
+- №18b Attack Damage 3x
+- №19a Half our Damage Received
+- №20. MP Never Decrease
+- №21b Player's Exp Multiplier 5x
+- №22. 100% Drop Rate
+- №23c Status Training Multiplier 5x
+- №24b Training Machine's Exp Multiplier 4x
+- №28. Show Evolution Conditions (Hold ZL on History page)
+- №37a Customize Partners' Training missure = 0
+- №41. Construction Resources do not decrease
+- №42. Resource requirements are ignored
+- №43. Upgrade buildings with zero construction time
+- №44. Easy Fishing
+- №45. Adjust Fishing Rare Rate
+- №46. Customize Lucy Coins for Casino (Max-1)
+- №47. Inf. Tent HP
+- №48. Cooking ingredients are not reduced
+- №49. Always Great Success when Cooking
+- №50. Easy to learn attack skill after battles
+- №51. Field Guide all unlocked
+- №52. Old Digicards all unlocked
+- №54. Unlock all attack skills (Hold ZL)
+- №55. Can evolve into non-qualified Digimon (Hold ZL)
+
+</details>

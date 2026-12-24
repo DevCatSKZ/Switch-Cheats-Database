@@ -1,0 +1,25 @@
+{
+ "id": "0100643017FC4000",
+ "name": "Bullet Soul -Infinite Burst-",
+ "publisher": "MAGES.",
+ "released": "20220929",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4EF7280050789A42",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Score 4x",
+    "Score 8x",
+    "Score 16x",
+    "Score 32x",
+    "Life is not reduced",
+    "The bomb remains unabated",
+    "Infinite Burst"
+   ]
+  }
+ ]
+}

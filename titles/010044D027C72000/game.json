@@ -1,0 +1,21 @@
+{
+ "id": "010044D027C72000",
+ "name": "OBAKEIDORO 2: Chase & Seek",
+ "publisher": "FREE STYLE",
+ "released": "20260806",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4281149AA999B7B8",
+   "version": "2.0.20",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch(enable to restore ASM)",
+    "unlimited time",
+    " stop time",
+    " time's up"
+   ]
+  }
+ ]
+}

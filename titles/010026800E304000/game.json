@@ -1,0 +1,63 @@
+{
+ "id": "010026800E304000",
+ "name": "スーパーロボット大戦Ｘ",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20200110",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "4873AA2E8514685F",
+   "version": "1.0.1",
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "INF TacP",
+    "ALL CHIPS",
+    "EXPX2",
+    "TacP 99999999",
+    "SR MAX + INCREASE",
+    "EXPX8",
+    "CRASHESX4",
+    "SP INF",
+    "EN INF",
+    "INF MONEY",
+    "LVL 15 MOD",
+    "CRASHESX2",
+    "REDUCE CRASHES",
+    "AMMO INF",
+    "GAME WEEK MOD",
+    "Funds 99999999",
+    "UNL MOVES OFF",
+    "EXC MAX",
+    "CRASHESX8",
+    "UNL MOVES ON",
+    "INF SKILL",
+    "EXPX4"
+   ]
+  },
+  {
+   "id": "CEFBF4F864B51F37",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Inf Funds Thief B v 1.0",
+    "InF TacP",
+    "Crashes x2",
+    "Crashes x4",
+    "Crashes x8",
+    "Reduction of the number of crashes",
+    "Inf movement",
+    "EXC Max",
+    "Inf SP",
+    "Inf EN",
+    "Inf Bombs",
+    "Game Week Modification",
+    "Maximum after SR points increase",
+    "Start 15 sections of transformation",
+    "Fully enhanced chip",
+    "Inf skills"
+   ]
+  }
+ ]
+}

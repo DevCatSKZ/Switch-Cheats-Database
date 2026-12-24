@@ -1,0 +1,19 @@
+{
+ "id": "0100F5500FA0E000",
+ "name": "Castle of no Escape 2",
+ "publisher": "Tendokore",
+ "released": "20191122",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AF127F2A7813C637",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Dexterlty"
+   ]
+  }
+ ]
+}

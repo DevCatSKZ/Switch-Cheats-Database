@@ -1,0 +1,19 @@
+{
+ "id": "01004F8006A78000",
+ "name": "Super Meat Boy",
+ "publisher": "BlitWorks",
+ "released": "20180111",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "18BAFDE1B12B11BE",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Moon Jump B @made by Jericoss",
+    "*Slow down A @made by Jericoss"
+   ]
+  }
+ ]
+}

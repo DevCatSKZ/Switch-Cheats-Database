@@ -1,0 +1,29 @@
+{
+ "id": "0100EC200BFF8000",
+ "name": "Gunlord X",
+ "publisher": "NGDEV",
+ "released": "20190522",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2BC3F1356EFA8560",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Credits unlimited",
+    "Bombs unlimited",
+    "Energy unlimited",
+    "Moon Jump",
+    "Invincible",
+    "Invincible2",
+    "Inf Life",
+    "Inf Bomb",
+    "Inf Lives",
+    "Inf Bar",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

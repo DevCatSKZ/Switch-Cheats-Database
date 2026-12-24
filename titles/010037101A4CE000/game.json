@@ -1,0 +1,21 @@
+{
+ "id": "010037101A4CE000",
+ "name": "Mon-Yu",
+ "publisher": "Aksys Games",
+ "released": "20230921",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "945A92FC45D08E25",
+   "version": "1.30",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "money",
+    " hp 1 when hit",
+    "hp mp full",
+    "hp1"
+   ]
+  }
+ ]
+}

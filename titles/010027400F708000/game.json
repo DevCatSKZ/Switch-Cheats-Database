@@ -1,0 +1,19 @@
+{
+ "id": "010027400F708000",
+ "name": "リベンジ・オブ・ジャスティス",
+ "publisher": "ケムコ",
+ "released": "20200326",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4F83D8ADBBF69D48",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max Status (Hold ZL)",
+    "Min Status (Hold Minus)"
+   ]
+  }
+ ]
+}

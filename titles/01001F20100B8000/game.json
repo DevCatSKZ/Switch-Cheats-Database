@@ -1,0 +1,22 @@
+{
+ "id": "01001F20100B8000",
+ "name": "Eclipse: Edge of Light",
+ "publisher": "White Elk",
+ "released": "20200130",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A8BCD1789AD11649",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite jetpack fuel",
+    "Move speed x2",
+    "Move speed normal",
+    "Scan speed x8",
+    "Move speed x2 (off: normal)"
+   ]
+  }
+ ]
+}

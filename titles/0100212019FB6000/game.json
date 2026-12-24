@@ -1,0 +1,21 @@
+{
+ "id": "0100212019FB6000",
+ "name": "20 Minutes Till Dawn",
+ "publisher": "indienova",
+ "released": "20231221",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "868B309B1918024C",
+   "version": "1.1.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ammo",
+    "hp",
+    "coins",
+    "Off enable"
+   ]
+  }
+ ]
+}

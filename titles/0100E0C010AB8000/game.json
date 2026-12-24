@@ -1,0 +1,28 @@
+{
+ "id": "0100E0C010AB8000",
+ "name": "Sky Jaguar 2",
+ "publisher": "Vikalb",
+ "released": "20200901",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2F7F83F5FC76D702",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "ZR Shield 300",
+    "ZR Energy 300",
+    "ZR Energy 79 level use at level 1",
+    "ZL Energy 119 level use at level 2",
+    "ZL Shield 100",
+    "Shield 100",
+    "Speed 1.5x",
+    "Have Homing Missile",
+    "Rapid Sub Weapon",
+    "ZR+UP Sub Weapon R",
+    "ZR+DOWN Subweapon H"
+   ]
+  }
+ ]
+}

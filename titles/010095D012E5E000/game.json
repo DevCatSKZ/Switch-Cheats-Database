@@ -1,0 +1,33 @@
+{
+ "id": "010095D012E5E000",
+ "name": "Dynasty Warriors 9 Empires",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20220215",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "929D9160BA57A570",
+   "version": "1.0.1",
+   "cheats": 16,
+   "credits": "Created by Eiffel2018, ported by khuong",
+   "names": [
+    "Master Code",
+    "Max All Status and Soldiers (Left Stick Press In)",
+    "Infinite Action Points",
+    "Infinite Gold",
+    "Infinite Food",
+    "Infinite Arrows",
+    "100% Success Employment",
+    "100% Success Diplomatic Strategy",
+    "5x Reputation Gain",
+    "16x Weapon Proficiency Gain",
+    "16x Merit Points Gain",
+    "Instant Max for Musou",
+    "Invincible",
+    "Instant Kill",
+    "Easy Occupy Barracks",
+    "Max All Status and Soldiers"
+   ]
+  }
+ ]
+}

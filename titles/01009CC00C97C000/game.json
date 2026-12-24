@@ -1,0 +1,20 @@
+{
+ "id": "01009CC00C97C000",
+ "name": "DEAD OR ALIVE Xtreme 3 Scarlet 基本無料版",
+ "publisher": "コーエーテクモゲームス",
+ "released": "20190320",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "D81D2492B00F45D2",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "9999999 Zack Dollars (Girl Mode)",
+    "9999999 Zack Dollars (Owner Mode)",
+    "lvl 110 (Max) Owner Experience"
+   ]
+  }
+ ]
+}

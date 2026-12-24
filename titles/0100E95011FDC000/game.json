@@ -1,0 +1,23 @@
+{
+ "id": "0100E95011FDC000",
+ "name": "Aircraft Evolution",
+ "publisher": "Sometimes You",
+ "released": "20200722",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "2F2FCA041EA27841",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Bomb",
+    "Inf Repairs & Fuel",
+    "Inf HP",
+    "Performance UP",
+    "Speed UP",
+    "Inf Fuel"
+   ]
+  }
+ ]
+}

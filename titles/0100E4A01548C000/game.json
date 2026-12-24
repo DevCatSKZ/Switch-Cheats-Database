@@ -1,0 +1,45 @@
+{
+ "id": "0100E4A01548C000",
+ "name": "MONARK",
+ "publisher": "NIS America",
+ "released": "20220222",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "85EB6295023DD394",
+   "version": "1.0.1",
+   "cheats": 28,
+   "credits": null,
+   "names": [
+    "SPIRIT",
+    "SPIRIT 9999",
+    "SPIRIT 99999",
+    "HP PRINCIPAL PERSONAGE",
+    "ATT PRINCIPAL PERSONAGE",
+    "DEF PRINCIPAL PERSONAGE",
+    "AGI PRINCIPAL PERSONAGE",
+    "LUK PRINCIPAL PERSONAGE",
+    "LUCK  PERSONAGE PHY STATUE",
+    "PRIDE STATUE 999",
+    "SLOTH STATUE 999",
+    "GLUTTONY STATUE 999",
+    "GREED STATUE 999",
+    "ENVY STATUE 999",
+    "WRATH STATUE999",
+    "LUST STATUE 999",
+    "NOZOMI HP",
+    "RYOTARO HP",
+    "KOKORO HP",
+    "60 FPS",
+    "Default 30 FPS",
+    "GLUTTONY STATUE 999",
+    "KOKORO HP",
+    "NOZOMI HP",
+    "RYOTARO HP",
+    "LUCK  PERSONAGE PHY STATUE",
+    "60 FPS",
+    "SPIRIT"
+   ]
+  }
+ ]
+}

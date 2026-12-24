@@ -1,0 +1,59 @@
+{
+ "id": "01001920156C2000",
+ "name": "The Legend of Heroes: Trails from Zero",
+ "publisher": "NIS America",
+ "released": "20220927",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "628A2092EB0079A3",
+   "version": "1.4.5",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf.Mira",
+    "Inf.Sepith",
+    "Max Exp for All",
+    "Lloyd Max Status",
+    "Elie  Max Status",
+    "Tio  Max Status",
+    "Randy  Max Status",
+    "Inf.EP for All",
+    "Inf.CP for All",
+    "Original Code by ネオ•グランゾン"
+   ]
+  },
+  {
+   "id": "FA6E239781A7010D",
+   "version": "1.4.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf.Max Mira",
+    "Inf.Max Sepith",
+    "Max Exp for All",
+    "Lloyd Max Exp",
+    "Elie Max Exp",
+    "Tio Max Exp",
+    "Randy Max Exp",
+    "Inf.EP for All",
+    "Inf.CP for All",
+    "Lloyd Max Exp"
+   ]
+  },
+  {
+   "id": "FF74DAB8B9FDFC19",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Mira",
+    "Inf Items",
+    "Inf Sepith",
+    "Inf Sepith OFF",
+    "Inf CP",
+    "Inf EP"
+   ]
+  }
+ ]
+}

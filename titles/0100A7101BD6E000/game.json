@@ -1,0 +1,22 @@
+{
+ "id": "0100A7101BD6E000",
+ "name": "Go Mecha Ball",
+ "publisher": "Super Rare Games",
+ "released": "20240926",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "38D6FF36D476CFCF",
+   "version": "1.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "coins",
+    "blue coins",
+    "ammo",
+    "hp"
+   ]
+  }
+ ]
+}

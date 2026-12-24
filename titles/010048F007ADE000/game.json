@@ -1,0 +1,20 @@
+{
+ "id": "010048F007ADE000",
+ "name": "Tangledeep",
+ "publisher": "Impact Gameworks",
+ "released": "20190131",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "AB6322343406634A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Energy MAX",
+    "Money MAX",
+    "JP MAX"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010051A011AD8000",
+ "name": "Poopdie - Chapter One",
+ "publisher": "Bulbware",
+ "released": "20200625",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A260850758DF224C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Hearts unlimited",
+    "Coins MAX"
+   ]
+  }
+ ]
+}

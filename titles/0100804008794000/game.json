@@ -1,0 +1,23 @@
+{
+ "id": "0100804008794000",
+ "name": "ACA NEOGEO SAMURAI SHODOWN III",
+ "publisher": "HAMSTER",
+ "released": "20180405",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "15102BE545EF5007",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "hitanywhere",
+    "ZR Player Recover Full HP",
+    "ZL CPU 0 Health",
+    "ZR Player Full POW Bar",
+    "Player Infinite Health",
+    "Player Full POW Bar"
+   ]
+  }
+ ]
+}

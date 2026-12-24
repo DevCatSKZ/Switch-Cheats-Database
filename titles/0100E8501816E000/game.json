@@ -1,0 +1,50 @@
+{
+ "id": "0100E8501816E000",
+ "name": "The Knight Witch",
+ "publisher": "Team17",
+ "released": "20221129",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9409E95F15D9F06A",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "FFB321C2F27C8984",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "invincible",
+    "invincible OFF",
+    "Moving speed",
+    "energy points",
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "Heart"
+   ]
+  }
+ ]
+}

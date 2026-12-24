@@ -1,0 +1,32 @@
+{
+ "id": "01001E50141BC000",
+ "name": "둘이서! 냥코 대전쟁(Retail Only)",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20211209",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "1776649361747405",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "inf_speed",
+    "inf_cpu",
+    "inf_treasure",
+    "power_max",
+    "x1.5_exp",
+    "inf_sniper",
+    "base_life_v2",
+    "inf_energy_v2",
+    "inf_Cat Food(press R)",
+    "red_catfruit",
+    "yellow_catfruit",
+    "green_catfruit",
+    "purple_catfruit",
+    "blue_catfruit",
+    "epic_catfruit"
+   ]
+  }
+ ]
+}

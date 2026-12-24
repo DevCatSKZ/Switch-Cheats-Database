@@ -1,0 +1,21 @@
+{
+ "id": "0100FC300F4A4000",
+ "name": "Fly Punch Boom!",
+ "publisher": "Jollypunch Games",
+ "released": "20200528",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DE9F681AED612147",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Power",
+    "Inf SP",
+    "One Hit Kill"
+   ]
+  }
+ ]
+}

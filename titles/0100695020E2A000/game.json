@@ -1,0 +1,23 @@
+{
+ "id": "0100695020E2A000",
+ "name": "Rusty Rabbit Demo",
+ "publisher": "NITRO PLUS",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "2D15B35B22094A8B",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "block broken x4",
+    "hp",
+    "max coin",
+    "exp x4",
+    "max skill point",
+    "Off enable"
+   ]
+  }
+ ]
+}

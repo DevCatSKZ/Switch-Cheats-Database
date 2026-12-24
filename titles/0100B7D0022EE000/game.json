@@ -1,0 +1,55 @@
+{
+ "id": "0100B7D0022EE000",
+ "name": "Cave Story+",
+ "publisher": "Nicalis",
+ "released": "20170620",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "46FBE5279DB0511B",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Moon Jump (Hold A)",
+    "Max Air",
+    "Inf Heart",
+    "Inf Missile",
+    "Max Heart",
+    "Walk Through Walls:(Hold ZL)"
+   ]
+  },
+  {
+   "id": "5D678E584423275C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "inf. Air",
+    "inf. HP x99",
+    "Max XP",
+    "Inf. HP"
+   ]
+  },
+  {
+   "id": "C013B93E5320CF27",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "max xp",
+    "lvl 30",
+    "lvl 35",
+    "lvl 25",
+    "lvl 20",
+    "max air",
+    "100 hearts",
+    "lvl 15",
+    "lvl 5",
+    "lvl 10",
+    "lvl 36"
+   ]
+  }
+ ]
+}

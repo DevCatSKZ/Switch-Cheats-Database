@@ -1,0 +1,18 @@
+{
+ "id": "010065E003FD8000",
+ "name": "Gear.Club Unlimited",
+ "publisher": "Microids",
+ "released": "20171121",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CD94FCB8CC23B24A",
+   "version": "1.2.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money MAX"
+   ]
+  }
+ ]
+}

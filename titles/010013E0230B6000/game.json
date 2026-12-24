@@ -1,0 +1,22 @@
+{
+ "id": "010013E0230B6000",
+ "name": "ILA: A Frosty Glide",
+ "publisher": "First Break Labs",
+ "released": "20251020",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DFC52F5BD9E4FF8F",
+   "version": "1.1.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "coins 10k",
+    "+B Fly",
+    "For info",
+    "BP_ILACharacter_C MyJumpMAXCounter",
+    "end"
+   ]
+  }
+ ]
+}

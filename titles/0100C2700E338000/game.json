@@ -1,0 +1,19 @@
+{
+ "id": "0100C2700E338000",
+ "name": "Heroland",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20191203",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "D37C29F215A33A45",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "$tarfish 9999999",
+    "moncoin 99999"
+   ]
+  }
+ ]
+}

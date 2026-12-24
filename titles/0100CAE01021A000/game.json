@@ -1,0 +1,23 @@
+{
+ "id": "0100CAE01021A000",
+ "name": "The TakeOver",
+ "publisher": "Antonios Pelekanos",
+ "released": "20200604",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8D298584CDE83D4F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "hit range pad A",
+    "Inf RAGE",
+    "Inf Super",
+    "Inf Lives",
+    "Inf Multiplayer",
+    "Infinite Ammo @Spiderman"
+   ]
+  }
+ ]
+}

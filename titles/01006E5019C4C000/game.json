@@ -1,0 +1,19 @@
+{
+ "id": "01006E5019C4C000",
+ "name": "Ninja Five-O",
+ "publisher": "KONAMI",
+ "released": "20250225",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "363A760A87CC4CA2",
+   "version": "1.0.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp off",
+    "hp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100387019ECA000",
+ "name": "Arcade Archives SKY KID DX",
+ "publisher": "HAMSTER",
+ "released": "20230302",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F4C0CBC58671D714",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "P1 Inf.Lives",
+    "P1 Invincibility",
+    "P2 Inf.Lives",
+    "P2 Invincibility",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

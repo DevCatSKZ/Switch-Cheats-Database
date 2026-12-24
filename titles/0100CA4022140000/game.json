@@ -1,0 +1,23 @@
+{
+ "id": "0100CA4022140000",
+ "name": "City of Springs",
+ "publisher": "The Naked Dev",
+ "released": "20250818",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0B845F32035C523B",
+   "version": "1.0.8",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "high jump",
+    " hover   up",
+    "hp full",
+    "sprint speed",
+    "crouch speed",
+    "Off enable"
+   ]
+  }
+ ]
+}

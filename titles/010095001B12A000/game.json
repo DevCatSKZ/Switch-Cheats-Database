@@ -1,0 +1,19 @@
+{
+ "id": "010095001B12A000",
+ "name": "Go-Go Town!",
+ "publisher": "Prideful Sloth",
+ "released": "20260716",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B0C59204C5752FF6",
+   "version": "1.0.25692",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "coins 300000",
+    "ego 300000"
+   ]
+  }
+ ]
+}

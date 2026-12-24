@@ -1,0 +1,18 @@
+{
+ "id": "010099E013430000",
+ "name": "Void Source",
+ "publisher": "TERNOX",
+ "released": "20201228",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "6D59180E4C70F068",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "*Lives 8 Jericoss"
+   ]
+  }
+ ]
+}

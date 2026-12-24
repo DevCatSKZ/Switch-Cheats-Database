@@ -1,0 +1,20 @@
+{
+ "id": "0100B2900DF06000",
+ "name": "UNDER NIGHT IN-BIRTH Exe:Late[cl-r]",
+ "publisher": "PQube",
+ "released": "20200221",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "46E1B5C89A40D85E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf EXS",
+    "Inf GRD"
+   ]
+  }
+ ]
+}

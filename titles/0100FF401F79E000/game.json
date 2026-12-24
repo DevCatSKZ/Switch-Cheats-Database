@@ -1,0 +1,22 @@
+{
+ "id": "0100FF401F79E000",
+ "name": "Meteorfall: Krumit's Tale",
+ "publisher": "indienova",
+ "released": "20250926",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BB3E8067E9C50204",
+   "version": "1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "money 500",
+    "hp full",
+    "ap 10",
+    "full durability",
+    "Off enable"
+   ]
+  }
+ ]
+}

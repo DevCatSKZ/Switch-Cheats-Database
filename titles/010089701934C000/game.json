@@ -1,0 +1,38 @@
+{
+ "id": "010089701934C000",
+ "name": "Helvetii",
+ "publisher": "RED ART GAMES",
+ "released": "20230203",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5AEA32C501E4C03B",
+   "version": "1.0.0",
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "off",
+    "R hover",
+    "R + B Moon Jump",
+    "Inf Mana",
+    "Two hit kill",
+    "Hero full HP",
+    "Coin sub become add",
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "OFF",
+    "OFF",
+    "off",
+    "Hero full HP"
+   ]
+  }
+ ]
+}

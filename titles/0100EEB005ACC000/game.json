@@ -1,0 +1,22 @@
+{
+ "id": "0100EEB005ACC000",
+ "name": "Ghost",
+ "publisher": "unepic fran",
+ "released": "20180719",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5441813A911B7B45",
+   "version": "1.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP 999 by jhmiller",
+    "Ammo Primary Weapon by jhmiller",
+    "Secondary Weapons Ammo by jhmiller",
+    "Energy Cubes 9999 by jhmiller",
+    "Unlimited energy cubes"
+   ]
+  }
+ ]
+}

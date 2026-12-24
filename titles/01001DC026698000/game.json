@@ -1,0 +1,22 @@
+{
+ "id": "01001DC026698000",
+ "name": "Megabonk Smash",
+ "publisher": "Evc Studio",
+ "released": "20251222",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "651E6AED4F29B966",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "currentHealth 100",
+    "PlayerStats MoveSpeed 20",
+    "PlayerStats AttackCooldown 0.5",
+    "PlayerStats AttackDamage 5000",
+    "hp hack"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100BD800DFA6000",
+ "name": "GREEDROID",
+ "publisher": "PLiCy",
+ "released": "20200507",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9889452E84C5394C",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP",
+    "Energy",
+    "EXP",
+    "Gold",
+    "Power",
+    "Defense"
+   ]
+  }
+ ]
+}

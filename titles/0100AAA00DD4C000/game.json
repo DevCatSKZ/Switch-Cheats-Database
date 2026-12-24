@@ -1,0 +1,35 @@
+{
+ "id": "0100AAA00DD4C000",
+ "name": "Lucah: Born of a Dream",
+ "publisher": "Syndicate Atomic",
+ "released": "20190703",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "03DFFE48B573CA48",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Inf Stamina",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "504D86D833937A40",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Rewind 20",
+    "Health refill 20",
+    "Money 1000000",
+    "Health",
+    "Charge",
+    "Stamina"
+   ]
+  }
+ ]
+}

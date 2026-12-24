@@ -1,0 +1,65 @@
+{
+ "id": "0100B6800B5C8000",
+ "name": "Graveyard Keeper",
+ "publisher": "tinyBuild Games",
+ "released": "20190627",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "9356531EDD2EC448",
+   "version": "1.0.0.4633",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "MasterCode",
+    "Inf Money",
+    "Inf Energy",
+    "Instant Working",
+    "Tool do not brake",
+    "Instant Progress",
+    "Hold ZR clone 20 items when swapping",
+    "Hold ZR retain items when swapping",
+    "item no cooldown",
+    "max store money on",
+    "60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "10BE30FEAD5AD443",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "MasterCode",
+    "Inf Money",
+    "Inf Energy",
+    "Inf Items",
+    "Tool do not brake",
+    "Instant Working",
+    "Instant Crafting",
+    "Instant Progress",
+    "MasterCode"
+   ]
+  },
+  {
+   "id": "35577FD32A942E48",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Instant finish progress",
+    "Tech points will not deducted",
+    "Tools Durability will not deducted",
+    "Corpse will not rot",
+    "Invulnerable (Inf HP / Energy)",
+    "Items will not be deducted (Not Suggest)",
+    "Instant finish action",
+    "Unfair Trading (Not Suggest)",
+    "Can Sleep (Save) even not Tired"
+   ]
+  }
+ ]
+}

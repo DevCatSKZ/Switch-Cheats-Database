@@ -1,0 +1,26 @@
+{
+ "id": "01001530097F8000",
+ "name": "Arcade Archives PUNCH-OUT!!",
+ "publisher": "HAMSTER",
+ "released": "20180330",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EFA7C305C7475BE2",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Time",
+    "Inf.Energy",
+    "Easy K.O",
+    "Always K.O Max",
+    "Player KO Always 0",
+    "Original Code by ネオ•グランゾン",
+    "Always K.O Max",
+    "Player KO Always 0"
+   ]
+  }
+ ]
+}

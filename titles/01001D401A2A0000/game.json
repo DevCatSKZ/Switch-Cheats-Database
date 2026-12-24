@@ -1,0 +1,24 @@
+{
+ "id": "01001D401A2A0000",
+ "name": "Cross Tails",
+ "publisher": "KEMCO",
+ "released": "20230720",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EF59059DB97EBC68",
+   "version": null,
+   "cheats": 7,
+   "credits": "Deletedmember610448",
+   "names": [
+    "Max G",
+    "Max Lv (Press Plus)",
+    "Max Exp (Press Plus)",
+    "Max HP,MP (Press Plus)",
+    "Hate 0 (Press Plus)",
+    "HP,MP 0 (Press Minus)",
+    "When it's your or your enemy's turn, press the button."
+   ]
+  }
+ ]
+}

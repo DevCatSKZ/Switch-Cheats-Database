@@ -1,0 +1,28 @@
+{
+ "id": "010092B0091D0000",
+ "name": "Team Sonic Racing",
+ "publisher": "SEGA",
+ "released": "20190521",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "158AF044F62A4AA2",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "9999 R Coins"
+   ]
+  },
+  {
+   "id": "9CA62CC01A646921",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9999999 R Coins",
+    "9999999 R Coins"
+   ]
+  }
+ ]
+}

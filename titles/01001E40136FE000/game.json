@@ -1,0 +1,18 @@
+{
+ "id": "01001E40136FE000",
+ "name": "Spinny's Journey",
+ "publisher": "Thunder Sparrow",
+ "released": "20210118",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "67FCF2133C80E746",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "*Inf Time Jericoss"
+   ]
+  }
+ ]
+}

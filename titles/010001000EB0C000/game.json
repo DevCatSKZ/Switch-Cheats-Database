@@ -1,0 +1,23 @@
+{
+ "id": "010001000EB0C000",
+ "name": "Circuit Superstars",
+ "publisher": "Original Fire Games",
+ "released": "20230621",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "93C7C51DE4983904",
+   "version": "1.5.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "master",
+    "exp x16",
+    " lap 100",
+    "Stats full",
+    "Opponent fuel 10",
+    "Reset Pointer"
+   ]
+  }
+ ]
+}

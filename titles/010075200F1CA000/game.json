@@ -1,0 +1,29 @@
+{
+ "id": "010075200F1CA000",
+ "name": "Monochrome Order",
+ "publisher": "KEMCO",
+ "released": "20191010",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "5D1BC3E14C488C47",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Max Status",
+    "Max Status2",
+    "Inf HP (2P)",
+    "Inf SP (2P)",
+    "Max Status (2P)",
+    "Max Status2 (2P)",
+    "Inf HP (3P)",
+    "Inf SP (3P)",
+    "Max Status (3P)",
+    "Max Status2 (3P)"
+   ]
+  }
+ ]
+}

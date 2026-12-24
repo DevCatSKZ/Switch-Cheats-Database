@@ -1,0 +1,21 @@
+{
+ "id": "010097500E552000",
+ "name": "March to a Million",
+ "publisher": "Kairosoft",
+ "released": "20191205",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BA6922F2E506D442",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Money",
+    "Infinite Stamina",
+    "Infinite Concept Points",
+    "Infinite Band Points"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "0100026016320000",
+ "name": "River City Girls 2",
+ "publisher": "WayForward",
+ "released": "20221215",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FB018DD1EE073940",
+   "version": "1.0.2",
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "TRUE 60 FPS",
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "№ 1. 5x Experience received",
+    "№ 2. 65x Money received",
+    "№ 3. 5x Combo Gained",
+    "№ 4. Invincible",
+    "№ 5. Recruited team-mates No Colddown",
+    "№ 6. No Cooldown for Quick Slot",
+    "№ 7. 5x Damage to Foes",
+    "№ 8. Instant Kill",
+    "№ 9. HP does not decrease",
+    "№10. 1.5x Movement Speed"
+   ]
+  },
+  {
+   "id": "4CBB479C075A1943",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "REAL TRUE 60 FPS (Decreases Input Latency)",
+    "Default FAKE TRUE 60 FPS (High Input Latency)"
+   ]
+  },
+  {
+   "id": "84D0B541B520ED47",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "TRUE 60 FPS",
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

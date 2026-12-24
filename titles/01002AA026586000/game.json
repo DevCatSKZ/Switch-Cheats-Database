@@ -1,0 +1,36 @@
+{
+ "id": "01002AA026586000",
+ "name": "Maid of Salvation",
+ "publisher": "ORANGE POPCORN",
+ "released": "20260128",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "FEABE989E734A798",
+   "version": "1.1.0",
+   "cheats": 19,
+   "credits": "Maid of Salvation 1.1.0 TID: 01002AA026586000 BID: FEABE989E734A798",
+   "names": [
+    "herowang original code",
+    "Restore code",
+    "HP does not decrease v1",
+    "HP does not decrease v2",
+    "No damage from traps",
+    "MP does not decrease",
+    "Infinite stamina",
+    "Movement speed 3X (affects both enemies and player)",
+    "Movement speed 2X (affects both enemies and player)",
+    "Can quickly dash again",
+    "After opening inventory, item qty. max(excluding key items)",
+    "Enemies do not attack",
+    "After killing enemies, Karma gain increased by 8x (calculated on scene change)",
+    "Karma cost for leveling up and shop purchases does not decrease and instead increases",
+    "Equipment quantity = 1",
+    "All skills unlocked after viewing skills",
+    "After shop purchase, owned quantity quickly becomes maximum",
+    "Item usage quantity max",
+    "herowang original code"
+   ]
+  }
+ ]
+}

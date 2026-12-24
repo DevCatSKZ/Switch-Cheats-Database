@@ -1,0 +1,30 @@
+{
+ "id": "01002DC0156A8000",
+ "name": "Red Wings: American Aces",
+ "publisher": "Untold Tales",
+ "released": "20220331",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "2C27F0527A890A4A",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "HP No Decrease",
+    "HP No Decrease Off",
+    "Fuel No Decrease",
+    "Fuel No Decrease Off",
+    "Not Overheat",
+    "Not Overheat Off",
+    "Skill Points Spend 1 to get 99",
+    "Skill Points Spend 1 to get 99 Off",
+    "Timer 0",
+    "Timer 0 Off",
+    "Specials Inf",
+    "Specials Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

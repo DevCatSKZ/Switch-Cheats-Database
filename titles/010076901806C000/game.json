@@ -1,0 +1,61 @@
+{
+ "id": "010076901806C000",
+ "name": "Ship of Fools",
+ "publisher": "Team17",
+ "released": "20221122",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2C4700E500079C74",
+   "version": "1.0.5",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "ammo +1",
+    "tendril 10000",
+    "hp and shield 10",
+    "Off enable",
+    "For info",
+    "qty",
+    "hp+",
+    "end"
+   ]
+  },
+  {
+   "id": "6AC1BB9A37B0EC43",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "87C53822C31302EA",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

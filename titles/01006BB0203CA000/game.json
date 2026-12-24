@@ -1,0 +1,24 @@
+{
+ "id": "01006BB0203CA000",
+ "name": "Wizard of Legend 2",
+ "publisher": "Humble Games",
+ "released": "20251125",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F8FA82D6A1BFE328",
+   "version": "1.1.0b",
+   "cheats": 7,
+   "credits": "2K417",
+   "names": [
+    "HP",
+    "HP = 0 (if you want to die for some reason)",
+    "Coins ZR+ZL",
+    "Mana X",
+    "Restore Code",
+    "Skills No CD",
+    "Chaos Gem (Buy Something)"
+   ]
+  }
+ ]
+}

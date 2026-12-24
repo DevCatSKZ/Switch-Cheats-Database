@@ -1,0 +1,23 @@
+{
+ "id": "0100B18001D8E000",
+ "name": "Little Inferno",
+ "publisher": "Tomorrow Corporation",
+ "released": "20170316",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4E1AF3B11A41F81C",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "99 Tomorrow Stamps Save 3",
+    "999 Tomorrow Bucks Save 1",
+    "99 Tomorrow Stamps Save 2",
+    "999 Tomorrow Bucks Save 2",
+    "999 Tomorrow Bucks Save 3",
+    "99 Tomorrow Stamps Save 1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "01007250089F8000",
+ "name": "LoveR Kiss（ラヴアール キス）",
+ "publisher": "ドラガミゲームス",
+ "released": "20200227",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "6A508FAE5EE5A625",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Summer Coin Max v1.01",
+    "Love Coin Max v1.01",
+    "Personality Status Max v1.01",
+    "Jewel Max v1.01"
+   ]
+  },
+  {
+   "id": "8529F6BD4D1AC688",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Magical Power",
+    "Summer/Love Coin Max",
+    "Status Max",
+    "Jewel Max",
+    "Jewel 30"
+   ]
+  },
+  {
+   "id": "EB388107C2C7630A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Summer Coin Max v1.02",
+    "Love Coin Max v1.02",
+    "Personality Status Max v1.02",
+    "Jewel Max v1.02"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100A21007FFA000",
+ "name": "SteamWorld Heist: Ultimate Edition",
+ "publisher": "Thunderful",
+ "released": "20171228",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8AEBD36F3700963B",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Water 99999 by jhmiller",
+    "Alarm Not Decrese by jhmiller",
+    "Inventory Boxes 120 by jhmiller"
+   ]
+  }
+ ]
+}

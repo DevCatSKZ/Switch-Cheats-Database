@@ -1,0 +1,72 @@
+{
+ "id": "01000BF0152FA000",
+ "name": "Zombie Army 4: Dead War",
+ "publisher": "RebellionInteract",
+ "released": "20220426",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "12024D08CCFD25EB",
+   "version": "1.1.1",
+   "cheats": 24,
+   "credits": "Tid: 01000BF0152FA000 BID: DA29140BEEFF4A89 Version 1.1.1",
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "01# Inf HP",
+    "Inf HP (off)",
+    "02# Instant Kill",
+    "Instant Kill (off)",
+    "03# Inf Ammo/Grenades/Mines (Press R)",
+    "Inf Ammo/Grenades/Mines (off)",
+    "04# Inf Stamina",
+    "Inf Stamina(off)",
+    "05# No Reload",
+    "No Reload (off)",
+    "06# No Recoil",
+    "No Recoil (off)",
+    "07# Increase Fire Rate",
+    "Increase Fire Rate (off)",
+    "08# Skills No Cooldown",
+    "Skills No Cooldown (off)",
+    "09# Max Score",
+    "Max Score (off)",
+    "10# Edit Upgrade Kits",
+    "Edit Upgrade Kits (off)",
+    "11# Max Exp",
+    "Max Exp (off)"
+   ]
+  },
+  {
+   "id": "CEC15ED08AA67444",
+   "version": null,
+   "cheats": 23,
+   "credits": "Deepfun.net",
+   "names": [
+    "01# Inf HP",
+    "Inf HP (off)",
+    "02# Instant Kill",
+    "Instant Kill (off)",
+    "03# Inf Ammo/Grenades/Mines (Press R)",
+    "Inf Ammo/Grenades/Mines (off)",
+    "04# Inf Stamina",
+    "Inf Stamina(off)",
+    "05# No Reload",
+    "No Reload (off)",
+    "06# No Recoil",
+    "No Recoil (off)",
+    "07# Increase Fire Rate",
+    "Increase Fire Rate (off)",
+    "08# Skills No Cooldown",
+    "Skills No Cooldown (off)",
+    "09# max Score",
+    "Max Score (off)",
+    "10# Edit Upgrade Kits",
+    "Edit Upgrade Kits (off)",
+    "11# Max Exp",
+    "Max Exp (off)",
+    "No Reload (off)"
+   ]
+  }
+ ]
+}

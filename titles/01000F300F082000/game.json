@@ -1,0 +1,20 @@
+{
+ "id": "01000F300F082000",
+ "name": "Reaper: Tale of a Pale Swordsman",
+ "publisher": "Hexage",
+ "released": "20190926",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1780F95F2107A40C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Skeleton",
+    "Inf Life",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01006BD019A78000",
+ "name": "The Bridge Curse: Road to Salvation",
+ "publisher": "eastasiasoft",
+ "released": "20230830",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "F54FC539CAF24C64",
+   "version": "1.6.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. Movement Speed 5x (Press B to activate)",
+    "№ 2. Movement Speed 2.5x (Press B to activate)",
+    "№ 3. Movement Speed 1x (Press Y to restore)",
+    "№ 4. All Items and Collections and Helps (Unlock after dead)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010045900C018000",
+ "name": "レミロア～少女と異世界と魔導書～",
+ "publisher": "Pikii",
+ "released": "20190328",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "75C0383EC4773F49",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Inf Stamina",
+    "Motion Speed Up",
+    "Max Money"
+   ]
+  }
+ ]
+}

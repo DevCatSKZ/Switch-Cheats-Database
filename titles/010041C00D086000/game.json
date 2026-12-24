@@ -1,0 +1,66 @@
+{
+ "id": "010041C00D086000",
+ "name": "Ion Fury",
+ "publisher": "Fulqrum Publishing",
+ "released": "20200514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9D2EFCF198F2247F",
+   "version": "1.07.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Armor",
+    "Inf Ammo",
+    "No Reload"
+   ]
+  },
+  {
+   "id": "2774B972A2ADFF45",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf Armor",
+    "Inf Health",
+    "No Reload",
+    "Inf Ammo",
+    "60 FPS",
+    "30 FPS",
+    "Inf Ammos all guns?",
+    "God Mode on more stages",
+    "Ammo 99x",
+    "God Mode"
+   ]
+  },
+  {
+   "id": "AB507FA827AFFF86",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Armor",
+    "Inf Ammo",
+    "No Reload",
+    "Inf Ammo Alt",
+    "60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "E3F099C642642DD2",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Armor",
+    "Inf Ammo",
+    "No Reload"
+   ]
+  }
+ ]
+}

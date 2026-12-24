@@ -1,0 +1,21 @@
+{
+ "id": "0100E37012E08000",
+ "name": "Onion Force",
+ "publisher": "Thalamus Digital",
+ "released": "20240125",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "26BD88CB9E9CD5D3",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "star 99",
+    "onion 99",
+    "coin 10k",
+    "heart 99"
+   ]
+  }
+ ]
+}

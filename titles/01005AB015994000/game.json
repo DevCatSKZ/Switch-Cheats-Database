@@ -1,0 +1,24 @@
+{
+ "id": "01005AB015994000",
+ "name": "小林さんちのメイドラゴン 炸裂!!ちょろゴン☆ブレス",
+ "publisher": "ブシロード",
+ "released": "20220324",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "6F1BEE519CDF2B7C",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Back to normal",
+    "hp no decrease",
+    "hp recover 16x",
+    "sp full",
+    "hp1",
+    "hp2",
+    "hp3"
+   ]
+  }
+ ]
+}

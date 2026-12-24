@@ -1,0 +1,21 @@
+{
+ "id": "01006980127F0000",
+ "name": "Fight Crab",
+ "publisher": "Mastiff",
+ "released": "20200915",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "89996C4EED1F7A45",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max Money",
+    "Max Status",
+    "Max Gold"
+   ]
+  }
+ ]
+}

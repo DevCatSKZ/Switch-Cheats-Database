@@ -1,0 +1,20 @@
+{
+ "id": "0100D51006AAC000",
+ "name": "Knight Terrors",
+ "publisher": "Nicalis",
+ "released": "20171024",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "48E19A79BD94264C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Health by jhmiller",
+    "0 Missed by jhmiller",
+    "Score 999999 by jhmiller"
+   ]
+  }
+ ]
+}

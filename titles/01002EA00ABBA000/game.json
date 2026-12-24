@@ -1,0 +1,47 @@
+{
+ "id": "01002EA00ABBA000",
+ "name": "Oddworld: Stranger's Wrath",
+ "publisher": "Oddworld Inhabitants",
+ "released": "20200123",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "542B1D1D14978B82",
+   "version": "1.2.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Inf stamina",
+    "03# moonjump",
+    "04# Instant Catch",
+    "05# Press L for 30000 money",
+    "06# Inf Stunkz",
+    "07# Inf Bolamites",
+    "08# Inf Chippunk",
+    "09# Inf Zappflies power",
+    "10# Inf Fuzzles",
+    "11# Inf Thudslug",
+    "12# Inf Boombats",
+    "13# Inf Stingbees"
+   ]
+  },
+  {
+   "id": "159108E2E30C21FF",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Inf stamina",
+    "03# moonjump",
+    "04# Instant Catch",
+    "05# Press L for 9999 money",
+    "07# Inf Bolamites",
+    "08# Inf Zappflies power",
+    "07# Inf Fuzzles",
+    "06# Inf Chippunk"
+   ]
+  }
+ ]
+}

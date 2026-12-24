@@ -1,0 +1,26 @@
+{
+ "id": "01003D1018736000",
+ "name": "Long Live The Queen",
+ "publisher": "Ratalaika Games",
+ "released": "20220715",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0F193508F9EF9840",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "convation",
+    "royal",
+    "Agility",
+    "wpn",
+    "Social+",
+    "Physical+ 1 may crash make sure valid before use",
+    "Physical+ 2 allternative to the abaove",
+    "Intellectual+",
+    "Mystical+"
+   ]
+  }
+ ]
+}

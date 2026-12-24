@@ -1,0 +1,21 @@
+{
+ "id": "0100CBB027BA4000",
+ "name": "Avatar Legends: The Fighting Game",
+ "publisher": "PM Studios",
+ "released": "20260723",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "795258FB23B48DA5",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": "Avatar Legends™: The Fighting Game 1.0.1 TID: 0100CBB027BA4000 BID: 795258FB23B48DA5",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Inf Health",
+    "Inf Max Energy",
+    " (Press ZR) Max Super Special Attack"
+   ]
+  }
+ ]
+}

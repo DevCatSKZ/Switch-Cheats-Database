@@ -1,0 +1,18 @@
+{
+ "id": "01006AB023FAC000",
+ "name": "Zumba - Treasure of the Marble Sea",
+ "publisher": "EpiXR Games",
+ "released": "20250814",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "65149CC61F57C982",
+   "version": "1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    " Slow down"
+   ]
+  }
+ ]
+}

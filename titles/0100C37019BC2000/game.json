@@ -1,0 +1,28 @@
+{
+ "id": "0100C37019BC2000",
+ "name": "Space Tail: Every Journey Leads Home",
+ "publisher": "RedDeer.Games",
+ "released": "20221103",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C5E18AD101C1B6DE",
+   "version": "1.0.0s",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "master code",
+    "ZL hoover",
+    "MoonJump",
+    "oxygen",
+    "sanity",
+    "health",
+    "60 FPS",
+    "30 FPS (Default)",
+    "MASTER CODE",
+    "MASTER CODE",
+    "master code"
+   ]
+  }
+ ]
+}

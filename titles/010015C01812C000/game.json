@@ -1,0 +1,21 @@
+{
+ "id": "010015C01812C000",
+ "name": "Thunder Ray",
+ "publisher": "Purple Play",
+ "released": "20230914",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A7AD6AF832AC5ED",
+   "version": "1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Restore",
+    "HP Unlimited",
+    "Fast Super",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

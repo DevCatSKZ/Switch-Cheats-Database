@@ -1,0 +1,59 @@
+{
+ "id": "010033500B7B6000",
+ "name": "Darkwood",
+ "publisher": "Crunching Koalas",
+ "released": "20190516",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "39A33D59F1F2B841",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf durability",
+    "inf stamina",
+    "inf health - 1hit kill"
+   ]
+  },
+  {
+   "id": "250CE7C4A4DE1940",
+   "version": "1.0.4",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "INF HP OFF",
+    "INF SP",
+    "Freeze Durability",
+    "INF+ Durability",
+    "Quick EXP Gain",
+    "crafting materials do not reduce",
+    "free shopping",
+    "INF HP",
+    "INF HP2 Use if first one doesn't work"
+   ]
+  },
+  {
+   "id": "1CC75C05B5C0CB40",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf stamina",
+    "inf durability",
+    "inf health - 1hit kill"
+   ]
+  },
+  {
+   "id": "207231A04B2F3744",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf durability",
+    "inf stamina",
+    "inf health - 1hit kill"
+   ]
+  }
+ ]
+}

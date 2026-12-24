@@ -1,0 +1,31 @@
+{
+ "id": "0100A7B01450C000",
+ "name": "Arcade Archives THE ASTYANAX!",
+ "publisher": "HAMSTER",
+ "released": "20210506",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "51CDBC2DF99AC20E",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Time",
+    "Invincibility",
+    "P1 Inf.Lives",
+    "P1 Inf.Energy",
+    "P1 Max Power",
+    "P1 Inf.Magic",
+    "P1 Always have Shield",
+    "P2 Inf.Lives",
+    "P2 Inf.Energy",
+    "P2 Max Power",
+    "P2 Inf.Magic",
+    "P2 Always have Shield",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

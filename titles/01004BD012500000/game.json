@@ -1,0 +1,21 @@
+{
+ "id": "01004BD012500000",
+ "name": "モンスターファーム２",
+ "publisher": "コーエーテクモゲームス",
+ "released": "20200917",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "52B74C9F694CC45F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Money Max",
+    "Status Max",
+    "Popular Max",
+    "Grade Max"
+   ]
+  }
+ ]
+}

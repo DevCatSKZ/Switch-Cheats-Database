@@ -1,0 +1,25 @@
+{
+ "id": "010021F004270000",
+ "name": "Spelunker Party",
+ "publisher": "SQUARE ENIX",
+ "released": "20171019",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "65457968DAE86A45",
+   "version": "1.1.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Bombs by jhmiller",
+    "Flares by jhmiller",
+    "Lives by jhmiller",
+    "Energy not reduced by jhmiller",
+    "Gold 999999 by jhmiller",
+    "Level Score 99999 by jhmiller",
+    "Level Gold 9999 by jhmiller",
+    "PowerUps 99 by jhmiller"
+   ]
+  }
+ ]
+}

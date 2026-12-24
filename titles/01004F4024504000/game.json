@@ -1,0 +1,26 @@
+{
+ "id": "01004F4024504000",
+ "name": "Culdcept BEGINS",
+ "publisher": "neos",
+ "released": "20260716",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DD94D8957BCB4F0B",
+   "version": "1.0.3",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "Mana 1250",
+    "CepterInfo Gold 10000",
+    "card qty 4",
+    "For info",
+    "speed",
+    "cost of card",
+    "SaveData PossessionCardData",
+    "end"
+   ]
+  }
+ ]
+}

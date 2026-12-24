@@ -1,0 +1,35 @@
+{
+ "id": "0100367012A7E000",
+ "name": "Iron Meat",
+ "publisher": "Screenwave Media",
+ "released": "20240926",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "AE71A9D29B5EFD07",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "life asm",
+    "  moonjump",
+    "life ptr",
+    "weapon spd"
+   ]
+  },
+  {
+   "id": "9509FB88AEE8EA70",
+   "version": null,
+   "cheats": 5,
+   "credits": "Jericoss",
+   "names": [
+    "Off enable",
+    "life asm",
+    "  moonjump",
+    "life ptr",
+    "weapon spd"
+   ]
+  }
+ ]
+}

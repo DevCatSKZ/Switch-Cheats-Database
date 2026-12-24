@@ -1,0 +1,19 @@
+{
+ "id": "010081E01A45C000",
+ "name": "Bang-On Balls: Chronicles",
+ "publisher": "Untold Tales",
+ "released": "20231005",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6B5E31BAA58DB229",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "mjk",
+    "mj"
+   ]
+  }
+ ]
+}

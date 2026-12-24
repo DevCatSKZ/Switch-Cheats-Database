@@ -1,0 +1,20 @@
+{
+ "id": "0100AC6015996000",
+ "name": "Fight of Animals: Arena",
+ "publisher": "JUSTDAN",
+ "released": "20211014",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9C444C4EAC73544E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Burn HP Bar",
+    "Created by Eiffel2018, enjoy!"
+   ]
+  }
+ ]
+}

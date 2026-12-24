@@ -1,0 +1,19 @@
+{
+ "id": "01007FA00DA22000",
+ "name": "The Story Goes On",
+ "publisher": "Scarecrow Arts",
+ "released": "20200302",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "829F522F9904634E",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Money"
+   ]
+  }
+ ]
+}

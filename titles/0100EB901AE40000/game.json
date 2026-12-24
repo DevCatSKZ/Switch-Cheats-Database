@@ -1,0 +1,21 @@
+{
+ "id": "0100EB901AE40000",
+ "name": "Chronicles of 2 Heroes: Amaterasu's Wrath",
+ "publisher": "Catness Game",
+ "released": "20230526",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F34B5D7275D81E47",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "  moon jump",
+    "ammo",
+    "hp",
+    "coin 10k"
+   ]
+  }
+ ]
+}

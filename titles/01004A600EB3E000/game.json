@@ -1,0 +1,19 @@
+{
+ "id": "01004A600EB3E000",
+ "name": "Rest in Pieces",
+ "publisher": "Itatake",
+ "released": "20190913",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "56C0212550AEE846",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "free revive",
+    "max revives = 9999"
+   ]
+  }
+ ]
+}

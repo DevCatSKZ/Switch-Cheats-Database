@@ -1,0 +1,23 @@
+{
+ "id": "0100766008ADE000",
+ "name": "Harvest Moon: Light of Hope Special Edition",
+ "publisher": "Thunderful Games",
+ "released": "20180628",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "5E5037019143C748",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. Items do not decrease (Hold ZL for Cancel temporarily)",
+    "№ 2. Watering can does not decrease",
+    "№ 3. Max Money (Press X open menu to activate)",
+    "№ 4. Movement Speed 5x (Hold ZL)",
+    "№ 5. HP not decrease"
+   ]
+  }
+ ]
+}

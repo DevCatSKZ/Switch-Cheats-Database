@@ -1,0 +1,23 @@
+{
+ "id": "01004E001256A000",
+ "name": "Monster Harvest",
+ "publisher": "Silver Lining",
+ "released": "20210831",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "84A900975BBC204B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "36 slot 99 Qty",
+    "$7M",
+    "Stamina 1000",
+    "Max Stamina 1000",
+    "R set XP to 100",
+    "R set XP to 200"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "010037C01B982000",
+ "name": "Xuan Yuan Sword: Mists Beyond the Mountains",
+ "publisher": "eastasiasoft",
+ "released": "20231208",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CC2E6D5B25117458",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Master codes",
+    "hp not decrease",
+    "MP not decrease",
+    "free to buy",
+    "money gain x 2",
+    "money gain x 4",
+    "money gain x 8",
+    "money gain x 16",
+    "exp x 2",
+    "exp x 4",
+    "exp x 8",
+    "exp x 16",
+    "exp ultimate x 2",
+    "exp ultimate x 4",
+    "exp ultimate x 8",
+    "exp ultimate x 16"
+   ]
+  }
+ ]
+}

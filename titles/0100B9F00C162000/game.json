@@ -1,0 +1,20 @@
+{
+ "id": "0100B9F00C162000",
+ "name": "Space Blaze",
+ "publisher": "UIG Entertainment",
+ "released": "20191205",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5E127D37C8317A47",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf SP",
+    "Inf Lives",
+    "Invincible"
+   ]
+  }
+ ]
+}

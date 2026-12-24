@@ -1,0 +1,20 @@
+{
+ "id": "0100EA70127F2000",
+ "name": "GONNER2",
+ "publisher": "Raw Fury",
+ "released": "20201022",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7A13A0E5D4CB8E47",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Ammo",
+    "Inf Life"
+   ]
+  }
+ ]
+}

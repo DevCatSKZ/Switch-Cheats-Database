@@ -1,0 +1,23 @@
+{
+ "id": "0100760026272000",
+ "name": "Legacy of Kain: Defiance Remastered",
+ "publisher": "Crystal Dynamics",
+ "released": "20260331",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "B57A73DD745CE134",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": "Legacy of Kain: Defiance Remastered 1.0.0 TID: 0100760026272000 BID: B57A73DD745CE134",
+   "names": [
+    "Cheats by TomSwitch",
+    " moonjump",
+    "sp",
+    "mp",
+    "hp",
+    "Cheats by TomSwitch"
+   ]
+  }
+ ]
+}

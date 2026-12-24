@@ -1,0 +1,31 @@
+{
+ "id": "010025500C098000",
+ "name": "Gato Roboto",
+ "publisher": "Devolver Digital",
+ "released": "20190530",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "261FA67F1C963A1C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Max Life"
+   ]
+  },
+  {
+   "id": "41C02541BC629910",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Invincible",
+    "Max Life"
+   ]
+  }
+ ]
+}

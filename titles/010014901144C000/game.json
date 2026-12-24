@@ -1,0 +1,19 @@
+{
+ "id": "010014901144C000",
+ "name": "Genetic Disaster",
+ "publisher": "Drageus Games",
+ "released": "20200529",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D941BD608240C448",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Heart",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

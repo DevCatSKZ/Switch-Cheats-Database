@@ -1,0 +1,44 @@
+{
+ "id": "0100B31015AF8000",
+ "name": "Death's Door",
+ "publisher": "Devolver Digital",
+ "released": "20211123",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0D20B5FF11828346",
+   "version": "1.1.6a",
+   "cheats": 12,
+   "credits": "apsnowD7",
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "godmode",
+    "inf magic"
+   ]
+  },
+  {
+   "id": "469507DFA61AF848",
+   "version": null,
+   "cheats": 7,
+   "credits": "BlackDeath",
+   "names": [
+    "inf hp",
+    "inf arrow",
+    "999999 upgrade points",
+    "60 FPS",
+    "30 FPS",
+    "godmode",
+    "inf magic"
+   ]
+  }
+ ]
+}

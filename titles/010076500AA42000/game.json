@@ -1,0 +1,19 @@
+{
+ "id": "010076500AA42000",
+ "name": "魔界戦記ディスガイア Refine",
+ "publisher": "日本一ソフトウェア",
+ "released": "20180726",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4698818A9B20ABD7",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max HL",
+    "Max Status"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "010078D0175EE000",
+ "name": "void* tRrLM2(); //ボイド・テラリウム２",
+ "publisher": "日本一ソフトウェア",
+ "released": "20220630",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "8DC09D55790D4844",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf EN",
+    "ATK Max",
+    "DEF Max"
+   ]
+  }
+ ]
+}

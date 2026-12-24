@@ -1,0 +1,33 @@
+{
+ "id": "0100EB80244E8000",
+ "name": "Dragon Is Dead",
+ "publisher": "PM Studios",
+ "released": "20260423",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3A44FF0AB1692C91",
+   "version": "1.21",
+   "cheats": 16,
+   "credits": "Dragon Is Dead 1.0.1, 1.21 TID: 0100EB80244E8000 BID: 3A44FF0AB1692C91",
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "inf MP",
+    "Exp Multiplier 2x",
+    "Exp Multiplier 4x",
+    "Exp Multiplier 8x",
+    "Exp Multiplier 16x",
+    "Gold Multiplier 2x",
+    "Gold Multiplier 4x",
+    "Gold Multiplier 8x",
+    "Gold Multiplier 16x",
+    "Player Damage Reduction 99%",
+    "Player Damage Reduction 50%",
+    "Player Damage Reduction 25%",
+    "invincible",
+    "Upgrade skills without Points",
+    "Infinite Potion"
+   ]
+  }
+ ]
+}

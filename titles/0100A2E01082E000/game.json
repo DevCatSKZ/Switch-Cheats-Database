@@ -1,0 +1,19 @@
+{
+ "id": "0100A2E01082E000",
+ "name": "A Place for the Unwilling",
+ "publisher": "Parallel Circles",
+ "released": "20220322",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "81C4853778D98840",
+   "version": "1.0.1813",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Coins 999999",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

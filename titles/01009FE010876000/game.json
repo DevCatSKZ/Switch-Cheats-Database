@@ -1,0 +1,19 @@
+{
+ "id": "01009FE010876000",
+ "name": "페르소나 5 스크램블 더 팬텀 스트라이커즈",
+ "publisher": "SEGA",
+ "released": "20200618",
+ "regions": "KR",
+ "builds": [
+  {
+   "id": "407978D722447B25",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

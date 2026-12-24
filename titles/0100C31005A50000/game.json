@@ -1,0 +1,18 @@
+{
+ "id": "0100C31005A50000",
+ "name": "Phantom Trigger",
+ "publisher": "tinyBuild Games",
+ "released": "20170810",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5F3B7618CFA088FF",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "HP"
+   ]
+  }
+ ]
+}

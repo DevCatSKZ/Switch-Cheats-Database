@@ -1,0 +1,84 @@
+{
+ "id": "0100AD80208A8000",
+ "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+ "publisher": "SEGA",
+ "released": "20250805",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "E22022FB7024085F",
+   "version": "1.50",
+   "cheats": 15,
+   "credits": "WiduraGoez & patjenova",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "MASTER CODE MUST BE ON (Share Code)",
+    "Player Health Not Decrease",
+    "Player Inf Skill Gauge",
+    "(Press Right Stick Button) Max Ultimate Art/Special Gauge",
+    "Inf Support/Partner Gauge",
+    "Instant Kill",
+    "Max Kimatsu Point 777777 (View Menu)",
+    "Max Kimatsu Point Obtain 888888",
+    "Kimatsu points Obtain x2",
+    "Kimatsu points Obtain x4",
+    "Kimatsu points Obtain x8",
+    "Kimatsu points Obtain x16",
+    "Kimatsu points Obtain x32",
+    "Inf Time"
+   ]
+  },
+  {
+   "id": "437C43801A1C9AEE",
+   "version": "1.02",
+   "cheats": 13,
+   "credits": "https://github.com/StevensND/Switch-WIP/tree/main/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%202",
+   "names": [
+    "MASTER RESTORE/OFF CODE",
+    "Health Not Decrease",
+    "Quick Fill Skill Gauge (When Stand Still)",
+    "(Press Right Stick Button) Inf Special Gauge",
+    "Inf Partner Gauge",
+    "View Menu Max Kimetsu point (Activate Only One)",
+    "Max Kimatsu Point Obtain (Activate Only One)",
+    "Kimatsu points Obtain x2",
+    "Kimatsu points Obtain x4",
+    "Kimatsu points Obtain x8",
+    "Kimatsu points Obtain x16",
+    "Kimatsu points Obtain x32",
+    "60FPS WIP"
+   ]
+  },
+  {
+   "id": "05CA2D8BFAE05719",
+   "version": null,
+   "cheats": 5,
+   "credits": "A quien corresponda muchas gracias 🫂",
+   "names": [
+    "无限血量和子弹",
+    "关闭无限子弹",
+    "关闭无限生命",
+    "锁定子弹免换弹",
+    "锁定生命"
+   ]
+  },
+  {
+   "id": "DADF52C97D951FBC",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Master Code Renemu",
+    "Invincible God Mode",
+    "Unlimited Breathing Technique",
+    "Unlimited Battle Time",
+    "Kimetsu Points 777777 When Opening Menu",
+    "Kimetsu Points Obtain x2",
+    "Kimetsu Points Obtain x4",
+    "Kimetsu Points Obtain x8",
+    "Kimetsu Points Obtain x16",
+    "Kimetsu Points Obtain x32"
+   ]
+  }
+ ]
+}

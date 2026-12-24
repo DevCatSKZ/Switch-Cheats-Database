@@ -1,0 +1,18 @@
+{
+ "id": "0100BA200C378000",
+ "name": "Way of the Passive Fist",
+ "publisher": "Household Games",
+ "released": "20190411",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C2DAC77C25BB7944",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Begin With 4 Billion X Health Enable Before Load Save"
+   ]
+  }
+ ]
+}

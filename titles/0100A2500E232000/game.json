@@ -1,0 +1,34 @@
+{
+ "id": "0100A2500E232000",
+ "name": "Syder Reloaded",
+ "publisher": "STUDIO EVIL",
+ "released": "20200313",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "899A1B60B0B44747",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Minus refill Lives",
+    "Inf Hyper Beam",
+    "Inf Health",
+    "Down refill health",
+    "L Special Weapon ready",
+    "Inf Lives"
+   ]
+  },
+  {
+   "id": "FB9B6960F530944D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Hyper Beam",
+    "Inf Lives",
+    "Invincible"
+   ]
+  }
+ ]
+}

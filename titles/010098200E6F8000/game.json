@@ -1,0 +1,22 @@
+{
+ "id": "010098200E6F8000",
+ "name": "STAR OCEAN -First Departure R-",
+ "publisher": "スクウェア・エニックス",
+ "released": "20191205",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "23F96033817361EA",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Hp and INF HP all char",
+    "Max MP and INF MP all char",
+    "9999999 exp all char",
+    "999 max Skill point all char",
+    "PLAYTIME always 00"
+   ]
+  }
+ ]
+}

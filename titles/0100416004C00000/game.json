@@ -1,0 +1,45 @@
+{
+ "id": "0100416004C00000",
+ "name": "DOOM",
+ "publisher": "Bethesda",
+ "released": "20171110",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C638A0730217792B",
+   "version": "1.4.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Restore code, credits to W552122353",
+    "Inf HP and Armor",
+    "ammo no dec"
+   ]
+  },
+  {
+   "id": "01ACE43E724259C3",
+   "version": "1.2",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "GodMode",
+    "infiniteAmmo",
+    "infiniteClips",
+    "infiniteThrowItems",
+    "noFiringSpread",
+    "noWeaponDrift",
+    "alwaysAllowDoubleJump",
+    "pallowInfiniteDoubleJumps",
+    "g_permaGodMode",
+    "g_infiniteAmmo",
+    "g_infiniteClips",
+    "g_infiniteThrowItems",
+    "g_noFiringSpread",
+    "g_noWeaponDrift",
+    "pm_alwaysAllowDoubleJump",
+    "pm_allowInfiniteDoubleJumps",
+    "allowInfiniteDoubleJumps"
+   ]
+  }
+ ]
+}

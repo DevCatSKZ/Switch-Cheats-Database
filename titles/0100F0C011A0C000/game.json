@@ -1,0 +1,31 @@
+{
+ "id": "0100F0C011A0C000",
+ "name": "Captain Sabertooth and the Magic Diamond",
+ "publisher": "Ravn Studio",
+ "released": "20201120",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A8AC006445691DFD",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "01# Moon Jump",
+    "02# Speed Up (Hold ZL)",
+    "03# Inf Life",
+    "04# Invincible",
+    "05# 99999 Money",
+    "06# 99999 Gems",
+    "07# Inf Ammo",
+    "Speed Up (Hold ZL)",
+    "Moon Jump",
+    "Invincible",
+    "Invincible",
+    "Inf Life",
+    "Inf Life",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

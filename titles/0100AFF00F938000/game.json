@@ -1,0 +1,29 @@
+{
+ "id": "0100AFF00F938000",
+ "name": "Metaverse Keeper",
+ "publisher": "CIRCLE Ent.",
+ "released": "20201112",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "52E597EFE89C6348",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "*Inf Shield @Jericoss",
+    "*Inf Hp 88 @Jericoss",
+    "*Inf Mp 88 @Jericoss",
+    "*Inf Bomb 88 @Jericoss",
+    "*Inf Core 88 @Jericoss",
+    "*Money 888 @Jericoss",
+    "Inf Shield",
+    "Inf Bomb",
+    "Max Coin",
+    "Inf SP",
+    "Inf HP",
+    "Max Core"
+   ]
+  }
+ ]
+}

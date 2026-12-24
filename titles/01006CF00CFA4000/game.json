@@ -1,0 +1,24 @@
+{
+ "id": "01006CF00CFA4000",
+ "name": "Operencia: The Stolen Sun",
+ "publisher": "Zen Studios",
+ "released": "20200331",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1ED621DD90BCD575",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "*Money 8888888 @made by Jericoss",
+    "*P1 Hp @made by Jericoss",
+    "*P1 Mp@made by Jericoss",
+    "*P1 Skill Points 88 @made by Jericoss",
+    "*P1 Oxygen @made by Jericoss",
+    "ZL selected character 500HP 500MP@tomswitch",
+    "*P1 Hp @made by Jericoss"
+   ]
+  }
+ ]
+}

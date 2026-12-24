@@ -1,0 +1,18 @@
+{
+ "id": "01003560119A6000",
+ "name": "Mini Motor Racing X",
+ "publisher": "NextGen Reality",
+ "released": "20200917",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "489A7372C2FD7948",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money MAX"
+   ]
+  }
+ ]
+}

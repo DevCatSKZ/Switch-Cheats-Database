@@ -1,0 +1,22 @@
+{
+ "id": "0100AF9017F8E000",
+ "name": "Spirittea",
+ "publisher": "No More Robots",
+ "released": "20231113",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "781EC9B63BA99E98",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "clean towel 10",
+    "heat 100",
+    "stm 100",
+    "money 1m",
+    "Off enable"
+   ]
+  }
+ ]
+}

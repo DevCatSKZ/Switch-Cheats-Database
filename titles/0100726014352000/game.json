@@ -1,0 +1,305 @@
+{
+ "id": "0100726014352000",
+ "name": "Diablo® II: Resurrected™",
+ "publisher": "Blizzard Entertainment",
+ "released": "20210923",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DB0507F36B84200A",
+   "version": "1.0.34.0",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "master code",
+    "Fixed offline",
+    "Inf. HP",
+    "Inf. Mana",
+    "Inf. Stamina",
+    "One Hit Kill",
+    "Money 1M",
+    "Gain 10 attribute points each time a change is made",
+    "Skill Points 999",
+    "Exp. 250x",
+    "Exp. 500x",
+    "Exp. 1000x",
+    "Move Speed 1.5x",
+    "Move Speed 2x",
+    "Move Speed 3x",
+    "Normal Attack Speed  3x"
+   ]
+  },
+  {
+   "id": "D5AEB8A5826C2F71",
+   "version": "1.0.27.0",
+   "cheats": 9,
+   "credits": "CHINAMAN",
+   "names": [
+    "7.5 million gold",
+    "5 million gold",
+    "10 million gold",
+    "2.5 million gold",
+    "Fix offline",
+    "No loss of life",
+    "No reduction in mana",
+    "No reduction in stamina",
+    "One Hit Kill"
+   ]
+  },
+  {
+   "id": "0CE8C34C8208A872",
+   "version": null,
+   "cheats": 6,
+   "credits": "Narem12",
+   "names": [
+    "5 million gold",
+    "Fix offline",
+    "No loss of life",
+    "No reduction in mana",
+    "No reduction in stamina",
+    "One Hit Kill"
+   ]
+  },
+  {
+   "id": "14C096242459ECF1",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "19BBCCD03723F93C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "1B4F2DE3E624C15C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  },
+  {
+   "id": "22511F5EF500CD14",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "money",
+    "speed",
+    "off",
+    "attack",
+    "off",
+    "exp",
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  },
+  {
+   "id": "2C7F979610E99119",
+   "version": null,
+   "cheats": 6,
+   "credits": "CANDYBELL",
+   "names": [
+    "5 million gold",
+    "Fix offline",
+    "No loss of life",
+    "No reduction in mana",
+    "No reduction in stamina",
+    "One Hit Kill"
+   ]
+  },
+  {
+   "id": "32153D9896AE0C7C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "3887ACDBCF1F63BA",
+   "version": null,
+   "cheats": 13,
+   "credits": "James12",
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Upgrade points 30",
+    "Skill points 30",
+    "XP 200000",
+    "Money 10000",
+    "Primal 100%",
+    "Magic Find +100000000%",
+    "Movement Speed x2",
+    "Attack Speed x2",
+    "Inf Health",
+    "INF Energy",
+    "NO Cool Down"
+   ]
+  },
+  {
+   "id": "4DE22400C997ED23",
+   "version": null,
+   "cheats": 22,
+   "credits": "James45 ",
+   "names": [
+    "All in One - Activate",
+    "All in One - Deactivate",
+    "by Eiffel2018",
+    "60 FPS",
+    "Default 30 FPS",
+    "BY EIFFEL2018",
+    "BY EIFFEL2018",
+    "by Eiffel2018",
+    "All in One - Deactivate",
+    "Max money",
+    "Infinite Life",
+    "Unlimited Mana",
+    "infinite Stamina",
+    "One hit",
+    "One hit off",
+    "The attribute point 10",
+    "The attribute point off",
+    "Skill Point Max",
+    "Skill Point Max off",
+    "Normal Attack Speed 2x",
+    "Normal Attack Speed off",
+    "60 FPS"
+   ]
+  },
+  {
+   "id": "6EBDA61382BBFA70",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "7E78CC35BAF51EA2",
+   "version": null,
+   "cheats": 6,
+   "credits": " TomSwitch,",
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Upgrade points 30",
+    "Skill points 30",
+    "XP 200000",
+    "Money 10000"
+   ]
+  },
+  {
+   "id": "83AE35985950C7C4",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  },
+  {
+   "id": "99DC340F6CF6BAEF",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "A3F2A6862284B55F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "AF7BBAAA271CFCC5",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "B1BB171A0E041703",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "C5E0C2DB39A8D8A3",
+   "version": null,
+   "cheats": 11,
+   "credits": "Mike35",
+   "names": [
+    "Fix Offline修復離線",
+    "Inf. HP不減生命",
+    "Inf. Mana不減法力",
+    "Inf. Stamina不減耐力",
+    "OHK 一擊必殺",
+    "5 million gold",
+    "Fix offline",
+    "No loss of life",
+    "No reduction in mana",
+    "No reduction in stamina",
+    "One Hit Kill"
+   ]
+  },
+  {
+   "id": "CDD2F630425B3918",
+   "version": null,
+   "cheats": 9,
+   "credits": "James45",
+   "names": [
+    "Upgrade points 30",
+    "Skill points 30",
+    "XP 200000",
+    "Money 10000",
+    "Magic Find +100000000%",
+    "Movement Speed x2",
+    "Attack Speed x2",
+    "Inf Health",
+    "INF Energy"
+   ]
+  },
+  {
+   "id": "DCEDBABB85CB4237",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

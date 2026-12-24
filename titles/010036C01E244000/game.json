@@ -1,0 +1,24 @@
+{
+ "id": "010036C01E244000",
+ "name": "Selfloss",
+ "publisher": "Silver Lining",
+ "released": "20240912",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "DE4B774C87860847",
+   "version": "1.0.3",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "asm light",
+    "ptr poison",
+    "ptr light",
+    "For info",
+    "auto asm poison",
+    "auto asm light",
+    "end"
+   ]
+  }
+ ]
+}

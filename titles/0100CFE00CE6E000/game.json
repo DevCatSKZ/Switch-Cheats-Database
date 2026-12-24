@@ -1,0 +1,19 @@
+{
+ "id": "0100CFE00CE6E000",
+ "name": "Nuclear Throne",
+ "publisher": "Vlambeer",
+ "released": "20190320",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "920C5E25051824EC",
+   "version": "1.0.11",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Health"
+   ]
+  }
+ ]
+}

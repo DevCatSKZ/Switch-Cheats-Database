@@ -1,0 +1,21 @@
+{
+ "id": "010069C0123D8000",
+ "name": "Zoids Wild Blast Unleashed",
+ "publisher": "Outright Games",
+ "released": "20201016",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F894CAF55083A245",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Action",
+    "Inf Blast (Hold ZL and ZR)",
+    "Blast OFF (Hold Minus)"
+   ]
+  }
+ ]
+}

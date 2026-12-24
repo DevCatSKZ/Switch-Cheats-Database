@@ -1,0 +1,21 @@
+{
+ "id": "01002C4017166000",
+ "name": "Despot's Game",
+ "publisher": "tinyBuild Games",
+ "released": "20230512",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F579F31660CF0897",
+   "version": "1.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "  500",
+    "Use above code when human are idle make HP=500",
+    "Buy food token=500-cost, food=500+what you bought",
+    "Do not use code any other time"
+   ]
+  }
+ ]
+}

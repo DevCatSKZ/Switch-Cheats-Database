@@ -1,0 +1,19 @@
+{
+ "id": "01006B900F436000",
+ "name": "ことばのパズル もじぴったんアンコール",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20200402",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "32DCACD4D7DC1C48",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Score MAX",
+    "Time Stop"
+   ]
+  }
+ ]
+}

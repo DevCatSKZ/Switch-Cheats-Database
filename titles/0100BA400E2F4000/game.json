@@ -1,0 +1,45 @@
+{
+ "id": "0100BA400E2F4000",
+ "name": "ONE PIECE: PIRATE WARRIORS 4",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20251121",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "2E428280DEC8B8AA",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "F0C1D849FF410C1D",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Stamina",
+    "Inf Skill Bar",
+    "Coin Don't Dec",
+    "Berries 9B",
+    "Berry Don't Dec",
+    "Items Ring coin 999",
+    "Items Den-den Mushi coin 999",
+    "16X increase in coins",
+    "Maximum number of KOs",
+    "1.5 times the moving speed / attack speed",
+    "2x moving speed / attack speed",
+    "3x moving speed / attack speed",
+    "Movement speed / attack speed OFF",
+    "2x attack range",
+    "4x attack range",
+    "8x attack range",
+    "Attack range OFF"
+   ]
+  }
+ ]
+}

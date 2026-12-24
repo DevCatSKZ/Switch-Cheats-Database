@@ -1,0 +1,33 @@
+{
+ "id": "0100AD30095A4000",
+ "name": "Atomicrops",
+ "publisher": "Raw Fury",
+ "released": "20200528",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "E084503F265EF44C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Health",
+    "Inf Health",
+    "Time Stop (OFF:Hold ZL and ZR)",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "E185FA010520954A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Health",
+    "Inf Health",
+    "Time Stop (OFF:Hold ZL and ZR)",
+    "Invincible"
+   ]
+  }
+ ]
+}

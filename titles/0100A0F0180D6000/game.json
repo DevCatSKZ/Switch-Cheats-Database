@@ -1,0 +1,32 @@
+{
+ "id": "0100A0F0180D6000",
+ "name": "Shattered: Tale of the Forgotten King",
+ "publisher": "Plug In Digital",
+ "released": "20220422",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4D42A2CA8232E8EB",
+   "version": "1.0.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Stamina Inf",
+    "Stamina Inf Off",
+    "Eter Inf",
+    "Eter Inf Off",
+    "Coins 999999 (2 Jumps)",
+    "Moonjump (2)",
+    "Coins 999999 (4 Jumps)",
+    "Moonjump (4)",
+    "Made by jhmiller",
+    "60 FPS",
+    "Default 30 FPS",
+    "New 60 FPS",
+    "New Default 30 FPS"
+   ]
+  }
+ ]
+}

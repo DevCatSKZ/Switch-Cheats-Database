@@ -1,0 +1,20 @@
+{
+ "id": "0100F7300C90E000",
+ "name": "Johnny Turbo's Arcade: Night Slashers",
+ "publisher": "Golem Entertainment",
+ "released": "20181108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "64B19FA91081374F",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "AUTO CUISIDES ENEMIES",
+    "SPEED MODE PRESS PAD",
+    "1p invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "01008FA012FC0000",
+ "name": "Crystal Ortha",
+ "publisher": "KEMCO",
+ "released": "20201217",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "9B192F49CDBC0746",
+   "version": "1.0.0",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "P1 HP & SP @TomSwitch",
+    "P2 HP & SP @TomSwitch",
+    "Inf SP",
+    "Max Status",
+    "Inf HP",
+    "Max Resistance 2P",
+    "Max Status 2P",
+    "Inf HP 2P",
+    "Max Status 4P",
+    "Max Resistance 3P",
+    "Inf SP 3P",
+    "Inf HP 4P",
+    "Max Resistance",
+    "Inf SP 2P",
+    "Inf SP 4P",
+    "Inf HP 3P",
+    "Max Status 3P",
+    "Max Resistance 4P"
+   ]
+  }
+ ]
+}

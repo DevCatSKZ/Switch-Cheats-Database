@@ -1,0 +1,21 @@
+{
+ "id": "0100AA3009738000",
+ "name": "Feudal Alloy",
+ "publisher": "Attu Games",
+ "released": "20190117",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C317CAF34F49A74B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold L+B)",
+    "No Overheat",
+    "Inf OIL",
+    "Coin"
+   ]
+  }
+ ]
+}

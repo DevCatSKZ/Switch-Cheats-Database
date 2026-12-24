@@ -1,0 +1,28 @@
+{
+ "id": "010099F01C258000",
+ "name": "The Legend of Legacy HD Remastered",
+ "publisher": "NIS America",
+ "released": "20240322",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F58DA3C8169D3593",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "HP SP Not Decrease",
+    "Gold Max",
+    "Cheat Code Off enable",
+    "Hold ZL ok",
+    "Hold ZL ohk off",
+    "max sp",
+    "max sp off",
+    "set ST 99999",
+    "max item",
+    "max item off",
+    "One Hit Kill"
+   ]
+  }
+ ]
+}

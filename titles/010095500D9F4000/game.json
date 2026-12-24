@@ -1,0 +1,22 @@
+{
+ "id": "010095500D9F4000",
+ "name": "Quest Hunter",
+ "publisher": "2 Zombie Games",
+ "released": "20190712",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "672682D615771C45",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "999 coins",
+    "999 torch",
+    "999 dimonds",
+    "99 up"
+   ]
+  }
+ ]
+}

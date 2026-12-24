@@ -1,0 +1,18 @@
+{
+ "id": "01000EC010BF4000",
+ "name": "Niche - a genetics survival game",
+ "publisher": "Stray Fawn",
+ "released": "20200903",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "34A500AA3FAFFF47",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf. Branches & Food"
+   ]
+  }
+ ]
+}

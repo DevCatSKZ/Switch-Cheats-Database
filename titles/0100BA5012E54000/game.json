@@ -1,0 +1,86 @@
+{
+ "id": "0100BA5012E54000",
+ "name": "QUAKE",
+ "publisher": "Bethesda",
+ "released": "20210819",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "24A0B446B6C8DAD2",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Shield",
+    "Inf. Ammo",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "3A5DCBC7074C1B84",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Shield",
+    "Inf. Ammo",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "563B6F98641922CE",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Shield",
+    "Inf. Ammo",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "7B35BE4DBEF66A76",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Shield",
+    "Inf. Ammo",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "822293637951B6AF",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Shield",
+    "Inf. Ammo",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "B37AF26C8E032A28",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf. Ammo",
+    "Inf. Health",
+    "Inf. Shield",
+    "Moonjump"
+   ]
+  }
+ ]
+}

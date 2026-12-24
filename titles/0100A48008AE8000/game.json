@@ -1,0 +1,33 @@
+{
+ "id": "0100A48008AE8000",
+ "name": "Bleed 2",
+ "publisher": "Digerati",
+ "released": "20180308",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3BEC0EF7B2DFA80D",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Time Bar",
+    "Score 9999999",
+    "Infinite Air Dash"
+   ]
+  },
+  {
+   "id": "5D8A35B1528D9BEC",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Time Bar",
+    "Score 9999999",
+    "Infinite Air Dash"
+   ]
+  }
+ ]
+}

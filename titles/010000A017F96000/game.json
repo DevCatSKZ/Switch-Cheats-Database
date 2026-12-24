@@ -1,0 +1,22 @@
+{
+ "id": "010000A017F96000",
+ "name": "Gori: Cuddly Carnage",
+ "publisher": "Wired Productions",
+ "released": "20240829",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "74B371D6F53655DB",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hp full",
+    "hp full off",
+    "stm full",
+    "stm full off",
+    " moonjump"
+   ]
+  }
+ ]
+}

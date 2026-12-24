@@ -1,0 +1,23 @@
+{
+ "id": "0100699008792000",
+ "name": "ACA NeoGeo: The Last Blade 2",
+ "publisher": "HAMSTER",
+ "released": "20180621",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B6560D22AABE3EC4",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "hitanywhere",
+    "ZR Player Recover Full Health",
+    "ZR Player Max Power Bar",
+    "Right Stick CPU 0 Health",
+    "Player Infinite Health",
+    "Player Max Power Bar"
+   ]
+  }
+ ]
+}

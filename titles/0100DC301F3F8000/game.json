@@ -1,0 +1,20 @@
+{
+ "id": "0100DC301F3F8000",
+ "name": "Gimmick! 2",
+ "publisher": "Clear River Games",
+ "released": "20240905",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "5D3EDFD79E805A50",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "  mj",
+    "hp"
+   ]
+  }
+ ]
+}

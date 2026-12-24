@@ -1,0 +1,18 @@
+{
+ "id": "0100B2100767C000",
+ "name": "River City Melee Mach!!",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20191010",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9C3BB6699DC39C4E",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Health P1"
+   ]
+  }
+ ]
+}

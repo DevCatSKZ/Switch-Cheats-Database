@@ -1,0 +1,18 @@
+{
+ "id": "01003EF00D3B4000",
+ "name": "Arcade Archives NINJA GAIDEN",
+ "publisher": "HAMSTER",
+ "released": "20190509",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E6B68D2C81F73E85",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hitanywhere"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "0100CF3008798000",
+ "name": "ACA NeoGeo: Real Bout Fatal Fury 2",
+ "publisher": "HAMSTER",
+ "released": "20180816",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A6471636B3AED24F",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "nfinite HP",
+    "P1 Infinite Super",
+    "P2 NO HP",
+    "P2 NO Super",
+    "HITANYWHERE BOTH",
+    "P2 NO Super",
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "NFINITE HP",
+    "P2 NO HP",
+    "NFINITE HP",
+    "HITANYWHERE BOTH",
+    "INFINITE HP",
+    "infinite HP"
+   ]
+  }
+ ]
+}

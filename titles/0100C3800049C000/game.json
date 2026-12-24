@@ -1,0 +1,23 @@
+{
+ "id": "0100C3800049C000",
+ "name": "モンスターハンターダブルクロス™ Nintendo Switch Ver.",
+ "publisher": "カプコン",
+ "released": "20170825",
+ "regions": "JP/KR",
+ "builds": [
+  {
+   "id": "9D4C86E6EF74504A",
+   "version": "1.5.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS",
+    "1p invicible",
+    "1p speed attack normal",
+    "1p speed attack 0.25x",
+    "1p speed attack 0.25x"
+   ]
+  }
+ ]
+}

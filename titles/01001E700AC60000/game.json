@@ -1,0 +1,22 @@
+{
+ "id": "01001E700AC60000",
+ "name": "SEGA AGES Wonder Boy: Monster Land",
+ "publisher": "SEGA",
+ "released": "20190627",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "28071EC935DBB7A3",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Life (OFF ZL)",
+    "Moon Jump",
+    "Invincible",
+    "Gold MAX",
+    "Invincible"
+   ]
+  }
+ ]
+}

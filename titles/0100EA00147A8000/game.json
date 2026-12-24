@@ -1,0 +1,24 @@
+{
+ "id": "0100EA00147A8000",
+ "name": "Rush Rally Origins",
+ "publisher": "Brownmonster",
+ "released": "20210819",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1AA82ED09C36CE28",
+   "version": "1.0.84",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "master",
+    " freeze time",
+    "downgrade car",
+    "upgrade car",
+    "upgrade engine car 1",
+    "upgrade engine car 2",
+    "upgrade engine car 3"
+   ]
+  }
+ ]
+}

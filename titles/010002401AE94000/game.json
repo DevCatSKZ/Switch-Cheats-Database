@@ -1,0 +1,19 @@
+{
+ "id": "010002401AE94000",
+ "name": "Tiny Thor",
+ "publisher": "Gameforge 4D",
+ "released": "20230803",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "89CA3A7E7E01A908",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Jump in Midair",
+    "Invincibility"
+   ]
+  }
+ ]
+}

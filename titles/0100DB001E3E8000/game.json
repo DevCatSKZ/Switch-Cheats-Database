@@ -1,0 +1,27 @@
+{
+ "id": "0100DB001E3E8000",
+ "name": "CONSCRIPT",
+ "publisher": "Team17",
+ "released": "20240723",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "388D66B72729AAC0",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Stamina",
+    "Reload once adds 9000 rounds",
+    "hp",
+    "ammo",
+    "For info",
+    "read",
+    "end",
+    "Off enable",
+    "end"
+   ]
+  }
+ ]
+}

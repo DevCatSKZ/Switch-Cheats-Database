@@ -1,0 +1,27 @@
+{
+ "id": "01001E80154B8000",
+ "name": "Lumione",
+ "publisher": "PERFECT WORLD GAMES",
+ "released": "20211013",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "78E9E4048E352F33",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "MoonJump (B / UP / DOWN / ZR)"
+   ]
+  },
+  {
+   "id": "D0EB970063C33E25",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "MoonJump (B / UP / DOWN / ZR)"
+   ]
+  }
+ ]
+}

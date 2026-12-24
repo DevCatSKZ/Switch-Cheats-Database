@@ -1,0 +1,19 @@
+{
+ "id": "01000EC00AF98000",
+ "name": "Furi Definitive Edition",
+ "publisher": "Limited Run Games",
+ "released": null,
+ "regions": "US",
+ "builds": [
+  {
+   "id": "83FB796D7B625E42",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Speed Up"
+   ]
+  }
+ ]
+}

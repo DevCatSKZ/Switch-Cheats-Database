@@ -1,0 +1,34 @@
+{
+ "id": "01002C101E2C4000",
+ "name": "Farmagia",
+ "publisher": "Marvelous Europe",
+ "released": "20241101",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "32E79F7A83531FFC",
+   "version": "1.0.1",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Inf. HP",
+    "Inf. Farmagia Points (FP)",
+    " Instant Fusion Summon refill (press R)",
+    "Inf. Unite Blitz (only top & left)",
+    "Exp. Multiplier x1024",
+    "Inf. Magia (money)",
+    "Farm Bag items 88x (hold ZR on use)",
+    "Cheat off (Use after disabling cheats)",
+    "Cheats by: Deadqool",
+    "î‚¥ Instant Fusion Summon refill (press R)",
+    "Off enable",
+    "hp full",
+    "ncd",
+    "super",
+    "fp 100",
+    "qty 100",
+    "coin 10000"
+   ]
+  }
+ ]
+}

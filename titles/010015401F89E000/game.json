@@ -1,0 +1,31 @@
+{
+ "id": "010015401F89E000",
+ "name": "Planet of Lana 2",
+ "publisher": "Thunderful",
+ "released": "20260305",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "02315F0F5380F048",
+   "version": "1.0.2",
+   "cheats": 14,
+   "credits": "Planet of Lana 2 1.0.2 TID: 010015401F89E000 BID: 02315F0F5380F048",
+   "names": [
+    "master code",
+    "invincible",
+    "oxygen inf",
+    "no hard landing",
+    "Jump high x2",
+    "Jump high x3",
+    "run speed x1.5",
+    "run speed x2",
+    "run speed x3",
+    "hover & mj",
+    "Cheats by TomSwitch",
+    " no gravity",
+    "fall won't kill",
+    " adrenaline"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "010083A02515A000",
+ "name": "Primal Planet",
+ "publisher": "Pretty Soon",
+ "released": "20260326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1EDF2C3920BFDDFE",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": "Primal Planet 1.0.0  TID: 010083A02515A000 BID: 1EDF2C3920BFDDFE",
+   "names": [
+    "Infinite HP"
+   ]
+  }
+ ]
+}

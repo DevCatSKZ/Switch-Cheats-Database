@@ -1,0 +1,20 @@
+{
+ "id": "0100761012B0C000",
+ "name": "Takotan",
+ "publisher": "eastasiasoft",
+ "released": "20200909",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "89B21F067B29073A",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Shield",
+    "Max Shield",
+    "Max Lives"
+   ]
+  }
+ ]
+}

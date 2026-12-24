@@ -1,0 +1,24 @@
+{
+ "id": "0100767008502000",
+ "name": "FANTASY HERO ～unsigned legacy～",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20180125",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "48625E6D08B74557",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)",
+    "Speed Up (Hold ZR)",
+    "Inf HP",
+    "Inf Stamina",
+    "*Inf Rocks 888888 Jericoss",
+    "*Inf Skills Change Status 88"
+   ]
+  }
+ ]
+}

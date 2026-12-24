@@ -1,0 +1,23 @@
+{
+ "id": "01009FF0247F4000",
+ "name": "TheLastSalvageSquad",
+ "publisher": "Waku Waku Games",
+ "released": "20260618",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "5A2290019C33BD2B",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "ammo no dec",
+    "BuildManager maxCost 6000",
+    "BuildManager currentMoney 1000",
+    "BuildManager currentLives 10",
+    "GameFlow stock 10",
+    "BasicHealthManager Health"
+   ]
+  }
+ ]
+}

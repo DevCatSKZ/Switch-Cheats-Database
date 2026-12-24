@@ -1,0 +1,23 @@
+{
+ "id": "01002AF01A9D4000",
+ "name": "Harpoon Shooter! Nozomi",
+ "publisher": "Waku Waku Games",
+ "released": "20240201",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "EF84AAA96B690D2A",
+   "version": "1.00",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf.Gems(Quest)",
+    "Inf.Metalarm,Liquidarm,Gasarm(Factory)",
+    "Inf.Medals(Arcade)",
+    "Inf.Lives(Arcade&Quest)",
+    "Inf.Bombs(Arcade&Quest)",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "0100A9500C606000",
+ "name": "Ghoulboy",
+ "publisher": "Dolores Ent.",
+ "released": "20190307",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "91A6639441289B4C",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "x99 Lives - lose 1 Life to update",
+    "Invulnerable on - press R-Stick if stuck",
+    "Invulnerable off"
+   ]
+  },
+  {
+   "id": "4F30069D2EDE974A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold ZL)",
+    "Inf Health",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "703E05C8FA44594E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "x99 Lives - lose 1 Life to update",
+    "Invulnerable on - press R-Stick if stuck",
+    "Invulnerable off"
+   ]
+  }
+ ]
+}

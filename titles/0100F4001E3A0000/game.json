@@ -1,0 +1,35 @@
+{
+ "id": "0100F4001E3A0000",
+ "name": "Ys Memoire: The Oath in Felghana",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20250107",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "109B5F2FD26E1A2B",
+   "version": "1.0.1",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "master code",
+    "invincible",
+    "hp inf",
+    "mp inf",
+    "boost gauge full",
+    "boost stage endless, ZL+ZR+X/end",
+    "jump inf",
+    "item use inf",
+    "shop items inf",
+    "free to shop/ upgrade",
+    "exp x 3",
+    "exp x 5",
+    "exp x 9",
+    "speed x 2",
+    "speed x 3",
+    "damage x 2",
+    "damage x 4",
+    "ohk"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "0100E8C0199C2000",
+ "name": "Dokapon Kingdom Connect",
+ "publisher": "Idea Factory",
+ "released": "20230509",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "59E45830B27264B4",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 1 million gold",
+    "P1 Max HP",
+    "P1 Max HP alt.",
+    "P1 500 MG/SP",
+    "P1 500 AT/DF"
+   ]
+  },
+  {
+   "id": "A949900BA7FB9CB9",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 1 million gold",
+    "P1 Max HP",
+    "P1 Max HP alt.",
+    "P1 500 AT/DF",
+    "P1 500 MG/SP"
+   ]
+  }
+ ]
+}

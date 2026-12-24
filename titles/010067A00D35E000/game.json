@@ -1,0 +1,23 @@
+{
+ "id": "010067A00D35E000",
+ "name": "GIGANTIC ARMY",
+ "publisher": "PixelHeart",
+ "released": "20190221",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C32B8A1FDD88DCBE",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Max Gun Power",
+    "Infinite Shield",
+    "Infinite Vernier",
+    "Infinite Missiles",
+    "Infinite Time"
+   ]
+  }
+ ]
+}

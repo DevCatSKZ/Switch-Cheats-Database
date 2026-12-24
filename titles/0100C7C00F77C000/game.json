@@ -1,0 +1,21 @@
+{
+ "id": "0100C7C00F77C000",
+ "name": "This Strange Realm of Mine",
+ "publisher": "Doomster Entertainment",
+ "released": "20200316",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "89DDB76DC0CCA744",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP",
+    "Balas Pistola",
+    "Balas Metralleta",
+    "Balas Escopeta"
+   ]
+  }
+ ]
+}

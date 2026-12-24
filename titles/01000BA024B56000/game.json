@@ -1,0 +1,22 @@
+{
+ "id": "01000BA024B56000",
+ "name": "This is Fine : Maximum Cope",
+ "publisher": "Numskull Games",
+ "released": "20260501",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F4959BD3DA9F60B8",
+   "version": "1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "GameState maxJumpCount 2",
+    "CoffeeCups 5",
+    "GameState beans 999",
+    "GameState health 10",
+    "GameState canFly"
+   ]
+  }
+ ]
+}

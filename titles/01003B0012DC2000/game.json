@@ -1,0 +1,111 @@
+{
+ "id": "01003B0012DC2000",
+ "name": "Shin Megami Tensei III Nocturne HD Remaster",
+ "publisher": "SEGA",
+ "released": "20210524",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F8098979DBC7F34E",
+   "version": "1.0.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS default"
+   ]
+  },
+  {
+   "id": "0B3B0F3A81C13C41",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Inf HP/MP",
+    "Max Status",
+    "Inf HP/MP (After 2P)",
+    "Max Status (After 2P)",
+    "No Encounters",
+    "01# Inf HP",
+    "Inf HP OFF",
+    "02# Inf MP",
+    "Inf MP OFF",
+    "03# Inf Cash Usage",
+    "Inf Cash Usage OFF",
+    "04#Inf Item Usage",
+    "Inf Item Usage OFF",
+    "05# Exp x16",
+    "Exp MULTPLIER OFF",
+    "06# No Level Restriction",
+    "No Level Restriction OFF"
+   ]
+  },
+  {
+   "id": "69323306E9F5447F",
+   "version": null,
+   "cheats": 42,
+   "credits": null,
+   "names": [
+    "Mazan Rock",
+    "Chakra Drop",
+    "Great Chakra",
+    "Soma Droplet",
+    "Ally 4 HP",
+    "Ally 2 MP",
+    "Mazio Rock",
+    "Ally 5 HP",
+    "Chakra Pot",
+    "Mamudo Rock",
+    "Mabufu Rock",
+    "Sacred Water",
+    "Maragi Rock",
+    "Hero MP",
+    "Makajam Rock",
+    "Soma",
+    "Hero HP",
+    "Bead Chain",
+    "Ally 1 MP",
+    "Megidogola Rock",
+    "Bead",
+    "Muscle Drink",
+    "Dis Stun",
+    "Ally 3 HP",
+    "Ally 2 HP",
+    "Dis Mute",
+    "Bead Of Life",
+    "Dis Charm",
+    "Dis Poison",
+    "Chakra Elixir",
+    "Mahama Rock",
+    "Poison Arrow",
+    "Dis Stone",
+    "Ally 1 HP",
+    "Pot Of Death",
+    "Megido Stone",
+    "Medicine",
+    "Ally 3 MP",
+    "Life Stone",
+    "Ally 4 MP",
+    "Wagtail Plume",
+    "Ally 5 MP"
+   ]
+  },
+  {
+   "id": "EBD3EFB2950F5140",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Exp Rate (16x default)",
+    "Free using Summon Books",
+    "Max Money",
+    "Ignore level restrictions when Summon or Combine",
+    "Max items when receive",
+    "Max HP",
+    "Max MP"
+   ]
+  }
+ ]
+}

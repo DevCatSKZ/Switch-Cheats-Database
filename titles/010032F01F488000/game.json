@@ -1,0 +1,20 @@
+{
+ "id": "010032F01F488000",
+ "name": "Thronefall",
+ "publisher": "Grizzly Games",
+ "released": "20241011",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "0B39FAA162493779",
+   "version": "1.94",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "free upgrade",
+    "no damage ZL one hit kill"
+   ]
+  }
+ ]
+}

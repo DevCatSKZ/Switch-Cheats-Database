@@ -1,0 +1,20 @@
+{
+ "id": "0100EDB01005C000",
+ "name": "Galaxy Warfighter",
+ "publisher": "JoyBits",
+ "released": "20200416",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CA634037FF84AD42",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Invincible",
+    "Max Coin"
+   ]
+  }
+ ]
+}

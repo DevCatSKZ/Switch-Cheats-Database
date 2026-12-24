@@ -1,0 +1,22 @@
+{
+ "id": "010036F018AC8000",
+ "name": "Nuclear Blaze",
+ "publisher": "RED ART GAMES",
+ "released": "20230428",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "909EA56A6AFE31C0",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Water Inf",
+    "Water Inf Off",
+    "Time Inf",
+    "Time Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

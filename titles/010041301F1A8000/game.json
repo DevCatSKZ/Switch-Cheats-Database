@@ -1,0 +1,20 @@
+{
+ "id": "010041301F1A8000",
+ "name": "Whacking Hell!",
+ "publisher": "Sanuk Games",
+ "released": "20240627",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B66E88F1D2A38B3E",
+   "version": "1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "resources",
+    "hp",
+    "exp"
+   ]
+  }
+ ]
+}

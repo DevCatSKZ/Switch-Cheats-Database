@@ -1,0 +1,20 @@
+{
+ "id": "01002DE00E5D0000",
+ "name": "Metaloid: Origin",
+ "publisher": "7 Raven Studios",
+ "released": "20190711",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D76D38B9E285E4CC",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Energy ADD with ZR",
+    "Diamonds MAX"
+   ]
+  }
+ ]
+}

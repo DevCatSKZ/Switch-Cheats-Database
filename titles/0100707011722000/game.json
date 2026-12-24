@@ -1,0 +1,21 @@
+{
+ "id": "0100707011722000",
+ "name": "Space Elite Force",
+ "publisher": "QUByte Interactive",
+ "released": "20200915",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5A5A9E3220A34B47",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Energy unlimted",
+    "Invincible",
+    "Speed Up",
+    "Max Money"
+   ]
+  }
+ ]
+}

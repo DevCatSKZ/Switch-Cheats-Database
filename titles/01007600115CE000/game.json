@@ -1,0 +1,20 @@
+{
+ "id": "01007600115CE000",
+ "name": "CHAOS CODE -NEW SIGN OF CATASTROPHE-",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20200326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9101CD39A5D71C29",
+   "version": "1.1.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "No STUN",
+    "Inf CHAOS GAGE"
+   ]
+  }
+ ]
+}

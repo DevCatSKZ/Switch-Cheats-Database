@@ -1,0 +1,44 @@
+{
+ "id": "010016B010FDE000",
+ "name": "Harvest Moon®: One World",
+ "publisher": "Natsume Inc.",
+ "released": "20210302",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "4B6290532926A449",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf. Stamina",
+    "Inf. Water in Can",
+    "Change Time L/R + ↓,←,↑,→",
+    "Time 6:00",
+    "Time 9:00",
+    "Time 12:00",
+    "Time 16:00",
+    "Time 20:00",
+    "Time 23:30",
+    "Max Money"
+   ]
+  },
+  {
+   "id": "FBDE31DCF37BB445",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Health Unlimited",
+    "Water Can MAX",
+    "Money MAX",
+    "Clock 6:00",
+    "Clock 9:00",
+    "Clock 12:00",
+    "Clock 16:00",
+    "Clock 20:00",
+    "Clock 23:30"
+   ]
+  }
+ ]
+}

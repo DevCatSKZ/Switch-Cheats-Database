@@ -1,0 +1,23 @@
+{
+ "id": "010068A00DAFC000",
+ "name": "BraveDungeon -The Meaning of Justice-",
+ "publisher": "INSIDE SYSTEM",
+ "released": "20230414",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "34352D53E217BF88",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "exp x16",
+    "hp no dec",
+    "hp no dec 2",
+    "material",
+    "ohk"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "010059200CC40000",
+ "name": "Mist Hunter",
+ "publisher": "Flox Studios",
+ "released": "20200320",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A12F43732856844",
+   "version": "1.0.2105",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP to the Max - Atmosphere",
+    "MP to the Max - Atmosphere",
+    "HP 999 - SXOS",
+    "MP 999 - SXOS",
+    "Anbi",
+    "Feru",
+    "Juji",
+    "Ingu"
+   ]
+  }
+ ]
+}

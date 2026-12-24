@@ -1,0 +1,20 @@
+{
+ "id": "010097600C322000",
+ "name": "ANIMUS",
+ "publisher": "TROOOZE",
+ "released": "20190103",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F2748846FCFA414D",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Shards",
+    "Money",
+    "Gems"
+   ]
+  }
+ ]
+}

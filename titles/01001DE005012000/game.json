@@ -1,0 +1,51 @@
+{
+ "id": "01001DE005012000",
+ "name": "Quest of Dungeons",
+ "publisher": "Upfall Studios",
+ "released": "20170914",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B01D8EA969DC1CCC",
+   "version": "1.0.2",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "MAX HP",
+    "MAX MP",
+    "MAX ATK",
+    "MAX DEF",
+    "MAX ATK2",
+    "Max HP2",
+    "Max MP2",
+    "Max ATK3",
+    "Max MAG",
+    "Max DEF2",
+    "Max ATK4"
+   ]
+  },
+  {
+   "id": "4AB92853F8551341",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "MAX HP",
+    "MAX MP",
+    "MAX ATK",
+    "MAX DEF",
+    "MAX ATK2",
+    "Max HP2",
+    "Max MP2",
+    "Max ATK3",
+    "Max MAG",
+    "Max DEF2",
+    "Max ATK4"
+   ]
+  }
+ ]
+}

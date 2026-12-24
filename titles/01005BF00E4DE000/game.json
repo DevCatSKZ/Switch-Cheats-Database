@@ -1,0 +1,36 @@
+{
+ "id": "01005BF00E4DE000",
+ "name": "Rabi-Ribi",
+ "publisher": "Winking",
+ "released": "20191017",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "539E6BDF2B110885",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf SP",
+    "Speed Up",
+    "ATK x99",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "CA86DBB44A335EAD",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Spped Up",
+    "Inf SP",
+    "Invincible",
+    "ATK x99",
+    "Speed Up"
+   ]
+  }
+ ]
+}

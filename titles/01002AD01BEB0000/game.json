@@ -1,0 +1,47 @@
+{
+ "id": "01002AD01BEB0000",
+ "name": "Barbarian Saga: The Beastmaster",
+ "publisher": "Selecta Play",
+ "released": "20260909",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E0A5FE451D2BF459",
+   "version": "1.0.2",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "Health Not Decrease",
+    "Health Increase (When Hit/Fall)",
+    "(Hold Jump Button) Moon Jump",
+    "Infinite Jump",
+    "Jump Power Higher x2",
+    "Get Coin/Money = 99999",
+    "Use Money Not Decrease",
+    "Get Item Max",
+    "Use Item Not Decrease",
+    "Use Item Increase Qty By 1",
+    "Get item x2",
+    "Get item x4",
+    "Get item x8",
+    "Get item x16",
+    "Get item x32",
+    "Get item x64",
+    "Get item x99"
+   ]
+  },
+  {
+   "id": "C8BA76F05CDCBA2B",
+   "version": "1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "GlobalVariables player_Gold 10000",
+    "GlobalVariables player_Life 800",
+    "GlobalVariables player_Stammina 600",
+    "GlobalVariables playerDamage 6000"
+   ]
+  }
+ ]
+}

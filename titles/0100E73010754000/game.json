@@ -1,0 +1,22 @@
+{
+ "id": "0100E73010754000",
+ "name": "Rascal Fight",
+ "publisher": "Coconut Island Games",
+ "released": "20200402",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7B9A17288E5DD344",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Time Inf",
+    "Time Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

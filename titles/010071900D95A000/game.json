@@ -1,0 +1,21 @@
+{
+ "id": "010071900D95A000",
+ "name": "Black Paradox",
+ "publisher": "Fantastico Studio",
+ "released": "20190503",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3D292F6718EB0046",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Speed UP",
+    "Invincible",
+    "Inf SP"
+   ]
+  }
+ ]
+}

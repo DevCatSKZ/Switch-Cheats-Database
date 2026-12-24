@@ -1,0 +1,65 @@
+{
+ "id": "01007A700A87C000",
+ "name": "The Long Dark",
+ "publisher": "Hinterland Studio",
+ "released": "20200917",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9B4979A234077441",
+   "version": null,
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "01# Carry Capacity 1000",
+    "Carry Capacity 1000 (off)",
+    "02# Inf Campfire fuel",
+    "Inf Campfire fuel (off)",
+    "03# Inf Sprint",
+    "Inf Sprint (off)",
+    "04# Can craft anywhere",
+    "Can craft anywhere (off0",
+    "05# No Thirst",
+    "No Thirst (off)",
+    "06# Not cold",
+    "Not cold (off)",
+    "07# Inf Fatigue",
+    "Inf Fatigue (off)",
+    "08# Max Calories",
+    "Max Calories (off)",
+    "09# Inf health",
+    "Inf Health",
+    "Inf Thirst Gauge",
+    "Inf Hunger Gauge",
+    "Inf Stamina",
+    "Inf Cold Gauge",
+    "Inf Fatigue Gauge"
+   ]
+  },
+  {
+   "id": "AC7114153A1DA944",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "01# Carry Capacity 1000",
+    "Carry Capacity 1000 (off)",
+    "02# Inf Campfire fuel",
+    "Inf Campfire fuel (off)",
+    "03# Inf Sprint",
+    "Inf Sprint (off)",
+    "04# Can craft anywhere",
+    "Can craft anywhere (off0",
+    "05# No Thirst",
+    "No Thirst (off)",
+    "06# Not cold",
+    "Not cold (off)",
+    "07# Inf Fatigue",
+    "Inf Fatigue (off)",
+    "08# Max Calories",
+    "Max Calories (off)",
+    "09# Inf health"
+   ]
+  }
+ ]
+}

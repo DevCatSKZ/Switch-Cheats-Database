@@ -1,0 +1,31 @@
+{
+ "id": "010021901966C000",
+ "name": "Fight of Steel: Infinity Warrior",
+ "publisher": "Digital Crafter",
+ "released": "20230112",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3B2968EF6B4C4741",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP",
+    "P1 HP",
+    "ZL P1 Full, Full, Full",
+    "ZR P2 10%, 0, 0"
+   ]
+  },
+  {
+   "id": "91ED99D669A4A24C",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "ZL P1 Full, Full, Full",
+    "ZR P2 10%, 0, 0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "01006DD00FE16000",
+ "name": "ウルトラエージ",
+ "publisher": "イントラゲームズ",
+ "released": "20210909",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "7769608A9494E5DB",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Crystals do not deduct",
+    "Solar chips do not deduct",
+    "Note: Choose only one of the following **",
+    "* 1x Damage (Default)",
+    "* 2x Damage",
+    "* 4x Damage",
+    "* 8x Damage",
+    "* One-Hit-Kill (Not suggest)",
+    "Created by Eiffel2018, enjoy!"
+   ]
+  },
+  {
+   "id": "AAC1A3684EA9CECF",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Crystals do not deduct",
+    "Solar chips do not deduct",
+    "1x Damage (Default)",
+    "2x Damage",
+    "4x Damage",
+    "8x Damage",
+    "One-Hit-Kill (Not suggest)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "010029001C71A000",
+ "name": "Toziuha Night: Order of the Alchemists",
+ "publisher": "TuanisApps",
+ "released": "20251031",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "46C9CA097A81A799",
+   "version": "1.0.1",
+   "cheats": 11,
+   "credits": "NeoGranzon",
+   "names": [
+    "Inf.HP",
+    "Max HP",
+    "Inf.MP",
+    "Max MP",
+    "Inf.Blood",
+    "Max Blood",
+    "Max Exp",
+    "enable double",
+    "enable u64",
+    "watch double",
+    "watch u64"
+   ]
+  }
+ ]
+}

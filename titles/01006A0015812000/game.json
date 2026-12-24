@@ -1,0 +1,105 @@
+{
+ "id": "01006A0015812000",
+ "name": "Death's Gambit: Afterlife",
+ "publisher": "Serenity Forge",
+ "released": "20210930",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "82BF132698A09A49",
+   "version": "1.0.6",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "(L+B) Moonjump",
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Skills",
+    "Skills No Cooldown",
+    "Equiped Plume x99",
+    "Equiped Items x99",
+    "Inf. Arrows",
+    "Inf. Blinding Bombs",
+    "Inf. Talent Points",
+    "0 Talent Points",
+    "9'999 Essence",
+    "0 Essence",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "B47D0260608253AC",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "(L+B) Moonjump",
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Skills",
+    "Skills No Cooldown",
+    "Equiped Plume x99",
+    "Equiped Items x99",
+    "Inf. Arrows",
+    "Inf. Blinding Bombs",
+    "Inf. Talent Points",
+    "0 Talent Points",
+    "9'999 Essence",
+    "0 Essence",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "BC39A2BA6FD581D1",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "(L+B) Moonjump",
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Skills",
+    "Skills No Cooldown",
+    "Equiped Plume x99",
+    "Equiped Items x99",
+    "Inf. Arrows",
+    "Inf. Blinding Bombs",
+    "Inf. Talent Points",
+    "0 Talent Points",
+    "9'999 Essence",
+    "0 Essence",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "C7D5D3AFB3B946B5",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "L Moonjump",
+    "Inf. Health",
+    "Inf. Stamina",
+    "Inf. Skills",
+    "Skills No Cooldown",
+    "Equipped Plume x99",
+    "Equipped Items x99",
+    "Inf. Arrows",
+    "L Inf. Talent Points",
+    "L 0/9'999 Essence",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "FA0DF26D18A712FD",
+   "version": null,
+   "cheats": 3,
+   "credits": "AFox",
+   "names": [
+    "hp",
+    "sp",
+    "off"
+   ]
+  }
+ ]
+}

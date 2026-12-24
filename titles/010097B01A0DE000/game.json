@@ -1,0 +1,21 @@
+{
+ "id": "010097B01A0DE000",
+ "name": "Haunted Zombie Slaughter",
+ "publisher": "TROOOZE",
+ "released": "20230126",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A63DB09DC3C1B945",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Ammo no dec",
+    "p1 hp full",
+    "p2 hp full",
+    "off"
+   ]
+  }
+ ]
+}

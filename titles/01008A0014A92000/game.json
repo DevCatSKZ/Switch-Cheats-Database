@@ -1,0 +1,19 @@
+{
+ "id": "01008A0014A92000",
+ "name": "FAR: Changing Tides",
+ "publisher": "FRONTIER",
+ "released": "20220301",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7041BC78D64745A1",
+   "version": "1.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

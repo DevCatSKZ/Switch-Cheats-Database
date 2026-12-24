@@ -1,0 +1,18 @@
+{
+ "id": "0100AC100CCF6000",
+ "name": "Cryogear",
+ "publisher": "PolarityFlow,",
+ "released": "20190815",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "2AD1DB30685B030E",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Energy unlimited"
+   ]
+  }
+ ]
+}

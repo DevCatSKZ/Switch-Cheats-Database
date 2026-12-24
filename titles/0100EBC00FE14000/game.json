@@ -1,0 +1,18 @@
+{
+ "id": "0100EBC00FE14000",
+ "name": "Nickelodeon Kart Racers 2: Grand Prix",
+ "publisher": "Game Mill",
+ "released": "20201006",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "567F6B4A4D3FEA08",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Speed MAX"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "0100EA1018A2E000",
+ "name": "Blade Assault",
+ "publisher": "PM Studios",
+ "released": "20230331",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0DF84BFE1556A443",
+   "version": "1.0.1",
+   "cheats": 31,
+   "credits": null,
+   "names": [
+    "Infinite energy",
+    "Unlimited HP",
+    "Skills without CD",
+    "Infinite sprint",
+    "Maximum after core upgrade",
+    "Maximum after props upgrade",
+    "Money does not decrease but increases (green)",
+    "Currency does not decrease but increases (yellow)",
+    "Currency does not decrease but increases (blue)",
+    "Currency does not decrease but increases (red)",
+    "Currency does not decrease but increases (pink)",
+    "Experience 100 times",
+    "Infinite jump",
+    "Currency 8x",
+    "Currency Max",
+    "Currency does not decrease",
+    "Immune to damage",
+    "Definite critical hit",
+    "Energy does not decrease",
+    "Infinite jump",
+    "Experience value 2x",
+    "Experience value 4x",
+    "Experience value 8x",
+    "Skills have no cooldown",
+    "Movement speed 1.5x",
+    "Movement speed 2.0x",
+    "No reloading & unlimited advance",
+    "The treasure chest must contain an epic core",
+    "The treasure chest must contain a legendary core",
+    "The treasure chest must contain active skill core",
+    "Treasure chest core modification effect restored"
+   ]
+  }
+ ]
+}

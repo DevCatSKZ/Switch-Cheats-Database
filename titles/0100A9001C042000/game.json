@@ -1,0 +1,21 @@
+{
+ "id": "0100A9001C042000",
+ "name": "Neptunia: Sisters VS Sisters",
+ "publisher": "Idea Factory",
+ "released": "20240123",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "3565E26E8827C846",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp full",
+    "easy kill mod to hp full",
+    "money 1m",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010052E01F8FC000",
+ "name": "BANG! BANG! BANDITS",
+ "publisher": "NIPPON COLUMBIA",
+ "released": "20260319",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E8D4056A658FE603",
+   "version": "2.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hp",
+    "score x2",
+    "score x2 off",
+    "power up time no dec"
+   ]
+  }
+ ]
+}

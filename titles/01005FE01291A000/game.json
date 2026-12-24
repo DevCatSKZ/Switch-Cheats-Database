@@ -1,0 +1,31 @@
+{
+ "id": "01005FE01291A000",
+ "name": "Lost in Random",
+ "publisher": "Electronic Arts",
+ "released": "20210910",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "416914C121775277",
+   "version": "1.0.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "1P INVINCIBLE",
+    "1P INVINCIBLE OFF",
+    "1P SPEED RUN NORMAL",
+    "1P SPEED RUN X1.25",
+    "1P SPEED RUN X1.5",
+    "1P SPEED RUN X1.75",
+    "1P SPEED RUN 2X",
+    "HIT ＲANGE NORMAL",
+    "HIT RANGE 2X",
+    "HIT RANGE 5X",
+    "HIT RANGE 31X",
+    "coins",
+    "30 FPS default",
+    "60 FPS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100A2600FCA0000",
+ "name": "Island Saver",
+ "publisher": "National Westminster Bank",
+ "released": "20200513",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5DEB62B4085E8B45",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "inf water",
+    "9999 money bank"
+   ]
+  }
+ ]
+}

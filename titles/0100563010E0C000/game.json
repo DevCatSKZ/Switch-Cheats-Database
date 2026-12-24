@@ -1,0 +1,22 @@
+{
+ "id": "0100563010E0C000",
+ "name": "WarioWare Get It Together!",
+ "publisher": "Nintendo",
+ "released": "20210910",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E6784F640B1CDFF9",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite Lives ignore icon display",
+    "INF TIME L PAD ON",
+    "INF TIME R PAD OFF",
+    "AUTO WIN",
+    "AUTO WIN OFF"
+   ]
+  }
+ ]
+}

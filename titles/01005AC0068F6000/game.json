@@ -1,0 +1,18 @@
+{
+ "id": "01005AC0068F6000",
+ "name": "Fear Effect Sedna",
+ "publisher": "SQUARE ENIX",
+ "released": "20180306",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "89647E6361E7CD48",
+   "version": "1.1.1",
+   "cheats": 1,
+   "credits": "Fear Effect Sedna TID: 01005AC0068F6000 BID: 89647E6361E7CD48 ( 1.1.1 - v131072)",
+   "names": [
+    "HP by jhmiller"
+   ]
+  }
+ ]
+}

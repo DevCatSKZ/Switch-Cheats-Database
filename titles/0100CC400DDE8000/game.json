@@ -1,0 +1,27 @@
+{
+ "id": "0100CC400DDE8000",
+ "name": "Realm Royale Reforged",
+ "publisher": "Hi-Rez Studios",
+ "released": "20190620",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1E1CC71638EAF1EA",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "60FPS"
+   ]
+  },
+  {
+   "id": "6EB42BFE473FFECB",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "60FPS"
+   ]
+  }
+ ]
+}

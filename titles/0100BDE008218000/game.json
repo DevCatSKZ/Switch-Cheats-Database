@@ -1,0 +1,19 @@
+{
+ "id": "0100BDE008218000",
+ "name": "Hotshot Racing",
+ "publisher": "Curve Digital",
+ "released": "20200910",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "67D4D404C8E0DD12",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Money MAX",
+    "ADD Time with UP"
+   ]
+  }
+ ]
+}

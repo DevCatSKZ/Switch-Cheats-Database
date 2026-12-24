@@ -1,0 +1,47 @@
+{
+ "id": "01009B600B9AA000",
+ "name": "カードファイト!! ヴァンガード エクス",
+ "publisher": "フリュー",
+ "released": "20190919",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "FFAE59D5CDC76F8F",
+   "version": "1.0.3",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "VP",
+    "CP",
+    "EX Gift Complete",
+    "Free Fight Character Complete",
+    "Collection Complete (All Card x4)",
+    "Collection Complete (Play Mat)",
+    "Collection Complete (Sleeve)",
+    "Collection Complete (Character)",
+    "Fighters Note (Fighter Complete)",
+    "Fighters Note (Title)",
+    "Collection Complete (All Card x4)"
+   ]
+  },
+  {
+   "id": "03A4D6D3CBAED278",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "VP",
+    "CP",
+    "EX Gift Complete",
+    "Free Fight Character Complete",
+    "Collection Complete (All Card x4)",
+    "Collection Complete (Play Mat)",
+    "Collection Complete (Sleeve)",
+    "Collection Complete (Character)",
+    "Fighters Note (Fighter Complete",
+    "Fighters Note (Title)",
+    "Collection Complete (All Card x4)"
+   ]
+  }
+ ]
+}

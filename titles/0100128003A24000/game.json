@@ -1,0 +1,35 @@
+{
+ "id": "0100128003A24000",
+ "name": "Elliot Quest",
+ "publisher": "PlayEveryWare",
+ "released": "20171019",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F35372F6362E4E05",
+   "version": "2.0.5",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Gold 9999",
+    "Max Hearts",
+    "999 Skill Points",
+    "Infinite Green Bar",
+    "Quick Level UP"
+   ]
+  },
+  {
+   "id": "75B6F3935221AF6D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)",
+    "Inf Heart",
+    "Invincible",
+    "Rapid Fire"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01003BC0000A0000",
+ "name": "Splatoon™ 2 + Nintendo Switch Online Individual Membership (12 Months)",
+ "publisher": "Nintendo",
+ "released": "20190319",
+ "regions": "AU/HK/KR/US",
+ "builds": [
+  {
+   "id": "1729DD426870976B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Handheld 360p / Docked 540p",
+    "Handheld 480p / Docked 720p",
+    "Handheld 540p / Docked 810p",
+    "Handheld 600p / Docked 900p",
+    "Default Handheld 720p / Docked 1080p"
+   ]
+  }
+ ]
+}

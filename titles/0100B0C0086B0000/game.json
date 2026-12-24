@@ -1,0 +1,49 @@
+{
+ "id": "0100B0C0086B0000",
+ "name": "Mega Man 11",
+ "publisher": "CAPCOM",
+ "released": "20181002",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "047FDD0C5AF5F1C5",
+   "version": "1.0.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Size Up",
+    "Invincible",
+    "Rapid Fire",
+    "HIT RANGE 30X",
+    "1P INVELCIBLE",
+    "Have All Weapons",
+    "Megaman 9 Lives",
+    "Inf Items",
+    "inf shot hit",
+    "Have All PowerUPs",
+    "Infinite HP",
+    "Screws 999999"
+   ]
+  },
+  {
+   "id": "3469A1B2E0FEA93C",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Screws 999999",
+    "Have All Weapons",
+    "Infinite HP",
+    "inf shot hit",
+    "Inf Items",
+    "inf shot hit",
+    "Megaman 9 Lives",
+    "1P INVELCIBLE",
+    "Have All PowerUPs",
+    "HIT RANGE 30X"
+   ]
+  }
+ ]
+}

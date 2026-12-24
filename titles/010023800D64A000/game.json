@@ -1,0 +1,25 @@
+{
+ "id": "010023800D64A000",
+ "name": "DELTARUNE Chapter 1&2",
+ "publisher": "8-4",
+ "released": "20190228",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E450A5DD753D257F",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Unlimited Health (Kris)",
+    "Unlimited Health (Ralsei)",
+    "Unlimited Health (Susie)",
+    "Unlimited Money",
+    "FPS Counter",
+    "3D Rotation/Perspective #1",
+    "3D Rotation/Perspective #2",
+    "No Rotation/Normal Perspective"
+   ]
+  }
+ ]
+}

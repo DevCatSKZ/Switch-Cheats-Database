@@ -1,0 +1,20 @@
+{
+ "id": "01000A700F956000",
+ "name": "Deep Space Rush",
+ "publisher": "Ratalaika Games",
+ "released": "20191025",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3C1FB5BC36EB1F66",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Money MAX",
+    "Ammo MAX"
+   ]
+  }
+ ]
+}

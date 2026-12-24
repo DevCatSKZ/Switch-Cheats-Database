@@ -1,0 +1,19 @@
+{
+ "id": "0100B59011A1C000",
+ "name": "Drag Sim 2020",
+ "publisher": "SC Ovilex Soft",
+ "released": "20200605",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "FE87BEB149F96C45",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "999999 money",
+    "999999 credit"
+   ]
+  }
+ ]
+}

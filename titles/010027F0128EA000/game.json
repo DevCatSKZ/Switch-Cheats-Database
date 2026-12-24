@@ -1,0 +1,18 @@
+{
+ "id": "010027F0128EA000",
+ "name": "Who Wants to Be a Millionaire?",
+ "publisher": "Microids",
+ "released": "20201117",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "91E6239ACA62174F",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "99999 Neurons by @Matias3ds for gbatemp"
+   ]
+  }
+ ]
+}

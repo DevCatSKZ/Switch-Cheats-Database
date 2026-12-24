@@ -1,0 +1,19 @@
+{
+ "id": "010055701AFB4000",
+ "name": "Air Twister",
+ "publisher": "ININ Games",
+ "released": "20231110",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5D1903CD7D401866",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100308013768000",
+ "name": "The Explorer of Night",
+ "publisher": "TERNOX",
+ "released": "20201126",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "AAAE665AFCC8794E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Walk Through Walls (Hold ZR)",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

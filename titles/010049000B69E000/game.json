@@ -1,0 +1,31 @@
+{
+ "id": "010049000B69E000",
+ "name": "Black Future '88",
+ "publisher": "Good Shepherd",
+ "released": "20191121",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2580871E693BF04D",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "get hit to be invulnerable"
+   ]
+  },
+  {
+   "id": "6B058D50FDCEDB4A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "get hit to be invulnerable",
+    "Moon Jump",
+    "Inf HP",
+    "Time Stop",
+    "Max Gold"
+   ]
+  }
+ ]
+}

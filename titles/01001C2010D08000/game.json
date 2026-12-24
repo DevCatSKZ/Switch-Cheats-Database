@@ -1,0 +1,21 @@
+{
+ "id": "01001C2010D08000",
+ "name": "They Bleed Pixels",
+ "publisher": "Spooky Squid Games Incorporated",
+ "released": "20201022",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "073A619A4A4C528D",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Max Combo (Hold ZR)",
+    "Invincible"
+   ]
+  }
+ ]
+}

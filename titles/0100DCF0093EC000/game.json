@@ -1,0 +1,22 @@
+{
+ "id": "0100DCF0093EC000",
+ "name": "Everspace™ - Stellar Edition",
+ "publisher": "ROCKFISH Games",
+ "released": "20181211",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "71873FEB4648FA39",
+   "version": "1.0.5",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "inf shield",
+    "99 L missile",
+    "100 fuel",
+    "9999999 credit"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "01008AF01E2C6000",
+ "name": "Attack of the Karens",
+ "publisher": "Flynns Arcade",
+ "released": "20240321",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A1CBBD49F4246BA3",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Max ATK",
+    "Max Module",
+    "Rapid Fire",
+    "Speed Up"
+   ]
+  }
+ ]
+}

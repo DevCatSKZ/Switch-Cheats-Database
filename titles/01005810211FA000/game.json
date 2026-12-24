@@ -1,0 +1,22 @@
+{
+ "id": "01005810211FA000",
+ "name": "Snezhinka",
+ "publisher": "PLAYISM",
+ "released": "20250213",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "36840C0402389952",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "ammo no dec",
+    "money 999",
+    "Off enable",
+    "all stats 30",
+    "all 30 off"
+   ]
+  }
+ ]
+}

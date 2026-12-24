@@ -1,0 +1,20 @@
+{
+ "id": "010081B013B58000",
+ "name": "PLOID",
+ "publisher": "Nape Games",
+ "released": "20210114",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E72872287906F568",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf OMEGA"
+   ]
+  }
+ ]
+}

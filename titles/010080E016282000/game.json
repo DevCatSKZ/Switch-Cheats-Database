@@ -1,0 +1,28 @@
+{
+ "id": "010080E016282000",
+ "name": "ASTRONEER (JP)",
+ "publisher": "PLAYISM",
+ "released": "20220113",
+ "regions": "JP/KR",
+ "builds": [
+  {
+   "id": "DC07FB9B6EF61B45",
+   "version": "1.27.301.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "№ 1a 60 FPS",
+    "№ 1b 30 FPS",
+    "№ 2. Infinite Oxygen",
+    "№ 3. Infinite Backpack Power",
+    "№ 4. Invincible",
+    "№ 5. Research Points Never Decrease",
+    "№ 6. Infinite Fuel",
+    "№ 7. Invisible To Hazards",
+    "№ 8. Probe Unlocked",
+    "№ 9. Gravity Simulation",
+    "№10. Items Unlocked"
+   ]
+  }
+ ]
+}

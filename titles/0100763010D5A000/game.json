@@ -1,0 +1,27 @@
+{
+ "id": "0100763010D5A000",
+ "name": "Rigid Force Redux",
+ "publisher": "Headup Games",
+ "released": "20200605",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B1285FB749D8FA45",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "no damage",
+    "inf energy",
+    "Inf Lives",
+    "Max Missile",
+    "Max Missile2",
+    "Inf Super",
+    "Inf HP",
+    "Invincible",
+    "Speed Up"
+   ]
+  }
+ ]
+}

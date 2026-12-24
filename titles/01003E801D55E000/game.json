@@ -1,0 +1,21 @@
+{
+ "id": "01003E801D55E000",
+ "name": "BUNNY GARDEN",
+ "publisher": "qureate",
+ "released": "20240418",
+ "regions": "JP/US",
+ "builds": [
+  {
+   "id": "766E3F3A3A383309",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Have a Love Counter",
+    "Likability MAX",
+    "Cash"
+   ]
+  }
+ ]
+}

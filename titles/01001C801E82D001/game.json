@@ -1,0 +1,26 @@
+{
+ "id": "01001C801E82D001",
+ "name": "RetroRealms: Ash vs Evil Dead Add-On",
+ "publisher": "Boss Team Games",
+ "released": "20241018",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A5E2069AC7F0CFFB",
+   "version": null,
+   "cheats": 9,
+   "credits": "optantic",
+   "names": [
+    "Infinite HP",
+    "Invincible",
+    "Infinite Ammo",
+    "ZR Use Charged Attack",
+    "Speed 1.5x",
+    "Infinite Nightmare Meter",
+    "Infinite Jump",
+    "Currency 32x on gain",
+    "Tickets no decrease on use"
+   ]
+  }
+ ]
+}

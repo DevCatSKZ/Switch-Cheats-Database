@@ -1,0 +1,50 @@
+{
+ "id": "0100261015BE2000",
+ "name": "Yu-Gi-Oh! RUSH DUEL: Dawn of the Battle Royale!!",
+ "publisher": "KONAMI",
+ "released": "20211207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "196AF69487ACB540",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Instant Win",
+    "Inf. Money",
+    "Inf. Tickets",
+    "Credits: crazy_p, Stoned"
+   ]
+  },
+  {
+   "id": "53A19549706EC741",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf. Money",
+    "Inf. Tickets",
+    "Credits: crazy_p",
+    "Instant Win",
+    "All Card Booster packs shops unlocked",
+    "999999 GP",
+    "Infinite Life Point",
+    "UNLIMITED Money",
+    "UNLIMITED Tickets"
+   ]
+  },
+  {
+   "id": "AF7CF48B21607841",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Have Money Max",
+    "Have Card Ticket no decrease",
+    "Have No damage (Press Button Right-Stick)",
+    "Have max Attack (Press Button Left-Stick)"
+   ]
+  }
+ ]
+}

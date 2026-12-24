@@ -1,0 +1,22 @@
+{
+ "id": "010036E00FB20000",
+ "name": "The Great Ace Attorney Chronicles",
+ "publisher": "CAPCOM",
+ "released": "20210727",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1DA748FC9499882F",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Game Speed Normal",
+    "Game Speed x2",
+    "Game Speed x5"
+   ]
+  }
+ ]
+}

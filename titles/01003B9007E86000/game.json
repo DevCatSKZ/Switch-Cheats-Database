@@ -1,0 +1,22 @@
+{
+ "id": "01003B9007E86000",
+ "name": "Hammerwatch",
+ "publisher": "BlitWorks",
+ "released": "20171214",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6EE12E07E6151A74",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Walk Through Walls (Hold L)",
+    "Inf Health",
+    "Inf Mana",
+    "Max Cash",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

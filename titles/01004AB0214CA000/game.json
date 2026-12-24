@@ -1,0 +1,22 @@
+{
+ "id": "01004AB0214CA000",
+ "name": "Wukong Sun: Black Legend",
+ "publisher": "globalgamestudio",
+ "released": "20241226",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8FADA444FA64AC46",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp",
+    "sp",
+    "money 9,999,999",
+    "money+1,000"
+   ]
+  }
+ ]
+}

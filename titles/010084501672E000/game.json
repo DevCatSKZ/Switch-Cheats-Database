@@ -1,0 +1,23 @@
+{
+ "id": "010084501672E000",
+ "name": "Islets",
+ "publisher": "Armor Games Studios",
+ "released": "20220824",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AF820E231E92DEAC",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "inf Arrow",
+    "off",
+    "inf Jump",
+    "inf HP",
+    "off",
+    "inf HP and Arrow"
+   ]
+  }
+ ]
+}

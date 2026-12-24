@@ -1,0 +1,28 @@
+{
+ "id": "0100CCD0073EA000",
+ "name": "Ninjala",
+ "publisher": "GUNGHOONLINE",
+ "released": "20200624",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D4911813945BA5CC",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "White Vision",
+    "Earrape Volume",
+    "Inversed Layout Color",
+    "Low Volume",
+    "Showcase: https://youtu.be/YWBgIGGV0D0",
+    "Loud Volume",
+    "Disable White Vision/Weird Characters/Models",
+    "Weird Characters/Models",
+    "Normal Volume",
+    "Normal Layout Color",
+    "Made by Ro (aka RoGamer97)"
+   ]
+  }
+ ]
+}

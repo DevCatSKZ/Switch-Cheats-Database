@@ -1,0 +1,22 @@
+{
+ "id": "01001C900CAD0000",
+ "name": "Sword of The Guardian",
+ "publisher": "Billy Chan Studio",
+ "released": "20181125",
+ "regions": "AU",
+ "builds": [
+  {
+   "id": "21B490C1F7D43B4B",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Health",
+    "Inf SP",
+    "Inf Dash",
+    "Invincible ( Hold - )"
+   ]
+  }
+ ]
+}

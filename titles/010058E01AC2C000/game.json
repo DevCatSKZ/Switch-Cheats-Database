@@ -1,0 +1,23 @@
+{
+ "id": "010058E01AC2C000",
+ "name": "DRAGON QUEST MONSTERS: The Dark Prince (DEMO)",
+ "publisher": "SQUARE ENIX",
+ "released": null,
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5E42038882812DB8",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    " mj",
+    "shop max 1000",
+    "bank max 100M",
+    "skill pt 100",
+    "exp x32",
+    "Off enable"
+   ]
+  }
+ ]
+}

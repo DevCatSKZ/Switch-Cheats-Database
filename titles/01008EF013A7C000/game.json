@@ -1,0 +1,42 @@
+{
+ "id": "01008EF013A7C000",
+ "name": "Gnosia",
+ "publisher": "PLAYISM",
+ "released": "20210304",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "389C6C494EEC527C",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "EXP",
+    "Charisma",
+    "Intuition",
+    "Logic",
+    "Charm",
+    "Performance",
+    "Stealth",
+    "Inf Abilities Points"
+   ]
+  },
+  {
+   "id": "C22B26791E9066A9",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max Status",
+    "Max Lv",
+    "Sex Male (Hold - & Left)",
+    "Sex Woman (Hold - & Right)",
+    "Sex Asexual (Hold - & Y)",
+    "Max EX",
+    "LOOP 999 (Hold - & Up)",
+    "LOOP 1 (Hold - & Down)",
+    "ROUND 1 (Hold -)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "010065A01CFB6000",
+ "name": "PAC-MAN WORLD 2 Re-PAC",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20250925",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "0C2E6A2CCC933EBF",
+   "version": "1.0.2",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "life full",
+    " freeze metal time",
+    " freeze power time",
+    " freeze small time",
+    "stock 100 at start",
+    " have 10 fruits for box",
+    " get item 8 instead of 7",
+    "can throw dot",
+    " moonjump",
+    " hover",
+    "move up on hover",
+    "For info",
+    "stock read",
+    "end"
+   ]
+  }
+ ]
+}

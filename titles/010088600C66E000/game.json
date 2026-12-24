@@ -1,0 +1,23 @@
+{
+ "id": "010088600C66E000",
+ "name": "Atelier Arland series Deluxe Pack",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20181204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "967D32BE4B10B67E",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Ingot 9999",
+    "rorona 999 hp",
+    "Ingot 9999",
+    "rorona 999 hp",
+    "Ingot 9999",
+    "rorona 999 hp"
+   ]
+  }
+ ]
+}

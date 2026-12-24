@@ -1,0 +1,21 @@
+{
+ "id": "0100D9A01D760000",
+ "name": "Violet Wisteria",
+ "publisher": "eastasiasoft",
+ "released": "20240313",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EF47E67424E4691E",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf.Lives",
+    "Inf.Hearts",
+    "Inf.Time",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

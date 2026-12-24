@@ -1,0 +1,20 @@
+{
+ "id": "0100655012064000",
+ "name": "Radio Squid",
+ "publisher": "Ratalaika Games",
+ "released": "20200619",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4A52E0E29438C94A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Coins",
+    "Inf Health",
+    "Inf Power"
+   ]
+  }
+ ]
+}

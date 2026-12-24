@@ -1,0 +1,24 @@
+{
+ "id": "010099201FBFA000",
+ "name": "Kingsgrave",
+ "publisher": "Alawar Premium",
+ "released": "20241021",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E235BF68ABEC79D6",
+   "version": "1.5.1.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp (MAX HP must equal to 50",
+    "item x4",
+    "Off enable",
+    "hp 500",
+    "have 500",
+    "arrow"
+   ]
+  }
+ ]
+}

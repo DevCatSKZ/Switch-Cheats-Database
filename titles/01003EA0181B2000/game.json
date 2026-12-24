@@ -1,0 +1,20 @@
+{
+ "id": "01003EA0181B2000",
+ "name": "Bot Gaiden",
+ "publisher": "eastasiasoft",
+ "released": "20221207",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "88BCC80AC717E03B",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Life 30",
+    "Hp full",
+    "ZL reset time (doesn't always work)"
+   ]
+  }
+ ]
+}

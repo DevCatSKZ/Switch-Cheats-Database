@@ -1,0 +1,25 @@
+{
+ "id": "0100670014483002",
+ "name": "Assassin's Creed Revelations",
+ "publisher": "Ubisoft",
+ "released": "20220217",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9823111CB9442DE6",
+   "version": null,
+   "cheats": 8,
+   "credits": "patjenova",
+   "names": [
+    "01# Inf Health",
+    "Inf Health (off)",
+    "02# Max Money And Items",
+    "Max Money And Items (off)",
+    "03# Inf Timer",
+    "Inf Timer (off)",
+    "04# Stealth (Press L)",
+    "Stealth (off)"
+   ]
+  }
+ ]
+}

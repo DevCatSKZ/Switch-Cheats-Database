@@ -1,0 +1,22 @@
+{
+ "id": "01003F7016388000",
+ "name": "Ato",
+ "publisher": "Tiny Warrior Games",
+ "released": "20240411",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EFF067E363CA9431",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf jmp",
+    "hp full",
+    "Off enable",
+    "sp full",
+    "Off enable"
+   ]
+  }
+ ]
+}

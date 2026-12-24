@@ -1,0 +1,20 @@
+{
+ "id": "010095A011A14000",
+ "name": "Deadly Days",
+ "publisher": "Assemble Entertainment",
+ "released": "20200827",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "18591DD841CC6A44",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf. Parts",
+    "Inf. Food",
+    "Inf. Tools"
+   ]
+  }
+ ]
+}

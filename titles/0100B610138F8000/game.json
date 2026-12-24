@@ -1,0 +1,25 @@
+{
+ "id": "0100B610138F8000",
+ "name": "Zombie Blast Crew",
+ "publisher": "QubicGames",
+ "released": "20201113",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "91999509BD032341",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "money @arismendy64",
+    "inf ammo @tomvita",
+    "inf life @tomvita",
+    "Inf Ammo (Hold R)",
+    "Max Gun Power",
+    "Inf HP",
+    "Max Bullet Distance",
+    "Speed Up"
+   ]
+  }
+ ]
+}

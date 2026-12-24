@@ -1,0 +1,32 @@
+{
+ "id": "010070D01A192000",
+ "name": "Ys Memoire: The Oath in Felghana (JP)",
+ "publisher": "日本ファルコム",
+ "released": "20230427",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "5310B77281A7E5EF",
+   "version": "1.0.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "MP Inf",
+    "MP Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Coins Max",
+    "Coins Max Off",
+    "Coins no Decrease",
+    "Coins no Decrease Off",
+    "Raval x4",
+    "Raval x4 Off",
+    "Raval no Decrease",
+    "Raval no Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

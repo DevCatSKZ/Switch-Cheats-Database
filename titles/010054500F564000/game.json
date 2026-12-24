@@ -1,0 +1,21 @@
+{
+ "id": "010054500F564000",
+ "name": "Bookbound Brigade",
+ "publisher": "Intragames",
+ "released": "20200130",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2B839A3905710D48",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Energy",
+    "Inf Memory Page",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

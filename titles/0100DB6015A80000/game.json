@@ -1,0 +1,20 @@
+{
+ "id": "0100DB6015A80000",
+ "name": "20 Ladies",
+ "publisher": "eastasiasoft",
+ "released": "20211119",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "D2CDEA0D6D37E5E9",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Dont Die by jhmiller",
+    "Dont Die Off by jhmiller",
+    "Moonjump by jhmiller"
+   ]
+  }
+ ]
+}

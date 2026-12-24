@@ -1,0 +1,26 @@
+{
+ "id": "010035A00DF62000",
+ "name": "KUNAI",
+ "publisher": "The Arcade Crew",
+ "released": "20200206",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D0BE93D85D02C64E",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible",
+    "Tab currency",
+    "Infinite Jump",
+    "HP is not reduced",
+    "Invincible Open",
+    "Invincible close",
+    "Inf HP"
+   ]
+  }
+ ]
+}

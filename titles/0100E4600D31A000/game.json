@@ -1,0 +1,35 @@
+{
+ "id": "0100E4600D31A000",
+ "name": "Mechstermination Force",
+ "publisher": "Hörberg Productions",
+ "released": "20190404",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "07EBE02BA4050BFC",
+   "version": "1.0.4",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Moon Jump 2",
+    "Inf HP",
+    "Invincible",
+    "Speed Up",
+    "coins"
+   ]
+  },
+  {
+   "id": "59D3AEC4B3C1F9C6",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible",
+    "Speed Up"
+   ]
+  }
+ ]
+}

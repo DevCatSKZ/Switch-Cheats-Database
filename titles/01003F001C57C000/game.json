@@ -1,0 +1,32 @@
+{
+ "id": "01003F001C57C000",
+ "name": "Jett Rider",
+ "publisher": "JanduSoft",
+ "released": "20240125",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1240543CEB00C149",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    " gas fill",
+    " hp fill",
+    "ammo no dec",
+    "hp no dec",
+    " ammo fill"
+   ]
+  },
+  {
+   "id": "7515BCA2CD8C6042",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Moon Jump Jericoss",
+    "*HP 8888"
+   ]
+  }
+ ]
+}

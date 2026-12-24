@@ -1,0 +1,21 @@
+{
+ "id": "01003AD01D316000",
+ "name": "Planet of Lana",
+ "publisher": "Thunderful",
+ "released": "20240416",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "5ED0481AD083A501",
+   "version": "1.2.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Salto da Lua e Aceleração",
+    "Salto da Lua e Aceleração",
+    " hover   moon jump (fast leap)",
+    " hover   moon jump all"
+   ]
+  }
+ ]
+}

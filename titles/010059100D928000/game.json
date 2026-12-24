@@ -1,0 +1,19 @@
+{
+ "id": "010059100D928000",
+ "name": "Heaven Dust",
+ "publisher": "indienova",
+ "released": "20200227",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "188CF8540B981749",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "99 Token on change",
+    "Inf Ammo / No Reload"
+   ]
+  }
+ ]
+}

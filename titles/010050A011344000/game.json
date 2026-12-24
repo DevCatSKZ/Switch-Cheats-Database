@@ -1,0 +1,27 @@
+{
+ "id": "010050A011344000",
+ "name": "Jurassic World Evolution: Complete Edition",
+ "publisher": "FRONTIER",
+ "released": "20201103",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "B0708A7BE9D178D9",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Have Maximum Money"
+   ]
+  },
+  {
+   "id": "B4508F122C4E512E",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money MAX"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "01002B30028F6000",
+ "name": "Celeste",
+ "publisher": "Maddy Makes Games",
+ "released": "20180125",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "5EAE657929360479",
+   "version": null,
+   "cheats": 4,
+   "credits": "Jericoss version 1.3.0",
+   "names": [
+    "Infinite Dash",
+    "Infinite Wall Climb Stamina",
+    "Hold R for Invincibility, choose Retry if stuck",
+    "B Moonjump"
+   ]
+  },
+  {
+   "id": "9382989AF9636A1E",
+   "version": null,
+   "cheats": 4,
+   "credits": "Jericoss",
+   "names": [
+    "Infinite Dash",
+    "Infinite Wall Climb Stamina",
+    "Hold R for Invincibility, choose Retry if stuck",
+    "B Moonjump"
+   ]
+  },
+  {
+   "id": "B1FB371FB03A6E6A",
+   "version": null,
+   "cheats": 5,
+   "credits": "Jericoss",
+   "names": [
+    "Moon Jump",
+    "Infinite Dash",
+    "Infinite Wall Climb Stamina",
+    "Hold R for Invincibility, choose Retry if stuck",
+    "B Moonjump"
+   ]
+  }
+ ]
+}

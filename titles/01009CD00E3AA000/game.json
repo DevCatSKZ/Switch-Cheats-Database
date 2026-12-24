@@ -1,0 +1,31 @@
+{
+ "id": "01009CD00E3AA000",
+ "name": "Ben 10: Power Trip!",
+ "publisher": "Outright Games",
+ "released": "20201009",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4C28D9B591F7BA41",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "999999money",
+    "Inf HP",
+    "Max HP"
+   ]
+  },
+  {
+   "id": "A52F93FC12D20448",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Max HP"
+   ]
+  }
+ ]
+}

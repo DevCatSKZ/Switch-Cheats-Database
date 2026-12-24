@@ -1,0 +1,23 @@
+{
+ "id": "01006C3017146000",
+ "name": "Lila's Sky Ark",
+ "publisher": "Graffiti Games",
+ "released": "20220421",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DDD922368815845E",
+   "version": "1.0.4.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP",
+    "Banshee Inf",
+    "Banshee Inf Off",
+    "Coins 9999",
+    "Coins 9999 Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

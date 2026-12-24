@@ -1,0 +1,37 @@
+{
+ "id": "0100EAE003A5A000",
+ "name": "ファイアーエムブレム無双",
+ "publisher": "コーエーテクモゲームス",
+ "released": "20170928",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "316BAF584D815AB7",
+   "version": "1.5.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "money",
+    "Number destroyed 99999",
+    "1item99",
+    "2item99",
+    "3item99",
+    "4item99",
+    "5item99",
+    "HIT RANGUE 30X"
+   ]
+  },
+  {
+   "id": "466E46E9AEF48D9F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HIT RANGUE 30X",
+    "1P SPEED ATTACK 2X",
+    "1P SPEED ATTACK 5X",
+    "1P SPEED ATTACK 2X"
+   ]
+  }
+ ]
+}

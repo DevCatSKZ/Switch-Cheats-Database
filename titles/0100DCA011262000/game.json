@@ -1,0 +1,22 @@
+{
+ "id": "0100DCA011262000",
+ "name": "Mr. DRILLER DrillLand",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20200625",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8AE3FAC28FFDBA0E",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP & Air (Hold ZL)",
+    "Inf Life (Hold ZL)",
+    "Inf Life2 (Hold ZL)",
+    "HORRORNIGHT Only Inf HP (Hold ZR and Minus)",
+    "Max Bit (Hold Minus)"
+   ]
+  }
+ ]
+}

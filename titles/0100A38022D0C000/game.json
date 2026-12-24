@@ -1,0 +1,23 @@
+{
+ "id": "0100A38022D0C000",
+ "name": "The Slormancer",
+ "publisher": "Plug In Digital",
+ "released": "20261105",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "BBCB1ADAF557A83C",
+   "version": "1.0.4",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Essence 10000",
+    "Gold 10000",
+    "anchor obj_hero",
+    "the_health = the_max_health_add + the_max_health (hold ZL)",
+    "the_mana = the_max_mana_add + the_max_mana (hold ZL)",
+    "anchor obj_hero clear"
+   ]
+  }
+ ]
+}

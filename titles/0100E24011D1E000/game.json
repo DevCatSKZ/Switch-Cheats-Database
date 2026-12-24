@@ -1,0 +1,19 @@
+{
+ "id": "0100E24011D1E000",
+ "name": "NBA 2K21",
+ "publisher": "2K",
+ "released": "20200904",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A93E92489A625147",
+   "version": "1.11",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

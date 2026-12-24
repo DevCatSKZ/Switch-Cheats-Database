@@ -1,0 +1,19 @@
+{
+ "id": "0100FB30148EE000",
+ "name": "Brick Bat Crazy",
+ "publisher": "IndieRevo",
+ "released": "20210402",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8D380BC25F935C2E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Lifes 4",
+    "Time 59"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "0100BDC00A664000",
+ "name": "仮面ライダー クライマックススクランブル ジオウ",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20181129",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "B807BDB67DCA9648",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Scramble",
+    "Inf Dash",
+    "Inf Skill"
+   ]
+  }
+ ]
+}

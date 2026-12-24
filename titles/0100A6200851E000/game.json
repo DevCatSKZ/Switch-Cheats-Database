@@ -1,0 +1,23 @@
+{
+ "id": "0100A6200851E000",
+ "name": "超回転 寿司ストライカー The Way of Sushido",
+ "publisher": "任天堂",
+ "released": "20180608",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "51AA4BBCEE874768",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Skill",
+    "Kill (Hold ZL & ZR)",
+    "Inf Festival",
+    "Lane Speed Stop (Hold ZR)",
+    "Lane Speed Up (Hold ZL)"
+   ]
+  }
+ ]
+}

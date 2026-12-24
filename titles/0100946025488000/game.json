@@ -1,0 +1,21 @@
+{
+ "id": "0100946025488000",
+ "name": "Trials of Randoom",
+ "publisher": "Cyber Monkey Studios",
+ "released": "20260227",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "368CBB55306E8541",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "jump 9",
+    "Pointer from jump 9",
+    "left right 9"
+   ]
+  }
+ ]
+}

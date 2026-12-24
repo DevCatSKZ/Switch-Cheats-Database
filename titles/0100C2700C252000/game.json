@@ -1,0 +1,32 @@
+{
+ "id": "0100C2700C252000",
+ "name": "Blazing Chrome",
+ "publisher": "The Arcade Crew",
+ "released": "20190711",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "318F9F225A532857",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "P1 Lives unlimited",
+    "P2 Lives unlimited",
+    "P1 Lives"
+   ]
+  },
+  {
+   "id": "DA4276DF8ADE4EEC",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Lives unlimited",
+    "P2 Lives unlimited",
+    "Score",
+    "Lifes"
+   ]
+  }
+ ]
+}

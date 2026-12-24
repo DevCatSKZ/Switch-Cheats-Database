@@ -1,0 +1,21 @@
+{
+ "id": "0100E6B00FFBA000",
+ "name": "King Lucas",
+ "publisher": "Hidden Trap",
+ "released": "20200221",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EA5BA579F77A014A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf Sword",
+    "Coin MAX"
+   ]
+  }
+ ]
+}

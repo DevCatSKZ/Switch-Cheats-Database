@@ -1,0 +1,20 @@
+{
+ "id": "0100A4D0146B2000",
+ "name": "Archvale",
+ "publisher": "Humble Games .",
+ "released": "20211202",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C0246BAD6DD7B05A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "DASHES",
+    "HP",
+    "Bomb fully charged"
+   ]
+  }
+ ]
+}

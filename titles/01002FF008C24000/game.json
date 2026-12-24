@@ -1,0 +1,19 @@
+{
+ "id": "01002FF008C24000",
+ "name": "Ring Fit Adventure",
+ "publisher": "Nintendo",
+ "released": "20191018",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B0A94A27A8EA158C",
+   "version": "1.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Points",
+    "Money"
+   ]
+  }
+ ]
+}

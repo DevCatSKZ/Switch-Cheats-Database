@@ -1,0 +1,20 @@
+{
+ "id": "010074A01CD34000",
+ "name": "TACTICAL BANDITS",
+ "publisher": "Make Good Games",
+ "released": "20240725",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "ED9DF7F2A227854F",
+   "version": "1.00.10",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ammo",
+    "hp"
+   ]
+  }
+ ]
+}

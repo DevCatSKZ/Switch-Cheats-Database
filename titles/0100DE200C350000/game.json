@@ -1,0 +1,40 @@
+{
+ "id": "0100DE200C350000",
+ "name": "Chasm",
+ "publisher": "Bit Kid",
+ "released": "20181011",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A2358A849B896320",
+   "version": null,
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "99.999 Exp",
+    "Hp Part 1",
+    "Hp Part 1",
+    "Hp Part 2",
+    "Hp Part 2",
+    "Mp Part 1",
+    "Mp Part 1",
+    "Mp Part 2",
+    "Mp Part 2",
+    "Hp Part 2",
+    "Mp Part 2",
+    "Inf MP",
+    "Status MAX",
+    "Inf HP",
+    "Mp Part 1",
+    "Invincible",
+    "99.999 Exp",
+    "Moon Jump",
+    "Max HP",
+    "Hp Part 1",
+    "Mp Part 2",
+    "Max HP",
+    "Mp Part 2"
+   ]
+  }
+ ]
+}

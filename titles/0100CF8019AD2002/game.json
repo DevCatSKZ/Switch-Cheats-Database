@@ -1,0 +1,24 @@
+{
+ "id": "0100CF8019AD2002",
+ "name": "Rhapsody: Marl Kingdom Chronicles",
+ "publisher": "NIS America",
+ "released": "20230829",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F44858E738D5A53F",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "hp sp full",
+    "exp x4",
+    "Off enable",
+    "In 1m",
+    "qty slot1",
+    "equipment stock slot1",
+    "cornet equipment"
+   ]
+  }
+ ]
+}

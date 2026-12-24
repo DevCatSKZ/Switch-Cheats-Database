@@ -1,0 +1,21 @@
+{
+ "id": "01001CF00AD06000",
+ "name": "Psyvariar Delta",
+ "publisher": "Dispatch Games",
+ "released": "20190711",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "F89CC6C0AE94744C",
+   "version": "1.3.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Bomb",
+    "Max Level",
+    "Invincible (Hold X)"
+   ]
+  }
+ ]
+}

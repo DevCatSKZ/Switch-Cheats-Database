@@ -1,0 +1,20 @@
+{
+ "id": "010038D00C1DC000",
+ "name": "Double Cross",
+ "publisher": "Headup Games",
+ "released": "20190110",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "7EF6091D867F8047",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold A)",
+    "Inf HP",
+    "Inf SP"
+   ]
+  }
+ ]
+}

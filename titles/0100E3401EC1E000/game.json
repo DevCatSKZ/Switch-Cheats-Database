@@ -1,0 +1,25 @@
+{
+ "id": "0100E3401EC1E000",
+ "name": "Skelethrone: The Chronicles of Ericona",
+ "publisher": "Valkyrie Initiative",
+ "released": "20240807",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "249DA9F78526A3BF",
+   "version": "1.0.8",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "pointer search",
+    "ptr v2",
+    "Hp 100",
+    "Pts 1m",
+    "Jump 50",
+    "ncd",
+    "stm 87",
+    "ether 65"
+   ]
+  }
+ ]
+}

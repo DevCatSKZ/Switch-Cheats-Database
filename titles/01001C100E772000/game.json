@@ -1,0 +1,27 @@
+{
+ "id": "01001C100E772000",
+ "name": "LEGO® Jurassic World",
+ "publisher": "WB Games",
+ "released": "20190917",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "1B80403BE8882745",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Hold L & A for 550 million studs",
+    "Infinite health",
+    "02# Moonjump",
+    "01# Infinite health",
+    "02# Moonjump",
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)",
+    "Moonjump"
+   ]
+  }
+ ]
+}

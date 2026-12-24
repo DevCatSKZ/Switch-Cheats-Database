@@ -1,0 +1,27 @@
+{
+ "id": "0100E64010BAA000",
+ "name": "realMyst: Masterpiece Edition",
+ "publisher": "Cyan Worlds",
+ "released": "20200521",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "31E49EEA600A6248",
+   "version": "1.0.3",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

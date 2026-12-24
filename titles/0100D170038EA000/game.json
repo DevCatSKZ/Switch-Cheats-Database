@@ -1,0 +1,29 @@
+{
+ "id": "0100D170038EA000",
+ "name": "ACA NeoGeo: Sengoku",
+ "publisher": "HAMSTER",
+ "released": "20170615",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "70E6912BEBF57A0A",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite HP",
+    "P1 Invincible",
+    "P2 Infinite Lives",
+    "P2 Infinite HP",
+    "P2 Invincible",
+    "P1 Invincible",
+    "P2 Invincible",
+    "P2 Infinite Lives",
+    "P1 Infinite Lives",
+    "P2 Infinite HP",
+    "P1 Infinite HP"
+   ]
+  }
+ ]
+}

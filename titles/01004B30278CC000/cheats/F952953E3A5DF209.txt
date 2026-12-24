@@ -1,0 +1,28 @@
+[www.cheatslips.com]
+
+[credits: Kingdom's Return: Time-Eating Fruit and the Ancient Monster Demo ver: 1.0.0 TID: 01004B30278CC000 BID: F952953E3A5DF209]
+
+[Kingdom's Return: Time-Eating Fruit and the Ancient Monster Demo ver: 1.0.0 TID: 01004B30278CC000 BID: F952953E3A5DF209]
+
+[Restore Code (Use after unchecking any cheats below)]
+04000000 00365E70 1E2C1004
+04000000 0048AB28 1A89B109
+04000000 0060256C B9403529
+
+[Attack Distance Multiplier x1.7 (Affects player and enemies)]
+04000000 00365E70 1E2D1004
+
+[Attack Distance Multiplier x2 (Affects player and enemies)]
+04000000 00365E70 1E2E1004
+
+[Attack Distance Multiplier x2.5 (Affects player and enemies)]
+04000000 00365E70 1E2F1004
+
+[Attack Distance Multiplier x62 (Affects player and enemies)]
+04000000 00365E70 1E27F004
+
+[Upgrade skills without CP]
+04000000 0060256C 52800C69
+
+[HP inf]
+04000000 0048AB28 D503201F

@@ -1,0 +1,21 @@
+{
+ "id": "010091D00BF9E000",
+ "name": "GALAK-Z: The Void: Deluxe Edition",
+ "publisher": "Golem Entertainment",
+ "released": "20190326",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8CC6E94AACEF664E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Inf Shield",
+    "Inf Missile"
+   ]
+  }
+ ]
+}

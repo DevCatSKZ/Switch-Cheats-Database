@@ -1,0 +1,23 @@
+{
+ "id": "01004A200BB48000",
+ "name": "Arcade Archives OMEGA FIGHTER",
+ "publisher": "HAMSTER",
+ "released": "20180726",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7AA664ADA81CC54B",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "1P Inf.Lives",
+    "1P Invincibility",
+    "2P Inf.Lives",
+    "2P Invincibility",
+    "Originql Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

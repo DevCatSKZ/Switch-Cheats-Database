@@ -1,0 +1,22 @@
+{
+ "id": "01001FA01451C002",
+ "name": "Prinny Presents NIS Classics Volume 1: Phantom Brave / Soul Nomad & the World Eaters Update",
+ "publisher": "NIS America",
+ "released": "20210831",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CA075EB0DB8BBF91",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. Max HP/STM/ACT",
+    "Max Stats",
+    "Max EXP after Battle",
+    "Max GP",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

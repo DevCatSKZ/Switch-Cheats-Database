@@ -1,0 +1,22 @@
+{
+ "id": "0100C4301F3D0000",
+ "name": "DEEP SHINONOME Yin-Yang Maiden",
+ "publisher": "KADOKAWA",
+ "released": "20260325",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E317EC31BC22AE88",
+   "version": "1.1.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "candle no dec",
+    "stamina 100",
+    "qty no dec",
+    "speed up and hp full"
+   ]
+  }
+ ]
+}

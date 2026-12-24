@@ -1,0 +1,23 @@
+{
+ "id": "010023500B0BA000",
+ "name": "Nefarious",
+ "publisher": "Digerati",
+ "released": "20181004",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4A30E3F987FB714A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "invincible",
+    "Inf Bomb",
+    "Walk Speed Up",
+    "Walk Through Walls (Hold ZL)",
+    "Inf Life",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01007DC0242E6000",
+ "name": "The Great Rebellion: Edition 2084",
+ "publisher": "AIP",
+ "released": "20251121",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4764FB2A6E428E2B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    " hover moonjump",
+    "credits 1m",
+    "ammo 1000",
+    "hp full"
+   ]
+  }
+ ]
+}

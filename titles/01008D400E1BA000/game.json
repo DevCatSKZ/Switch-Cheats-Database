@@ -1,0 +1,33 @@
+{
+ "id": "01008D400E1BA000",
+ "name": "Pocket Stables",
+ "publisher": "Kairosoft",
+ "released": "20191010",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "ADC7C1F4EEEE104A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Money. Thanks to Zit",
+    "Max Medals. Thanks to Zit",
+    "Energy Inf, Fatig 0. Train to get Max Status",
+    "Energy Inf, Fatig 0. Train to get Max Status Off",
+    "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "F626906B9861154C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Max Medal",
+    "Max Status (1-6)"
+   ]
+  }
+ ]
+}

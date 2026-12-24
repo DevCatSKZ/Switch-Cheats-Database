@@ -1,0 +1,20 @@
+{
+ "id": "01001FD0040F4000",
+ "name": "Brawlout",
+ "publisher": "Angry Mob Games",
+ "released": "20171219",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EACA10198346B74C",
+   "version": "1.4.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "01# Inf Health Player",
+    "02# cpu 300 damage",
+    "03# 999999 money"
+   ]
+  }
+ ]
+}

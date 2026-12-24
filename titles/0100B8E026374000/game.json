@@ -1,0 +1,37 @@
+{
+ "id": "0100B8E026374000",
+ "name": "DEMONS' NIGHT FEVER",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20261021",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3DF4B6DA34C740DF",
+   "version": "1.0.1",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Infinite AP",
+    "Evil points are not spent",
+    "Infinite skill points (player units)",
+    "No damage to player units",
+    "One-hit kill enemies",
+    "Evil points at least 999,999 (camp)",
+    "code cave",
+    "Infinite AP",
+    "Infinite AP (off)",
+    "Evil points are not spent",
+    "Evil points are not spent (off)",
+    "Infinite skill points (player units)",
+    "Infinite skill points (player units) (off)",
+    "No damage to player units",
+    "No damage to player units (off)",
+    "One-hit kill enemies",
+    "One-hit kill enemies (off)",
+    "Evil points at least 999,999 (camp)",
+    "Evil points at least 999,999 (camp) (off)",
+    "code cave end"
+   ]
+  }
+ ]
+}

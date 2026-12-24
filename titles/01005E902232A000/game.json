@@ -1,0 +1,21 @@
+{
+ "id": "01005E902232A000",
+ "name": "Mortal Kombat: Legacy Kollection",
+ "publisher": "Digital Eclipse",
+ "released": "20251030",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0431838EE209527E",
+   "version": null,
+   "cheats": 4,
+   "credits": "Optantic",
+   "names": [
+    "UMK3 Arcade Infinite HP and Run",
+    "UMK3 Arcade Can use Animality in Round 2",
+    "UMK3 Arcade Bability and Friendship can use Block",
+    "UMK3 Arcade Quick Uppercut Recovery"
+   ]
+  }
+ ]
+}

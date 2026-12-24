@@ -1,0 +1,463 @@
+# CHRONO CROSS: THE RADICAL DREAMERS EDITION
+
+**Title ID:** `0100AC20128AC000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `7A54FB69872AA45A` | 1.0.3 | 422 | [cheats/7A54FB69872AA45A.txt](cheats/7A54FB69872AA45A.txt) |
+| `ECB9198A78888080` | ? | 17 | [cheats/ECB9198A78888080.txt](cheats/ECB9198A78888080.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 7A54FB69872AA45A (v1.0.3)
+
+<details><summary>422 cheats</summary>
+
+- Max Money
+- Max Stars
+- Play Time
+- Save/Teleport Anywhere
+- Unlock All Characters
+- Inf. Health
+- Inf. Stamina
+- Inf. Element Usage
+- Max Element Lvl.
+- Always 99% Hit %
+- One-Hit Kill
+- Max HP Growth
+- Str Growth
+- Def Growth
+- Acc Growth
+- Agi Growth
+- Mag Growth
+- M.Res Growth
+- Dragon Feed
+- Feeding Dragon Score
+- Casino Points
+- Have Most Elements
+- Max Elements
+- All Key Items
+- Have All Weapons/Armor/Accessories/Forge Items
+- All Current Items QTY. to 80
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+
+</details>
+
+## ECB9198A78888080
+
+<details><summary>17 cheats</summary>
+
+- Max Gold
+- Max Stars
+- Inf. Health
+- Inf. Stamina
+- Always Have 99% Hit %
+- One-Hit Kill
+- Have Most Elements
+- Max Elements
+- Max HP
+- Inf. HP
+- Max STR
+- Max RES
+- Max ACC
+- Max AGL
+- Max MAG
+- Max M.RES
+- Max Stamina Recovery
+
+</details>

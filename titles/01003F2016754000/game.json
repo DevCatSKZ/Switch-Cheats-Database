@@ -1,0 +1,47 @@
+{
+ "id": "01003F2016754000",
+ "name": "CRYSTAR",
+ "publisher": "NIS America",
+ "released": "20220329",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7B41D9CC72C2124D",
+   "version": "1.0.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "D97252379F16B746",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "*HP 8888 Jericoss",
+    "*HP 8888 Max",
+    "*SP 8888",
+    "*SP 8888 Max",
+    "*Inf Drop Special",
+    "*Money 88888888",
+    "*P2 HP 8888 Kokoro",
+    "*P2 HP 8888 Max Kokoro",
+    "*P2 SP 8888 Kokoro",
+    "*P2 SP 8888 Max Kokoro",
+    "*P2 Inf Drop Special",
+    "*SP 8888"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010068F00AA78000",
+ "name": "FINAL FANTASY XV POCKET EDITION HD",
+ "publisher": "SQUARE ENIX",
+ "released": "20180913",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "CEED69743F258249",
+   "version": "1.1.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "(L)AP 999"
+   ]
+  }
+ ]
+}

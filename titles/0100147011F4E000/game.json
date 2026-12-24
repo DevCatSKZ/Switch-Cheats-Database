@@ -1,0 +1,19 @@
+{
+ "id": "0100147011F4E000",
+ "name": "Hill Climbing Mania",
+ "publisher": "11Sheep",
+ "released": "20200528",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "B2A838FE966CB54E",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9999 Coins",
+    "Inf Fuel"
+   ]
+  }
+ ]
+}

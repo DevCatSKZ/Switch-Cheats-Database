@@ -1,0 +1,21 @@
+{
+ "id": "0100E9C00BF28000",
+ "name": "実況パワフルプロ野球",
+ "publisher": "KONAMI",
+ "released": "20190627",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "859A3A3D296D44E8",
+   "version": "1.0.4",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Treasure Improvement Unlimited",
+    "MY LIFE MONEY 999,999,999",
+    "MY LIFE FAN 999,999",
+    "MY LIFE Inf. Stamina & Condition MAX"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "01000E000EEF8000",
+ "name": "Aldred Knight",
+ "publisher": "QUByte Interactive",
+ "released": "20191008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "236D582155DD4546",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Transform",
+    "Always Transform (ON:ZL OFF:ZR)",
+    "Speed Up",
+    "Inf Jump",
+    "Invincible",
+    "SP Rapid fire",
+    "Inf SP"
+   ]
+  },
+  {
+   "id": "6626E13268010C47",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Get Hit To Be Invulnerable",
+    "Infinite Mana",
+    "Inf HP",
+    "Speed Up",
+    "Inf Jump"
+   ]
+  }
+ ]
+}

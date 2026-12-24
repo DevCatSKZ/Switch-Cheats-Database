@@ -1,0 +1,28 @@
+{
+ "id": "01004310229EE000",
+ "name": "Beyond Hanwell",
+ "publisher": "SteelArtsSoftware",
+ "released": "20250320",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D3C96553221659B0",
+   "version": "1.0",
+   "cheats": 11,
+   "credits": "soemone",
+   "names": [
+    "cheats off",
+    "hp (hold L off",
+    "ammo (hold L off",
+    "torch",
+    "ammo and material 88",
+    "moonjump",
+    "  save_position",
+    "  restore_position",
+    "  activate jump",
+    "  activate drop",
+    "Off enable"
+   ]
+  }
+ ]
+}

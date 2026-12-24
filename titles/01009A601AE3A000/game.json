@@ -1,0 +1,37 @@
+{
+ "id": "01009A601AE3A000",
+ "name": "Punch Club 2: Fast Forward",
+ "publisher": "tinyBuild Games",
+ "released": "20230720",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "CC032009EE91C306",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "master code",
+    "press - on the map screen before using the code",
+    "bar0",
+    "bar1",
+    "bar2",
+    "bar3",
+    "coin 10k",
+    "pts1 10k",
+    "pts2 500"
+   ]
+  },
+  {
+   "id": "1DD34F507BF9B61D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Strength Lv 99",
+    "Agility  Lv 99",
+    "Stamina Lv 99"
+   ]
+  }
+ ]
+}

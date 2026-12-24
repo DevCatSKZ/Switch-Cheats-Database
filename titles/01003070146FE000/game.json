@@ -1,0 +1,92 @@
+{
+ "id": "01003070146FE000",
+ "name": "Astria Ascending",
+ "publisher": "Plug In Digital",
+ "released": "20210930",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2A4E4A1D261AE00C",
+   "version": null,
+   "cheats": 23,
+   "credits": "ricks",
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "Master code cave",
+    "Inf Hp",
+    "Inf Hp Off",
+    "Inf Mp",
+    "Inf Mp off",
+    "16x exp",
+    "Can Always use Comsic Action v4",
+    "inf CA off",
+    "can always use stat orb",
+    "always have SP to spend",
+    "Inf Focus pts(summons included)",
+    "Inf Focus pts off",
+    "MAX Item (ZR)"
+   ]
+  },
+  {
+   "id": "3614F40345BDBDAA",
+   "version": null,
+   "cheats": 14,
+   "credits": "Gamerjin",
+   "names": [
+    "Master code cave",
+    "Inf Hp",
+    "Inf Hp Off",
+    "Inf Mp",
+    "Inf Mp off",
+    "16x exp",
+    "Can Always use Comsic Action v4",
+    "inf CA off",
+    "can always use stat orb",
+    "always have SP to spend",
+    "Inf Focus pts(summons included)",
+    "Inf Focus pts off",
+    "MAX Item (ZR)",
+    "Master code cave"
+   ]
+  },
+  {
+   "id": "9A318D7FC3DD902F",
+   "version": null,
+   "cheats": 12,
+   "credits": " by-怪盗B",
+   "names": [
+    "拉姆不减",
+    "属性宝珠999",
+    "MP不减",
+    "秒杀 开启",
+    "秒杀 关闭",
+    "专注点数最大",
+    "经验值4倍",
+    "经验值8倍",
+    "经验值16倍",
+    "经验值32倍",
+    "学习技能无视SP要求",
+    "我方遭受损伤降为零"
+   ]
+  },
+  {
+   "id": "AFC57887C8397A84",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "30 fps",
+    "60 fps (default)"
+   ]
+  }
+ ]
+}

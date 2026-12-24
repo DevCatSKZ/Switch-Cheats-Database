@@ -1,0 +1,38 @@
+{
+ "id": "01005C9002B42000",
+ "name": "ACA NEOGEO SAMURAI SHODOWN",
+ "publisher": "HAMSTER",
+ "released": "20170720",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E7C1ECA56D362EF6",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "hitanywhere",
+    "ZL Player Recover 255 HP AMS CFW only",
+    "Player Infinite Health",
+    "ZL CPU 0 Health",
+    "ZR Player Full POW Bar",
+    "Player Infinite Health",
+    "Player Full POW Bar",
+    "hitanywhere"
+   ]
+  },
+  {
+   "id": "A980C9A9AA329EE2",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "ZR Player Recover Full Health",
+    "ZL CPU 1 Health",
+    "ZR Player Full POW Bar combined",
+    "Player Infinite Health",
+    "Player Full POW Bar"
+   ]
+  }
+ ]
+}

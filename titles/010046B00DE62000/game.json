@@ -1,0 +1,20 @@
+{
+ "id": "010046B00DE62000",
+ "name": "Skullgirls 2nd Encore",
+ "publisher": "Autumn Games",
+ "released": "20191022",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AC3B5F9D54899EC6",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "1P Inf Health",
+    "1P Skill Max",
+    "Moon Jump (Hold Up)"
+   ]
+  }
+ ]
+}

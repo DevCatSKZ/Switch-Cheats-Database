@@ -1,0 +1,26 @@
+{
+ "id": "010075000C608000",
+ "name": "Red Faction Guerrilla Re-Mars-tered",
+ "publisher": "PLAION",
+ "released": "20190702",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F1D71307616AB7E4",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "30.000 Scrap",
+    "Infinite Vehicle Health (On)",
+    "Infinite Ammo (On)",
+    "Infinite Vehicle Health (Off)",
+    "Infinite Charges (Off)",
+    "Infinite Charges (On)",
+    "Infinite Ammo (Off)",
+    "Infinite Jetpack"
+   ]
+  }
+ ]
+}

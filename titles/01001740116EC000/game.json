@@ -1,0 +1,19 @@
+{
+ "id": "01001740116EC000",
+ "name": "Zombie's Cool",
+ "publisher": "Game Museum",
+ "released": "20201112",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4C7871760FA6A44C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp @arismendy64",
+    "9999999 money @arismendy64"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "0100DDB015CDA000",
+ "name": "Ultra Age",
+ "publisher": "DANGEN Entertainment",
+ "released": null,
+ "regions": null,
+ "builds": [
+  {
+   "id": "DE8DAE262124A8B8",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "enermies dont attack on",
+    "enermies dont attack off",
+    "damager normal 1p to enermies",
+    "damager 31x 1p to enermies",
+    "enermies dont attack off",
+    "enermies dont attack on"
+   ]
+  }
+ ]
+}

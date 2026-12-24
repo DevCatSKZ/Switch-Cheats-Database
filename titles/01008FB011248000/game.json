@@ -1,0 +1,20 @@
+{
+ "id": "01008FB011248000",
+ "name": "AvoCuddle",
+ "publisher": "Ultimate Games",
+ "released": "20200302",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9906622A5B311548",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible"
+   ]
+  }
+ ]
+}

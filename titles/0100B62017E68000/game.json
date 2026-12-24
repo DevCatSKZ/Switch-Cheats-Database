@@ -1,0 +1,26 @@
+{
+ "id": "0100B62017E68000",
+ "name": "Shovel Knight Dig",
+ "publisher": "Yacht Club Games",
+ "released": "20220923",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "96699685D7D91A3E",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Lives Screen Might Darken on Revive",
+    "GP 99999",
+    "Banked GP 9999999",
+    "ZL+UP Normal Size ZL+DOWN Small Size",
+    "Enable Some Accessories",
+    "Invincible After Hit push LStick if Invisible",
+    "Infinite Magic Potions",
+    "ZL+B Moonjump"
+   ]
+  }
+ ]
+}

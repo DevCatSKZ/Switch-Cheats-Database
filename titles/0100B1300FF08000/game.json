@@ -1,0 +1,23 @@
+{
+ "id": "0100B1300FF08000",
+ "name": "The Wonderful 101: Remastered",
+ "publisher": "PlatinumGames",
+ "released": "20200519",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6F043B70DE8F5893",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Max Health",
+    "02# Inf Money",
+    "Invincible",
+    "Moon Jump",
+    "Inf Battery",
+    "Draw Line Freely"
+   ]
+  }
+ ]
+}

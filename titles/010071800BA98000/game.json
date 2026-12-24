@@ -1,0 +1,28 @@
+{
+ "id": "010071800BA98000",
+ "name": "Darksiders II Deathinitive Edition",
+ "publisher": "THQ Nordic",
+ "released": "20190926",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "173E2EDEA9E5D940",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Money",
+    "XP",
+    "HP Max",
+    "Rage Max",
+    "Energy Max",
+    "Attack Max",
+    "Arcane Max",
+    "Defense Max",
+    "Resist Max",
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

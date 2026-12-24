@@ -1,0 +1,18 @@
+{
+ "id": "0100C6A00E94A000",
+ "name": "Panzer Dragoon: Remake",
+ "publisher": "Forever Entertainment",
+ "released": "20200326",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5BB8164DF0B16049",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf Life"
+   ]
+  }
+ ]
+}

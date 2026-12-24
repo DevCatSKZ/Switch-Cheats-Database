@@ -1,0 +1,22 @@
+{
+ "id": "010071E0193F0000",
+ "name": "Record of Agarest War",
+ "publisher": "Aksys Games",
+ "released": "20230309",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "13B816EFA9BB9060",
+   "version": null,
+   "cheats": 5,
+   "credits": "iforgot",
+   "names": [
+    "*HP Leonhardt Jericoss",
+    "*HP Max Leonhardt",
+    "*AP 888 Leonhardt",
+    "*SP 8888 Leonhardt",
+    "*HP Leonhardt Jericoss"
+   ]
+  }
+ ]
+}

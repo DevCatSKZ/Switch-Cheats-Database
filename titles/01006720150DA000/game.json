@@ -1,0 +1,23 @@
+{
+ "id": "01006720150DA000",
+ "name": "Amazing Princess Sarah",
+ "publisher": "Haruneko Entertainment",
+ "released": "20211112",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "E266127F36B0F24C",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health (AMS only)",
+    "9'999 Health",
+    "Max Level",
+    "(Z)L/(Z)R De-/Increase Level by 1/(100) (AMS only)",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

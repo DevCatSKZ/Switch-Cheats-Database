@@ -1,0 +1,19 @@
+{
+ "id": "010062200E912000",
+ "name": "Narita Boy",
+ "publisher": "Team17",
+ "released": "20210330",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "976D33B11368EF49",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Moon Jump Jericoss",
+    "1P INVICIBLE"
+   ]
+  }
+ ]
+}

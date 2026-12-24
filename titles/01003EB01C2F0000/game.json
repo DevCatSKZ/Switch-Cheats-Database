@@ -1,0 +1,73 @@
+{
+ "id": "01003EB01C2F0000",
+ "name": "MEGATON MUSASHI W: WIRED Standard Edition",
+ "publisher": "LEVEL5",
+ "released": "20240424",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D152798E91A87AE7",
+   "version": "3.2.3",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "RSS 100% (720p HH, 1080p D)",
+    "RSS 83.3% (600p HH, 900p D)",
+    "Health Not Decrease",
+    "Health Not Decrease OFF",
+    "One Hit Kill",
+    "One Hit Kill OFF",
+    "Money/Credit 1000000",
+    "Inf Max Health/HP",
+    "Inf Max Boost",
+    "Inf Max TP",
+    "Ace Pilot Coin 1000000",
+    "Ace Pilot Coin 1",
+    "Recycle percentage 99",
+    "Max Item Use 999",
+    "Max Item Use 0ff"
+   ]
+  },
+  {
+   "id": "B64B9654A7CA59DA",
+   "version": "3.0.0a",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Disable DR - RRS 720p",
+    "Disable DR - RRS 1080p",
+    "Enable DR",
+    "RRS 720p",
+    "RRS 1080p",
+    "Default RRS (600p HH, 900p D)",
+    "hp always full",
+    "ohk",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "0D28F064B3A5D030",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Disable DR - RRS 720p",
+    "Disable DR - RRS 1080p",
+    "Enable DR",
+    "RRS 720p",
+    "RRS 1080p",
+    "Default RRS (600p HH, 900p D)"
+   ]
+  },
+  {
+   "id": "FF46A0C56BAD0A32",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "RSS 100% (720p HH, 1080p D)",
+    "Default RSS 83.3% (600p HH, 900p D)"
+   ]
+  }
+ ]
+}

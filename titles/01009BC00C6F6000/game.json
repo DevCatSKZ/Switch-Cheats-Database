@@ -1,0 +1,29 @@
+{
+ "id": "01009BC00C6F6000",
+ "name": "Atelier Totori ~The Adventurer of Arland~ DX",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20181204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4FD4BFE66C5353D4",
+   "version": "1.0.1",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Infinite Money",
+    "99 x Magic Grass Available Infinite",
+    "99 x Magic Grass B Aromatic Available Infinite",
+    "99 x Fest A  Available infinite",
+    "99 xMandra Root E Available infinite",
+    "99 xPhlogiston E Available infinite",
+    "99 x Serenity Flower E Available infinite",
+    "99 x Globe Sphere E Available infinite",
+    "99 x Forgotten Bone D Available infinite",
+    "99 x Puniball E Available infinite",
+    "99 x Audras Tail C Available infinite",
+    "99 x Original Gem S Available infinite"
+   ]
+  }
+ ]
+}

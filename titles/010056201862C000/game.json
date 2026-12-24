@@ -1,0 +1,28 @@
+{
+ "id": "010056201862C000",
+ "name": "Touhou Shoujo Tale of Beautiful Memories",
+ "publisher": "Mediascape",
+ "released": "20220928",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CD285F66D73ED5D4",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf FSP",
+    "Inf HP (1P)",
+    "Inf SP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf SP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf SP (3P)",
+    "Max Status (3P)"
+   ]
+  }
+ ]
+}

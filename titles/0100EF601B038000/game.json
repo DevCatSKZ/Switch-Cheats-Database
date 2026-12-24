@@ -1,0 +1,47 @@
+{
+ "id": "0100EF601B038000",
+ "name": "Drova",
+ "publisher": "Deck 13",
+ "released": "20241015",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "33C1E9D597634BE7",
+   "version": "1.01",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp no dec",
+    "ohk",
+    "For info",
+    "exp",
+    "coin",
+    "hp",
+    "qty",
+    "end",
+    "Off enable",
+    "stm",
+    "focus 100"
+   ]
+  },
+  {
+   "id": "C16D7043D9BEE9E0",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "master",
+    "HP",
+    "Focus",
+    "Stamina",
+    "Inf Ammo",
+    "Inf Sortcut",
+    "Learning Points",
+    "Money Max",
+    "Items Max",
+    "Exp Max"
+   ]
+  }
+ ]
+}

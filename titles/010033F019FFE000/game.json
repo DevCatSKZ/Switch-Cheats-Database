@@ -1,0 +1,33 @@
+{
+ "id": "010033F019FFE000",
+ "name": "Spirit of the Island",
+ "publisher": "Plug In Digital",
+ "released": "20231019",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "F463E25D812EA801",
+   "version": "1.3.7.1",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Stamina",
+    "Infinite durability tools",
+    "No need food, water or sleep",
+    "Money 8888",
+    "Money Multiplier 4x",
+    "Money Multiplier 8x",
+    "Money Multiplier 16x",
+    "EXP Multiplier 2x",
+    "EXP Multiplier 4x",
+    "EXP Multiplier 8x",
+    "888x on Item Pick-up",
+    "888x Quick Slot 9",
+    "Item Pick-up Multiplier 4x",
+    "Item Pick-up Multiplier 8x",
+    "Off code (after cheat disable)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "01008E401E6D0000",
+ "name": "The Smurfs – Dreams",
+ "publisher": "Microids",
+ "released": "20241024",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C124FFD193F533B4",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "01# moonjump (Hold B)",
+    "02# Invincible (L For Off)",
+    "03# Sarsaparilla Multiplier"
+   ]
+  }
+ ]
+}

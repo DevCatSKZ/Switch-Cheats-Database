@@ -1,0 +1,22 @@
+{
+ "id": "010028801AFE8000",
+ "name": "Super Trunko Go",
+ "publisher": "Dolores Ent.",
+ "released": "20230427",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2A4C1E3F532C3A46",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

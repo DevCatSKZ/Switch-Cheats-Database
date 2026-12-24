@@ -1,0 +1,19 @@
+{
+ "id": "0100E5D00CC0C000",
+ "name": "Unravel Two",
+ "publisher": "Electronic Arts",
+ "released": "20190322",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F04D4FE8BF580369",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Moon Jump Both\\Red Jericoss",
+    "*Moon Jum 2 Both\\Red"
+   ]
+  }
+ ]
+}

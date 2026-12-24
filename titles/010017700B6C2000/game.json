@@ -1,0 +1,67 @@
+{
+ "id": "010017700B6C2000",
+ "name": "New Super Lucky's Tale",
+ "publisher": "Playful",
+ "released": "20191108",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "14872049185C584C",
+   "version": "1.5.9",
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "01# Inf hearts",
+    "02# Infinte Lives",
+    "03# Infinite jump(on)",
+    "Infinite Jump(off)",
+    "04# Enable - cant die - ignore hearts",
+    "Disable - cant die - ignore hearts",
+    "05# 300 coins",
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (A)",
+    "30 FPS (Default, A)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "05# No damage also for enemy (On)",
+    "07# Infinite Hearts",
+    "06# Invulnerable *partially*",
+    "05# No damage also for enemy (Off)"
+   ]
+  },
+  {
+   "id": "9ACB46936749F543",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Invulnerable",
+    "Infinte Lives",
+    "cant die - ignore hearts",
+    "Disable cant die code",
+    "02# Infinite jump(on)",
+    "02# Infinite Jump(off)",
+    "nfinte Lives",
+    "Infinite Hearts",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "9BA7F3602D21694F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60FPS",
+    "30FPS"
+   ]
+  }
+ ]
+}

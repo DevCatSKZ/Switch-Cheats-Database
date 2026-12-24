@@ -1,0 +1,31 @@
+{
+ "id": "0100041018810000",
+ "name": "WRC Generations – The Official Game",
+ "publisher": "Nacon",
+ "released": "20221226",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "52EBCD6C4FA2E4E1",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  },
+  {
+   "id": "80329F07550C8B54",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS A",
+    "30 FPS (Default A)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "01007EE011116000",
+ "name": "SNK GALS' FIGHTERS",
+ "publisher": "SNK",
+ "released": "20200429",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3E4F4D748B244C82",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Super",
+    "CPU No Super",
+    "Infinite Time"
+   ]
+  }
+ ]
+}

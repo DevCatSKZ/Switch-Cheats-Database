@@ -1,0 +1,25 @@
+{
+ "id": "01003DC0144B6000",
+ "name": "Outer Wilds",
+ "publisher": "Annapurna Interactive",
+ "released": "20231207",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "CD9AF768102ED946",
+   "version": "1.1.15.1027",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Timer Freeze",
+    "Timer Freeze off",
+    "Fuel Inf",
+    "Fuel Inf off",
+    "Jetpack Inf",
+    "Jetpack Inf off",
+    "O2 Inf",
+    "O2 Inf off"
+   ]
+  }
+ ]
+}

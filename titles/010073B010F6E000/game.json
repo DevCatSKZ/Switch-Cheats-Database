@@ -1,0 +1,37 @@
+{
+ "id": "010073B010F6E000",
+ "name": "Blue Fire",
+ "publisher": "Graffiti Games",
+ "released": "20210204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0DADAD91306AD865",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Moon Jump",
+    "Walk Through Walls (Hold R)",
+    "Motion Speed Up",
+    "Inf Life",
+    "Inf SP",
+    "Max Coin"
+   ]
+  },
+  {
+   "id": "B4294CC08D3D1358",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Coin",
+    "Inf SP",
+    "Speed Up",
+    "Moon Jump",
+    "Inf Life"
+   ]
+  }
+ ]
+}

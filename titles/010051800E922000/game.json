@@ -1,0 +1,29 @@
+{
+ "id": "010051800E922000",
+ "name": "The Dark Crystal: Age of Resistance Tactics",
+ "publisher": "BonusXP",
+ "released": "20200204",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "01744DBED078494C",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "pearls x 100k after battle",
+    "get 10k xp after battle",
+    "deactivate pearls cheat",
+    "deactivate xp cheat",
+    "xp multiplier x33",
+    "xp multiplier x3",
+    "pearls multiplier x1k",
+    "xp multiplier x9",
+    "pearls multiplier x10k",
+    "xp multiplier x5",
+    "deactivate xp cheat",
+    "pearls multiplier x100k"
+   ]
+  }
+ ]
+}

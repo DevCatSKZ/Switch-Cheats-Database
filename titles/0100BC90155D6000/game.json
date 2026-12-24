@@ -1,0 +1,34 @@
+{
+ "id": "0100BC90155D6000",
+ "name": "Armed Emeth",
+ "publisher": "KEMCO",
+ "released": "20210902",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DE50B82CDF502241",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Max Status (1P)",
+    "Inf HP Robo (1P)",
+    "Max Status Robo (1P)",
+    "Inf HP (2P)",
+    "Max Status (2P)",
+    "Inf HP Robo (2P)",
+    "Max Status Robo (2P)",
+    "Inf HP (3P)",
+    "Max Status (3P)",
+    "Inf HP Robo (3P)",
+    "Max Status Robo (3P)",
+    "Inf HP (4P)",
+    "Max Status (4P)",
+    "Inf HP Robo (4P)",
+    "Max Status Robo (4P)",
+    "To activate the code, press the plus button during the battle."
+   ]
+  }
+ ]
+}

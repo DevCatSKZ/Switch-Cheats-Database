@@ -1,0 +1,29 @@
+{
+ "id": "0100926017E00000",
+ "name": "Tristia: Restore",
+ "publisher": "工画堂スタジオ",
+ "released": "20230119",
+ "regions": "JP/KR",
+ "builds": [
+  {
+   "id": "302704F1B073434D",
+   "version": "1.1.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "№ 1. Zero Upgrade Fee",
+    "№ 2. Badge does not decrease",
+    "№ 3. Orders no Time Limit",
+    "№ 4. Slower Arrow in Solar Furnace MiniGame",
+    "№ 5. Speed up Solar Furnace",
+    "№ 6. Speed up E-Stove",
+    "№ 7. Speed up Stuka",
+    "№ 8. Speed up Tenzan",
+    "№ 9. Success in Tenzan MiniGame",
+    "№10. Success in S-Impact MiniGame",
+    "№11. Freeze Stage Timer (Press ←)",
+    "№12. Resume Stage Timer (Press →)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "01001DC025BC4000",
+ "name": "Toy Story 3 Complete Edition",
+ "publisher": "Atari",
+ "released": "20261015",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3A63DC1CE2605EC8",
+   "version": "1.0.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Infinite health",
+    "Infinite health off",
+    "  Moon jump (hold ZL+B)",
+    "Infinite double jump",
+    "Infinite double jump off",
+    "Coins 9999",
+    "Balls 9999",
+    "For info",
+    "coins, balls, completed challange count and others",
+    "For info end"
+   ]
+  }
+ ]
+}

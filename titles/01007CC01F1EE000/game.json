@@ -1,0 +1,21 @@
+{
+ "id": "01007CC01F1EE000",
+ "name": "Yet Another Zombie Survivors",
+ "publisher": "Awesome Games",
+ "released": "20261030",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7962A26B5EAA9252",
+   "version": "1.0.1b",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Health full (ZL)",
+    "Level up ready (ZR)",
+    "Experience x4",
+    "SkillPoint no dec"
+   ]
+  }
+ ]
+}

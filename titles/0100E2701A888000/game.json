@@ -1,0 +1,23 @@
+{
+ "id": "0100E2701A888000",
+ "name": "Trine 5: A Clockwork Conspiracy",
+ "publisher": "THQ Nordic",
+ "released": "20230831",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F07A9720693BE506",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "hover",
+    "hover",
+    " hover   mj",
+    "hp full",
+    "inf live",
+    "Off enable"
+   ]
+  }
+ ]
+}

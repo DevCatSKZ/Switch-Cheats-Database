@@ -1,0 +1,24 @@
+{
+ "id": "01009E6014F18000",
+ "name": "Haunted Dawn: The Zombie Apocalypse",
+ "publisher": "TROOOZE",
+ "released": "20210603",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "62DDB75AFC960446",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "(1) Weaken Enemies' Attack",
+    "(2) Free of Charge in Shop",
+    "(3) No Reduction for Ammo",
+    "Restore (1)-(3)",
+    "rapid fire",
+    "zombi no attack",
+    "inf health"
+   ]
+  }
+ ]
+}

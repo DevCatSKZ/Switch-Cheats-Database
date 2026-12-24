@@ -1,0 +1,22 @@
+{
+ "id": "01004AC002B40000",
+ "name": "ACA NeoGeo: Art of Fighting 3",
+ "publisher": "HAMSTER",
+ "released": "20171102",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "54E692ACAA5F84E6",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Power",
+    "P2 NO HP",
+    "P2 NO Power",
+    "hitanywhere"
+   ]
+  }
+ ]
+}

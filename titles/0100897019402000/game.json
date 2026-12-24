@@ -1,0 +1,23 @@
+{
+ "id": "0100897019402000",
+ "name": "Intrepid Izzy",
+ "publisher": "Ratalaika Games",
+ "released": "20221202",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4A242ED7F31DB4F6",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Jump(ZL+B)",
+    "Moving speed{ZR)",
+    "Heart",
+    "energy cao",
+    "Heart",
+    "Moving speedZR)"
+   ]
+  }
+ ]
+}

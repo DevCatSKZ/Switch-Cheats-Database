@@ -1,0 +1,24 @@
+{
+ "id": "01000D9007C28000",
+ "name": "Cave Story+",
+ "publisher": "Pikii",
+ "released": "20180208",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "46FBE5279DB0511B",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold A)",
+    "Walk Through Walls:(Hold ZL)",
+    "Invincible",
+    "Inf Heart",
+    "Max Heart",
+    "Max Air",
+    "Inf Missile"
+   ]
+  }
+ ]
+}

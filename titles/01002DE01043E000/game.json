@@ -1,0 +1,19 @@
+{
+ "id": "01002DE01043E000",
+ "name": "Stela",
+ "publisher": "Skybox Labs",
+ "released": "20200313",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7ACA9116672A7795",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up (Push ZL)"
+   ]
+  }
+ ]
+}

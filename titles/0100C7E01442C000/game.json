@@ -1,0 +1,20 @@
+{
+ "id": "0100C7E01442C000",
+ "name": "Shieldwall Chronicles: Swords of the North",
+ "publisher": "Silesia Games",
+ "released": "20210610",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F822B545F3B71A4E",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "1) No deduction for Player Cash",
+    "2) Units gain XP boost",
+    "Restore Everything"
+   ]
+  }
+ ]
+}

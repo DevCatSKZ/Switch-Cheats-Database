@@ -1,0 +1,53 @@
+{
+ "id": "01008C800E654000",
+ "name": "Gunvolt Chronicles Luminous Avenger iX - Retail Version",
+ "publisher": "Inti Creates",
+ "released": "20190926",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9E70F504EFE74A5B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "9E885A66C9CA0DE1",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Money x4",
+    "Money x8",
+    "Inf Money",
+    "Exp x4",
+    "Exp x8",
+    "Exp x16",
+    "Inf Life",
+    "Inf SP",
+    "Inf Energy",
+    "Inf Battery"
+   ]
+  },
+  {
+   "id": "E90D985D706DF59F",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "bullits",
+    "Sp",
+    "Energy",
+    "Beats Hit - RSC set to 1000.0",
+    "Inf Life",
+    "Inf bullets",
+    "Inf Sp",
+    "Inf Energy"
+   ]
+  }
+ ]
+}

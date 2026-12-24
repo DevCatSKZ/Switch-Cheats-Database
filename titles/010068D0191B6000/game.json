@@ -1,0 +1,29 @@
+{
+ "id": "010068D0191B6000",
+ "name": "Jack Move",
+ "publisher": "HYPETRAIN DIGITAL",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "864A25AD21856649",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Master Code (include shared functions)",
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Inf. Money (After Combat)",
+    "#02. Inf. Ram Slots",
+    "#03. 0 Threat Level",
+    "#04. Inf. HP",
+    "#05. One-Hit-Kill",
+    "#06. Inf. Data",
+    "#07. Fast Jack Move Gauge",
+    "MASTER CODE (INCLUDE SHARED FUNCTIONS)",
+    "MASTER CODE (INCLUDE SHARED FUNCTIONS)",
+    "Master Code (include shared functions)"
+   ]
+  }
+ ]
+}

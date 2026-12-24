@@ -1,0 +1,48 @@
+{
+ "id": "0100D560102C8000",
+ "name": "BioShock Infinite: Legacy Edition",
+ "publisher": "2K",
+ "released": "20200529",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "D970FE74DB19F121",
+   "version": "1.0.3",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "get money 16x",
+    "free vending machine purchases",
+    "money",
+    "money max",
+    "inf. ammo",
+    "inf. hp",
+    "mana used no dec",
+    "inf. mana",
+    "inf. Shield",
+    "pspmaster on 2026.12.16"
+   ]
+  },
+  {
+   "id": "48681F1D90704F6C",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# Max Health",
+    "02# Max Silver",
+    "03# Max Salt",
+    "04# Speed x4 (press Left)",
+    "05# Speed x4 (press Right)",
+    "06# Jump Height x1 (press down)",
+    "07# Jump Height x2 (press up)",
+    "08# Inf Broadsider Pistol Ammo",
+    "09# Inf Barnstormer RPG Ammo",
+    "10# Max Lockpicks",
+    "11# Max Shield",
+    "12# Max Healthkits"
+   ]
+  }
+ ]
+}

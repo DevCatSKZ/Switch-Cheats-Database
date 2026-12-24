@@ -1,0 +1,19 @@
+{
+ "id": "0100409016490000",
+ "name": "Omen of Sorrow",
+ "publisher": "eastasiasoft",
+ "released": "20230323",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "7A209CDC777FA2A5",
+   "version": "1.14.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp1 1000",
+    "hp2 0"
+   ]
+  }
+ ]
+}

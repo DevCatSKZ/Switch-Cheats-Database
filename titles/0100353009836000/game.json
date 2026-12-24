@@ -1,0 +1,19 @@
+{
+ "id": "0100353009836000",
+ "name": "Arcade Archives THE LEGEND OF KAGE",
+ "publisher": "HAMSTER",
+ "released": "20191010",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "2BDB81F455CDD65F",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "P1 Lives unlimited",
+    "P2 Lives unlimited"
+   ]
+  }
+ ]
+}

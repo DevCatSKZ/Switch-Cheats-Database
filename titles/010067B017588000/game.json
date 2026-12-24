@@ -1,0 +1,20 @@
+{
+ "id": "010067B017588000",
+ "name": "Endless Ocean™ Luminous",
+ "publisher": "Nintendo",
+ "released": "20240502",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A2FA3E8184E6D4C4",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Rank",
+    "Max Gold",
+    "Speed Up (Hold:B)"
+   ]
+  }
+ ]
+}

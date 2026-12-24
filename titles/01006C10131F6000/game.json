@@ -1,0 +1,31 @@
+{
+ "id": "01006C10131F6000",
+ "name": "Pumpkin Jack",
+ "publisher": "Headup Games",
+ "released": "20201023",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0F73F1D52820F90B",
+   "version": "1.4.4",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "EE24CC35BE30E682",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Speed Up"
+   ]
+  }
+ ]
+}

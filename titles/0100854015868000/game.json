@@ -1,0 +1,21 @@
+{
+ "id": "0100854015868000",
+ "name": "STAR WARS™: Knights of the Old Republic™",
+ "publisher": "Aspyr",
+ "released": "20211111",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5E0C4D84FC20AA7E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ZL+X 96 Attributes",
+    "ZL+X 26 Skill Points",
+    "Infinite Health",
+    "999999 Credits"
+   ]
+  }
+ ]
+}

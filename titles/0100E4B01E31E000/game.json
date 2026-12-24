@@ -1,0 +1,31 @@
+{
+ "id": "0100E4B01E31E000",
+ "name": "Söldner-X: Himmelsstürmer",
+ "publisher": "eastasiasoft",
+ "released": "20251003",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "42273507CFAA0D74",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": "Optantic ",
+   "names": [
+    "Infinite HP",
+    "Infinite Weapon",
+    "Chain Full",
+    "Max Power",
+    "Begin with Invincibility",
+    "Have All Main Weapons",
+    "Infinite Rocket Bullets",
+    "Infinite Shock Wave",
+    "Score x9",
+    "20 credits",
+    "life 5",
+    "health",
+    "weapon",
+    "Off enable"
+   ]
+  }
+ ]
+}

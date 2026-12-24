@@ -1,0 +1,53 @@
+{
+ "id": "01004E90149AA000",
+ "name": "Azure Striker GUNVOLT 3",
+ "publisher": "Inti Creates",
+ "released": "20220728",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5997FEF7E3BBB649",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Sword Attack 999 1 hit ko",
+    "9999 Kudos",
+    "Max Jump Height 2x",
+    "X Skill No Cooldown",
+    "Fetters Gauge 400 Percent",
+    "HP hold LStick get hit to KO Self"
+   ]
+  },
+  {
+   "id": "85F9A8A560428AEA",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP hold LStick get hit to die on Last Boss",
+    "Gunvolt Bar 300 Percent",
+    "X Skill No Cooldown",
+    "9999 Kudos"
+   ]
+  },
+  {
+   "id": "F0CFD7525A606642",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf HP hold LStick get hit to die on Last Boss",
+    "Gunvolt Bar 300 Percent",
+    "X Skill No Cooldown",
+    "9999 Kudos",
+    "Sword Attack 999 1 hit ko",
+    "9999 Kudos",
+    "Max Jump Height 2x",
+    "X Skill No Cooldown",
+    "Fetters Gauge 400 Percent",
+    "HP hold LStick get hit to KO Self"
+   ]
+  }
+ ]
+}

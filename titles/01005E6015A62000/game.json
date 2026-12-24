@@ -1,0 +1,19 @@
+{
+ "id": "01005E6015A62000",
+ "name": "Mindcell",
+ "publisher": "VenomizedArt",
+ "released": "20210915",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E5C27A92E788774D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

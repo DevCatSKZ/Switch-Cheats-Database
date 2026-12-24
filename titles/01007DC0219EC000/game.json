@@ -1,0 +1,20 @@
+{
+ "id": "01007DC0219EC000",
+ "name": "Strike Force Heroes",
+ "publisher": "IndieArk",
+ "released": "20251106",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4BC8E672AB936554",
+   "version": "1.28",
+   "cheats": 3,
+   "credits": "Strike Force Heroes 1.28 TID: 01007DC0219EC000 BID: 4BC8E672AB936554",
+   "names": [
+    "ammo no dec",
+    "hp full",
+    "Off enable"
+   ]
+  }
+ ]
+}

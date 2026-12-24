@@ -1,0 +1,29 @@
+{
+ "id": "0100E6402080A000",
+ "name": "Spirit Valor",
+ "publisher": "KEMCO",
+ "released": "20250404",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4BD702EB47F810B2",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "hp fill",
+    "mp fill",
+    "one hit kill",
+    "coins 1m",
+    "qty 88",
+    "spellstone 99",
+    "mana fragments 10k",
+    "For info",
+    " hp fill on hit for all",
+    "hp read",
+    "end",
+    "Off enable"
+   ]
+  }
+ ]
+}

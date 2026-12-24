@@ -1,0 +1,21 @@
+{
+ "id": "01005E500E528000",
+ "name": "TRANSFORMERS: BATTLEGROUNDS",
+ "publisher": "Outright Games",
+ "released": "20201023",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "28F6C06633F0534B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hold B no damage, hold A Instant dead",
+    "Max Gesture Point",
+    "Play as Nemesis Prime",
+    "Play as Goldfire Bumblebee"
+   ]
+  }
+ ]
+}

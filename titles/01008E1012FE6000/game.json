@@ -1,0 +1,20 @@
+{
+ "id": "01008E1012FE6000",
+ "name": "Apple Slash 1",
+ "publisher": "Ratalaika Games",
+ "released": "20210730",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "00F4A58101E98447",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "hp",
+    "coin"
+   ]
+  }
+ ]
+}

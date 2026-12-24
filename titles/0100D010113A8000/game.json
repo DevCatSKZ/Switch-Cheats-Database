@@ -1,0 +1,45 @@
+{
+ "id": "0100D010113A8000",
+ "name": "Void Bastards",
+ "publisher": "Humble Games",
+ "released": "20200507",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "2AE8719F2962C94E",
+   "version": "2.0.24.267",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Max Health",
+    "Inf Health",
+    "Moon Jump",
+    "Speed UP",
+    "Inf Oxygen",
+    "Inf Ammo",
+    "Inf. Fuel",
+    "Inf. Food",
+    "Inf. Merits",
+    "Inf. Warp Keys",
+    "Inf. Torpedoes",
+    "Inf. Heart Starters",
+    "Inf. Crafting Materials",
+    "Inf. Ammo"
+   ]
+  },
+  {
+   "id": "27901A8FE21DFF42",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max Health",
+    "Inf Health",
+    "Moon Jump",
+    "Speed UP",
+    "Inf Oxygen",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

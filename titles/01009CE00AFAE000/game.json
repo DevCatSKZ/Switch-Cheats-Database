@@ -1,0 +1,33 @@
+{
+ "id": "01009CE00AFAE000",
+ "name": "ACA NEOGEO METAL SLUG 4",
+ "publisher": "HAMSTER",
+ "released": "20180809",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F6B3ABA9CCF21914",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Ammo",
+    "P1 Infinite Bombs",
+    "P2 Infinite Lives",
+    "P2 Infinite Ammo",
+    "P2 Infinite Bombs"
+   ]
+  },
+  {
+   "id": "BB57E52F01EBE5E8",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible"
+   ]
+  }
+ ]
+}

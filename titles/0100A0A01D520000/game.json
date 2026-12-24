@@ -1,0 +1,24 @@
+{
+ "id": "0100A0A01D520000",
+ "name": "Snow Bros. Wonderland",
+ "publisher": "TATSUJIN",
+ "released": "20241128",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "19A8A4E8372DEF43",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "hp",
+    "stamina",
+    "free",
+    " moonjump",
+    "hp 9",
+    "Off enable"
+   ]
+  }
+ ]
+}

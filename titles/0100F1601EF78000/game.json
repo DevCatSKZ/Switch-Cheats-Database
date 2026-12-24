@@ -1,0 +1,53 @@
+{
+ "id": "0100F1601EF78000",
+ "name": "UFO Robot Grendizer - The Feast of the Wolves",
+ "publisher": "Microids",
+ "released": "20241010",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "848AF40012A27078",
+   "version": "1.2",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "630p Overall Resolution (Handheld's Default)",
+    "720p Overall Resolution",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  },
+  {
+   "id": "DA191FE408D39038",
+   "version": "1.1",
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp",
+    "hp",
+    "hp ohk",
+    "ohk off",
+    "have 9999",
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "630p Overall Resolution (Handheld's Default)",
+    "720p Overall Resolution",
+    "810p Overall Resolution",
+    "900p Overall Resolution (Docked's Default)",
+    "1080p Overall Resolution"
+   ]
+  }
+ ]
+}

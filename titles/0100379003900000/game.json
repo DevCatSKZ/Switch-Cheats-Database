@@ -1,0 +1,33 @@
+{
+ "id": "0100379003900000",
+ "name": "ACA NeoGeo: Blues Journey",
+ "publisher": "HAMSTER",
+ "released": "20170907",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7F38079D766279AA",
+   "version": "1.0.0",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Lives",
+    "P1 Infinite Roses",
+    "P1 Invincible",
+    "P2 Infinite HP",
+    "P2 Infinite Lives",
+    "P2 Infinite Roses",
+    "P2 Invincible",
+    "P2 Infinite Lives",
+    "P2 Infinite HP",
+    "P1 Invincible",
+    "P2 Invincible",
+    "P1 Infinite Roses",
+    "P1 Infinite HP",
+    "P2 Infinite Roses",
+    "P1 Infinite Lives"
+   ]
+  }
+ ]
+}

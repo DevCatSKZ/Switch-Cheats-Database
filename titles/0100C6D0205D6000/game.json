@@ -1,0 +1,20 @@
+{
+ "id": "0100C6D0205D6000",
+ "name": "Fuga: Melodies of Steel 3",
+ "publisher": "CyberConnect2",
+ "released": "20250529",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F9E6937C6BE4BEEB",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp",
+    "sp",
+    "Off enable"
+   ]
+  }
+ ]
+}

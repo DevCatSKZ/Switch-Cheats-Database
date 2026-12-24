@@ -1,0 +1,38 @@
+{
+ "id": "0100CFA0111C8000",
+ "name": "Gods Will Fall",
+ "publisher": "PLAION",
+ "released": "20210128",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2C22089ABC14264F",
+   "version": "1.0.4",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "1BF7BE722958394B",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up (Hold L)",
+    "Inf Vigour"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "05450B00BA020000",
+ "name": "AM2R - Another Metroid 2 Remake",
+ "publisher": "DoctorM64 (fan project)",
+ "released": "20160806",
+ "regions": "Homebrew",
+ "builds": [
+  {
+   "id": "0F82A87C62E47F6E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "inf heath",
+    "999 missile",
+    "99 s misile",
+    "99 bomb"
+   ]
+  }
+ ]
+}

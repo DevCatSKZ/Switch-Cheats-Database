@@ -1,0 +1,40 @@
+{
+ "id": "010026800EA0A000",
+ "name": "DRAGON QUEST® XI S: Echoes of an Elusive Age – Definitive Edition",
+ "publisher": "SQUARE ENIX",
+ "released": null,
+ "regions": null,
+ "builds": [
+  {
+   "id": "A7578001B492C202",
+   "version": null,
+   "cheats": 23,
+   "credits": "Falo",
+   "names": [
+    "Open Status to gain Max EXP (on)",
+    "Open Status to gain Max EXP (off)",
+    "Open Skill Window to Gain 99 Skill points (on)",
+    "Open Skill Window to Gain 99 Skill points (off)",
+    "Gold never decreases",
+    "Gold increases instead of decrease",
+    "Gold changes like normal",
+    "Unlimited MP (Player & Monster) (on)",
+    "Unlimited MP (Player & Monster) (off)",
+    "Trial Level Limit Default",
+    "Trial Level Limit 999",
+    "Obtain 1x Gold",
+    "Obtain 2x Gold",
+    "Obtain 4x Gold",
+    "Obtain 8x Gold",
+    "Obtain 16x Gold",
+    "Obtain 32x Gold",
+    "Obtain 1x Exp",
+    "Obtain 2x Exp",
+    "Obtain 4x Exp",
+    "Obtain 8x Exp",
+    "Obtain 16x Exp",
+    "Obtain 32x Exp"
+   ]
+  }
+ ]
+}

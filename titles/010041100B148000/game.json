@@ -1,0 +1,31 @@
+{
+ "id": "010041100B148000",
+ "name": "Pinstripe!",
+ "publisher": "Serenity Forge",
+ "released": "20181025",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "802040931B870548",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Life",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "99576DD9532D5D47",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Invincible"
+   ]
+  }
+ ]
+}

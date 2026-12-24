@@ -1,0 +1,24 @@
+{
+ "id": "01001D200BCC4000",
+ "name": "Forager",
+ "publisher": "Humble Games .",
+ "released": "20190730",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B3F0E741DBE41BF5",
+   "version": "4.1.3",
+   "cheats": 7,
+   "credits": "Eiffel2018",
+   "names": [
+    "10x EXP",
+    "5x Damage",
+    "item no reduce",
+    "Money no reduce",
+    "Created by Eiffel2018, enjoy!",
+    "Item no Reduce",
+    "Money no Reduce"
+   ]
+  }
+ ]
+}

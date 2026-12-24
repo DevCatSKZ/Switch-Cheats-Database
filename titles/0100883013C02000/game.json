@@ -1,0 +1,29 @@
+{
+ "id": "0100883013C02000",
+ "name": "Dat Gaem",
+ "publisher": "Ultimate Games",
+ "released": "20210226",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4EBE7F075346A64E",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf MP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf MP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf MP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Inf MP (4P)",
+    "Max Status (4P)"
+   ]
+  }
+ ]
+}

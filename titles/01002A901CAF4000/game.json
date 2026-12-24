@@ -1,0 +1,21 @@
+{
+ "id": "01002A901CAF4000",
+ "name": "Low Story",
+ "publisher": "Dolores Ent.",
+ "released": "20231116",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "733CC1A11A7D0D78",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    " mj",
+    "hp full ohk",
+    "disable ohk",
+    "disable hp full"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010065D012FA0000",
+ "name": "Azur Lane: Crosswave",
+ "publisher": "Idea Factory",
+ "released": "20210216",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "8003A997EAAD2A11",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max Status"
+   ]
+  }
+ ]
+}

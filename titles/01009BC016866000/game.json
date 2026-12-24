@@ -1,0 +1,19 @@
+{
+ "id": "01009BC016866000",
+ "name": "Scarlet Hood and the Wicked Wood",
+ "publisher": "Headup Games",
+ "released": "20220414",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EAF244798CB7A240",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Hearts and Stamina don't decrease",
+    "Hearts and Stamina don't decrease off"
+   ]
+  }
+ ]
+}

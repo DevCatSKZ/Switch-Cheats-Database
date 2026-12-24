@@ -1,0 +1,25 @@
+{
+ "id": "0100307004B4C000",
+ "name": "Flinthook",
+ "publisher": "Tribute Games",
+ "released": "20180309",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "6CB9AA4D4E880356",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Shield",
+    "Max Coin",
+    "Max EXP",
+    "Inf Slow",
+    "Max Black Coin",
+    "Moon Jump",
+    "Invincible"
+   ]
+  }
+ ]
+}

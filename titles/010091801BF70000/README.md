@@ -1,0 +1,22 @@
+# Roots of Pacha
+
+**Title ID:** `010091801BF70000` · **Publisher:** Soda Den · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `4BD980379C105B5E` | ? | 4 | [cheats/4BD980379C105B5E.txt](cheats/4BD980379C105B5E.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 4BD980379C105B5E
+
+Credits: YinniY
+
+<details><summary>4 cheats</summary>
+
+- ZL 255 item
+- ohk
+- stm
+- Off enable
+
+</details>

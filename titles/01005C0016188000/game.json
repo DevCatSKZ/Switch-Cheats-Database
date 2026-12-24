@@ -1,0 +1,26 @@
+{
+ "id": "01005C0016188000",
+ "name": "Shieldmaiden: Remix Edition",
+ "publisher": "Nuuvem",
+ "released": "20230105",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "81BC80747439C04C",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "master code",
+    "One hit kill",
+    "Moon Jump",
+    "ZL hover",
+    "God mode",
+    "One hit kill off",
+    "MASTER CODE",
+    "MASTER CODE",
+    "master code"
+   ]
+  }
+ ]
+}

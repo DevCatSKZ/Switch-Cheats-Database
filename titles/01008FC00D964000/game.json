@@ -1,0 +1,52 @@
+{
+ "id": "01008FC00D964000",
+ "name": "SAMURAI SPIRITS",
+ "publisher": "SNK",
+ "released": "20191212",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "0670FFE5088A2139",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hitanywhere",
+    "1P Inf HP",
+    "1P Inf Anger Gauge ( Push - )"
+   ]
+  },
+  {
+   "id": "5483793EB35775A1",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 HP FULL",
+    "P1 have Anger Gauge ( Push - )",
+    "P1 Inf Anger Gauge Full ( Push - )",
+    "P2 one hit kill",
+    "P2 Anger Gauge won't fill up",
+    "P1 HP FULL v2"
+   ]
+  },
+  {
+   "id": "AD27E9B20590843A",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "P1 Combo Max by Get"
+   ]
+  },
+  {
+   "id": "EC6D3FE35366BFEE",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hitanywhere"
+   ]
+  }
+ ]
+}

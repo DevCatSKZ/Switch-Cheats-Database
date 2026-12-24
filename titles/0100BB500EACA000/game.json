@@ -1,0 +1,20 @@
+{
+ "id": "0100BB500EACA000",
+ "name": "STAR WARS™ Jedi Knight II: Jedi Outcast™",
+ "publisher": "Aspyr",
+ "released": "20190924",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FA0405385B531FCF",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Ammo",
+    "Infinite Ammo"
+   ]
+  }
+ ]
+}

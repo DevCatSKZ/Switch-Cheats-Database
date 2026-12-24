@@ -1,0 +1,98 @@
+{
+ "id": "010026300BA4A000",
+ "name": "Slay the Spire",
+ "publisher": "Humble Games .",
+ "released": "20190606",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "334AB8BB31621C07",
+   "version": "2.2.1",
+   "cheats": 4,
+   "credits": "jhmiller",
+   "names": [
+    "HP 99 by jhmiller",
+    "Money 9999 by jhmiller",
+    "Armor 999 by jhmiller",
+    "Energy 99 by jhmiller"
+   ]
+  },
+  {
+   "id": "0F3B375B8E9518C9",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Lock 1000 Gold",
+    "Lock 100 HP",
+    "99999 Gold",
+    "Invincibility",
+    "Max HP"
+   ]
+  },
+  {
+   "id": "21D02E7D96188CF4",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "99999 Gold",
+    "Max HP",
+    "Invincibility"
+   ]
+  },
+  {
+   "id": "678A5068B1DB8450",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Money 99999",
+    "Max HP 999",
+    "HP does not decrease"
+   ]
+  },
+  {
+   "id": "A38237A9BFEF6131",
+   "version": null,
+   "cheats": 5,
+   "credits": "Snakes",
+   "names": [
+    "99 Energy",
+    "99,999 Money",
+    "999 HP",
+    "99 Armor",
+    "Made by Snakes"
+   ]
+  },
+  {
+   "id": "C7FF904FC4340565",
+   "version": null,
+   "cheats": 11,
+   "credits": "Lexi Bingus",
+   "names": [
+    "500 Gold",
+    "999 Gold",
+    "9999 Gold",
+    "Money does not decrease",
+    "Money increased 10 times",
+    "Unlimited Fee",
+    "No harm to me",
+    "Damage to enemies doubled",
+    "5 times the damage to the enemy",
+    "Damage to enemies 100 times",
+    "Unlimited card deletion in the store"
+   ]
+  },
+  {
+   "id": "F1496A8D2EFFC1D2",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf. HP 999",
+    "Money 99,999"
+   ]
+  }
+ ]
+}

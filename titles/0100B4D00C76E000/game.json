@@ -1,0 +1,21 @@
+{
+ "id": "0100B4D00C76E000",
+ "name": "JUMANJI: The Video Game",
+ "publisher": "Outright Games",
+ "released": "20191108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "54E9C7460334EEB4",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "99 Charge",
+    "Infinite Health",
+    "Infinite Health",
+    "Infinite Health"
+   ]
+  }
+ ]
+}

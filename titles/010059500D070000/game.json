@@ -1,0 +1,44 @@
+{
+ "id": "010059500D070000",
+ "name": "Lapis x Labyrinth",
+ "publisher": "NIS America",
+ "released": "20190528",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7AA99F168BBE05DE",
+   "version": null,
+   "cheats": 27,
+   "credits": null,
+   "names": [
+    "inf 6",
+    "inf 4",
+    "inf 5",
+    "inf 1",
+    "inf 2",
+    "inf",
+    "hp5",
+    "hp4",
+    "hp3",
+    "inf 3",
+    "hp2",
+    "hp1",
+    "hp",
+    "Infinite HP",
+    "Infinite HP 2",
+    "Infinite HP 3",
+    "Infinite HP 4",
+    "Infinite HP 5",
+    "Infinite HP 6",
+    "Infinite HP 7",
+    "Infinite HP 8",
+    "Infinite HP 9",
+    "Infinite HP 10",
+    "Infinite HP 11",
+    "Infinite HP 12",
+    "Infinite HP 13",
+    "Infinite HP 14"
+   ]
+  }
+ ]
+}

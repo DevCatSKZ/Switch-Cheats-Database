@@ -1,0 +1,80 @@
+{
+ "id": "01006AE02236C000",
+ "name": "Double Dragon Revive",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20251023",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "43B775EC81DB2B63",
+   "version": "1.30",
+   "cheats": 13,
+   "credits": "ranma99vn，pspmaster",
+   "names": [
+    "master code",
+    "hp inf",
+    "finish blow available",
+    "combo x10",
+    "score x3",
+    "score x5",
+    "speed x1.25",
+    "speed x1.5",
+    "speed x2",
+    "damage x3",
+    "damage x5",
+    "ohk",
+    "master code"
+   ]
+  },
+  {
+   "id": "DBD5C9EC799E65A9",
+   "version": null,
+   "cheats": 19,
+   "credits": "[Breeze beta99p Double Dragon Revive N1.10 TID: 01006AE02236C000 BID: DBD5C9EC799E65A9]",
+   "names": [
+    "Off enable",
+    "eazy super",
+    "hp full (ohk enabler)",
+    "ohk",
+    "For info",
+    "score",
+    "end",
+    "master code",
+    "hp inf",
+    "finish blow available",
+    "combo x10",
+    "score x3",
+    "score x5",
+    "speed x1.25",
+    "speed x1.5",
+    "speed x2",
+    "damage x3",
+    "damage x5",
+    "end"
+   ]
+  },
+  {
+   "id": "E4425CCD2D325272",
+   "version": null,
+   "cheats": 3,
+   "credits": "Double Dragon Revive 1.0 Cheats Nintendo Switch TID: 01006ae02236c000 BID: E4425CCD2D325272",
+   "names": [
+    "Infinite HP",
+    "Infinite Super",
+    "CPU Damage 10x"
+   ]
+  },
+  {
+   "id": "E5DF7BEDD6BC1B0F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch(enable to restore ASM)",
+    "hp full (bar not refreshed)",
+    "ohk",
+    "super"
+   ]
+  }
+ ]
+}

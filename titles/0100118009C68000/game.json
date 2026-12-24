@@ -1,0 +1,21 @@
+{
+ "id": "0100118009C68000",
+ "name": "Figment",
+ "publisher": "Bedtime Digital",
+ "released": "20180628",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "5A9DC352AAF1F548",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*Inf HP Jericoss",
+    "*Invencible",
+    "*White Bar 888 Points",
+    "*Inf HP Jericoss"
+   ]
+  }
+ ]
+}

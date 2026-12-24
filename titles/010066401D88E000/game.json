@@ -1,0 +1,27 @@
+{
+ "id": "010066401D88E000",
+ "name": "INAZUMA ELEVEN: Victory Road Worldwide Beta Test Demo \"Leave Your Inazuma Mark on the World!\"",
+ "publisher": "LEVEL5",
+ "released": "20240328",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "75207F46BBD4DD88",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "pts max",
+    "time fast",
+    "time slow",
+    "time pause",
+    "time zero",
+    "Off enable",
+    "Player keeper 9999",
+    "enemy keeper 1",
+    " atk 1",
+    " atk 9999"
+   ]
+  }
+ ]
+}

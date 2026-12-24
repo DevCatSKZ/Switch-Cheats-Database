@@ -1,0 +1,32 @@
+{
+ "id": "0100052004384000",
+ "name": "Axiom Verge",
+ "publisher": "Thomas Happ Games",
+ "released": "20171005",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "25C24171344C071D",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf HP",
+    "Inf HP"
+   ]
+  },
+  {
+   "id": "FF4C1C4FD0D9651C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf HP"
+   ]
+  }
+ ]
+}

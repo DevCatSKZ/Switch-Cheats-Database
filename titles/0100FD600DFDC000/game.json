@@ -1,0 +1,22 @@
+{
+ "id": "0100FD600DFDC000",
+ "name": "Devious Dungeon 2 (デヴィアス・ダンジョン2)",
+ "publisher": "eastasiasoft",
+ "released": "20190704",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "BF57B4D7BA5EF145",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible",
+    "MAX Gold",
+    "MAX Status"
+   ]
+  }
+ ]
+}

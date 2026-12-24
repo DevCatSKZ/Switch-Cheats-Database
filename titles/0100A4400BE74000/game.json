@@ -1,0 +1,19 @@
+{
+ "id": "0100A4400BE74000",
+ "name": "The LEGO Movie 2 Videogame",
+ "publisher": "WB Games",
+ "released": "20190226",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "BAC1309DDF75B14D",
+   "version": "1.0.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "01# moonjump",
+    "02# inf Studs"
+   ]
+  }
+ ]
+}

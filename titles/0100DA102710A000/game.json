@@ -1,0 +1,28 @@
+{
+ "id": "0100DA102710A000",
+ "name": "I am Your Beast",
+ "publisher": "Strange Scaffold",
+ "released": "20261020",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "31999B98884A9FA6",
+   "version": "1.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Infinite health (dev flag)",
+    "Infinite health off",
+    "Infinite ammo (dev flag)",
+    "Infinite ammo off",
+    "Enemies cannot see you (dev flag)",
+    "Enemies cannot see you off",
+    "Mission timer stopped",
+    "Mission timer stopped off",
+    "Mission timer to 0",
+    "Moon jump (hold B)",
+    "DebugManager disableEnemyRadio"
+   ]
+  }
+ ]
+}

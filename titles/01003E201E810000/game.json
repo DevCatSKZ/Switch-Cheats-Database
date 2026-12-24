@@ -1,0 +1,31 @@
+{
+ "id": "01003E201E810000",
+ "name": "Moss: The Forgotten Relic",
+ "publisher": "Polyarc",
+ "released": "20260716",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0C027E3A7A35C43A",
+   "version": "2026.08.163786",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "  moonjump moss1",
+    "  moonjump moss2"
+   ]
+  },
+  {
+   "id": "FA42CBFA41F8287E",
+   "version": "2026.06.162954",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "  moonjump",
+    "  moonjump 2",
+    "  moonjump 3",
+    " moonjump"
+   ]
+  }
+ ]
+}

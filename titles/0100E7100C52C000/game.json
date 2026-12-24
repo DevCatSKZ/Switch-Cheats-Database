@@ -1,0 +1,25 @@
+{
+ "id": "0100E7100C52C000",
+ "name": "DEAD OR SCHOOL",
+ "publisher": "ナナフシ",
+ "released": "20190829",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D29FA0C8B15E7842",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "INF HP MAX",
+    "INF ST MAX",
+    "Speed Up",
+    "INF Jump",
+    "Money 65535",
+    "Reinforcement Gear 9999",
+    "Modification Gear 9999",
+    "9999 Durability or Ammo"
+   ]
+  }
+ ]
+}

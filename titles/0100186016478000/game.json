@@ -1,0 +1,20 @@
+{
+ "id": "0100186016478000",
+ "name": "A Long Journey to an Uncertain End",
+ "publisher": "Crispy Creative",
+ "released": "20231205",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B08B1EE28040E95A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "fuel 100",
+    "favour 100",
+    "Off enable"
+   ]
+  }
+ ]
+}

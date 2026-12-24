@@ -1,0 +1,49 @@
+{
+ "id": "01001E30126A0000",
+ "name": "MELTY BLOOD: TYPE LUMINA - Deluxe Edition",
+ "publisher": "Lasengle",
+ "released": "20210930",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "030E8ED4B6ECD104",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Player Infinite HP v104",
+    "Player Infinite Magic Circuit Count",
+    "Player Infinite Moon Gauge",
+    "CPU No Magic Circuit Gague",
+    "CPU No Moon Gauge"
+   ]
+  },
+  {
+   "id": "46FFD77D1647F1AE",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Invincible by Eiffel2018",
+    "Player Infinite HP",
+    "Player Infinite Magic Circuit Count",
+    "PLayer Infinite Moon Gauge",
+    "CPU Infinite Magic Circuit Gague",
+    "CPU No Moon Gauge"
+   ]
+  },
+  {
+   "id": "B8030081E944E100",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Player Infinite HP",
+    "Player Infinite Magic Gauge",
+    "Player Infinite Moon Gauge",
+    "CPU No Magic Circuit Gauge",
+    "CPU No Moon Gauge"
+   ]
+  }
+ ]
+}

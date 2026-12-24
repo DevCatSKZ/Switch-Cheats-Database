@@ -1,0 +1,28 @@
+{
+ "id": "01004C701479C000",
+ "name": "The Darkest Tales",
+ "publisher": "101XP",
+ "released": "20221020",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "688B6CCFE599004E",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Master Code (includes share functions)",
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. God Mode",
+    "#02. Inf. HP",
+    "#03. Inf. MP",
+    "#04. Unlock Dash",
+    "#05. Unlock Rope",
+    "#06. Unlock Double Jump",
+    "#07. Unlock Wall Slide",
+    "#08. Unlock Fly",
+    "Master Code (includes share functions)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100BF8019FEC000",
+ "name": "Arcade Archives SENJYO",
+ "publisher": "HAMSTER",
+ "released": "20230112",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "43BB1DF86BBC9380",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "P1 Inf.Lives",
+    "P2 Inf.Lives",
+    "Select Start Round(0=1,FF=66)",
+    "Finish Round Now",
+    "Always X5",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

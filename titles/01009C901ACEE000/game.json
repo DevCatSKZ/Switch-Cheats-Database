@@ -1,0 +1,37 @@
+{
+ "id": "01009C901ACEE000",
+ "name": "The Legend of Nayuta: Boundless Trails",
+ "publisher": "NIS America",
+ "released": "20230919",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "28F0F26428DF8C89",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "gold 1M",
+    "qty min 99",
+    " mj",
+    "items 99",
+    "Off enable",
+    "have all qty 99 (just to fool around, load save after use)"
+   ]
+  },
+  {
+   "id": "78BD7CEFA261C9DA",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Cheat Code Off enable",
+    "Gold 1M ON",
+    "Qty Min 99 ON",
+    " MoonJump",
+    "items 99",
+    "Inf HP"
+   ]
+  }
+ ]
+}

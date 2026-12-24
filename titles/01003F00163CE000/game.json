@@ -1,0 +1,86 @@
+{
+ "id": "01003F00163CE000",
+ "name": "Batman: Arkham City",
+ "publisher": "WB Games",
+ "released": "20231201",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8983C5A34B178E5C",
+   "version": "1.0.2",
+   "cheats": 14,
+   "credits": "ZeemExodia",
+   "names": [
+    "Enable DRS",
+    "Disable DRS (default)",
+    "DRS Target 60 FPS",
+    "DRS Target 30 FPS (default)",
+    "DRS Range 85%-100% (H 612p->720p), (D 918p->1080p)",
+    "DRS Default Range 70%-100% (H 504p->720p), (D 756p->1080p)",
+    "Master code",
+    "hp inf",
+    "Skill points inf",
+    "ohk",
+    "combo x 2",
+    "combo x 4",
+    "combo x 8",
+    "combo x 16"
+   ]
+  },
+  {
+   "id": "ADC8FED84D846EE8",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Batman: Arkham Asylum 1.0.0",
+    "hp pl",
+    "ohk",
+    "exp x 2",
+    "exp x 4",
+    "exp x 16",
+    "exp x 32"
+   ]
+  },
+  {
+   "id": "E7E57340FB0313D1",
+   "version": null,
+   "cheats": 32,
+   "credits": "--",
+   "names": [
+    "Enable DRS",
+    "Disable DRS (default)",
+    "DRS Target 60 FPS",
+    "DRS Target 30 FPS (default)",
+    "DRS Range 75%-100% (H 540p->720p), (D 810p->1080p)",
+    "DRS Default Range 85%-100% (H 612p->720p), (D 918p->1080p)",
+    "RRS 50% (360p)",
+    "RRS 66.6667% (480p)",
+    "RRS 75% (540p)",
+    "RRS 90% (648p)",
+    "RRS 100% (720p)",
+    "RRS 66.6667% (720p Docked)",
+    "RRS 75% (812p Docked)",
+    "RRS 83.33% (900p Docked)",
+    "RRS 100 % (1080p Docked)",
+    "master code",
+    "inf HP",
+    "ohk",
+    "combo x 2",
+    "combo x 4",
+    "combo x 8",
+    "combo x 16",
+    "Skill points not decrease hold X & Y",
+    "RRS 50% (360p)",
+    "RRS 66.6667% (480p)",
+    "RRS 75% (540p)",
+    "RRS 90% (648p)",
+    "RRS 100% (720p)",
+    "RRS 66.6667% (720p Docked)",
+    "RRS 75% (812p Docked)",
+    "RRS 83.33% (900p Docked)",
+    "RRS 100 % (1080p Docked)"
+   ]
+  }
+ ]
+}

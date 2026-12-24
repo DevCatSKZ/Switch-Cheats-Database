@@ -1,0 +1,18 @@
+{
+ "id": "0100A6D0223CC000",
+ "name": "Guilty Gear -Strive- Nintendo Switch Edition",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": null,
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "FE519B9E57ED90F8",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "L+B moon jump"
+   ]
+  }
+ ]
+}

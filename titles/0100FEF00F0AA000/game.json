@@ -1,0 +1,18 @@
+{
+ "id": "0100FEF00F0AA000",
+ "name": "Escape from Chernobyl",
+ "publisher": "Atypical Games",
+ "released": "20200123",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7725C643B39658F4",
+   "version": "1.0.2",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "HP"
+   ]
+  }
+ ]
+}

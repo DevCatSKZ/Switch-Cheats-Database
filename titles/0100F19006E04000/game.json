@@ -1,0 +1,19 @@
+{
+ "id": "0100F19006E04000",
+ "name": "LEGO® The Incredibles",
+ "publisher": "WB Games",
+ "released": "20180713",
+ "regions": "AU/EU/HK/KR",
+ "builds": [
+  {
+   "id": "414D247F3FD8084E",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Hold L & A For 500 million studs",
+    "Infinite Health"
+   ]
+  }
+ ]
+}

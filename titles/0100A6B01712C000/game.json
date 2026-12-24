@@ -1,0 +1,19 @@
+{
+ "id": "0100A6B01712C000",
+ "name": "Never Alone: Arctic Collection",
+ "publisher": "E-line Media",
+ "released": "20220224",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B489970C5C8E79A7",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

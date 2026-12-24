@@ -1,0 +1,27 @@
+{
+ "id": "0100F7201D1B0000",
+ "name": "Ancient Weapon Holly",
+ "publisher": "ACQUIRE",
+ "released": "20240307",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CD84BA04D152B398",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Max ATK",
+    "Max ATK Speed",
+    "Inf MP",
+    "Max Magic Stone",
+    "Max Soul Stone",
+    "Max Gem",
+    "Walk through Walls",
+    "High Jump",
+    "Inf Altar's Life"
+   ]
+  }
+ ]
+}

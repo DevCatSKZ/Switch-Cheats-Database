@@ -1,0 +1,33 @@
+{
+ "id": "010093801FECE000",
+ "name": "Night Slashers: Remake",
+ "publisher": "Forever Entertainment",
+ "released": "20240926",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9877A829811EABA1",
+   "version": "1.0.5",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "life 10",
+    "ohk",
+    "hp full 2"
+   ]
+  },
+  {
+   "id": "55381BE310987785",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "life 10",
+    "hp full",
+    "ohk"
+   ]
+  }
+ ]
+}

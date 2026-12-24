@@ -1,0 +1,25 @@
+{
+ "id": "0100D9F01D474000",
+ "name": "Rhythm Heaven Groove",
+ "publisher": "Nintendo",
+ "released": "20260702",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "03FF4A3BEC96BDE3",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "miss 0 (always amazing)",
+    "off cheat",
+    "hp full",
+    "damage x16",
+    "Play Solo All Stages Rainbow P Star",
+    "Play with Friends All Stages Rainbow P Star",
+    "Unlock All  Beatspell Chapters"
+   ]
+  }
+ ]
+}

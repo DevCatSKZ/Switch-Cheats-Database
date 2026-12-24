@@ -1,0 +1,25 @@
+{
+ "id": "010017A01AAB8000",
+ "name": "Ember Knights",
+ "publisher": "Twin Sails",
+ "released": "20230718",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0F21D514CFAAA662",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "hp",
+    "g 999",
+    "e 1000",
+    "charged with 1 hit",
+    "always charged",
+    "Off enable",
+    "gold 999",
+    "energy 1000"
+   ]
+  }
+ ]
+}

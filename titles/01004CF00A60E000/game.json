@@ -1,0 +1,23 @@
+{
+ "id": "01004CF00A60E000",
+ "name": "Super Saurio Fly",
+ "publisher": "FraxelGames",
+ "released": "20180428",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6C8970071EF11148",
+   "version": "2.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Special by jhmiller",
+    "Coins 99 by jhmiller",
+    "Lives 9 by jhmiller",
+    "B Moonjump by jhmiller",
+    "L Fly by jhmiller"
+   ]
+  }
+ ]
+}

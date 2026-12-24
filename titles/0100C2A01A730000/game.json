@@ -1,0 +1,21 @@
+{
+ "id": "0100C2A01A730000",
+ "name": "ROMANCE OF THE THREE KINGDOMS 8 REMAKE",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20241024",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F57E40EB203A1C91",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "action pts 200",
+    "gold 9000",
+    "martial cultural notorious 9999"
+   ]
+  }
+ ]
+}

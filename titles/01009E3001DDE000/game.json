@@ -1,0 +1,21 @@
+{
+ "id": "01009E3001DDE000",
+ "name": "Arcade Archives DOUBLE DRAGON II The Revenge",
+ "publisher": "HAMSTER",
+ "released": "20181206",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7BB496830FBAEFB5",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Lives",
+    "P2 Infinite HP",
+    "P2 Infinite Lives"
+   ]
+  }
+ ]
+}

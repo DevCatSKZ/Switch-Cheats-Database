@@ -1,0 +1,27 @@
+{
+ "id": "01005CB0182D2000",
+ "name": "Nadir: A Grimdark Deck Builder",
+ "publisher": "Crunching Koalas",
+ "released": "20230207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "43F6688604013F39",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

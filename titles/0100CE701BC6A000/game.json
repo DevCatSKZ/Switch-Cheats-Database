@@ -1,0 +1,20 @@
+{
+ "id": "0100CE701BC6A000",
+ "name": "Willy's Wonderland - The Game",
+ "publisher": "QUByte Interactive",
+ "released": "20240613",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "25C442A732B543F5",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp",
+    "life",
+    "fun"
+   ]
+  }
+ ]
+}

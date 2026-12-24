@@ -1,0 +1,29 @@
+{
+ "id": "0100571018A70000",
+ "name": "メガトン級ムサシX（クロス）",
+ "publisher": "レベルファイブ",
+ "released": "20221216",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "336CBE521EBB4A4A",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Infinite HP/Medicine/Items",
+    "#02. Infinite TP and Boost",
+    "#03. Infinite Ammo",
+    "#04. 5x EXP",
+    "#05. 5x Money/PilotPoint(PP)",
+    "#06. 5x Items/Materials etc.",
+    "#07. Money/PP never decrease",
+    "#08. Items/Materials etc. never decrease",
+    "#09. 100% Legendary in Recycle Production",
+    "#10. 60 FPS",
+    "#11. 30 FPS"
+   ]
+  }
+ ]
+}

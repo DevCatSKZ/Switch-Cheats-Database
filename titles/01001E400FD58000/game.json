@@ -1,0 +1,19 @@
+{
+ "id": "01001E400FD58000",
+ "name": "Cooking Simulator",
+ "publisher": "Forever Entertainment",
+ "released": "20200514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "54D347DC37E12941",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Money",
+    "Inf. Skill Points"
+   ]
+  }
+ ]
+}

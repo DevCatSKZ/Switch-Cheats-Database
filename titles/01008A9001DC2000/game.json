@@ -1,0 +1,20 @@
+{
+ "id": "01008A9001DC2000",
+ "name": "ACA NEOGEO SHOCK TROOPERS",
+ "publisher": "HAMSTER",
+ "released": "20170309",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B4EE7C055C9D50BF",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Time 99",
+    "Inf Bomb",
+    "Invincible"
+   ]
+  }
+ ]
+}

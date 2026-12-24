@@ -1,0 +1,24 @@
+{
+ "id": "010079300AD54000",
+ "name": "Full Metal Furies",
+ "publisher": "Cellar Door Games",
+ "released": "20181106",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0B76EC521212FD1C",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "invincible",
+    "money x2",
+    "money x4",
+    "money x8",
+    "engineer ammo inf",
+    "heavy infantry armor inf",
+    "equip lvl up skills no cost"
+   ]
+  }
+ ]
+}

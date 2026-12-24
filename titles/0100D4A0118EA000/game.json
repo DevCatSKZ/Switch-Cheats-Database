@@ -1,0 +1,29 @@
+{
+ "id": "0100D4A0118EA000",
+ "name": "Curse of the Dead Gods",
+ "publisher": "Focus Entertainment",
+ "released": "20210223",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DB285A63A090884F",
+   "version": "1.0.0.5",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "BE248FA714078251",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

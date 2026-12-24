@@ -1,0 +1,19 @@
+{
+ "id": "0100B9C0148D0000",
+ "name": "Slime Rancher: Plortable Edition",
+ "publisher": "Monomi Park",
+ "released": "20210811",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "DDAF9ECB76590A4B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS"
+   ]
+  }
+ ]
+}

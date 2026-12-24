@@ -1,0 +1,46 @@
+{
+ "id": "0100E5E00C464000",
+ "name": "SUPER DRAGON BALL HEROES WORLD MISSION",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20190405",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "C7BE7A7C6253B52D",
+   "version": "1.1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Normal Tickets"
+   ]
+  },
+  {
+   "id": "35712A42CF7D37C9",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Give Me \"Blue Tickets\" Choose this or \"Gold Tickets\" at a time",
+    "Give Me \"Gold Tickets\" Choose this or \"Blue Tickets\" at a time",
+    "Give Me \"Zeni\""
+   ]
+  },
+  {
+   "id": "390A4067482509C9",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Dinheiro Zeni 7777777",
+    "Created by Eiffel2018, enjoy!",
+    "Infinite Items/Tickets",
+    "Infinite Zeni",
+    "Max Accessories (7) once received",
+    "888888 Customization Points",
+    "188888 Points for Blank Cards",
+    "Lower CI Speed",
+    "Max CI when timeout"
+   ]
+  }
+ ]
+}

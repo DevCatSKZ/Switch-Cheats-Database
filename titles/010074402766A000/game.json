@@ -1,0 +1,26 @@
+{
+ "id": "010074402766A000",
+ "name": "Sacred 2 Remaster",
+ "publisher": "THQ Nordic",
+ "released": "20260811",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "3471ED7EE80D9A1A",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "exp x256",
+    "exp x256 off",
+    " hp full on hit",
+    "pts no dec",
+    "pts no dec off",
+    "For info",
+    "exp",
+    "gold",
+    "end"
+   ]
+  }
+ ]
+}

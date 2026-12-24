@@ -1,0 +1,175 @@
+{
+ "id": "0100BFE00E9CA000",
+ "name": "The Witcher 3: Wild Hunt — Complete Edition",
+ "publisher": "CD PROJEKT",
+ "released": "20191015",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "D27FD8A515077F34",
+   "version": "4.04b",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "The Witcher 3 4.0.4 by @aldi_lmg",
+    "Lock blood",
+    "Lock Blood (Off)",
+    "Infinite Stamina",
+    "Infinite Stamina (Off)",
+    "Maximum adrenaline",
+    "Maximum adrenaline (Off)",
+    "Infinite oxygen",
+    "Infinite oxygen (Off)",
+    "Kill with one strike",
+    "Kill with one strike (Off)",
+    "Infinite Horse Endurance",
+    "Instant Level 100"
+   ]
+  },
+  {
+   "id": "4BC4A8A814FD46A4",
+   "version": "4.04",
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "The Witcher 3 4.0.4 by @aldi_lmg",
+    "Lock blood",
+    "Lock Blood (Off)",
+    "Infinite Stamina",
+    "Infinite Stamina (Off)",
+    "Maximum adrenaline",
+    "Maximum adrenaline (Off)",
+    "Infinite oxygen",
+    "Infinite oxygen (Off)",
+    "Kill with one strike",
+    "Kill with one strike (Off)",
+    "Infinite Horse Endurance",
+    "Instant Level 100",
+    "01# Inf Health",
+    "02# Inf Stamina",
+    "03# No ToxiCity",
+    "04# Max ToxiCity",
+    "05# Max Adrenaline",
+    "06# Inf Air",
+    "07# Inf Horse Stamina",
+    "08# Inf Point"
+   ]
+  },
+  {
+   "id": "4FFB62F1CD9E17F8",
+   "version": "3.7",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "01# Inf Health @arismendy64",
+    "02# Inf Stamina @arismendy64",
+    "03# No Toxicity @arismendy64",
+    "04# Inf Toxicity @arismendy64",
+    "05# Inf Adrenaline @arismendy64",
+    "06# Inf Air @arismendy64",
+    "01# Inf Health",
+    "02# Inf Stamina",
+    "03# No ToxiCity",
+    "04# Max Adrenaline",
+    "05# Inf Air",
+    "06# One Hit Kill",
+    "07# Max Inventory Space",
+    "Big Bag (off)",
+    "08# Always Win Gwent",
+    "09# Max Money When Spend",
+    "10# Inf Point",
+    "11# Instant level 100",
+    "12# Inf Horse Stamina",
+    "13# No Horse fear level"
+   ]
+  },
+  {
+   "id": "11F23ECBDFBA7E24",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Inf Stamina",
+    "03# No ToxiCity",
+    "04# Max ToxiCity",
+    "05# Max Adrenaline",
+    "06# Inf Air",
+    "07# Inf Horse Stamina",
+    "08# Inf Point",
+    "09# Instant level 100"
+   ]
+  },
+  {
+   "id": "78888BC5A75E54FD",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ADRENALIZE",
+    "ENERGY NOT DOWN",
+    "INFINITE LIFE",
+    "TOXICITY 100"
+   ]
+  },
+  {
+   "id": "7D0794DC20FAF372",
+   "version": null,
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "HP does not reduce",
+    "Energy is not reduced",
+    "Toxicity level",
+    "Adrenalin Point Max",
+    "HP does not decrease",
+    "Vitality is not diminished",
+    "Adrenaline point Max",
+    "INF HP PLAYER",
+    "INF ENERGY",
+    "GET TOXICITY LEVEL",
+    "GET INF ADRENALIN POINT MAX",
+    "INFINITE LIFE",
+    "ENERGY NOT DOWN",
+    "TOXICITY 100",
+    "ADRENALIZE",
+    "01# Inf Health",
+    "02# Inf Stamina",
+    "03# No Toxicity",
+    "04# Inf Toxicity",
+    "05# Inf Adrenaline",
+    "06# Inf Air",
+    "07# Inf Horse Stamina"
+   ]
+  },
+  {
+   "id": "986CE0BB97D63CE6",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP does not decrease",
+    "Energy is not diminished",
+    "Toxicity level",
+    "Adrenaline point Max"
+   ]
+  },
+  {
+   "id": "CAF28AE07F8CF6C0",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "02# Inf Stamina",
+    "03# No ToxiCity",
+    "04# Max ToxiCity",
+    "05# Max Adrenaline",
+    "06# Inf Air",
+    "07# Inf Horse Stamina",
+    "08# Inf Point",
+    "09# Instant level 100"
+   ]
+  }
+ ]
+}

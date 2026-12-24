@@ -1,0 +1,18 @@
+{
+ "id": "01003AD013BD2000",
+ "name": "Eight Dragons",
+ "publisher": "JanduSoft",
+ "released": "20210527",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "587AEDE0433E5D41",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1P INVICIBLE"
+   ]
+  }
+ ]
+}

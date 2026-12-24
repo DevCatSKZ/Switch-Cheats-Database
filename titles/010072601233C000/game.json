@@ -1,0 +1,21 @@
+{
+ "id": "010072601233C000",
+ "name": "Adventures of Chris",
+ "publisher": "Graffiti Games",
+ "released": "20201008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0BC179DEB4A21746",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Inf Balloon",
+    "Inf Jump",
+    "Invincible"
+   ]
+  }
+ ]
+}

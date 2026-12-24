@@ -1,0 +1,39 @@
+{
+ "id": "01002620102C6000",
+ "name": "BioShock 2 Remastered",
+ "publisher": "2K",
+ "released": "20200529",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "7D1714279435589C",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# Max Health",
+    "02# Max Eve",
+    "03# Max Money",
+    "04# Max Adam",
+    "05# Max Rivet Ammo",
+    "06# Max Hack Ammo",
+    "07# Max Drill Fuel",
+    "60 FPS",
+    "30 FPS (Default)",
+    "05# Max Rivet Ammo",
+    "1p invicible",
+    "1p invicible off"
+   ]
+  },
+  {
+   "id": "3953274EF966B6B2",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "1p invicible",
+    "1p invicible off"
+   ]
+  }
+ ]
+}

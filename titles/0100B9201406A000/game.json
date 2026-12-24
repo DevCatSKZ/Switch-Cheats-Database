@@ -1,0 +1,37 @@
+{
+ "id": "0100B9201406A000",
+ "name": "Neon White",
+ "publisher": "Annapurna Interactive",
+ "released": "20220616",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D5C4846605153085",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "have 100 ammo",
+    " moonjump",
+    "î‚¡ moonjump"
+   ]
+  },
+  {
+   "id": "7F9B15DB06C9B875",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "100% RRS",
+    "90% RRS",
+    "83.3% RRS",
+    "80% RRS",
+    "75% RRS",
+    "70% RRS",
+    "66.6% RRS",
+    "60% RRS",
+    "50% RRS"
+   ]
+  }
+ ]
+}

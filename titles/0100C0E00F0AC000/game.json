@@ -1,0 +1,20 @@
+{
+ "id": "0100C0E00F0AC000",
+ "name": "Double Dragon & Kunio-kun: Retro Brawler Bundle",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20200219",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "0D1C3B432523B045",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Double Dragon 1 Infinite Health",
+    "Double Dragon 2 Infinite Health P1",
+    "Double Dragon 3 Infinite Health P1"
+   ]
+  }
+ ]
+}

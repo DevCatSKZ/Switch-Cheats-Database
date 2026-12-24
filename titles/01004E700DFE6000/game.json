@@ -1,0 +1,33 @@
+{
+ "id": "01004E700DFE6000",
+ "name": "River City Girls",
+ "publisher": "WayForward",
+ "released": "20190905",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "55670FA38F492343",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Invulnerable - Invincible",
+    "Get Max EXP for Kill",
+    "Get Double EXP for Kill",
+    "Collect Money To Get 999999"
+   ]
+  },
+  {
+   "id": "73E0765BF7B07047",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Invulnerable - Invincible",
+    "Get Max EXP for Kill",
+    "Max Stats Level",
+    "Collect Money To Get 55555"
+   ]
+  }
+ ]
+}

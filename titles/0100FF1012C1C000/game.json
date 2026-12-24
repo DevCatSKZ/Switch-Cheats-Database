@@ -1,0 +1,21 @@
+{
+ "id": "0100FF1012C1C000",
+ "name": "Drawn to Life: Two Realms",
+ "publisher": "505 Games",
+ "released": "20201207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AF2AF618C7CF574D",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Invincible",
+    "Inf HP",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

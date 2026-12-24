@@ -1,0 +1,22 @@
+{
+ "id": "010047F001DBC000",
+ "name": "ACA NeoGeo: Samurai Shodown IV",
+ "publisher": "HAMSTER",
+ "released": "20170413",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "21610CABD4340C7F",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Maximum Power",
+    "P1 Always Have Power Gauge",
+    "P2 NO HP",
+    "P2 NO Power"
+   ]
+  }
+ ]
+}

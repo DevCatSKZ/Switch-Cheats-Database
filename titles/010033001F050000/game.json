@@ -1,0 +1,21 @@
+{
+ "id": "010033001F050000",
+ "name": "Ys vs. Trails in the Sky: Alternative Saga",
+ "publisher": "refint/games",
+ "released": "20251010",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "ED3194E1728594DB",
+   "version": "1.0.9",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "gold",
+    "BP",
+    "exp",
+    "exp x4"
+   ]
+  }
+ ]
+}

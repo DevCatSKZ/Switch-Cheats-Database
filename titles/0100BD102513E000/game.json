@@ -1,0 +1,20 @@
+{
+ "id": "0100BD102513E000",
+ "name": "Dragon Ruins II",
+ "publisher": "KEMCO",
+ "released": "20251127",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D9A3DF366BF0AEA9",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Party takes no damage",
+    "Battle XP x4",
+    "Gold 999999"
+   ]
+  }
+ ]
+}

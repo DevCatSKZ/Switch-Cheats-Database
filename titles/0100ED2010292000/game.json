@@ -1,0 +1,24 @@
+{
+ "id": "0100ED2010292000",
+ "name": "Gleamlight",
+ "publisher": "D3PUBLISHER",
+ "released": "20200820",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "73F509EBF8307343",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Hp arismendy64",
+    "*Invincible Jericoss",
+    "Moon Jump",
+    "Speed Up",
+    "Invincible (Jericoss)",
+    "*Inf Hp 888 arismendy64",
+    "*Invincible arismendy64"
+   ]
+  }
+ ]
+}

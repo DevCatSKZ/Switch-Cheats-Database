@@ -1,0 +1,32 @@
+{
+ "id": "010057901E9E6000",
+ "name": "Underling Uprising",
+ "publisher": "Abylight",
+ "released": "20260514",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "0285EDA5021DECA1",
+   "version": "1.0.0.356",
+   "cheats": 15,
+   "credits": "Underling Uprising 1.0.0.356 TID: 010057901E9E6000 BID: 0285EDA5021DECA1",
+   "names": [
+    "Underling Uprising 1.0 herowang Original Code",
+    "Restore Code",
+    "No Damage for Me",
+    "Infinite Super Skill",
+    "One Punch Man",
+    "Weapon Durability/Usage Not Decreasing",
+    "Weapon in Hand Won’t Drop, Hold Direction + Long Press A to Throw",
+    "Movement Speed ×2",
+    "Movement Speed ×3",
+    "Damage Multiplier x2",
+    "Damage Multiplier x3.5",
+    "Enemy Movement Speed 0.25",
+    "inf HP",
+    "Max Energy",
+    "Underling Uprising 1.0 herowang Original Code"
+   ]
+  }
+ ]
+}

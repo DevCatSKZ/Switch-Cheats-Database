@@ -1,0 +1,22 @@
+{
+ "id": "0100BE800E6D8000",
+ "name": "DEMON'S TILT",
+ "publisher": "FLARB",
+ "released": "20191223",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B6A0DEFB7D316045",
+   "version": "1.54",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Codes",
+    "#01 Ball Count never increase",
+    "RESTORE CODES",
+    "RESTORE CODES",
+    "Restore Codes"
+   ]
+  }
+ ]
+}

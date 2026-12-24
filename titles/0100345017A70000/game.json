@@ -1,0 +1,27 @@
+{
+ "id": "0100345017A70000",
+ "name": "Vanaris Tactics",
+ "publisher": "Toge Productions",
+ "released": "20230302",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "389C432391CB7AE9",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "OneHitKill",
+    "OneHitKill Off",
+    "PR Inf",
+    "PR Inf Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Coins x4",
+    "Coins x4 Off"
+   ]
+  }
+ ]
+}

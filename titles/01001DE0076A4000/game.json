@@ -1,0 +1,32 @@
+{
+ "id": "01001DE0076A4000",
+ "name": "Shu",
+ "publisher": "Coatsink Software",
+ "released": "20180123",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "28CB1224495DDC4E",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf Lives",
+    "Max Butterfly"
+   ]
+  },
+  {
+   "id": "92733FBF49AEAE41",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "One Hit Kill",
+    "Inf Bomb"
+   ]
+  }
+ ]
+}

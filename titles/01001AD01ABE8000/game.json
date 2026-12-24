@@ -1,0 +1,22 @@
+{
+ "id": "01001AD01ABE8000",
+ "name": "CRYMACHINA",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20230727",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "B9AD0BA1BA44D40B",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "exp 10k",
+    "ego 1k",
+    "  HP pointer search",
+    "HP full",
+    " OHK"
+   ]
+  }
+ ]
+}

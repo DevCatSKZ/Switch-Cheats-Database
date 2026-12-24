@@ -1,0 +1,19 @@
+{
+ "id": "0100FF300C902000",
+ "name": "Remothered: Tormented Fathers",
+ "publisher": "Darril Arts",
+ "released": "20190726",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "EB57CF3434044523",
+   "version": "1.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "MOVE SPEED 30X",
+    "NO MOVE RICHARD FELTON"
+   ]
+  }
+ ]
+}

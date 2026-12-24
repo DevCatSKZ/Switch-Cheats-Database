@@ -1,0 +1,21 @@
+{
+ "id": "01009DC017B4E000",
+ "name": "Dead Estate",
+ "publisher": "2 Left Thumbs",
+ "released": "20260710",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B9DD8163A6C0455D",
+   "version": "1.0.10s",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "hp 16 money ammo 80000",
+    "don't hack money mod",
+    "don't hack ammo mod"
+   ]
+  }
+ ]
+}

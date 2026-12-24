@@ -1,0 +1,29 @@
+{
+ "id": "01005FD018DCE000",
+ "name": "Arcade Archives CHAMPION WRESTLER",
+ "publisher": "HAMSTER",
+ "released": "20220908",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "031067227AEB664E",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Round Time Up",
+    "Win Round Now",
+    "Referee Never Counts",
+    "Out of Ring Time=20 Now",
+    "Fall Count Time=3 Now",
+    "Corner Count Time=4 Now",
+    "P1 Inf.Energy",
+    "P1 Inf.Power",
+    "P2 Inf.Energy",
+    "P2 Inf.Power",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

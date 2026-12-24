@@ -1,0 +1,23 @@
+{
+ "id": "01000D6013D36000",
+ "name": "Speedway Bundle Stock & Truck",
+ "publisher": "SuperPowerUpGames",
+ "released": "20210212",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3D46F1C57C982E45",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "CPU NO MOVE",
+    "walk through walls ON",
+    "walk through walls OFF",
+    "SPEED CAR MOD X2.0",
+    "SPEED CAR MOD OFF",
+    "SPEED CAR MOD -2.0"
+   ]
+  }
+ ]
+}

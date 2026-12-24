@@ -1,0 +1,19 @@
+{
+ "id": "010042401436C000",
+ "name": "Beast Breaker",
+ "publisher": "Vodeo Games",
+ "released": "20210923",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E23BCB7A015C8437",
+   "version": "1.0.6",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "fill action and charge",
+    "Off enable"
+   ]
+  }
+ ]
+}

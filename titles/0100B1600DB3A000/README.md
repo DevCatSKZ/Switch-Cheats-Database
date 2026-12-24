@@ -1,0 +1,17 @@
+# TINY METAL: FULL METAL RUMBLE
+
+**Title ID:** `0100B1600DB3A000` · **Publisher:** AREA 34 · **Region:** AU/EU/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `86892EF0ABDAAAA3` | ? | 1 | [cheats/86892EF0ABDAAAA3.txt](cheats/86892EF0ABDAAAA3.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 86892EF0ABDAAAA3
+
+<details><summary>1 cheats</summary>
+
+- ADD Money with minus
+
+</details>

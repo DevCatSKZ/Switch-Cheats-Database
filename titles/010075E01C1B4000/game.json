@@ -1,0 +1,27 @@
+{
+ "id": "010075E01C1B4000",
+ "name": "While the Iron's Hot",
+ "publisher": "Humble Games .",
+ "released": "20231205",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "C2E2C93EC7AF1C08",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "max stamina",
+    "max stamina off",
+    "max item",
+    "max item off",
+    "instant repair",
+    "instant repair off",
+    "instant forge",
+    "instant forge off",
+    "max money",
+    "max money off"
+   ]
+  }
+ ]
+}

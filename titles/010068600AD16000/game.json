@@ -1,0 +1,18 @@
+{
+ "id": "010068600AD16000",
+ "name": "ベイブレードバースト バトルゼロ",
+ "publisher": "フリュー",
+ "released": "20181025",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "BC9CE552D047A306",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf. 999999 Money"
+   ]
+  }
+ ]
+}

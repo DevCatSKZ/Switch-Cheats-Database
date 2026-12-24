@@ -1,0 +1,22 @@
+{
+ "id": "0100C11009378000",
+ "name": "戦場のヴァルキュリア４ 新価格版",
+ "publisher": "セガ",
+ "released": "20180927",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "13197CCF3745E1C5",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "99999999 exp",
+    "20cp",
+    "kai(infinite ammo,operate,hp)test",
+    "AP(active point) 99999999",
+    "99999999 money"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "01004DF01DD2A000",
+ "name": "백영웅전 Eiyuden Chronicle: Hundred Heroes",
+ "publisher": "JUSTDAN",
+ "released": "20240423",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "B3007D93106FBBDF",
+   "version": "1.01",
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Inf HP (1P)",
+    "Inf MP (1P)",
+    "Inf SP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf MP (2P)",
+    "Inf SP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf MP (3P)",
+    "Inf SP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Inf MP (4P)",
+    "Inf SP (4P)",
+    "Max Status (4P)",
+    "Inf HP (5P)",
+    "Inf MP (5P)",
+    "Inf SP (5P)",
+    "Max Status (5P)",
+    "Inf HP (6P)",
+    "Inf MP (6P)",
+    "Inf SP (6P)",
+    "Max Status (6P)"
+   ]
+  }
+ ]
+}

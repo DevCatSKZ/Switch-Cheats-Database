@@ -1,0 +1,39 @@
+{
+ "id": "0100B87017D94000",
+ "name": "SUPER BOMBERMAN R 2",
+ "publisher": "KONAMI",
+ "released": "20230913",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "579CE7DD110A448B",
+   "version": "1.2.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "01# Inf Lives",
+    "02# Inf Bombs",
+    "03# Invincible (Hold L To Turn Off)",
+    "04# Timer 0",
+    "05# Add Exp",
+    "06# Free Shopping",
+    "Battle Mode RRS 100%",
+    "Battle Mode RRS 70% (default)",
+    "03# Invincible"
+   ]
+  },
+  {
+   "id": "6D4FAB9FDC8F9E93",
+   "version": null,
+   "cheats": 5,
+   "credits": "Original code Update 1.20 by patjenova",
+   "names": [
+    "01# Inf Lives",
+    "02# Inf Bombs",
+    "03# Invincible (Hold L To Turn Off)",
+    "05# Add Exp",
+    "06# Free Shopping"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100D600129A4000",
+ "name": "Love Esquire",
+ "publisher": "Mama Morin",
+ "released": "20210812",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "18974DFCC74E58FC",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Int Max by jhmiller",
+    "STR Max by jhmiller",
+    "Cha Max by jhmiller",
+    "R to get HP Max (Use only in Battles) by jhmiller",
+    "Money 999 by jhmiller"
+   ]
+  }
+ ]
+}

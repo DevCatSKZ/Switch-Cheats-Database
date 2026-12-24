@@ -1,0 +1,24 @@
+{
+ "id": "0100CFE01FA3A000",
+ "name": "KinnikuNeko: SUPER MUSCLE CAT",
+ "publisher": "Mameshiba Games",
+ "released": "20250319",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "19CCA984F5273C85",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "inf hearts",
+    "Moonjump Jericoss",
+    "HP off",
+    "HP on",
+    "  moon jump",
+    "hp 7",
+    "sp 100"
+   ]
+  }
+ ]
+}

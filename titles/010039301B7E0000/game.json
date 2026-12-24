@@ -1,0 +1,27 @@
+{
+ "id": "010039301B7E0000",
+ "name": "ACE COMBAT™7: SKIES UNKNOWN DELUXE EDITION",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20240711",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "D7CC7A3E3804A8A8",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "MASTER CODE (Must Be ON)",
+    "Activation Cheat Code (Must Be ON) V2",
+    "Unlimited ammo",
+    "Ammunition loading without CoolDown",
+    "Development free (main body)",
+    "Development free (Weapon 2)",
+    "Development free (Weapon 3)",
+    "Infinite Flame Bomb",
+    "Flame Bomb without CoolDown",
+    "Inf Health/Invincible"
+   ]
+  }
+ ]
+}

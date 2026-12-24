@@ -1,0 +1,22 @@
+{
+ "id": "0100FD6018690000",
+ "name": "Astronite",
+ "publisher": "JanduSoft",
+ "released": "20221130",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C00BC721EEAC5AC2",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Hp",
+    "Air",
+    "Gold",
+    "Jetfuel full (upgraded) press - if don't work",
+    "Jetfuel mod (if not upgraded enable this)"
+   ]
+  }
+ ]
+}

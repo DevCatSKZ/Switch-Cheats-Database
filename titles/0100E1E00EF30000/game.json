@@ -1,0 +1,19 @@
+{
+ "id": "0100E1E00EF30000",
+ "name": "Heroland",
+ "publisher": "Marvelous Europe",
+ "released": "20200131",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "D37C29F215A33A45",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Starfish 9999999",
+    "moncoin 99999"
+   ]
+  }
+ ]
+}

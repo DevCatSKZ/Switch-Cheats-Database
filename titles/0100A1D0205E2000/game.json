@@ -1,0 +1,20 @@
+{
+ "id": "0100A1D0205E2000",
+ "name": "Snow Bros. Wonderland",
+ "publisher": "Clear River Games",
+ "released": "20241128",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "E55A25F9AD86D59A",
+   "version": null,
+   "cheats": 3,
+   "credits": "Crypy45",
+   "names": [
+    "P1 Invincible",
+    "P1 LStick Has PowerUp",
+    "P1 Infinite Lives"
+   ]
+  }
+ ]
+}

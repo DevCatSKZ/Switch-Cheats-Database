@@ -1,0 +1,30 @@
+{
+ "id": "0100B06017686000",
+ "name": "Unsouled",
+ "publisher": "NEOWIZ",
+ "released": "20220427",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "80A6528448378AAB",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Stamina Inf",
+    "Stamina Inf Off",
+    "Soul Orbs Inf",
+    "Soul Orbs Inf Off",
+    "Ghost Moves Inf",
+    "Ghost Moves Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

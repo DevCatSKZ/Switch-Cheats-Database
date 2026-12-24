@@ -1,0 +1,19 @@
+{
+ "id": "010047600BF72000",
+ "name": "Rain World",
+ "publisher": "Akupara Games",
+ "released": "20181213",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "83E5B9B8149CD349",
+   "version": "1.0.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "food 5"
+   ]
+  }
+ ]
+}

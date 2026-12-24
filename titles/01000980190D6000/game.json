@@ -1,0 +1,23 @@
+{
+ "id": "01000980190D6000",
+ "name": "Elypse",
+ "publisher": "Plug In Digital",
+ "released": "20230802",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1C8401914B014139",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "God Mode by patjenova",
+    "Infinite Bullets and Slash by patjenova",
+    "Infinite ZR Dash",
+    "Infinite ZL Arrow",
+    "Max Upgrade Green Crystals",
+    "Max Blue Crystals"
+   ]
+  }
+ ]
+}

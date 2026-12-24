@@ -1,0 +1,50 @@
+{
+ "id": "0100D71004694000",
+ "name": "Minecraft",
+ "publisher": "Mojang",
+ "released": "20180620",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "390A94DDFF4E98A2",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "inf heath & inf heath enemies",
+    "inf heath & inf heath enemies off",
+    "hitkill & 1p & enemies",
+    "inf heath & inf heath enemies L pad",
+    "hitkill & 1p & enemies R3 pad",
+    "inf heath & inf heath enemies off R pad"
+   ]
+  },
+  {
+   "id": "460DE4E3E9B83E39",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "slot 1 64 items",
+    "slot 2 64 items",
+    "slot 3 64 items",
+    "slot 4 64 items",
+    "slot 5 64 items",
+    "inf food"
+   ]
+  },
+  {
+   "id": "723EAB9AC0BB3CBF",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "ZL + R3 Freeze Game",
+    "ZR + R3 Resume Game",
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

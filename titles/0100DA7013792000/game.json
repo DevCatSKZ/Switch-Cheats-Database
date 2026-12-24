@@ -1,0 +1,24 @@
+{
+ "id": "0100DA7013792000",
+ "name": "Grey Skies: A War of the Worlds Story",
+ "publisher": "SteelArtsSoftware",
+ "released": "20210204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6867B68D25D91F55",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Speed Up (Hold X)",
+    "Max Throwables",
+    "Max Status",
+    "Max Material",
+    "Max AID",
+    "Max Upgrade Point",
+    "Inf Health"
+   ]
+  }
+ ]
+}

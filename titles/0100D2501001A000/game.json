@@ -1,0 +1,31 @@
+{
+ "id": "0100D2501001A000",
+ "name": "Foxyland",
+ "publisher": "Ratalaika Games",
+ "released": "20191129",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4E2B065027E78663",
+   "version": "1.0.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf Heart",
+    "Invincible",
+    "Infinite HP optantic",
+    "Infinite Vigor",
+    "Infinite Dash",
+    "Invincible",
+    "1.5x Speed",
+    "99999 Money in Stage",
+    "B Moonjump",
+    "Max HP Upgrades",
+    "Max Vigor Upgrades",
+    "Have All Cards x9"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100CB8005B26000",
+ "name": "DAEMON X MACHINA（デモンエクスマキナ）",
+ "publisher": "マーベラス",
+ "released": "20190913",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "619D3570BF6B9B7B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite Shoulder Weapon Missile",
+    "Get Money Max Not reduce",
+    "Mechanical mobile power unlimited",
+    "Gets HP inf",
+    "Infinite femtosecond laser pulse energy"
+   ]
+  }
+ ]
+}

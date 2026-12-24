@@ -1,0 +1,21 @@
+{
+ "id": "0100E6B01BD3A000",
+ "name": "Card-en-Ciel Nintendo Switch 2 Edition",
+ "publisher": "Inti Creates",
+ "released": "20260129",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "393323C7FBCBD72D",
+   "version": "1.0.4",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "cheat off",
+    " hp+ohk",
+    "free",
+    "îƒ„ hp+ohk"
+   ]
+  }
+ ]
+}

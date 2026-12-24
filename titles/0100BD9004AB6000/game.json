@@ -1,0 +1,20 @@
+{
+ "id": "0100BD9004AB6000",
+ "name": "Kingdom: New Lands",
+ "publisher": "Raw Fury",
+ "released": "20170914",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "871A5F971B929D4E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Coin",
+    "Inf Dash",
+    "Speed Up (Hold ZR)"
+   ]
+  }
+ ]
+}

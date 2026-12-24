@@ -1,0 +1,22 @@
+{
+ "id": "010055601B3A2000",
+ "name": "Pixel Game Maker Series Timothy and the Tower of Mu",
+ "publisher": "Gotcha Gotcha Games",
+ "released": "20250206",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "9A02E2250135292A",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Player hook (needed by the cheats below)",
+    "Infinite HP",
+    " Moon jump (hold L)",
+    "  Save anywhere (R+Down)",
+    "coins 1000"
+   ]
+  }
+ ]
+}

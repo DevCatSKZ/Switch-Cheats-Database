@@ -1,0 +1,59 @@
+{
+ "id": "0100BDB01150E000",
+ "name": "Project Warlock",
+ "publisher": "Crunching Koalas",
+ "released": "20200611",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D597DE8544D8ED4F",
+   "version": "1.0.3",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Project Warlock v1.0.3",
+    "Health is set at 1000",
+    "Mana is set at 1000",
+    "inf Weapon Upgrade pts",
+    "Max Stats(99)",
+    "inf ammo loop",
+    "Unlock all Spells",
+    "Unlock all known weapons",
+    "60 FPS",
+    "Default 30 FPS",
+    "Project Warlock v1.0.3"
+   ]
+  },
+  {
+   "id": "A826AD7B5CB6C048",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Project Warlock v1.0.2",
+    "Health is set at 1000",
+    "Mana is set at 1000",
+    "inf Weapon Upgrade pts",
+    "Max Stats(99)",
+    "inf ammo loop",
+    "Unlock all Spells",
+    "Unlock all known weapons",
+    "Project Warlock v1.0.2"
+   ]
+  },
+  {
+   "id": "C5821D9CE5C36E4F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Beam",
+    "Max Star",
+    "Max Status",
+    "Inf Ammo",
+    "Inf Ammo2"
+   ]
+  }
+ ]
+}

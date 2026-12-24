@@ -1,0 +1,36 @@
+{
+ "id": "010024201834A000",
+ "name": "THEATRHYTHM FINAL BAR LINE",
+ "publisher": "Square Enix",
+ "released": "20230216",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "B364D60129657AED",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "№ 1. Inf. HP",
+    "№ 2. 8x EXP",
+    "№ 3. 5x Damage",
+    "№ 4. 2.5x Increasing Rate of Summon Bar",
+    "№ 5. Item does not decrease",
+    "№ 6. Unlock Key does not decrease",
+    "№ 7. AutoPlay (not suggest)"
+   ]
+  },
+  {
+   "id": "DB05AF6E93537CD6",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Health On",
+    "Infinite Health Off",
+    "High Damage On",
+    "High Damage Off"
+   ]
+  }
+ ]
+}

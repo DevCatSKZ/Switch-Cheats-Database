@@ -1,0 +1,60 @@
+{
+ "id": "010059B017F9E000",
+ "name": "30XX",
+ "publisher": "Batterystaple",
+ "released": "20230901",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "6EEC0733E9FA61A3",
+   "version": "1.0.3",
+   "cheats": 32,
+   "credits": null,
+   "names": [
+    "nuts",
+    "memoria",
+    "fate rerolls",
+    "glory chance hits",
+    "Get PlayerBase v1.0.3a",
+    "Collision(set to 0 to walk through walls)",
+    "Inf Hp",
+    "Inf Max Hp",
+    "Inf Sp",
+    "Inf Max Sp",
+    "stats are hacked",
+    "X coord(doesnt write)(tracing only)",
+    "Y coord(doesnt write)(tracing only)",
+    "Enable 4-way dash",
+    "Enable 4-way dash inf",
+    "Enable dbl jump",
+    "Enable dbl jump inf",
+    "Enable knockback resistance",
+    "Enable dashing shield",
+    "Enable armorscoop",
+    "Enable \"wave beam\"",
+    "spike buster",
+    "Enable 20 Nuts->token",
+    "Enable Repo speed up",
+    "Enable Charging magnet",
+    "Enable Armorscoop online",
+    "Enable Flight(1 sec)",
+    "Enable Hover",
+    "Enable vaporize shots",
+    "Enable autocharge",
+    "Enable Level 3 Charge",
+    "enable twin repo"
+   ]
+  },
+  {
+   "id": "6B964066B1082A2E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (hold ZR)",
+    "Invincible"
+   ]
+  }
+ ]
+}

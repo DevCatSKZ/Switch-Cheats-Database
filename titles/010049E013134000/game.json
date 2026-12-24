@@ -1,0 +1,49 @@
+{
+ "id": "010049E013134000",
+ "name": "Actraiser Renaissance",
+ "publisher": "SQUARE ENIX",
+ "released": "20210923",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5B6EAEADB201D745",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "-1 Damage recieved",
+    "Attack Up 500%",
+    "Angel Invincible",
+    "Angel Zero SP Expend",
+    "Legendary Chronicle does not decrease",
+    "No materials needed for Fort",
+    "Reduce Cool Time for Miracle",
+    "Created by Eiffel2018",
+    "moom jump B pad",
+    "speed run normal",
+    "speed run 1.25x",
+    "speed run 1.5x",
+    "speed run 1.75",
+    "don't turn on hits",
+    "1p to enemies invincible on",
+    "1p to enemies invincible off"
+   ]
+  },
+  {
+   "id": "B702DCC77036F141",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Restore Code",
+    "-1 Damage recieved",
+    "Attack Up 500%",
+    "Angel Invincible",
+    "Angel Zero SP Expend",
+    "Legendary Chronicle does not decrease",
+    "No materials needed for Fort",
+    "Reduce Cool Time for Miracle"
+   ]
+  }
+ ]
+}

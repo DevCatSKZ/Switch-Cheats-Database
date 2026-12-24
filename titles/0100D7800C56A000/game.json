@@ -1,0 +1,22 @@
+{
+ "id": "0100D7800C56A000",
+ "name": "不思議の幻想郷 -ロータスラビリンス-",
+ "publisher": "Phoenixx",
+ "released": "20190718",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "76AFB6A1DB0A65D9",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Manpuku",
+    "Max Power",
+    "Max Money",
+    "Inf P"
+   ]
+  }
+ ]
+}

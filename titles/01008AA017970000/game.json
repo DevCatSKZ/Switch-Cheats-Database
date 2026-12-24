@@ -1,0 +1,54 @@
+{
+ "id": "01008AA017970000",
+ "name": "Ganryu 2",
+ "publisher": "MAXIMUM ENT FRANCE",
+ "released": "20220421",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "735DD6F91756FC48",
+   "version": "1.1.2",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "life",
+    "kunai",
+    "hp",
+    "jump",
+    "One hit kill",
+    "off",
+    "Inf. Jumps",
+    "Time = 0",
+    "Inf. Kunais",
+    "Max Score",
+    "Inf. Lives",
+    "(B) Moonjump | (ZL) Hover",
+    "Inf. Sacred Kunais",
+    "Insta-Kill (On)",
+    "Invincible (On)",
+    "Inf. Kami",
+    "Inf. Health",
+    "Insta-Kill (Off)",
+    "Credits: crazy_p",
+    "Invincible (Off)"
+   ]
+  },
+  {
+   "id": "50F3222202328D4D",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Health",
+    "Inf. Kami",
+    "Inf. Kunais",
+    "Inf. Green Kunais",
+    "Inf. Lives",
+    "Time = 0",
+    "Max Score",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

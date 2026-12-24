@@ -1,0 +1,21 @@
+{
+ "id": "01008D1001512000",
+ "name": "Cars 3: Driven to Win",
+ "publisher": "WB Games",
+ "released": "20170613",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "6E191829548C2A41",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "#01# Inf. Nitro",
+    "Infinite Nitro"
+   ]
+  }
+ ]
+}

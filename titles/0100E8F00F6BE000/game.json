@@ -1,0 +1,21 @@
+{
+ "id": "0100E8F00F6BE000",
+ "name": "メタルマックスゼノ リボーン",
+ "publisher": "クラウディッドレパードエンタテインメント",
+ "released": "20200910",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "B6F1F3441FDDBF47",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Max Status (Pointer by Eiffel2018)",
+    "P2 Max Status (Pointer by Eiffel2018)",
+    "P3 Max Status (Pointer by Eiffel2018)",
+    "Speed UP (Hold L3)"
+   ]
+  }
+ ]
+}

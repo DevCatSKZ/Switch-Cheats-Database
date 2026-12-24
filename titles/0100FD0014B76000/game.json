@@ -1,0 +1,21 @@
+{
+ "id": "0100FD0014B76000",
+ "name": "There Is No Light",
+ "publisher": "HYPETRAIN DIGITAL",
+ "released": "20231116",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "93988FC715DDFC04",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp no dec",
+    "rage no zero on use",
+    "rage fill to full",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "01009EB00DC76000",
+ "name": "Gun Gun Pixies",
+ "publisher": "PQube",
+ "released": "20190910",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1953770037ACC52A",
+   "version": "1.5.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Ammo Pistol",
+    "Max Money"
+   ]
+  },
+  {
+   "id": "35B2BF0C429A1EC0",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Ammo",
+    "Inf Heart",
+    "Moon Jump",
+    "No Reload",
+    "Inf Ammo Pistol",
+    "Max Money"
+   ]
+  }
+ ]
+}

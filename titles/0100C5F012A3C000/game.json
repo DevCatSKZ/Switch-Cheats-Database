@@ -1,0 +1,20 @@
+{
+ "id": "0100C5F012A3C000",
+ "name": "Mad Tower Tycoon",
+ "publisher": "Toplitz Productions",
+ "released": "20201124",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E80D3CC1C0BAC34C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Star",
+    "Max Money",
+    "Max Level"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010019B00BE72000",
+ "name": "Cel Damage HD",
+ "publisher": "Finish Line Games",
+ "released": "20190328",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "03B058B1F6BE7195",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

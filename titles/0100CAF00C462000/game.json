@@ -1,0 +1,27 @@
+{
+ "id": "0100CAF00C462000",
+ "name": "SUPER DRAGON BALL HEROES WORLD MISSION",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20190509",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "390A4067482509C9",
+   "version": "1.9.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Dinheiro Zeni 7777777"
+   ]
+  },
+  {
+   "id": "C7BE7A7C6253B52D",
+   "version": "1.1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Normal Tickets"
+   ]
+  }
+ ]
+}

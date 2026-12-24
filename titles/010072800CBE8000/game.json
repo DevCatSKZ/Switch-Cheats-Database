@@ -1,0 +1,36 @@
+{
+ "id": "010072800CBE8000",
+ "name": "PC Building Simulator",
+ "publisher": "The Irregular Corporation",
+ "released": "20190813",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2E8B2EEC47779448",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "999,999 Money"
+   ]
+  },
+  {
+   "id": "564956551B65DD44",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money 999999 by jhmiller"
+   ]
+  },
+  {
+   "id": "DD95D1A6EC0ADF42",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "0100D400244D4000",
+ "name": "Kong: Survivor Instinct",
+ "publisher": "7Levels",
+ "released": "20260930",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "20957077B626C55C",
+   "version": "1.0.1",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite HP off",
+    "Infinite ammo",
+    "Infinite ammo off",
+    "Infinite first aid kits",
+    "Infinite first aid kits off",
+    "One hit kill",
+    "One hit kill off",
+    "Magazine 4 bullets",
+    "Moon jump (hold B in the air)",
+    "Moon jump off",
+    "Items not used up",
+    "Items not used up off",
+    "Keys 9 (item slot 2)",
+    "Run speed off",
+    "Run speed x2",
+    "PlayerData hp = 4",
+    "PlayerData used first aid kit = 0",
+    "Air steering (stick moves you in the air)",
+    "Air steering off"
+   ]
+  },
+  {
+   "id": "479484B06E00DA12",
+   "version": "1.0.0",
+   "cheats": 20,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite HP off",
+    "Infinite ammo",
+    "Infinite ammo off",
+    "Infinite first aid kits",
+    "Infinite first aid kits off",
+    "One hit kill",
+    "One hit kill off",
+    "Magazine 4 bullets",
+    "Moon jump (hold B in the air)",
+    "Moon jump off",
+    "Items not used up",
+    "Items not used up off",
+    "Keys 9 (item slot 2)",
+    "Run speed off",
+    " Run speed x2",
+    "PlayerData hp = 4",
+    "PlayerData used first aid kit = 0",
+    "Air steering (stick moves you in the air)",
+    "Air steering off"
+   ]
+  }
+ ]
+}

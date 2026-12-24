@@ -1,0 +1,20 @@
+{
+ "id": "0100E4101D892000",
+ "name": "Borzoi Adventure",
+ "publisher": "Gametry",
+ "released": "20240209",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "CC4BC737AE660299",
+   "version": "1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf.Hearts",
+    "Always All Bones",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "010044401D8F4000",
+ "name": "XELAN FORCE",
+ "publisher": "PiXEL",
+ "released": "20240229",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E1C377AD4E43DEC7",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible",
+    "Main Weapon",
+    "Max Weapon LV",
+    "Sub Weapon",
+    "Max Option",
+    "Inf Barrier",
+    "Speed Up"
+   ]
+  }
+ ]
+}

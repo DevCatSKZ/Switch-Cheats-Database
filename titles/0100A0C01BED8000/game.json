@@ -1,0 +1,28 @@
+{
+ "id": "0100A0C01BED8000",
+ "name": "伊蘇X -北境歷險-",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20230928",
+ "regions": "HK",
+ "builds": [
+  {
+   "id": "41C80760F44B0D2F",
+   "version": "1.0.2",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "  moon jump",
+    "hp",
+    "sp",
+    "Off enable",
+    "hp full",
+    "sp full",
+    " hit hp = 1 let go to enable kill",
+    "gold 1M others 1000",
+    "gold 1M",
+    "pt max",
+    "Off enable"
+   ]
+  }
+ ]
+}

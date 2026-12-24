@@ -1,0 +1,38 @@
+{
+ "id": "0100F970140EA000",
+ "name": "OVERLORD: ESCAPE FROM NAZARICK",
+ "publisher": "KADOKAWA",
+ "released": "20220616",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "6956C0CAAF39A04F",
+   "version": null,
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "OVERLORD -ESCAPE FROM NAZARICK-",
+    "(L+B) Moon Jump",
+    "(ZR) Speed Up",
+    "Invincible",
+    "Inf. Health",
+    "Insta-Kill",
+    "Inf. Magic (Usage)",
+    "Inf. Magic (Duration)",
+    "Inf. Hang Duration",
+    "Have all Magic Types",
+    "Weapon LVL Max",
+    "Weapon LVL Max after Upgrade",
+    "Equipped Weapon Attack = 9'999",
+    "Overall Damage Max (On)",
+    "(ZL+ZR) Overall Damage Max (Off)",
+    "Inf. Mana Points",
+    "Credits: crazy_p",
+    "HP",
+    "Moon Jump",
+    "Mana",
+    "OVERLORD -ESCAPE FROM NAZARICK-"
+   ]
+  }
+ ]
+}

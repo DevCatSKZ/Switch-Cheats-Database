@@ -1,0 +1,88 @@
+{
+ "id": "0100DAE01E9C6000",
+ "name": "Voidwrought",
+ "publisher": "Kwalee",
+ "released": "20241024",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5893893B926A4F4B",
+   "version": "1.0.18",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp",
+    "  mj",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "64ACA16FA4D2CD3C",
+   "version": "0.27.52",
+   "cheats": 27,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "Invincible",
+    "HP 10",
+    "SP 10",
+    "Healing 10",
+    "Ichor",
+    "Trace Metal",
+    "Artifact Fragment",
+    "Divine Remnant",
+    "Devotees",
+    "R hover/ RX MJ",
+    "Weapon Quick Charge",
+    "Weapon Instant charge",
+    "No Cooldown For Dash",
+    "Speed x1.5",
+    "Speed x2",
+    "DMG x4",
+    "Skill",
+    "Slide",
+    "Double jump/ Inf jump",
+    "Ledge Grab",
+    "Dash",
+    "weapon charge",
+    "wall jump",
+    "Slither",
+    "Skill End",
+    "Master Code"
+   ]
+  },
+  {
+   "id": "021A878873F9C14A",
+   "version": null,
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "(M) Invincible",
+    "R Hover / RX Moon Jump",
+    "(M) Weapon Quick Charge",
+    "(M) Weapon Instance Charge",
+    "(M) Dash NCD",
+    "(M) SPD x1.5",
+    "(M) SPD x2",
+    "(M) DMG x4",
+    "Skill",
+    "(M) Slide",
+    "(M) Double Jump / Inf. Jump",
+    "(M) Dash",
+    "(M) Weapon Charge",
+    "(M) Wall Jump",
+    "Skill end",
+    "HP 10",
+    "SP 10",
+    "Healing 10",
+    "Ichor",
+    "Trace Metal",
+    "Artifact Fragment",
+    "Divine Remnant",
+    "Devotees",
+    "Master Code"
+   ]
+  }
+ ]
+}

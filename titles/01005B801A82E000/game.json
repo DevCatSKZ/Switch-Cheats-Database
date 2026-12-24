@@ -1,0 +1,27 @@
+{
+ "id": "01005B801A82E000",
+ "name": "Worldless",
+ "publisher": "Coatsink Software",
+ "released": "20231121",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6ADCA0D07D5CA458",
+   "version": "1.1.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "All Skill points 88x (when pick-up or spend)",
+    "All Skill points 88x Off",
+    "Instand Full Tank (Absorb Enemy)",
+    "Instand Full Tank Off",
+    "Cheats made by: Deadqool",
+    "master code for damage",
+    " mj",
+    " ohk",
+    " 4x damage",
+    " no damage"
+   ]
+  }
+ ]
+}

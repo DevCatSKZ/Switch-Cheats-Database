@@ -1,0 +1,23 @@
+{
+ "id": "01001A50145E0000",
+ "name": "Gangsta Paradise",
+ "publisher": "Prison Games",
+ "released": "20210319",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "811FB7885B2D7247",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "*Slow Jump X",
+    "*Money Jericoss",
+    "*Moon Jump",
+    "*Fast Jump Y",
+    "*No reload",
+    "*Inf Defense 888"
+   ]
+  }
+ ]
+}

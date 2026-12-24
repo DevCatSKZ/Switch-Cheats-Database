@@ -1,0 +1,22 @@
+{
+ "id": "0100BEB01327A000",
+ "name": "Cathedral",
+ "publisher": "Elden Pixels",
+ "released": "20210218",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "ABCB3FC8F707DC9D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*Inf HP Jericoss",
+    "*Invincible",
+    "*Moon Jump",
+    "*Money 888888",
+    "*Inf HP Jericoss"
+   ]
+  }
+ ]
+}

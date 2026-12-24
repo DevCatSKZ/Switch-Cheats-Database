@@ -1,0 +1,25 @@
+{
+ "id": "0100670014483003",
+ "name": "Assassin's Creed II - Audio Package (French, Spanish, German, Italian, Russian, Japanese)",
+ "publisher": "Ubisoft",
+ "released": "20220217",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4C9D2B6D782B5B05",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "Inf Health (off)",
+    "02# Max Money And Items",
+    "Max Money And Items (off)",
+    "03# Inf Time",
+    "Inf Time (off)",
+    "04# Stealth (Press L)",
+    "Stealth (off)"
+   ]
+  }
+ ]
+}

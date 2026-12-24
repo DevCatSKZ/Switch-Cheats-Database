@@ -1,0 +1,20 @@
+{
+ "id": "0100E1800EFCE000",
+ "name": "moon",
+ "publisher": "Onion Games",
+ "released": "20200827",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "089898E9F7812443",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Love level",
+    "Action limit",
+    "Max Money"
+   ]
+  }
+ ]
+}

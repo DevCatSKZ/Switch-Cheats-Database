@@ -1,0 +1,35 @@
+{
+ "id": "0100F850264EA000",
+ "name": "River City Saga: Journey to the West",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20260604",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1D425F95B91E0DF8",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hero hp mp 3000",
+    "hero hp fill, enemy hp1",
+    "hero hp fill, enemy no action",
+    "have 1000 by entering store"
+   ]
+  },
+  {
+   "id": "F6D62A3F0A6DC59C",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": "River City Saga: Journey to the West 1.0.0 TID: 0100F850264EA000 BID: F6D62A3F0A6DC59C",
+   "names": [
+    "Cheats by TomSwitch",
+    "hero hp mp 3000",
+    "hero hp fill, enemy hp1",
+    "hero hp fill, enemy no action",
+    "have 1000 by entering store"
+   ]
+  }
+ ]
+}

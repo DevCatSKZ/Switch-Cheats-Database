@@ -1,0 +1,20 @@
+{
+ "id": "010089D018D18000",
+ "name": "みんな大好き塊魂アンコール＋ 王様プチメモリー",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20230601",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "E32265E56EE025FB",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "№ 1. Size Increase Rate 5x",
+    "№ 2. Freeze Timer (Press ←)",
+    "№ 3. Continue Timer (Press →)"
+   ]
+  }
+ ]
+}

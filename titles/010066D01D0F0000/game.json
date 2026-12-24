@@ -1,0 +1,28 @@
+{
+ "id": "010066D01D0F0000",
+ "name": "C.A.R.D.S. RPG: The Misty Battlefield",
+ "publisher": "ACQUIRE",
+ "released": "20240522",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "46501937D8F49F98",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf Command",
+    "Inf HP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Max Status (4P)",
+    "Inf HP (5P)",
+    "Max Status (5P)"
+   ]
+  }
+ ]
+}

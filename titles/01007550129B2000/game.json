@@ -1,0 +1,26 @@
+{
+ "id": "01007550129B2000",
+ "name": "魔物娘と不思議な冒険～力の宝珠と帰還の塔～",
+ "publisher": "わくわくゲームズ",
+ "released": "20200917",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "541EC1D423BC2D40",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "Max SP",
+    "Inf HP",
+    "Inf SP",
+    "Max Strength",
+    "Max ATK",
+    "Max DEF",
+    "Inf Strength",
+    "Max Gold"
+   ]
+  }
+ ]
+}

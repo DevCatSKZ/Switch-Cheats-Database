@@ -1,0 +1,27 @@
+{
+ "id": "01003B90136DA000",
+ "name": "Shadowverse: Champion's Battle (EU)",
+ "publisher": "Marvelous Europe",
+ "released": "20210813",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "1F936E043FB8C349",
+   "version": "1.3.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Current battle points L+R",
+    "Max battle points ZL+R",
+    "60 FPS",
+    "Default 30 FPS",
+    "9999999 Money",
+    "Player Points At 10/10",
+    "Lock Evolutions 3 Times",
+    "Evolution Ready",
+    "Can Use Evolution Again At Current Turn",
+    "Opponent Can't Place A Card"
+   ]
+  }
+ ]
+}

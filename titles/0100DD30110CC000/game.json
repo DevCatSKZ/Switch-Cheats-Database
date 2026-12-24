@@ -1,0 +1,31 @@
+{
+ "id": "0100DD30110CC000",
+ "name": "Exit the Gungeon",
+ "publisher": "Devolver Digital",
+ "released": "20200317",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0988BA5931F79147",
+   "version": "1.14.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Change Coin 9999",
+    "Master Code"
+   ]
+  },
+  {
+   "id": "378A61255CA26C4E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Ammo 17",
+    "Gold 1000000 @TomSwitch",
+    "Blinks 5 @TomSwitch",
+    "Heart Full @TomSwitch"
+   ]
+  }
+ ]
+}

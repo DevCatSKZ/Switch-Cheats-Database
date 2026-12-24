@@ -1,0 +1,25 @@
+{
+ "id": "01007F100DE52000",
+ "name": "Akane",
+ "publisher": "QubicGames",
+ "released": "20190517",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "469A52D777C7104D",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Ammo",
+    "max combo 500",
+    "Special Move Meter",
+    "Infinite Combo Meter",
+    "Infinite Ammo",
+    "Invincible, still die from Grabs",
+    "Infinite Stamina",
+    "Infinite Adrenaline"
+   ]
+  }
+ ]
+}

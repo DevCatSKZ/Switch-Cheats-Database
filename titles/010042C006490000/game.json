@@ -1,0 +1,33 @@
+{
+ "id": "010042C006490000",
+ "name": "Bleed",
+ "publisher": "Digerati",
+ "released": "20171214",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C26B326ECEE0ACA1",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Time Bar",
+    "Score 9999999",
+    "Infinite Air Dash"
+   ]
+  },
+  {
+   "id": "29C3DA45A9A9B062",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Time Bar",
+    "Score 9999999",
+    "Infinite Air Dash"
+   ]
+  }
+ ]
+}

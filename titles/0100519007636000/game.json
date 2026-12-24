@@ -1,0 +1,24 @@
+{
+ "id": "0100519007636000",
+ "name": "Cube Life: Island Survival",
+ "publisher": "Cypronia",
+ "released": "20201226",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "711F2270BA94194E",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Run",
+    "Inf Energy",
+    "Moon Jump",
+    "Inf Food",
+    "Break Down (Hold R)",
+    "Inf Oxygen",
+    "Inf Water"
+   ]
+  }
+ ]
+}

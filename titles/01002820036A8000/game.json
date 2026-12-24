@@ -1,0 +1,23 @@
+{
+ "id": "01002820036A8000",
+ "name": "Sine Mora EX",
+ "publisher": "HandyGames",
+ "released": "20170926",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A30FF4807FACDD60",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Credits unlimited",
+    "Slowmo energy unlimited (ZR)",
+    "Bombs unlimited",
+    "Firepower MAX",
+    "Slowmo energy unlimited ZR",
+    "Slowmo energy unlimited [ZR"
+   ]
+  }
+ ]
+}

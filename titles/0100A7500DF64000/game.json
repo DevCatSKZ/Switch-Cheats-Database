@@ -1,0 +1,23 @@
+{
+ "id": "0100A7500DF64000",
+ "name": "Battle Princess Madelyn Royal Edition",
+ "publisher": "Causal Bit Games",
+ "released": "20200409",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "404C24B13D16DA49",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP not decrease",
+    "Max Inf HP & Inf Lives",
+    "No Restart Penalty",
+    "Moon Jump",
+    "Invincible",
+    "Speed Up"
+   ]
+  }
+ ]
+}

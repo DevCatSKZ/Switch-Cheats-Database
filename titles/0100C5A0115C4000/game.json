@@ -1,0 +1,20 @@
+{
+ "id": "0100C5A0115C4000",
+ "name": "Copperbell",
+ "publisher": "Ultimate Games",
+ "released": "20200327",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B35A2167F134094D",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Invincible"
+   ]
+  }
+ ]
+}

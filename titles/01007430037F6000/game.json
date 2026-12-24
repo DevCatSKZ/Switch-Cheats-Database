@@ -1,0 +1,35 @@
+{
+ "id": "01007430037F6000",
+ "name": "MONOPOLY® for Nintendo Switch™",
+ "publisher": "Ubisoft",
+ "released": "20171031",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "78440BAC00D01742",
+   "version": "1.0.5",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "(1st Position) $0",
+    "(4th Position) $0",
+    "(3rd Position) $9999",
+    "(3rd Position) $0",
+    "(4th Position) $9999",
+    "(2nd Position) $0",
+    "(2nd Position) $9999",
+    "(1st Position) $9999"
+   ]
+  },
+  {
+   "id": "B3EFC64152BE0D27",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "P1 Money MAX",
+    "P2 Money MAX"
+   ]
+  }
+ ]
+}

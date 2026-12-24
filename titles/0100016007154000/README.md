@@ -1,0 +1,40 @@
+# Antiquia Lost
+
+**Title ID:** `0100016007154000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `9080CB391B13A842` | ? | 24 | [cheats/9080CB391B13A842.txt](cheats/9080CB391B13A842.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 9080CB391B13A842
+
+<details><summary>24 cheats</summary>
+
+- Inf HP
+- Inf MP
+- Max ATK
+- Max DEF
+- Max INT
+- Max SPD
+- Inf HP (2P)
+- Inf MP (2P)
+- Max ATK (2P)
+- Max DEF (2P)
+- Max INT (2P)
+- Max SPD (2P)
+- Inf HP (3P)
+- Inf MP (3P)
+- Max ATK (3P)
+- Max DEF (3P)
+- Max INT (3P)
+- Max SPD (3P)
+- Inf HP (4P)
+- Inf MP (4P)
+- Max ATK (4P)
+- Max DEF (4P)
+- Max INT (4P)
+- Max SPD (4P)
+
+</details>

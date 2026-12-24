@@ -1,0 +1,23 @@
+{
+ "id": "010069C00401A000",
+ "name": "RIVE: Ultimate Edition",
+ "publisher": "Two Tribes Publishing",
+ "released": "20171117",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "87B9B2E7C8997FDB",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "*Invincible rheir L Stick",
+    "Reset Health 20 Bars Left Stick Pressed(Float)",
+    "Reset Health 20 Bars Right Stick Pressed",
+    "Reset Health 23 Bars Right Stick Pressed",
+    "Reset Health 26 Bars Right Stick Pressed",
+    "10K Money Press Minus"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "01007B701315E000",
+ "name": "The Addams Family: Mansion Mayhem",
+ "publisher": "Outright Games",
+ "released": "20210924",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "845B67A5B7DD2FCE",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "8CE670FB4D0063D3",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's / Docked's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution"
+   ]
+  }
+ ]
+}

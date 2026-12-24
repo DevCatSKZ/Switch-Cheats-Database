@@ -1,0 +1,23 @@
+{
+ "id": "01009DE023B88000",
+ "name": "Dark Deity 2",
+ "publisher": "indie.io",
+ "released": "20250904",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "DEC358CB409CFA5F",
+   "version": "1.0.13",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "hook_0001C7A8",
+    "Enemy_HP",
+    "Hero_HP",
+    " Enemy selected hp 1",
+    " Hero selected hp full"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "01004E500DB9E000",
+ "name": "Summer Sweetheart",
+ "publisher": "Funalter Games",
+ "released": "20191017",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "F203511733AE3449",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "max point",
+    "max Gold coin for gasphon",
+    "max ability coin",
+    "231 energy",
+    "231 looks",
+    "231 art",
+    "231 culture",
+    "GOLD COIN MAX",
+    "CAPACITY MAX",
+    "ART MAX",
+    "CLOVER MAX",
+    "Purple five-pointed star MAX",
+    "Physical MAX",
+    "KNOWLEDGE MAX"
+   ]
+  }
+ ]
+}

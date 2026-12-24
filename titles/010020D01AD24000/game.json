@@ -1,0 +1,21 @@
+{
+ "id": "010020D01AD24000",
+ "name": "ANIMAL WELL",
+ "publisher": "Bigmode",
+ "released": "20240509",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "3E2796CCEFB617CB",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    " hover",
+    "  moon jump",
+    "hp asm",
+    "hp ptr"
+   ]
+  }
+ ]
+}

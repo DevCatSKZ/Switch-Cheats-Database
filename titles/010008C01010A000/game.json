@@ -1,0 +1,22 @@
+{
+ "id": "010008C01010A000",
+ "name": "Traditional Tactics Ne+",
+ "publisher": "Daidai",
+ "released": "20201217",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "70FBEC50F87B5A80",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Status 2P",
+    "Max Status 5P",
+    "Max Status 3P",
+    "Max Status 4P",
+    "Max Status"
+   ]
+  }
+ ]
+}

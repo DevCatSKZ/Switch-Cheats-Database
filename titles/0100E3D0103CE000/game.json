@@ -1,0 +1,21 @@
+{
+ "id": "0100E3D0103CE000",
+ "name": "Fable of Fairy Stones:妖精石物語",
+ "publisher": "レジスタ",
+ "released": "20191219",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4278BAF87482EC4B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max Gold",
+    "Walk Through Walls (Hold Y)",
+    "Speed Attack"
+   ]
+  }
+ ]
+}

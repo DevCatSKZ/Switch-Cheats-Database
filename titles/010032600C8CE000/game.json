@@ -1,0 +1,19 @@
+{
+ "id": "010032600C8CE000",
+ "name": "Goat Simulator: The GOATY",
+ "publisher": "Coffee Stain",
+ "released": "20190123",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "AA9E5E7A799D8CB0",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

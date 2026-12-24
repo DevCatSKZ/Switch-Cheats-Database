@@ -1,0 +1,21 @@
+{
+ "id": "0100BFC002B4E000",
+ "name": "Dandara: Trials of Fear Edition",
+ "publisher": "Raw Fury",
+ "released": "20180206",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F000171741236440",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Life",
+    "Max Sole",
+    "Inf Power"
+   ]
+  }
+ ]
+}

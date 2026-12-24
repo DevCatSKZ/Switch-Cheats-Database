@@ -1,0 +1,33 @@
+{
+ "id": "010022F01A016000",
+ "name": "Last Command",
+ "publisher": "Winking",
+ "released": "20230119",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "C27DE8222584F64F",
+   "version": "1.0.6b4",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Last Command v1.0.6b4 by.lulu5431",
+    "Infinite Sprint",
+    "No reduction in energy",
+    "Invincible",
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)",
+    "Last Command v1.0.6b4 by.lulu5431",
+    "30 FPS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "0100F770045CA000",
+ "name": "Time Recoil",
+ "publisher": "10tons",
+ "released": "20171026",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DDDF84085A5A59AF",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "99 bullets"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "01007EC013ABC000",
+ "name": "Spelunky 2",
+ "publisher": "Mossmouth",
+ "released": "20210826",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A5A0BEA13AD893FE",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "coin",
+    "bomd 99",
+    "rope 99",
+    "life 99"
+   ]
+  },
+  {
+   "id": "B2310BC94B6012BD",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "gold static",
+    "bombs",
+    "rope",
+    "moonjump",
+    "hearts"
+   ]
+  },
+  {
+   "id": "BBB29F6D5B5A7C05",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hearts",
+    "bombs",
+    "moonjump",
+    "rope",
+    "gold static"
+   ]
+  }
+ ]
+}

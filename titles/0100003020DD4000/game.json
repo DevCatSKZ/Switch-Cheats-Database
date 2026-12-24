@@ -1,0 +1,25 @@
+{
+ "id": "0100003020DD4000",
+ "name": "Uragun",
+ "publisher": "Drageus Games",
+ "released": "20250307",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "1770464F04B9417F",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp",
+    "rocket launcher ncd",
+    "bomb 3",
+    "3.0x",
+    "super",
+    "coin 1000",
+    "coin2 1000"
+   ]
+  }
+ ]
+}

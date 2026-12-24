@@ -1,0 +1,20 @@
+{
+ "id": "010007C00B508000",
+ "name": "SNK Heroines Tag Team Frenzy",
+ "publisher": "NIS America",
+ "released": "20180907",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "27EEB113FD1FC102",
+   "version": "1.4.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Inf SP (Sub)"
+   ]
+  }
+ ]
+}

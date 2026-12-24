@@ -1,0 +1,23 @@
+{
+ "id": "010013E02116C000",
+ "name": "Kingdom Rush Vengeance",
+ "publisher": "Ironhide Game Studio",
+ "released": "20250612",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "44BF12F892CB017A",
+   "version": "1.16.4.16",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "coins x4",
+    "coin 1000",
+    "heart 21",
+    " no cool down",
+    " ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

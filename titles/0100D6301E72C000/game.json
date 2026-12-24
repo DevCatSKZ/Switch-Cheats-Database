@@ -1,0 +1,28 @@
+{
+ "id": "0100D6301E72C000",
+ "name": "Monster Panic",
+ "publisher": "Happy Player",
+ "released": "20240328",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DF44132D52D5011F",
+   "version": "1.8.8",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "www.imwmi.com",
+    "activation modification",
+    "Skill CD Reduction",
+    "It doesn't hurt me",
+    "5x damage to enemy",
+    "Movement speed 3x ZL 5x",
+    "Full-screen experience pickup",
+    "Experience 5x",
+    "Must Blitz",
+    "Lucky 5431",
+    "Reset talent counter plus gold 10x"
+   ]
+  }
+ ]
+}

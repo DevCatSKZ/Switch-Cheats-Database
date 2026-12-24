@@ -1,0 +1,20 @@
+{
+ "id": "0100C20012A54000",
+ "name": "Nevaeh",
+ "publisher": "CFK",
+ "released": "20200917",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1E6EE43811536D1E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf HP"
+   ]
+  }
+ ]
+}

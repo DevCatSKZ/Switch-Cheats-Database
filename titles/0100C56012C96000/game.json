@@ -1,0 +1,18 @@
+{
+ "id": "0100C56012C96000",
+ "name": "Arkanoid vs. Space Invaders",
+ "publisher": "ININ Games",
+ "released": "20201215",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "713E445C7E80134B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "A clock = 60"
+   ]
+  }
+ ]
+}

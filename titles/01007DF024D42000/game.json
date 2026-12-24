@@ -1,0 +1,29 @@
+{
+ "id": "01007DF024D42000",
+ "name": "Legendary Spell",
+ "publisher": "Happy Player",
+ "released": "20260326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C835FB7FCBFCF8DC",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "normal combat hp 130",
+    "normal CombatHero IsInvincible",
+    "boss combat hp 130",
+    "boss CombatHero IsInvincible",
+    "coin 1m",
+    "For info",
+    "coin2 is it for hacking?",
+    "skill card count",
+    "end",
+    "hp 130",
+    " all hp 1",
+    "restore ASM"
+   ]
+  }
+ ]
+}

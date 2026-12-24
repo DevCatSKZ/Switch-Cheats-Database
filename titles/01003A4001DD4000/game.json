@@ -1,0 +1,21 @@
+{
+ "id": "01003A4001DD4000",
+ "name": "Arcade Archives Shanghai III",
+ "publisher": "HAMSTER",
+ "released": "20201231",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "854C8AAAA42727F8",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Time",
+    "Inf Help",
+    "Timer Stop",
+    "Inf Peep"
+   ]
+  }
+ ]
+}

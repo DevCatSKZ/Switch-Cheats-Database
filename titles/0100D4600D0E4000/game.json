@@ -1,0 +1,18 @@
+{
+ "id": "0100D4600D0E4000",
+ "name": "Descenders",
+ "publisher": "No More Robots",
+ "released": "20201106",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DA3378ADC2ECB844",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "B Moon Jump"
+   ]
+  }
+ ]
+}

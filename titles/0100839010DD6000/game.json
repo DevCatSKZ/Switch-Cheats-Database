@@ -1,0 +1,19 @@
+{
+ "id": "0100839010DD6000",
+ "name": "Sniper",
+ "publisher": "Sabec",
+ "released": "20200416",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "197659F4AD54EA4B",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "time",
+    "bullets"
+   ]
+  }
+ ]
+}

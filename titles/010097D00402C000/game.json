@@ -1,0 +1,22 @@
+{
+ "id": "010097D00402C000",
+ "name": "Dusty Raging Fist",
+ "publisher": "PD Design Studio",
+ "released": "20190314",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3663A5C4E19B5840",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "#01# Inf. HP",
+    "#02# Inf. Blue Meter",
+    "#03# Inf. Green Power",
+    "#04# Inf. upgrade points",
+    "Energy unlimited"
+   ]
+  }
+ ]
+}

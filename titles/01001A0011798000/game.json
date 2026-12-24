@@ -1,0 +1,22 @@
+{
+ "id": "01001A0011798000",
+ "name": "WRC 9 The Official Game",
+ "publisher": "Nacon",
+ "released": "20210311",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "D07802E022207509",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "speed car 8x",
+    "speed car 3x",
+    "speed car 5x",
+    "speed car normal",
+    "speed car 2x"
+   ]
+  }
+ ]
+}

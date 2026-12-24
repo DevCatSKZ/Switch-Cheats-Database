@@ -1,0 +1,31 @@
+{
+ "id": "0100D03003F0E000",
+ "name": "Nine Parchments",
+ "publisher": "Frozenbyte",
+ "released": "20171205",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F7893E37FC10C803",
+   "version": "1.1.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "SP 7777",
+    "HP inf",
+    "MP inf",
+    "inf energy",
+    "lvl up energy increase",
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)",
+    "Magic",
+    "Inf HP",
+    "Inf Magic",
+    "HP",
+    "Inf HP"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100D6200E130000",
+ "name": "Pillars of Eternity: Complete Edition",
+ "publisher": "Microsoft Studios",
+ "released": "20190808",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A40DA7C8DE72FA41",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "No Damage (On)",
+    "No Damage (off)"
+   ]
+  }
+ ]
+}

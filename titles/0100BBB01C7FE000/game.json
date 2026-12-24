@@ -1,0 +1,20 @@
+{
+ "id": "0100BBB01C7FE000",
+ "name": "Blade Jumper",
+ "publisher": "CFK",
+ "released": "20240523",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0A3CBB829DB69221",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Life",
+    "Speed Up"
+   ]
+  }
+ ]
+}

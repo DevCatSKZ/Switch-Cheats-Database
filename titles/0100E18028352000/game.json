@@ -1,0 +1,21 @@
+{
+ "id": "0100E18028352000",
+ "name": "Axel Quest",
+ "publisher": "Ratalaika Games",
+ "released": "20260626",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E2B4D4BD9BE1740D",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": "Sleytr",
+   "names": [
+    "Inf. Coins",
+    "Inf. HP",
+    "read value at save point",
+    "  moonjump"
+   ]
+  }
+ ]
+}

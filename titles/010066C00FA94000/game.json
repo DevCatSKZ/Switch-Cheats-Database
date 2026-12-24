@@ -1,0 +1,32 @@
+{
+ "id": "010066C00FA94000",
+ "name": "Dreamscaper",
+ "publisher": "indie.io",
+ "released": "20210805",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "949F9CDC8746F98D",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "HP 99999",
+    "Lucid 9999",
+    "Sands 9999 (receive to active)",
+    "Keys 99 (receive to active)",
+    "Bombs 99",
+    "HP",
+    "Lucid",
+    "Sands",
+    "Keys",
+    "Bombs",
+    "Material 1",
+    "Material 2",
+    "Material 3",
+    "Material 4",
+    "Bombs 99"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "0100F8F0000A2000",
+ "name": "Splatoon™ 2 + Nintendo Switch Online Individual Membership (12 months - 365 days)",
+ "publisher": "Nintendo",
+ "released": "20190912",
+ "regions": "EU",
+ "builds": [
+  {
+   "id": "25E4DE94C55DC7A3",
+   "version": "1.27.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Night mode in every stages (client sided)"
+   ]
+  },
+  {
+   "id": "8A7F4570B0D5D94C",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "01# Inf Paint",
+    "02# Moonjump",
+    "03# Max money",
+    "04# Max red balls",
+    "05# Max life"
+   ]
+  }
+ ]
+}

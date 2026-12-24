@@ -1,0 +1,33 @@
+{
+ "id": "0100B41013C82000",
+ "name": "Cruis n Blast",
+ "publisher": "Raw Thrills",
+ "released": "20210914",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9346D69ABD4CC24B",
+   "version": "1.0.7",
+   "cheats": 16,
+   "credits": "Smoker1",
+   "names": [
+    "accelerator normal",
+    "accelerator 1.25x",
+    "accelerator 1.5x",
+    "accelerator 1.75x",
+    "accelerator 31x",
+    "accelerartor2 normal",
+    "accelerartor2 1.25x",
+    "accelerartor2 1.5x",
+    "accelerartor2 1.75x",
+    "accelerartor2 31x",
+    "auto win 1 off",
+    "auto win 1 on",
+    "always stay first 1on",
+    "always stay first 1 off",
+    "always stay first 1on",
+    "99 n2o"
+   ]
+  }
+ ]
+}

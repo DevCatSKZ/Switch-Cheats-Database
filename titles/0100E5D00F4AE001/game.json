@@ -1,0 +1,23 @@
+{
+ "id": "0100E5D00F4AE001",
+ "name": "LA MULANA 1",
+ "publisher": "NIS America, Inc.",
+ "released": null,
+ "regions": "US",
+ "builds": [
+  {
+   "id": "546537EDE7D31355",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf HP",
+    "Coin MAX",
+    "Weight MAX (Porting from patjenova)",
+    "Invincible"
+   ]
+  }
+ ]
+}

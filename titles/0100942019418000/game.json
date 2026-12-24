@@ -1,0 +1,26 @@
+{
+ "id": "0100942019418000",
+ "name": "BUCCANYAR",
+ "publisher": "サクセス",
+ "released": "20230420",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "CCC8A98FD8EC5F3C",
+   "version": "1.03",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore code",
+    "1.Boost No Cooling Time",
+    "2.Ether fast buildup maxed out",
+    "3.Ether Consumption Increases (backup,Code 2 is enough)",
+    "4.The more you spend, the more money you get at the store.",
+    "5.When using items or sell them at the store, the number of it increases by 90.",
+    "6.When using items, your ability value will increase by 100.",
+    "7.When using items, your ability value will increase by 1000.",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

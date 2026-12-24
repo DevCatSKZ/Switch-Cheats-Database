@@ -1,0 +1,20 @@
+{
+ "id": "01001D5019BFA000",
+ "name": "Xposed Switched",
+ "publisher": "Mass Creation",
+ "released": "20230120",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B3D9968A24489C72",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Life full",
+    "Time full",
+    "off"
+   ]
+  }
+ ]
+}

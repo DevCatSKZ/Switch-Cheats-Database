@@ -1,0 +1,55 @@
+{
+ "id": "010076D00E4BA000",
+ "name": "Risk of Rain 2",
+ "publisher": "Gearbox Publishing",
+ "released": "20190830",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "E6A93D88F05CA346",
+   "version": "1.1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Inf HP",
+    "Invincible",
+    "Moon Jump",
+    "R Rapid Fire",
+    "L Rapid Fire",
+    "ZL Rapid Fire"
+   ]
+  },
+  {
+   "id": "A252FBF87059FD4E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "30 fps",
+    "60 fps (default)"
+   ]
+  },
+  {
+   "id": "EEFE1F0F04F5C348",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "99999 Lunar Coin",
+    "99999 Money (press up)",
+    "99999 LUCY",
+    "99999 health",
+    "99999 shield",
+    "99999 barrier",
+    "99999 magnetiCharge",
+    "godMode (Invincible)",
+    "godMode off",
+    "Moon Jump",
+    "Fast walking",
+    "Attack SpeedUp",
+    "100x Damage"
+   ]
+  }
+ ]
+}

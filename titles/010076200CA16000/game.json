@@ -1,0 +1,21 @@
+{
+ "id": "010076200CA16000",
+ "name": "Rolling Gunner",
+ "publisher": "mebius.",
+ "released": "20190620",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3E85B413D006E7F4",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible",
+    "Inf Bomb",
+    "Speed Up"
+   ]
+  }
+ ]
+}

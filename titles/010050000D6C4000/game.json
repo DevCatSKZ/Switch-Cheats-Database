@@ -1,0 +1,18 @@
+{
+ "id": "010050000D6C4000",
+ "name": "Arcade Classics Anniversary Collection",
+ "publisher": "KONAMI",
+ "released": "20190418",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "DD08D44D738CCA61",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hitanywhere"
+   ]
+  }
+ ]
+}

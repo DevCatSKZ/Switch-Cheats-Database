@@ -1,0 +1,53 @@
+{
+ "id": "01005A901EE3E000",
+ "name": "超新時空ゲイム ネプテューヌ∞(アンリミテッド)",
+ "publisher": "アイディアファクトリー",
+ "released": "20260827",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "38D106CC56D947D1",
+   "version": "1.03",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "1P now HP 9999",
+    "1P now LP 9999",
+    "1P level 99",
+    "1P trans level 99",
+    "1P Exe Gauge 99999",
+    "1P exedrive slot 99999",
+    "2P now HP 9999",
+    "2P now LP 9999",
+    "2P level 99",
+    "2P trans level 99",
+    "2P  Exe Gauge 99999",
+    "2P exedrive slot 99999",
+    "Processor Points",
+    "Money max.",
+    "pspmaster created 0n 2026.09.18"
+   ]
+  },
+  {
+   "id": "F356867FD4995EA7",
+   "version": "1.00",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "1P Now HP",
+    "2P Now HP",
+    "1P Now LP max.",
+    "2P Now LP max.",
+    "1P Level 99",
+    "2P Level 99",
+    "1P  trans level 99",
+    "2P  trans level 99",
+    "Money max.",
+    "Processor Points",
+    "1P Exe Gauge",
+    "2P Exe Gauge",
+    "pspmaster created on 2026.09.18"
+   ]
+  }
+ ]
+}

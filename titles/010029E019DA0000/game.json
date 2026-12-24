@@ -1,0 +1,21 @@
+{
+ "id": "010029E019DA0000",
+ "name": "R-Type Tactics I • II Cosmos",
+ "publisher": "NIS America",
+ "released": "20260618",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "99CAD61C03B609F4",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": "R-Type Tactics I • II Cosmos 1.0.3 TID: 01003A8019D74000 BID: 99CAD61C03B609F4",
+   "names": [
+    "Cheats by TomSwitch",
+    " weapon 1000 and charged",
+    " fuel 100, hp full, unit 5, move 12 on cursor",
+    "resource 2000"
+   ]
+  }
+ ]
+}

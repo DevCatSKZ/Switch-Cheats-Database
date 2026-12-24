@@ -1,0 +1,51 @@
+{
+ "id": "0100E2600DBAA000",
+ "name": "Haven",
+ "publisher": "The Game Bakers",
+ "released": "20210204",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "18A00EFBFC61974F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "1st Resource",
+    "2nd Resource",
+    "3rd Resource",
+    "4th Resource",
+    "Max HP",
+    "Inf HP"
+   ]
+  },
+  {
+   "id": "75D4475D3DF62441",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "8CCF811806BD1A46",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

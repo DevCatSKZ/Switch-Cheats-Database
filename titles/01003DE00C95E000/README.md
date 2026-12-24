@@ -1,0 +1,156 @@
+# Mary Skelter 2
+
+**Title ID:** `01003DE00C95E000` · **Publisher:** Idea Factory · **Region:** AU/EU/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `1CAA05A4630E7769` | 1.4.0 | 2 | [cheats/1CAA05A4630E7769.txt](cheats/1CAA05A4630E7769.txt) |
+| `B1FC6FB94ECE1DF1` | 1.3.0 | 13 | [cheats/B1FC6FB94ECE1DF1.txt](cheats/B1FC6FB94ECE1DF1.txt) |
+| `B2C87992DA9CE1E8` | 1.1.0 | 17 | [cheats/B2C87992DA9CE1E8.txt](cheats/B2C87992DA9CE1E8.txt) |
+| `C16E154E683D7EB8` | 1.0.4 | 59 | [cheats/C16E154E683D7EB8.txt](cheats/C16E154E683D7EB8.txt) |
+| `A305A5E7B29C2B6E` | ? | 13 | [cheats/A305A5E7B29C2B6E.txt](cheats/A305A5E7B29C2B6E.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 1CAA05A4630E7769 (v1.4.0)
+
+<details><summary>2 cheats</summary>
+
+- 9999999 GOLD
+- 99 CP
+
+</details>
+
+## B1FC6FB94ECE1DF1 (v1.3.0)
+
+Credits: misaki4545
+
+<details><summary>13 cheats</summary>
+
+- Get Money Max
+- CINDERELLA Max
+- ALICE Max
+- Jack Blood Max
+- OYAYUBIHIME Max
+- Jack Heart 2
+- AKAZUKIN Max
+- Get EXP Max
+- GRETEL Max
+- RAPUMZEL Max
+- NEMURIHIME Max
+- SHIRAYUKIHIME Max
+- KAGUYAHIME Max
+
+</details>
+
+## B2C87992DA9CE1E8 (v1.1.0)
+
+<details><summary>17 cheats</summary>
+
+- Time Stop
+- Get EXP Max
+- Get Money Max
+- Tsuu Max
+- Ningyohime Max
+- Hameln Max
+- Gretel Max
+- Rapunzel Max
+- Kaguyahime Max
+- Oyayubihime Max
+- Shirayukihime Max
+- Nemurihime Max
+- Cinderella Max
+- Akazukin Max
+- Alice Max
+- Crystal 900
+- Jack Gauge 1%
+
+</details>
+
+## C16E154E683D7EB8 (v1.0.4)
+
+Credits: credits to acesussy 
+
+<details><summary>59 cheats</summary>
+
+- 9999999 GOLD
+- 99 CP
+- MAX GOLD
+- MAX EXP
+- 999 ALL CRYSTAL (ON GAIN)
+- 0 JACK GAUGE
+- 999 CP OTSUU
+- 999 CP LITTLE MERMAID
+- 999 CP RED RIDING HOOD
+- 999 CP ALICE
+- 999 CP HAMELN
+- 999 CP GRETEL
+- 999 CP RAPUNZEL
+- 999 CP KAGUYA
+- 999 CP THUMBELINA
+- 999 CP SNOW WHITE
+- 999 CP SLEEPING BEAUTY
+- 999 CP CINDERELLA
+- ALICE INF MAX HP SP
+- OTSUU INF MAX HP SP
+- LITTLE MERMAID INF MAX HP SP
+- HAMELN INF MAX HP SP
+- RED RIDING HOOD INF MAX HP SP
+- GRETEL INF MAX HP SP
+- RAPUNZEL INF MAX HP SP
+- KAGUYA INF MAX HP SP
+- THUMBELINA INF MAX HP SP
+- SNOW WHITE INF MAX HP SP
+- SLEEPING BEAUTY INF MAX HP SP
+- CINDERELLA INF MAX HP SP
+- HUNGER QUEST
+- LIBIDO QUEST
+- SLEEP QUEST
+- JACK HEART MAX
+- JACK BLOOD MAX
+- 999 CP ALICE MS1
+- 999 CP RED RIDING HOOD MS1
+- 999 CP SNOW WHITE MS1
+- 999 CP SLEEPING BEAUTY MS1
+- 999 CP THUMBELINA MS1
+- 999 CP CINDERELLA MS1
+- 999 CP KAGUYA MS1
+- 999 CP GRETEL MS1
+- 999 CP RAPUNZEL MS1
+- 999 CP HAMELN MS1
+- ALICE INF MAX HP SP MS1
+- RED RIDING HOOD INF MAX HP SP MS1
+- SNOW WHITE INF MAX HP SP MS1
+- SLEEPING BEAUTY INF MAX HP SP MS1
+- THUMBELINA INF MAX HP SP MS1
+- CINDERELLA INF MAX HP SP MS1
+- KAGUYA INF MAX HP SP MS1
+- GRETEL INF MAX HP SP MS1
+- RAPUNZEL INF MAX HP SP MS1
+- HAMELN INF MAX HP SP MS1
+- 999 CP OTSUU MS1
+- OTSUU INF MAX HP SP MS1
+- 999 CP LITTLE MERMAID MS1
+- LITTLE MERMAID INF MAX HP SP MS1
+
+</details>
+
+## A305A5E7B29C2B6E
+
+<details><summary>13 cheats</summary>
+
+- AKAZUKIN Max
+- ALICE Max
+- CINDERELLA Max
+- Get EXP Max
+- Get Money Max
+- GRETEL Max
+- Jack Blood Max
+- Jack Heart 2
+- KAGUYAHIME Max
+- NEMURIHIME Max
+- OYAYUBIHIME Max
+- RAPUMZEL Max
+- SHIRAYUKIHIME Max
+
+</details>

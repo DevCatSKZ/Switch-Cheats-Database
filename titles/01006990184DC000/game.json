@@ -1,0 +1,18 @@
+{
+ "id": "01006990184DC000",
+ "name": "Samba de Amigo : Party Central",
+ "publisher": "SEGA",
+ "released": "20230829",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9C144C259DEABB6D",
+   "version": "1.0.3",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1M coins"
+   ]
+  }
+ ]
+}

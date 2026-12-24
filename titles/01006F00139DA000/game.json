@@ -1,0 +1,25 @@
+{
+ "id": "01006F00139DA000",
+ "name": "Tunche",
+ "publisher": "HYPETRAIN DIGITAL",
+ "released": "20211102",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "594A723B33A09F4D",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Created by Eiffel2018, enjoy!",
+    "Invincible",
+    "Infinite MP",
+    "5x Experience",
+    "5x Coins",
+    "No decrease for Currency",
+    "GodMode (Use Skill once to activate)",
+    "Created by Eiffel2018, enjoy!"
+   ]
+  }
+ ]
+}

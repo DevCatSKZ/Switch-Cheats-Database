@@ -1,0 +1,20 @@
+{
+ "id": "010000A01DE72000",
+ "name": "Musashi vs Cthulhu",
+ "publisher": "QUByte Interactive",
+ "released": "20240516",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7A1E08B995E53C86",
+   "version": null,
+   "cheats": 3,
+   "credits": "Nasir ",
+   "names": [
+    "Inf Life",
+    "Enemy Stop",
+    "Max Spirit Lantern"
+   ]
+  }
+ ]
+}

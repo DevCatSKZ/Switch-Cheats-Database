@@ -1,0 +1,29 @@
+{
+ "id": "0100D31013F24000",
+ "name": "Toon Shooters 2: The Freelancers",
+ "publisher": "Four Fats",
+ "released": "20210325",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "206C185E2F5A9A2E",
+   "version": "3.3",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "*HP Jericoss v 3.3"
+   ]
+  },
+  {
+   "id": "C41D950BA5984BFC",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Money 20000",
+    "Misiles 8",
+    "Continues 22"
+   ]
+  }
+ ]
+}

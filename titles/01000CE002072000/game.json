@@ -1,0 +1,20 @@
+{
+ "id": "01000CE002072000",
+ "name": "The LEGO® NINJAGO® Movie Videogame",
+ "publisher": "WB Games",
+ "released": "20171020",
+ "regions": "AU/EU/HK/KR",
+ "builds": [
+  {
+   "id": "2AA90ECC2A24DA46",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "01# Inf Hearts",
+    "02# Max Combo fight",
+    "03# Moonjump"
+   ]
+  }
+ ]
+}

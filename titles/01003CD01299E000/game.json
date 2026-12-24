@@ -1,0 +1,26 @@
+{
+ "id": "01003CD01299E000",
+ "name": "RiMS Racing",
+ "publisher": "Nacon",
+ "released": "20211005",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "74C54F3670579C7A",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "acceleration SLOW 0.25X",
+    "acceleration SLOW 0.5X",
+    "acceleration SLOW 0.75X",
+    "acceleration NORMAL",
+    "acceleration SPEED 1.25X",
+    "acceleration SPEED 1.5X",
+    "acceleration SPEED 1.75X",
+    "acceleration SPEED 2X",
+    "CPU NO MOVE"
+   ]
+  }
+ ]
+}

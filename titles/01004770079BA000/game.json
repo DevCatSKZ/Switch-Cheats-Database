@@ -1,0 +1,23 @@
+{
+ "id": "01004770079BA000",
+ "name": "Bit Dungeon+ (JP)",
+ "publisher": "賈船",
+ "released": "20180322",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "DFA48A2646766742",
+   "version": "1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "*Inf Hp Jericoss",
+    "*Invencible",
+    "*Invencible OFF",
+    "Max Gold",
+    "Max Status",
+    "Inf MP (Hold ZL)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "01001D00186E8000",
+ "name": "Astor: Blade of the Monolith",
+ "publisher": "Versus Evil",
+ "released": "20240530",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "C26E93197DEB4004",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": "Astor: Blade of the Monolith 1.0.0 TID: 01001D00186E8000 BID: C26E93197DEB4004",
+   "names": [
+    "hp full",
+    " moon jump",
+    "Off enable",
+    "for info",
+    "mj read",
+    "hp read",
+    "for info end"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "010095900B436000",
+ "name": "RemiLore",
+ "publisher": "Nicalis",
+ "released": "20190226",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "39FBFC95E715944A",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP Max - Atmosphere",
+    "MP Max - Atmosphere",
+    "Candy 999999 - Minus Button",
+    "Jump"
+   ]
+  },
+  {
+   "id": "48E6DB6A91B59943",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf. 999999 Candy",
+    "Inf. 999 Magic",
+    "Inf. 9999 Live",
+    "Inf. Jump"
+   ]
+  },
+  {
+   "id": "B27A372645A23E48",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf. 999999 Candy",
+    "Inf. 9999 Live",
+    "Inf. Jump",
+    "Inf. 999 Magic"
+   ]
+  }
+ ]
+}

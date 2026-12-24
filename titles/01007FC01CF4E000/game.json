@@ -1,0 +1,23 @@
+{
+ "id": "01007FC01CF4E000",
+ "name": "BLADE CHIMERA",
+ "publisher": "PLAYISM",
+ "released": "20250116",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4F5FB4B8163628A4",
+   "version": "1.35",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "inf ammo",
+    "inf hp",
+    "inf mp",
+    "inf air",
+    " hover   moon jump",
+    "Off enable"
+   ]
+  }
+ ]
+}

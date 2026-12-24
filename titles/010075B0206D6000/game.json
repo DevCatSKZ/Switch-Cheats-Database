@@ -1,0 +1,20 @@
+{
+ "id": "010075B0206D6000",
+ "name": "Two Strikes",
+ "publisher": "Entalto Publishing",
+ "released": "20250523",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "813DA9998F02DA75",
+   "version": "1.3.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "MASTER RESTORE/OFF (After Unchecking Cheat Code)",
+    "Invincible P1 (Left Side) (Story+All Modes)",
+    "Invincible P2 (Right Side) (Story+All Modes)"
+   ]
+  }
+ ]
+}

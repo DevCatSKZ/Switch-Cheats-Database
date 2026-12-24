@@ -1,0 +1,12 @@
+[www.cheatslips.com]
+
+[credits: AFox]
+
+[hp]
+04100000 0115B59C F140DC08
+
+[sp]
+04100000 000011FC 52800C6B
+
+[off]
+04100000 000011FC FD000260

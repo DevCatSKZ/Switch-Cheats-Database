@@ -1,0 +1,35 @@
+{
+ "id": "010041C027D94000",
+ "name": "Beholgar 2",
+ "publisher": "Dolores Ent.",
+ "released": "20260612",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FE3208652ABD824D",
+   "version": "1.0.0",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "ammo",
+    "health",
+    "speed",
+    "speed",
+    "super",
+    "coin",
+    "moonstone",
+    "steel",
+    "andidote",
+    " hover  moonjump",
+    "For info",
+    "max health",
+    "bullet destroy time",
+    "time",
+    "air melee force",
+    "max throw",
+    "particle damage",
+    "end"
+   ]
+  }
+ ]
+}

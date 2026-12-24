@@ -1,0 +1,60 @@
+{
+ "id": "0100BE7013E06000",
+ "name": "Ni no Kuni™ II: Revenant Kingdom PRINCE'S EDITION",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20210917",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "14C7986BEB94A1A1",
+   "version": "1.0.1",
+   "cheats": 32,
+   "credits": null,
+   "names": [
+    "hit range normal",
+    "hit range 5x",
+    "hit range 10x",
+    "hit range 31x",
+    "Default 60 FPS",
+    "30 FPS",
+    "Invincible",
+    "Damage 5x",
+    "EXP 5x",
+    "Inf. MP",
+    "Running Speed 2.5X",
+    "Invincible",
+    "hitanywhere",
+    "hitanywhere off",
+    "no target enemies map on",
+    "no target enemies map off",
+    "Running Speed",
+    "Free shopping",
+    "size normal",
+    "size 1.25x",
+    "size 1.5x",
+    "size 1.75x",
+    "size 2x",
+    "01# inf Money",
+    "02# inf Casino coins",
+    "03# inf HP",
+    "04# inf MP",
+    "05# Max Xp",
+    "06# Max Attributes",
+    "GR",
+    "G",
+    "ME"
+   ]
+  },
+  {
+   "id": "2C931E8A8748ECCF",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hitanywhere",
+    "hitanywhere off",
+    "hitanywhere"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100FF5015492000",
+ "name": "Demon Turf",
+ "publisher": "Playtonic Friends",
+ "released": "20211104",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9D3270945708DE4A",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0100107027310000",
+ "name": "Rhythm Heaven Groove: Starter Demo",
+ "publisher": "Nintendo",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "02688274B7383BDB",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "miss 0 (always amazing)",
+    "For info",
+    "stats",
+    "score",
+    "score x10",
+    "stats all 0",
+    "end"
+   ]
+  }
+ ]
+}

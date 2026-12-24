@@ -1,0 +1,9 @@
+[www.cheatslips.com]
+
+[credits: @Kindren gbatemp]
+
+[max charm]
+04000000 03B05D60 52800C6A
+
+[max charm off]
+04000000 03B05D60 1100054A

@@ -1,0 +1,21 @@
+{
+ "id": "010012401E9AA000",
+ "name": "C.A.R.D.S. RPG: The Misty Battlefield Demo",
+ "publisher": "ACQUIRE",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "F65C53E42AB68274",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp fill and ohk",
+    "ohk off",
+    "Off enable",
+    "atk read"
+   ]
+  }
+ ]
+}

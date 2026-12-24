@@ -1,0 +1,19 @@
+{
+ "id": "010088D013CE0000",
+ "name": "Vaporum Lockdown",
+ "publisher": "Fatbot Games",
+ "released": "20210322",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "480B952AD15D7B4B",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Health 100",
+    "Energy 100"
+   ]
+  }
+ ]
+}

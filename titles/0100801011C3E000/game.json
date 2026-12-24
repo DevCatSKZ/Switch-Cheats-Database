@@ -1,0 +1,38 @@
+{
+ "id": "0100801011C3E000",
+ "name": "Persona® 5 Strikers",
+ "publisher": "SEGA",
+ "released": "20210222",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C4DF04F647BDC727",
+   "version": "1.0.0",
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "Money 888888 Jericoss",
+    "PP 888887",
+    "Health (Float) @patjenova",
+    "Health Max(float) @patjenova",
+    "Sp(float) @patjenova",
+    "Sp Max(float) @patjenova",
+    "Ammo(u32) @patjenova",
+    "1P INVICIBLE",
+    "walk through walls ON",
+    "walk through walls OFF",
+    "HIT RANGE 31X",
+    "money",
+    "pp",
+    "bond",
+    "moon jump",
+    "60 FPS",
+    "30 FPS",
+    "RRS 100% (720p HH, 1080p D)",
+    "RRS 85% Default Handheld (612p HH, 918p D)",
+    "RRS 75% Default Docked (540p HH, 810p D)",
+    "Health (Float) @patjenova"
+   ]
+  }
+ ]
+}

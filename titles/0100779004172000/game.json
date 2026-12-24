@@ -1,0 +1,30 @@
+{
+ "id": "0100779004172000",
+ "name": "Golf Story",
+ "publisher": "Sidebar Games",
+ "released": "20170928",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FCEDEA4C677DD643",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Money 9999",
+    "Infinite Upgrade Points"
+   ]
+  },
+  {
+   "id": "300060790D4C2C4A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Money 9999 v100",
+    "Infinite Upgrade Points",
+    "Money 9999"
+   ]
+  }
+ ]
+}

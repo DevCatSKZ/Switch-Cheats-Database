@@ -1,0 +1,33 @@
+{
+ "id": "010005E00E2BC000",
+ "name": "9 Monkeys of Shaolin",
+ "publisher": "PLAION",
+ "released": "20201016",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0D78053374218CAA",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "inf mp",
+    "HP",
+    "MP",
+    "Skill Points"
+   ]
+  },
+  {
+   "id": "ADE68B7681D457D7",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Max Skill Point"
+   ]
+  }
+ ]
+}

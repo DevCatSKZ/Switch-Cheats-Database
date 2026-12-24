@@ -1,0 +1,19 @@
+{
+ "id": "010036400DFF0000",
+ "name": "Ghost 1.0 plus Unepic Collection",
+ "publisher": "unepic fran",
+ "released": null,
+ "regions": "CN",
+ "builds": [
+  {
+   "id": "A680BCFCCDAB360D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Add Energy with ZR"
+   ]
+  }
+ ]
+}

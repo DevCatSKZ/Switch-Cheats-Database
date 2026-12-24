@@ -1,0 +1,37 @@
+{
+ "id": "0100AA80194B0000",
+ "name": "Pikmin™ 1",
+ "publisher": "Nintendo",
+ "released": "20230621",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3A8E744D8F65CDEA",
+   "version": "1.1.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS Gameplay + 30 FPS Cutscene v1",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "342A165CC42E997E",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "D-Right + R button timer work normally",
+    "D-Left + R button Turn back the timer",
+    "put in pikmin increased by 100 times",
+    "put in pikmin origon code",
+    "Original Code by herowang",
+    "60 FPS Gameplay + 30 FPS Cutscene v1",
+    "30 FPS",
+    "100 in onion",
+    " zoom",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100CAF00B744000",
+ "name": "Valkyria Chronicles",
+ "publisher": "SEGA",
+ "released": "20181016",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FE77FFB8CBFB3A5C",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf. CP",
+    "Inf. Money",
+    "Max Exp",
+    "Inf. Ammo",
+    "Inf. HP",
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

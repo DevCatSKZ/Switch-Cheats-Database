@@ -1,0 +1,27 @@
+{
+ "id": "010082900C5FA000",
+ "name": "New Star Manager",
+ "publisher": "FiveAcesPublishing",
+ "released": "20190131",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "878C20B66512E926",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "99999999 Money"
+   ]
+  },
+  {
+   "id": "C308D2D0051BE481",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money 999.999.999"
+   ]
+  }
+ ]
+}

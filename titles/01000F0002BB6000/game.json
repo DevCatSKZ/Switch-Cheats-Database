@@ -1,0 +1,72 @@
+{
+ "id": "01000F0002BB6000",
+ "name": "Wargroove",
+ "publisher": "Chucklefish",
+ "released": "20190201",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9E072D97284BE2F3",
+   "version": "2.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Gold 9999 (you)",
+    "Units keep full health (you)",
+    "Units act again (you)"
+   ]
+  },
+  {
+   "id": "7DC603C454F6517E",
+   "version": "1.5.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Select Unit/Building to recover Health (Disable)",
+    "Select Unit/Building to recover Health (Enable)"
+   ]
+  },
+  {
+   "id": "A32AFC17C02B0E80",
+   "version": "1.4.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Select Unit/Building to recover Health (Disable)",
+    "Select Unit/Building to recover Health (Enable)"
+   ]
+  },
+  {
+   "id": "397BD5555E9A4C44",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Select Unit/Building to Recover Health (ON)",
+    "9999 Gold Co-op Team",
+    "9999 Gold",
+    "Select Unit/Building to Recover Health (OFF)"
+   ]
+  },
+  {
+   "id": "64771F8D1E0D6AC4",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Select Unit/Building to recover Health (on)",
+    "Select Unit/Building to recover Health (off)"
+   ]
+  },
+  {
+   "id": "B05C886DE8291583",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Select Unit/Building to recover Health (Disable)",
+    "Select Unit/Building to recover Health (Enable)"
+   ]
+  }
+ ]
+}

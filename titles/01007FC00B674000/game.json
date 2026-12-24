@@ -1,0 +1,31 @@
+{
+ "id": "01007FC00B674000",
+ "name": "Sigi - A Fart for Melusina",
+ "publisher": "Sometimes You",
+ "released": "20180907",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3112AD812B0A0C45",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Heart"
+   ]
+  },
+  {
+   "id": "8D2316A709875547",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Hearts unlimited",
+    "Infinite Lives Off",
+    "Infinite Lives On"
+   ]
+  }
+ ]
+}

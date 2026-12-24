@@ -1,0 +1,23 @@
+{
+ "id": "0100A0D013464000",
+ "name": "Outbreak: Endless Nightmares",
+ "publisher": "Dead Drop Studios",
+ "released": "20210519",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D4A2E6CE65603944",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "1p invicible works guns on",
+    "1p invicible works guns off",
+    "1p invicible works guns off",
+    "1p invicible works guns on",
+    "1p Invicible Works Guns on",
+    "1p Invicible Works Guns off"
+   ]
+  }
+ ]
+}

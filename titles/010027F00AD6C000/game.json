@@ -1,0 +1,30 @@
+{
+ "id": "010027F00AD6C000",
+ "name": "SNK HEROINES Tag Team Frenzy",
+ "publisher": "NIS America",
+ "released": "20180907",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "0BF05F210BFF73EF",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "30 FPS",
+    "60 FPS (Default)"
+   ]
+  },
+  {
+   "id": "241E280992C82E65",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Inf SP (Sub)"
+   ]
+  }
+ ]
+}

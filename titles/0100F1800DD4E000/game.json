@@ -1,0 +1,22 @@
+{
+ "id": "0100F1800DD4E000",
+ "name": "Devious Dungeon 2",
+ "publisher": "Ratalaika Games",
+ "released": "20190517",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BF57B4D7BA5EF145",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Invincible",
+    "MAX Gold",
+    "MAX Status"
+   ]
+  }
+ ]
+}

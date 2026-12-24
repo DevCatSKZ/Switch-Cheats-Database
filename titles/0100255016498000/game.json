@@ -1,0 +1,22 @@
+{
+ "id": "0100255016498000",
+ "name": "Zombie Army 4: Dead War",
+ "publisher": "RebellionInteract",
+ "released": "20220428",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "12024D08CCFD25EB",
+   "version": "1.1.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)",
+    "60 FPS"
+   ]
+  }
+ ]
+}

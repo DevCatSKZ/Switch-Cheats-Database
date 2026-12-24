@@ -1,0 +1,24 @@
+{
+ "id": "01003570130E2000",
+ "name": "Legend of Mana",
+ "publisher": "SQUARE ENIX",
+ "released": "20210624",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8AF5434B6DBB81CC",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "lucre",
+    "first item",
+    "last item",
+    "Fill memory from first to last with 1..99 1..99 1..18 with this code you can research the memory location for items, this code only works on atmosphere",
+    "Max EXP",
+    "Fill memory from first to last with 1..99 1..99 1..18 with this code you can research the memory location for items, this code o",
+    "1,000,000 Lucre"
+   ]
+  }
+ ]
+}

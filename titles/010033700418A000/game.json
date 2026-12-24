@@ -1,0 +1,38 @@
+{
+ "id": "010033700418A000",
+ "name": "Wulverblade",
+ "publisher": "Fully Illustrated",
+ "released": "20171012",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C50B3AE5B8C2EE42",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Live 4 P2",
+    "Rage Full P2",
+    "Rage Full P1",
+    "Live 4 P1"
+   ]
+  },
+  {
+   "id": "C68BC0A4F96DB645",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Time Stop",
+    "Inf HP",
+    "Inf SP",
+    "Invincible",
+    "Inf Lives",
+    "Moon Jump",
+    "*Inf HP Jericoss",
+    "*Inf SP",
+    "*Invincible"
+   ]
+  }
+ ]
+}

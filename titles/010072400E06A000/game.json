@@ -1,0 +1,24 @@
+{
+ "id": "010072400E06A000",
+ "name": "Asdivine Kamura",
+ "publisher": "KEMCO",
+ "released": null,
+ "regions": null,
+ "builds": [
+  {
+   "id": "7AC8CBFA0D59A04C",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf EP",
+    "Inf SP",
+    "Max ATK",
+    "Max DEF",
+    "Max INT",
+    "Max SPD"
+   ]
+  }
+ ]
+}

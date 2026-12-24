@@ -1,0 +1,29 @@
+{
+ "id": "01009C2023AC0000",
+ "name": "Teenage Mutant Ninja Turtles: Tactical Takedown",
+ "publisher": "Strange Scaffold",
+ "released": "20250814",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D3FFD17D086EDC2B",
+   "version": "25.35.a",
+   "cheats": 12,
+   "credits": "ake0908",
+   "names": [
+    "Off enable",
+    "HP 7",
+    "life 10",
+    "assistance ready",
+    " AP no change",
+    "buy for free",
+    "For info",
+    "hp all",
+    "life",
+    "show bar",
+    "end",
+    "end"
+   ]
+  }
+ ]
+}

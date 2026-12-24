@@ -1,0 +1,37 @@
+{
+ "id": "0100C510049E0000",
+ "name": "Penny-Punching Princess",
+ "publisher": "NIS America",
+ "released": "20180403",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "84D19A943300E243",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Time",
+    "Inf Skill",
+    "Inf Gold",
+    "Inf HP",
+    "Walk through Walls (Hold L)",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "534FBDB4492325C2",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Skill",
+    "Walk through Walls (Hold L)",
+    "Inf HP",
+    "Inf Gold",
+    "Invincible",
+    "Inf Time"
+   ]
+  }
+ ]
+}

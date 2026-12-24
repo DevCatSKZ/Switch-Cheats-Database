@@ -1,0 +1,40 @@
+{
+ "id": "0100BEF015C34000",
+ "name": "로맨싱 사가 2",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20211223",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "A83BDDAB8194FF40",
+   "version": null,
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "treasury money 66666666",
+    "money",
+    "1st item x 20",
+    "2nd item x 20",
+    "all formation",
+    "all item (store)-1",
+    "all item (store)-2",
+    "all item (store)-3",
+    "P1 HP 999 in battle",
+    "P2 HP 999 in battle",
+    "P3 HP 999 in battle",
+    "P4 HP 999 in battle",
+    "P5 HP 999 in battle",
+    "exp 9999",
+    "skill master level 50",
+    "magic master level 50",
+    "all skill",
+    "all skill-2",
+    "all dodge skill",
+    "all dodge skill-2",
+    "item drop rate up",
+    "Walk through Walls-1 (OFF:hold ZR)",
+    "Walk through Walls-2 (ON:hold ZR)"
+   ]
+  }
+ ]
+}

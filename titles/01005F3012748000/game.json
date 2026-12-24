@@ -1,0 +1,26 @@
+{
+ "id": "01005F3012748000",
+ "name": "Batbarian: Testament of the Primordials",
+ "publisher": "DANGEN Entertainment",
+ "released": "20201015",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "42D357104945EE4A",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Walk Through Walls:(Hold ZR)",
+    "Max HP",
+    "Inf HP",
+    "Max ATK",
+    "Max DEF",
+    "Max PER",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

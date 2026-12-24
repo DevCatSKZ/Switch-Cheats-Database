@@ -1,0 +1,22 @@
+{
+ "id": "0100D5F00EC52000",
+ "name": "Kairobotica",
+ "publisher": "Kairosoft",
+ "released": "20200305",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F9284CC26FC6564F",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Max Floppy",
+    "Max Status (Kairo)",
+    "Max Items",
+    "Max Items2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "01005A700ECF8000",
+ "name": "Sunless Sea: Zubmariner Edition",
+ "publisher": "Failbetter Games",
+ "released": "20200423",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4489B63F8F7FAA49",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Fuel infinity",
+    "Supply infinity",
+    "2x Game Speed - deltaTime",
+    "3x Game Speed - deltaTime",
+    "4x Game Speed - deltaTime",
+    "8x Game Speed - deltaTime",
+    "hull freeze at 600/max"
+   ]
+  }
+ ]
+}

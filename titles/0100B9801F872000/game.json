@@ -1,0 +1,48 @@
+{
+ "id": "0100B9801F872000",
+ "name": "FAIRY TAIL 2",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20241213",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5075249AB3302B32",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "view in menu to fill hp",
+    "pre battle buff hp, atk, def, speed 1000",
+    "origin points no decrease",
+    "  moon jump",
+    "qty read",
+    "exp read",
+    "exp add x4"
+   ]
+  },
+  {
+   "id": "A588F7BB864AAD5F",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Disable Dynamic Resolution",
+    "Enable Dynamic Resolution",
+    "Master Code",
+    "Inf. HP",
+    "Inf. SP",
+    "Inf. Action Bar",
+    "Item Max On Gain/Use",
+    "B Moon Jump",
+    "XP x4",
+    "XP x8",
+    "XP x16",
+    "1 Hit Break Gauge",
+    "DMG x4",
+    "DMG x8",
+    "OHK"
+   ]
+  }
+ ]
+}

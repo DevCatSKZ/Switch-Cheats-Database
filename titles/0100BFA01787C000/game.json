@@ -1,0 +1,24 @@
+{
+ "id": "0100BFA01787C000",
+ "name": "SNOW BROS. SPECIAL",
+ "publisher": "DAEWON MEDIA",
+ "released": "20220519",
+ "regions": "HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0F969536450CF482",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "P1 Invincible",
+    "P1 LStick Has PowerUp",
+    "P1 Infinite Lives",
+    "ZL+UDLR P1 Play As use at title screen",
+    "P2 Invincible",
+    "P2 RStick has PowerUp",
+    "P2 Infinite Lives"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "01004CC0204CC000",
+ "name": "Forestrike",
+ "publisher": "Devolver Digital",
+ "released": "20251117",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "18830DFD5F6F23BA",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "money 999",
+    "hp 6",
+    "boost 5",
+    "parry 5",
+    "special 5",
+    "For info",
+    "money no dec",
+    "health system hack read",
+    "hp hack off",
+    "hp max",
+    " hp 5",
+    "time",
+    "end"
+   ]
+  }
+ ]
+}

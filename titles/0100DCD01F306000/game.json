@@ -1,0 +1,38 @@
+{
+ "id": "0100DCD01F306000",
+ "name": "Mina the Hollower",
+ "publisher": "Yacht Club Games",
+ "released": "20260529",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2BC484524F0C86BC",
+   "version": "1.0.5",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hp max 200",
+    "hp 200",
+    "sword 20",
+    "vials 3",
+    "bones x4",
+    "bones 2500",
+    "gem 10000",
+    "For info",
+    "hp full (all)",
+    "bones read",
+    "end"
+   ]
+  },
+  {
+   "id": "AB45D02C9F0EF652",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Walk through Walls"
+   ]
+  }
+ ]
+}

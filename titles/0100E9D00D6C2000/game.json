@@ -1,0 +1,20 @@
+{
+ "id": "0100E9D00D6C2000",
+ "name": "TOUHOU Spell Bubble",
+ "publisher": "TAITO",
+ "released": "20201029",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9A5B6A581DFE374C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "coins 1000000",
+    "R Freeze Game",
+    "L Resume Game"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "01001C700F518000",
+ "name": "Grimvalor",
+ "publisher": "Direlight",
+ "released": "20200407",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "12A99F6002FD464E",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Max HP",
+    "Inf Energy",
+    "Max Energy",
+    "Invincible"
+   ]
+  }
+ ]
+}

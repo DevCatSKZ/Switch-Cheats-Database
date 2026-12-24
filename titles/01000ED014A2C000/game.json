@@ -1,0 +1,27 @@
+{
+ "id": "01000ED014A2C000",
+ "name": "Retro Machina",
+ "publisher": "Supergg.com",
+ "released": "20210512",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0854BA405CD1554F",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# Godmode",
+    "02# Instant Kill",
+    "03# Coins X4",
+    "04# Unlock Dash",
+    "05# Unlock Shield",
+    "06# Unlock SpinAttack",
+    "07# Can Use Special",
+    "08# Unlock Electric Discharge",
+    "09# Can Buy Upgrade",
+    "10# Infinite special bar"
+   ]
+  }
+ ]
+}

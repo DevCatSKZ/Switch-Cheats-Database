@@ -1,0 +1,33 @@
+{
+ "id": "0100F4901D46A000",
+ "name": "Genso Chronicles",
+ "publisher": "KEMCO",
+ "released": "20240215",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A4A3B8758B309BAC",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "No Encount (ON = Hold ZL)",
+    "Battle Speed x100",
+    "Max G",
+    "Inf Materials",
+    "Max HP/SP (1P)",
+    "Max Status (1P)",
+    "Max HP (1P Guardian Beast)",
+    "Max Status (1P Guardian Beast)",
+    "Max HP/SP (2P)",
+    "Max Status (2P)",
+    "Max HP (2P Guardian Beast)",
+    "Max Status (2P Guardian Beast)",
+    "Max HP/SP (3P)",
+    "Max Status (3P)",
+    "Max HP (3P Guardian Beast)",
+    "Max Status (3P Guardian Beast)"
+   ]
+  }
+ ]
+}

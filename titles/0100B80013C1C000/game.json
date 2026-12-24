@@ -1,0 +1,19 @@
+{
+ "id": "0100B80013C1C000",
+ "name": "Agent Intercept",
+ "publisher": "PikPok",
+ "released": "20220330",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A475D0073EA170B0",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "0100D810170D0000",
+ "name": "Nine Sols",
+ "publisher": "RED CANDLE GAMES",
+ "released": "20241126",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0240741FC426C6C4",
+   "version": "1.4",
+   "cheats": 12,
+   "credits": "credits to @zzpong, @jhmiller, @2K417 & @TomSwitch",
+   "names": [
+    "Restore Code",
+    "  Moon Jump",
+    "Inf. HP",
+    "Inf. Pipe",
+    "For info",
+    "Stats",
+    "Pipe 2",
+    "HP 120",
+    "end",
+    "HP + Immunity To Fire & From Using Jade (jhmiller",
+    "OFF HP + Immunity To Fire & From Using Jade",
+    "end"
+   ]
+  },
+  {
+   "id": "71A1800E1093191B",
+   "version": "1.1",
+   "cheats": 10,
+   "credits": "tomvita",
+   "names": [
+    "Off enable",
+    "  moonjump",
+    "hp no dec",
+    "pipe no dec",
+    "For info",
+    "stats",
+    "pipe 2",
+    "hp 120",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "976AB66E91F587B8",
+   "version": null,
+   "cheats": 12,
+   "credits": "Jasting - www.tekqart.com",
+   "names": [
+    "Restore Code",
+    "  Moon Jump",
+    "Inf. HP",
+    "Inf. Pipe",
+    "For info",
+    "Stats",
+    "Pipe 2",
+    "HP 120",
+    "end",
+    "HP + Immunity To Fire & From Using Jade (jhmiller)",
+    "OFF HP + Immunity",
+    "end"
+   ]
+  }
+ ]
+}

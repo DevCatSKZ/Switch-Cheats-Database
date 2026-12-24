@@ -1,0 +1,26 @@
+{
+ "id": "0100538017BAC000",
+ "name": "VARIOUS DAYLIFE",
+ "publisher": "SQUARE ENIX",
+ "released": "20220913",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A2DDF741D0E37D15",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": "Az91",
+   "names": [
+    "master",
+    "HP",
+    "MP",
+    "One Hit Kill",
+    "Stamina",
+    "Mood",
+    "Lvl 99",
+    "Max Money",
+    "master"
+   ]
+  }
+ ]
+}

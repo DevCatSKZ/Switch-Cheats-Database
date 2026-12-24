@@ -1,0 +1,20 @@
+{
+ "id": "0100FA10115F8000",
+ "name": "STAR WARS™ Republic Commando™",
+ "publisher": "Aspyr",
+ "released": "20210406",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "99CAC56A0829EF37",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "L Grenade 888",
+    "L Bullet 41025",
+    "Inf Armor and health"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "0100A0C00D846000",
+ "name": "Fell Seal: Arbiter's Mark",
+ "publisher": "Fulqrum Publishing",
+ "released": "20190814",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "45A6F5FC8BBC954F",
+   "version": "1.6.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "master",
+    "R HP 1000 press X then hold R to make all heroes HP 1000",
+    "ZR HP 1 press X then hold ZR to make all enemy HP 1",
+    "mp",
+    "hp max",
+    "mp max",
+    "atk",
+    "def",
+    "mnd",
+    "res",
+    "ptr Look and poke around and have fun finding the other stats for the character"
+   ]
+  },
+  {
+   "id": "5512012037076941",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "master",
+    "R HP 1000 press X then hold R to make all heroes HP 1000",
+    "ZR HP 1 press X then hold ZR to make all enemy HP 1",
+    "mp",
+    "hp max",
+    "mp max",
+    "atk",
+    "def",
+    "mnd",
+    "res",
+    "ptr Look and poke around and have fun finding the other stats for the character"
+   ]
+  }
+ ]
+}

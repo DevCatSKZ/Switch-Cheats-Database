@@ -1,0 +1,27 @@
+{
+ "id": "01001F600829A000",
+ "name": "Romancing SaGa 2",
+ "publisher": "SQUARE ENIX",
+ "released": "20171215",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BA25511843AC1948",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "1 Hit Kill",
+    "1 Hit Kill Off",
+    "P1 HP LP MP SP Max by jhmiller",
+    "P2 HP LP MP SP Max by jhmiller",
+    "P3 HP LP MP SP Max by jhmiller",
+    "P4 HP LP MP SP Max by jhmiller",
+    "P5 HP LP MP SP Max by jhmiller",
+    "Crowns in treasury 9.999.999 by jhmiller",
+    "Crowns in Pocket 10.000 by jhmiller",
+    "Tech Points after battle 99.999 by jhmiller"
+   ]
+  }
+ ]
+}

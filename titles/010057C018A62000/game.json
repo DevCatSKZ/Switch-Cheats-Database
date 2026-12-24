@@ -1,0 +1,23 @@
+{
+ "id": "010057C018A62000",
+ "name": "Anyaroth: The Queen's Tyranny",
+ "publisher": "Firenut",
+ "released": "20230330",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B72E50654484B5C1",
+   "version": "1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "ammo no sub",
+    "hp bar full",
+    "hp full",
+    "coins x16",
+    "Off enable",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

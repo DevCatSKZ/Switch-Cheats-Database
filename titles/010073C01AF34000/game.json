@@ -1,0 +1,75 @@
+{
+ "id": "010073C01AF34000",
+ "name": "LEGO® Horizon Adventures™",
+ "publisher": "PlayStation Publishing",
+ "released": "20241114",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C6F56735E3837278",
+   "version": "1.4.0",
+   "cheats": 11,
+   "credits": "Joaoth",
+   "names": [
+    "Max Health",
+    "Inf. Blast Boots, Ammo. etc",
+    "Inf. Upgrade Time",
+    "Max Studs",
+    " 8,888 Studs on pick-up (hold R)",
+    "Studs Multiplier x4",
+    "Studs Multiplier x8",
+    "Exp. Multiplier x16",
+    "Exp. Multiplier x64",
+    "Exp. Multiplier x256",
+    "Cheat off (Use after disabling cheats)"
+   ]
+  },
+  {
+   "id": "B3DFF885ABB66B5C",
+   "version": "1.3.0",
+   "cheats": 12,
+   "credits": "Deadqool",
+   "names": [
+    "Max Health",
+    "Inf. Blast Boots, Ammo. etc",
+    "Inf. Upgrade Time",
+    "Max Studs",
+    " 8,888 Studs on pick-up (hold R)",
+    "Studs Multiplier x4",
+    "Studs Multiplier x8",
+    "Exp. Multiplier x16",
+    "Exp. Multiplier x64",
+    "Exp. Multiplier x256",
+    "Cheat off (Use after disabling cheats)",
+    "Cheats by: Deadqool"
+   ]
+  },
+  {
+   "id": "2D99FA4793E426C3",
+   "version": "1.1.0",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Max Health",
+    "Inf. HP (Pntr)",
+    "Inf. Blast Boots",
+    "Inf. Upgrade Time",
+    "Max Studs",
+    " 8,888 Studs on pick-up (hold R)",
+    "Studs Multiplier x4",
+    "Studs Multiplier x8",
+    "Exp. Multiplier x16",
+    "Exp. Multiplier x64",
+    "Exp. Multiplier x256",
+    "Cheat off (Use after disabling cheats)",
+    "Cheats by: Deadqool",
+    "î‚¥ 8,888 Studs on pick-up (hold R)",
+    "ammo",
+    "hp",
+    "coins",
+    "blocks",
+    "exp"
+   ]
+  }
+ ]
+}

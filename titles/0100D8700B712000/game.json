@@ -1,0 +1,25 @@
+{
+ "id": "0100D8700B712000",
+ "name": "Modern Combat Blackout",
+ "publisher": "Gameloft",
+ "released": "20190214",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C56E6F514FADC5C5",
+   "version": "1.1.9",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "master code",
+    "Restore ASM",
+    "Ammo no dec",
+    " HP fill when hit",
+    "Easy upgrade",
+    "Frag = 5",
+    "Concusion = 5",
+    "off"
+   ]
+  }
+ ]
+}

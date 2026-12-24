@@ -1,0 +1,22 @@
+{
+ "id": "0100ED200B6FC000",
+ "name": "DreamWorks Dragons Dawn of New Riders",
+ "publisher": "Outright Games",
+ "released": "20190215",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "41E7D227F248534E",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Invincible",
+    "Inf Items",
+    "Inf Resources",
+    "Hearts unlimited"
+   ]
+  }
+ ]
+}

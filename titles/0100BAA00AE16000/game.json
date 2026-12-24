@@ -1,0 +1,23 @@
+{
+ "id": "0100BAA00AE16000",
+ "name": "GODS Remastered",
+ "publisher": "Robot Riot",
+ "released": "20190329",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8B36F764EB350C41",
+   "version": "1.0.6",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Unlimited Lives on - ignore on screen value",
+    "Immortal on - ignore on screen value",
+    "Buy something = increase Money",
+    "Buy something = decrease Money",
+    "Immortal off",
+    "Unlimited Lives off"
+   ]
+  }
+ ]
+}

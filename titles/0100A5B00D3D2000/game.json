@@ -1,0 +1,21 @@
+{
+ "id": "0100A5B00D3D2000",
+ "name": "Braveland Trilogy",
+ "publisher": "Ellada Games",
+ "released": "20190307",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "438D108A71CC054F",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*Exp 8888888 Jericoss",
+    "*Money 8888888",
+    "*One Player Inf Hp 88",
+    "*Money 8888888"
+   ]
+  }
+ ]
+}

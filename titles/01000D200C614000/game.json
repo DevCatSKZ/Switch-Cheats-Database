@@ -1,0 +1,30 @@
+{
+ "id": "01000D200C614000",
+ "name": "SEGA AGES Sonic The Hedgehog 2",
+ "publisher": "SEGA",
+ "released": "20200220",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "FCC0665401EDE611",
+   "version": "1.0.0",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Low Time Seconds W",
+    "No Drowning",
+    "SandT 224 Rings",
+    "SandT 99 Lives",
+    "SandT Low Time Seconds",
+    "SandT No Drowning",
+    "Knuckles 99 Lives",
+    "Knuckles 224 Rings",
+    "Knuckles 99 Ring Chain",
+    "Knuckles Low Time Seconds",
+    "Knuckles Never Drown",
+    "SandT 224 Rings",
+    "Knuckles 224 Rings"
+   ]
+  }
+ ]
+}

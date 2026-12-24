@@ -1,0 +1,20 @@
+{
+ "id": "0100230013D0C000",
+ "name": "Glittering Sword",
+ "publisher": "ESDigital Games",
+ "released": "20210205",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E8F1613FA8389CF0",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Inf Dash"
+   ]
+  }
+ ]
+}

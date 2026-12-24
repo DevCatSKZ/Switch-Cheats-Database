@@ -1,0 +1,19 @@
+{
+ "id": "01009B201A10E000",
+ "name": "Caverns of Mars: Recharged",
+ "publisher": "Atari",
+ "released": "20230309",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D3F53669DDC6AB45",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp",
+    "Inf HP"
+   ]
+  }
+ ]
+}

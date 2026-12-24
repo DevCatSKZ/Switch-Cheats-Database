@@ -1,0 +1,20 @@
+{
+ "id": "01007F8010C66000",
+ "name": "Arcade Archives PLUS ALPHA",
+ "publisher": "HAMSTER",
+ "released": "20200416",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C57568440DB209CC",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Missile",
+    "Invincible"
+   ]
+  }
+ ]
+}

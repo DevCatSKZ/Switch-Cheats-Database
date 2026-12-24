@@ -1,0 +1,20 @@
+{
+ "id": "0100A8D01B2DA000",
+ "name": "Before The Green Moon",
+ "publisher": "Turnfollow",
+ "released": "20240430",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5C2E3855D3AF728A",
+   "version": "1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "energy full",
+    "daily earning x4",
+    "Off enable"
+   ]
+  }
+ ]
+}

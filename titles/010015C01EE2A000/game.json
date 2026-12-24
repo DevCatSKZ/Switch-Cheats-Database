@@ -1,0 +1,20 @@
+{
+ "id": "010015C01EE2A000",
+ "name": "Mezmeratu",
+ "publisher": "Phantom Publishing",
+ "released": "20240531",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "443A5A12BBE809B5",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "life no dec",
+    "hp",
+    "mj"
+   ]
+  }
+ ]
+}

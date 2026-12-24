@@ -1,0 +1,18 @@
+{
+ "id": "01007130135E2000",
+ "name": "Savage Halloween",
+ "publisher": "QUByte Interactive",
+ "released": "20210415",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "70A49340A64D574B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1p invicible"
+   ]
+  }
+ ]
+}

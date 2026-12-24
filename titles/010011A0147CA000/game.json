@@ -1,0 +1,19 @@
+{
+ "id": "010011A0147CA000",
+ "name": "0 Degrees",
+ "publisher": "eastasiasoft",
+ "released": "20210519",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "43FAFB81721A0943",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Time by jhmiller",
+    "Blocks by jhmiller"
+   ]
+  }
+ ]
+}

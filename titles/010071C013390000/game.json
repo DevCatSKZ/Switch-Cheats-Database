@@ -1,0 +1,40 @@
+{
+ "id": "010071C013390000",
+ "name": "BLUE REFLECTION: Second Light",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20211109",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D8278814BC44E5D3",
+   "version": "1.0.7",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "#1. Invincible",
+    "#3. 1000 EP Speed",
+    "#4. Keep At least 10 Talent Points",
+    "#5. 5x Talent Point and Talent XP",
+    "#6. Infinite Talent Point (Not decrease)",
+    "#7. Items hack (5x obtain, no reduce)"
+   ]
+  },
+  {
+   "id": "0A0D955453215B3F",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Created by Eiffel2018, enjoy!",
+    "Invincible",
+    "16x Exp",
+    "1000 EP Speed",
+    "Infinite TP",
+    "Resource hack (5x obtain, no reduce)",
+    "CREATED BY EIFFEL2018, ENJOY!",
+    "CREATED BY EIFFEL2018, ENJOY!",
+    "Created by Eiffel2018, enjoy!"
+   ]
+  }
+ ]
+}

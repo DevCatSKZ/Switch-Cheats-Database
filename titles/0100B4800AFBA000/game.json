@@ -1,0 +1,21 @@
+{
+ "id": "0100B4800AFBA000",
+ "name": "ACA NeoGeo: Aggresors of Dark Kombat",
+ "publisher": "HAMSTER",
+ "released": "20180913",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "CD7B66EE170AEF9A",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P2 CPU No Super",
+    "P2 NO HP"
+   ]
+  }
+ ]
+}

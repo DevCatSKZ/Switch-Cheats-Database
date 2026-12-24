@@ -1,0 +1,55 @@
+{
+ "id": "0100AFB01AAF0000",
+ "name": "Outward Definitive Edition",
+ "publisher": "PLAION",
+ "released": "20240328",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "49F913818D086058",
+   "version": "1.0.2",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "master code",
+    "hp inf",
+    "stamina inf",
+    "no hungry",
+    "no thirst",
+    "no sleep",
+    "temperature neutral",
+    "duration 200",
+    "move speed x 3",
+    "no knockdown",
+    "1 hit knockdown enemy",
+    "damage x 3",
+    "damage x 5",
+    "ohk",
+    "master code"
+   ]
+  },
+  {
+   "id": "15EC89022E517D43",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "master code",
+    "hp inf",
+    "stamina inf",
+    "no hungry",
+    "no thirst",
+    "no sleep",
+    "temperature neutral",
+    "duration 200",
+    "move speed x 3",
+    "no knockdown",
+    "1 hit knockdown enemy",
+    "damage x 3",
+    "damage x 5",
+    "ohk",
+    "master code"
+   ]
+  }
+ ]
+}

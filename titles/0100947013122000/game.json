@@ -1,0 +1,39 @@
+{
+ "id": "0100947013122000",
+ "name": "Ruined King: A League of Legends Story™",
+ "publisher": "Riot Forge",
+ "released": "20211116",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9FC46F388F6C684C",
+   "version": "1.7",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "30 fps (default)",
+    "60 fps"
+   ]
+  },
+  {
+   "id": "62EB499A85240245",
+   "version": "1.6",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "5x Damage",
+    "Infinite Mana",
+    "Infinite Ultimate",
+    "5x Gold and Shadow Coins (Black Marks)",
+    "Never decrease for Gold and Shadow Coins",
+    "5x Earning Xp",
+    "Infinite Upgrade Points",
+    "Infinite Rune Shards",
+    "Infinite Potions and Meals",
+    "Infinite Crafting Ingredients",
+    "100% Successful Crafting"
+   ]
+  }
+ ]
+}

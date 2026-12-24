@@ -1,0 +1,42 @@
+{
+ "id": "01001900112B2000",
+ "name": "FINAL SWORD",
+ "publisher": "HUP Games",
+ "released": "20200702",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "265B7EE5BB75864A",
+   "version": null,
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "Max Gold",
+    "Inf HP",
+    "Inf MP",
+    "Quick Lv Up (Hold Minus)",
+    "Inf Stamina",
+    "Max HP",
+    "Max MP",
+    "Max Status",
+    "Quick Charge (Hold ZR)",
+    "Speed Up",
+    "Walk in the air (Hold ZL)",
+    "Invincible (OFF Up)",
+    "Camer Move Speed Up",
+    "Inf Item",
+    "Item Select",
+    "Item Flag",
+    "Equipment Select",
+    "Equipment Flag",
+    "Have All Magic",
+    "Quick Magic",
+    "Have All Skill",
+    "Skill Flag",
+    "Camera Kid",
+    "Female character (Hold ZL and Up)",
+    "Male character (Hold ZL and Down)"
+   ]
+  }
+ ]
+}

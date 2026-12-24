@@ -1,0 +1,25 @@
+{
+ "id": "01005D700E742000",
+ "name": "DOOM 64",
+ "publisher": "Bethesda",
+ "released": "20200320",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1F45F195FB7468C5",
+   "version": "1.0.2",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Max Health",
+    "02# Max Armor",
+    "03# All Weapons",
+    "04# Infinite Infinite Gun/Chain Ammo",
+    "05# Infinite Plasma/BFG/Laser Weapons Ammo",
+    "06# Infinite Shotgun Ammo",
+    "07# Infinite rocket ammo",
+    "08# All Key Cards"
+   ]
+  }
+ ]
+}

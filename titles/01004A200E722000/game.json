@@ -1,0 +1,21 @@
+{
+ "id": "01004A200E722000",
+ "name": "Magazine Mogul",
+ "publisher": "Kairosoft",
+ "released": "20200611",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1F3961008C458B42",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Max New work",
+    "Max AD",
+    "Max Number of copies (Hold ZL)"
+   ]
+  }
+ ]
+}

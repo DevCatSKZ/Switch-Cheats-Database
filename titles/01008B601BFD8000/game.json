@@ -1,0 +1,19 @@
+{
+ "id": "01008B601BFD8000",
+ "name": "Doug's Nightmare",
+ "publisher": "eastasiasoft",
+ "released": "20240522",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "722962110FA40288",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP"
+   ]
+  }
+ ]
+}

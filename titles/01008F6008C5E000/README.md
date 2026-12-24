@@ -1,0 +1,7629 @@
+# Pokémon Violet
+
+**Title ID:** `01008F6008C5E000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `709BFD6611529864` | 3.0.1/4.0.0 | 506 | [cheats/709BFD6611529864.txt](cheats/709BFD6611529864.txt) |
+| `E335DE2BF4DCD951` | 3.0.0 | 780 | [cheats/E335DE2BF4DCD951.txt](cheats/E335DE2BF4DCD951.txt) |
+| `16E9D76755ED0948` | 2.0.2 | 673 | [cheats/16E9D76755ED0948.txt](cheats/16E9D76755ED0948.txt) |
+| `B4CAFC49EF25A6D5` | 2.0.1 | 697 | [cheats/B4CAFC49EF25A6D5.txt](cheats/B4CAFC49EF25A6D5.txt) |
+| `268D5164C2AE5607` | 1.3.2 | 685 | [cheats/268D5164C2AE5607.txt](cheats/268D5164C2AE5607.txt) |
+| `296DA6688BA61D11` | 1.3.1 | 785 | [cheats/296DA6688BA61D11.txt](cheats/296DA6688BA61D11.txt) |
+| `AC70E41BB699CB9F` | 1.3.0 | 683 | [cheats/AC70E41BB699CB9F.txt](cheats/AC70E41BB699CB9F.txt) |
+| `92A2F1DDB9523799` | 1.2.0 | 1,359 | [cheats/92A2F1DDB9523799.txt](cheats/92A2F1DDB9523799.txt) |
+| `14C369FA85B5D3CB` | 1.1.0 | 805 | [cheats/14C369FA85B5D3CB.txt](cheats/14C369FA85B5D3CB.txt) |
+| `F7F74F8045642CBE` | 1.0.1 | 438 | [cheats/F7F74F8045642CBE.txt](cheats/F7F74F8045642CBE.txt) |
+| `959ED651BF1AE0CC` | 1.0.0 | 67 | [cheats/959ED651BF1AE0CC.txt](cheats/959ED651BF1AE0CC.txt) |
+| `DA7D68D91AB5FA3C` | ? | 29 | [cheats/DA7D68D91AB5FA3C.txt](cheats/DA7D68D91AB5FA3C.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## 709BFD6611529864 (v3.0.1/4.0.0)
+
+Credits: Smapifan and OblivionReign
+
+<details><summary>506 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Default No RRS Lock / Re enable DRS (65%\<=\>100%)
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Handheld RRS 100% (720p)
+- Docked RRS 66.66% (720p)
+- Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (810p)
+- Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Restore code
+- ♯ 1. Inf. HP
+- ♯ 2 Inf. PP ★
+- ♯ 3. Enemy Cannot Act
+- ♯ 4. OHK
+- Disable Exp Share v3.0.1
+- 2x candy EXP (v3.0.1)
+- 4x candy EXP (v3.0.1)
+- 8x candy EXP (v3.0.1)
+- 16x candy EXP (v3.0.1)
+- 32x candy EXP (v3.0.1)
+- 100% Fast capture on(v3.0.1)
+- Encounter Mod On (v3.0.1)
+- Default Encounter
+- Encounter Ditto
+- Encounter Default Form
+- Encounter Master Ball
+- Encounter Mythical Pecha Berry
+- Default Item/Level
+- Encounter Level 100
+- Force Shiny On (v3.0.1)
+- 4x Shiny Chance
+- Ability 1
+- Ability 2
+- Ability Hidden
+- 6IV On
+- (None) Hardy (3.0.1)
+- (+Atk, -Def) Lonely (3.0.1)
+- (+Atk, -Spd) Brave (3.0.1)
+- (+Atk, -SAtk) Adamant (3.0.1)
+- (+Atk, -SDef) Naughty (3.0.1)
+- (+Def, -Atk) Bold (3.0.1)
+- (None) Docile (3.0.1)
+- (+Def, -Spd) Relaxed (3.0.1)
+- (+Def, -SAtk) Impish (3.0.1)
+- (+Def, -SDef) Lax (3.0.1)
+- (+Spd, -Atk) Timid (3.0.1)
+- (+Spd, -Def) Hasty (3.0.1)
+- (None) Serious (3.0.1)
+- (+Spd, -SAtk) Jolly (3.0.1)
+- (+Spd, -SDef) Naive (3.0.1)
+- (+SAtk, -Atk) Modest (3.0.1)
+- (+SAtk, -Def) Mild (3.0.1)
+- (+SAtk, -Spd) Quiet (3.0.1)
+- (None) Bashful (3.0.1)
+- (+SAtk, -SDef) Rash (3.0.1)
+- (+SDef, -Atk) Calm (3.0.1)
+- (+SDef, -Def) Gentle (3.0.1)
+- (+SDef, -Spd) Sassy (3.0.1)
+- (+SDef, -SAtk) Careful (3.0.1)
+- (None) Quirky (3.0.1)
+- Ignore Evolve Condition (on) (v3.0.1)
+- 2nd split Ignore Evolve Condition  (on) (v3.0.1)
+- Destiny Knot inherits 6 IVs
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K Masuda Rolls
+- Items No decrease v3.0.1
+- Items 990 When Use
+- Enable IV Judge (on) (v3.0.1)
+- 60FPS v3.0.1
+- 60FPS EMU v3.0.1
+- Improved-Camera v3.0.1
+- Game Speed (L3+↑/↓ Speed Up/Down
+- Restore code
+- 100% Fast capture on(v3.0.1)
+- Encounter Mod Level/item only
+- Argent ne diminue pas v1.0.1
+- Max BP
+- Hold R to Insta-Kill, Hold L to Be Invincible
+- Trouver Trouver Super Bonbon
+- {Turn Game into Scarlet (3.0.0)}
+- {Turn Game into violet (3.0.0)}
+- 025 Kanto Hat Pikachu
+- 025 Hoenn Hat Pikachu
+- 025 Sinnoh Hat Pikachu
+- 025 Unova Hat Pikachu
+- 025 Kalos Hat Pikachu
+- 025 Alola Hat Pikachu
+- 025 Partner Hat Pikachu
+- 025 World Hat Pikachu
+- 026 Alolan Raichu
+- 037 Alolan Goupix
+- 052 Alolan Miaouss
+- 052 Galarian Miaouss
+- 058 Hisuian Caninos
+- 100 Hisuian Voltorbe
+- 128 Tauros
+- 128 Combat Flame Breed Tauros
+- 144 Galarian Artikodin
+- 145 Galarian Electhor
+- 146 Galarian Sulfura
+- 150 Mewtwo
+- 151 Mew
+- 157 Hisuian Typhlosion
+- 207 Scorplane
+- 215 Hisuian Farfuret
+- 243 Raikou
+- 244 Entei
+- 245 Suicune
+- 246 Embrylex
+- 250 Ho-Oh
+- 377 Regirock
+- 378 Regice
+- 379 Registeel
+- 381 Latios
+- 383 Groudon
+- 385 Jirachi
+- 386 Deoxys
+- 386 Attack Form Deoxys
+- 386 Defense Form Deoxys
+- 386 Speed Form Deoxys
+- 408 Kranidos
+- 425 Baudrive
+- 434 Moufouette
+- 480 Créhelf
+- 481 Créfollet
+- 482 Créfadet
+- 483 Dialga
+- 484 Palkia
+- 485 Heatran
+- 486 Regigas
+- 487 Altered Form Giratina
+- 487 Origin Form Giratina
+- 488 Cresselia
+- 489 Phione
+- 490 Manaphy
+- 491 Darkrai
+- 492 Land Form Shaymin
+- 493 Arceus
+- 503 Hisuian Clamiral
+- 549 Hisuian Fragilady
+- 628 Hisuian Guériaigle
+- 633 Solochi
+- 641 Boréas
+- 642 Fulguris
+- 643 Reshiram
+- 645 Démétéros
+- 646 White Kyurem
+- 646 Black Kyurem
+- 647 Keldeo
+- 647 Resolute Form Keldeo
+- 648 Aria Form Meloetta
+- 648 Pirouette Form Meloetta
+- 664 Icy Snow Lépidonille
+- 664 Polar Lépidonille
+- 664 Tundra Lépidonille
+- 664 Continental Lépidonille
+- 664 Garden Lépidonille
+- 664 Elegant Lépidonille
+- 664 Meadow Lépidonille
+- 664 Modern Lépidonille
+- 664 Marine Lépidonille
+- 664 Archipelago Lépidonille
+- 664 High Plains Lépidonille
+- 664 Sandstorm Lépidonille
+- 664 River Lépidonille
+- 664 Monsoon Lépidonille
+- 664 Savanna Lépidonille
+- 664 Sun Lépidonille
+- 664 Ocean Lépidonille
+- 664 Jungle Lépidonille
+- 664 Fancy Lépidonille
+- 664 PokeBall Lépidonille
+- 690 Vénalgue
+- 705 Hisuian Colimucus
+- 713 Hisuian Séracrawl
+- 719 Diancie
+- 720 Hoopa
+- 720 Hoopa Unbound
+- 721 Volcanion
+- 724 Hisuian Archéduc
+- 765 Gouroutan
+- 789 Cosmog
+- 791 Solgaleo
+- 800 Necrozma alt1
+- 800 Necrozma alt2
+- 801 Magearna
+- 801 PokeBall Magearna
+- 845 Nigosier
+- 854 Antique Théffroi
+- 869 Vanilla Cream Charmilly
+- 869 Ruby Cream Charmilly
+- 869 Matcha Cream Charmilly
+- 869 Mint Cream Charmilly
+- 869 Lemon Cream Charmilly
+- 869 Salted Cream Charmilly
+- 869 Ruby Swirl Charmilly
+- 869 Caramel Swirl Charmilly
+- 869 Rainbow Swirl Charmilly
+- 874 Dolman
+- 888 Hero of Many Battles Zacian
+- 888 Crowned Sword Zacian
+- 889 Hero of Many Battles Zamazenta
+- 889 Crowned Shield Zamazenta
+- 890 Eternatos
+- 891 Wushours
+- 893 Zarude
+- 893 Dada Zarude
+- 894 Regieleki
+- 895 Regidrago
+- 896 Blizzaroi
+- 898 Sylveroy
+- 898 Ice Rider Sylveroy
+- 898 Shadow Rider Sylveroy
+- 899 Cerbyllin
+- 900 Hachécateur
+- 901 Ursaking Hisui
+- 905 Amovénus
+- 906 Poussacha
+- 909 Chochodile
+- 912 Coiffeton
+- 925 Famille de 4 Famignol
+- 936 Carmadura
+- 982 3pics Deusolourdo
+- 984 Fort-Ivoire
+- 985 Hurle-Queue
+- 986 Fongus-Furie
+- 987 Flotte-Mèche
+- 988 Rampe-Ailes
+- 989 Pelage-Sablé
+- 999 Forme Normal Mordudor
+- 1005 Rugit-Lune
+- 1007 Koraidon
+- 1009 Serpente Eau
+- 1012 Artisan Poltchageist
+- 1017 Ogerpon
+- 1020 Feu-Perçant
+- 1021 Ire-Foudre
+- 1024 Terapagos
+- 1024 Terapagos Terastal Form
+- 1024 Terapagos Stellar Form
+- Encounter Articuno
+- Encounter Galarian-Articuno
+- Encounter Zapdos
+- Encounter Galarian-Zapdos
+- Encounter Moltres
+- Encounter Galarian-Moltres
+- Encounter Mewtwo
+- Encounter Mew
+- Encounter Raikou
+- Encounter Entei
+- Encounter Suicune
+- Encounter Lugia
+- Encounter Ho-oh
+- Encounter Regirock
+- Encounter Regice
+- Encounter Registeel
+- Encounter Latias
+- Encounter Latios
+- Encounter Kyogre
+- Encounter Groudon
+- Encounter Rayquaza
+- Encounter Jirachi
+- Encounter Normal-Deoxys
+- Encounter Attack-Deoxys
+- Encounter Defense-Deoxys
+- Encounter Speed-Deoxys
+- Encounter Uxie
+- Encounter Mesprit
+- Encounter Azelf
+- Encounter Dialga
+- Encounter Origin-Dialga
+- Encounter Palkia
+- Encounter Origin-Palkia
+- Encounter Heatran
+- Encounter Regigigas
+- Encounter Giratina
+- Encounter Origin-Giratina
+- Encounter Cresselia
+- Encounter Phione
+- Encounter Manaphy
+- Encounter Dakrai
+- Encounter Land-Shaymin
+- Encounter Sky-Shaymin
+- Encounter Arceus
+- Encounter Cobalium
+- Encounter Terrakion
+- Encounter Virizion
+- Encounter Incarnate-Tornadus
+- Encounter Therian-Tornadus
+- Encounter Incarnate-Thundurus
+- Encounter Therian-Thundurus
+- Encounter Reshiram
+- Encounter Zekrom
+- Encounter Incarnate-Landorus
+- Encounter Therian-Landorus
+- Encounter Kyurem
+- Encounter White-Kyurem
+- Encounter Black-Kyurem
+- Encounter Ordinary-Keldeo
+- Encounter Resolute-Keldeo
+- Encounter Aria-Meloetta
+- Encounter Pirouette-Meloetta
+- Encounter Diancie
+- Encounter Confined-Hoopa
+- Encounter Unbound-Hoopa
+- Encounter Volcanion
+- Encounter Cosmog
+- Encounter Cosmoem
+- Encounter Solgaleo
+- Encounter Lunala
+- Encounter Necrozma
+- Encounter Dusk-Necrozma
+- Encounter Dawn-Necrozma
+- Encounter Magearna
+- Encounter Original-Magearna
+- Encounter Hero-Zacian
+- Encounter Crowned-Zacian
+- Encounter Hero-Zamazenta
+- Encounter Crowned-Zamazenta
+- Encounter Eternatus
+- Encounter Kubfu
+- Encounter Single-Urshifu
+- Encounter Rapid-Urshifu
+- Encounter Zarude
+- Encounter Dada-Zarude
+- Encounter Regieleki
+- Encounter Regidrago
+- Encounter Glastrier
+- Encounter Spectrier
+- Encounter Calyrex
+- Encounter Ice-Calyrex
+- Encounter Shadow-Calyrex
+- Encounter Bloodmoon-Ursaluna
+- Encounter Incarnate-Enamorus
+- Encounter Therian-Enamorus
+- Encounter Chest-Gimmighoul
+- Encounter Roaming-Gimmighoul
+- Encounter Gholdengo
+- Encounter Wo-Chien
+- Encounter Chien-Pao
+- Encounter Ting-Lu
+- Encounter Chi-Yu
+- Encounter Koraidon
+- Encounter Bike-Koraidon(NOT RECOMMENDED!!!)
+- Encounter Miraidon
+- Encounter Bike-Miraidon(NOT RECOMMENDED!!!)
+- Encounter Walking Wake
+- Encounter Iron Leaves
+- Encounter Okidogi
+- Encounter Okidogi
+- Encounter Fezandipiti
+- Encounter Ogerpon
+- Encounter Gouging Fire
+- Encounter Raging Bolt
+- Encounter Iron Crown
+- Encounter Iron Boulder
+- Encounter Terapagos
+- Encounter Terastal-Terapagos
+- Encounter Stellar-Terapagos
+- Encounter Pecharunt
+- Encounter Shiny Charm
+- 025 Kanto Hat Pikachu
+- 025 Hoenn Hat Pikachu
+- 025 Sinnoh Hat Pikachu
+- 025 Unova Hat Pikachu
+- 025 Kalos Hat Pikachu
+- 025 Alola Hat Pikachu
+- 025 Partner Hat Pikachu
+- 025 World Hat Pikachu
+- 026 Alolan Raichu
+- 037 Alolan Goupix
+- 100 Hisuian Voltorbe
+- 110 Galarian Smogogo
+- 128 Combat Flame Breed Tauros
+- 144 Galarian Artikodin
+- 145 Galarian Electhor
+- 146 Galarian Sulfura
+- 150 Mewtwo
+- 151 Mew
+- 157 Hisuian Typhlosion
+- 207 Scorplane
+- 215 Hisuian Farfuret
+- 246 Embrylex
+- 377 Regirock
+- 378 Regice
+- 379 Registeel
+- 385 Jirachi
+- 386 Deoxys
+- 408 Kranidos
+- 425 Baudrive
+- 434 Moufouette
+- 480 Créhelf
+- 481 Créfollet
+- 482 Créfadet
+- 483 Dialga
+- 484 Palkia
+- 485 Heatran
+- 486 Regigas
+- 487 Giratina
+- 488 Cresselia
+- 489 Phione
+- 490 Manaphy
+- 491 Darkrai
+- 492 Land Form Shaymin
+- 493 Arceus
+- 503 Hisuian Clamiral
+- 549 Hisuian Fragilady
+- 550 Bargantua Blanc
+- 570 Hisuian Zorua
+- 628 Hisuian Guériaigle
+- 633 Solochi
+- 641 Boréas
+- 642 Fulguris
+- 645 Démétéros
+- 646 White Kyurem
+- 646 Black Kyurem
+- 647 Keldeo
+- 648 Pirouette Form Meloetta
+- 666 Icy Snow Lépidonille
+- 666 Polar Lépidonille
+- 666 Tundra Lépidonille
+- 666 Continental Lépidonille
+- 666 Garden Lépidonille
+- 666 Elegant Lépidonille
+- 666 Meadow Lépidonille
+- 666 Modern Lépidonille
+- 666 Marine Lépidonille
+- 666 Archipelago Lépidonille
+- 666 High Plains Lépidonille
+- 666 Sandstorm Lépidonille
+- 666 River Lépidonille
+- 666 Monsoon Lépidonille
+- 666 Savanna Lépidonille
+- 666 Sun Lépidonille
+- 666 Ocean Lépidonille
+- 666 Jungle Lépidonille
+- 666 Fancy Lépidonille
+- 666 PokeBall Lépidonille
+- 690 Vénalgue
+- 705 Hisuian Colimucus
+- 713 Hisuian Séracrawl
+- 719 Diancie
+- 720 Hoopa
+- 721 Volcanion
+- 724 Hisuian Archéduc
+- 765 Gouroutan
+- 789 Cosmog
+- 791 Solgaleo
+- 800 Necrozma alt1
+- 800 Necrozma alt2
+- 800 Necrozma alt3
+- 801 Magearna
+- 801 PokeBall Magearna
+- 845 Nigosier
+- 854 Antique Théffroi
+- 874 Dolman
+- 888 Hero of Many Battles Zacian
+- 889 Hero of Many Battles Zamazenta
+- 890 Eternatos
+- 891 Wushours
+- 893 Zarude
+- 893 Dada Zarude
+- 894 Regieleki
+- 895 Regidrago
+- 898 Sylveroy
+- 898 Ice Rider Sylveroy
+- 898 Shadow Rider Sylveroy
+- 899 Cerbyllin
+- 901 Ursaking Hisui
+- 905 Amovénus
+- 906 Poussacha
+- 909 Chochodile
+- 912 Coiffeton
+- 925 Famille de 4 Famignol
+- 936 Carmadura
+- 982 3pics Deusolourdo
+- 984 Fort-Ivoire
+- 985 Hurle-Queue
+- 986 Fongus-Furie
+- 987 Flotte-Mèche
+- 988 Rampe-Ailes
+- 989 Pelage-Sablé
+- 999 Forme Normal Mordudor
+- 1005 Rugit-Lune
+- 1007 Koraidon
+- 1007 Koraidon alt
+- 1009 Serpente-Eau
+- 1010 Vert De Fer
+- 1012 Artisan Poltchageist
+- 1017 Ogerpon
+- 1020 Feu-Perçant
+- 1021 Ire-Foudre
+- 1024 Terapagos
+- 8x Shiny Chance
+- 16x Shiny Chance
+- 32x Shiny Chance
+- 64x Shiny Chance
+- 128x Shiny Chance
+- 256x Shiny Chance
+
+</details>
+
+## E335DE2BF4DCD951 (v3.0.0)
+
+Credits: AFox
+
+<details><summary>780 cheats</summary>
+
+- 60FPS
+- Restore code
+- ♯ 1. Inf. HP
+- ♯ 2 Inf. PP ★
+- ♯ 3. Enemy Cannot Act
+- ♯ 4. OHK
+- Disable Exp Share v3.0.0
+- 2x candy EXP (v2.0.2)
+- 4x candy EXP (v2.0.2)
+- 8x candy EXP (v2.0.2)
+- 16x candy EXP (v2.0.2)
+- 32x candy EXP (v3.0.0)
+- 100% Fast capture on(v3.0.0)
+- Encounter Mod On (v3.0.0)
+- Default Encounter
+- Encounter Ditto
+- Encounter Default Form
+- Encounter Master Ball
+- Encounter Mythical Pecha Berry
+- Default Item/Level
+- Encounter Level 100
+- Force Shiny On (v3.0.0)
+- 4x Shiny Chance
+- Ability 1
+- Ability 2
+- Ability Hidden
+- 6IV On
+- (None) Hardy (3.0.0)
+- (+Atk, -Def) Lonely (3.0.0)
+- (+Atk, -Spd) Brave (3.0.0)
+- (+Atk, -SAtk) Adamant (3.0.0)
+- (+Atk, -SDef) Naughty (3.0.0)
+- (+Def, -Atk) Bold (3.0.0)
+- (None) Docile (3.0.0)
+- (+Def, -Spd) Relaxed (3.0.0)
+- (+Def, -SAtk) Impish (3.0.0)
+- (+Def, -SDef) Lax (3.0.0)
+- (+Spd, -Atk) Timid (3.0.0)
+- (+Spd, -Def) Hasty (3.0.0)
+- (None) Serious (3.0.0)
+- (+Spd, -SAtk) Jolly (3.0.0)
+- (+Spd, -SDef) Naive (3.0.0)
+- (+SAtk, -Atk) Modest (3.0.0)
+- (+SAtk, -Def) Mild (3.0.0)
+- (+SAtk, -Spd) Quiet (3.0.0)
+- (None) Bashful (3.0.0)
+- (+SAtk, -SDef) Rash (3.0.0)
+- (+SDef, -Atk) Calm (3.0.0)
+- (+SDef, -Def) Gentle (3.0.0)
+- (+SDef, -Spd) Sassy (3.0.0)
+- (+SDef, -SAtk) Careful (3.0.0)
+- (None) Quirky (3.0.0)
+- Ignore Evolve Condition (on) (v3.0.0)
+- 2nd split Ignore Evolve Condition  (on) (v3.0.0)
+- Destiny Knot inherits 6 IVs
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K Masuda Rolls
+- Items No decrease v3.0.0
+- Items 990 When Use
+- Enable IV Judge (on) (v3.0.0)
+- 60FPS v3.0.0
+- 60FPS EMU v3.0.0
+- Improved-Camera v3.0.0
+- Game Speed (L3+↑/↓ Speed Up/Down
+- Encounter (Bulbasaur) (v3.0.0)
+- Encounter (Charmander) (v3.0.0)
+- Encounter (Squirtle) (v3.0.0)
+- Encounter (Ekans) (v3.0.0)
+- Encounter (Pichu) (v3.0.0)
+- Encounter (Sandshrew) (v3.0.0)
+- Encounter (Alola Sandshrew) (v3.0.0)
+- Encounter (Cleffa) (v3.0.0)
+- Encounter (Vulpix) (v3.0.0)
+- Encounter (Alola Vulpix) (v3.0.0)
+- Encounter (Igglybuff) (v3.0.0)
+- Encounter (Oddish) (v3.0.0)
+- Encounter (Venonat) (v3.0.0)
+- Encounter (Diglett) (v3.0.0)
+- Encounter (Alola Diglett) (v3.0.0)
+- Encounter (Meowth) (v3.0.0)
+- Encounter (Alola Meowth) (v3.0.0)
+- Encounter (Galar Meowth) (v3.0.0)
+- Encounter (Psyduck) (v3.0.0)
+- Encounter (Mankey) (v3.0.0)
+- Encounter (Growlithe) (v3.0.0)
+- Encounter (Hisui Growlithe) (v3.0.0)
+- Encounter (Poliwag) (v3.0.0)
+- Encounter (Bellsprout) (v3.0.0)
+- Encounter (Tentacool) (v3.0.0)
+- Encounter (Geodude) (v3.0.0)
+- Encounter (Alola Geodude) (v3.0.0)
+- Encounter (Slowpoke) (v3.0.0)
+- Encounter (Galar Slowpoke) (v3.0.0)
+- Encounter (Magnemite) (v3.0.0)
+- Encounter (Doduo) (v3.0.0)
+- Encounter (Seel) (v3.0.0)
+- Encounter (Grimer) (v3.0.0)
+- Encounter (Alola Grimer) (v3.0.0)
+- Encounter (Shellder) (v3.0.0)
+- Encounter (Gastly) (v3.0.0)
+- Encounter (Drowzee) (v3.0.0)
+- Encounter (Voltorb) (v3.0.0)
+- Encounter (Hisui Voltorb) (v3.0.0)
+- Encounter (Exeggcute) (v3.0.0)
+- Encounter (Tyrogue) (v3.0.0)
+- Encounter (Koffing) (v3.0.0)
+- Encounter (Rhyhorn) (v3.0.0)
+- Encounter (Happiny) (v3.0.0)
+- Encounter (Horsea) (v3.0.0)
+- Encounter (Scyther) (v3.0.0)
+- Encounter (Elekid) (v3.0.0)
+- Encounter (Magby) (v3.0.0)
+- Encounter (Tauros) (v3.0.0)
+- Encounter (Paldea Combat Tauros) (v3.0.0)
+- Encounter (Paldea Blaze Tauros) (v3.0.0)
+- Encounter (Paldea Aqua Tauros) (v3.0.0)
+- Encounter (Magikarp) (v3.0.0)
+- Encounter (Lapras) (v3.0.0)
+- Encounter (Eevee) (v3.0.0)
+- Encounter (Porygon) (v3.0.0)
+- Encounter (Munchlax) (v3.0.0)
+- Encounter (Dratini) (v3.0.0)
+- Encounter (Chikorita) (v3.0.0)
+- Encounter (Cyndaquil) (v3.0.0)
+- Encounter (Totodile) (v3.0.0)
+- Encounter (Sentret) (v3.0.0)
+- Encounter (Hoothoot) (v3.0.0)
+- Encounter (Spinarak) (v3.0.0)
+- Encounter (Chinchou) (v3.0.0)
+- Encounter (Mareep) (v3.0.0)
+- Encounter (Azurill) (v3.0.0)
+- Encounter (Bonsly) (v3.0.0)
+- Encounter (Hoppip) (v3.0.0)
+- Encounter (Aipom) (v3.0.0)
+- Encounter (Sunkern) (v3.0.0)
+- Encounter (Yanma) (v3.0.0)
+- Encounter (Wooper) (v3.0.0)
+- Encounter (Paldea Wooper) (v3.0.0)
+- Encounter (Murkrow) (v3.0.0)
+- Encounter (Misdreavus) (v3.0.0)
+- Encounter (Girafarig) (v3.0.0)
+- Encounter (Pineco) (v3.0.0)
+- Encounter (Dunsparce) (v3.0.0)
+- Encounter (Gligar) (v3.0.0)
+- Encounter (Snubbull) (v3.0.0)
+- Encounter (Qwilfish) (v3.0.0)
+- Encounter (Hisui Qwilfish) (v3.0.0)
+- Encounter (Heracross) (v3.0.0)
+- Encounter (Sneasel) (v3.0.0)
+- Encounter (Teddiursa) (v3.0.0)
+- Encounter (Slugma) (v3.0.0)
+- Encounter (Swinub) (v3.0.0)
+- Encounter (Delibird) (v3.0.0)
+- Encounter (Skarmory) (v3.0.0)
+- Encounter (Houndour) (v3.0.0)
+- Encounter (Phanpy) (v3.0.0)
+- Encounter (Stantler) (v3.0.0)
+- Encounter (Smeargle) (v3.0.0)
+- Encounter (Larvitar) (v3.0.0)
+- Encounter (Treecko) (v3.0.0)
+- Encounter (Torchic) (v3.0.0)
+- Encounter (Mudkip) (v3.0.0)
+- Encounter (Poochyena) (v3.0.0)
+- Encounter (Lotad) (v3.0.0)
+- Encounter (Seedot) (v3.0.0)
+- Encounter (Wingull) (v3.0.0)
+- Encounter (Ralts) (v3.0.0)
+- Encounter (Surskit) (v3.0.0)
+- Encounter (Shroomish) (v3.0.0)
+- Encounter (Slakoth) (v3.0.0)
+- Encounter (Makuhita) (v3.0.0)
+- Encounter (Nosepass) (v3.0.0)
+- Encounter (Sableye) (v3.0.0)
+- Encounter (Meditite) (v3.0.0)
+- Encounter (Plusle) (v3.0.0)
+- Encounter (Minun) (v3.0.0)
+- Encounter (Volbeat) (v3.0.0)
+- Encounter (Illumise) (v3.0.0)
+- Encounter (Gulpin) (v3.0.0)
+- Encounter (Numel) (v3.0.0)
+- Encounter (Torkoal) (v3.0.0)
+- Encounter (Spoink) (v3.0.0)
+- Encounter (Trapinch) (v3.0.0)
+- Encounter (Cacnea) (v3.0.0)
+- Encounter (Swablu) (v3.0.0)
+- Encounter (Zangoose) (v3.0.0)
+- Encounter (Seviper) (v3.0.0)
+- Encounter (Barboach) (v3.0.0)
+- Encounter (Corphish) (v3.0.0)
+- Encounter (Feebas) (v3.0.0)
+- Encounter (Shuppet) (v3.0.0)
+- Encounter (Duskull) (v3.0.0)
+- Encounter (Tropius) (v3.0.0)
+- Encounter (Chingling) (v3.0.0)
+- Encounter (Snorunt) (v3.0.0)
+- Encounter (Luvdisc) (v3.0.0)
+- Encounter (Bagon) (v3.0.0)
+- Encounter (Beldum) (v3.0.0)
+- Encounter (Turtwig) (v3.0.0)
+- Encounter (Chimchar) (v3.0.0)
+- Encounter (Piplup) (v3.0.0)
+- Encounter (Starly) (v3.0.0)
+- Encounter (Kricketot) (v3.0.0)
+- Encounter (Shinx) (v3.0.0)
+- Encounter (Cranidos) (v3.0.0)
+- Encounter (Shieldon) (v3.0.0)
+- Encounter (Combee) (v3.0.0)
+- Encounter (Pachirisu) (v3.0.0)
+- Encounter (Buizel) (v3.0.0)
+- Encounter (Shellos (Pink) (v3.0.0)
+- Encounter (Shellos (Blue) (v3.0.0)
+- Encounter (Drifloon) (v3.0.0)
+- Encounter (Stunky) (v3.0.0)
+- Encounter (Bronzor) (v3.0.0)
+- Encounter (Spiritomb) (v3.0.0)
+- Encounter (Gible) (v3.0.0)
+- Encounter (Riolu) (v3.0.0)
+- Encounter (Hippopotas) (v3.0.0)
+- Encounter (Croagunk) (v3.0.0)
+- Encounter (Finneon) (v3.0.0)
+- Encounter (Snover) (v3.0.0)
+- Encounter (Rotom) (v3.0.0)
+- Encounter (Phione) (v3.0.0)
+- Encounter (Snivy) (v3.0.0)
+- Encounter (Tepig) (v3.0.0)
+- Encounter (Oshawott) (v3.0.0)
+- Encounter (Blitzle) (v3.0.0)
+- Encounter (Drilbur) (v3.0.0)
+- Encounter (Timburr) (v3.0.0)
+- Encounter (Sewaddle) (v3.0.0)
+- Encounter (Cottonee) (v3.0.0)
+- Encounter (Petilil) (v3.0.0)
+- Encounter (Basculin (Red-Striped) (v3.0.0)
+- Encounter (Basculin (Blue-Striped) (v3.0.0)
+- Encounter (Basculin (White-Striped) (v3.0.0)
+- Encounter (Sandile) (v3.0.0)
+- Encounter (Scraggy) (v3.0.0)
+- Encounter (Zorua) (v3.0.0)
+- Encounter (Hisui Zorua) (v3.0.0)
+- Encounter (Minccino) (v3.0.0)
+- Encounter (Gothita) (v3.0.0)
+- Encounter (Solosis) (v3.0.0)
+- Encounter (Ducklett) (v3.0.0)
+- Encounter (Deerling (Spring) (v3.0.0)
+- Encounter (Deerling (Summer) (v3.0.0)
+- Encounter (Deerling (Autumn) (v3.0.0)
+- Encounter (Deerling (Winter) (v3.0.0)
+- Encounter (Foongus) (v3.0.0)
+- Encounter (Alomomola) (v3.0.0)
+- Encounter (Joltik) (v3.0.0)
+- Encounter (Tynamo) (v3.0.0)
+- Encounter (Litwick) (v3.0.0)
+- Encounter (Axew) (v3.0.0)
+- Encounter (Cubchoo) (v3.0.0)
+- Encounter (Cryogonal) (v3.0.0)
+- Encounter (Mienfoo) (v3.0.0)
+- Encounter (Golett) (v3.0.0)
+- Encounter (Pawniard) (v3.0.0)
+- Encounter (Rufflet) (v3.0.0)
+- Encounter (Vullaby) (v3.0.0)
+- Encounter (Deino) (v3.0.0)
+- Encounter (Larvesta) (v3.0.0)
+- Encounter (Chespin) (v3.0.0)
+- Encounter (Fennekin) (v3.0.0)
+- Encounter (Froakie) (v3.0.0)
+- Encounter (Fletchling) (v3.0.0)
+- Encounter (Scatterbug (Fancy) (v3.0.0)
+- Encounter (Litleo) (v3.0.0)
+- Encounter (Flabébé (Red Flower) (v3.0.0)
+- Encounter (Skiddo) (v3.0.0)
+- Encounter (Espurr) (v3.0.0)
+- Encounter (Inkay) (v3.0.0)
+- Encounter (Skrelp) (v3.0.0)
+- Encounter (Clauncher) (v3.0.0)
+- Encounter (Hawlucha) (v3.0.0)
+- Encounter (Dedenne) (v3.0.0)
+- Encounter (Carbink) (v3.0.0)
+- Encounter (Goomy) (v3.0.0)
+- Encounter (Klefki) (v3.0.0)
+- Encounter (Phantump) (v3.0.0)
+- Encounter (Bergmite) (v3.0.0)
+- Encounter (Noibat) (v3.0.0)
+- Encounter (Rowlet) (v3.0.0)
+- Encounter (Litten) (v3.0.0)
+- Encounter (Popplio) (v3.0.0)
+- Encounter (Pikipek) (v3.0.0)
+- Encounter (Yungoos) (v3.0.0)
+- Encounter (Grubbin) (v3.0.0)
+- Encounter (Crabrawler) (v3.0.0)
+- Encounter (Oricorio (Baile) (v3.0.0)
+- Encounter (Oricorio (Pom-Pom) (v3.0.0)
+- Encounter (Oricorio (Pa'u) (v3.0.0)
+- Encounter (Oricorio (Sensu) (v3.0.0)
+- Encounter (Cutiefly) (v3.0.0)
+- Encounter (Rockruff) (v3.0.0)
+- Encounter (Rockruff (Dusk) (v3.0.0)
+- Encounter (Mareanie) (v3.0.0)
+- Encounter (Mudbray) (v3.0.0)
+- Encounter (Dewpider) (v3.0.0)
+- Encounter (Fomantis) (v3.0.0)
+- Encounter (Salandit) (v3.0.0)
+- Encounter (Bounsweet) (v3.0.0)
+- Encounter (Comfey) (v3.0.0)
+- Encounter (Oranguru) (v3.0.0)
+- Encounter (Passimian) (v3.0.0)
+- Encounter (Sandygast) (v3.0.0)
+- Encounter (Minior Red Core) (v3.0.0)
+- Encounter (Komala) (v3.0.0)
+- Encounter (Mimikyu) (v3.0.0)
+- Encounter (Bruxish) (v3.0.0)
+- Encounter (Jangmo-o) (v3.0.0)
+- Encounter (Grookey) (v3.0.0)
+- Encounter (Scorbunny) (v3.0.0)
+- Encounter (Sobble) (v3.0.0)
+- Encounter (Skwovet) (v3.0.0)
+- Encounter (Rookidee) (v3.0.0)
+- Encounter (Chewtle) (v3.0.0)
+- Encounter (Rolycoly) (v3.0.0)
+- Encounter (Applin) (v3.0.0)
+- Encounter (Silicobra) (v3.0.0)
+- Encounter (Cramorant) (v3.0.0)
+- Encounter (Arrokuda) (v3.0.0)
+- Encounter (Toxel) (v3.0.0)
+- Encounter (Sinistea) (v3.0.0)
+- Encounter (Hatenna) (v3.0.0)
+- Encounter (Impidimp) (v3.0.0)
+- Encounter (Milcery) (v3.0.0)
+- Encounter (Falinks) (v3.0.0)
+- Encounter (Pincurchin) (v3.0.0)
+- Encounter (Snom) (v3.0.0)
+- Encounter (Stonjourner) (v3.0.0)
+- Encounter (Eiscue) (v3.0.0)
+- Encounter (Indeedee (Male) (v3.0.0)
+- Encounter (Indeedee (Female) (v3.0.0)
+- Encounter (Morpeko) (v3.0.0)
+- Encounter (Cufant) (v3.0.0)
+- Encounter (Duraludon) (v3.0.0)
+- Encounter (Dreepy) (v3.0.0)
+- Encounter (Sprigatito) (v3.0.0)
+- Encounter (Fuecoco) (v3.0.0)
+- Encounter (Quaxly) (v3.0.0)
+- Encounter (Lechonk) (v3.0.0)
+- Encounter (Tarountula) (v3.0.0)
+- Encounter (Nymble) (v3.0.0)
+- Encounter (Pawmi) (v3.0.0)
+- Encounter (Tandemaus) (v3.0.0)
+- Encounter (Fidough) (v3.0.0)
+- Encounter (Smoliv) (v3.0.0)
+- Encounter (Squawkabilly (Green) (v3.0.0)
+- Encounter (Squawkabilly (Blue) (v3.0.0)
+- Encounter (Squawkabilly (Yellow) (v3.0.0)
+- Encounter (Squawkabilly (White) (v3.0.0)
+- Encounter (Nacli) (v3.0.0)
+- Encounter (Charcadet) (v3.0.0)
+- Encounter (Tadbulb) (v3.0.0)
+- Encounter (Wattrel) (v3.0.0)
+- Encounter (Maschiff) (v3.0.0)
+- Encounter (Shroodle) (v3.0.0)
+- Encounter (Bramblin) (v3.0.0)
+- Encounter (Toedscool) (v3.0.0)
+- Encounter (Klawf) (v3.0.0)
+- Encounter (Capsakid) (v3.0.0)
+- Encounter (Rellor) (v3.0.0)
+- Encounter (Flittle) (v3.0.0)
+- Encounter (Tinkatink) (v3.0.0)
+- Encounter (Wiglett) (v3.0.0)
+- Encounter (Bombirdier) (v3.0.0)
+- Encounter (Finizen) (v3.0.0)
+- Encounter (Varoom) (v3.0.0)
+- Encounter (Cyclizar) (v3.0.0)
+- Encounter (Orthworm) (v3.0.0)
+- Encounter (Glimmet) (v3.0.0)
+- Encounter (Greavard) (v3.0.0)
+- Encounter (Flamigo) (v3.0.0)
+- Encounter (Cetoddle) (v3.0.0)
+- Encounter (Veluza) (v3.0.0)
+- Encounter (Dondozo) (v3.0.0)
+- Encounter (Tatsugiri (Curly) (v3.0.0)
+- Encounter (Tatsugiri (Droopy) (v3.0.0)
+- Encounter (Tatsugiri (Stretchy) (v3.0.0)
+- Encounter (Frigibax) (v3.0.0)
+- Encounter (Poltchageist) (v3.0.0)
+- Encounter Charmander (v3.0.0)
+- Encounter Squirtle (v3.0.0)
+- Encounter Chikorita (v3.0.0)
+- Encounter Cyndaquil (v3.0.0)
+- Encounter Totodile (v3.0.0)
+- Encounter Raikou (v3.0.0)
+- Encounter Entei (v3.0.0)
+- Encounter Suicune (v3.0.0)
+- Encounter Lugia (v3.0.0)
+- Encounter Ho-Oh (v3.0.0)
+- Encounter Treecko (v3.0.0)
+- Encounter Torchic (v3.0.0)
+- Encounter Mudkip (v3.0.0)
+- Encounter Regirock (v3.0.0)
+- Encounter Regice (v3.0.0)
+- Encounter Registeel (v3.0.0)
+- Encounter Latias (v3.0.0)
+- Encounter Latios (v3.0.0)
+- Encounter Deoxys (v3.0.0)
+- Encounter Regigigas (v3.0.0)
+- Encounter Snivy (v3.0.0)
+- Encounter Tepig (v3.0.0)
+- Encounter Oshawott (v3.0.0)
+- Encounter Cobalion (v3.0.0)
+- Encounter Terrakion (v3.0.0)
+- Encounter Virizion (v3.0.0)
+- Encounter Reshiram (v3.0.0)
+- Encounter Zekrom (v3.0.0)
+- Encounter Kyurem (v3.0.0)
+- Encounter Keldeo (v3.0.0)
+- Encounter Rowlet (v3.0.0)
+- Encounter Litten (v3.0.0)
+- Encounter Popplio (v3.0.0)
+- Encounter Cosmog (v3.0.0)
+- Encounter Cosmoem (v3.0.0)
+- Encounter Solgaleo (v3.0.0)
+- Encounter Lunala (v3.0.0)
+- Encounter Necrozma (v3.0.0)
+- Encounter Hydrapple (v3.0.0)
+- Encounter Gouging Fire (v3.0.0)
+- Encounter Raging Bolt (v3.0.0)
+- Encounter Iron Crown (v3.0.0)
+- Encounter Iron Boulder (v3.0.0)
+- Encounter Terapagos (v3.0.0)
+- Encounter Pecharunt (v3.0.0)
+- Encounter Archaludon (v3.0.0)
+- Encounter Default Form (v3.0.0)
+- Encounter Master Ball (v3.0.0)
+- Encounter Level 100 (v3.0.0)
+- Encounter Size Default (v3.0.0)
+- Encounter Size XXXS (v3.0.0)
+- Encounter Size XXXL (v3.0.0)
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- ♯ 1. Inf. Health
+- ♯ 2a Inf. PP ★
+- ♯ 2b Inf. PP (Enemy Cannot Perform Moves)
+- ♯ 3. OHK
+- ♯ 4a Damage Multiplier (3x) ★
+- ♯ 4b Damage Multiplier (5x)
+- ♯ 4c Damage Multiplier (8x)
+- Tera Orb Recharges After Battle
+- Encounter Mod On (v3.0.0)
+- Encounter Ditto (v3.0.0)
+- Encounter Default Form (v3.0.0)
+- Encounter Master Ball (v3.0.0)
+- Encounter Level 100 (v3.0.0)
+- Encounter Size Default (v3.0.0)
+- Encounter Size XXXS (v3.0.0)
+- Encounter Size XXXL (v3.0.0)
+- Encounter (Bulbasaur) (v3.0.0)
+- Encounter (Charmander) (v3.0.0)
+- Encounter (Squirtle) (v3.0.0)
+- Encounter (Ekans) (v3.0.0)
+- Encounter (Pichu) (v3.0.0)
+- Encounter (Sandshrew) (v3.0.0)
+- Encounter (Alola Sandshrew) (v3.0.0)
+- Encounter (Cleffa) (v3.0.0)
+- Encounter (Vulpix) (v3.0.0)
+- Encounter (Alola Vulpix) (v3.0.0)
+- Encounter (Igglybuff) (v3.0.0)
+- Encounter (Oddish) (v3.0.0)
+- Encounter (Venonat) (v3.0.0)
+- Encounter (Diglett) (v3.0.0)
+- Encounter (Alola Diglett) (v3.0.0)
+- Encounter (Meowth) (v3.0.0)
+- Encounter (Alola Meowth) (v3.0.0)
+- Encounter (Galar Meowth) (v3.0.0)
+- Encounter (Psyduck) (v3.0.0)
+- Encounter (Mankey) (v3.0.0)
+- Encounter (Growlithe) (v3.0.0)
+- Encounter (Hisui Growlithe) (v3.0.0)
+- Encounter (Poliwag) (v3.0.0)
+- Encounter (Bellsprout) (v3.0.0)
+- Encounter (Tentacool) (v3.0.0)
+- Encounter (Geodude) (v3.0.0)
+- Encounter (Alola Geodude) (v3.0.0)
+- Encounter (Slowpoke) (v3.0.0)
+- Encounter (Galar Slowpoke) (v3.0.0)
+- Encounter (Magnemite) (v3.0.0)
+- Encounter (Doduo) (v3.0.0)
+- Encounter (Seel) (v3.0.0)
+- Encounter (Grimer) (v3.0.0)
+- Encounter (Alola Grimer) (v3.0.0)
+- Encounter (Shellder) (v3.0.0)
+- Encounter (Gastly) (v3.0.0)
+- Encounter (Drowzee) (v3.0.0)
+- Encounter (Voltorb) (v3.0.0)
+- Encounter (Hisui Voltorb) (v3.0.0)
+- Encounter (Exeggcute) (v3.0.0)
+- Encounter (Tyrogue) (v3.0.0)
+- Encounter (Koffing) (v3.0.0)
+- Encounter (Rhyhorn) (v3.0.0)
+- Encounter (Happiny) (v3.0.0)
+- Encounter (Horsea) (v3.0.0)
+- Encounter (Scyther) (v3.0.0)
+- Encounter (Elekid) (v3.0.0)
+- Encounter (Magby) (v3.0.0)
+- Encounter (Tauros) (v3.0.0)
+- Encounter (Paldea Combat Tauros) (v3.0.0)
+- Encounter (Paldea Blaze Tauros) (v3.0.0)
+- Encounter (Paldea Aqua Tauros) (v3.0.0)
+- Encounter (Magikarp) (v3.0.0)
+- Encounter (Lapras) (v3.0.0)
+- Encounter (Eevee) (v3.0.0)
+- Encounter (Porygon) (v3.0.0)
+- Encounter (Munchlax) (v3.0.0)
+- Encounter (Dratini) (v3.0.0)
+- Encounter (Chikorita) (v3.0.0)
+- Encounter (Cyndaquil) (v3.0.0)
+- Encounter (Totodile) (v3.0.0)
+- Encounter (Sentret) (v3.0.0)
+- Encounter (Hoothoot) (v3.0.0)
+- Encounter (Spinarak) (v3.0.0)
+- Encounter (Chinchou) (v3.0.0)
+- Encounter (Mareep) (v3.0.0)
+- Encounter (Azurill) (v3.0.0)
+- Encounter (Bonsly) (v3.0.0)
+- Encounter (Hoppip) (v3.0.0)
+- Encounter (Aipom) (v3.0.0)
+- Encounter (Sunkern) (v3.0.0)
+- Encounter (Yanma) (v3.0.0)
+- Encounter (Wooper) (v3.0.0)
+- Encounter (Paldea Wooper) (v3.0.0)
+- Encounter (Murkrow) (v3.0.0)
+- Encounter (Misdreavus) (v3.0.0)
+- Encounter (Girafarig) (v3.0.0)
+- Encounter (Pineco) (v3.0.0)
+- Encounter (Dunsparce) (v3.0.0)
+- Encounter (Gligar) (v3.0.0)
+- Encounter (Snubbull) (v3.0.0)
+- Encounter (Qwilfish) (v3.0.0)
+- Encounter (Hisui Qwilfish) (v3.0.0)
+- Encounter (Heracross) (v3.0.0)
+- Encounter (Sneasel) (v3.0.0)
+- Encounter (Teddiursa) (v3.0.0)
+- Encounter (Slugma) (v3.0.0)
+- Encounter (Swinub) (v3.0.0)
+- Encounter (Delibird) (v3.0.0)
+- Encounter (Skarmory) (v3.0.0)
+- Encounter (Houndour) (v3.0.0)
+- Encounter (Phanpy) (v3.0.0)
+- Encounter (Stantler) (v3.0.0)
+- Encounter (Smeargle) (v3.0.0)
+- Encounter (Larvitar) (v3.0.0)
+- Encounter (Treecko) (v3.0.0)
+- Encounter (Torchic) (v3.0.0)
+- Encounter (Mudkip) (v3.0.0)
+- Encounter (Poochyena) (v3.0.0)
+- Encounter (Lotad) (v3.0.0)
+- Encounter (Seedot) (v3.0.0)
+- Encounter (Wingull) (v3.0.0)
+- Encounter (Ralts) (v3.0.0)
+- Encounter (Surskit) (v3.0.0)
+- Encounter (Shroomish) (v3.0.0)
+- Encounter (Slakoth) (v3.0.0)
+- Encounter (Makuhita) (v3.0.0)
+- Encounter (Nosepass) (v3.0.0)
+- Encounter (Sableye) (v3.0.0)
+- Encounter (Meditite) (v3.0.0)
+- Encounter (Plusle) (v3.0.0)
+- Encounter (Minun) (v3.0.0)
+- Encounter (Volbeat) (v3.0.0)
+- Encounter (Illumise) (v3.0.0)
+- Encounter (Gulpin) (v3.0.0)
+- Encounter (Numel) (v3.0.0)
+- Encounter (Torkoal) (v3.0.0)
+- Encounter (Spoink) (v3.0.0)
+- Encounter (Trapinch) (v3.0.0)
+- Encounter (Cacnea) (v3.0.0)
+- Encounter (Swablu) (v3.0.0)
+- Encounter (Zangoose) (v3.0.0)
+- Encounter (Seviper) (v3.0.0)
+- Encounter (Barboach) (v3.0.0)
+- Encounter (Corphish) (v3.0.0)
+- Encounter (Feebas) (v3.0.0)
+- Encounter (Shuppet) (v3.0.0)
+- Encounter (Duskull) (v3.0.0)
+- Encounter (Tropius) (v3.0.0)
+- Encounter (Chingling) (v3.0.0)
+- Encounter (Snorunt) (v3.0.0)
+- Encounter (Luvdisc) (v3.0.0)
+- Encounter (Bagon) (v3.0.0)
+- Encounter (Beldum) (v3.0.0)
+- Encounter (Turtwig) (v3.0.0)
+- Encounter (Chimchar) (v3.0.0)
+- Encounter (Piplup) (v3.0.0)
+- Encounter (Starly) (v3.0.0)
+- Encounter (Kricketot) (v3.0.0)
+- Encounter (Shinx) (v3.0.0)
+- Encounter (Cranidos) (v3.0.0)
+- Encounter (Shieldon) (v3.0.0)
+- Encounter (Combee) (v3.0.0)
+- Encounter (Pachirisu) (v3.0.0)
+- Encounter (Buizel) (v3.0.0)
+- Encounter (Shellos (Pink) (v3.0.0)
+- Encounter (Shellos (Blue) (v3.0.0)
+- Encounter (Drifloon) (v3.0.0)
+- Encounter (Stunky) (v3.0.0)
+- Encounter (Bronzor) (v3.0.0)
+- Encounter (Spiritomb) (v3.0.0)
+- Encounter (Gible) (v3.0.0)
+- Encounter (Riolu) (v3.0.0)
+- Encounter (Hippopotas) (v3.0.0)
+- Encounter (Croagunk) (v3.0.0)
+- Encounter (Finneon) (v3.0.0)
+- Encounter (Snover) (v3.0.0)
+- Encounter (Rotom) (v3.0.0)
+- Encounter (Phione) (v3.0.0)
+- Encounter (Snivy) (v3.0.0)
+- Encounter (Tepig) (v3.0.0)
+- Encounter (Oshawott) (v3.0.0)
+- Encounter (Blitzle) (v3.0.0)
+- Encounter (Drilbur) (v3.0.0)
+- Encounter (Timburr) (v3.0.0)
+- Encounter (Sewaddle) (v3.0.0)
+- Encounter (Cottonee) (v3.0.0)
+- Encounter (Petilil) (v3.0.0)
+- Encounter (Basculin (Red-Striped) (v3.0.0)
+- Encounter (Basculin (Blue-Striped) (v3.0.0)
+- Encounter (Basculin (White-Striped) (v3.0.0)
+- Encounter (Sandile) (v3.0.0)
+- Encounter (Scraggy) (v3.0.0)
+- Encounter (Zorua) (v3.0.0)
+- Encounter (Hisui Zorua) (v3.0.0)
+- Encounter (Minccino) (v3.0.0)
+- Encounter (Gothita) (v3.0.0)
+- Encounter (Solosis) (v3.0.0)
+- Encounter (Ducklett) (v3.0.0)
+- Encounter (Deerling (Spring) (v3.0.0)
+- Encounter (Deerling (Summer) (v3.0.0)
+- Encounter (Deerling (Autumn) (v3.0.0)
+- Encounter (Deerling (Winter) (v3.0.0)
+- Encounter (Foongus) (v3.0.0)
+- Encounter (Alomomola) (v3.0.0)
+- Encounter (Joltik) (v3.0.0)
+- Encounter (Tynamo) (v3.0.0)
+- Encounter (Litwick) (v3.0.0)
+- Encounter (Axew) (v3.0.0)
+- Encounter (Cubchoo) (v3.0.0)
+- Encounter (Cryogonal) (v3.0.0)
+- Encounter (Mienfoo) (v3.0.0)
+- Encounter (Golett) (v3.0.0)
+- Encounter (Pawniard) (v3.0.0)
+- Encounter (Rufflet) (v3.0.0)
+- Encounter (Vullaby) (v3.0.0)
+- Encounter (Deino) (v3.0.0)
+- Encounter (Larvesta) (v3.0.0)
+- Encounter (Chespin) (v3.0.0)
+- Encounter (Fennekin) (v3.0.0)
+- Encounter (Froakie) (v3.0.0)
+- Encounter (Fletchling) (v3.0.0)
+- Encounter (Scatterbug (Fancy) (v3.0.0)
+- Encounter (Litleo) (v3.0.0)
+- Encounter (Flabébé (Red Flower) (v3.0.0)
+- Encounter (Skiddo) (v3.0.0)
+- Encounter (Espurr) (v3.0.0)
+- Encounter (Inkay) (v3.0.0)
+- Encounter (Skrelp) (v3.0.0)
+- Encounter (Clauncher) (v3.0.0)
+- Encounter (Hawlucha) (v3.0.0)
+- Encounter (Dedenne) (v3.0.0)
+- Encounter (Carbink) (v3.0.0)
+- Encounter (Goomy) (v3.0.0)
+- Encounter (Klefki) (v3.0.0)
+- Encounter (Phantump) (v3.0.0)
+- Encounter (Bergmite) (v3.0.0)
+- Encounter (Noibat) (v3.0.0)
+- Encounter (Rowlet) (v3.0.0)
+- Encounter (Litten) (v3.0.0)
+- Encounter (Popplio) (v3.0.0)
+- Encounter (Pikipek) (v3.0.0)
+- Encounter (Yungoos) (v3.0.0)
+- Encounter (Grubbin) (v3.0.0)
+- Encounter (Crabrawler) (v3.0.0)
+- Encounter (Oricorio (Baile) (v3.0.0)
+- Encounter (Oricorio (Pom-Pom) (v3.0.0)
+- Encounter (Oricorio (Pa'u) (v3.0.0)
+- Encounter (Oricorio (Sensu) (v3.0.0)
+- Encounter (Cutiefly) (v3.0.0)
+- Encounter (Rockruff) (v3.0.0)
+- Encounter (Rockruff (Dusk) (v3.0.0)
+- Encounter (Mareanie) (v3.0.0)
+- Encounter (Mudbray) (v3.0.0)
+- Encounter (Dewpider) (v3.0.0)
+- Encounter (Fomantis) (v3.0.0)
+- Encounter (Salandit) (v3.0.0)
+- Encounter (Bounsweet) (v3.0.0)
+- Encounter (Comfey) (v3.0.0)
+- Encounter (Oranguru) (v3.0.0)
+- Encounter (Passimian) (v3.0.0)
+- Encounter (Sandygast) (v3.0.0)
+- Encounter (Minior Red Core) (v3.0.0)
+- Encounter (Komala) (v3.0.0)
+- Encounter (Mimikyu) (v3.0.0)
+- Encounter (Bruxish) (v3.0.0)
+- Encounter (Jangmo-o) (v3.0.0)
+- Encounter (Grookey) (v3.0.0)
+- Encounter (Scorbunny) (v3.0.0)
+- Encounter (Sobble) (v3.0.0)
+- Encounter (Skwovet) (v3.0.0)
+- Encounter (Rookidee) (v3.0.0)
+- Encounter (Chewtle) (v3.0.0)
+- Encounter (Rolycoly) (v3.0.0)
+- Encounter (Applin) (v3.0.0)
+- Encounter (Silicobra) (v3.0.0)
+- Encounter (Cramorant) (v3.0.0)
+- Encounter (Arrokuda) (v3.0.0)
+- Encounter (Toxel) (v3.0.0)
+- Encounter (Sinistea) (v3.0.0)
+- Encounter (Hatenna) (v3.0.0)
+- Encounter (Impidimp) (v3.0.0)
+- Encounter (Milcery) (v3.0.0)
+- Encounter (Falinks) (v3.0.0)
+- Encounter (Pincurchin) (v3.0.0)
+- Encounter (Snom) (v3.0.0)
+- Encounter (Stonjourner) (v3.0.0)
+- Encounter (Eiscue) (v3.0.0)
+- Encounter (Indeedee (Male) (v3.0.0)
+- Encounter (Indeedee (Female) (v3.0.0)
+- Encounter (Morpeko) (v3.0.0)
+- Encounter (Cufant) (v3.0.0)
+- Encounter (Duraludon) (v3.0.0)
+- Encounter (Dreepy) (v3.0.0)
+- Encounter (Sprigatito) (v3.0.0)
+- Encounter (Fuecoco) (v3.0.0)
+- Encounter (Quaxly) (v3.0.0)
+- Encounter (Lechonk) (v3.0.0)
+- Encounter (Tarountula) (v3.0.0)
+- Encounter (Nymble) (v3.0.0)
+- Encounter (Pawmi) (v3.0.0)
+- Encounter (Tandemaus) (v3.0.0)
+- Encounter (Fidough) (v3.0.0)
+- Encounter (Smoliv) (v3.0.0)
+- Encounter (Squawkabilly (Green) (v3.0.0)
+- Encounter (Squawkabilly (Blue) (v3.0.0)
+- Encounter (Squawkabilly (Yellow) (v3.0.0)
+- Encounter (Squawkabilly (White) (v3.0.0)
+- Encounter (Nacli) (v3.0.0)
+- Encounter (Charcadet) (v3.0.0)
+- Encounter (Tadbulb) (v3.0.0)
+- Encounter (Wattrel) (v3.0.0)
+- Encounter (Maschiff) (v3.0.0)
+- Encounter (Shroodle) (v3.0.0)
+- Encounter (Bramblin) (v3.0.0)
+- Encounter (Toedscool) (v3.0.0)
+- Encounter (Klawf) (v3.0.0)
+- Encounter (Capsakid) (v3.0.0)
+- Encounter (Rellor) (v3.0.0)
+- Encounter (Flittle) (v3.0.0)
+- Encounter (Tinkatink) (v3.0.0)
+- Encounter (Wiglett) (v3.0.0)
+- Encounter (Bombirdier) (v3.0.0)
+- Encounter (Finizen) (v3.0.0)
+- Encounter (Varoom) (v3.0.0)
+- Encounter (Cyclizar) (v3.0.0)
+- Encounter (Orthworm) (v3.0.0)
+- Encounter (Glimmet) (v3.0.0)
+- Encounter (Greavard) (v3.0.0)
+- Encounter (Flamigo) (v3.0.0)
+- Encounter (Cetoddle) (v3.0.0)
+- Encounter (Veluza) (v3.0.0)
+- Encounter (Dondozo) (v3.0.0)
+- Encounter (Tatsugiri (Curly) (v3.0.0)
+- Encounter (Tatsugiri (Droopy) (v3.0.0)
+- Encounter (Tatsugiri (Stretchy) (v3.0.0)
+- Encounter (Frigibax) (v3.0.0)
+- Encounter (Poltchageist) (v3.0.0)
+- Force Shiny On (v3.0.0)
+- 100% Fast capture on (v3.0.0)
+- Items No decrease (On) - (V3.0.0)
+- Items No decrease (Off) - (V3.0.0)
+- Inf items when use (Off) - (V3.0.0)
+- 16x Shiny Chance
+- 32x Shiny Chance
+- Max BP
+- ♯ 1. Inf. HP
+
+</details>
+
+## 16E9D76755ED0948 (v2.0.2)
+
+Credits: OblivionReign
+
+<details><summary>673 cheats</summary>
+
+- 60FPS
+- Restore Code (Use after unchecking any cheats below)
+- ♯ 1. Inf. HP
+- ♯ 2 Inf. PP ★
+- ♯ 3. Enemy Cannot Act
+- ♯ 4. OHK
+- Disable Exp Share v2.0.2
+- 2x candy EXP (v2.0.2)
+- 4x candy EXP (v2.0.2)
+- 8x candy EXP (v2.0.2)
+- 16x candy EXP (v2.0.2)
+- 32x candy EXP (v2.0.2)
+- 100% Fast capture on(v2.0.2)
+- Tera Orb Recharges After Battle
+- Encounter Mod On (v2.0.2)
+- Default Encounter
+- Encounter Ditto
+- Encounter Default Form
+- Encounter Master Ball
+- Encounter Level 100
+- Force Shiny On (v2.0.2)
+- 4x Shiny Chance
+- Ability 1
+- Ability 2
+- Ability Hidden
+- 6IV On
+- (None) Hardy (2.0.1)
+- (+Atk, -Def) Lonely (2.0.1)
+- (+Atk, -Spd) Brave (2.0.1)
+- (+Atk, -SAtk) Adamant (2.0.1)
+- (+Atk, -SDef) Naughty (2.0.1)
+- (+Def, -Atk) Bold (2.0.1)
+- (None) Docile (2.0.1)
+- (+Def, -Spd) Relaxed (2.0.1)
+- (+Def, -SAtk) Impish (2.0.1)
+- (+Def, -SDef) Lax (2.0.1)
+- (+Spd, -Atk) Timid (2.0.1)
+- (+Spd, -Def) Hasty (2.0.1)
+- (None) Serious (2.0.1)
+- (+Spd, -SAtk) Jolly (2.0.1)
+- (+Spd, -SDef) Naive (2.0.1)
+- (+SAtk, -Atk) Modest (2.0.1)
+- (+SAtk, -Def) Mild (2.0.1)
+- (+SAtk, -Spd) Quiet (2.0.1)
+- (None) Bashful (2.0.1)
+- (+SAtk, -SDef) Rash (2.0.1)
+- (+SDef, -Atk) Calm (2.0.1)
+- (+SDef, -Def) Gentle (2.0.1)
+- (+SDef, -Spd) Sassy (2.0.1)
+- (+SDef, -SAtk) Careful (2.0.1)
+- (None) Quirky (2.0.1)
+- Ignore Evolve Condition (on) (v2.0.2)
+- 2nd split Ignore Evolve Condition  (on) (v2.0.2)
+- Destiny Knot inherits 6 IVs
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K Masuda Rolls
+- Items No decrease v2.0.2
+- Items 990 When Use
+- Enable IV Judge (on) (v2.0.2)
+- 60FPS v2.0.2
+- 60FPS EMU v2.0.2
+- Improved-Camera v2.0.2
+- Game Speed (L3+↑/↓ Speed Up/Down
+- 001 Sprigatito
+- 002 Floragato
+- 003 Meowscarada
+- 004 Fuecoco
+- 005 Crocalor
+- 006 Skeledirge
+- 007 Quaxly
+- 008 Quaxwell
+- 009 Quaquaval
+- 010 Lechonk
+- 011 Oinkologne
+- 012 Tarountula
+- 013 Spidops
+- 014 Nymble
+- 015 Lokix
+- 016 Hoppip
+- 017 Skiploom
+- 018 Jumpluff
+- 019 Fletchling
+- 020 Fletchinder
+- 021 Talonflame
+- 022 Pawmi
+- 023 Pawmo
+- 024 Pawmot
+- 025 Houndour
+- 026 Houndoom
+- 027 Yungoos
+- 028 Gumshoos
+- 029 Skwovet
+- 030 Greedent
+- 031 Sunkern
+- 032 Sunflora
+- 033 Kricketot
+- 034 Kricketune
+- 035 Scatterbug
+- 036 Spewpa
+- 037 Vivillon
+- 038 Combee
+- 039 Vespiquen
+- 040 Rookidee
+- 041 Corvisquire
+- 042 Corviknight
+- 043 Happiny
+- 044 Chansey
+- 045 Blissey
+- 046 Azurill
+- 047 Marill
+- 048 Azumarill
+- 049 Surskit
+- 050 Masquerain
+- 051 Buizel
+- 052 Floatzel
+- 053 Wooper
+- 054 Clodsire
+- 055 Psyduck
+- 056 Golduck
+- 057 Chewtle
+- 058 Drednaw
+- 059 Igglybuff
+- 060 Jigglypuff
+- 061 Wigglytuff
+- 062 Ralts
+- 063 Kirlia
+- 064 Gardevoir
+- 065 Gallade
+- 066 Drowzee
+- 067 Hypno
+- 068 Gastly
+- 069 Haunter
+- 070 Gengar
+- 071 Tandemaus
+- 072 Maushold
+- 073 Pichu
+- 074 Pikachu
+- 075 Raichu
+- 076 Fidough
+- 077 Dachsbun
+- 078 Slakoth
+- 079 Vigoroth
+- 080 Slaking
+- 081 Bounsweet
+- 082 Steenee
+- 083 Tsareena
+- 084 Smoliv
+- 085 Dolliv
+- 086 Arboliva
+- 087 Bonsly
+- 088 Sudowoodo
+- 089 Rockruff
+- 090 Lycanroc
+- 091 Rolycoly
+- 092 Carkol
+- 093 Coalossal
+- 094 Shinx
+- 095 Luxio
+- 096 Luxray
+- 097 Starly
+- 098 Staravia
+- 099 Staraptor
+- 100 Oricorio
+- 101 Mareep
+- 102 Flaaffy
+- 103 Ampharos
+- 104 Petilil
+- 105 Liligant
+- 105 Hisui Liligant
+- 106 Shroomish
+- 107 Breloom
+- 108 Applin
+- 109 Flapple
+- 110 Appletun
+- 111 Spoink
+- 112 Grumpig
+- 113 Squawkabilly
+- 114 Misdreavus
+- 115 Mismagius
+- 116 Makuhita
+- 117 Hariyama
+- 118 Crabrawler
+- 119 Crabominable
+- 120 Salandit
+- 121 Salazzle
+- 122 Phanpy
+- 123 Donphan
+- 124 Cufant
+- 125 Copperajah
+- 126 Gible
+- 127 Gabite
+- 128 Garchomp
+- 129 Nacli
+- 130 Naclstack
+- 131 Garganacl
+- 132 Wingull
+- 133 Pelipper
+- 134 Magikarp
+- 135 Gyarados
+- 136 Arrokuda
+- 137 Barraskewda
+- 138 Basculin
+- 139 Gulpin
+- 140 Swalot
+- 141 Meowth
+- 142 Persian
+- 143 Drifloon
+- 144 Drifblim
+- 145 Flabebe
+- 146 Floette
+- 147 Florges
+- 148 Diglett
+- 149 Dugtrio
+- 150 Torkoal
+- 151 Numel
+- 152 Camerupt
+- 153 Bronzor
+- 154 Bronzong
+- 155 Axew
+- 156 Fraxure
+- 157 Haxorus
+- 158 Mankey
+- 159 Primeape
+- 160 Annihilape
+- 161 Meditite
+- 162 Medicham
+- 163 Riolu
+- 164 Lucario
+- 165 Charcadet
+- 166 Armarouge
+- 167 Ceruledge
+- 168 Barboach
+- 169 Whiscash
+- 170 Tadbulb
+- 171 Bellibolt
+- 172 Goomy
+- 173 Sliggoo
+- 173 Sliggoo
+- 174 Goodra
+- 174 Hisui Goodra
+- 175 Croagunk
+- 176 Toxicroak
+- 177 Wattrel
+- 178 Kilowattrel
+- 179 Eevee
+- 180 Vaporeon
+- 181 Jolteon
+- 182 Flareon
+- 183 Espeon
+- 184 Umbreon
+- 185 Leafeon
+- 186 Glaceon
+- 187 Sylveon
+- 188 Dunsparce
+- 189 Dudunsparce
+- 190 Deerling
+- 191 Sawsbuck
+- 192 Girafarig
+- 193 Farigiraf
+- 194 Grimer
+- 195 Muk
+- 196 Maschiff
+- 197 Mabosstiff
+- 198 Toxel
+- 199 Toxtricity
+- 200 Dedenne
+- 201 Pachirisu
+- 202 Shroodle
+- 203 Grafaiai
+- 204 Stantler
+- 205 Foongus
+- 206 Amoonguss
+- 207 Voltorb
+- 207 Hisui Voltorb
+- 208 Electrode
+- 208 Hisui Electrode
+- 209 Magnemite
+- 210 Magneton
+- 211 Magnezone
+- 212 Ditto
+- 213 Growlithe
+- 213 Hisui Growlithe
+- 214 Arcanine
+- 214 Hisui Arcanine
+- 215 Teddiursa
+- 216 Ursaring
+- 217 Zangoose
+- 218 Seviper
+- 219 Swablu
+- 220 Altaria
+- 221 Skiddo
+- 222 Gogoat
+- 223 Tauros
+- 224 Litleo
+- 225 Pyroar
+- 226 Stunky
+- 227 Skuntank
+- 228 Zorua
+- 228 Hisui Zorua
+- 229 Zoroark
+- 229 Hisui Zoroark
+- 230 Sneasel
+- 230 Hisui Sneasel
+- 231 Weavile
+- 232 Murkrow
+- 233 Honchkrow
+- 234 Gothita
+- 235 Gothorita
+- 236 Gothitelle
+- 237 Sinistea
+- 238 Polteageist
+- 239 Mimikyu
+- 240 Klefki
+- 241 Indeedee
+- 242 Bramblin
+- 243 Brambleghast
+- 244 Toedscool
+- 245 Toedscruel
+- 246 Tropius
+- 247 Fomantis
+- 248 Lurantis
+- 249 Klawf
+- 250 Capsakid
+- 251 Scovillain
+- 252 Cacnea
+- 253 Cacturne
+- 254 Rellor
+- 255 Rabsca
+- 256 Venonat
+- 257 Venomoth
+- 258 Pineco
+- 259 Forretress
+- 260 Scyther
+- 261 Scizor
+- 262 Heracross
+- 263 Flittle
+- 264 Espathra
+- 265 Hippopotas
+- 266 Hippowdon
+- 267 Sandile
+- 268 Krokorok
+- 269 Krookodile
+- 270 Silicobra
+- 271 Sandaconda
+- 272 Mudbray
+- 273 Mudsdale
+- 274 Larvesta
+- 275 Volcarona
+- 276 Bagon
+- 277 Shelgon
+- 278 Salamence
+- 279 Tinkatink
+- 280 Tinkatuff
+- 281 Tinkaton
+- 282 Hatenna
+- 283 Hattrem
+- 284 Hatterene
+- 285 Impidimp
+- 286 Morgrem
+- 287 Grimmsnarl
+- 288 Wiglett
+- 289 Wugtrio
+- 290 Bombirdier
+- 291 Finizen
+- 292 Palafin
+- 293 Varoom
+- 294 Revavroom
+- 295 Cyclizar
+- 296 Orthworm
+- 297 Sableye
+- 298 Shuppet
+- 299 Banette
+- 300 Falinks
+- 301 Hawlucha
+- 302 Spiritomb
+- 303 Noibat
+- 304 Noivern
+- 305 Dreepy
+- 306 Drakloak
+- 307 Dragapult
+- 308 Glimmet
+- 309 Glimmora
+- 310 Rotom
+- 311 Greavard
+- 312 Houndstone
+- 313 Oranguru
+- 314 Passimian
+- 315 Komala
+- 316 Larvitar
+- 317 Pupitar
+- 318 Tyranitar
+- 319 Stonjourner
+- 320 Eiscue
+- 321 Pincurchin
+- 322 Sandygast
+- 323 Palossand
+- 324 Slowpoke
+- 325 Slowbro
+- 326 Slowking
+- 327 Shellos
+- 328 Gastrodon
+- 329 Shellder
+- 330 Cloyster
+- 331 Qwilfish
+- 331 Hisui Qwilfish
+- 332 Luvdisc
+- 333 Fineon
+- 334 Lumineon
+- 335 Bruxish
+- 336 Alomomola
+- 337 Skrelp
+- 338 Dragalge
+- 339 Clauncher
+- 340 Clawitzer
+- 341 Tynamo
+- 342 Elektrik
+- 343 Elektross
+- 344 Mareanie
+- 345 Toxapex
+- 346 Flamigo
+- 347 Dratini
+- 348 Dragonair
+- 349 Dragonite
+- 350 Snom
+- 351 Frosmoth
+- 352 Snover
+- 353 Abomasnow
+- 354 Delibird
+- 355 Cubchoo
+- 356 Beartic
+- 357 Snorunt
+- 358 Galie
+- 359 Froslass
+- 360 Cryogonal
+- 361 Cetoddle
+- 362 Cetitan
+- 363 Bergmite
+- 364 Avalugg
+- 364 Hisui Avalugg
+- 365 Rufflet
+- 366 Braviary
+- 366 Hisui Braviary
+- 367 Pawniard
+- 368 Bisharp
+- 369 Kingambit
+- 370 Deino
+- 371 Zweilous
+- 372 Hydreigon
+- 373 Veluza
+- 374 Dondozo
+- 375 Tatsugiri
+- 376 Great Tusk
+- 377 Scream Tail
+- 378 Brute Bonnet
+- 379 Flutter Mane
+- 380 Slither Wing
+- 381 Sandy Shocks
+- 382 Iron Treads
+- 383 Iron Bundle
+- 384 Iron Hands
+- 385 Iron Jugulis
+- 386 Iron Moth
+- 387 Iron Thorns
+- 388 Frigibax
+- 389 Arctibax
+- 390 Baxcalibur
+- 391 Gimmighoul
+- 392 Gholdengo
+- 393 Wo-Chien
+- 394 Chien-Pao
+- 395 Ting-Lu
+- 396 Chi-Yu
+- 397 Roaring Moon
+- 398 Iron Valiant
+- 399 Koraidon
+- 400 Miraidon
+- 980 Pokemon Walking Wake
+- 987 Pokemon Iron Leaves
+- Encounter Pokemon 4\# Charmander
+- Encounter Pokemon 5\# Charmeleon
+- Encounter Pokemon 6\# Charizard
+- Encounter Pokemon 144\# Articuno
+- Encounter Pokemon 145\# Zapdos
+- Encounter Pokemon 146\# Moltres
+- Encounter Pokemon 150\# Mewtwo
+- Encounter Pokemon 151\# Mew
+- Encounter Pokemon 155\# Cyndaquil
+- Encounter Pokemon 156\# Quilava
+- Encounter Pokemon 157\# Typhlosion
+- Encounter Pokemon 157\# Hisui Typhlosion
+- Encounter Pokemon 195\# Quagsire
+- Encounter Pokemon 382\# Kyogre
+- Encounter Pokemon 383\# Groudon
+- Encounter Pokemon 384\# Rayquaza
+- Encounter Pokemon 480\# Uxie
+- Encounter Pokemon 481\# Mesprit
+- Encounter Pokemon 482\# Azelf
+- Encounter Pokemon 483\# Dialga
+- Encounter Pokemon 483\# Hisui Dialga
+- Encounter Pokemon 484\# Palkia
+- Encounter Pokemon 484\# Hisui Palkia
+- Encounter Pokemon 485\# Heatran
+- Encounter Pokemon 487\# Giratina
+- Encounter Pokemon 488\# Cresselia
+- Encounter Pokemon 493\# Arceus
+- Encounter Pokemon 501\# Oshawott
+- Encounter Pokemon 502\# Dewott
+- Encounter Pokemon 503\# Samurott
+- Encounter Pokemon 503\# Hisui Samurott
+- Encounter Pokemon 641\# Tornadus
+- Encounter Pokemon 642\# Thundurus
+- Encounter Pokemon 643\# Landorus
+- Encounter Pokemon 648\# Meloetta
+- Encounter Pokemon 650\# Chespin
+- Encounter Pokemon 651\# Quilladin
+- Encounter Pokemon 652\# Chesnaught
+- Encounter Pokemon 653\# Fennekin
+- Encounter Pokemon 654\# Braixen
+- Encounter Pokemon 655\# Delphox
+- Encounter Pokemon 656\# Froakie
+- Encounter Pokemon 657\# Frogadier
+- Encounter Pokemon 658\# Greninja
+- Encounter Pokemon 703\# Carbink
+- Encounter Pokemon 719\# Diancie
+- Encounter Pokemon 720\# Hoopa
+- Encounter Pokemon 721\# Volcanion
+- Encounter Pokemon 722\# Rowlet
+- Encounter Pokemon 723\# Dartrix
+- Encounter Pokemon 724\# Decidueye
+- Encounter Pokemon 724\# Hisui Decidueye
+- Encounter Pokemon 801\# Magearna
+- Encounter Pokemon 810\# Grookey
+- Encounter Pokemon 811\# Thwackey
+- Encounter Pokemon 812\# Rillaboom
+- Encounter Pokemon 813\# Scorbunny
+- Encounter Pokemon 814\# Raboot
+- Encounter Pokemon 815\# Cinderace
+- Encounter Pokemon 816\# Sobble
+- Encounter Pokemon 817\# Drizzile
+- Encounter Pokemon 818\# Inteleon
+- Encounter Pokemon 863\# Perrserker
+- Encounter Pokemon 888\# Zacian
+- Encounter Pokemon 889\# Zamazenta
+- Encounter Pokemon 890\# Eternatus
+- Encounter Pokemon 891\# Kubfu
+- Encounter Pokemon 892\# Urshifu
+- Encounter Pokemon 893\# Zarude
+- Encounter Pokemon 894\# Regieleki
+- Encounter Pokemon 895\# Regidrago
+- Encounter Pokemon 896\# Glastrier
+- Encounter Pokemon 897\# Spectrier
+- Encounter Pokemon 898\# Calyrex
+- Encounter Pokemon 899\# Wyrdeer
+- Encounter Pokemon 900\# Kleavor
+- Encounter Pokemon 901\# Ursaluna
+- Encounter Pokemon 902\# Basculegion
+- Encounter Pokemon 903\# Sneasler
+- Encounter Pokemon 904\# Overqwill
+- Encounter Pokemon 905\# Enamorus
+- Encounter Pokemon 906\# Sprigatito
+- Encounter Pokemon 907\# Floragato
+- Encounter Pokemon 908\# Meowscarada
+- Encounter Pokemon 909\# Fuecoco
+- Encounter Pokemon 910\# Crocalor
+- Encounter Pokemon 911\# Skeledirge
+- Encounter Pokemon 912\# Quaxly
+- Encounter Pokemon 913\# Quaxwell
+- Encounter Pokemon 914\# Quaquaval
+- Encounter Pokemon 915\# Lechonk
+- Encounter Pokemon 916\# Oinkologne
+- Encounter Pokemon 917\# Dudunsparce
+- Encounter Pokemon 918\# Tarountula
+- Encounter Pokemon 919\# Spidops
+- Encounter Pokemon 920\# Nymble
+- Encounter Pokemon 921\# Lokix
+- Encounter Pokemon 922\# Rellor
+- Encounter Pokemon 923\# Rabsca
+- Encounter Pokemon 924\# Greavard
+- Encounter Pokemon 925\# Houndstone
+- Encounter Pokemon 926\# Flittle
+- Encounter Pokemon 927\# Espathra
+- Encounter Pokemon 928\# Farigiraf
+- Encounter Pokemon 929\# Wiglett
+- Encounter Pokemon 930\# Wugtrio
+- Encounter Pokemon 931\# Dondozo
+- Encounter Pokemon 932\# Veluza
+- Encounter Pokemon 933\# Finizen
+- Encounter Pokemon 934\# Palafin
+- Encounter Pokemon 935\# Smoliv
+- Encounter Pokemon 936\# Dolliv
+- Encounter Pokemon 937\# Arboliva
+- Encounter Pokemon 938\# Capsakid
+- Encounter Pokemon 939\# Scovillain
+- Encounter Pokemon 940\# Tadbulb
+- Encounter Pokemon 941\# Bellibolt
+- Encounter Pokemon 942\# Varoom
+- Encounter Pokemon 943\# Revavroom
+- Encounter Pokemon 944\# Orthworm
+- Encounter Pokemon 945\# Tandemaus
+- Encounter Pokemon 946\# Maushold
+- Encounter Pokemon 947\# Cetoddle
+- Encounter Pokemon 948\# Cetitan
+- Encounter Pokemon 949\# Frigibax
+- Encounter Pokemon 950\# Arctibax
+- Encounter Pokemon 951\# Baxcalibur
+- Encounter Pokemon 952\# Tatsugiri
+- Encounter Pokemon 953\# Cyclizar
+- Encounter Pokemon 954\# Pawmi
+- Encounter Pokemon 955\# Pawmo
+- Encounter Pokemon 956\# Pawmot
+- Encounter Pokemon 957\# Wattrel
+- Encounter Pokemon 958\# Kilowattrel
+- Encounter Pokemon 959\# Bombirdier
+- Encounter Pokemon 960\# Squawkabilly
+- Encounter Pokemon 961\# Flamigo
+- Encounter Pokemon 962\# Klawf
+- Encounter Pokemon 963\# Nacli
+- Encounter Pokemon 964\# Naclstack
+- Encounter Pokemon 965\# Garganacl
+- Encounter Pokemon 966\# Glimmet
+- Encounter Pokemon 967\# Glimmora
+- Encounter Pokemon 968\# Shroodle
+- Encounter Pokemon 969\# Grafaiai
+- Encounter Pokemon 970\# Fidough
+- Encounter Pokemon 971\# Dachsbun
+- Encounter Pokemon 972\# Maschiff
+- Encounter Pokemon 973\# Mabosstiff
+- Encounter Pokemon 974\# Bramblin
+- Encounter Pokemon 975\# Brambleghast
+- Encounter Pokemon 976\# Gimmighoul
+- Encounter Pokemon 977\# Gholdengo
+- Encounter Pokemon 978\# Great Tusk
+- Encounter Pokemon 979\# Brute Bonnet
+- Encounter Pokemon 981\# Sandy Shocks
+- Encounter Pokemon 982\# Scream Tail
+- Encounter Pokemon 983\# Flutter Mane
+- Encounter Pokemon 984\# Slither Wing
+- Encounter Pokemon 985\# Roaring Moon
+- Encounter Pokemon 986\# Iron Treads
+- Encounter Pokemon 988\# Iron Moth
+- Encounter Pokemon 989\# Iron Hands
+- Encounter Pokemon 990\# Iron Jugulis
+- Encounter Pokemon 991\# Iron Thorns
+- Encounter Pokemon 992\# Iron Bundle
+- Encounter Pokemon 993\# Iron Valiant
+- Encounter Pokemon 994\# Ting-Lu
+- Encounter Pokemon 995\# Chien-Pao
+- Encounter Pokemon 996\# Wo-Chien
+- Encounter Pokemon 997\# Chi-Yu
+- Encounter Pokemon 998\# Koraidon
+- Encounter Pokemon 999\# Miraidon
+- Encounter Pokemon 1000\# Tinkatink
+- Encounter Pokemon 1001\# Tinkatuff
+- Encounter Pokemon 1002\# Tinkaton
+- Encounter Pokemon 1003\# Charcadet
+- Encounter Pokemon 1004\# Armarouge
+- Encounter Pokemon 1005\# Ceruledge
+- Encounter Pokemon 1006\# Toedscool
+- Encounter Pokemon 1007\# Toedscruel
+- Encounter Pokemon 1008\# Kingambit
+- Encounter Pokemon 1009\# Clodsire
+- Encounter Pokemon 1010\# Annihilape
+- Encounter Pokemon Walking Wake
+- Encounter Pokemon Iron Leaves
+- Encounter Pokemon Ogerpon
+- Encounter Pokemon Dipplin
+- Encounter Pokemon Okidogi
+- Encounter Pokemon Munkidori
+- Encounter Pokemon Fezandipiti
+- Encounter Pokemon Poltchageist
+- Encounter Pokemon Sinistcha
+- Encounter Pokemon Bloodmoon Ursa
+
+</details>
+
+## B4CAFC49EF25A6D5 (v2.0.1)
+
+Credits: albo87
+
+<details><summary>697 cheats</summary>
+
+- 60FPS
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- ♯ 1. Inf. Health
+- ♯ 2a Inf. PP ★
+- ♯ 2b Inf. PP (Enemy Cannot Perform Moves)
+- ♯ 3. OHK
+- ♯ 4a Damage Multiplier (3x) ★
+- ♯ 4b Damage Multiplier (5x)
+- ♯ 4c Damage Multiplier (8x)
+- Disable Exp Share v2.0.1
+- 2x candy EXP (v2.0.1)
+- 4x candy EXP (v2.0.1)
+- 8x candy EXP (v2.0.1)
+- 16x candy EXP (v2.0.1)
+- 32x candy EXP (v2.0.1)
+- 100% Fast capture on(v2.0.1)
+- Tera Orb Recharges After Battle
+- Encounter Mod On (v2.0.1)
+- Encounter Ditto
+- Encounter Default Form
+- Encounter Master Ball
+- Encounter Level 100
+- Force Shiny On (v2.0.1)
+- 4x Shiny Chance
+- Ability 1
+- Ability 2
+- Ability Hidden
+- 6IV On
+- (None) Hardy (2.0.1)
+- (+Atk, -Def) Lonely (2.0.1)
+- (+Atk, -Spd) Brave (2.0.1)
+- (+Atk, -SAtk) Adamant (2.0.1)
+- (+Atk, -SDef) Naughty (2.0.1)
+- (+Def, -Atk) Bold (2.0.1)
+- (None) Docile (2.0.1)
+- (+Def, -Spd) Relaxed (2.0.1)
+- (+Def, -SAtk) Impish (2.0.1)
+- (+Def, -SDef) Lax (2.0.1)
+- (+Spd, -Atk) Timid (2.0.1)
+- (+Spd, -Def) Hasty (2.0.1)
+- (None) Serious (2.0.1)
+- (+Spd, -SAtk) Jolly (2.0.1)
+- (+Spd, -SDef) Naive (2.0.1)
+- (+SAtk, -Atk) Modest (2.0.1)
+- (+SAtk, -Def) Mild (2.0.1)
+- (+SAtk, -Spd) Quiet (2.0.1)
+- (None) Bashful (2.0.1)
+- (+SAtk, -SDef) Rash (2.0.1)
+- (+SDef, -Atk) Calm (2.0.1)
+- (+SDef, -Def) Gentle (2.0.1)
+- (+SDef, -Spd) Sassy (2.0.1)
+- (+SDef, -SAtk) Careful (2.0.1)
+- (None) Quirky (2.0.1)
+- Ignore Evolve Condition (on) (v2.0.1)
+- 2nd split Ignore Evolve Condition  (on) (v2.0.1)
+- Destiny Knot inherits 6 IVs
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K Masuda Rolls
+- Items No decrease v2.0.1
+- Items 990 When Use
+- Enable IV Judge (on) (v2.0.1)
+- 60FPS v2.0.1
+- 60FPS EMU v2.0.1
+- Improved-Camera v2.0.1
+- Game Speed (L3+↑/↓ Speed Up/Down
+- 001 Sprigatito
+- 002 Floragato
+- 003 Meowscarada
+- 004 Fuecoco
+- 005 Crocalor
+- 006 Skeledirge
+- 007 Quaxly
+- 008 Quaxwell
+- 009 Quaquaval
+- 010 Lechonk
+- 011 Oinkologne
+- 012 Tarountula
+- 013 Spidops
+- 014 Nymble
+- 015 Lokix
+- 016 Hoppip
+- 017 Skiploom
+- 018 Jumpluff
+- 019 Fletchling
+- 020 Fletchinder
+- 021 Talonflame
+- 022 Pawmi
+- 023 Pawmo
+- 024 Pawmot
+- 025 Houndour
+- 026 Houndoom
+- 027 Yungoos
+- 028 Gumshoos
+- 029 Skwovet
+- 030 Greedent
+- 031 Sunkern
+- 032 Sunflora
+- 033 Kricketot
+- 034 Kricketune
+- 035 Scatterbug
+- 036 Spewpa
+- 037 Vivillon
+- 038 Combee
+- 039 Vespiquen
+- 040 Rookidee
+- 041 Corvisquire
+- 042 Corviknight
+- 043 Happiny
+- 044 Chansey
+- 045 Blissey
+- 046 Azurill
+- 047 Marill
+- 048 Azumarill
+- 049 Surskit
+- 050 Masquerain
+- 051 Buizel
+- 052 Floatzel
+- 053 Wooper
+- 054 Clodsire
+- 055 Psyduck
+- 056 Golduck
+- 057 Chewtle
+- 058 Drednaw
+- 059 Igglybuff
+- 060 Jigglypuff
+- 061 Wigglytuff
+- 062 Ralts
+- 063 Kirlia
+- 064 Gardevoir
+- 065 Gallade
+- 066 Drowzee
+- 067 Hypno
+- 068 Gastly
+- 069 Haunter
+- 070 Gengar
+- 071 Tandemaus
+- 072 Maushold
+- 073 Pichu
+- 074 Pikachu
+- 075 Raichu
+- 076 Fidough
+- 077 Dachsbun
+- 078 Slakoth
+- 079 Vigoroth
+- 080 Slaking
+- 081 Bounsweet
+- 082 Steenee
+- 083 Tsareena
+- 084 Smoliv
+- 085 Dolliv
+- 086 Arboliva
+- 087 Bonsly
+- 088 Sudowoodo
+- 089 Rockruff
+- 090 Lycanroc
+- 091 Rolycoly
+- 092 Carkol
+- 093 Coalossal
+- 094 Shinx
+- 095 Luxio
+- 096 Luxray
+- 097 Starly
+- 098 Staravia
+- 099 Staraptor
+- 100 Oricorio
+- 101 Mareep
+- 102 Flaaffy
+- 103 Ampharos
+- 104 Petilil
+- 105 Liligant
+- 105 Hisui Liligant
+- 106 Shroomish
+- 107 Breloom
+- 108 Applin
+- 109 Flapple
+- 110 Appletun
+- 111 Spoink
+- 112 Grumpig
+- 113 Squawkabilly
+- 114 Misdreavus
+- 115 Mismagius
+- 116 Makuhita
+- 117 Hariyama
+- 118 Crabrawler
+- 119 Crabominable
+- 120 Salandit
+- 121 Salazzle
+- 122 Phanpy
+- 123 Donphan
+- 124 Cufant
+- 125 Copperajah
+- 126 Gible
+- 127 Gabite
+- 128 Garchomp
+- 129 Nacli
+- 130 Naclstack
+- 131 Garganacl
+- 132 Wingull
+- 133 Pelipper
+- 134 Magikarp
+- 135 Gyarados
+- 136 Arrokuda
+- 137 Barraskewda
+- 138 Basculin
+- 139 Gulpin
+- 140 Swalot
+- 141 Meowth
+- 142 Persian
+- 143 Drifloon
+- 144 Drifblim
+- 145 Flabebe
+- 146 Floette
+- 147 Florges
+- 148 Diglett
+- 149 Dugtrio
+- 150 Torkoal
+- 151 Numel
+- 152 Camerupt
+- 153 Bronzor
+- 154 Bronzong
+- 155 Axew
+- 156 Fraxure
+- 157 Haxorus
+- 158 Mankey
+- 159 Primeape
+- 160 Annihilape
+- 161 Meditite
+- 162 Medicham
+- 163 Riolu
+- 164 Lucario
+- 165 Charcadet
+- 166 Armarouge
+- 167 Ceruledge
+- 168 Barboach
+- 169 Whiscash
+- 170 Tadbulb
+- 171 Bellibolt
+- 172 Goomy
+- 173 Sliggoo
+- 173 Sliggoo
+- 174 Goodra
+- 174 Hisui Goodra
+- 175 Croagunk
+- 176 Toxicroak
+- 177 Wattrel
+- 178 Kilowattrel
+- 179 Eevee
+- 180 Vaporeon
+- 181 Jolteon
+- 182 Flareon
+- 183 Espeon
+- 184 Umbreon
+- 185 Leafeon
+- 186 Glaceon
+- 187 Sylveon
+- 188 Dunsparce
+- 189 Dudunsparce
+- 190 Deerling
+- 191 Sawsbuck
+- 192 Girafarig
+- 193 Farigiraf
+- 194 Grimer
+- 195 Muk
+- 196 Maschiff
+- 197 Mabosstiff
+- 198 Toxel
+- 199 Toxtricity
+- 200 Dedenne
+- 201 Pachirisu
+- 202 Shroodle
+- 203 Grafaiai
+- 204 Stantler
+- 205 Foongus
+- 206 Amoonguss
+- 207 Voltorb
+- 207 Hisui Voltorb
+- 208 Electrode
+- 208 Hisui Electrode
+- 209 Magnemite
+- 210 Magneton
+- 211 Magnezone
+- 212 Ditto
+- 213 Growlithe
+- 213 Hisui Growlithe
+- 214 Arcanine
+- 214 Hisui Arcanine
+- 215 Teddiursa
+- 216 Ursaring
+- 217 Zangoose
+- 218 Seviper
+- 219 Swablu
+- 220 Altaria
+- 221 Skiddo
+- 222 Gogoat
+- 223 Tauros
+- 224 Litleo
+- 225 Pyroar
+- 226 Stunky
+- 227 Skuntank
+- 228 Zorua
+- 228 Hisui Zorua
+- 229 Zoroark
+- 229 Hisui Zoroark
+- 230 Sneasel
+- 230 Hisui Sneasel
+- 231 Weavile
+- 232 Murkrow
+- 233 Honchkrow
+- 234 Gothita
+- 235 Gothorita
+- 236 Gothitelle
+- 237 Sinistea
+- 238 Polteageist
+- 239 Mimikyu
+- 240 Klefki
+- 241 Indeedee
+- 242 Bramblin
+- 243 Brambleghast
+- 244 Toedscool
+- 245 Toedscruel
+- 246 Tropius
+- 247 Fomantis
+- 248 Lurantis
+- 249 Klawf
+- 250 Capsakid
+- 251 Scovillain
+- 252 Cacnea
+- 253 Cacturne
+- 254 Rellor
+- 255 Rabsca
+- 256 Venonat
+- 257 Venomoth
+- 258 Pineco
+- 259 Forretress
+- 260 Scyther
+- 261 Scizor
+- 262 Heracross
+- 263 Flittle
+- 264 Espathra
+- 265 Hippopotas
+- 266 Hippowdon
+- 267 Sandile
+- 268 Krokorok
+- 269 Krookodile
+- 270 Silicobra
+- 271 Sandaconda
+- 272 Mudbray
+- 273 Mudsdale
+- 274 Larvesta
+- 275 Volcarona
+- 276 Bagon
+- 277 Shelgon
+- 278 Salamence
+- 279 Tinkatink
+- 280 Tinkatuff
+- 281 Tinkaton
+- 282 Hatenna
+- 283 Hattrem
+- 284 Hatterene
+- 285 Impidimp
+- 286 Morgrem
+- 287 Grimmsnarl
+- 288 Wiglett
+- 289 Wugtrio
+- 290 Bombirdier
+- 291 Finizen
+- 292 Palafin
+- 293 Varoom
+- 294 Revavroom
+- 295 Cyclizar
+- 296 Orthworm
+- 297 Sableye
+- 298 Shuppet
+- 299 Banette
+- 300 Falinks
+- 301 Hawlucha
+- 302 Spiritomb
+- 303 Noibat
+- 304 Noivern
+- 305 Dreepy
+- 306 Drakloak
+- 307 Dragapult
+- 308 Glimmet
+- 309 Glimmora
+- 310 Rotom
+- 311 Greavard
+- 312 Houndstone
+- 313 Oranguru
+- 314 Passimian
+- 315 Komala
+- 316 Larvitar
+- 317 Pupitar
+- 318 Tyranitar
+- 319 Stonjourner
+- 320 Eiscue
+- 321 Pincurchin
+- 322 Sandygast
+- 323 Palossand
+- 324 Slowpoke
+- 325 Slowbro
+- 326 Slowking
+- 327 Shellos
+- 328 Gastrodon
+- 329 Shellder
+- 330 Cloyster
+- 331 Qwilfish
+- 331 Hisui Qwilfish
+- 332 Luvdisc
+- 333 Fineon
+- 334 Lumineon
+- 335 Bruxish
+- 336 Alomomola
+- 337 Skrelp
+- 338 Dragalge
+- 339 Clauncher
+- 340 Clawitzer
+- 341 Tynamo
+- 342 Elektrik
+- 343 Elektross
+- 344 Mareanie
+- 345 Toxapex
+- 346 Flamigo
+- 347 Dratini
+- 348 Dragonair
+- 349 Dragonite
+- 350 Snom
+- 351 Frosmoth
+- 352 Snover
+- 353 Abomasnow
+- 354 Delibird
+- 355 Cubchoo
+- 356 Beartic
+- 357 Snorunt
+- 358 Galie
+- 359 Froslass
+- 360 Cryogonal
+- 361 Cetoddle
+- 362 Cetitan
+- 363 Bergmite
+- 364 Avalugg
+- 364 Hisui Avalugg
+- 365 Rufflet
+- 366 Braviary
+- 366 Hisui Braviary
+- 367 Pawniard
+- 368 Bisharp
+- 369 Kingambit
+- 370 Deino
+- 371 Zweilous
+- 372 Hydreigon
+- 373 Veluza
+- 374 Dondozo
+- 375 Tatsugiri
+- 376 Great Tusk
+- 377 Scream Tail
+- 378 Brute Bonnet
+- 379 Flutter Mane
+- 380 Slither Wing
+- 381 Sandy Shocks
+- 382 Iron Treads
+- 383 Iron Bundle
+- 384 Iron Hands
+- 385 Iron Jugulis
+- 386 Iron Moth
+- 387 Iron Thorns
+- 388 Frigibax
+- 389 Arctibax
+- 390 Baxcalibur
+- 391 Gimmighoul
+- 392 Gholdengo
+- 393 Wo-Chien
+- 394 Chien-Pao
+- 395 Ting-Lu
+- 396 Chi-Yu
+- 397 Roaring Moon
+- 398 Iron Valiant
+- 399 Koraidon
+- 400 Miraidon
+- 980 Pokemon Walking Wake
+- 987 Pokemon Iron Leaves
+- Encounter Pokemon 4\# Charmander
+- Encounter Pokemon 5\# Charmeleon
+- Encounter Pokemon 6\# Charizard
+- Encounter Pokemon 144\# Articuno
+- Encounter Pokemon 145\# Zapdos
+- Encounter Pokemon 146\# Moltres
+- Encounter Pokemon 150\# Mewtwo
+- Encounter Pokemon 151\# Mew
+- Encounter Pokemon 155\# Cyndaquil
+- Encounter Pokemon 156\# Quilava
+- Encounter Pokemon 157\# Typhlosion
+- Encounter Pokemon 157\# Hisui Typhlosion
+- Encounter Pokemon 195\# Quagsire
+- Encounter Pokemon 382\# Kyogre
+- Encounter Pokemon 383\# Groudon
+- Encounter Pokemon 384\# Rayquaza
+- Encounter Pokemon 480\# Uxie
+- Encounter Pokemon 481\# Mesprit
+- Encounter Pokemon 482\# Azelf
+- Encounter Pokemon 483\# Dialga
+- Encounter Pokemon 483\# Hisui Dialga
+- Encounter Pokemon 484\# Palkia
+- Encounter Pokemon 484\# Hisui Palkia
+- Encounter Pokemon 485\# Heatran
+- Encounter Pokemon 487\# Giratina
+- Encounter Pokemon 488\# Cresselia
+- Encounter Pokemon 493\# Arceus
+- Encounter Pokemon 501\# Oshawott
+- Encounter Pokemon 502\# Dewott
+- Encounter Pokemon 503\# Samurott
+- Encounter Pokemon 503\# Hisui Samurott
+- Encounter Pokemon 641\# Tornadus
+- Encounter Pokemon 642\# Thundurus
+- Encounter Pokemon 643\# Landorus
+- Encounter Pokemon 648\# Meloetta
+- Encounter Pokemon 650\# Chespin
+- Encounter Pokemon 651\# Quilladin
+- Encounter Pokemon 652\# Chesnaught
+- Encounter Pokemon 653\# Fennekin
+- Encounter Pokemon 654\# Braixen
+- Encounter Pokemon 655\# Delphox
+- Encounter Pokemon 656\# Froakie
+- Encounter Pokemon 657\# Frogadier
+- Encounter Pokemon 658\# Greninja
+- Encounter Pokemon 703\# Carbink
+- Encounter Pokemon 719\# Diancie
+- Encounter Pokemon 720\# Hoopa
+- Encounter Pokemon 721\# Volcanion
+- Encounter Pokemon 722\# Rowlet
+- Encounter Pokemon 723\# Dartrix
+- Encounter Pokemon 724\# Decidueye
+- Encounter Pokemon 724\# Hisui Decidueye
+- Encounter Pokemon 801\# Magearna
+- Encounter Pokemon 810\# Grookey
+- Encounter Pokemon 811\# Thwackey
+- Encounter Pokemon 812\# Rillaboom
+- Encounter Pokemon 813\# Scorbunny
+- Encounter Pokemon 814\# Raboot
+- Encounter Pokemon 815\# Cinderace
+- Encounter Pokemon 816\# Sobble
+- Encounter Pokemon 817\# Drizzile
+- Encounter Pokemon 818\# Inteleon
+- Encounter Pokemon 863\# Perrserker
+- Encounter Pokemon 888\# Zacian
+- Encounter Pokemon 889\# Zamazenta
+- Encounter Pokemon 890\# Eternatus
+- Encounter Pokemon 891\# Kubfu
+- Encounter Pokemon 892\# Urshifu
+- Encounter Pokemon 893\# Zarude
+- Encounter Pokemon 894\# Regieleki
+- Encounter Pokemon 895\# Regidrago
+- Encounter Pokemon 896\# Glastrier
+- Encounter Pokemon 897\# Spectrier
+- Encounter Pokemon 898\# Calyrex
+- Encounter Pokemon 899\# Wyrdeer
+- Encounter Pokemon 900\# Kleavor
+- Encounter Pokemon 901\# Ursaluna
+- Encounter Pokemon 902\# Basculegion
+- Encounter Pokemon 903\# Sneasler
+- Encounter Pokemon 904\# Overqwill
+- Encounter Pokemon 905\# Enamorus
+- Encounter Pokemon 906\# Sprigatito
+- Encounter Pokemon 907\# Floragato
+- Encounter Pokemon 908\# Meowscarada
+- Encounter Pokemon 909\# Fuecoco
+- Encounter Pokemon 910\# Crocalor
+- Encounter Pokemon 911\# Skeledirge
+- Encounter Pokemon 912\# Quaxly
+- Encounter Pokemon 913\# Quaxwell
+- Encounter Pokemon 914\# Quaquaval
+- Encounter Pokemon 915\# Lechonk
+- Encounter Pokemon 916\# Oinkologne
+- Encounter Pokemon 917\# Dudunsparce
+- Encounter Pokemon 918\# Tarountula
+- Encounter Pokemon 919\# Spidops
+- Encounter Pokemon 920\# Nymble
+- Encounter Pokemon 921\# Lokix
+- Encounter Pokemon 922\# Rellor
+- Encounter Pokemon 923\# Rabsca
+- Encounter Pokemon 924\# Greavard
+- Encounter Pokemon 925\# Houndstone
+- Encounter Pokemon 926\# Flittle
+- Encounter Pokemon 927\# Espathra
+- Encounter Pokemon 928\# Farigiraf
+- Encounter Pokemon 929\# Wiglett
+- Encounter Pokemon 930\# Wugtrio
+- Encounter Pokemon 931\# Dondozo
+- Encounter Pokemon 932\# Veluza
+- Encounter Pokemon 933\# Finizen
+- Encounter Pokemon 934\# Palafin
+- Encounter Pokemon 935\# Smoliv
+- Encounter Pokemon 936\# Dolliv
+- Encounter Pokemon 937\# Arboliva
+- Encounter Pokemon 938\# Capsakid
+- Encounter Pokemon 939\# Scovillain
+- Encounter Pokemon 940\# Tadbulb
+- Encounter Pokemon 941\# Bellibolt
+- Encounter Pokemon 942\# Varoom
+- Encounter Pokemon 943\# Revavroom
+- Encounter Pokemon 944\# Orthworm
+- Encounter Pokemon 945\# Tandemaus
+- Encounter Pokemon 946\# Maushold
+- Encounter Pokemon 947\# Cetoddle
+- Encounter Pokemon 948\# Cetitan
+- Encounter Pokemon 949\# Frigibax
+- Encounter Pokemon 950\# Arctibax
+- Encounter Pokemon 951\# Baxcalibur
+- Encounter Pokemon 952\# Tatsugiri
+- Encounter Pokemon 953\# Cyclizar
+- Encounter Pokemon 954\# Pawmi
+- Encounter Pokemon 955\# Pawmo
+- Encounter Pokemon 956\# Pawmot
+- Encounter Pokemon 957\# Wattrel
+- Encounter Pokemon 958\# Kilowattrel
+- Encounter Pokemon 959\# Bombirdier
+- Encounter Pokemon 960\# Squawkabilly
+- Encounter Pokemon 961\# Flamigo
+- Encounter Pokemon 962\# Klawf
+- Encounter Pokemon 963\# Nacli
+- Encounter Pokemon 964\# Naclstack
+- Encounter Pokemon 965\# Garganacl
+- Encounter Pokemon 966\# Glimmet
+- Encounter Pokemon 967\# Glimmora
+- Encounter Pokemon 968\# Shroodle
+- Encounter Pokemon 969\# Grafaiai
+- Encounter Pokemon 970\# Fidough
+- Encounter Pokemon 971\# Dachsbun
+- Encounter Pokemon 972\# Maschiff
+- Encounter Pokemon 973\# Mabosstiff
+- Encounter Pokemon 974\# Bramblin
+- Encounter Pokemon 975\# Brambleghast
+- Encounter Pokemon 976\# Gimmighoul
+- Encounter Pokemon 977\# Gholdengo
+- Encounter Pokemon 978\# Great Tusk
+- Encounter Pokemon 979\# Brute Bonnet
+- Encounter Pokemon 981\# Sandy Shocks
+- Encounter Pokemon 982\# Scream Tail
+- Encounter Pokemon 983\# Flutter Mane
+- Encounter Pokemon 984\# Slither Wing
+- Encounter Pokemon 985\# Roaring Moon
+- Encounter Pokemon 986\# Iron Treads
+- Encounter Pokemon 988\# Iron Moth
+- Encounter Pokemon 989\# Iron Hands
+- Encounter Pokemon 990\# Iron Jugulis
+- Encounter Pokemon 991\# Iron Thorns
+- Encounter Pokemon 992\# Iron Bundle
+- Encounter Pokemon 993\# Iron Valiant
+- Encounter Pokemon 994\# Ting-Lu
+- Encounter Pokemon 995\# Chien-Pao
+- Encounter Pokemon 996\# Wo-Chien
+- Encounter Pokemon 997\# Chi-Yu
+- Encounter Pokemon 998\# Koraidon
+- Encounter Pokemon 999\# Miraidon
+- Encounter Pokemon 1000\# Tinkatink
+- Encounter Pokemon 1001\# Tinkatuff
+- Encounter Pokemon 1002\# Tinkaton
+- Encounter Pokemon 1003\# Charcadet
+- Encounter Pokemon 1004\# Armarouge
+- Encounter Pokemon 1005\# Ceruledge
+- Encounter Pokemon 1006\# Toedscool
+- Encounter Pokemon 1007\# Toedscruel
+- Encounter Pokemon 1008\# Kingambit
+- Encounter Pokemon 1009\# Clodsire
+- Encounter Pokemon 1010\# Annihilape
+- Encounter Pokemon Walking Wake
+- Encounter Pokemon Iron Leaves
+- Encounter Pokemon Ogerpon
+- Encounter Pokemon Dipplin
+- Encounter Pokemon Okidogi
+- Encounter Pokemon Munkidori
+- Encounter Pokemon Fezandipiti
+- Encounter Pokemon Poltchageist
+- Encounter Pokemon Sinistcha
+- Encounter Pokemon Bloodmoon Ursa
+- Restore Code (Use after unchecking any cheats below)
+- ♯ 2 Inf. PP (Enemy Cannot Perform Moves)
+- Disable Exp Share(off) v2.0.1
+- Default EXP (v2.0.1)
+- 100% Fast capture off(v2.0.1)
+- Disable Tera Orb Code
+- Encounter Mod Off (v2.0.1)
+- Encounter Eevee
+- Force Shiny Off (v2.0.1)
+- 4x Shiny Off
+- Ability Off
+- 6IV Off
+- Nature Off (2.0.1)
+- Ignore Evolve Condition (off) (v2.0.1)
+- 2nd split off Ignore Evolve Condition  (off) (v2.0.1)
+- Destiny Knot inherits 6 IVs off
+- Egg Rolls Off
+- Items No Decrease Off
+- Inf Items When Use (off)
+- Enable IV Judge (off) (v2.0.1)
+- 30FPS v2.0.1
+
+</details>
+
+## 268D5164C2AE5607 (v1.3.2)
+
+Credits: PANDA
+
+<details><summary>685 cheats</summary>
+
+- 60FPS
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- ♯ 1. Inf. Health
+- ♯ 2a Inf. PP ★
+- ♯ 2b Inf. PP (Enemy Cannot Perform Moves)
+- ♯ 3. OHK
+- ♯ 4a Damage Multiplier (3x) ★
+- ♯ 4b Damage Multiplier (5x)
+- ♯ 4c Damage Multiplier (8x)
+- Disable Exp Share v1.3.2
+- Disable Exp Share(off) v1.3.2
+- Default EXP (v1.3.2)
+- 2x candy EXP (v1.3.2)
+- 4x candy EXP (v1.3.2)
+- 8x candy EXP (v1.3.2)
+- 16x candy EXP (v1.3.2)
+- 32x candy EXP (v1.3.2)
+- 100% Fast capture on(v1.3.2)
+- 100% Fast capture off(v1.3.2)
+- Tera Orb Recharges After Battle
+- Disable Tera Orb Code
+- Encounter Mod Off (v1.3.2)
+- Encounter Mod On (v1.3.2)
+- Encounter Eevee
+- Encounter Default Form
+- Encounter Master Ball
+- Encounter Level 100
+- Force Shiny On (v1.3.2)
+- Force Shiny Off (v1.3.2)
+- 4x Shiny Chance
+- 4x Shiny Off
+- Ability Off
+- Ability 1
+- Ability 2
+- Ability Hidden
+- 6IV On
+- 6IV Off
+- Nature Off (1.3.2)
+- (None) Hardy (1.3.2)
+- (+Atk, -Def) Lonely (1.3.2)
+- (+Atk, -Spd) Brave (1.3.2)
+- (+Atk, -SAtk) Adamant (1.3.2)
+- (+Atk, -SDef) Naughty (1.3.2)
+- (+Def, -Atk) Bold (1.3.2)
+- (None) Docile (1.3.2)
+- (+Def, -Spd) Relaxed (1.3.2)
+- (+Def, -SAtk) Impish (1.3.2)
+- (+Def, -SDef) Lax (1.3.2)
+- (+Spd, -Atk) Timid (1.3.2)
+- (+Spd, -Def) Hasty (1.3.2)
+- (None) Serious (1.3.2)
+- (+Spd, -SAtk) Jolly (1.3.2)
+- (+Spd, -SDef) Naive (1.3.2)
+- (+SAtk, -Atk) Modest (1.3.2)
+- (+SAtk, -Def) Mild (1.3.2)
+- (+SAtk, -Spd) Quiet (1.3.2)
+- (None) Bashful (1.3.2)
+- (+SAtk, -SDef) Rash (1.3.2)
+- (+SDef, -Atk) Calm (1.3.2)
+- (+SDef, -Def) Gentle (1.3.2)
+- (+SDef, -Spd) Sassy (1.3.2)
+- (+SDef, -SAtk) Careful (1.3.2)
+- (None) Quirky (1.3.2)
+- Ignore Evolve Condition (on) (v1.3.2)
+- 2nd split Ignore Evolve Condition  (on) (v1.3.2)
+- Ignore Evolve Condition (off) (v1.3.2)
+- 2nd split off Ignore Evolve Condition  (off) (v1.3.2)
+- Destiny Knot inherits 6 IVs off
+- Destiny Knot inherits 6 IVs
+- Egg Rolls Off
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K Masuda Rolls
+- Items No decrease v1.3.2
+- Items No Decrease Off
+- Items 990 When Use
+- Inf Items When Use (off)
+- Enable IV Judge (on) (v1.3.2)
+- Enable IV Judge (off) (v1.3.2)
+- 60FPS v1.3.2
+- 60FPS v1.3.2 Emu
+- 30FPS v1.3.2
+- Animation-Fixes-v3 v1.3.2
+- Improved-Camera v1.3.2
+- Game Speed (L3+↑/↓ Speed Up/Down
+- 001 Sprigatito
+- 002 Floragato
+- 003 Meowscarada
+- 004 Fuecoco
+- 005 Crocalor
+- 006 Skeledirge
+- 007 Quaxly
+- 008 Quaxwell
+- 009 Quaquaval
+- 010 Lechonk
+- 011 Oinkologne
+- 012 Tarountula
+- 013 Spidops
+- 014 Nymble
+- 015 Lokix
+- 016 Hoppip
+- 017 Skiploom
+- 018 Jumpluff
+- 019 Fletchling
+- 020 Fletchinder
+- 021 Talonflame
+- 022 Pawmi
+- 023 Pawmo
+- 024 Pawmot
+- 025 Houndour
+- 026 Houndoom
+- 027 Yungoos
+- 028 Gumshoos
+- 029 Skwovet
+- 030 Greedent
+- 031 Sunkern
+- 032 Sunflora
+- 033 Kricketot
+- 034 Kricketune
+- 035 Scatterbug
+- 036 Spewpa
+- 037 Vivillon
+- 038 Combee
+- 039 Vespiquen
+- 040 Rookidee
+- 041 Corvisquire
+- 042 Corviknight
+- 043 Happiny
+- 044 Chansey
+- 045 Blissey
+- 046 Azurill
+- 047 Marill
+- 048 Azumarill
+- 049 Surskit
+- 050 Masquerain
+- 051 Buizel
+- 052 Floatzel
+- 053 Wooper
+- 054 Clodsire
+- 055 Psyduck
+- 056 Golduck
+- 057 Chewtle
+- 058 Drednaw
+- 059 Igglybuff
+- 060 Jigglypuff
+- 061 Wigglytuff
+- 062 Ralts
+- 063 Kirlia
+- 064 Gardevoir
+- 065 Gallade
+- 066 Drowzee
+- 067 Hypno
+- 068 Gastly
+- 069 Haunter
+- 070 Gengar
+- 071 Tandemaus
+- 072 Maushold
+- 073 Pichu
+- 074 Pikachu
+- 075 Raichu
+- 076 Fidough
+- 077 Dachsbun
+- 078 Slakoth
+- 079 Vigoroth
+- 080 Slaking
+- 081 Bounsweet
+- 082 Steenee
+- 083 Tsareena
+- 084 Smoliv
+- 085 Dolliv
+- 086 Arboliva
+- 087 Bonsly
+- 088 Sudowoodo
+- 089 Rockruff
+- 090 Lycanroc
+- 091 Rolycoly
+- 092 Carkol
+- 093 Coalossal
+- 094 Shinx
+- 095 Luxio
+- 096 Luxray
+- 097 Starly
+- 098 Staravia
+- 099 Staraptor
+- 100 Oricorio
+- 101 Mareep
+- 102 Flaaffy
+- 103 Ampharos
+- 104 Petilil
+- 105 Liligant
+- 105 Hisui Liligant
+- 106 Shroomish
+- 107 Breloom
+- 108 Applin
+- 109 Flapple
+- 110 Appletun
+- 111 Spoink
+- 112 Grumpig
+- 113 Squawkabilly
+- 114 Misdreavus
+- 115 Mismagius
+- 116 Makuhita
+- 117 Hariyama
+- 118 Crabrawler
+- 119 Crabominable
+- 120 Salandit
+- 121 Salazzle
+- 122 Phanpy
+- 123 Donphan
+- 124 Cufant
+- 125 Copperajah
+- 126 Gible
+- 127 Gabite
+- 128 Garchomp
+- 129 Nacli
+- 130 Naclstack
+- 131 Garganacl
+- 132 Wingull
+- 133 Pelipper
+- 134 Magikarp
+- 135 Gyarados
+- 136 Arrokuda
+- 137 Barraskewda
+- 138 Basculin
+- 139 Gulpin
+- 140 Swalot
+- 141 Meowth
+- 142 Persian
+- 143 Drifloon
+- 144 Drifblim
+- 145 Flabebe
+- 146 Floette
+- 147 Florges
+- 148 Diglett
+- 149 Dugtrio
+- 150 Torkoal
+- 151 Numel
+- 152 Camerupt
+- 153 Bronzor
+- 154 Bronzong
+- 155 Axew
+- 156 Fraxure
+- 157 Haxorus
+- 158 Mankey
+- 159 Primeape
+- 160 Annihilape
+- 161 Meditite
+- 162 Medicham
+- 163 Riolu
+- 164 Lucario
+- 165 Charcadet
+- 166 Armarouge
+- 167 Ceruledge
+- 168 Barboach
+- 169 Whiscash
+- 170 Tadbulb
+- 171 Bellibolt
+- 172 Goomy
+- 173 Sliggoo
+- 173 Sliggoo
+- 174 Goodra
+- 174 Hisui Goodra
+- 175 Croagunk
+- 176 Toxicroak
+- 177 Wattrel
+- 178 Kilowattrel
+- 179 Eevee
+- 180 Vaporeon
+- 181 Jolteon
+- 182 Flareon
+- 183 Espeon
+- 184 Umbreon
+- 185 Leafeon
+- 186 Glaceon
+- 187 Sylveon
+- 188 Dunsparce
+- 189 Dudunsparce
+- 190 Deerling
+- 191 Sawsbuck
+- 192 Girafarig
+- 193 Farigiraf
+- 194 Grimer
+- 195 Muk
+- 196 Maschiff
+- 197 Mabosstiff
+- 198 Toxel
+- 199 Toxtricity
+- 200 Dedenne
+- 201 Pachirisu
+- 202 Shroodle
+- 203 Grafaiai
+- 204 Stantler
+- 205 Foongus
+- 206 Amoonguss
+- 207 Voltorb
+- 207 Hisui Voltorb
+- 208 Electrode
+- 208 Hisui Electrode
+- 209 Magnemite
+- 210 Magneton
+- 211 Magnezone
+- 212 Ditto
+- 213 Growlithe
+- 213 Hisui Growlithe
+- 214 Arcanine
+- 214 Hisui Arcanine
+- 215 Teddiursa
+- 216 Ursaring
+- 217 Zangoose
+- 218 Seviper
+- 219 Swablu
+- 220 Altaria
+- 221 Skiddo
+- 222 Gogoat
+- 223 Tauros
+- 224 Litleo
+- 225 Pyroar
+- 226 Stunky
+- 227 Skuntank
+- 228 Zorua
+- 228 Hisui Zorua
+- 229 Zoroark
+- 229 Hisui Zoroark
+- 230 Sneasel
+- 230 Hisui Sneasel
+- 231 Weavile
+- 232 Murkrow
+- 233 Honchkrow
+- 234 Gothita
+- 235 Gothorita
+- 236 Gothitelle
+- 237 Sinistea
+- 238 Polteageist
+- 239 Mimikyu
+- 240 Klefki
+- 241 Indeedee
+- 242 Bramblin
+- 243 Brambleghast
+- 244 Toedscool
+- 245 Toedscruel
+- 246 Tropius
+- 247 Fomantis
+- 248 Lurantis
+- 249 Klawf
+- 250 Capsakid
+- 251 Scovillain
+- 252 Cacnea
+- 253 Cacturne
+- 254 Rellor
+- 255 Rabsca
+- 256 Venonat
+- 257 Venomoth
+- 258 Pineco
+- 259 Forretress
+- 260 Scyther
+- 261 Scizor
+- 262 Heracross
+- 263 Flittle
+- 264 Espathra
+- 265 Hippopotas
+- 266 Hippowdon
+- 267 Sandile
+- 268 Krokorok
+- 269 Krookodile
+- 270 Silicobra
+- 271 Sandaconda
+- 272 Mudbray
+- 273 Mudsdale
+- 274 Larvesta
+- 275 Volcarona
+- 276 Bagon
+- 277 Shelgon
+- 278 Salamence
+- 279 Tinkatink
+- 280 Tinkatuff
+- 281 Tinkaton
+- 282 Hatenna
+- 283 Hattrem
+- 284 Hatterene
+- 285 Impidimp
+- 286 Morgrem
+- 287 Grimmsnarl
+- 288 Wiglett
+- 289 Wugtrio
+- 290 Bombirdier
+- 291 Finizen
+- 292 Palafin
+- 293 Varoom
+- 294 Revavroom
+- 295 Cyclizar
+- 296 Orthworm
+- 297 Sableye
+- 298 Shuppet
+- 299 Banette
+- 300 Falinks
+- 301 Hawlucha
+- 302 Spiritomb
+- 303 Noibat
+- 304 Noivern
+- 305 Dreepy
+- 306 Drakloak
+- 307 Dragapult
+- 308 Glimmet
+- 309 Glimmora
+- 310 Rotom
+- 311 Greavard
+- 312 Houndstone
+- 313 Oranguru
+- 314 Passimian
+- 315 Komala
+- 316 Larvitar
+- 317 Pupitar
+- 318 Tyranitar
+- 319 Stonjourner
+- 320 Eiscue
+- 321 Pincurchin
+- 322 Sandygast
+- 323 Palossand
+- 324 Slowpoke
+- 325 Slowbro
+- 326 Slowking
+- 327 Shellos
+- 328 Gastrodon
+- 329 Shellder
+- 330 Cloyster
+- 331 Qwilfish
+- 331 Hisui Qwilfish
+- 332 Luvdisc
+- 333 Fineon
+- 334 Lumineon
+- 335 Bruxish
+- 336 Alomomola
+- 337 Skrelp
+- 338 Dragalge
+- 339 Clauncher
+- 340 Clawitzer
+- 341 Tynamo
+- 342 Elektrik
+- 343 Elektross
+- 344 Mareanie
+- 345 Toxapex
+- 346 Flamigo
+- 347 Dratini
+- 348 Dragonair
+- 349 Dragonite
+- 350 Snom
+- 351 Frosmoth
+- 352 Snover
+- 353 Abomasnow
+- 354 Delibird
+- 355 Cubchoo
+- 356 Beartic
+- 357 Snorunt
+- 358 Galie
+- 359 Froslass
+- 360 Cryogonal
+- 361 Cetoddle
+- 362 Cetitan
+- 363 Bergmite
+- 364 Avalugg
+- 364 Hisui Avalugg
+- 365 Rufflet
+- 366 Braviary
+- 366 Hisui Braviary
+- 367 Pawniard
+- 368 Bisharp
+- 369 Kingambit
+- 370 Deino
+- 371 Zweilous
+- 372 Hydreigon
+- 373 Veluza
+- 374 Dondozo
+- 375 Tatsugiri
+- 376 Great Tusk
+- 377 Scream Tail
+- 378 Brute Bonnet
+- 379 Flutter Mane
+- 380 Slither Wing
+- 381 Sandy Shocks
+- 382 Iron Treads
+- 383 Iron Bundle
+- 384 Iron Hands
+- 385 Iron Jugulis
+- 386 Iron Moth
+- 387 Iron Thorns
+- 388 Frigibax
+- 389 Arctibax
+- 390 Baxcalibur
+- 391 Gimmighoul
+- 392 Gholdengo
+- 393 Wo-Chien
+- 394 Chien-Pao
+- 395 Ting-Lu
+- 396 Chi-Yu
+- 397 Roaring Moon
+- 398 Iron Valiant
+- 399 Koraidon
+- 400 Miraidon
+- 980 Pokemon Walking Wake
+- 987 Pokemon Iron Leaves
+- Encounter Pokemon 4\# Charmander
+- Encounter Pokemon 5\# Charmeleon
+- Encounter Pokemon 6\# Charizard
+- Encounter Pokemon 144\# Articuno
+- Encounter Pokemon 145\# Zapdos
+- Encounter Pokemon 146\# Moltres
+- Encounter Pokemon 150\# Mewtwo
+- Encounter Pokemon 151\# Mew
+- Encounter Pokemon 155\# Cyndaquil
+- Encounter Pokemon 156\# Quilava
+- Encounter Pokemon 157\# Typhlosion
+- Encounter Pokemon 157\# Hisui Typhlosion
+- Encounter Pokemon 195\# Quagsire
+- Encounter Pokemon 382\# Kyogre
+- Encounter Pokemon 383\# Groudon
+- Encounter Pokemon 384\# Rayquaza
+- Encounter Pokemon 480\# Uxie
+- Encounter Pokemon 481\# Mesprit
+- Encounter Pokemon 482\# Azelf
+- Encounter Pokemon 483\# Dialga
+- Encounter Pokemon 483\# Hisui Dialga
+- Encounter Pokemon 484\# Palkia
+- Encounter Pokemon 484\# Hisui Palkia
+- Encounter Pokemon 485\# Heatran
+- Encounter Pokemon 487\# Giratina
+- Encounter Pokemon 488\# Cresselia
+- Encounter Pokemon 493\# Arceus
+- Encounter Pokemon 501\# Oshawott
+- Encounter Pokemon 502\# Dewott
+- Encounter Pokemon 503\# Samurott
+- Encounter Pokemon 503\# Hisui Samurott
+- Encounter Pokemon 641\# Tornadus
+- Encounter Pokemon 642\# Thundurus
+- Encounter Pokemon 643\# Landorus
+- Encounter Pokemon 648\# Meloetta
+- Encounter Pokemon 650\# Chespin
+- Encounter Pokemon 651\# Quilladin
+- Encounter Pokemon 652\# Chesnaught
+- Encounter Pokemon 653\# Fennekin
+- Encounter Pokemon 654\# Braixen
+- Encounter Pokemon 655\# Delphox
+- Encounter Pokemon 656\# Froakie
+- Encounter Pokemon 657\# Frogadier
+- Encounter Pokemon 658\# Greninja
+- Encounter Pokemon 703\# Carbink
+- Encounter Pokemon 719\# Diancie
+- Encounter Pokemon 720\# Hoopa
+- Encounter Pokemon 721\# Volcanion
+- Encounter Pokemon 722\# Rowlet
+- Encounter Pokemon 723\# Dartrix
+- Encounter Pokemon 724\# Decidueye
+- Encounter Pokemon 724\# Hisui Decidueye
+- Encounter Pokemon 801\# Magearna
+- Encounter Pokemon 810\# Grookey
+- Encounter Pokemon 811\# Thwackey
+- Encounter Pokemon 812\# Rillaboom
+- Encounter Pokemon 813\# Scorbunny
+- Encounter Pokemon 814\# Raboot
+- Encounter Pokemon 815\# Cinderace
+- Encounter Pokemon 816\# Sobble
+- Encounter Pokemon 817\# Drizzile
+- Encounter Pokemon 818\# Inteleon
+- Encounter Pokemon 863\# Perrserker
+- Encounter Pokemon 888\# Zacian
+- Encounter Pokemon 889\# Zamazenta
+- Encounter Pokemon 890\# Eternatus
+- Encounter Pokemon 891\# Kubfu
+- Encounter Pokemon 892\# Urshifu
+- Encounter Pokemon 893\# Zarude
+- Encounter Pokemon 894\# Regieleki
+- Encounter Pokemon 895\# Regidrago
+- Encounter Pokemon 896\# Glastrier
+- Encounter Pokemon 897\# Spectrier
+- Encounter Pokemon 898\# Calyrex
+- Encounter Pokemon 899\# Wyrdeer
+- Encounter Pokemon 900\# Kleavor
+- Encounter Pokemon 901\# Ursaluna
+- Encounter Pokemon 902\# Basculegion
+- Encounter Pokemon 903\# Sneasler
+- Encounter Pokemon 904\# Overqwill
+- Encounter Pokemon 905\# Enamorus
+- Encounter Pokemon 906\# Sprigatito
+- Encounter Pokemon 907\# Floragato
+- Encounter Pokemon 908\# Meowscarada
+- Encounter Pokemon 909\# Fuecoco
+- Encounter Pokemon 910\# Crocalor
+- Encounter Pokemon 911\# Skeledirge
+- Encounter Pokemon 912\# Quaxly
+- Encounter Pokemon 913\# Quaxwell
+- Encounter Pokemon 914\# Quaquaval
+- Encounter Pokemon 915\# Lechonk
+- Encounter Pokemon 916\# Oinkologne
+- Encounter Pokemon 917\# Dudunsparce
+- Encounter Pokemon 918\# Tarountula
+- Encounter Pokemon 919\# Spidops
+- Encounter Pokemon 920\# Nymble
+- Encounter Pokemon 921\# Lokix
+- Encounter Pokemon 922\# Rellor
+- Encounter Pokemon 923\# Rabsca
+- Encounter Pokemon 924\# Greavard
+- Encounter Pokemon 925\# Houndstone
+- Encounter Pokemon 926\# Flittle
+- Encounter Pokemon 927\# Espathra
+- Encounter Pokemon 928\# Farigiraf
+- Encounter Pokemon 929\# Wiglett
+- Encounter Pokemon 930\# Wugtrio
+- Encounter Pokemon 931\# Dondozo
+- Encounter Pokemon 932\# Veluza
+- Encounter Pokemon 933\# Finizen
+- Encounter Pokemon 934\# Palafin
+- Encounter Pokemon 935\# Smoliv
+- Encounter Pokemon 936\# Dolliv
+- Encounter Pokemon 937\# Arboliva
+- Encounter Pokemon 938\# Capsakid
+- Encounter Pokemon 939\# Scovillain
+- Encounter Pokemon 940\# Tadbulb
+- Encounter Pokemon 941\# Bellibolt
+- Encounter Pokemon 942\# Varoom
+- Encounter Pokemon 943\# Revavroom
+- Encounter Pokemon 944\# Orthworm
+- Encounter Pokemon 945\# Tandemaus
+- Encounter Pokemon 946\# Maushold
+- Encounter Pokemon 947\# Cetoddle
+- Encounter Pokemon 948\# Cetitan
+- Encounter Pokemon 949\# Frigibax
+- Encounter Pokemon 950\# Arctibax
+- Encounter Pokemon 951\# Baxcalibur
+- Encounter Pokemon 952\# Tatsugiri
+- Encounter Pokemon 953\# Cyclizar
+- Encounter Pokemon 954\# Pawmi
+- Encounter Pokemon 955\# Pawmo
+- Encounter Pokemon 956\# Pawmot
+- Encounter Pokemon 957\# Wattrel
+- Encounter Pokemon 958\# Kilowattrel
+- Encounter Pokemon 959\# Bombirdier
+- Encounter Pokemon 960\# Squawkabilly
+- Encounter Pokemon 961\# Flamigo
+- Encounter Pokemon 962\# Klawf
+- Encounter Pokemon 963\# Nacli
+- Encounter Pokemon 964\# Naclstack
+- Encounter Pokemon 965\# Garganacl
+- Encounter Pokemon 966\# Glimmet
+- Encounter Pokemon 967\# Glimmora
+- Encounter Pokemon 968\# Shroodle
+- Encounter Pokemon 969\# Grafaiai
+- Encounter Pokemon 970\# Fidough
+- Encounter Pokemon 971\# Dachsbun
+- Encounter Pokemon 972\# Maschiff
+- Encounter Pokemon 973\# Mabosstiff
+- Encounter Pokemon 974\# Bramblin
+- Encounter Pokemon 975\# Brambleghast
+- Encounter Pokemon 976\# Gimmighoul
+- Encounter Pokemon 977\# Gholdengo
+- Encounter Pokemon 978\# Great Tusk
+- Encounter Pokemon 979\# Brute Bonnet
+- Encounter Pokemon 981\# Sandy Shocks
+- Encounter Pokemon 982\# Scream Tail
+- Encounter Pokemon 983\# Flutter Mane
+- Encounter Pokemon 984\# Slither Wing
+- Encounter Pokemon 985\# Roaring Moon
+- Encounter Pokemon 986\# Iron Treads
+- Encounter Pokemon 988\# Iron Moth
+- Encounter Pokemon 989\# Iron Hands
+- Encounter Pokemon 990\# Iron Jugulis
+- Encounter Pokemon 991\# Iron Thorns
+- Encounter Pokemon 992\# Iron Bundle
+- Encounter Pokemon 993\# Iron Valiant
+- Encounter Pokemon 994\# Ting-Lu
+- Encounter Pokemon 995\# Chien-Pao
+- Encounter Pokemon 996\# Wo-Chien
+- Encounter Pokemon 997\# Chi-Yu
+- Encounter Pokemon 998\# Koraidon
+- Encounter Pokemon 999\# Miraidon
+- Encounter Pokemon 1000\# Tinkatink
+- Encounter Pokemon 1001\# Tinkatuff
+- Encounter Pokemon 1002\# Tinkaton
+- Encounter Pokemon 1003\# Charcadet
+- Encounter Pokemon 1004\# Armarouge
+- Encounter Pokemon 1005\# Ceruledge
+- Encounter Pokemon 1006\# Toedscool
+- Encounter Pokemon 1007\# Toedscruel
+- Encounter Pokemon 1008\# Kingambit
+- Encounter Pokemon 1009\# Clodsire
+- Encounter Pokemon 1010\# Annihilape
+
+</details>
+
+## 296DA6688BA61D11 (v1.3.1)
+
+Credits: ColbyDevil
+
+<details><summary>785 cheats</summary>
+
+- Encounter Mod Off (v1.3.1)
+- Encounter Mod On (v1.3.1)
+- Encounter Default Form
+- Hold Master Ball
+- Hold Shiny Charm
+- Hold Koraidon's Pokeball
+- Hold Miraidon's Pokeball
+- Hold Scarlet Book
+- Hold Violet Book
+- Hold Sour Herb
+- Hold Spicy Herb
+- Encounter Level 100
+- Encounter Size XXXL
+- 60FPS v1.3.1
+- Animation-Fixes-v3 v1.3.0
+- Improved-Camera v1.3.1
+- Force Shiny On (v1.3.1)
+- Force Shiny Off (v1.3.1)
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- \#01. Inf. Health
+- \#02a Inf. PP ★
+- \#02b Inf. PP (Enemy Cannot Perform Moves)
+- \#03. OHK
+- \#04a Damage Multiplier (3x) ★
+- \#04b Damage Multiplier (5x)
+- \#04c Damage Multiplier (8x)
+- Disable Exp Share v1.3.1
+- Disable Exp Share(off) v1.3.1
+- Default EXP (v1.3.1)
+- 2x candy EXP (v1.3.1)
+- 4x candy EXP (v1.3.1)
+- 8x candy EXP (v1.3.1)
+- 16x candy EXP (v1.3.1)
+- 32x candy EXP (v1.3.1)
+- 100% Fast capture on(v1.3.1)
+- 100% Fast capture off(v1.3.1)
+- Tera Orb Recharges After Battle
+- Disable Tera Orb Code
+- Encounter Articuno
+- Encounter Zapdos
+- Encounter Moltres
+- Encounter Mewtwo
+- Encounter Kyogre
+- Encounter Rayquaza
+- Encounter Groudon
+- Encounter Uxie
+- Encounter Mespirit
+- Encounter Azelf
+- Encounter Dialga
+- Encounter Palkia
+- Encounter Giratina
+- Encounter Heatran
+- Encounter Cresselia
+- Encounter Tornadus
+- Encounter Thundurus
+- Encounter Landorus
+- Encounter Zacian
+- Encounter Zamazenta
+- Encounter Eternatus
+- Encounter Zarude
+- Encounter Regieleki
+- Encounter Regidrago
+- Encounter Glastrier
+- Encounter Spectrier
+- Encounter Calyrex
+- Encounter Walking Wake
+- Encounter Iron Leaves
+- Encounter Ting-Lu
+- Encounter Chien-Pao
+- Encounter Wo-Chien
+- Encounter Chi-Yu
+- Encounter Koraidon
+- Encounter R-Koraidon
+- Encounter Miraidon
+- Encounter R-Miraidon
+- Encounter Mew
+- Encounter Arceus
+- Encounter Meloetta
+- Encounter Hoopa
+- Encounter Diancie
+- Encounter Volcanion
+- Encounter Magearna
+- Encounter Muk
+- Encounter Raichu
+- Encounter Dugtrio
+- Encounter Meowth
+- Encounter Slowbro
+- Encounter Slowking
+- Encounter Moltres
+- Encounter Zapdos
+- Encounter Articuno
+- Encounter Kubfu
+- Encounter Urshifu
+- Encounter Decidueye
+- Encounter Typhlosion
+- Encounter Samurott
+- Encounter Arcanine
+- Encounter Goodra
+- Encounter Sneasel
+- Encounter Lilligant
+- Encounter Basculegion
+- Encounter Ursaluna
+- Encounter Kleavor
+- Encounter Electrode
+- Encounter Braviary
+- Encounter Zoroark
+- Encounter Avalugg
+- Encounter Decidueye
+- Encounter Typhlosion
+- Encounter Samurott
+- Encounter Chesnaught
+- Encounter Delphox
+- Encounter Greninja
+- Encounter Rillaboom
+- Encounter Cinderace
+- Encounter Intelleon
+- Encounter Charizard
+- Encounter Sprigatito
+- Encounter Quaxly
+- Encounter Fuecoco
+- 6IV On
+- 6IV Off
+- Nature Off (1.3.1)
+- (None) Hardy (1.3.1)
+- (+Atk, -Def) Lonely (1.3.1)
+- (+Atk, -Spd) Brave (1.3.1)
+- (+Atk, -SAtk) Adamant (1.3.1)
+- (+Atk, -SDef) Naughty (1.3.1)
+- (+Def, -Atk) Bold (1.3.1)
+- (None) Docile (1.3.1)
+- (+Def, -Spd) Relaxed (1.3.1)
+- (+Def, -SAtk) Impish (1.3.1)
+- (+Def, -SDef) Lax (1.3.1)
+- (+Spd, -Atk) Timid (1.3.1)
+- (+Spd, -Def) Hasty (1.3.1)
+- (None) Serious (1.3.1)
+- (+Spd, -SAtk) Jolly (1.3.1)
+- (+Spd, -SDef) Naive (1.3.1)
+- (+SAtk, -Atk) Modest (1.3.1)
+- (+SAtk, -Def) Mild (1.3.1)
+- (+SAtk, -Spd) Quiet (1.3.1)
+- (None) Bashful (1.3.1)
+- (+SAtk, -SDef) Rash (1.3.1)
+- (+SDef, -Atk) Calm (1.3.1)
+- (+SDef, -Def) Gentle (1.3.1)
+- (+SDef, -Spd) Sassy (1.3.1)
+- (+SDef, -SAtk) Careful (1.3.1)
+- (None) Quirky (1.3.1)
+- ♯ 1. Inf. Health
+- ♯ 2a Inf. PP ★
+- ♯ 2b Inf. PP (Enemy Cannot Perform Moves)
+- ♯ 3. OHK
+- ♯ 4a Damage Multiplier (3x) ★
+- ♯ 4b Damage Multiplier (5x)
+- ♯ 4c Damage Multiplier (8x)
+- Encounter Eevee
+- Encounter Default Form
+- Encounter Master Ball
+- 4x Shiny Chance
+- 4x Shiny Off
+- Ability Off
+- Ability 1
+- Ability 2
+- Ability Hidden
+- Ignore Evolve Condition (on) (v1.3.1)
+- 2nd split Ignore Evolve Condition  (on) (v1.3.1)
+- Ignore Evolve Condition (off) (v1.3.1)
+- 2nd split off Ignore Evolve Condition  (off) (v1.3.1)
+- Destiny Knot inherits 6 IVs off
+- Destiny Knot inherits 6 IVs
+- Egg Rolls Off
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K Masuda Rolls
+- Items No decrease v1.3.1
+- Items No Decrease Off
+- 07\# Items 990 When Use
+- Inf Items When Use (off)
+- Enable IV Judge (on) (v1.3.1)
+- Enable IV Judge (off) (v1.3.1)
+- 60FPS v1.3.1
+- 30FPS v1.3.1
+- Animation-Fixes-v3 v1.3.1
+- Improved-Camera v1.3.1
+- \#05. Game Speed (L3+↑/↓ Speed Up/Down
+- 001 Sprigatito
+- 002 Floragato
+- 003 Meowscarada
+- 004 Fuecoco
+- 005 Crocalor
+- 006 Skeledirge
+- 007 Quaxly
+- 008 Quaxwell
+- 009 Quaquaval
+- 010 Lechonk
+- 011 Oinkologne
+- 012 Tarountula
+- 013 Spidops
+- 014 Nymble
+- 015 Lokix
+- 016 Hoppip
+- 017 Skiploom
+- 018 Jumpluff
+- 019 Fletchling
+- 020 Fletchinder
+- 021 Talonflame
+- 022 Pawmi
+- 023 Pawmo
+- 024 Pawmot
+- 025 Houndour
+- 026 Houndoom
+- 027 Yungoos
+- 028 Gumshoos
+- 029 Skwovet
+- 030 Greedent
+- 031 Sunkern
+- 032 Sunflora
+- 033 Kricketot
+- 034 Kricketune
+- 035 Scatterbug
+- 036 Spewpa
+- 037 Vivillon
+- 038 Combee
+- 039 Vespiquen
+- 040 Rookidee
+- 041 Corvisquire
+- 042 Corviknight
+- 043 Happiny
+- 044 Chansey
+- 045 Blissey
+- 046 Azurill
+- 047 Marill
+- 048 Azumarill
+- 049 Surskit
+- 050 Masquerain
+- 051 Buizel
+- 052 Floatzel
+- 053 Wooper
+- 054 Clodsire
+- 055 Psyduck
+- 056 Golduck
+- 057 Chewtle
+- 058 Drednaw
+- 059 Igglybuff
+- 060 Jigglypuff
+- 061 Wigglytuff
+- 062 Ralts
+- 063 Kirlia
+- 064 Gardevoir
+- 065 Gallade
+- 066 Drowzee
+- 067 Hypno
+- 068 Gastly
+- 069 Haunter
+- 070 Gengar
+- 071 Tandemaus
+- 072 Maushold
+- 073 Pichu
+- 074 Pikachu
+- 075 Raichu
+- 076 Fidough
+- 077 Dachsbun
+- 078 Slakoth
+- 079 Vigoroth
+- 080 Slaking
+- 081 Bounsweet
+- 082 Steenee
+- 083 Tsareena
+- 084 Smoliv
+- 085 Dolliv
+- 086 Arboliva
+- 087 Bonsly
+- 088 Sudowoodo
+- 089 Rockruff
+- 090 Lycanroc
+- 091 Rolycoly
+- 092 Carkol
+- 093 Coalossal
+- 094 Shinx
+- 095 Luxio
+- 096 Luxray
+- 097 Starly
+- 098 Staravia
+- 099 Staraptor
+- 100 Oricorio
+- 101 Mareep
+- 102 Flaaffy
+- 103 Ampharos
+- 104 Petilil
+- 105 Liligant
+- 105 Hisui Liligant
+- 106 Shroomish
+- 107 Breloom
+- 108 Applin
+- 109 Flapple
+- 110 Appletun
+- 111 Spoink
+- 112 Grumpig
+- 113 Squawkabilly
+- 114 Misdreavus
+- 115 Mismagius
+- 116 Makuhita
+- 117 Hariyama
+- 118 Crabrawler
+- 119 Crabominable
+- 120 Salandit
+- 121 Salazzle
+- 122 Phanpy
+- 123 Donphan
+- 124 Cufant
+- 125 Copperajah
+- 126 Gible
+- 127 Gabite
+- 128 Garchomp
+- 129 Nacli
+- 130 Naclstack
+- 131 Garganacl
+- 132 Wingull
+- 133 Pelipper
+- 134 Magikarp
+- 135 Gyarados
+- 136 Arrokuda
+- 137 Barraskewda
+- 138 Basculin
+- 139 Gulpin
+- 140 Swalot
+- 141 Meowth
+- 142 Persian
+- 143 Drifloon
+- 144 Drifblim
+- 145 Flabebe
+- 146 Floette
+- 147 Florges
+- 148 Diglett
+- 149 Dugtrio
+- 150 Torkoal
+- 151 Numel
+- 152 Camerupt
+- 153 Bronzor
+- 154 Bronzong
+- 155 Axew
+- 156 Fraxure
+- 157 Haxorus
+- 158 Mankey
+- 159 Primeape
+- 160 Annihilape
+- 161 Meditite
+- 162 Medicham
+- 163 Riolu
+- 164 Lucario
+- 165 Charcadet
+- 166 Armarouge
+- 167 Ceruledge
+- 168 Barboach
+- 169 Whiscash
+- 170 Tadbulb
+- 171 Bellibolt
+- 172 Goomy
+- 173 Sliggoo
+- 173 Sliggoo
+- 174 Goodra
+- 174 Hisui Goodra
+- 175 Croagunk
+- 176 Toxicroak
+- 177 Wattrel
+- 178 Kilowattrel
+- 179 Eevee
+- 180 Vaporeon
+- 181 Jolteon
+- 182 Flareon
+- 183 Espeon
+- 184 Umbreon
+- 185 Leafeon
+- 186 Glaceon
+- 187 Sylveon
+- 188 Dunsparce
+- 189 Dudunsparce
+- 190 Deerling
+- 191 Sawsbuck
+- 192 Girafarig
+- 193 Farigiraf
+- 194 Grimer
+- 195 Muk
+- 196 Maschiff
+- 197 Mabosstiff
+- 198 Toxel
+- 199 Toxtricity
+- 200 Dedenne
+- 201 Pachirisu
+- 202 Shroodle
+- 203 Grafaiai
+- 204 Stantler
+- 205 Foongus
+- 206 Amoonguss
+- 207 Voltorb
+- 207 Hisui Voltorb
+- 208 Electrode
+- 208 Hisui Electrode
+- 209 Magnemite
+- 210 Magneton
+- 211 Magnezone
+- 212 Ditto
+- 213 Growlithe
+- 213 Hisui Growlithe
+- 214 Arcanine
+- 214 Hisui Arcanine
+- 215 Teddiursa
+- 216 Ursaring
+- 217 Zangoose
+- 218 Seviper
+- 219 Swablu
+- 220 Altaria
+- 221 Skiddo
+- 222 Gogoat
+- 223 Tauros
+- 224 Litleo
+- 225 Pyroar
+- 226 Stunky
+- 227 Skuntank
+- 228 Zorua
+- 228 Hisui Zorua
+- 229 Zoroark
+- 229 Hisui Zoroark
+- 230 Sneasel
+- 230 Hisui Sneasel
+- 231 Weavile
+- 232 Murkrow
+- 233 Honchkrow
+- 234 Gothita
+- 235 Gothorita
+- 236 Gothitelle
+- 237 Sinistea
+- 238 Polteageist
+- 239 Mimikyu
+- 240 Klefki
+- 241 Indeedee
+- 242 Bramblin
+- 243 Brambleghast
+- 244 Toedscool
+- 245 Toedscruel
+- 246 Tropius
+- 247 Fomantis
+- 248 Lurantis
+- 249 Klawf
+- 250 Capsakid
+- 251 Scovillain
+- 252 Cacnea
+- 253 Cacturne
+- 254 Rellor
+- 255 Rabsca
+- 256 Venonat
+- 257 Venomoth
+- 258 Pineco
+- 259 Forretress
+- 260 Scyther
+- 261 Scizor
+- 262 Heracross
+- 263 Flittle
+- 264 Espathra
+- 265 Hippopotas
+- 266 Hippowdon
+- 267 Sandile
+- 268 Krokorok
+- 269 Krookodile
+- 270 Silicobra
+- 271 Sandaconda
+- 272 Mudbray
+- 273 Mudsdale
+- 274 Larvesta
+- 275 Volcarona
+- 276 Bagon
+- 277 Shelgon
+- 278 Salamence
+- 279 Tinkatink
+- 280 Tinkatuff
+- 281 Tinkaton
+- 282 Hatenna
+- 283 Hattrem
+- 284 Hatterene
+- 285 Impidimp
+- 286 Morgrem
+- 287 Grimmsnarl
+- 288 Wiglett
+- 289 Wugtrio
+- 290 Bombirdier
+- 291 Finizen
+- 292 Palafin
+- 293 Varoom
+- 294 Revavroom
+- 295 Cyclizar
+- 296 Orthworm
+- 297 Sableye
+- 298 Shuppet
+- 299 Banette
+- 300 Falinks
+- 301 Hawlucha
+- 302 Spiritomb
+- 303 Noibat
+- 304 Noivern
+- 305 Dreepy
+- 306 Drakloak
+- 307 Dragapult
+- 308 Glimmet
+- 309 Glimmora
+- 310 Rotom
+- 311 Greavard
+- 312 Houndstone
+- 313 Oranguru
+- 314 Passimian
+- 315 Komala
+- 316 Larvitar
+- 317 Pupitar
+- 318 Tyranitar
+- 319 Stonjourner
+- 320 Eiscue
+- 321 Pincurchin
+- 322 Sandygast
+- 323 Palossand
+- 324 Slowpoke
+- 325 Slowbro
+- 326 Slowking
+- 327 Shellos
+- 328 Gastrodon
+- 329 Shellder
+- 330 Cloyster
+- 331 Qwilfish
+- 331 Hisui Qwilfish
+- 332 Luvdisc
+- 333 Fineon
+- 334 Lumineon
+- 335 Bruxish
+- 336 Alomomola
+- 337 Skrelp
+- 338 Dragalge
+- 339 Clauncher
+- 340 Clawitzer
+- 341 Tynamo
+- 342 Elektrik
+- 343 Elektross
+- 344 Mareanie
+- 345 Toxapex
+- 346 Flamigo
+- 347 Dratini
+- 348 Dragonair
+- 349 Dragonite
+- 350 Snom
+- 351 Frosmoth
+- 352 Snover
+- 353 Abomasnow
+- 354 Delibird
+- 355 Cubchoo
+- 356 Beartic
+- 357 Snorunt
+- 358 Galie
+- 359 Froslass
+- 360 Cryogonal
+- 361 Cetoddle
+- 362 Cetitan
+- 363 Bergmite
+- 364 Avalugg
+- 364 Hisui Avalugg
+- 365 Rufflet
+- 366 Braviary
+- 366 Hisui Braviary
+- 367 Pawniard
+- 368 Bisharp
+- 369 Kingambit
+- 370 Deino
+- 371 Zweilous
+- 372 Hydreigon
+- 373 Veluza
+- 374 Dondozo
+- 375 Tatsugiri
+- 376 Great Tusk
+- 377 Scream Tail
+- 378 Brute Bonnet
+- 379 Flutter Mane
+- 380 Slither Wing
+- 381 Sandy Shocks
+- 382 Iron Treads
+- 383 Iron Bundle
+- 384 Iron Hands
+- 385 Iron Jugulis
+- 386 Iron Moth
+- 387 Iron Thorns
+- 388 Frigibax
+- 389 Arctibax
+- 390 Baxcalibur
+- 391 Gimmighoul
+- 392 Gholdengo
+- 393 Wo-Chien
+- 394 Chien-Pao
+- 395 Ting-Lu
+- 396 Chi-Yu
+- 397 Roaring Moon
+- 398 Iron Valiant
+- 399 Koraidon
+- 400 Miraidon
+- 980 Pokemon Walking Wake
+- 987 Pokemon Iron Leaves
+- Encounter Pokemon 4\# Charmander
+- Encounter Pokemon 5\# Charmeleon
+- Encounter Pokemon 6\# Charizard
+- Encounter Pokemon 144\# Articuno
+- Encounter Pokemon 145\# Zapdos
+- Encounter Pokemon 146\# Moltres
+- Encounter Pokemon 150\# Mewtwo
+- Encounter Pokemon 151\# Mew
+- Encounter Pokemon 155\# Cyndaquil
+- Encounter Pokemon 156\# Quilava
+- Encounter Pokemon 157\# Typhlosion
+- Encounter Pokemon 157\# Hisui Typhlosion
+- Encounter Pokemon 195\# Quagsire
+- Encounter Pokemon 382\# Kyogre
+- Encounter Pokemon 383\# Groudon
+- Encounter Pokemon 384\# Rayquaza
+- Encounter Pokemon 480\# Uxie
+- Encounter Pokemon 481\# Mesprit
+- Encounter Pokemon 482\# Azelf
+- Encounter Pokemon 483\# Dialga
+- Encounter Pokemon 483\# Hisui Dialga
+- Encounter Pokemon 484\# Palkia
+- Encounter Pokemon 484\# Hisui Palkia
+- Encounter Pokemon 485\# Heatran
+- Encounter Pokemon 487\# Giratina
+- Encounter Pokemon 488\# Cresselia
+- Encounter Pokemon 493\# Arceus
+- Encounter Pokemon 501\# Oshawott
+- Encounter Pokemon 502\# Dewott
+- Encounter Pokemon 503\# Samurott
+- Encounter Pokemon 503\# Hisui Samurott
+- Encounter Pokemon 641\# Tornadus
+- Encounter Pokemon 642\# Thundurus
+- Encounter Pokemon 643\# Landorus
+- Encounter Pokemon 648\# Meloetta
+- Encounter Pokemon 650\# Chespin
+- Encounter Pokemon 651\# Quilladin
+- Encounter Pokemon 652\# Chesnaught
+- Encounter Pokemon 653\# Fennekin
+- Encounter Pokemon 654\# Braixen
+- Encounter Pokemon 655\# Delphox
+- Encounter Pokemon 656\# Froakie
+- Encounter Pokemon 657\# Frogadier
+- Encounter Pokemon 658\# Greninja
+- Encounter Pokemon 703\# Carbink
+- Encounter Pokemon 719\# Diancie
+- Encounter Pokemon 720\# Hoopa
+- Encounter Pokemon 721\# Volcanion
+- Encounter Pokemon 722\# Rowlet
+- Encounter Pokemon 723\# Dartrix
+- Encounter Pokemon 724\# Decidueye
+- Encounter Pokemon 724\# Hisui Decidueye
+- Encounter Pokemon 801\# Magearna
+- Encounter Pokemon 810\# Grookey
+- Encounter Pokemon 811\# Thwackey
+- Encounter Pokemon 812\# Rillaboom
+- Encounter Pokemon 813\# Scorbunny
+- Encounter Pokemon 814\# Raboot
+- Encounter Pokemon 815\# Cinderace
+- Encounter Pokemon 816\# Sobble
+- Encounter Pokemon 817\# Drizzile
+- Encounter Pokemon 818\# Inteleon
+- Encounter Pokemon 863\# Perrserker
+- Encounter Pokemon 888\# Zacian
+- Encounter Pokemon 889\# Zamazenta
+- Encounter Pokemon 890\# Eternatus
+- Encounter Pokemon 891\# Kubfu
+- Encounter Pokemon 892\# Urshifu
+- Encounter Pokemon 893\# Zarude
+- Encounter Pokemon 894\# Regieleki
+- Encounter Pokemon 895\# Regidrago
+- Encounter Pokemon 896\# Glastrier
+- Encounter Pokemon 897\# Spectrier
+- Encounter Pokemon 898\# Calyrex
+- Encounter Pokemon 899\# Wyrdeer
+- Encounter Pokemon 900\# Kleavor
+- Encounter Pokemon 901\# Ursaluna
+- Encounter Pokemon 902\# Basculegion
+- Encounter Pokemon 903\# Sneasler
+- Encounter Pokemon 904\# Overqwill
+- Encounter Pokemon 905\# Enamorus
+- Encounter Pokemon 906\# Sprigatito
+- Encounter Pokemon 907\# Floragato
+- Encounter Pokemon 908\# Meowscarada
+- Encounter Pokemon 909\# Fuecoco
+- Encounter Pokemon 910\# Crocalor
+- Encounter Pokemon 911\# Skeledirge
+- Encounter Pokemon 912\# Quaxly
+- Encounter Pokemon 913\# Quaxwell
+- Encounter Pokemon 914\# Quaquaval
+- Encounter Pokemon 915\# Lechonk
+- Encounter Pokemon 916\# Oinkologne
+- Encounter Pokemon 917\# Dudunsparce
+- Encounter Pokemon 918\# Tarountula
+- Encounter Pokemon 919\# Spidops
+- Encounter Pokemon 920\# Nymble
+- Encounter Pokemon 921\# Lokix
+- Encounter Pokemon 922\# Rellor
+- Encounter Pokemon 923\# Rabsca
+- Encounter Pokemon 924\# Greavard
+- Encounter Pokemon 925\# Houndstone
+- Encounter Pokemon 926\# Flittle
+- Encounter Pokemon 927\# Espathra
+- Encounter Pokemon 928\# Farigiraf
+- Encounter Pokemon 929\# Wiglett
+- Encounter Pokemon 930\# Wugtrio
+- Encounter Pokemon 931\# Dondozo
+- Encounter Pokemon 932\# Veluza
+- Encounter Pokemon 933\# Finizen
+- Encounter Pokemon 934\# Palafin
+- Encounter Pokemon 935\# Smoliv
+- Encounter Pokemon 936\# Dolliv
+- Encounter Pokemon 937\# Arboliva
+- Encounter Pokemon 938\# Capsakid
+- Encounter Pokemon 939\# Scovillain
+- Encounter Pokemon 940\# Tadbulb
+- Encounter Pokemon 941\# Bellibolt
+- Encounter Pokemon 942\# Varoom
+- Encounter Pokemon 943\# Revavroom
+- Encounter Pokemon 944\# Orthworm
+- Encounter Pokemon 945\# Tandemaus
+- Encounter Pokemon 946\# Maushold
+- Encounter Pokemon 947\# Cetoddle
+- Encounter Pokemon 948\# Cetitan
+- Encounter Pokemon 949\# Frigibax
+- Encounter Pokemon 950\# Arctibax
+- Encounter Pokemon 951\# Baxcalibur
+- Encounter Pokemon 952\# Tatsugiri
+- Encounter Pokemon 953\# Cyclizar
+- Encounter Pokemon 954\# Pawmi
+- Encounter Pokemon 955\# Pawmo
+- Encounter Pokemon 956\# Pawmot
+- Encounter Pokemon 957\# Wattrel
+- Encounter Pokemon 958\# Kilowattrel
+- Encounter Pokemon 959\# Bombirdier
+- Encounter Pokemon 960\# Squawkabilly
+- Encounter Pokemon 961\# Flamigo
+- Encounter Pokemon 962\# Klawf
+- Encounter Pokemon 963\# Nacli
+- Encounter Pokemon 964\# Naclstack
+- Encounter Pokemon 965\# Garganacl
+- Encounter Pokemon 966\# Glimmet
+- Encounter Pokemon 967\# Glimmora
+- Encounter Pokemon 968\# Shroodle
+- Encounter Pokemon 969\# Grafaiai
+- Encounter Pokemon 970\# Fidough
+- Encounter Pokemon 971\# Dachsbun
+- Encounter Pokemon 972\# Maschiff
+- Encounter Pokemon 973\# Mabosstiff
+- Encounter Pokemon 974\# Bramblin
+- Encounter Pokemon 975\# Brambleghast
+- Encounter Pokemon 976\# Gimmighoul
+- Encounter Pokemon 977\# Gholdengo
+- Encounter Pokemon 978\# Great Tusk
+- Encounter Pokemon 979\# Brute Bonnet
+- Encounter Pokemon 981\# Sandy Shocks
+- Encounter Pokemon 982\# Scream Tail
+- Encounter Pokemon 983\# Flutter Mane
+- Encounter Pokemon 984\# Slither Wing
+- Encounter Pokemon 985\# Roaring Moon
+- Encounter Pokemon 986\# Iron Treads
+- Encounter Pokemon 988\# Iron Moth
+- Encounter Pokemon 989\# Iron Hands
+- Encounter Pokemon 990\# Iron Jugulis
+- Encounter Pokemon 991\# Iron Thorns
+- Encounter Pokemon 992\# Iron Bundle
+- Encounter Pokemon 993\# Iron Valiant
+- Encounter Pokemon 994\# Ting-Lu
+- Encounter Pokemon 995\# Chien-Pao
+- Encounter Pokemon 996\# Wo-Chien
+- Encounter Pokemon 997\# Chi-Yu
+- Encounter Pokemon 998\# Koraidon
+- Encounter Pokemon 999\# Miraidon
+- Encounter Pokemon 1000\# Tinkatink
+- Encounter Pokemon 1001\# Tinkatuff
+- Encounter Pokemon 1002\# Tinkaton
+- Encounter Pokemon 1003\# Charcadet
+- Encounter Pokemon 1004\# Armarouge
+- Encounter Pokemon 1005\# Ceruledge
+- Encounter Pokemon 1006\# Toedscool
+- Encounter Pokemon 1007\# Toedscruel
+- Encounter Pokemon 1008\# Kingambit
+- Encounter Pokemon 1009\# Clodsire
+- Encounter Pokemon 1010\# Annihilape
+
+</details>
+
+## AC70E41BB699CB9F (v1.3.0)
+
+<details><summary>683 cheats</summary>
+
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- \#01. Inf. Health
+- \#02a Inf. PP ★
+- \#02b Inf. PP (Enemy Cannot Perform Moves)
+- \#03. OHK
+- \#04a Damage Multiplier (3x) ★
+- \#04b Damage Multiplier (5x)
+- \#04c Damage Multiplier (8x)
+- Disable Exp Share v1.3.0
+- Disable Exp Share(off) v1.3.0
+- Default EXP (v1.3.0)
+- 2x candy EXP (v1.3.0)
+- 4x candy EXP (v1.3.0)
+- 8x candy EXP (v1.3.0)
+- 16x candy EXP (v1.3.0)
+- 32x candy EXP (v1.3.0)
+- 100% Fast capture on(v1.3.0)
+- 100% Fast capture off(v1.3.0)
+- Tera Orb Recharges After Battle
+- Disable Tera Orb Code
+- Encounter Mod Off (v1.3.0)
+- Encounter Mod On (v1.3.0)
+- Encounter Eevee
+- Encounter Default Form
+- Encounter Master Ball
+- Encounter Level 100
+- Force Shiny On (v1.3.0)
+- Force Shiny Off (v1.3.0)
+- 4x Shiny Chance
+- 4x Shiny Off
+- Ability Off
+- Ability 1
+- Ability 2
+- Ability Hidden
+- 6IV On
+- 6IV Off
+- Nature Off (1.3.0)
+- (None) Hardy (1.3.0)
+- (+Atk, -Def) Lonely (1.3.0)
+- (+Atk, -Spd) Brave (1.3.0)
+- (+Atk, -SAtk) Adamant (1.3.0)
+- (+Atk, -SDef) Naughty (1.3.0)
+- (+Def, -Atk) Bold (1.3.0)
+- (None) Docile (1.3.0)
+- (+Def, -Spd) Relaxed (1.3.0)
+- (+Def, -SAtk) Impish (1.3.0)
+- (+Def, -SDef) Lax (1.3.0)
+- (+Spd, -Atk) Timid (1.3.0)
+- (+Spd, -Def) Hasty (1.3.0)
+- (None) Serious (1.3.0)
+- (+Spd, -SAtk) Jolly (1.3.0)
+- (+Spd, -SDef) Naive (1.3.0)
+- (+SAtk, -Atk) Modest (1.3.0)
+- (+SAtk, -Def) Mild (1.3.0)
+- (+SAtk, -Spd) Quiet (1.3.0)
+- (None) Bashful (1.3.0)
+- (+SAtk, -SDef) Rash (1.3.0)
+- (+SDef, -Atk) Calm (1.3.0)
+- (+SDef, -Def) Gentle (1.3.0)
+- (+SDef, -Spd) Sassy (1.3.0)
+- (+SDef, -SAtk) Careful (1.3.0)
+- (None) Quirky (1.3.0)
+- Ignore Evolve Condition (on) (v1.3.0)
+- 2nd split Ignore Evolve Condition  (on) (v1.3.0)
+- Ignore Evolve Condition (off) (v1.3.0)
+- 2nd split off Ignore Evolve Condition  (off) (v1.3.0)
+- Destiny Knot inherits 6 IVs off
+- Destiny Knot inherits 6 IVs
+- Egg Rolls Off
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K Masuda Rolls
+- Items No decrease v1.3.0
+- Items No Decrease Off
+- 07\# Items 990 When Use
+- Inf Items When Use (off)
+- Enable IV Judge (on) (v1.3.0)
+- Enable IV Judge (off) (v1.3.0)
+- 60FPS v1.3.0
+- 30FPS v1.3.0
+- Animation-Fixes-v3 v1.3.0
+- Improved-Camera v1.3.0
+- \#05. Game Speed (L3+↑/↓ Speed Up/Down
+- 001 Sprigatito
+- 002 Floragato
+- 003 Meowscarada
+- 004 Fuecoco
+- 005 Crocalor
+- 006 Skeledirge
+- 007 Quaxly
+- 008 Quaxwell
+- 009 Quaquaval
+- 010 Lechonk
+- 011 Oinkologne
+- 012 Tarountula
+- 013 Spidops
+- 014 Nymble
+- 015 Lokix
+- 016 Hoppip
+- 017 Skiploom
+- 018 Jumpluff
+- 019 Fletchling
+- 020 Fletchinder
+- 021 Talonflame
+- 022 Pawmi
+- 023 Pawmo
+- 024 Pawmot
+- 025 Houndour
+- 026 Houndoom
+- 027 Yungoos
+- 028 Gumshoos
+- 029 Skwovet
+- 030 Greedent
+- 031 Sunkern
+- 032 Sunflora
+- 033 Kricketot
+- 034 Kricketune
+- 035 Scatterbug
+- 036 Spewpa
+- 037 Vivillon
+- 038 Combee
+- 039 Vespiquen
+- 040 Rookidee
+- 041 Corvisquire
+- 042 Corviknight
+- 043 Happiny
+- 044 Chansey
+- 045 Blissey
+- 046 Azurill
+- 047 Marill
+- 048 Azumarill
+- 049 Surskit
+- 050 Masquerain
+- 051 Buizel
+- 052 Floatzel
+- 053 Wooper
+- 054 Clodsire
+- 055 Psyduck
+- 056 Golduck
+- 057 Chewtle
+- 058 Drednaw
+- 059 Igglybuff
+- 060 Jigglypuff
+- 061 Wigglytuff
+- 062 Ralts
+- 063 Kirlia
+- 064 Gardevoir
+- 065 Gallade
+- 066 Drowzee
+- 067 Hypno
+- 068 Gastly
+- 069 Haunter
+- 070 Gengar
+- 071 Tandemaus
+- 072 Maushold
+- 073 Pichu
+- 074 Pikachu
+- 075 Raichu
+- 076 Fidough
+- 077 Dachsbun
+- 078 Slakoth
+- 079 Vigoroth
+- 080 Slaking
+- 081 Bounsweet
+- 082 Steenee
+- 083 Tsareena
+- 084 Smoliv
+- 085 Dolliv
+- 086 Arboliva
+- 087 Bonsly
+- 088 Sudowoodo
+- 089 Rockruff
+- 090 Lycanroc
+- 091 Rolycoly
+- 092 Carkol
+- 093 Coalossal
+- 094 Shinx
+- 095 Luxio
+- 096 Luxray
+- 097 Starly
+- 098 Staravia
+- 099 Staraptor
+- 100 Oricorio
+- 101 Mareep
+- 102 Flaaffy
+- 103 Ampharos
+- 104 Petilil
+- 105 Liligant
+- 105 Hisui Liligant
+- 106 Shroomish
+- 107 Breloom
+- 108 Applin
+- 109 Flapple
+- 110 Appletun
+- 111 Spoink
+- 112 Grumpig
+- 113 Squawkabilly
+- 114 Misdreavus
+- 115 Mismagius
+- 116 Makuhita
+- 117 Hariyama
+- 118 Crabrawler
+- 119 Crabominable
+- 120 Salandit
+- 121 Salazzle
+- 122 Phanpy
+- 123 Donphan
+- 124 Cufant
+- 125 Copperajah
+- 126 Gible
+- 127 Gabite
+- 128 Garchomp
+- 129 Nacli
+- 130 Naclstack
+- 131 Garganacl
+- 132 Wingull
+- 133 Pelipper
+- 134 Magikarp
+- 135 Gyarados
+- 136 Arrokuda
+- 137 Barraskewda
+- 138 Basculin
+- 139 Gulpin
+- 140 Swalot
+- 141 Meowth
+- 142 Persian
+- 143 Drifloon
+- 144 Drifblim
+- 145 Flabebe
+- 146 Floette
+- 147 Florges
+- 148 Diglett
+- 149 Dugtrio
+- 150 Torkoal
+- 151 Numel
+- 152 Camerupt
+- 153 Bronzor
+- 154 Bronzong
+- 155 Axew
+- 156 Fraxure
+- 157 Haxorus
+- 158 Mankey
+- 159 Primeape
+- 160 Annihilape
+- 161 Meditite
+- 162 Medicham
+- 163 Riolu
+- 164 Lucario
+- 165 Charcadet
+- 166 Armarouge
+- 167 Ceruledge
+- 168 Barboach
+- 169 Whiscash
+- 170 Tadbulb
+- 171 Bellibolt
+- 172 Goomy
+- 173 Sliggoo
+- 173 Sliggoo
+- 174 Goodra
+- 174 Hisui Goodra
+- 175 Croagunk
+- 176 Toxicroak
+- 177 Wattrel
+- 178 Kilowattrel
+- 179 Eevee
+- 180 Vaporeon
+- 181 Jolteon
+- 182 Flareon
+- 183 Espeon
+- 184 Umbreon
+- 185 Leafeon
+- 186 Glaceon
+- 187 Sylveon
+- 188 Dunsparce
+- 189 Dudunsparce
+- 190 Deerling
+- 191 Sawsbuck
+- 192 Girafarig
+- 193 Farigiraf
+- 194 Grimer
+- 195 Muk
+- 196 Maschiff
+- 197 Mabosstiff
+- 198 Toxel
+- 199 Toxtricity
+- 200 Dedenne
+- 201 Pachirisu
+- 202 Shroodle
+- 203 Grafaiai
+- 204 Stantler
+- 205 Foongus
+- 206 Amoonguss
+- 207 Voltorb
+- 207 Hisui Voltorb
+- 208 Electrode
+- 208 Hisui Electrode
+- 209 Magnemite
+- 210 Magneton
+- 211 Magnezone
+- 212 Ditto
+- 213 Growlithe
+- 213 Hisui Growlithe
+- 214 Arcanine
+- 214 Hisui Arcanine
+- 215 Teddiursa
+- 216 Ursaring
+- 217 Zangoose
+- 218 Seviper
+- 219 Swablu
+- 220 Altaria
+- 221 Skiddo
+- 222 Gogoat
+- 223 Tauros
+- 224 Litleo
+- 225 Pyroar
+- 226 Stunky
+- 227 Skuntank
+- 228 Zorua
+- 228 Hisui Zorua
+- 229 Zoroark
+- 229 Hisui Zoroark
+- 230 Sneasel
+- 230 Hisui Sneasel
+- 231 Weavile
+- 232 Murkrow
+- 233 Honchkrow
+- 234 Gothita
+- 235 Gothorita
+- 236 Gothitelle
+- 237 Sinistea
+- 238 Polteageist
+- 239 Mimikyu
+- 240 Klefki
+- 241 Indeedee
+- 242 Bramblin
+- 243 Brambleghast
+- 244 Toedscool
+- 245 Toedscruel
+- 246 Tropius
+- 247 Fomantis
+- 248 Lurantis
+- 249 Klawf
+- 250 Capsakid
+- 251 Scovillain
+- 252 Cacnea
+- 253 Cacturne
+- 254 Rellor
+- 255 Rabsca
+- 256 Venonat
+- 257 Venomoth
+- 258 Pineco
+- 259 Forretress
+- 260 Scyther
+- 261 Scizor
+- 262 Heracross
+- 263 Flittle
+- 264 Espathra
+- 265 Hippopotas
+- 266 Hippowdon
+- 267 Sandile
+- 268 Krokorok
+- 269 Krookodile
+- 270 Silicobra
+- 271 Sandaconda
+- 272 Mudbray
+- 273 Mudsdale
+- 274 Larvesta
+- 275 Volcarona
+- 276 Bagon
+- 277 Shelgon
+- 278 Salamence
+- 279 Tinkatink
+- 280 Tinkatuff
+- 281 Tinkaton
+- 282 Hatenna
+- 283 Hattrem
+- 284 Hatterene
+- 285 Impidimp
+- 286 Morgrem
+- 287 Grimmsnarl
+- 288 Wiglett
+- 289 Wugtrio
+- 290 Bombirdier
+- 291 Finizen
+- 292 Palafin
+- 293 Varoom
+- 294 Revavroom
+- 295 Cyclizar
+- 296 Orthworm
+- 297 Sableye
+- 298 Shuppet
+- 299 Banette
+- 300 Falinks
+- 301 Hawlucha
+- 302 Spiritomb
+- 303 Noibat
+- 304 Noivern
+- 305 Dreepy
+- 306 Drakloak
+- 307 Dragapult
+- 308 Glimmet
+- 309 Glimmora
+- 310 Rotom
+- 311 Greavard
+- 312 Houndstone
+- 313 Oranguru
+- 314 Passimian
+- 315 Komala
+- 316 Larvitar
+- 317 Pupitar
+- 318 Tyranitar
+- 319 Stonjourner
+- 320 Eiscue
+- 321 Pincurchin
+- 322 Sandygast
+- 323 Palossand
+- 324 Slowpoke
+- 325 Slowbro
+- 326 Slowking
+- 327 Shellos
+- 328 Gastrodon
+- 329 Shellder
+- 330 Cloyster
+- 331 Qwilfish
+- 331 Hisui Qwilfish
+- 332 Luvdisc
+- 333 Fineon
+- 334 Lumineon
+- 335 Bruxish
+- 336 Alomomola
+- 337 Skrelp
+- 338 Dragalge
+- 339 Clauncher
+- 340 Clawitzer
+- 341 Tynamo
+- 342 Elektrik
+- 343 Elektross
+- 344 Mareanie
+- 345 Toxapex
+- 346 Flamigo
+- 347 Dratini
+- 348 Dragonair
+- 349 Dragonite
+- 350 Snom
+- 351 Frosmoth
+- 352 Snover
+- 353 Abomasnow
+- 354 Delibird
+- 355 Cubchoo
+- 356 Beartic
+- 357 Snorunt
+- 358 Galie
+- 359 Froslass
+- 360 Cryogonal
+- 361 Cetoddle
+- 362 Cetitan
+- 363 Bergmite
+- 364 Avalugg
+- 364 Hisui Avalugg
+- 365 Rufflet
+- 366 Braviary
+- 366 Hisui Braviary
+- 367 Pawniard
+- 368 Bisharp
+- 369 Kingambit
+- 370 Deino
+- 371 Zweilous
+- 372 Hydreigon
+- 373 Veluza
+- 374 Dondozo
+- 375 Tatsugiri
+- 376 Great Tusk
+- 377 Scream Tail
+- 378 Brute Bonnet
+- 379 Flutter Mane
+- 380 Slither Wing
+- 381 Sandy Shocks
+- 382 Iron Treads
+- 383 Iron Bundle
+- 384 Iron Hands
+- 385 Iron Jugulis
+- 386 Iron Moth
+- 387 Iron Thorns
+- 388 Frigibax
+- 389 Arctibax
+- 390 Baxcalibur
+- 391 Gimmighoul
+- 392 Gholdengo
+- 393 Wo-Chien
+- 394 Chien-Pao
+- 395 Ting-Lu
+- 396 Chi-Yu
+- 397 Roaring Moon
+- 398 Iron Valiant
+- 399 Koraidon
+- 400 Miraidon
+- 980 Pokemon Walking Wake
+- 987 Pokemon Iron Leaves
+- Encounter Pokemon 4\# Charmander
+- Encounter Pokemon 5\# Charmeleon
+- Encounter Pokemon 6\# Charizard
+- Encounter Pokemon 144\# Articuno
+- Encounter Pokemon 145\# Zapdos
+- Encounter Pokemon 146\# Moltres
+- Encounter Pokemon 150\# Mewtwo
+- Encounter Pokemon 151\# Mew
+- Encounter Pokemon 155\# Cyndaquil
+- Encounter Pokemon 156\# Quilava
+- Encounter Pokemon 157\# Typhlosion
+- Encounter Pokemon 157\# Hisui Typhlosion
+- Encounter Pokemon 195\# Quagsire
+- Encounter Pokemon 382\# Kyogre
+- Encounter Pokemon 383\# Groudon
+- Encounter Pokemon 384\# Rayquaza
+- Encounter Pokemon 480\# Uxie
+- Encounter Pokemon 481\# Mesprit
+- Encounter Pokemon 482\# Azelf
+- Encounter Pokemon 483\# Dialga
+- Encounter Pokemon 483\# Hisui Dialga
+- Encounter Pokemon 484\# Palkia
+- Encounter Pokemon 484\# Hisui Palkia
+- Encounter Pokemon 485\# Heatran
+- Encounter Pokemon 487\# Giratina
+- Encounter Pokemon 488\# Cresselia
+- Encounter Pokemon 493\# Arceus
+- Encounter Pokemon 501\# Oshawott
+- Encounter Pokemon 502\# Dewott
+- Encounter Pokemon 503\# Samurott
+- Encounter Pokemon 503\# Hisui Samurott
+- Encounter Pokemon 641\# Tornadus
+- Encounter Pokemon 642\# Thundurus
+- Encounter Pokemon 643\# Landorus
+- Encounter Pokemon 648\# Meloetta
+- Encounter Pokemon 650\# Chespin
+- Encounter Pokemon 651\# Quilladin
+- Encounter Pokemon 652\# Chesnaught
+- Encounter Pokemon 653\# Fennekin
+- Encounter Pokemon 654\# Braixen
+- Encounter Pokemon 655\# Delphox
+- Encounter Pokemon 656\# Froakie
+- Encounter Pokemon 657\# Frogadier
+- Encounter Pokemon 658\# Greninja
+- Encounter Pokemon 703\# Carbink
+- Encounter Pokemon 719\# Diancie
+- Encounter Pokemon 720\# Hoopa
+- Encounter Pokemon 721\# Volcanion
+- Encounter Pokemon 722\# Rowlet
+- Encounter Pokemon 723\# Dartrix
+- Encounter Pokemon 724\# Decidueye
+- Encounter Pokemon 724\# Hisui Decidueye
+- Encounter Pokemon 801\# Magearna
+- Encounter Pokemon 810\# Grookey
+- Encounter Pokemon 811\# Thwackey
+- Encounter Pokemon 812\# Rillaboom
+- Encounter Pokemon 813\# Scorbunny
+- Encounter Pokemon 814\# Raboot
+- Encounter Pokemon 815\# Cinderace
+- Encounter Pokemon 816\# Sobble
+- Encounter Pokemon 817\# Drizzile
+- Encounter Pokemon 818\# Inteleon
+- Encounter Pokemon 863\# Perrserker
+- Encounter Pokemon 888\# Zacian
+- Encounter Pokemon 889\# Zamazenta
+- Encounter Pokemon 890\# Eternatus
+- Encounter Pokemon 891\# Kubfu
+- Encounter Pokemon 892\# Urshifu
+- Encounter Pokemon 893\# Zarude
+- Encounter Pokemon 894\# Regieleki
+- Encounter Pokemon 895\# Regidrago
+- Encounter Pokemon 896\# Glastrier
+- Encounter Pokemon 897\# Spectrier
+- Encounter Pokemon 898\# Calyrex
+- Encounter Pokemon 899\# Wyrdeer
+- Encounter Pokemon 900\# Kleavor
+- Encounter Pokemon 901\# Ursaluna
+- Encounter Pokemon 902\# Basculegion
+- Encounter Pokemon 903\# Sneasler
+- Encounter Pokemon 904\# Overqwill
+- Encounter Pokemon 905\# Enamorus
+- Encounter Pokemon 906\# Sprigatito
+- Encounter Pokemon 907\# Floragato
+- Encounter Pokemon 908\# Meowscarada
+- Encounter Pokemon 909\# Fuecoco
+- Encounter Pokemon 910\# Crocalor
+- Encounter Pokemon 911\# Skeledirge
+- Encounter Pokemon 912\# Quaxly
+- Encounter Pokemon 913\# Quaxwell
+- Encounter Pokemon 914\# Quaquaval
+- Encounter Pokemon 915\# Lechonk
+- Encounter Pokemon 916\# Oinkologne
+- Encounter Pokemon 917\# Dudunsparce
+- Encounter Pokemon 918\# Tarountula
+- Encounter Pokemon 919\# Spidops
+- Encounter Pokemon 920\# Nymble
+- Encounter Pokemon 921\# Lokix
+- Encounter Pokemon 922\# Rellor
+- Encounter Pokemon 923\# Rabsca
+- Encounter Pokemon 924\# Greavard
+- Encounter Pokemon 925\# Houndstone
+- Encounter Pokemon 926\# Flittle
+- Encounter Pokemon 927\# Espathra
+- Encounter Pokemon 928\# Farigiraf
+- Encounter Pokemon 929\# Wiglett
+- Encounter Pokemon 930\# Wugtrio
+- Encounter Pokemon 931\# Dondozo
+- Encounter Pokemon 932\# Veluza
+- Encounter Pokemon 933\# Finizen
+- Encounter Pokemon 934\# Palafin
+- Encounter Pokemon 935\# Smoliv
+- Encounter Pokemon 936\# Dolliv
+- Encounter Pokemon 937\# Arboliva
+- Encounter Pokemon 938\# Capsakid
+- Encounter Pokemon 939\# Scovillain
+- Encounter Pokemon 940\# Tadbulb
+- Encounter Pokemon 941\# Bellibolt
+- Encounter Pokemon 942\# Varoom
+- Encounter Pokemon 943\# Revavroom
+- Encounter Pokemon 944\# Orthworm
+- Encounter Pokemon 945\# Tandemaus
+- Encounter Pokemon 946\# Maushold
+- Encounter Pokemon 947\# Cetoddle
+- Encounter Pokemon 948\# Cetitan
+- Encounter Pokemon 949\# Frigibax
+- Encounter Pokemon 950\# Arctibax
+- Encounter Pokemon 951\# Baxcalibur
+- Encounter Pokemon 952\# Tatsugiri
+- Encounter Pokemon 953\# Cyclizar
+- Encounter Pokemon 954\# Pawmi
+- Encounter Pokemon 955\# Pawmo
+- Encounter Pokemon 956\# Pawmot
+- Encounter Pokemon 957\# Wattrel
+- Encounter Pokemon 958\# Kilowattrel
+- Encounter Pokemon 959\# Bombirdier
+- Encounter Pokemon 960\# Squawkabilly
+- Encounter Pokemon 961\# Flamigo
+- Encounter Pokemon 962\# Klawf
+- Encounter Pokemon 963\# Nacli
+- Encounter Pokemon 964\# Naclstack
+- Encounter Pokemon 965\# Garganacl
+- Encounter Pokemon 966\# Glimmet
+- Encounter Pokemon 967\# Glimmora
+- Encounter Pokemon 968\# Shroodle
+- Encounter Pokemon 969\# Grafaiai
+- Encounter Pokemon 970\# Fidough
+- Encounter Pokemon 971\# Dachsbun
+- Encounter Pokemon 972\# Maschiff
+- Encounter Pokemon 973\# Mabosstiff
+- Encounter Pokemon 974\# Bramblin
+- Encounter Pokemon 975\# Brambleghast
+- Encounter Pokemon 976\# Gimmighoul
+- Encounter Pokemon 977\# Gholdengo
+- Encounter Pokemon 978\# Great Tusk
+- Encounter Pokemon 979\# Brute Bonnet
+- Encounter Pokemon 981\# Sandy Shocks
+- Encounter Pokemon 982\# Scream Tail
+- Encounter Pokemon 983\# Flutter Mane
+- Encounter Pokemon 984\# Slither Wing
+- Encounter Pokemon 985\# Roaring Moon
+- Encounter Pokemon 986\# Iron Treads
+- Encounter Pokemon 988\# Iron Moth
+- Encounter Pokemon 989\# Iron Hands
+- Encounter Pokemon 990\# Iron Jugulis
+- Encounter Pokemon 991\# Iron Thorns
+- Encounter Pokemon 992\# Iron Bundle
+- Encounter Pokemon 993\# Iron Valiant
+- Encounter Pokemon 994\# Ting-Lu
+- Encounter Pokemon 995\# Chien-Pao
+- Encounter Pokemon 996\# Wo-Chien
+- Encounter Pokemon 997\# Chi-Yu
+- Encounter Pokemon 998\# Koraidon
+- Encounter Pokemon 999\# Miraidon
+- Encounter Pokemon 1000\# Tinkatink
+- Encounter Pokemon 1001\# Tinkatuff
+- Encounter Pokemon 1002\# Tinkaton
+- Encounter Pokemon 1003\# Charcadet
+- Encounter Pokemon 1004\# Armarouge
+- Encounter Pokemon 1005\# Ceruledge
+- Encounter Pokemon 1006\# Toedscool
+- Encounter Pokemon 1007\# Toedscruel
+- Encounter Pokemon 1008\# Kingambit
+- Encounter Pokemon 1009\# Clodsire
+- Encounter Pokemon 1010\# Annihilape
+
+</details>
+
+## 92A2F1DDB9523799 (v1.2.0)
+
+Credits: Thx for GBATemp
+
+<details><summary>1,359 cheats</summary>
+
+- 60FPS v1.2.0
+- 30FPS v1.2.0
+- アニメーションの修正v3 v1.2.0
+- カメラ機能改善 v1.2.0
+- ゲームプレイスピードx0.5 v1.2.0
+- ゲームプレイスピードx0.75 v1.2.0
+- ゲームプレイスピードx1.0 v1.2.0
+- ゲームプレイスピードx1.25 v1.2.0
+- ゲームプレイスピードx1.5 v1.2.0
+- ゲームプレイスピードx1.75 v1.2.0
+- ゲームプレイスピードx2.0 v1.2.0
+- ゲームプレイスピードx2.5 v1.2.0
+- ゲームプレイスピードx3.0 v1.2.0
+- アイテム減少なし v1.2.0
+- アイテム減少なし Off
+- アイテム使用後999個(ON) (v1.2.0)
+- アイテム使用後999個(OFF) (v1.2.0)
+- お金無限 (オン) 1.2.0
+- お金無限 (オフ) 1.2.0
+- 捕獲率100％ on(v1.2.0)
+- 捕獲率100％ off(v1.2.0)
+- バトル終了後テラスタルオーブフルチャージ(オン)
+- バトル終了後テラスタルオーブフルチャージ(オフ)
+- Force Shiny On (v1.2.0)
+- Force Shiny Off (v1.2.0)
+- 4x Shiny Chance
+- 4x Shiny Off
+- Egg Rolls Off
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K 国際孵化
+- 6IV On
+- 6IV Off
+- Ignore Evolve Condition (on) (v1.2.0)
+- Ignore Evolve Condition (off) (v1.2.0)
+- 2nd split Ignore Evolve Condition  (on) (v1.2.0)
+- 2nd split off Ignore Evolve Condition  (off) (v1.2.0)
+- あかいいと 継承 6IVs オン
+- あかいいと 継承 6IVs オフ
+- 経験値共有オフ(オン) v1.2.0
+- 経験値共有オフ(オフ) v1.2.0
+- Default EXP (v1.2.0)
+- 2x candy EXP (v1.2.0)
+- 4x candy EXP (v1.2.0)
+- 8x candy EXP (v1.2.0)
+- 16x candy EXP (v1.2.0)
+- 32x candy EXP (v1.2.0)
+- 野生遭遇 ビビヨン-Polar (v1.2.0)
+- 野生遭遇 ビビヨン-Tundra (v1.2.0)
+- 野生遭遇 ビビヨン-Continental (v1.2.0)
+- 野生遭遇 ビビヨン-Garden (v1.2.0)
+- 野生遭遇 ビビヨン-Elegant (v1.2.0)
+- 野生遭遇 ビビヨン-Meadow (v1.2.0)
+- 野生遭遇 ビビヨン-Modern (v1.2.0)
+- 野生遭遇 ビビヨン-Archipelago (v1.2.0)
+- 野生遭遇 ビビヨン-High Planes (v1.2.0)
+- 野生遭遇 ビビヨン-Sandstorm (v1.2.0)
+- 野生遭遇 ビビヨン-River (v1.2.0)
+- 野生遭遇 ビビヨン-Monsoon (v1.2.0)
+- 野生遭遇 ビビヨン-Savanna (v1.2.0)
+- 野生遭遇 ビビヨン-Sun (v1.2.0)
+- 野生遭遇 ビビヨン-Jungle (v1.2.0)
+- 野生遭遇 ビビヨン-Fancy (v1.2.0)
+- 野生遭遇 ビビヨン-PokeBall (v1.2.0)
+- 野生遭遇 ビビヨン-Marine (v1.2.0)
+- 野生遭遇 ビビヨン-Ocean (v1.2.0)
+- Disable Exp Share v1.2.0
+- Disable Exp Share(off) v1.2.0
+- 100% Fast capture on(v1.2.0)
+- 100% Fast capture off(v1.2.0)
+- Tera Orb Recharges After Battle
+- Disable Tera Orb Code
+- Encounter Mod Off (v1.2.0)
+- Encounter Mod On (v1.2.0)
+- Encounter Eevee
+- Encounter Default Form
+- Encounter Master Ball
+- Encounter Level 100
+- Ability Off
+- Ability 1
+- Ability 2
+- Ability Hidden
+- Nature Off (1.2.0)
+- (None) Hardy (1.2.0)
+- (+Atk, -Def) Lonely (1.2.0)
+- (+Atk, -Spd) Brave (1.2.0)
+- (+Atk, -SAtk) Adamant (1.2.0)
+- (+Atk, -SDef) Naughty (1.2.0)
+- (+Def, -Atk) Bold (1.2.0)
+- (None) Docile (1.2.0)
+- (+Def, -Spd) Relaxed (1.2.0)
+- (+Def, -SAtk) Impish (1.2.0)
+- (+Def, -SDef) Lax (1.2.0)
+- (+Spd, -Atk) Timid (1.2.0)
+- (+Spd, -Def) Hasty (1.2.0)
+- (None) Serious (1.2.0)
+- (+Spd, -SAtk) Jolly (1.2.0)
+- (+Spd, -SDef) Naive (1.2.0)
+- (+SAtk, -Atk) Modest (1.2.0)
+- (+SAtk, -Def) Mild (1.2.0)
+- (+SAtk, -Spd) Quiet (1.2.0)
+- (None) Bashful (1.2.0)
+- (+SAtk, -SDef) Rash (1.2.0)
+- (+SDef, -Atk) Calm (1.2.0)
+- (+SDef, -Def) Gentle (1.2.0)
+- (+SDef, -Spd) Sassy (1.2.0)
+- (+SDef, -SAtk) Careful (1.2.0)
+- (None) Quirky (1.2.0)
+- Destiny Knot inherits 6 IVs off
+- Destiny Knot inherits 6 IVs
+- Egg 64K Masuda Rolls
+- Items No decrease v1.2.0
+- Items No Decrease Off
+- 07\# Items 990 When Use
+- Inf Items When Use (off)
+- Enable IV Judge (on) (v1.2.0)
+- Enable IV Judge (off) (v1.2.0)
+- Animation-Fixes-v3 v1.2.0
+- Improved-Camera v1.2.0
+- 001 Sprigatito
+- 002 Floragato
+- 003 Meowscarada
+- 004 Fuecoco
+- 005 Crocalor
+- 006 Skeledirge
+- 007 Quaxly
+- 008 Quaxwell
+- 009 Quaquaval
+- 010 Lechonk
+- 011 Oinkologne
+- 012 Tarountula
+- 013 Spidops
+- 014 Nymble
+- 015 Lokix
+- 016 Hoppip
+- 017 Skiploom
+- 018 Jumpluff
+- 019 Fletchling
+- 020 Fletchinder
+- 021 Talonflame
+- 022 Pawmi
+- 023 Pawmo
+- 024 Pawmot
+- 025 Houndour
+- 026 Houndoom
+- 027 Yungoos
+- 028 Gumshoos
+- 029 Skwovet
+- 030 Greedent
+- 031 Sunkern
+- 032 Sunflora
+- 033 Kricketot
+- 034 Kricketune
+- 035 Scatterbug
+- 036 Spewpa
+- 037 Vivillon
+- 038 Combee
+- 039 Vespiquen
+- 040 Rookidee
+- 041 Corvisquire
+- 042 Corviknight
+- 043 Happiny
+- 044 Chansey
+- 045 Blissey
+- 046 Azurill
+- 047 Marill
+- 048 Azumarill
+- 049 Surskit
+- 050 Masquerain
+- 051 Buizel
+- 052 Floatzel
+- 053 Wooper
+- 054 Clodsire
+- 055 Psyduck
+- 056 Golduck
+- 057 Chewtle
+- 058 Drednaw
+- 059 Igglybuff
+- 060 Jigglypuff
+- 061 Wigglytuff
+- 062 Ralts
+- 063 Kirlia
+- 064 Gardevoir
+- 065 Gallade
+- 066 Drowzee
+- 067 Hypno
+- 068 Gastly
+- 069 Haunter
+- 070 Gengar
+- 071 Tandemaus
+- 072 Maushold
+- 073 Pichu
+- 074 Pikachu
+- 075 Raichu
+- 076 Fidough
+- 077 Dachsbun
+- 078 Slakoth
+- 079 Vigoroth
+- 080 Slaking
+- 081 Bounsweet
+- 082 Steenee
+- 083 Tsareena
+- 084 Smoliv
+- 085 Dolliv
+- 086 Arboliva
+- 087 Bonsly
+- 088 Sudowoodo
+- 089 Rockruff
+- 090 Lycanroc
+- 091 Rolycoly
+- 092 Carkol
+- 093 Coalossal
+- 094 Shinx
+- 095 Luxio
+- 096 Luxray
+- 097 Starly
+- 098 Staravia
+- 099 Staraptor
+- 100 Oricorio
+- 101 Mareep
+- 102 Flaaffy
+- 103 Ampharos
+- 104 Petilil
+- 105 Liligant
+- 105 Hisui Liligant
+- 106 Shroomish
+- 107 Breloom
+- 108 Applin
+- 109 Flapple
+- 110 Appletun
+- 111 Spoink
+- 112 Grumpig
+- 113 Squawkabilly
+- 114 Misdreavus
+- 115 Mismagius
+- 116 Makuhita
+- 117 Hariyama
+- 118 Crabrawler
+- 119 Crabominable
+- 120 Salandit
+- 121 Salazzle
+- 122 Phanpy
+- 123 Donphan
+- 124 Cufant
+- 125 Copperajah
+- 126 Gible
+- 127 Gabite
+- 128 Garchomp
+- 129 Nacli
+- 130 Naclstack
+- 131 Garganacl
+- 132 Wingull
+- 133 Pelipper
+- 134 Magikarp
+- 135 Gyarados
+- 136 Arrokuda
+- 137 Barraskewda
+- 138 Basculin
+- 139 Gulpin
+- 140 Swalot
+- 141 Meowth
+- 142 Persian
+- 143 Drifloon
+- 144 Drifblim
+- 145 Flabebe
+- 146 Floette
+- 147 Florges
+- 148 Diglett
+- 149 Dugtrio
+- 150 Torkoal
+- 151 Numel
+- 152 Camerupt
+- 153 Bronzor
+- 154 Bronzong
+- 155 Axew
+- 156 Fraxure
+- 157 Haxorus
+- 158 Mankey
+- 159 Primeape
+- 160 Annihilape
+- 161 Meditite
+- 162 Medicham
+- 163 Riolu
+- 164 Lucario
+- 165 Charcadet
+- 166 Armarouge
+- 167 Ceruledge
+- 168 Barboach
+- 169 Whiscash
+- 170 Tadbulb
+- 171 Bellibolt
+- 172 Goomy
+- 173 Sliggoo
+- 173 Sliggoo
+- 174 Goodra
+- 174 Hisui Goodra
+- 175 Croagunk
+- 176 Toxicroak
+- 177 Wattrel
+- 178 Kilowattrel
+- 179 Eevee
+- 180 Vaporeon
+- 181 Jolteon
+- 182 Flareon
+- 183 Espeon
+- 184 Umbreon
+- 185 Leafeon
+- 186 Glaceon
+- 187 Sylveon
+- 188 Dunsparce
+- 189 Dudunsparce
+- 190 Deerling
+- 191 Sawsbuck
+- 192 Girafarig
+- 193 Farigiraf
+- 194 Grimer
+- 195 Muk
+- 196 Maschiff
+- 197 Mabosstiff
+- 198 Toxel
+- 199 Toxtricity
+- 200 Dedenne
+- 201 Pachirisu
+- 202 Shroodle
+- 203 Grafaiai
+- 204 Stantler
+- 205 Foongus
+- 206 Amoonguss
+- 207 Voltorb
+- 207 Hisui Voltorb
+- 208 Electrode
+- 208 Hisui Electrode
+- 209 Magnemite
+- 210 Magneton
+- 211 Magnezone
+- 212 Ditto
+- 213 Growlithe
+- 213 Hisui Growlithe
+- 214 Arcanine
+- 214 Hisui Arcanine
+- 215 Teddiursa
+- 216 Ursaring
+- 217 Zangoose
+- 218 Seviper
+- 219 Swablu
+- 220 Altaria
+- 221 Skiddo
+- 222 Gogoat
+- 223 Tauros
+- 224 Litleo
+- 225 Pyroar
+- 226 Stunky
+- 227 Skuntank
+- 228 Zorua
+- 228 Hisui Zorua
+- 229 Zoroark
+- 229 Hisui Zoroark
+- 230 Sneasel
+- 230 Hisui Sneasel
+- 231 Weavile
+- 232 Murkrow
+- 233 Honchkrow
+- 234 Gothita
+- 235 Gothorita
+- 236 Gothitelle
+- 237 Sinistea
+- 238 Polteageist
+- 239 Mimikyu
+- 240 Klefki
+- 241 Indeedee
+- 242 Bramblin
+- 243 Brambleghast
+- 244 Toedscool
+- 245 Toedscruel
+- 246 Tropius
+- 247 Fomantis
+- 248 Lurantis
+- 249 Klawf
+- 250 Capsakid
+- 251 Scovillain
+- 252 Cacnea
+- 253 Cacturne
+- 254 Rellor
+- 255 Rabsca
+- 256 Venonat
+- 257 Venomoth
+- 258 Pineco
+- 259 Forretress
+- 260 Scyther
+- 261 Scizor
+- 262 Heracross
+- 263 Flittle
+- 264 Espathra
+- 265 Hippopotas
+- 266 Hippowdon
+- 267 Sandile
+- 268 Krokorok
+- 269 Krookodile
+- 270 Silicobra
+- 271 Sandaconda
+- 272 Mudbray
+- 273 Mudsdale
+- 274 Larvesta
+- 275 Volcarona
+- 276 Bagon
+- 277 Shelgon
+- 278 Salamence
+- 279 Tinkatink
+- 280 Tinkatuff
+- 281 Tinkaton
+- 282 Hatenna
+- 283 Hattrem
+- 284 Hatterene
+- 285 Impidimp
+- 286 Morgrem
+- 287 Grimmsnarl
+- 288 Wiglett
+- 289 Wugtrio
+- 290 Bombirdier
+- 291 Finizen
+- 292 Palafin
+- 293 Varoom
+- 294 Revavroom
+- 295 Cyclizar
+- 296 Orthworm
+- 297 Sableye
+- 298 Shuppet
+- 299 Banette
+- 300 Falinks
+- 301 Hawlucha
+- 302 Spiritomb
+- 303 Noibat
+- 304 Noivern
+- 305 Dreepy
+- 306 Drakloak
+- 307 Dragapult
+- 308 Glimmet
+- 309 Glimmora
+- 310 Rotom
+- 311 Greavard
+- 312 Houndstone
+- 313 Oranguru
+- 314 Passimian
+- 315 Komala
+- 316 Larvitar
+- 317 Pupitar
+- 318 Tyranitar
+- 319 Stonjourner
+- 320 Eiscue
+- 321 Pincurchin
+- 322 Sandygast
+- 323 Palossand
+- 324 Slowpoke
+- 325 Slowbro
+- 326 Slowking
+- 327 Shellos
+- 328 Gastrodon
+- 329 Shellder
+- 330 Cloyster
+- 331 Qwilfish
+- 331 Hisui Qwilfish
+- 332 Luvdisc
+- 333 Fineon
+- 334 Lumineon
+- 335 Bruxish
+- 336 Alomomola
+- 337 Skrelp
+- 338 Dragalge
+- 339 Clauncher
+- 340 Clawitzer
+- 341 Tynamo
+- 342 Elektrik
+- 343 Elektross
+- 344 Mareanie
+- 345 Toxapex
+- 346 Flamigo
+- 347 Dratini
+- 348 Dragonair
+- 349 Dragonite
+- 350 Snom
+- 351 Frosmoth
+- 352 Snover
+- 353 Abomasnow
+- 354 Delibird
+- 355 Cubchoo
+- 356 Beartic
+- 357 Snorunt
+- 358 Galie
+- 359 Froslass
+- 360 Cryogonal
+- 361 Cetoddle
+- 362 Cetitan
+- 363 Bergmite
+- 364 Avalugg
+- 364 Hisui Avalugg
+- 365 Rufflet
+- 366 Braviary
+- 366 Hisui Braviary
+- 367 Pawniard
+- 368 Bisharp
+- 369 Kingambit
+- 370 Deino
+- 371 Zweilous
+- 372 Hydreigon
+- 373 Veluza
+- 374 Dondozo
+- 375 Tatsugiri
+- 376 Great Tusk
+- 377 Scream Tail
+- 378 Brute Bonnet
+- 379 Flutter Mane
+- 380 Slither Wing
+- 381 Sandy Shocks
+- 382 Iron Treads
+- 383 Iron Bundle
+- 384 Iron Hands
+- 385 Iron Jugulis
+- 386 Iron Moth
+- 387 Iron Thorns
+- 388 Frigibax
+- 389 Arctibax
+- 390 Baxcalibur
+- 391 Gimmighoul
+- 392 Gholdengo
+- 393 Wo-Chien
+- 394 Chien-Pao
+- 395 Ting-Lu
+- 396 Chi-Yu
+- 397 Roaring Moon
+- 398 Iron Valiant
+- 399 Koraidon
+- 400 Miraidon
+- 980 Pokemon Walking Wake
+- 987 Pokemon Iron Leaves
+- Encounter Pokemon 4\# Charmander
+- Encounter Pokemon 5\# Charmeleon
+- Encounter Pokemon 6\# Charizard
+- Encounter Pokemon 144\# Articuno
+- Encounter Pokemon 145\# Zapdos
+- Encounter Pokemon 146\# Moltres
+- Encounter Pokemon 150\# Mewtwo
+- Encounter Pokemon 151\# Mew
+- Encounter Pokemon 155\# Cyndaquil
+- Encounter Pokemon 156\# Quilava
+- Encounter Pokemon 157\# Typhlosion
+- Encounter Pokemon 157\# Hisui Typhlosion
+- Encounter Pokemon 195\# Quagsire
+- Encounter Pokemon 382\# Kyogre
+- Encounter Pokemon 383\# Groudon
+- Encounter Pokemon 384\# Rayquaza
+- Encounter Pokemon 480\# Uxie
+- Encounter Pokemon 481\# Mesprit
+- Encounter Pokemon 482\# Azelf
+- Encounter Pokemon 483\# Dialga
+- Encounter Pokemon 483\# Hisui Dialga
+- Encounter Pokemon 484\# Palkia
+- Encounter Pokemon 484\# Hisui Palkia
+- Encounter Pokemon 485\# Heatran
+- Encounter Pokemon 487\# Giratina
+- Encounter Pokemon 488\# Cresselia
+- Encounter Pokemon 493\# Arceus
+- Encounter Pokemon 501\# Oshawott
+- Encounter Pokemon 502\# Dewott
+- Encounter Pokemon 503\# Samurott
+- Encounter Pokemon 503\# Hisui Samurott
+- Encounter Pokemon 641\# Tornadus
+- Encounter Pokemon 642\# Thundurus
+- Encounter Pokemon 643\# Landorus
+- Encounter Pokemon 648\# Meloetta
+- Encounter Pokemon 650\# Chespin
+- Encounter Pokemon 651\# Quilladin
+- Encounter Pokemon 652\# Chesnaught
+- Encounter Pokemon 653\# Fennekin
+- Encounter Pokemon 654\# Braixen
+- Encounter Pokemon 655\# Delphox
+- Encounter Pokemon 656\# Froakie
+- Encounter Pokemon 657\# Frogadier
+- Encounter Pokemon 658\# Greninja
+- Encounter Pokemon 703\# Carbink
+- Encounter Pokemon 719\# Diancie
+- Encounter Pokemon 720\# Hoopa
+- Encounter Pokemon 721\# Volcanion
+- Encounter Pokemon 722\# Rowlet
+- Encounter Pokemon 723\# Dartrix
+- Encounter Pokemon 724\# Decidueye
+- Encounter Pokemon 724\# Hisui Decidueye
+- Encounter Pokemon 801\# Magearna
+- Encounter Pokemon 810\# Grookey
+- Encounter Pokemon 811\# Thwackey
+- Encounter Pokemon 812\# Rillaboom
+- Encounter Pokemon 813\# Scorbunny
+- Encounter Pokemon 814\# Raboot
+- Encounter Pokemon 815\# Cinderace
+- Encounter Pokemon 816\# Sobble
+- Encounter Pokemon 817\# Drizzile
+- Encounter Pokemon 818\# Inteleon
+- Encounter Pokemon 863\# Perrserker
+- Encounter Pokemon 888\# Zacian
+- Encounter Pokemon 889\# Zamazenta
+- Encounter Pokemon 890\# Eternatus
+- Encounter Pokemon 891\# Kubfu
+- Encounter Pokemon 892\# Urshifu
+- Encounter Pokemon 893\# Zarude
+- Encounter Pokemon 894\# Regieleki
+- Encounter Pokemon 895\# Regidrago
+- Encounter Pokemon 896\# Glastrier
+- Encounter Pokemon 897\# Spectrier
+- Encounter Pokemon 898\# Calyrex
+- Encounter Pokemon 899\# Wyrdeer
+- Encounter Pokemon 900\# Kleavor
+- Encounter Pokemon 901\# Ursaluna
+- Encounter Pokemon 902\# Basculegion
+- Encounter Pokemon 903\# Sneasler
+- Encounter Pokemon 904\# Overqwill
+- Encounter Pokemon 905\# Enamorus
+- Encounter Pokemon 906\# Sprigatito
+- Encounter Pokemon 907\# Floragato
+- Encounter Pokemon 908\# Meowscarada
+- Encounter Pokemon 909\# Fuecoco
+- Encounter Pokemon 910\# Crocalor
+- Encounter Pokemon 911\# Skeledirge
+- Encounter Pokemon 912\# Quaxly
+- Encounter Pokemon 913\# Quaxwell
+- Encounter Pokemon 914\# Quaquaval
+- Encounter Pokemon 915\# Lechonk
+- Encounter Pokemon 916\# Oinkologne
+- Encounter Pokemon 917\# Dudunsparce
+- Encounter Pokemon 918\# Tarountula
+- Encounter Pokemon 919\# Spidops
+- Encounter Pokemon 920\# Nymble
+- Encounter Pokemon 921\# Lokix
+- Encounter Pokemon 922\# Rellor
+- Encounter Pokemon 923\# Rabsca
+- Encounter Pokemon 924\# Greavard
+- Encounter Pokemon 925\# Houndstone
+- Encounter Pokemon 926\# Flittle
+- Encounter Pokemon 927\# Espathra
+- Encounter Pokemon 928\# Farigiraf
+- Encounter Pokemon 929\# Wiglett
+- Encounter Pokemon 930\# Wugtrio
+- Encounter Pokemon 931\# Dondozo
+- Encounter Pokemon 932\# Veluza
+- Encounter Pokemon 933\# Finizen
+- Encounter Pokemon 934\# Palafin
+- Encounter Pokemon 935\# Smoliv
+- Encounter Pokemon 936\# Dolliv
+- Encounter Pokemon 937\# Arboliva
+- Encounter Pokemon 938\# Capsakid
+- Encounter Pokemon 939\# Scovillain
+- Encounter Pokemon 940\# Tadbulb
+- Encounter Pokemon 941\# Bellibolt
+- Encounter Pokemon 942\# Varoom
+- Encounter Pokemon 943\# Revavroom
+- Encounter Pokemon 944\# Orthworm
+- Encounter Pokemon 945\# Tandemaus
+- Encounter Pokemon 946\# Maushold
+- Encounter Pokemon 947\# Cetoddle
+- Encounter Pokemon 948\# Cetitan
+- Encounter Pokemon 949\# Frigibax
+- Encounter Pokemon 950\# Arctibax
+- Encounter Pokemon 951\# Baxcalibur
+- Encounter Pokemon 952\# Tatsugiri
+- Encounter Pokemon 953\# Cyclizar
+- Encounter Pokemon 954\# Pawmi
+- Encounter Pokemon 955\# Pawmo
+- Encounter Pokemon 956\# Pawmot
+- Encounter Pokemon 957\# Wattrel
+- Encounter Pokemon 958\# Kilowattrel
+- Encounter Pokemon 959\# Bombirdier
+- Encounter Pokemon 960\# Squawkabilly
+- Encounter Pokemon 961\# Flamigo
+- Encounter Pokemon 962\# Klawf
+- Encounter Pokemon 963\# Nacli
+- Encounter Pokemon 964\# Naclstack
+- Encounter Pokemon 965\# Garganacl
+- Encounter Pokemon 966\# Glimmet
+- Encounter Pokemon 967\# Glimmora
+- Encounter Pokemon 968\# Shroodle
+- Encounter Pokemon 969\# Grafaiai
+- Encounter Pokemon 970\# Fidough
+- Encounter Pokemon 971\# Dachsbun
+- Encounter Pokemon 972\# Maschiff
+- Encounter Pokemon 973\# Mabosstiff
+- Encounter Pokemon 974\# Bramblin
+- Encounter Pokemon 975\# Brambleghast
+- Encounter Pokemon 976\# Gimmighoul
+- Encounter Pokemon 977\# Gholdengo
+- Encounter Pokemon 978\# Great Tusk
+- Encounter Pokemon 979\# Brute Bonnet
+- Encounter Pokemon 981\# Sandy Shocks
+- Encounter Pokemon 982\# Scream Tail
+- Encounter Pokemon 983\# Flutter Mane
+- Encounter Pokemon 984\# Slither Wing
+- Encounter Pokemon 985\# Roaring Moon
+- Encounter Pokemon 986\# Iron Treads
+- Encounter Pokemon 988\# Iron Moth
+- Encounter Pokemon 989\# Iron Hands
+- Encounter Pokemon 990\# Iron Jugulis
+- Encounter Pokemon 991\# Iron Thorns
+- Encounter Pokemon 992\# Iron Bundle
+- Encounter Pokemon 993\# Iron Valiant
+- Encounter Pokemon 994\# Ting-Lu
+- Encounter Pokemon 995\# Chien-Pao
+- Encounter Pokemon 996\# Wo-Chien
+- Encounter Pokemon 997\# Chi-Yu
+- Encounter Pokemon 998\# Koraidon
+- Encounter Pokemon 999\# Miraidon
+- Encounter Pokemon 1000\# Tinkatink
+- Encounter Pokemon 1001\# Tinkatuff
+- Encounter Pokemon 1002\# Tinkaton
+- Encounter Pokemon 1003\# Charcadet
+- Encounter Pokemon 1004\# Armarouge
+- Encounter Pokemon 1005\# Ceruledge
+- Encounter Pokemon 1006\# Toedscool
+- Encounter Pokemon 1007\# Toedscruel
+- Encounter Pokemon 1008\# Kingambit
+- Encounter Pokemon 1009\# Clodsire
+- Encounter Pokemon 1010\# Annihilape
+- One-Hit Kill (v1.2.0)
+- ∞ HP (v1.2.0)
+- ∞ PP (v1.2.0)
+- Default Encounter (v1.2.0)
+- 641\# Tornadus Therian
+- 642\# Thundurus Therian
+- 643\# Landorus Therian
+- 648\# Meloetta Pirouette
+- 483\# Hisui Dialga
+- 484\# Hisui Palkia
+- 215\# Hisui Sneasel
+- 146\# Galar Moltres
+- 145\# Galarian Zapdos
+- 144\# Galarian Articuno
+- 89\# Alolan Muk
+- 59\# Hisui Arcanine
+- 706\# Hisui Goodra
+- 724\# Hisui Decidueye
+- 875\# Eiscue Noice Face
+- 898\# Calyrex Spectrier
+- 898\# Calyrex Glastreir
+- 888\# Zacian
+- 889\# Zamazenta
+- 890\# Eternatus
+- 384\# Rayquaza
+- 487\# Giratina Origin
+- 720\# Hoopa
+- 747\# Mareanie - Original
+- 980\# Walking Wake
+- 987\# Iron Leaves
+- Hold Master Ball
+- Hold Ability Patch
+- Hold Sweet Herb
+- Hold Salty Herb
+- Hold Sour Herb
+- Hold Bitter Herb
+- Hold Spicy Herb
+- Encounter Level 10
+- Encounter Level 25
+- Encounter Level 55
+- Encounter Level 75
+- Encounter Female (v1.2.0)
+- Encounter Male (v1.2.0)
+- Encounter Genderless (v1.2.0)
+- Encounter Size Default
+- Encounter Size XXXS
+- Encounter Size XXXL
+- Items 999 When Use ON (v1.2.0)
+- Items 999 When Use OFF (v1.2.0)
+- Game-speed-0.75x v1.2.0
+- Game-speed-1.0x v1.2.0
+- Game-speed-1.5x v1.2.0
+- Game-speed-1.75x v1.2.0
+- Game-speed-2.0x v1.2.0
+- Game-speed-2.5x v1.2.0
+- Game-speed-3.0x v1.2.0
+- Encounter Codes Off (v1.2.0)
+- 0004\# Charmander (v1.2.0)
+- 0005\# Charmeleon (v1.2.0)
+- 0006\# Charizard (v1.2.0)
+- 0025\# Pikachu (v1.2.0)
+- 0025\# Pikachu Hat Kanto (v1.2.0)
+- 0493\# Pikachu Hat Hoenn(v1.2.0)
+- 0025\# Pikachu Hat Sinnoh (v1.2.0)
+- 0025\# Pikachu Hat Unys(v1.2.0)
+- 0025\# Pikachu Hat Kalos (v1.2.0)
+- 0025\# Pikachu Hat Alola (v1.2.0)
+- 0025\# Pikachu Hat Partenaire (v1.2.0)
+- 0025\# Pikachu Hat World (v1.2.0)
+- 0050\# Diglett (v1.2.0)
+- 0051\# Dugtrio (v1.2.0)
+- 0051\# A-Dugtrio (v1.2.0)
+- 0052\# Meowth (v1.2.0)
+- 0052\# G-Meowth (v1.2.0)
+- 0052\# A-Meowth (v1.2.0)
+- 0053\# Persian (v1.2.0)
+- 0054\# Psyduck (v1.2.0)
+- 0055\# Golduck (v1.2.0)
+- 0056\# Mankey (v1.2.0)
+- 0057\# Primeape (v1.2.0)
+- 0058\# Growlithe (v1.2.0)
+- 0059\# Arcanine (v1.2.0)
+- 0059\# H-Arcanine (v1.2.0)
+- 0079\# Slowpoke (v1.2.0)
+- 0080\# Slowbro (v1.2.0)
+- 0080\# G-Slowbro (v1.2.0)
+- 0081\# Magnemite (v1.2.0)
+- 0082\# Magneton (v1.2.0)
+- 0089\# Muk (v1.2.0)
+- 0089\# A-Muk (v1.2.0)
+- 0090\# Shellder (v1.2.0)
+- 0091\# Cloyster (v1.2.0)
+- 0092\# Gastly (v1.2.0)
+- 0093\# Haunter (v1.2.0)
+- 0094\# Gengar (v1.2.0)
+- 0096\# Drowzee (v1.2.0)
+- 0097\# Hypno (v1.2.0)
+- 0100\# Voltorb (v1.2.0)
+- 0101\# Electrode (v1.2.0)
+- 0101\# H-Electrode (v1.2.0)
+- 0113\# Chansey (v1.2.0)
+- 0123\# Scyther (v1.2.0)
+- 0128\# Tauros (v1.2.0)
+- 0128\# Tauros Combat (v1.2.0)
+- 0128\# Tauros Blaze (v1.2.0)
+- 0128\# Tauros Aqua (v1.2.0)
+- 0129\# Magikarp (v1.2.0)
+- 0130\# Gyarados (v1.2.0)
+- 0132\# Ditto (v1.2.0)
+- 0133\# Eevee (v1.2.0)
+- 0134\# Vaporeon (v1.2.0)
+- 0135\# Jolteon (v1.2.0)
+- 0136\# Flareon (v1.2.0)
+- 0144\# Articuno (v1.2.0)
+- 0144\# G-Articuno (v1.2.0)
+- 0145\# Zapdos (v1.2.0)
+- 0145\# G-Zapdos (v1.2.0)
+- 0146\# Moltres (v1.2.0)
+- 0146\# G-Moltres (v1.2.0)
+- 0147\# Dratini (v1.2.0)
+- 0148\# Dragonair (v1.2.0)
+- 0149\# Dragonite (v1.2.0)
+- 0150\# Mewtwo (v1.2.0)
+- 0151\# Mew (v1.2.0)
+- 0155\# Cyndaquil (v1.2.0)
+- 0156\# Quilava (v1.2.0)
+- 0157\# Typhlosion (v1.2.0)
+- 0157\# H-Typhlosion (v1.2.0)
+- 0172\# Pichu (v1.2.0)
+- 0174\# Igglybuff (v1.2.0)
+- 0179\# Mareep (v1.2.0)
+- 0180\# Flaaffy (v1.2.0)
+- 0181\# Ampharos (v1.2.0)
+- 0183\# Marill (v1.2.0)
+- 0184\# Azumarill (v1.2.0)
+- 0185\# Sudowoodo (v1.2.0)
+- 0187\# Hoppip (v1.2.0)
+- 0188\# Skiploom (v1.2.0)
+- 0189\# Jumpluff (v1.2.0)
+- 0191\# Sunkern (v1.2.0)
+- 0192\# Sunflora (v1.2.0)
+- 0194\# Wooper (v1.2.0)
+- 0195\# Quagsire (v1.2.0)
+- 0196\# Espeon (v1.2.0)
+- 0197\# Umbreon (v1.2.0)
+- 0198\# Murkrow (v1.2.0)
+- 0199\# Slowking (v1.2.0)
+- 0199\# G-Slowking (v1.2.0)
+- 0200\# Misdreavus (v1.2.0)
+- 0203\# Girafarig (v1.2.0)
+- 0204\# Pineco (v1.2.0)
+- 0205\# Forretress (v1.2.0)
+- 0206\# Dunsparce (v1.2.0)
+- 0211\# Qwilfish (v1.2.0)
+- 0211\# H-Qwilfish (v1.2.0)
+- 0212\# Scizor (v1.2.0)
+- 0214\# Heracross (v1.2.0)
+- 0215\# Sneasel (v1.2.0)
+- 0215\# H-Sneasel (v1.2.0)
+- 0216\# Teddiursa (v1.2.0)
+- 0217\# Ursaring (v1.2.0)
+- 0225\# Delibird (v1.2.0)
+- 0228\# Houndour (v1.2.0)
+- 0229\# Houndoom (v1.2.0)
+- 0231\# Phanpy (v1.2.0)
+- 0232\# Donphan (v1.2.0)
+- 0234\# Stantler (v1.2.0)
+- 0242\# Blissey (v1.2.0)
+- 0246\# Larvitar (v1.2.0)
+- 0247\# Pupitar (v1.2.0)
+- 0248\# Tyranitar (v1.2.0)
+- 0278\# Wingull (v1.2.0)
+- 0279\# Pelipper (v1.2.0)
+- 0280\# Ralts (v1.2.0)
+- 0281\# Kirlia (v1.2.0)
+- 0282\# Gardevoir (v1.2.0)
+- 0283\# Surskit (v1.2.0)
+- 0284\# Masquerain (v1.2.0)
+- 0285\# Shroomish (v1.2.0)
+- 0286\# Breloom (v1.2.0)
+- 0287\# Slakoth (v1.2.0)
+- 0288\# Vigoroth (v1.2.0)
+- 0289\# Slaking (v1.2.0)
+- 0296\# Makuhita (v1.2.0)
+- 0297\# Hariyama (v1.2.0)
+- 0298\# Azurill (v1.2.0)
+- 0302\# Sableye (v1.2.0)
+- 0307\# Meditite (v1.2.0)
+- 0308\# Medicham (v1.2.0)
+- 0316\# Gulpin (v1.2.0)
+- 0317\# Swalot (v1.2.0)
+- 0322\# Numel (v1.2.0)
+- 0323\# Camerupt (v1.2.0)
+- 0324\# Torkoal (v1.2.0)
+- 0325\# Spoink (v1.2.0)
+- 0326\# Grumpig (v1.2.0)
+- 0331\# Cacnea (v1.2.0)
+- 0332\# Cacturne (v1.2.0)
+- 0333\# Swablu (v1.2.0)
+- 0334\# Altaria (v1.2.0)
+- 0335\# Zangoose (v1.2.0)
+- 0336\# Seviper (v1.2.0)
+- 0339\# Barboach (v1.2.0)
+- 0340\# Whiscash (v1.2.0)
+- 0353\# Shuppet (v1.2.0)
+- 0354\# Banette (v1.2.0)
+- 0357\# Tropius (v1.2.0)
+- 0361\# Snorunt (v1.2.0)
+- 0362\# Glalie (v1.2.0)
+- 0370\# Luvdisc (v1.2.0)
+- 0371\# Bagon (v1.2.0)
+- 0372\# Shelgon (v1.2.0)
+- 0373\# Salamence (v1.2.0)
+- 0382\# Kyogre (v1.2.0)
+- 0383\# Groudon (v1.2.0)
+- 0384\# Rayquaza (v1.2.0)
+- 0396\# Starly (v1.2.0)
+- 0397\# Staravia (v1.2.0)
+- 0398\# Staraptor (v1.2.0)
+- 0401\# Kricketot (v1.2.0)
+- 0402\# Kricketune (v1.2.0)
+- 0403\# Shinx (v1.2.0)
+- 0404\# Luxio (v1.2.0)
+- 0405\# Luxray (v1.2.0)
+- 0415\# Combee (v1.2.0)
+- 0416\# Vespiquen (v1.2.0)
+- 0417\# Pachirisu (v1.2.0)
+- 0418\# Buizel (v1.2.0)
+- 0419\# Floatzel (v1.2.0)
+- 0422\# Shellos (v1.2.0)
+- 0423\# Gastrodon (v1.2.0)
+- 0425\# Drifloon (v1.2.0)
+- 0426\# Drifblim (v1.2.0)
+- 0429\# Mismagius (v1.2.0)
+- 0430\# Honchkrow (v1.2.0)
+- 0434\# Stunky (v1.2.0)
+- 0435\# Skuntank (v1.2.0)
+- 0436\# Bronzor (v1.2.0)
+- 0437\# Bronzong (v1.2.0)
+- 0438\# Bonsly (v1.2.0)
+- 0440\# Happiny (v1.2.0)
+- 0442\# Spiritomb (v1.2.0)
+- 0443\# Gible (v1.2.0)
+- 0444\# Gabite (v1.2.0)
+- 0445\# Garchomp (v1.2.0)
+- 0447\# Riolu (v1.2.0)
+- 0448\# Lucario (v1.2.0)
+- 0449\# Hippopotas (v1.2.0)
+- 0450\# Hippowdon (v1.2.0)
+- 0453\# Croagunk (v1.2.0)
+- 0454\# Toxicroak (v1.2.0)
+- 0456\# Finneon (v1.2.0)
+- 0457\# Lumineon (v1.2.0)
+- 0459\# Snover (v1.2.0)
+- 0460\# Abomasnow (v1.2.0)
+- 0461\# Weavile (v1.2.0)
+- 0462\# Magnezone (v1.2.0)
+- 0470\# Leafeon (v1.2.0)
+- 0471\# Glaceon (v1.2.0)
+- 0475\# Gallade (v1.2.0)
+- 0478\# Froslass (v1.2.0)
+- 0479\# Rotom (v1.2.0)
+- 0479\# Rotom Heat (v1.2.0)
+- 0480\# Uxie (v1.2.0)
+- 0481\# Mesprit (v1.2.0)
+- 0482\# Azelf (v1.2.0)
+- 0483\# Dialga (v1.2.0)
+- 0483\# H-Dialga (v1.2.0)
+- 0484\# Palkia (v1.2.0)
+- 0484\# H-Palkia (v1.2.0)
+- 0485\# Heatran (v1.2.0)
+- 0487\# Giratina (v1.2.0)
+- 0487\# Giratina Origin (v1.2.0)
+- 0488\# Cresselia (v1.2.0)
+- 0493\# Arceus (v1.2.0)
+- 0493\# Arceus Fist Plate (v1.2.0)
+- 0493\# Arceus Sky Plate (v1.2.0)
+- 0493\# Arceus Toxic Plate (v1.2.0)
+- 0493\# Arceus Earth Plate (v1.2.0)
+- 0493\# Arceus Stone Plate (v1.2.0)
+- 0493\# Arceus Insect Plate (v1.2.0)
+- 0493\# Arceus Spooky Plate (v1.2.0)
+- 0493\# Arceus Iron Plate (v1.2.0)
+- 0493\# Arceus Flame Plate (v1.2.0)
+- 0493\# Arceus Splash Plate (v1.2.0)
+- 0493\# Arceus Meadow Plate (v1.2.0)
+- 0493\# Arceus Zap Plate (v1.2.0)
+- 0493\# Arceus Mind Plate (v1.2.0)
+- 0493\# Arceus Icicle Plate (v1.2.0)
+- 0493\# Arceus Draco Plate (v1.2.0)
+- 0493\# Arceus Dread Plate (v1.2.0)
+- 0501\# Oshawott (v1.2.0)
+- 0502\# Dewott (v1.2.0)
+- 0503\# Samurott (v1.2.0)
+- 0503\# H-Samurott (v1.2.0)
+- 0548\# Petilil (v1.2.0)
+- 0549\# Lilligant (v1.2.0)
+- 0549\# H-Lilligant (v1.2.0)
+- 0550\# Basculin (v1.2.0)
+- 0551\# Sandile (v1.2.0)
+- 0552\# Krokorok (v1.2.0)
+- 0553\# Krookodile (v1.2.0)
+- 0570\# Zorua (v1.2.0)
+- 0570\# H-Zorua (v1.2.0)
+- 0571\# Zoroark (v1.2.0)
+- 0571\# H-Zoroark (v1.2.0)
+- 0574\# Gothita (v1.2.0)
+- 0575\# Gothorita (v1.2.0)
+- 0576\# Gothitelle (v1.2.0)
+- 0585\# Deerling (v1.2.0)
+- 0586\# Sawsbuck (v1.2.0)
+- 0590\# Foongus (v1.2.0)
+- 0591\# Amoonguss (v1.2.0)
+- 0594\# Alomomola (v1.2.0)
+- 0602\# Tynamo (v1.2.0)
+- 0603\# Eelektrik (v1.2.0)
+- 0604\# Eelektross (v1.2.0)
+- 0610\# Axew (v1.2.0)
+- 0611\# Fraxure (v1.2.0)
+- 0612\# Haxorus (v1.2.0)
+- 0613\# Cubchoo (v1.2.0)
+- 0614\# Beartic (v1.2.0)
+- 0615\# Cryogonal (v1.2.0)
+- 0624\# Pawniard (v1.2.0)
+- 0625\# Bisharp (v1.2.0)
+- 0627\# Rufflet (v1.2.0)
+- 0628\# Braviary (v1.2.0)
+- 0628\# H-Braviary
+- 0633\# Deino (v1.2.0)
+- 0634\# Zweilous (v1.2.0)
+- 0635\# Hydreigon (v1.2.0)
+- 0636\# Larvesta (v1.2.0)
+- 0637\# Volcarona (v1.2.0)
+- 0641\# Tornadus (v1.2.0)
+- 0641\# Tornadus Therian (v1.2.0)
+- 0642\# Thundurus (v1.2.0)
+- 0642\# Thundurus Therian (v1.2.0)
+- 0645\# Landorus (v1.2.0)
+- 0645\# Landorus Therian (v1.2.0)
+- 0648\# Meloetta (v1.2.0)
+- 0648\# Meloetta Pirouette (v1.2.0)
+- 0650\# Chespin (v1.2.0)
+- 0651\# Quilladin (v1.2.0)
+- 0652\# Chesnaught (v1.2.0)
+- 0653\# Fennekin (v1.2.0)
+- 0654\# Braixen (v1.2.0)
+- 655\# Delphox (v1.2.0)
+- 0656\# Froakie (v1.2.0)
+- 0657\# Frogadier (v1.2.0)
+- 0658\# Greninja (v1.2.0)
+- 0658\# Ash's Greninja (v1.2.0)
+- 0661\# Fletchling (v1.2.0)
+- 0662\# Fletchinder (v1.2.0)
+- 0663\# Talonflame (v1.2.0)
+- 0664\# Scatterbug (v1.2.0)
+- 0665\# Spewpa (v1.2.0)
+- 0666\# Vivillon-Icy Snow (v1.2.0)
+- 0666\# Vivillon-Polar (v1.2.0)
+- 0666\# Vivillon-Tundra (v1.2.0)
+- 0666\# Vivillon-Continental (v1.2.0)
+- 0666\# Vivillon-Garden (v1.2.0)
+- 0666\# Vivillon-Elegant (v1.2.0)
+- 0666\# Vivillon-Meadow (v1.2.0)
+- 0666\# Vivillon-Modern (v1.2.0)
+- 0666\# Vivillon-Marine (v1.2.0)
+- 0666\# Vivillon-Archipelago (v1.2.0)
+- 0666\# Vivillon-High Planes (v1.2.0)
+- 0666\# Vivillon-Sandstorm (v1.2.0)
+- 0666\# Vivillon-River (v1.2.0)
+- 0666\# Vivillon-Monsoon (v1.2.0)
+- 0666\# Vivillon-Savanna (v1.2.0)
+- 0666\# Vivillon-Sun (v1.2.0)
+- 0666\# Vivillon-Ocean (v1.2.0)
+- 0666\# Vivillon-Jungle (v1.2.0)
+- 0666\# Vivillon-Fancy (v1.2.0)
+- 0666\# Vivillon-PokeBall (v1.2.0)
+- 0667\# Litleo (v1.2.0)
+- 0668\# Pyroar (v1.2.0)
+- 0669\# Flabébé (v1.2.0)
+- 0670\# Floette (v1.2.0)
+- 0671\# Florges (v1.2.0)
+- 0672\# Skiddo (v1.2.0)
+- 0673\# Gogoat (v1.2.0)
+- 0690\# Skrelp (v1.2.0)
+- 0691\# Dragalge (v1.2.0)
+- 0692\# Clauncher (v1.2.0)
+- 0693\# Clawitzer (v1.2.0)
+- 0700\# Sylveon (v1.2.0)
+- 07001\# Hawlucha (v1.2.0)
+- 0702\# Dedenne (v1.2.0)
+- 0703\# Carbink (v1.2.0)
+- 0704\# Goomy (v1.2.0)
+- 0705\# Sliggoo (v1.2.0)
+- 0706\# Goodra (v1.2.0)
+- 0706\# H-Goodra (v1.2.0)
+- 0707\# Klefki (v1.2.0)
+- 0712\# Bergmite (v1.2.0)
+- 0713\# Avalugg (v1.2.0)
+- 0713\# H-Avalugg (v1.2.0)
+- 0714\# Noibat (v1.2.0)
+- 0715\# Noivern (v1.2.0)
+- 0719\# Diancie (v1.2.0)
+- 0720\# Hoopa (v1.2.0)
+- 0720\# Hoopa Unchained (v1.2.0)
+- 0721\# Volcanion (v1.2.0)
+- 0722\# Rowlet (v1.2.0)
+- 0723\# Dartrix (v1.2.0)
+- 0724\# Decidueye (v1.2.0)
+- 0724\# H-Decidueye (v1.2.0)
+- 0734\# Yungoos (v1.2.0)
+- 0735\# Gumshoos (v1.2.0)
+- 0739\# Crabrawler (v1.2.0)
+- 0740\# Crabominable (v1.2.0)
+- 0741\# Oricorio (v1.2.0)
+- 0744\# Rockruff (v1.2.0)
+- 0745\# Lycanroc (v1.2.0)
+- 0747\# Mareanie (v1.2.0)
+- 0748\# Toxapex (v1.2.0)
+- 0749\# Mudbray (v1.2.0)
+- 0750\# Mudsdale (v1.2.0)
+- 0753\# Fomantis (v1.2.0)
+- 0754\# Lurantis (v1.2.0)
+- 0757\# Salandit (v1.2.0)
+- 0758\# Salazzle (v1.2.0)
+- 0761\# Bounsweet (v1.2.0)
+- 0762\# Steenee (v1.2.0)
+- 0763\# Tsareena (v1.2.0)
+- 0765\# Oranguru (v1.2.0)
+- 0766\# Passimian (v1.2.0)
+- 0769\# Sandygast (v1.2.0)
+- 0770\# Palossand (v1.2.0)
+- 0775\# Komala (v1.2.0)
+- 0778\# Mimikyu (v1.2.0)
+- 0779\# Bruxish (v1.2.0)
+- 0801\# Magearna (v1.2.0)
+- 0801\# Magearna-Original (v1.2.0)
+- 0810\# Grookey (v1.2.0)
+- 0811\# Thwackey (v1.2.0)
+- 0812\# Rillaboom (v1.2.0)
+- 0813\# Scorbunny (v1.2.0)
+- 0814\# Raboot (v1.2.0)
+- 0815\# Cinderace (v1.2.0)
+- 0816\# Sobble (v1.2.0)
+- 0817\# Drizzile (v1.2.0)
+- 0818\# Inteleon (v1.2.0)
+- 0819\# Skowvet (v1.2.0)
+- 0820\# Greedent (v1.2.0)
+- 0821\# Rookidee (v1.2.0)
+- 0822\# Corvisquire (v1.2.0)
+- 0823\# Corviknight (v1.2.0)
+- 833\# Chewtle (v1.2.0)
+- 0834\# Drednaw (v1.2.0)
+- 0837\# Rolycoly (v1.2.0)
+- 0838\# Carkol (v1.2.0)
+- 0839\# Coalossal (v1.2.0)
+- 0840\# Applin (v1.2.0)
+- 0841\# Flapple (v1.2.0)
+- 0842\# Appletun (v1.2.0)
+- 0843\# Silicobra (v1.2.0)
+- 0844\# Sandaconda (v1.2.0)
+- 0846\# Arrokuda (v1.2.0)
+- 0847\# Barraskewda (v1.2.0)
+- 0848\# Toxel (v1.2.0)
+- 0849\# Toxtricity (v1.2.0)
+- 0854\# Sinistea (v1.2.0)
+- 0855\# Polteageist (v1.2.0)
+- 0856\# Hatenna (v1.2.0)
+- 0857\# Hattrem (v1.2.0)
+- 0858\# Hatterene (v1.2.0)
+- 0859\# Impidimp (v1.2.0)
+- 0860\# Morgrem (v1.2.0)
+- 0861\# Grimmsnarl (v1.2.0)
+- 0863\# Perrserker (v1.2.0)
+- 0870\# Falinks (v1.2.0)
+- 0871\# Pincurchin (v1.2.0)
+- 0872\# Snom (v1.2.0)
+- 0873\# Frosmoth (v1.2.0)
+- 0874\# Stonjourner (v1.2.0)
+- 0875\# Eiscue (v1.2.0)
+- 0876\# Indeedee (v1.2.0)
+- 0878\# Cufant (v1.2.0)
+- 0879\# Copperajah (v1.2.0)
+- 0885\# Dreepy (v1.2.0)
+- 0886\# Drakloak (v1.2.0)
+- 0887\# Dragapult (v1.2.0)
+- 0888\# Zacian (v1.2.0)
+- 0888\# Zacian Hero Form (v1.2.0)
+- 0889\# Zamazenta (v1.2.0)
+- 0889\# Zamazenta Hero Form (v1.2.0)
+- 0890\# Eternatus (v1.2.0)
+- 0891\# Kubfu (v1.2.0)
+- 0892\# Urshifu (v1.2.0)
+- 0892\# Urshifu-2 (v1.2.0)
+- 0893\# Zarude (v1.2.0)
+- 0893\# Zarude Dada
+- 0894\# Regieleki (v1.2.0)
+- 0895\# Regidrago (v1.2.0)
+- 0896\# Glastrier (v1.2.0)
+- 0897\# Spectrier (v1.2.0)
+- 0898\# Calyrex (v1.2.0)
+- 0898\# Calyrex Glastrier (v1.2.0)
+- 0898\# Calyrex Spectrier (v1.2.0)
+- 0899\# Wyrdeer (v1.2.0)
+- 0900\# Kleavor (v1.2.0)
+- 0901\# Ursaluna (v1.2.0)
+- 0902\# Basculegion (v1.2.0)
+- 0903\# Sneasler (v1.2.0)
+- 0904\# Overqwil (v1.2.0)
+- 0905\# Enamorus (v1.2.0)
+- 0905\# Enamorus Therian (v1.2.0)
+- 0906\# Sprigatito (v1.2.0)
+- 0907\# Floragato (v1.2.0)
+- 0908\# Meowscarada (v1.2.0)
+- 0909\# Fuecoco (v1.2.0)
+- 0910\# Crocalor (v1.2.0)
+- 0911\# Skeledirge (v1.2.0)
+- 0912\# Quaxly (v1.2.0)
+- 0913\# Quaxwell (v1.2.0)
+- 0914\# Quaquaval (v1.2.0)
+- 0915\# Lechonk (v1.2.0)
+- 0916\# Oinkologne (v1.2.0)
+- 0917\# Tarountula (v1.2.0)
+- 0918\# Spidops (v1.2.0)
+- 0919\# Nymble (v1.2.0)
+- 0920\# Lokix (v1.2.0)
+- 0921\# Pawmi (v1.2.0)
+- 0922\# Pawmo (v1.2.0)
+- 0923\# Pawmot (v1.2.0)
+- 0924\# Tandemaus (v1.2.0)
+- 0925\# Maushold (v1.2.0)
+- 0926\# Fidough (v1.2.0)
+- 0927\# Dachsbun (v1.2.0)
+- 0928\# Smoliv (v1.2.0)
+- 0929\# Dolliv (v1.2.0)
+- 0930\# Arboliva (v1.2.0)
+- 0931\# Squawkabilly (v1.2.0)
+- 0932\# Nacli (v1.2.0)
+- 0933\# Naclstack (v1.2.0)
+- 0934\# Garganacl (v1.2.0)
+- 0935\# Charcadet (v1.2.0)
+- 0936\# Armarouge (v1.2.0)
+- 0937\# Ceruledge (v1.2.0)
+- 0938\# Tadbulb (v1.2.0)
+- 0939\# Bellibolt (v1.2.0)
+- 0940\# Wattrel (v1.2.0)
+- 0941\# Kilowattrel (v1.2.0)
+- 0942\# Maschiff (v1.2.0)
+- 0943\# Mabosstiff (v1.2.0)
+- 0944\# Shroodle (v1.2.0)
+- 0945\# Grafaiai (v1.2.0)
+- 0946\# Bramblin (v1.2.0)
+- 0947\# Brambleghast (v1.2.0)
+- 0948\# Toedscool (v1.2.0)
+- 0949\# Toedscruel (v1.2.0)
+- 0950\# Klawf (v1.2.0)
+- 0951\# Capsakid (v1.2.0)
+- 0952\# Scovillain (v1.2.0)
+- 0953\# Rellor (v1.2.0)
+- 0954\# Rabsca (v1.2.0)
+- 0955\# Flittle (v1.2.0)
+- 0956\# Espathra (v1.2.0)
+- 0957\# Tinkatink (v1.2.0)
+- 0958\# Tinkatuff (v1.2.0)
+- 0959\# Tinkaton (v1.2.0)
+- 0960\# Wiglett (v1.2.0)
+- 0961\# Wugtrio (v1.2.0)
+- 0962\# Bombirdier (v1.2.0)
+- 0963\# Finizen (v1.2.0)
+- 0964\# Palafin (v1.2.0)
+- 0965\# Varoom (v1.2.0)
+- 0966\# Revavroom (v1.2.0)
+- 0967\# Cyclizar (v1.2.0)
+- 0968\# Orthworm (v1.2.0)
+- 0969\# Glimmet (v1.2.0)
+- 0970\# Glimmora (v1.2.0)
+- 0971\# Greavard (v1.2.0)
+- 0972\# Houndstone (v1.2.0)
+- 0973\# Flamigo (v1.2.0)
+- 0974\# Cetoddle (v1.2.0)
+- 0975\# Cetitan (v1.2.0)
+- 0975\# Veluza (v1.2.0)
+- 0976\# Dondozo (v1.2.0)
+- 0978\# Tatsugiri (v1.2.0)
+- 0979\# Annihilape (v1.2.0)
+- 0980\# Clodsire (v1.2.0)
+- 0981\# Farigiraf (v1.2.0)
+- 0982\# Dudunsparce (v1.2.0)
+- 0983\# Kingambit (v1.2.0)
+- 0984\# Great Tusk/Donphan Paradox Past (v1.2.0)
+- 0985\# Scream Tail/Jigglypuff Paradox (v1.2.0)
+- 0986\# Brute Bonnet/Amoonguss Paradox (v1.2.0)
+- 0987\# Flutter Mane/Missdreavus Paradox (v1.2.0)
+- 0988\# Slither Wing/Volcarona Paradox Past (v1.2.0)
+- 0989\# Sandy Shocks/Magneton Paradox (v1.2.0)
+- 0990\# Iron Treads/Donphan Paradox Future (v1.2.0)
+- 0991\# Iron Bundle/Delibird Paradox (v1.2.0)
+- 0992\# Iron Hands/Hariyama Paradox (v1.2.0)
+- 0993\# Iron Jugulis/Hydreigon Paradox (v1.2.0)
+- 0994\# Iron Moth/Volcarona Paradox Future (v1.2.0)
+- 0995\# Iron Thorns/Tyranitar Paradox (v1.2.0)
+- 0996\# Frigibax (v1.2.0)
+- 0997\# Arctibax (v1.2.0)
+- 0998\# Baxcalibur (v1.2.0)
+- 0999\# Gimmighoul (v1.2.0)
+- 1000\# Gholdengo (v1.2.0)
+- 1001\# Wo-Chien (v1.2.0)
+- 1002\# Chien-Pao (v1.2.0)
+- 1003\# Ting-Lu (v1.2.0)
+- 1004\# Chi-Yu (v1.2.0)
+- 1005\# Roaring Moon/Salamence Paradox (v1.2.0)
+- 1006\# Iron Valiant/Gardevoir Paradox (v1.2.0)
+- 1007\# Koraidon Combat Form (v1.2.0)
+- 1007\# Koraidon Mount Form (v1.2.0)
+- 1008\# Miraidon Combat Form (v1.2.0)
+- 1008\# Miraidon Mount Form (v1.2.0)
+- 1009\# Walking Wake/Suicune Paradox (v1.2.0)
+- 1010\# Iron Leaves/Virizion Paradox (v1.2.0)
+- Encounter Size Default 1.2.0
+- Encounter Size XXXS 1.2.0
+- Encounter Size XXXL 1.2.0
+- Rare Candy
+- Master
+- Shiny Charm
+- Sport Ball
+- Safari Ball
+- Cherish Ball
+- Strange Ball
+- 60 FPS NO SPEEDUP
+- 60 FPS 1x speed
+- 60 FPS 1.25x speed
+- 60 FPS 1.5x speed
+- 鈭� HP (v1.2.0)
+- 鈭� PP (v1.2.0)
+- 鈭? HP (v1.2.0)
+- 鈭? PP (v1.2.0)
+- 150\# Mewtwo
+- Encounter Miraidon Lv 1
+- Encounter Eternatus Lv 1
+- Encounter Greninja - Ash Lv 1
+- Encounter Koraidon Lv 1
+- Encounter Rayquaza Lv 1
+
+</details>
+
+## 14C369FA85B5D3CB (v1.1.0)
+
+Credits: danielsanz
+
+<details><summary>805 cheats</summary>
+
+- Inf. PP
+- Inf. Health
+- 100% Fast capture on(v1.1.0)
+- 100% Fast capture off(v1.1.0)
+- Encounter Item None (v1.1.0)
+- Encounter Item Masterball (v1.1.0)
+- Encounter Item Rare Candy (v1.1.0)
+- Encounter Lv 10 (v1.1.0)
+- Encounter Lv 20 (v1.1.0)
+- Encounter Lv 30 (v1.1.0)
+- Encounter Lv 40 (v1.1.0)
+- Encounter Lv 50 (v1.1.0)
+- Encounter Lv 60 (v1.1.0)
+- Encounter Lv 70 (v1.1.0)
+- Encounter Lv 80 (v1.1.0)
+- Encounter Lv 90 (v1.1.0)
+- Encounter Lv 100 (v1.1.0)
+- Encounter Mod Off (v1.1.0)
+- Encounter Mod On (v1.1.0)
+- Default Encounter (v1.1.0)
+- Force Shiny On (v1.1.0)
+- Force Shiny Off (v1.1.0)
+- Items No decrease v1.1.0
+- Items No Decrease Off
+- 07\# Items 990 When Use
+- Inf Items When Use (off)
+- Enable IV Judge (on) (v1.1.0)
+- Enable IV Judge (off) (v1.1.0)
+- 60FPS v1.1.0
+- 30FPS v1.1.0
+- \#05. Game Speed (L3+↑/↓ Speed Up/Down
+- 6IV On
+- 6IV Off
+- Ignore Evolve Condition (on) (v1.1.0)
+- 2nd split Ignore Evolve Condition  (on) (v1.1.0)
+- Ignore Evolve Condition (off) (v1.1.0)
+- 2nd split off Ignore Evolve Condition  (off) (v1.1.0)
+- Encounter Codes Off (v1.0.1)
+- Encounter Ting-Lu (v1.0.1)
+- Encounter Chien-Pao (v1.0.1)
+- Encounter Wo-Chien (v1.0.1)
+- Encounter Chi-Yu (v1.0.1)
+- Encounter Koraidon (v1.0.1)
+- Encounter Miraidon (v1.0.1)
+- Encounter Articuno (v1.0.1)
+- Encounter Zapdos (v1.0.1)
+- Encounter Moltres (v1.0.1)
+- Encounter Mewtwo (v1.0.1)
+- Encounter Mew (v1.0.1)
+- Encounter Kyogre (v1.0.1)
+- Encounter Groudon (v1.0.1)
+- Encounter Rayquaza (v1.0.1)
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- \#01. Inf. Health
+- \#02a Inf. PP ★
+- \#02b Inf. PP (Enemy Cannot Perform Moves)
+- \#03. OHK
+- \#04a Damage Multiplier (3x) ★
+- \#04b Damage Multiplier (5x)
+- \#04c Damage Multiplier (8x)
+- Disable Exp Share v1.1.0
+- Disable Exp Share(off) v1.1.0
+- Default EXP (v1.1.0)
+- 2x candy EXP (v1.1.0)
+- 4x candy EXP (v1.1.0)
+- 8x candy EXP (v1.1.0)
+- 16x candy EXP (v1.1.0)
+- 32x candy EXP (v1.1.0)
+- 100% Fast capture on(v1.1.0)
+- Tera Orb Recharges After Battle
+- Disable Tera Orb Code
+- 4x Shiny Chance
+- 4x Shiny Off
+- Encounter Mod Off
+- Encounter \#004 Charmander (v1.1.0)
+- Encounter \#133 Evoli (v1.1.0)
+- Encounter \#151 Mew (v1.1.0)
+- Encounter \#228 Houndour (v1.1.0)
+- Encounter \#447 Riolu (v1.1.0)
+- Encounter \#906 Sprigatito (v1.1.0)
+- Encounter \#909 Fuecoco (v1.1.0)
+- Encounter \#912 Quaxly (v1.1.0)
+- Ability Off
+- Ability 1
+- Ability 2
+- Ability Hidden
+- Nature Off (1.1.0)
+- (None) Hardy (1.1.0)
+- (+Atk, -Def) Lonely (1.1.0)
+- (+Atk, -Spd) Brave (1.1.0)
+- (+Atk, -SAtk) Adamant (1.1.0)
+- (+Atk, -SDef) Naughty (1.1.0)
+- (+Def, -Atk) Bold (1.1.0)
+- (None) Docile (1.1.0)
+- (+Def, -Spd) Relaxed (1.1.0)
+- (+Def, -SAtk) Impish (1.1.0)
+- (+Def, -SDef) Lax (1.1.0)
+- (+Spd, -Atk) Timid (1.1.0)
+- (+Spd, -Def) Hasty (1.1.0)
+- (None) Serious (1.1.0)
+- (+Spd, -SAtk) Jolly (1.1.0)
+- (+Spd, -SDef) Naive (1.1.0)
+- (+SAtk, -Atk) Modest (1.1.0)
+- (+SAtk, -Def) Mild (1.1.0)
+- (+SAtk, -Spd) Quiet (1.1.0)
+- (None) Bashful (1.1.0)
+- (+SAtk, -SDef) Rash (1.1.0)
+- (+SDef, -Atk) Calm (1.1.0)
+- (+SDef, -Def) Gentle (1.1.0)
+- (+SDef, -Spd) Sassy (1.1.0)
+- (+SDef, -SAtk) Careful (1.1.0)
+- (None) Quirky (1.1.0)
+- Destiny Knot inherits 6 IVs off
+- Destiny Knot inherits 6 IVs
+- Egg Rolls Off
+- Egg 16x Shiny Chance
+- Egg 64K Shiny Rolls
+- Egg 64K Masuda Rolls
+- Animation-Fixes-v3 v1.1.0
+- Improved-Camera v1.1.0
+- Capture Japanese Language Pokemon
+- Capture English Language Pokemon
+- Capture French Language Pokemon
+- Capture Italian Language Pokemon
+- Capture German Language Pokemon
+- Capture Spanish Language Pokemon
+- Capture Korean Language Pokemon
+- Capture Traditional Chinese Language Pokemon
+- Capture Simplified Chinese Language Pokemon
+- 001 Sprigatito
+- 002 Floragato
+- 003 Meowscarada
+- 004 Fuecoco
+- 005 Crocalor
+- 006 Skeledirge
+- 007 Quaxly
+- 008 Quaxwell
+- 009 Quaquaval
+- 010 Lechonk
+- 011 Oinkologne
+- 012 Tarountula
+- 013 Spidops
+- 014 Nymble
+- 015 Lokix
+- 016 Hoppip
+- 017 Skiploom
+- 018 Jumpluff
+- 019 Fletchling
+- 020 Fletchinder
+- 021 Talonflame
+- 022 Pawmi
+- 023 Pawmo
+- 024 Pawmot
+- 025 Houndour
+- 026 Houndoom
+- 027 Yungoos
+- 028 Gumshoos
+- 029 Skwovet
+- 030 Greedent
+- 031 Sunkern
+- 032 Sunflora
+- 033 Kricketot
+- 034 Kricketune
+- 035 Scatterbug
+- 036 Spewpa
+- 037 Vivillon
+- 038 Combee
+- 039 Vespiquen
+- 040 Rookidee
+- 041 Corvisquire
+- 042 Corviknight
+- 043 Happiny
+- 044 Chansey
+- 045 Blissey
+- 046 Azurill
+- 047 Marill
+- 048 Azumarill
+- 049 Surskit
+- 050 Masquerain
+- 051 Buizel
+- 052 Floatzel
+- 053 Wooper
+- 054 Clodsire
+- 055 Psyduck
+- 056 Golduck
+- 057 Chewtle
+- 058 Drednaw
+- 059 Igglybuff
+- 060 Jigglypuff
+- 061 Wigglytuff
+- 062 Ralts
+- 063 Kirlia
+- 064 Gardevoir
+- 065 Gallade
+- 066 Drowzee
+- 067 Hypno
+- 068 Gastly
+- 069 Haunter
+- 070 Gengar
+- 071 Tandemaus
+- 072 Maushold
+- 073 Pichu
+- 074 Pikachu
+- 075 Raichu
+- 076 Fidough
+- 077 Dachsbun
+- 078 Slakoth
+- 079 Vigoroth
+- 080 Slaking
+- 081 Bounsweet
+- 082 Steenee
+- 083 Tsareena
+- 084 Smoliv
+- 085 Dolliv
+- 086 Arboliva
+- 087 Bonsly
+- 088 Sudowoodo
+- 089 Rockruff
+- 090 Lycanroc
+- 091 Rolycoly
+- 092 Carkol
+- 093 Coalossal
+- 094 Shinx
+- 095 Luxio
+- 096 Luxray
+- 097 Starly
+- 098 Staravia
+- 099 Staraptor
+- 100 Oricorio
+- 101 Mareep
+- 102 Flaaffy
+- 103 Ampharos
+- 104 Petilil
+- 105 Liligant
+- 105 Hisui Liligant
+- 106 Shroomish
+- 107 Breloom
+- 108 Applin
+- 109 Flapple
+- 110 Appletun
+- 111 Spoink
+- 112 Grumpig
+- 113 Squawkabilly
+- 114 Misdreavus
+- 115 Mismagius
+- 116 Makuhita
+- 117 Hariyama
+- 118 Crabrawler
+- 119 Crabominable
+- 120 Salandit
+- 121 Salazzle
+- 122 Phanpy
+- 123 Donphan
+- 124 Cufant
+- 125 Copperajah
+- 126 Gible
+- 127 Gabite
+- 128 Garchomp
+- 129 Nacli
+- 130 Naclstack
+- 131 Garganacl
+- 132 Wingull
+- 133 Pelipper
+- 134 Magikarp
+- 135 Gyarados
+- 136 Arrokuda
+- 137 Barraskewda
+- 138 Basculin
+- 139 Gulpin
+- 140 Swalot
+- 141 Meowth
+- 142 Persian
+- 143 Drifloon
+- 144 Drifblim
+- 145 Flabebe
+- 146 Floette
+- 147 Florges
+- 148 Diglett
+- 149 Dugtrio
+- 150 Torkoal
+- 151 Numel
+- 152 Camerupt
+- 153 Bronzor
+- 154 Bronzong
+- 155 Axew
+- 156 Fraxure
+- 157 Haxorus
+- 158 Mankey
+- 159 Primeape
+- 160 Annihilape
+- 161 Meditite
+- 162 Medicham
+- 163 Riolu
+- 164 Lucario
+- 165 Charcadet
+- 166 Armarouge
+- 167 Ceruledge
+- 168 Barboach
+- 169 Whiscash
+- 170 Tadbulb
+- 171 Bellibolt
+- 172 Goomy
+- 173 Sliggoo
+- 173 Sliggoo
+- 174 Goodra
+- 174 Hisui Goodra
+- 175 Croagunk
+- 176 Toxicroak
+- 177 Wattrel
+- 178 Kilowattrel
+- 179 Eevee
+- 180 Vaporeon
+- 181 Jolteon
+- 182 Flareon
+- 183 Espeon
+- 184 Umbreon
+- 185 Leafeon
+- 186 Glaceon
+- 187 Sylveon
+- 188 Dunsparce
+- 189 Dudunsparce
+- 190 Deerling
+- 191 Sawsbuck
+- 192 Girafarig
+- 193 Farigiraf
+- 194 Grimer
+- 195 Muk
+- 196 Maschiff
+- 197 Mabosstiff
+- 198 Toxel
+- 199 Toxtricity
+- 200 Dedenne
+- 201 Pachirisu
+- 202 Shroodle
+- 203 Grafaiai
+- 204 Stantler
+- 205 Foongus
+- 206 Amoonguss
+- 207 Voltorb
+- 207 Hisui Voltorb
+- 208 Electrode
+- 208 Hisui Electrode
+- 209 Magnemite
+- 210 Magneton
+- 211 Magnezone
+- 212 Ditto
+- 213 Growlithe
+- 213 Hisui Growlithe
+- 214 Arcanine
+- 214 Hisui Arcanine
+- 215 Teddiursa
+- 216 Ursaring
+- 217 Zangoose
+- 218 Seviper
+- 219 Swablu
+- 220 Altaria
+- 221 Skiddo
+- 222 Gogoat
+- 223 Tauros
+- 224 Litleo
+- 225 Pyroar
+- 226 Stunky
+- 227 Skuntank
+- 228 Zorua
+- 228 Hisui Zorua
+- 229 Zoroark
+- 229 Hisui Zoroark
+- 230 Sneasel
+- 230 Hisui Sneasel
+- 231 Weavile
+- 232 Murkrow
+- 233 Honchkrow
+- 234 Gothita
+- 235 Gothorita
+- 236 Gothitelle
+- 237 Sinistea
+- 238 Polteageist
+- 239 Mimikyu
+- 240 Klefki
+- 241 Indeedee
+- 242 Bramblin
+- 243 Brambleghast
+- 244 Toedscool
+- 245 Toedscruel
+- 246 Tropius
+- 247 Fomantis
+- 248 Lurantis
+- 249 Klawf
+- 250 Capsakid
+- 251 Scovillain
+- 252 Cacnea
+- 253 Cacturne
+- 254 Rellor
+- 255 Rabsca
+- 256 Venonat
+- 257 Venomoth
+- 258 Pineco
+- 259 Forretress
+- 260 Scyther
+- 261 Scizor
+- 262 Heracross
+- 263 Flittle
+- 264 Espathra
+- 265 Hippopotas
+- 266 Hippowdon
+- 267 Sandile
+- 268 Krokorok
+- 269 Krookodile
+- 270 Silicobra
+- 271 Sandaconda
+- 272 Mudbray
+- 273 Mudsdale
+- 274 Larvesta
+- 275 Volcarona
+- 276 Bagon
+- 277 Shelgon
+- 278 Salamence
+- 279 Tinkatink
+- 280 Tinkatuff
+- 281 Tinkaton
+- 282 Hatenna
+- 283 Hattrem
+- 284 Hatterene
+- 285 Impidimp
+- 286 Morgrem
+- 287 Grimmsnarl
+- 288 Wiglett
+- 289 Wugtrio
+- 290 Bombirdier
+- 291 Finizen
+- 292 Palafin
+- 293 Varoom
+- 294 Revavroom
+- 295 Cyclizar
+- 296 Orthworm
+- 297 Sableye
+- 298 Shuppet
+- 299 Banette
+- 300 Falinks
+- 301 Hawlucha
+- 302 Spiritomb
+- 303 Noibat
+- 304 Noivern
+- 305 Dreepy
+- 306 Drakloak
+- 307 Dragapult
+- 308 Glimmet
+- 309 Glimmora
+- 310 Rotom
+- 311 Greavard
+- 312 Houndstone
+- 313 Oranguru
+- 314 Passimian
+- 315 Komala
+- 316 Larvitar
+- 317 Pupitar
+- 318 Tyranitar
+- 319 Stonjourner
+- 320 Eiscue
+- 321 Pincurchin
+- 322 Sandygast
+- 323 Palossand
+- 324 Slowpoke
+- 325 Slowbro
+- 326 Slowking
+- 327 Shellos
+- 328 Gastrodon
+- 329 Shellder
+- 330 Cloyster
+- 331 Qwilfish
+- 331 Hisui Qwilfish
+- 332 Luvdisc
+- 333 Fineon
+- 334 Lumineon
+- 335 Bruxish
+- 336 Alomomola
+- 337 Skrelp
+- 338 Dragalge
+- 339 Clauncher
+- 340 Clawitzer
+- 341 Tynamo
+- 342 Elektrik
+- 343 Elektross
+- 344 Mareanie
+- 345 Toxapex
+- 346 Flamigo
+- 347 Dratini
+- 348 Dragonair
+- 349 Dragonite
+- 350 Snom
+- 351 Frosmoth
+- 352 Snover
+- 353 Abomasnow
+- 354 Delibird
+- 355 Cubchoo
+- 356 Beartic
+- 357 Snorunt
+- 358 Galie
+- 359 Froslass
+- 360 Cryogonal
+- 361 Cetoddle
+- 362 Cetitan
+- 363 Bergmite
+- 364 Avalugg
+- 364 Hisui Avalugg
+- 365 Rufflet
+- 366 Braviary
+- 366 Hisui Braviary
+- 367 Pawniard
+- 368 Bisharp
+- 369 Kingambit
+- 370 Deino
+- 371 Zweilous
+- 372 Hydreigon
+- 373 Veluza
+- 374 Dondozo
+- 375 Tatsugiri
+- 376 Great Tusk
+- 377 Scream Tail
+- 378 Brute Bonnet
+- 379 Flutter Mane
+- 380 Slither Wing
+- 381 Sandy Shocks
+- 382 Iron Treads
+- 383 Iron Bundle
+- 384 Iron Hands
+- 385 Iron Jugulis
+- 386 Iron Moth
+- 387 Iron Thorns
+- 388 Frigibax
+- 389 Arctibax
+- 390 Baxcalibur
+- 391 Gimmighoul
+- 392 Gholdengo
+- 393 Wo-Chien
+- 394 Chien-Pao
+- 395 Ting-Lu
+- 396 Chi-Yu
+- 397 Roaring Moon
+- 398 Iron Valiant
+- 399 Koraidon
+- 400 Miraidon
+- Encounter Pokemon 4\# Charmander
+- Encounter Pokemon 5\# Charmeleon
+- Encounter Pokemon 6\# Charizard
+- Encounter Pokemon 144\# Articuno
+- Encounter Pokemon 145\# Zapdos
+- Encounter Pokemon 146\# Moltres
+- Encounter Pokemon 150\# Mewtwo
+- Encounter Pokemon 151\# Mew
+- Encounter Pokemon 155\# Cyndaquil
+- Encounter Pokemon 156\# Quilava
+- Encounter Pokemon 157\# Typhlosion
+- Encounter Pokemon 157\# Hisui Typhlosion
+- Encounter Pokemon 195\# Quagsire
+- Encounter Pokemon 382\# Kyogre
+- Encounter Pokemon 383\# Groudon
+- Encounter Pokemon 384\# Rayquaza
+- Encounter Pokemon 480\# Uxie
+- Encounter Pokemon 481\# Mesprit
+- Encounter Pokemon 482\# Azelf
+- Encounter Pokemon 483\# Dialga
+- Encounter Pokemon 483\# Hisui Dialga
+- Encounter Pokemon 484\# Palkia
+- Encounter Pokemon 484\# Hisui Palkia
+- Encounter Pokemon 485\# Heatran
+- Encounter Pokemon 487\# Giratina
+- Encounter Pokemon 488\# Cresselia
+- Encounter Pokemon 493\# Arceus
+- Encounter Pokemon 501\# Oshawott
+- Encounter Pokemon 502\# Dewott
+- Encounter Pokemon 503\# Samurott
+- Encounter Pokemon 503\# Hisui Samurott
+- Encounter Pokemon 641\# Tornadus
+- Encounter Pokemon 642\# Thundurus
+- Encounter Pokemon 643\# Landorus
+- Encounter Pokemon 648\# Meloetta
+- Encounter Pokemon 650\# Chespin
+- Encounter Pokemon 651\# Quilladin
+- Encounter Pokemon 652\# Chesnaught
+- Encounter Pokemon 653\# Fennekin
+- Encounter Pokemon 654\# Braixen
+- Encounter Pokemon 655\# Delphox
+- Encounter Pokemon 656\# Froakie
+- Encounter Pokemon 657\# Frogadier
+- Encounter Pokemon 658\# Greninja
+- Encounter Pokemon 703\# Carbink
+- Encounter Pokemon 719\# Diancie
+- Encounter Pokemon 720\# Hoopa
+- Encounter Pokemon 721\# Volcanion
+- Encounter Pokemon 722\# Rowlet
+- Encounter Pokemon 723\# Dartrix
+- Encounter Pokemon 724\# Decidueye
+- Encounter Pokemon 724\# Hisui Decidueye
+- Encounter Pokemon 801\# Magearna
+- Encounter Pokemon 810\# Grookey
+- Encounter Pokemon 811\# Thwackey
+- Encounter Pokemon 812\# Rillaboom
+- Encounter Pokemon 813\# Scorbunny
+- Encounter Pokemon 814\# Raboot
+- Encounter Pokemon 815\# Cinderace
+- Encounter Pokemon 816\# Sobble
+- Encounter Pokemon 817\# Drizzile
+- Encounter Pokemon 818\# Inteleon
+- Encounter Pokemon 863\# Perrserker
+- Encounter Pokemon 888\# Zacian
+- Encounter Pokemon 889\# Zamazenta
+- Encounter Pokemon 890\# Eternatus
+- Encounter Pokemon 891\# Kubfu
+- Encounter Pokemon 892\# Urshifu
+- Encounter Pokemon 893\# Zarude
+- Encounter Pokemon 894\# Regieleki
+- Encounter Pokemon 895\# Regidrago
+- Encounter Pokemon 896\# Glastrier
+- Encounter Pokemon 897\# Spectrier
+- Encounter Pokemon 898\# Calyrex
+- Encounter Pokemon 899\# Wyrdeer
+- Encounter Pokemon 900\# Kleavor
+- Encounter Pokemon 901\# Ursaluna
+- Encounter Pokemon 902\# Basculegion
+- Encounter Pokemon 903\# Sneasler
+- Encounter Pokemon 904\# Overqwill
+- Encounter Pokemon 905\# Enamorus
+- Encounter Pokemon 906\# Sprigatito
+- Encounter Pokemon 907\# Floragato
+- Encounter Pokemon 908\# Meowscarada
+- Encounter Pokemon 909\# Fuecoco
+- Encounter Pokemon 910\# Crocalor
+- Encounter Pokemon 911\# Skeledirge
+- Encounter Pokemon 912\# Quaxly
+- Encounter Pokemon 913\# Quaxwell
+- Encounter Pokemon 914\# Quaquaval
+- Encounter Pokemon 915\# Lechonk
+- Encounter Pokemon 916\# Oinkologne
+- Encounter Pokemon 917\# Dudunsparce
+- Encounter Pokemon 918\# Tarountula
+- Encounter Pokemon 919\# Spidops
+- Encounter Pokemon 920\# Nymble
+- Encounter Pokemon 921\# Lokix
+- Encounter Pokemon 922\# Rellor
+- Encounter Pokemon 923\# Rabsca
+- Encounter Pokemon 924\# Greavard
+- Encounter Pokemon 925\# Houndstone
+- Encounter Pokemon 926\# Flittle
+- Encounter Pokemon 927\# Espathra
+- Encounter Pokemon 928\# Farigiraf
+- Encounter Pokemon 929\# Wiglett
+- Encounter Pokemon 930\# Wugtrio
+- Encounter Pokemon 931\# Dondozo
+- Encounter Pokemon 932\# Veluza
+- Encounter Pokemon 933\# Finizen
+- Encounter Pokemon 934\# Palafin
+- Encounter Pokemon 935\# Smoliv
+- Encounter Pokemon 936\# Dolliv
+- Encounter Pokemon 937\# Arboliva
+- Encounter Pokemon 938\# Capsakid
+- Encounter Pokemon 939\# Scovillain
+- Encounter Pokemon 940\# Tadbulb
+- Encounter Pokemon 941\# Bellibolt
+- Encounter Pokemon 942\# Varoom
+- Encounter Pokemon 943\# Revavroom
+- Encounter Pokemon 944\# Orthworm
+- Encounter Pokemon 945\# Tandemaus
+- Encounter Pokemon 946\# Maushold
+- Encounter Pokemon 947\# Cetoddle
+- Encounter Pokemon 948\# Cetitan
+- Encounter Pokemon 949\# Frigibax
+- Encounter Pokemon 950\# Arctibax
+- Encounter Pokemon 951\# Baxcalibur
+- Encounter Pokemon 952\# Tatsugiri
+- Encounter Pokemon 953\# Cyclizar
+- Encounter Pokemon 954\# Pawmi
+- Encounter Pokemon 955\# Pawmo
+- Encounter Pokemon 956\# Pawmot
+- Encounter Pokemon 957\# Wattrel
+- Encounter Pokemon 958\# Kilowattrel
+- Encounter Pokemon 959\# Bombirdier
+- Encounter Pokemon 960\# Squawkabilly
+- Encounter Pokemon 961\# Flamigo
+- Encounter Pokemon 962\# Klawf
+- Encounter Pokemon 963\# Nacli
+- Encounter Pokemon 964\# Naclstack
+- Encounter Pokemon 965\# Garganacl
+- Encounter Pokemon 966\# Glimmet
+- Encounter Pokemon 967\# Glimmora
+- Encounter Pokemon 968\# Shroodle
+- Encounter Pokemon 969\# Grafaiai
+- Encounter Pokemon 970\# Fidough
+- Encounter Pokemon 971\# Dachsbun
+- Encounter Pokemon 972\# Maschiff
+- Encounter Pokemon 973\# Mabosstiff
+- Encounter Pokemon 974\# Bramblin
+- Encounter Pokemon 975\# Brambleghast
+- Encounter Pokemon 976\# Gimmighoul
+- Encounter Pokemon 977\# Gholdengo
+- Encounter Pokemon 978\# Great Tusk
+- Encounter Pokemon 979\# Brute Bonnet
+- Encounter Pokemon 981\# Sandy Shocks
+- Encounter Pokemon 982\# Scream Tail
+- Encounter Pokemon 983\# Flutter Mane
+- Encounter Pokemon 984\# Slither Wing
+- Encounter Pokemon 985\# Roaring Moon
+- Encounter Pokemon 986\# Iron Treads
+- Encounter Pokemon 988\# Iron Moth
+- Encounter Pokemon 989\# Iron Hands
+- Encounter Pokemon 990\# Iron Jugulis
+- Encounter Pokemon 991\# Iron Thorns
+- Encounter Pokemon 992\# Iron Bundle
+- Encounter Pokemon 993\# Iron Valiant
+- Encounter Pokemon 994\# Ting-Lu
+- Encounter Pokemon 995\# Chien-Pao
+- Encounter Pokemon 996\# Wo-Chien
+- Encounter Pokemon 997\# Chi-Yu
+- Encounter Pokemon 998\# Koraidon
+- Encounter Pokemon 999\# Miraidon
+- Encounter Pokemon 1000\# Tinkatink
+- Encounter Pokemon 1001\# Tinkatuff
+- Encounter Pokemon 1002\# Tinkaton
+- Encounter Pokemon 1003\# Charcadet
+- Encounter Pokemon 1004\# Armarouge
+- Encounter Pokemon 1005\# Ceruledge
+- Encounter Pokemon 1006\# Toedscool
+- Encounter Pokemon 1007\# Toedscruel
+- Encounter Pokemon 1008\# Kingambit
+- Encounter Pokemon 1009\# Clodsire
+- Encounter Pokemon 1010\# Annihilape
+- Encounter \#0155 Cyndaquil (v1.1.0)
+- 100% Fast capture on(v1.1.0)
+- Enco. Item None (v1.1.0)
+- Enco. Item Masterball (v1.1.0)
+- Enco. Item Rare Candy (v1.1.0)
+- Enco. Lv 10 (v1.1.0)
+- Enco. Lv 20 (v1.1.0)
+- Enco. Lv 30 (v1.1.0)
+- Enco. Lv 40 (v1.1.0)
+- Enco. Lv 50 (v1.1.0)
+- Enco. Lv 60 (v1.1.0)
+- Enco. Lv 70 (v1.1.0)
+- Enco. Lv 80 (v1.1.0)
+- Enco. Lv 90 (v1.1.0)
+- Enco. Lv 100 (v1.1.0)
+- Enco. Mod Off (v1.1.0)
+- Enco. Mod On (v1.1.0)
+- Default Enco. (v1.1.0)
+- Enco. Codes Off (v1.0.1)
+- Enco.  144\# Articuno
+- Enco.  145\# Zapdos
+- Enco.  146\# Moltres
+- Enco.  150\# Mewtwo
+- Enco. \#0155 Cyndaquil (v1.1.0)
+- Enco.  157\# Hisui Typhlosion
+- Enco.  382\# Kyogre
+- Enco.  383\# Groudon
+- Enco.  384\# Rayquaza
+- Enco.  480\# Uxie
+- Enco.  481\# Mesprit
+- Enco.  482\# Azelf
+- Enco.  483\# Dialga
+- Enco.  483\# Hisui Dialga
+- Enco.  484\# Palkia
+- Enco.  484\# Hisui Palkia
+- Enco.  485\# Heatran
+- Enco.  487\# Giratina
+- Enco.  488\# Cresselia
+- Enco.  493\# Arceus
+- Enco.  501\# Oshawott
+- Enco.  503\# Hisui Samurott
+- Enco.  641\# Tornadus
+- Enco.  642\# Thundurus
+- Enco.  643\# Landorus
+- Enco.  648\# Meloetta
+- Enco.  650\# Chespin
+- Enco.  653\# Fennekin
+- Enco.  656\# Froakie
+- Enco.  658\# Greninja
+- Enco.  703\# Carbink
+- Enco.  719\# Diancie
+- Enco.  720\# Hoopa
+- Enco.  721\# Volcanion
+- Enco.  722\# Rowlet
+- Enco.  724\# Hisui Decidueye
+- Enco.  801\# Magearna
+- Enco.  810\# Grookey
+- Enco.  813\# Scorbunny
+- Enco.  816\# Sobble
+- Enco.  863\# Perrserker
+- Enco.  888\# Zacian
+- Enco.  889\# Zamazenta
+- Enco.  890\# Eternatus
+- Enco.  891\# Kubfu
+- Enco.  892\# Urshifu
+- Enco.  893\# Zarude
+- Enco.  894\# Regieleki
+- Enco.  895\# Regidrago
+- Enco.  896\# Glastrier
+- Enco.  897\# Spectrier
+- Enco.  898\# Calyrex
+- Enco.  899\# Wyrdeer
+- Enco.  900\# Kleavor
+- Enco.  901\# Ursaluna
+- Enco.  902\# Basculegion
+- Enco.  903\# Sneasler
+- Enco.  904\# Overqwill
+- Enco.  905\# Enamorus
+
+</details>
+
+## F7F74F8045642CBE (v1.0.1)
+
+Credits: 三上烤鸭
+
+<details><summary>438 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Handheld 467p / Docked 702p?
+- Handheld 576p / Docked 864p?
+- Handheld 720p / Docked 1080p?
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- \#01. Inf. Health
+- \#02. OHK
+- \#03a Damage Multiplier (3x) ★
+- \#03b Damage Multiplier (5x)
+- \#03c Damage Multiplier (8x)
+- \#02a Inf. PP ★
+- \#02b Inf. PP (Enemy Cannot Perform Moves)
+- Disable Exp Share v1.0.1
+- Disable Exp Share(off) v1.0.1
+- Default EXP (v1.0.1)
+- 2x candy EXP (v1.0.1)
+- 4x candy EXP (v1.0.1)
+- 8x candy EXP (v1.0.1)
+- 16x candy EXP (v1.0.1)
+- 32x candy EXP (v1.0.1)
+- 100% Fast capture on(v1.0.1)
+- 100% Fast capture off(v1.0.1)
+- Tera Orb Recharges After Battle
+- Disable Tera Orb Code
+- Force Shiny On (v1.0.1)
+- Force Shiny Off (v1.0.1)
+- Encounter Mod Off (v1.0.1)
+- Encounter Mod On (v1.0.1)
+- Default Encounter (v1.0.1)
+- Encounter \#004 Charmander (v1.0.1)
+- Encounter \#133 Evoli (v1.0.1)
+- Encounter \#151 Mew (v1.0.1)
+- Encounter \#228 Houndour (v1.0.1)
+- Encounter \#447 Riolu (v1.0.1)
+- Encounter \#906 Sprigatito (v1.0.1)
+- Encounter \#909 Fuecoco (v1.0.1)
+- Encounter \#912 Quaxly (v1.0.1)
+- Encounter Item None (v1.0.1)
+- Encounter Item Masterball (v1.0.1)
+- Encounter Item Rare Candy (v1.0.1)
+- Encounter Lv 10 (v1.0.1)
+- Encounter Lv 20 (v1.0.1)
+- Encounter Lv 30 (v1.0.1)
+- Encounter Lv 40 (v1.0.1)
+- Encounter Lv 50 (v1.0.1)
+- Encounter Lv 60 (v1.0.1)
+- Encounter Lv 70 (v1.0.1)
+- Encounter Lv 80 (v1.0.1)
+- Encounter Lv 90 (v1.0.1)
+- Encounter Lv 100 (v1.0.1)
+- Ability Off
+- Ability 1
+- Ability 2
+- Ability Hidden
+- 6IV On
+- 6IV Off
+- Nature Off (1.0.1)
+- (None) Hardy (1.0.1)
+- (+Atk, -Def) Lonely (1.0.1)
+- (+Atk, -Spd) Brave (1.0.1)
+- (+Atk, -SAtk) Adamant (1.0.1)
+- (+Atk, -SDef) Naughty (1.0.1)
+- (+Def, -Atk) Bold (1.0.1)
+- (None) Docile (1.0.1)
+- (+Def, -Spd) Relaxed (1.0.1)
+- (+Def, -SAtk) Impish (1.0.1)
+- (+Def, -SDef) Lax (1.0.1)
+- (+Spd, -Atk) Timid (1.0.1)
+- (+Spd, -Def) Hasty (1.0.1)
+- (None) Serious (1.0.1)
+- (+Spd, -SAtk) Jolly (1.0.1)
+- (+Spd, -SDef) Naive (1.0.1)
+- (+SAtk, -Atk) Modest (1.0.1)
+- (+SAtk, -Def) Mild (1.0.1)
+- (+SAtk, -Spd) Quiet (1.0.1)
+- (None) Bashful (1.0.1)
+- (+SAtk, -SDef) Rash (1.0.1)
+- (+SDef, -Atk) Calm (1.0.1)
+- (+SDef, -Def) Gentle (1.0.1)
+- (+SDef, -Spd) Sassy (1.0.1)
+- (+SDef, -SAtk) Careful (1.0.1)
+- (None) Quirky (1.0.1)
+- Ignore Evolve Condition (on) (v1.0.1)
+- 2nd split Ignore Evolve Condition  (on) (v1.0.1)
+- Ignore Evolve Condition (off) (v1.0.1)
+- 2nd split off Ignore Evolve Condition  (off) (v1.0.1)
+- Items No decrease v1.0.1
+- Items No Decrease Off
+- 07\# Items 990 When Use
+- Inf Items When Use (off)
+- Infinite Money and LP
+- Disable Money Code
+- Game Speed (L3+↑/↓ Speed Up/Down) (v1.0.1)
+- Enable IV Judge (on) (v1.0.1)
+- Enable IV Judge (off) (v1.0.1)
+- 60FPS v1.0.1
+- 30FPS v1.0.1
+- Capture Japanese Language Pokemon
+- Capture English Language Pokemon
+- Capture French Language Pokemon
+- Capture Italian Language Pokemon
+- Capture German Language Pokemon
+- Capture Spanish Language Pokemon
+- Capture Korean Language Pokemon
+- Capture Traditional Chinese Language Pokemon
+- Capture Simplified Chinese Language Pokemon
+- Encounter Item TM01 (v1.0.1)
+- Encounter Item TM02 (v1.0.1)
+- Encounter Item TM03 (v1.0.1)
+- Encounter Item TM04 (v1.0.1)
+- Encounter Item TM05 (v1.0.1)
+- Encounter Item TM06 (v1.0.1)
+- Encounter Item TM07 (v1.0.1)
+- Encounter Item TM08 (v1.0.1)
+- Encounter Item TM09 (v1.0.1)
+- Encounter Item TM10 (v1.0.1)
+- Encounter Item TM11 (v1.0.1)
+- Encounter Item TM12 (v1.0.1)
+- Encounter Item TM13 (v1.0.1)
+- Encounter Item TM14 (v1.0.1)
+- Encounter Item TM15 (v1.0.1)
+- Encounter Item TM16 (v1.0.1)
+- Encounter Item TM17 (v1.0.1)
+- Encounter Item TM18 (v1.0.1)
+- Encounter Item TM19 (v1.0.1)
+- Encounter Item TM20 (v1.0.1)
+- Encounter Item TM21 (v1.0.1)
+- Encounter Item TM22 (v1.0.1)
+- Encounter Item TM23 (v1.0.1)
+- Encounter Item TM24 (v1.0.1)
+- Encounter Item TM25 (v1.0.1)
+- Encounter Item TM26 (v1.0.1)
+- Encounter Item TM27 (v1.0.1)
+- Encounter Item TM28 (v1.0.1)
+- Encounter Item TM29 (v1.0.1)
+- Encounter Item TM30 (v1.0.1)
+- Encounter Item TM31 (v1.0.1)
+- Encounter Item TM32 (v1.0.1)
+- Encounter Item TM33 (v1.0.1)
+- Encounter Item TM34 (v1.0.1)
+- Encounter Item TM35 (v1.0.1)
+- Encounter Item TM36 (v1.0.1)
+- Encounter Item TM37 (v1.0.1)
+- Encounter Item TM38 (v1.0.1)
+- Encounter Item TM39 (v1.0.1)
+- Encounter Item TM40 (v1.0.1)
+- Encounter Item TM41 (v1.0.1)
+- Encounter Item TM42 (v1.0.1)
+- Encounter Item TM43 (v1.0.1)
+- Encounter Item TM44 (v1.0.1)
+- Encounter Item TM45 (v1.0.1)
+- Encounter Item TM46 (v1.0.1)
+- Encounter Item TM47 (v1.0.1)
+- Encounter Item TM48 (v1.0.1)
+- Encounter Item TM49 (v1.0.1)
+- Encounter Item TM50 (v1.0.1)
+- Encounter Item TM51 (v1.0.1)
+- Encounter Item TM52 (v1.0.1)
+- Encounter Item TM53 (v1.0.1)
+- Encounter Item TM54 (v1.0.1)
+- Encounter Item TM55 (v1.0.1)
+- Encounter Item TM56 (v1.0.1)
+- Encounter Item TM57 (v1.0.1)
+- Encounter Item TM58 (v1.0.1)
+- Encounter Item TM59 (v1.0.1)
+- Encounter Item TM60 (v1.0.1)
+- Encounter Item TM61 (v1.0.1)
+- Encounter Item TM62 (v1.0.1)
+- Encounter Item TM63 (v1.0.1)
+- Encounter Item TM64 (v1.0.1)
+- Encounter Item TM65 (v1.0.1)
+- Encounter Item TM66 (v1.0.1)
+- Encounter Item TM67 (v1.0.1)
+- Encounter Item TM68 (v1.0.1)
+- Encounter Item TM69 (v1.0.1)
+- Encounter Item TM70 (v1.0.1)
+- Encounter Item TM71 (v1.0.1)
+- Encounter Item TM72 (v1.0.1)
+- Encounter Item TM73 (v1.0.1)
+- Encounter Item TM74 (v1.0.1)
+- Encounter Item TM75 (v1.0.1)
+- Encounter Item TM76 (v1.0.1)
+- Encounter Item TM77 (v1.0.1)
+- Encounter Item TM78 (v1.0.1)
+- Encounter Item TM79 (v1.0.1)
+- Encounter Item TM80 (v1.0.1)
+- Encounter Item TM81 (v1.0.1)
+- Encounter Item TM82 (v1.0.1)
+- Encounter Item TM83 (v1.0.1)
+- Encounter Item TM84 (v1.0.1)
+- Encounter Item TM85 (v1.0.1)
+- Encounter Item TM86 (v1.0.1)
+- Encounter Item TM87 (v1.0.1)
+- Encounter Item TM88 (v1.0.1)
+- Encounter Item TM89 (v1.0.1)
+- Encounter Item TM90 (v1.0.1)
+- Encounter Item TM91 (v1.0.1)
+- Encounter Item TM92 (v1.0.1)
+- Encounter Item TM93 (v1.0.1)
+- Encounter Item TM94 (v1.0.1)
+- Encounter Item TM95 (v1.0.1)
+- Encounter Item TM96 (v1.0.1)
+- Encounter Item TM97 (v1.0.1)
+- Encounter Item TM98 (v1.0.1)
+- Encounter Item TM99 (v1.0.1)
+- Encounter Item TM100 (v1.0.1)
+- Encounter Item TM101 (v1.0.1)
+- Encounter Item TM102 (v1.0.1)
+- Encounter Item TM103 (v1.0.1)
+- Encounter Item TM104 (v1.0.1)
+- Encounter Item TM105 (v1.0.1)
+- Encounter Item TM106 (v1.0.1)
+- Encounter Item TM107 (v1.0.1)
+- Encounter Item TM108 (v1.0.1)
+- Encounter Item TM109 (v1.0.1)
+- Encounter Item TM110 (v1.0.1)
+- Encounter Item TM111 (v1.0.1)
+- Encounter Item TM112 (v1.0.1)
+- Encounter Item TM113 (v1.0.1)
+- Encounter Item TM114 (v1.0.1)
+- Encounter Item TM115 (v1.0.1)
+- Encounter Item TM116 (v1.0.1)
+- Encounter Item TM117 (v1.0.1)
+- Encounter Item TM118 (v1.0.1)
+- Encounter Item TM119 (v1.0.1)
+- Encounter Item TM120 (v1.0.1)
+- Encounter Item TM121 (v1.0.1)
+- Encounter Item TM122 (v1.0.1)
+- Encounter Item TM123 (v1.0.1)
+- Encounter Item TM124 (v1.0.1)
+- Encounter Item TM125 (v1.0.1)
+- Encounter Item TM126 (v1.0.1)
+- Encounter Item TM127 (v1.0.1)
+- Encounter Item TM128 (v1.0.1)
+- Encounter Item TM129 (v1.0.1)
+- Encounter Item TM130 (v1.0.1)
+- Encounter Item TM131 (v1.0.1)
+- Encounter Item TM132 (v1.0.1)
+- Encounter Item TM133 (v1.0.1)
+- Encounter Item TM134 (v1.0.1)
+- Encounter Item TM135 (v1.0.1)
+- Encounter Item TM136 (v1.0.1)
+- Encounter Item TM137 (v1.0.1)
+- Encounter Item TM138 (v1.0.1)
+- Encounter Item TM139 (v1.0.1)
+- Encounter Item TM140 (v1.0.1)
+- Encounter Item TM141 (v1.0.1)
+- Encounter Item TM142 (v1.0.1)
+- Encounter Item TM143 (v1.0.1)
+- Encounter Item TM144 (v1.0.1)
+- Encounter Item TM145 (v1.0.1)
+- Encounter Item TM146 (v1.0.1)
+- Encounter Item TM147 (v1.0.1)
+- Encounter Item TM148 (v1.0.1)
+- Encounter Item TM149 (v1.0.1)
+- Encounter Item TM150 (v1.0.1)
+- Encounter Item TM151 (v1.0.1)
+- Encounter Item TM152 (v1.0.1)
+- Encounter Item TM153 (v1.0.1)
+- Encounter Item TM154 (v1.0.1)
+- Encounter Item TM155 (v1.0.1)
+- Encounter Item TM156 (v1.0.1)
+- Encounter Item TM157 (v1.0.1)
+- Encounter Item TM158 (v1.0.1)
+- Encounter Item TM159 (v1.0.1)
+- Encounter Item TM160 (v1.0.1)
+- Encounter Item TM161 (v1.0.1)
+- Encounter Item TM162 (v1.0.1)
+- Encounter Item TM163 (v1.0.1)
+- Encounter Item TM164 (v1.0.1)
+- Encounter Item TM165 (v1.0.1)
+- Encounter Item TM166 (v1.0.1)
+- Encounter Item TM167 (v1.0.1)
+- Encounter Item TM168 (v1.0.1)
+- Encounter Item TM169 (v1.0.1)
+- Encounter Item TM170 (v1.0.1)
+- Encounter Item TM172 (v1.0.1)
+- Inf PP Sc (On)
+- Inf PP Sc (Off)
+- Inf PP (On)
+- Inf PP (Off)
+- Inf HP (On)
+- Inf HP (off)
+- Hold R to Insta-Kill, Hold L to Be Invincible
+- Disable Insta-Kill, Invincibility
+- 100% Capture Rate (on) (v1.0.1)
+- 100% Capture Rate (off) (v1.0.1)
+- Shiny (on) v1.0.1
+- Shiny (off) v1.0.1
+- Encounter Item Exp. Candy XL (v1.0.1)
+- Game-speed-1.0x v1.0.1
+- Game-speed-1.5x v1.0.1
+- Game-speed-2.0x v1.0.1
+- 30 FPS
+- Encounter Codes Off (v1.0.1)
+- Encounter Ting-Lu (v1.0.1)
+- Encounter Chien-Pao (v1.0.1)
+- Encounter Wo-Chien (v1.0.1)
+- Encounter Chi-Yu (v1.0.1)
+- Encounter Koraidon (v1.0.1)
+- Encounter Miraidon (v1.0.1)
+- 秒杀
+- HP不减
+- PP不减
+- 金钱LP不减
+- 道具不减
+- 狂野闪耀 开
+- 狂野闪耀 关
+- 必定捕获
+- 敌人剩余1血
+- 修改效果还原
+- 遭遇 \#493 阿尔宙斯(v1.0.1)
+- 遭遇 \#889 藏玛然特(v1.0.1)
+- 遭遇 \#888 苍响(v1.0.1)
+- 遭遇 \#720 胡帕(v1.0.1)
+- 遭遇 \#890 无极汰那(v1.0.1)
+- 遭遇 \#004 小火龙 (v1.0.1)
+- 遭遇 \#133 伊布 (v1.0.1)
+- 遭遇 \#151 梦幻 (v1.0.1)
+- 遭遇 \#228 戴鲁比 (v1.0.1)
+- 遭遇 \#447 利欧路 (v1.0.1)
+- 遭遇 \#906 新叶喵 (v1.0.1)
+- 遭遇 \#909 呆火鳄 (v1.0.1)
+- 遭遇 \#912 润水鸭(v1.0.1)
+- 遭遇 \#1003 碳小侍(v1.0.1)
+- 遭遇 \#1004 红莲凯骑(v1.0.1)
+- 遭遇 \#1005 苍炎刃鬼(v1.0.1)
+- 遭遇 \#1008 朴刀将军(v1.0.1)
+- 遭遇 \#998 故勒顿(v1.0.1)
+- 遭遇 \#999 密勒顿(v1.0.1)
+- 遭遇 \#1009 王(v1.0.1)
+- 遭遇 \#1010 弃世猴(v1.0.1)
+- 遭遇 \#982 吼叫尾(v1.0.1)
+- 遭遇 \#983 振翼发(v1.0.1)
+- 遭遇 \#984 爬地翅(v1.0.1)
+- 遭遇 \#985 轰鸣月(v1.0.1)
+- 遭遇 \#986 铁辙迹(v1.0.1)
+- 遭遇 \#988 铁毒蛾(v1.0.1)
+- 遭遇 \#989 铁臂膀(v1.0.1)
+- 遭遇 \#990 铁脖颈(v1.0.1)
+- 遭遇 \#991 铁荆棘(v1.0.1)
+- 遭遇 \#992 铁包袱(v1.0.1)
+- 遭遇 \#993 铁武者(v1.0.1)
+- 遭遇 \#994 古鼎鹿(v1.0.1)
+- 遭遇 \#995 古剑豹(v1.0.1)
+- 遭遇 \#996 古简蜗(v1.0.1)
+- 遭遇 \#997 古玉鱼(v1.0.1)
+- 遭遇 \#657 呱头蛙(v1.0.1)
+- 遭遇 \#658 甲贺忍蛙(v1.0.1)
+- 遭遇物品技能补丁（v1.0.1）
+- 遭遇物品活力块（v1.0.1）
+- 遭遇物品复活草（v1.0.1）
+- 遭遇物品锈剑（v1.0.1）
+- 遭遇物品灰宝石（v1.0.1）
+- 遭遇物品技能胶囊（v1.0.1）
+- 遭遇物品坚定薄荷（v1.0.1）
+- 遭遇物品谦虚薄荷（v1.0.1）
+- 遭遇 雌性 (v1.0.1)
+- 遭遇 雄性 Male (v1.0.1)
+- 遭遇 无性别 (v1.0.1)
+- Encounter Articuno (v1.0.1)
+- Encounter Zapdos (v1.0.1)
+- Encounter Moltres (v1.0.1)
+- Encounter Mewtwo (v1.0.1)
+- Encounter Mew (v1.0.1)
+- Encounter Kyogre (v1.0.1)
+- Encounter Groudon (v1.0.1)
+- Encounter Rayquaza (v1.0.1)
+- Encounter Uxie (v1.0.1)
+- Encounter Mesprit (v1.0.1)
+- Encounter Azelf (v1.0.1)
+- Encounter Dialga (v1.0.1)
+- Encounter Palkia (v1.0.1)
+- Encounter Heatran (v1.0.1)
+- Encounter Giratina (v1.0.1)
+- Encounter Cresselia (v1.0.1)
+- Encounter Arceus (v1.0.1)
+- Encounter Diancie (v1.0.1)
+- Encounter Hoopa (v1.0.1)
+- Encounter Volcanion (v1.0.1)
+- Encounter Magearna (v1.0.1)
+- Encounter Zacian (v1.0.1)
+- Encounter Zamazenta (v1.0.1)
+- Encounter Eternatus (v1.0.1)
+- Encounter Kubfu (v1.0.1)
+- Encounter Urshifu (v1.0.1)
+- Encounter Zarude (v1.0.1)
+- Encounter Regieleki (v1.0.1)
+- Encounter Regidrago (v1.0.1)
+- Encounter Glastrier (v1.0.1)
+- Encounter Spectrier (v1.0.1)
+- Encounter Calyrex (v1.0.1)
+- Encounter Wyrdeer (v1.0.1)
+- Encounter Enamorus (v1.0.1)
+- Inf PP Sc (On)
+- Inf PP Sc (Off)
+- Inf PP (On)
+- Inf PP (Off)
+- Inf HP (On)
+- Inf HP (off)
+- Hold R to Insta-Kill, Hold L to Be Invincible
+- Disable Insta-Kill, Invincibility
+- 100% Capture Rate (on) (v1.0.0)
+- 100% Capture Rate (off) (v1.0.0)
+- Shiny (on) v1.0.0
+- Shiny (off) v1.0.0
+- Encounter Codes Off (v1.0.0)
+- Encounter \#004 Charmander (v1.0.0)
+- Encounter \#133 Evoli (v1.0.0)
+- Encounter \#998 Koraidon (v1.0.0)
+- Encounter \#999 Miraidon (v1.0.0)
+- Encounter \#447 Riolu (v1.0.0)
+- Encounter \#906 Sprigatito (v1.0.0)
+- Encounter \#909 Fuecoco (v1.0.0)
+- Encounter \#912 Quaxly (v1.0.0)
+- Encounter Female (v1.0.0)
+- Encounter Male (v1.0.0)
+- Encounter Genderless (v1.0.0)
+- Infinite Money and LP
+- Disable Money Code
+- Game-speed-1.0x v1.0.0
+- Game-speed-1.5x v1.0.0
+- Encounter Great Tusk (v1.0.1)
+- Encounter Brute Bonnet (v1.0.1)
+- Encounter Sandy Shocks (v1.0.1)
+- Encounter Scream Tail (v1.0.1)
+- Encounter Flutter Mane (v1.0.1)
+- Encounter Slither Wing (v1.0.1)
+- Encounter Roaring Moon (v1.0.1)
+- Encounter Iron Treads (v1.0.1)
+- Encounter 	Iron Moth (v1.0.1)
+- Encounter Iron Hands (v1.0.1)
+- Encounter Iron Jugulis (v1.0.1)
+- Encounter 	Iron Thorns (v1.0.1)
+- Encounter Iron Bundle (v1.0.1)
+- Encounter 	Iron Valiant (v1.0.1)
+
+</details>
+
+## 959ED651BF1AE0CC (v1.0.0)
+
+<details><summary>67 cheats</summary>
+
+- Inf PP Sc (On)
+- Inf PP Sc (Off)
+- Inf PP (On)
+- Inf PP (Off)
+- Inf HP (On)
+- Inf HP (off)
+- Hold R to Insta-Kill, Hold L to Be Invincible
+- Disable Insta-Kill, Invincibility
+- Disable Exp Share v1.0.0
+- Disable Exp Share(off) v1.0.0
+- 100% Fast capture on(v1.0.0)
+- 100% Fast capture off(v1.0.0)
+- Force Shiny On (v1.0.0)
+- Force Shiny Off (v1.0.0)
+- Encounter Codes Off (v1.0.0)
+- Encounter \#004 Charmander (v1.0.0)
+- Encounter \#133 Evoli (v1.0.0)
+- Encounter \#998 Koraidon (v1.0.0)
+- Encounter \#999 Miraidon (v1.0.0)
+- Encounter \#447 Riolu (v1.0.0)
+- Encounter \#906 Sprigatito (v1.0.0)
+- Encounter \#909 Fuecoco (v1.0.0)
+- Encounter \#912 Quaxly (v1.0.0)
+- Ignore Evolve Condition (on) (v1.0.0)
+- Ignore Evolve Condition (off) (v1.0.0)
+- 07\# Items 999 When Use
+- Inf Items When Use (off)
+- Infinite Money and LP
+- Disable Money Code
+- 6IV On
+- 6IV Off
+- Nature Off (1.0.0)
+- (None) Hardy (1.0.0)
+- (+Atk, -Def) Lonely (1.0.0)
+- (+Atk, -Spd) Brave (1.0.0)
+- (+Atk, -SAtk) Adamant (1.0.0)
+- (+Atk, -SDef) Naughty (1.0.0)
+- (+Def, -Atk) Bold (1.0.0)
+- (None) Docile (1.0.0)
+- (+Def, -Spd) Relaxed (1.0.0)
+- (+Def, -SAtk) Impish (1.0.0)
+- (+Def, -SDef) Lax (1.0.0)
+- (+Spd, -Atk) Timid (1.0.0)
+- (+Spd, -Def) Hasty (1.0.0)
+- (None) Serious (1.0.0)
+- (+Spd, -SAtk) Jolly (1.0.0)
+- (+Spd, -SDef) Naive (1.0.0)
+- (+SAtk, -Atk) Modest (1.0.0)
+- (+SAtk, -Def) Mild (1.0.0)
+- (+SAtk, -Spd) Quiet (1.0.0)
+- (None) Bashful (1.0.0)
+- (+SAtk, -SDef) Rash (1.0.0)
+- (+SDef, -Atk) Calm (1.0.0)
+- (+SDef, -Def) Gentle (1.0.0)
+- (+SDef, -Spd) Sassy (1.0.0)
+- (+SDef, -SAtk) Careful (1.0.0)
+- (None) Quirky (1.0.0)
+- 60FPS v1.0.0
+- 30FPS v1.0.0
+- Game-speed-0.5x v1.0.0
+- Game-speed-1.0x v1.0.0
+- Game-speed-1.25x v1.0.0
+- Game-speed-1.5x v1.0.0
+- Game-speed-1.75x v1.0.0
+- Game-speed-2.0x v1.0.0
+- Game-speed-2.5x v1.0.0
+- Game-speed-3.0x v1.0.0
+
+</details>
+
+## DA7D68D91AB5FA3C
+
+<details><summary>29 cheats</summary>
+
+- Restaurar todo
+- \# 1. OHK
+- \# 2. Una gran cantidad de moneda, enjambre de nanomáquinas, mercurio
+- \# 3. Escudo infinito
+- \# 4. Vida infinita
+- \# 5. Infinito jetpack
+- \# 6. Protección contra peligros ilimitada
+- \# 7. Soporte vital ilimitado
+- \# 8. resistencia infinita
+- \# 9. escudo de nave espacial infinita
+- \#10. Vida de barco infinita
+- \#11. Sin tiempo de reutilización de arma de barco
+- \#12. Sin escaneo de análisis de enfriamiento
+- \#13. Carga instantánea del escáner
+- \#14. Las herramientas no tienen tiempo de enfriamiento
+- \#15. Máximo de artículos apilables + carga todos los dispositivos
+- \#16. Hecho a mano sin consumir artículos.
+- \#17. La ganancia monetaria se duplicó (2x)
+- \#18. La ganancia monetaria se duplicó (4x)
+- \#19. La ganancia monetaria se duplicó (8x)
+- \#20. La adquisición de artículos se duplicó (2x)
+- \#21. La adquisición de artículos se duplicó (4x)
+- \#22. La adquisición de artículos se duplicó (8x)
+- \#23. Velocidad rápida para caminar/correr
+- \#24. Velocidad normal al caminar/correr
+- \#25. Velocidad de movimiento del jetpack más rápida
+- \#26. jetpack pasión
+- \#27. mochila propulsora normal
+- - khuong  ツ -
+
+</details>

@@ -1,0 +1,20 @@
+{
+ "id": "0100E89026B82000",
+ "name": "Lord Ambermaze",
+ "publisher": "HeroCraft",
+ "released": "20260430",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "84CFA5CDD741D7BA",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite Coins",
+    "Infinite Arrows",
+    "Infinite Hearts"
+   ]
+  }
+ ]
+}

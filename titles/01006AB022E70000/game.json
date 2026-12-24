@@ -1,0 +1,31 @@
+{
+ "id": "01006AB022E70000",
+ "name": "Forgive Me Father 2",
+ "publisher": "Fulqrum Publishing",
+ "released": "20260122",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "8DBE64429BB6A44E",
+   "version": "1.1.1.8s",
+   "cheats": 14,
+   "credits": "TomSwitch",
+   "names": [
+    "Cheats by TomSwitch v1",
+    "hp and shield full",
+    "revolver ammo no dec",
+    "shotgun ammo no dec",
+    "no reload",
+    "Moonjump",
+    "Others",
+    "Off enable",
+    "ZL Hover ZL+B Moonjump",
+    "revolver ammo pointer",
+    "Others end",
+    "Cheats by TomSwitch",
+    "ammo no dec",
+    "Off enable"
+   ]
+  }
+ ]
+}

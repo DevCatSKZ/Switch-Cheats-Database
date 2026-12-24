@@ -1,0 +1,18 @@
+{
+ "id": "01006AE018924000",
+ "name": "Kokoro Clover Season1",
+ "publisher": "Gotcha Gotcha Games",
+ "released": "20220804",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "39103C80136DD91B",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "press  at start then get hit for inf hp"
+   ]
+  }
+ ]
+}

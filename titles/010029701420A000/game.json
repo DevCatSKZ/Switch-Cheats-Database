@@ -1,0 +1,30 @@
+{
+ "id": "010029701420A000",
+ "name": "SturmFront - The Mutant War: Übel Edition",
+ "publisher": "RED ART GAMES",
+ "released": "20210402",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C7CAE59F4A307241",
+   "version": "1.4c",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Master",
+    "Refill Health R+LStick Pressed",
+    "Invincible On R+Lstick Up",
+    "Invincible Off Minus",
+    "Max Score R+LStick Left",
+    "9999 Ammo R+LStick Right",
+    "Max Weapon Power R+ZR",
+    "Change Weapon and Ammo to 99 R+Rstick",
+    "Master",
+    "Invincible",
+    "9999 Ammo",
+    "Max Weapon Power",
+    "Change Weapon and Ammo to 99"
+   ]
+  }
+ ]
+}

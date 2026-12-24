@@ -1,0 +1,18 @@
+{
+ "id": "01005E600AB64000",
+ "name": "Disease -Hidden Object-",
+ "publisher": "D3PUBLISHER",
+ "released": "20180705",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4CEE2E7A0A18E44B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Time by jhmiller"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100CD500B2C6000",
+ "name": "XEODRIFTER(ゼオドリフター)",
+ "publisher": "フライハイワークス",
+ "released": "20180726",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "27762205FF419C14",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Life",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

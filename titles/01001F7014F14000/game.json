@@ -1,0 +1,22 @@
+{
+ "id": "01001F7014F14000",
+ "name": "TOKOYO: The Tower of Perpetuity",
+ "publisher": "PLAYISM",
+ "released": "20220602",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B046759D3BC18047",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "(B) Moonjump",
+    "(ZR) Speed Up",
+    "Inf. Health",
+    "Inf. Mana",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+# Master Detective Archives: RAIN CODE
+
+**Title ID:** `0100149019460000` · **Publisher:** Spike Chunsoft US · **Region:** US
+
+| Build ID | Version | Cheats | Download |
+|---|---|---:|---|
+| `B9E42653FB44EF2B` | 1.4.0 | 100 | [cheats/B9E42653FB44EF2B.txt](cheats/B9E42653FB44EF2B.txt) |
+| `A3F25086D203D916` | 1.3.0 | 120 | [cheats/A3F25086D203D916.txt](cheats/A3F25086D203D916.txt) |
+
+[← All games / Alle Spiele](../../README.md)
+
+## B9E42653FB44EF2B (v1.4.0)
+
+<details><summary>100 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Filtering Type-0 (Nearest)
+- Filtering Type-1 (Simple Bilinear)
+- Default Filtering Type-2 (Directional Blur)
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Dynamic Resolution Target 60 FPS
+- Default Dynamic Resolution Target 30 FPS
+- Default Disable Dynamic Resolution Scaling
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 70% (756p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Handheld RRS 100% (720p)
+- Docked RRS 66.66% (720p)
+- Default Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Default Film Grain OFF
+- Film Grain ON
+- Vignette OFF
+- Default Vignette ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Default Don't Use New Film Tone Mapper
+- Use New Film Tone Mapper
+- Image Sharpening OFF
+- Image Sharpening ON
+- Default Don't Use TAAU
+- Use TAAU
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- DOF OFF
+- Default DOF ON
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- Default Anisotropic Filtering x0 ?
+- Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- Shadow OFF
+- Default Shadow Low (Unfiltered)
+- Shadow Low
+- Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Shadow Distance x0.75
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.5
+- SSA0 x1
+- SSA0 x1.5
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Bloom Medium
+- Default Bloom High
+- Bloom Very High
+- Material Quality Low
+- Material Quality High
+- Default Material Quality Medium
+- Material Quality Epic
+- Detail Mode Low
+- Default Detail Mode Medium
+- Detail Mode High
+- Adaptive Exposure OFF
+- Default Adaptive Exposure ON
+- Foliage OFF (Experimental)
+- Default Foliage ON
+- Default Disable Fully Load Textures ASAP
+- Enable Fully Load Textures ASAP (Experimental)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+
+</details>
+
+## A3F25086D203D916 (v1.3.0)
+
+<details><summary>120 cheats</summary>
+
+- № 1. Walking Speed 3x
+- № 2. Inf. HP
+- № 3. Inf. Skill Pts
+- № 4. Inf. Skill Pts
+- № 5. Max Tantei LV & Pts
+- 60 FPS
+- Default 30 FPS
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Default Upscale Quality Type-2
+- Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Dynamic Resolution Target 60 FPS
+- Default Dynamic Resolution Target 30 FPS
+- Default Disable Dynamic Resolution Scaling
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 70% (504p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Handheld RRS 100% (720p)
+- Docked RRS 66.66% (720p)
+- Default Docked RRS 70% (756p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Docked RRS 100% (1080p)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Default Perf Limited on Devices with Battery
+- Perf No Limits on Devices with Battery
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Default Use Forward Shading (Deferred Shading OFF)
+- Use Deferred Shading (Forward Shading OFF)
+- Default Don't Use New Film Tone Mapper
+- Use New Film Tone Mapper
+- Default Don't Use TAAU
+- Use TAAU
+- Vignette OFF
+- Default Vignette ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- DOF low
+- Default DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x0 ?
+- Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- Shadow OFF
+- Default Shadow Low (Unfiltered)
+- Shadow Low
+- Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.5
+- SSA0 x1
+- SSA0 x1.5
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Bloom Medium
+- Default Bloom High
+- Bloom Very High
+- SSR OFF
+- Default SSR Low
+- SSR Medium
+- SSR High
+- SSR Very High
+- Default SSS Low
+- SSS High
+- Default Refraction OFF
+- Refraction Low
+- Refraction Normal
+- Refraction High
+- Light Quality OFF
+- Default Light Quality Low
+- Light Quality Normal
+- Light Quality High
+
+</details>

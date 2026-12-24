@@ -1,0 +1,39 @@
+{
+ "id": "0100C2C00D74E000",
+ "name": "West of Dead",
+ "publisher": "Raw Fury",
+ "released": "20200826",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "497BF9528E83E64B",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Max Iron",
+    "ZL Weapon alt code",
+    "R Weapon No Overheat",
+    "sin",
+    "Inf Health",
+    "ZR Weapon No Overheat",
+    "Max Sin",
+    "ZL Weapon No Overheat",
+    "ZR Weapon alt code",
+    "L Weapon No Overheat"
+   ]
+  },
+  {
+   "id": "D645B9F300D6B842",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold L)",
+    "Inf HP",
+    "Inf Ammo"
+   ]
+  }
+ ]
+}

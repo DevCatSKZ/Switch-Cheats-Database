@@ -1,0 +1,34 @@
+{
+ "id": "010066600877E000",
+ "name": "ACA NEOGEO ART OF FIGHTING 2",
+ "publisher": "HAMSTER",
+ "released": "20180111",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "921CA58103B00781",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Power",
+    "P2 NO HP",
+    "P2 NO Power",
+    "P1 Infinite Power",
+    "P2 NO HP",
+    "P2 NO Power",
+    "P1 Infinite HP"
+   ]
+  },
+  {
+   "id": "C08EC938F6AEAA3D",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hitanywhere"
+   ]
+  }
+ ]
+}

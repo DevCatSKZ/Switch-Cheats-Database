@@ -1,0 +1,24 @@
+{
+ "id": "0100DEC00A934000",
+ "name": "Trine 3: The Artifacts of Power",
+ "publisher": "Frozenbyte",
+ "released": "20190729",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "86D9EA9CA4680295",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "1p+enemies invicible",
+    "Y pad desable invicible enemies hit",
+    "ZR pad desable invicible enemies hit",
+    "B pad desable invicible",
+    "X pad desable invicible enemies hit",
+    "1p+enemies invicible",
+    "B pad desable invicible"
+   ]
+  }
+ ]
+}

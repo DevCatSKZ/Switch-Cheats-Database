@@ -1,0 +1,22 @@
+{
+ "id": "0100063005C86000",
+ "name": "Phantom Breaker: Battle Grounds Overdrive",
+ "publisher": "MAGES.",
+ "released": "20171207",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "9E37B240FAB20AB0",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "技能点Max",
+    "必杀槽不减",
+    "HP不减",
+    "经验值Max",
+    "Max score"
+   ]
+  }
+ ]
+}

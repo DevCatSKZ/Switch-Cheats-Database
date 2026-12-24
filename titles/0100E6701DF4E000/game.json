@@ -1,0 +1,96 @@
+{
+ "id": "0100E6701DF4E000",
+ "name": "Ravenswatch - Legendary Edition",
+ "publisher": "Nacon",
+ "released": "20250123",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F3C5A9EAA1F61CD1",
+   "version": "1.9.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "hp full and ohk",
+    "no ohk mod",
+    "exp x16",
+    "gold 10k",
+    "feather 99",
+    "Off enable",
+    "For info",
+    "interesting address",
+    "exp",
+    "end"
+   ]
+  },
+  {
+   "id": "F525CE3D32CD4FF5",
+   "version": "1.9.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "hp full and ohk",
+    "no ohk mod",
+    "exp x16",
+    "charged",
+    "gold 10k",
+    "feather 9",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "D72DA24A818D1CE6",
+   "version": "1.1.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "master",
+    "HP",
+    "Ohk",
+    "Skills",
+    "Money Max",
+    "Exp x4",
+    "Exp x16",
+    "Exp Max",
+    "MASTER",
+    "master"
+   ]
+  },
+  {
+   "id": "020CD61089824F24",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "Inf HP",
+    "Inf Skill",
+    "No Decrease On Dream Shard",
+    "Dream Shard x5",
+    "Dream Shard x10",
+    "XP x16",
+    "XP x256",
+    "3x DMG",
+    "1HKO"
+   ]
+  },
+  {
+   "id": "98D9833DBEDF6C63",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "INF HP",
+    "INF Skill",
+    "INF Dream Shard Use",
+    "Dream Shard x5",
+    "Dream Shard x10",
+    "Exp x16",
+    "Exp x256",
+    "DMG x3",
+    "Instakill"
+   ]
+  }
+ ]
+}

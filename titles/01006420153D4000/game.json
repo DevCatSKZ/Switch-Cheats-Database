@@ -1,0 +1,41 @@
+{
+ "id": "01006420153D4000",
+ "name": "Waifu Discovered 2: Medieval Fantasy",
+ "publisher": "eastasiasoft",
+ "released": "20211014",
+ "regions": "AU/HK/US",
+ "builds": [
+  {
+   "id": "257E4C339041D693",
+   "version": null,
+   "cheats": 8,
+   "credits": "optantic ",
+   "names": [
+    "Infinite HP Left Side",
+    "Infinite Bombs Left Side",
+    "Money 999999 Left Side",
+    "ZL Invincible Flashing Left Side",
+    "Infinite HP Right Side",
+    "Infinite Bombs Right Side",
+    "Money 999999 Right Side",
+    "ZR Invincible Flashing Right Side"
+   ]
+  },
+  {
+   "id": "FC16FCF54CA9711A",
+   "version": null,
+   "cheats": 8,
+   "credits": "optantic ",
+   "names": [
+    "Infinite HP Left Side",
+    "Infinite Bombs Left Side",
+    "Money 999999 Left Side",
+    "ZL Invincible Flashing Left Side",
+    "Infinite HP Right Side",
+    "Infinite Bombs Right Side",
+    "Money 999999 Right Side",
+    "ZR Invincible Flashing Right Side"
+   ]
+  }
+ ]
+}

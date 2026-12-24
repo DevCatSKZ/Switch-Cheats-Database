@@ -1,0 +1,19 @@
+{
+ "id": "010076601839C000",
+ "name": "White Day: A Labyrinth Named School",
+ "publisher": "PQube",
+ "released": "20220908",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "36D6740B3873CE4A",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

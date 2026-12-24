@@ -1,0 +1,43 @@
+{
+ "id": "01004F4014C62000",
+ "name": "Stranded Deep",
+ "publisher": "Beam Team",
+ "released": "20210831",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "61975B301708E44B",
+   "version": null,
+   "cheats": 26,
+   "credits": null,
+   "names": [
+    "01# Inf Health",
+    "Inf Health (off)",
+    "02# Unlimited Crafting",
+    "Unlimited Crafting (off)",
+    "03# Inf Calories",
+    "Inf Calories (off)",
+    "04# Inf Thirst",
+    "Inf Thirst (off)",
+    "05# Inf Stamina",
+    "Inf Stamina (off)",
+    "06# Inf Oxygen",
+    "Inf Oxygen (off)",
+    "07# Protected from Sun",
+    "Protected from Sun (off)",
+    "08# Inf Fire Fuel",
+    "Inf Fire Fuel (off)",
+    "09# Inf Durability",
+    "Inf Durability (off)",
+    "10# Inf Raft Motor Fuel",
+    "Inf Raft Motor Fuel (off)",
+    "11# Inf Gyrocopter Fuel",
+    "Inf Gyrocopter Fuel (off)",
+    "12# Quick Destroy",
+    "Quick Destroy (off)",
+    "13# Quick Build",
+    "Quick Destroy (off)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100B6C02137A000",
+ "name": "The Legend of Cyber Cowboy",
+ "publisher": "eastasiasoft",
+ "released": "20250101",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F860659518AA56A7",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "coin x16",
+    "unlimited ammo",
+    " all hp = 25 on hit",
+    "unlimited stamina"
+   ]
+  }
+ ]
+}

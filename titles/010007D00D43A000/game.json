@@ -1,0 +1,21 @@
+{
+ "id": "010007D00D43A000",
+ "name": "Serious Sam Collection",
+ "publisher": "Devolver Digital",
+ "released": "20201117",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5C5282206EBC804E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Armor",
+    "200 Armor",
+    "200 HP",
+    "Max HP"
+   ]
+  }
+ ]
+}

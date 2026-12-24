@@ -1,0 +1,32 @@
+{
+ "id": "010038C00EC34000",
+ "name": "Under Night In-Birth Exe:Late[cl-r]",
+ "publisher": "Aksys Games",
+ "released": "20200220",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "120F62BB506D4E36",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "life",
+    "Inf HP",
+    "Inf EXS",
+    "Inf GRD"
+   ]
+  },
+  {
+   "id": "46E1B5C89A40D85E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf GRD",
+    "Inf EXS",
+    "Inf HP"
+   ]
+  }
+ ]
+}

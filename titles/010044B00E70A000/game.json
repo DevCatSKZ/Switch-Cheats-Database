@@ -1,0 +1,57 @@
+{
+ "id": "010044B00E70A000",
+ "name": "Foregone",
+ "publisher": "Big Blue Bubble",
+ "released": "20201013",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "FBAF2DBE9F2F6546",
+   "version": "1.1.0.3",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP by jhmiller",
+    "Ammo by jhmiller",
+    "Coins 9999 by jhmiller",
+    "Pearls 9999 by jhmiller",
+    "Moonjump v2 - Thanks to Eiffel2018",
+    "Specials No Reload by jhmiller"
+   ]
+  },
+  {
+   "id": "1812915CF5B12646",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf Ammo",
+    "Foregone v1.0.0.3 by Eiffel",
+    "Inf. Health (Invincible)",
+    "99999 Coins",
+    "99999 Pearls",
+    "Moon Jump",
+    "Inf. Ammo (for Weapon 2)",
+    "Speed Up",
+    "FOREGONE V1.0.0.3 BY EIFFEL",
+    "Foregone v1.0.0.3 by Eiffel"
+   ]
+  },
+  {
+   "id": "1BED7508CA97E540",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf. Health (Invincible)",
+    "99999 Coins",
+    "99999 Pearls",
+    "Moon Jump",
+    "Inf. Ammo (for Weapon 2)",
+    "Speed Up"
+   ]
+  }
+ ]
+}

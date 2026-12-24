@@ -1,0 +1,36 @@
+{
+ "id": "0100D3001CEBE000",
+ "name": "Ikki Unite",
+ "publisher": "SUNSOFT",
+ "released": "20240418",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2AA76C5455C93BD7",
+   "version": "4.1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "hp 1000",
+    "time limit 60mins",
+    "gold x16 off",
+    "gold x16",
+    "gold bar full",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "970CE1FD6206960D",
+   "version": "4.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hp 1000",
+    "time limit 60mins",
+    "Off enable",
+    "time limit 60mins",
+    "time used 0"
+   ]
+  }
+ ]
+}

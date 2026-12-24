@@ -1,0 +1,26 @@
+{
+ "id": "0100CEC019446000",
+ "name": "Pronty",
+ "publisher": "Happinet Corporation",
+ "released": "20230307",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5A8D0FF7A3021645",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Stamina Inf",
+    "Stamina Inf Off",
+    "Recyclables x4",
+    "Recyclables x4 Off",
+    "Recyclables No Decrease",
+    "Recyclables No Decrease Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

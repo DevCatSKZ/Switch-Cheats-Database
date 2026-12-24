@@ -1,0 +1,26 @@
+{
+ "id": "01003C101454A000",
+ "name": "遊戯王ラッシュデュエル 最強バトルロイヤル!!",
+ "publisher": "KONAMI",
+ "released": "20210812",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "AF7CF48B21607841",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Money no decrease",
+    "Card Ticket no decrease",
+    "Normal damage",
+    "No damage (Right-Stick press in)",
+    "99999 damage (Left-Stick press in)",
+    "Have Money Max",
+    "Have Card Ticket no decrease",
+    "Have No damage (Press Button Right-Stick)",
+    "Have max Attack (Press Button Left-Stick)"
+   ]
+  }
+ ]
+}

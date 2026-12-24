@@ -1,0 +1,21 @@
+{
+ "id": "0100CAF001DBE000",
+ "name": "ACA NeoGeo: Fatal Fury 2",
+ "publisher": "HAMSTER",
+ "released": "20170622",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "84F8723C0B2EDD8B",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Time",
+    "Inf Health P1",
+    "P2 Inf Health",
+    "P1 Inf Health"
+   ]
+  }
+ ]
+}

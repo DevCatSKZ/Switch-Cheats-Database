@@ -1,0 +1,27 @@
+{
+ "id": "0100651014DBA000",
+ "name": "Sherlock Holmes: Crimes and Punishments",
+ "publisher": "Frogwares",
+ "released": "20220203",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "789C2939A757C0CD",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "480p Locked",
+    "540p Locked",
+    "648p Locked",
+    "720p Locked",
+    "810p Locked",
+    "900p Locked",
+    "1080p Locked",
+    "Disable Resolution Lock(Re-enable D RES)"
+   ]
+  }
+ ]
+}

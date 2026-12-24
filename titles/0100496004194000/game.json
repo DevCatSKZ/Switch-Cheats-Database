@@ -1,0 +1,29 @@
+{
+ "id": "0100496004194000",
+ "name": "The Mummy Demastered",
+ "publisher": "WayForward",
+ "released": "20171024",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FE343C581BA5B49F",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "*Inf HP Jericoss v 1.0.2",
+    "*Invincible",
+    "*Moon Jump",
+    "*Inf Bombs 88 L stick",
+    "*Inf Weapon 2",
+    "Inf Ammo v 1.0.2",
+    "Freeze HP - ON",
+    "Infinite Jumps - OFF",
+    "Freeze Ammo - ON",
+    "Freeze Ammo - ON",
+    "Freeze HP - OFF",
+    "Infinite Jumps - ON"
+   ]
+  }
+ ]
+}

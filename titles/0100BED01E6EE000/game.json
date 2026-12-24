@@ -1,0 +1,25 @@
+{
+ "id": "0100BED01E6EE000",
+ "name": "SWORN",
+ "publisher": "Team17",
+ "released": "20251030",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "87F1CEF6D52392AE",
+   "version": "1.0.2",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "RRS 100% (720p H / 1080p D)",
+    "Restore Dynamic Resolution",
+    "hp 200",
+    "upgrade points 1000",
+    "For info",
+    "pts1",
+    "pts2",
+    "end"
+   ]
+  }
+ ]
+}

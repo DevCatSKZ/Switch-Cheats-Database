@@ -1,0 +1,21 @@
+{
+ "id": "010017500E7E0000",
+ "name": "Whipseey and the Lost Atlas",
+ "publisher": "Blowfish Studios",
+ "released": "20190827",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "25CE48F161DDF0CB",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Add MAX Coins with R",
+    "Add MAX Coins with R",
+    "Add MAX Coins with R"
+   ]
+  }
+ ]
+}

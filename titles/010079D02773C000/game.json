@@ -1,0 +1,19 @@
+{
+ "id": "010079D02773C000",
+ "name": "TCG Card Shop Simulator",
+ "publisher": "OPNeon Games",
+ "released": "20260915",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0158D831EFDB0880",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "CPlayerData ShopExpPoint 1000000",
+    "Money 99999"
+   ]
+  }
+ ]
+}

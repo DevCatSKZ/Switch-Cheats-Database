@@ -1,0 +1,24 @@
+{
+ "id": "010002300C632000",
+ "name": "Fairy Fencer F™: Advent Dark Force",
+ "publisher": "Idea Factory",
+ "released": "20190117",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "810604CB1D5B9DE9",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Item code - works",
+    "Hp",
+    "SP",
+    "FM",
+    "Weapon Energy",
+    "Fairy Max Level Code",
+    "Serial Fairy Code(AMS)"
+   ]
+  }
+ ]
+}

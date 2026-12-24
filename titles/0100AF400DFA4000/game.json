@@ -1,0 +1,26 @@
+{
+ "id": "0100AF400DFA4000",
+ "name": "Cresteaju（クレスティーユ）",
+ "publisher": "PLiCy",
+ "released": "20200917",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "F47C51DB0EE9F98A",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max Fan",
+    "Max Status (1P)",
+    "Max Status (2P)",
+    "Max Status (3P)",
+    "Max Status (4P)",
+    "Max Status (5P)",
+    "Max Status (6P)",
+    "Max Status (7P)",
+    "Walk through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "0100DE2016376000",
+ "name": "Wildfrost",
+ "publisher": "Chucklefish",
+ "released": "20230412",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "973EE422E0F9525B",
+   "version": "1.0.4",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "№ 1. Gold Multiplier 5x",
+    "№ 2. Gold do not decrease",
+    "№ 3. Leader HP = 999",
+    "№ 4. Leader Attack Power = 99",
+    "№ 5. Leader Attack Rate = 1 round",
+    "№ 6. All Our Cards Attack Rate = 1 round",
+    "№ 7. Our cards will not be frozen",
+    "№ 8. Enemy cards cannot attack (not recommended)"
+   ]
+  },
+  {
+   "id": "D60AE1680E254177",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. Gold Multiplier 5x",
+    "№ 2. Gold do not decrease",
+    "№ 3. Leader HP = 999",
+    "№ 4. Leader Attack Power = 99",
+    "№ 5. Leader Attack Rate = 1 round",
+    "№ 6. All Our Cards Attack Rate = 1 round",
+    "№ 7. Our cards will not be frozen",
+    "№ 8. Enemy cards cannot attack (not recommended)"
+   ]
+  },
+  {
+   "id": "799FAB8A21F21818",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. Gold Multiplier 5x",
+    "№ 2. Gold do not decrease",
+    "№ 3. Leader HP = 999",
+    "№ 4. Leader Attack Power = 99",
+    "№ 5. Leader Attack Rate = 1 round",
+    "№ 6. All Our Cards Attack Rate = 1 round",
+    "№ 7. Our cards will not be frozen",
+    "№ 8. Enemy cards cannot attack (not recommended)"
+   ]
+  }
+ ]
+}

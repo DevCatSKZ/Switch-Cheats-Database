@@ -1,0 +1,37 @@
+{
+ "id": "0100FA401961E000",
+ "name": "Disney Illusion Island",
+ "publisher": "Disney Electronic Content",
+ "released": "20230728",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4325620D31610202",
+   "version": "1.0.3",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "hearts",
+    "keys",
+    "Off enable",
+    " super jump",
+    " moon jump",
+    "î‚¡ moon jump",
+    "î‚¡ super jump"
+   ]
+  },
+  {
+   "id": "D70B57A1997702C3",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hearts",
+    "keys",
+    "Off enable",
+    " super jump",
+    " moon jump"
+   ]
+  }
+ ]
+}

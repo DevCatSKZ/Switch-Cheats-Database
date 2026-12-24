@@ -1,0 +1,20 @@
+{
+ "id": "010028001F2D4000",
+ "name": "Beneath Oresa",
+ "publisher": "Goblinz Studio",
+ "released": "20240912",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0544972F4F5ECBEE",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "cheat off",
+    "one hit kill",
+    "inf turn"
+   ]
+  }
+ ]
+}

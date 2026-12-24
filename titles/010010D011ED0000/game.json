@@ -1,0 +1,19 @@
+{
+ "id": "010010D011ED0000",
+ "name": "真・女神轉生Ⅲ NOCTURNE HD REMASTER",
+ "publisher": "SEGA",
+ "released": "20201029",
+ "regions": "HK",
+ "builds": [
+  {
+   "id": "23E022774F2E5A41",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

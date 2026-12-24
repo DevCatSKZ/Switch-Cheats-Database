@@ -1,0 +1,23 @@
+{
+ "id": "0100BEA0244FC000",
+ "name": "Majogami",
+ "publisher": "Inti Creates",
+ "released": "20251030",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9FD75204E7C17463",
+   "version": "1.1.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "coins 1m",
+    "power word 1m",
+    "hp",
+    "mp",
+    "  moonjump"
+   ]
+  }
+ ]
+}

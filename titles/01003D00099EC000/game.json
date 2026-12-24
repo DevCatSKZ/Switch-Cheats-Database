@@ -1,0 +1,23 @@
+{
+ "id": "01003D00099EC000",
+ "name": "Raging Justice",
+ "publisher": "Team17",
+ "released": "20180508",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "32C72B0D3FDF012F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Moon Jump",
+    "Speed Up",
+    "Invincible",
+    "Invincible (Fix)",
+    "Time Stop"
+   ]
+  }
+ ]
+}

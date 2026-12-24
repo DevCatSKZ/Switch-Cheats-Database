@@ -1,0 +1,18 @@
+{
+ "id": "0100CD801CE5E000",
+ "name": "Balatro",
+ "publisher": "Playstack",
+ "released": "20240220",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A00BBCCABA55555E",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "20 hands"
+   ]
+  }
+ ]
+}

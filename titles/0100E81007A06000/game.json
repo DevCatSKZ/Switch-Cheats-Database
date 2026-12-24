@@ -1,0 +1,24 @@
+{
+ "id": "0100E81007A06000",
+ "name": "Victor Vran Overkill Edition",
+ "publisher": "HaemimontGames",
+ "released": "20180828",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C66BDC9D71DF113F",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    " Lua master 1 of 2",
+    "Lua master 2 of 2",
+    "Gold",
+    "potion",
+    "health",
+    "overdrive",
+    "Hero no cooldowns"
+   ]
+  }
+ ]
+}

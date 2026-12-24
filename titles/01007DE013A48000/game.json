@@ -1,0 +1,27 @@
+{
+ "id": "01007DE013A48000",
+ "name": "Golden Force",
+ "publisher": "PixelHeart",
+ "released": "20210128",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "FF60DA3DFE5EF446",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "P1 HP",
+    "P1 Invincible",
+    "P1 Infinite Dash",
+    "P1 Dash Farther",
+    "SP Full",
+    "Infinite Combo Time",
+    "Stage Time 0",
+    "Max Combo 999",
+    "Total Small Coins 99999",
+    "Start Stage with Items"
+   ]
+  }
+ ]
+}

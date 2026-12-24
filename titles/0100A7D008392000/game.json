@@ -1,0 +1,21 @@
+{
+ "id": "0100A7D008392000",
+ "name": "Rival Megagun",
+ "publisher": "KOMODO",
+ "released": "20181206",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B5CD63F318862A41",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*Lives Jericoss",
+    "*888 Hits",
+    "Lives",
+    "888 Hits"
+   ]
+  }
+ ]
+}

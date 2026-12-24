@@ -1,0 +1,45 @@
+{
+ "id": "01003F501907A000",
+ "name": "Fuga: Melodies of Steel 2",
+ "publisher": "CyberConnect2",
+ "released": "20230511",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "143F688EECF20045",
+   "version": "1.0.2",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "sp full",
+    "ap no dec 1",
+    "ap no dec 2",
+    "qty 99",
+    "qty add 10",
+    "g min 999999",
+    "g 1000000",
+    " win fight",
+    " ohk",
+    "ammo"
+   ]
+  },
+  {
+   "id": "A5B52D6D2AACF9FA",
+   "version": "1.0.2",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "sp full",
+    "ap no dec",
+    "qty 99",
+    "qty add 10",
+    "g min 999999",
+    "g 1000000",
+    " win fight",
+    "v01 by TomSwitch"
+   ]
+  }
+ ]
+}

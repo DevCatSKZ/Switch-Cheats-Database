@@ -1,0 +1,18 @@
+{
+ "id": "010080D002CC6000",
+ "name": "Johnny Turbo's Arcade: Two Crude Dudes",
+ "publisher": "Golem Entertainment",
+ "released": "20180705",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A08736D63A033846",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1P HITANHWHERE"
+   ]
+  }
+ ]
+}

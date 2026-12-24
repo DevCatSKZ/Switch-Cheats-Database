@@ -1,0 +1,93 @@
+{
+ "id": "0100781020710000",
+ "name": "NINJA GAIDEN: Ragebound",
+ "publisher": "Dotemu",
+ "released": "20250731",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5CBAF9E303664284",
+   "version": "1.0.7",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "master code",
+    "invincible",
+    "hp ki inf",
+    "always hypercharged",
+    "air jump inf",
+    "air dash inf",
+    "ragebound full",
+    "demon altar time",
+    "ZL air hover",
+    "knock back immune",
+    "gold bug 99 on buy",
+    "combo time inf",
+    "walk speed x1.5",
+    "walk speed x2",
+    "combo x3",
+    "combo x5",
+    "state time slower x2",
+    "state time slower x3"
+   ]
+  },
+  {
+   "id": "1FF44387A22D39F8",
+   "version": "1.0.6",
+   "cheats": 19,
+   "credits": "ranma99vn",
+   "names": [
+    "master code",
+    "invincible",
+    "hp ki inf",
+    "always hypercharged",
+    "air jump inf",
+    "air dash inf",
+    "ragebound full",
+    "demon altar time",
+    "ZL air hover",
+    "knock back immune",
+    "gold bug 99 on buy",
+    "combo time inf",
+    "walk speed x1.5",
+    "walk speed x2",
+    "combo x3",
+    "combo x5",
+    "state time slower x2",
+    "state time slower x3",
+    "master code"
+   ]
+  },
+  {
+   "id": "C7BD9BFC5F202073",
+   "version": "1.0.3",
+   "cheats": 23,
+   "credits": "Ranma99vn",
+   "names": [
+    "master code",
+    "Moon Jump",
+    "Coin 99",
+    "invincible",
+    "hp ki inf",
+    "always hypercharged",
+    "air jump",
+    "air dash",
+    "ragebound full",
+    "demon altar time",
+    "gold bug 99 on buy",
+    "ZL air hover",
+    "walk speed x1.5",
+    "walk speed x2",
+    "master code",
+    "master",
+    "HP",
+    "Speed Up (Hold R)",
+    "Hp Ptr",
+    " hover   up",
+    "HP SP and OHK",
+    "OHK off",
+    "Off enable"
+   ]
+  }
+ ]
+}

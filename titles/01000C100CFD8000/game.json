@@ -1,0 +1,21 @@
+{
+ "id": "01000C100CFD8000",
+ "name": "Secrets of Magic 2 - Witches & Wizards",
+ "publisher": "Joindots",
+ "released": "20201217",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8CDB26F131CAE447",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "1) Inf. Moves - on",
+    "1) Inf. Moves - off",
+    "2) Coin 100x - on",
+    "2) Coin 100x - off"
+   ]
+  }
+ ]
+}

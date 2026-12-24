@@ -1,0 +1,30 @@
+{
+ "id": "0100EE800C93E000",
+ "name": "BLAZBLUE CENTRALFICTION Special Edition",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20190207",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "4C531136514B74B1",
+   "version": "1.0.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Burst LS test1",
+    "Burst LS Test 2",
+    "Burst LS Test 3",
+    "Inf HP",
+    "Inf BARRIER",
+    "Inf Heat",
+    "Inf Burst",
+    "Inf Burst Time",
+    "One Hit Kill (Hold L,R,ZL,ZR )",
+    "(HOLD ZR) SlowMo",
+    "(HOLD L3) P1 Unlimited",
+    "(HOLD R3) P2 Unlimited",
+    "Inf Burst"
+   ]
+  }
+ ]
+}

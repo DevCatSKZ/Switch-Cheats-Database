@@ -1,0 +1,31 @@
+{
+ "id": "01007AD00013E000",
+ "name": "Super Bomberman R",
+ "publisher": "KONAMI",
+ "released": "20170303",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A0A745DA9AE25946",
+   "version": "2.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "01# Story Mode Infinite Lives",
+    "02# Money 9999999",
+    "03# Invincible  Press ZR off"
+   ]
+  },
+  {
+   "id": "146EAADFE847C841",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Story Mode Infinite Lives",
+    "Money 9999999",
+    "Money 9999999"
+   ]
+  }
+ ]
+}

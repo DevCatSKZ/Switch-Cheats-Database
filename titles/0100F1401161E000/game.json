@@ -1,0 +1,30 @@
+{
+ "id": "0100F1401161E000",
+ "name": "INMOST",
+ "publisher": "Chucklefish",
+ "released": "20200821",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "16CEFEA33FE6E24F",
+   "version": "1.0.4.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "749BE2421442084D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Invulnerable ON",
+    "Invulnerable OFF",
+    "hasAllItems"
+   ]
+  }
+ ]
+}

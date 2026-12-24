@@ -1,0 +1,22 @@
+{
+ "id": "010091201A3F2000",
+ "name": "BZZZT",
+ "publisher": "Cinemax",
+ "released": "20240919",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0D0B32EF782E2B68",
+   "version": "1.326",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "heart",
+    "time",
+    "bolt",
+    "(B) Jericoss's Moonjump"
+   ]
+  }
+ ]
+}

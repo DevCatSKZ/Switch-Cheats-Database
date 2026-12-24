@@ -1,0 +1,26 @@
+{
+ "id": "01001FB017B36000",
+ "name": "Wavetale",
+ "publisher": "Thunderful",
+ "released": "20221212",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B2AA768E3A7B894D",
+   "version": "1.0.2.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "ZR Hover",
+    "Moon jump",
+    "asm mj",
+    "asm hp w",
+    "fill HP",
+    "add 10x spk coins",
+    "Infinite HP",
+    "Moon jump 2 (alternate)",
+    "Infinite HP (alternate)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100148012F7A000",
+ "name": "Crawlco Block Knockers",
+ "publisher": "eastasiasoft",
+ "released": "20201217",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "40BB457F738E3CBE",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold Y)",
+    "Invincible",
+    "Jump MOD (Hold Y)",
+    "Time Stop",
+    "Inf Life"
+   ]
+  }
+ ]
+}

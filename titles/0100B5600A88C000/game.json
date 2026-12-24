@@ -1,0 +1,21 @@
+{
+ "id": "0100B5600A88C000",
+ "name": "WHIP! WHIP!",
+ "publisher": "Alpha-Unit",
+ "released": "20180614",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "2080D236D8C164EA",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Moon Jump",
+    "Invincible",
+    "Speed Up"
+   ]
+  }
+ ]
+}

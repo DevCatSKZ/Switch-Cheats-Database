@@ -1,0 +1,24 @@
+{
+ "id": "0100F3801CFAE000",
+ "name": "Eldgear",
+ "publisher": "KEMCO",
+ "released": "20240307",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "01010D9625240FC0",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max GP",
+    "Inf HP (Press Plus)",
+    "Inf MP (Press Plus)",
+    "Max Mov (Press Plus)",
+    "Max Status",
+    "All 0 (Press Minus)",
+    "Hover over the character and press the button."
+   ]
+  }
+ ]
+}

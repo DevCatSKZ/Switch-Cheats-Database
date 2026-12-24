@@ -1,0 +1,32 @@
+{
+ "id": "0100358026216000",
+ "name": "凶乱マカイズム",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20260129",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "DC5CB164D9736DE4",
+   "version": "1.1.1",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hero hp full",
+    "potion full",
+    "damage x2",
+    "coins 1m",
+    "coin1 no dec",
+    "coin2 no change",
+    "For info",
+    "potion qty",
+    "potion inventory qty",
+    "hp all",
+    "exp",
+    "en hp",
+    "write exp",
+    "end"
+   ]
+  }
+ ]
+}

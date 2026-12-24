@@ -1,0 +1,38 @@
+{
+ "id": "010022400BE5A000",
+ "name": "Yu-Gi-Oh! Legacy of the Duelist : Link Evolution",
+ "publisher": "KONAMI",
+ "released": "20190820",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "CDC49702EE3DF923",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Instant Win",
+    "All Duelist Challenges Beaten*",
+    "All Card Booster packs shops unlocked",
+    "999999 GP",
+    "8000 Life Points",
+    "Infinite Life Point",
+    "Instant win next draw(B,ZR,R)"
+   ]
+  },
+  {
+   "id": "EF8EE6DED15EC7FA",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "9999999 GP",
+    "Unlock All Card Shop Decks",
+    "Unlock All Duelists Challenges All Beaten",
+    "Unlock All Duelists Challenges All Not Beaten",
+    "Auto-Win Next Turn",
+    "Enemy Empty Hand/Skips Turn"
+   ]
+  }
+ ]
+}

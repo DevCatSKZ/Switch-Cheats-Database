@@ -1,0 +1,33 @@
+{
+ "id": "010085500130A000",
+ "name": "LEGO® CITY Undercover",
+ "publisher": "WB Games",
+ "released": "20170407",
+ "regions": "AU/EU/HK",
+ "builds": [
+  {
+   "id": "2AA90ECC2A24DA46",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "03# Inf Building Blocks",
+    "02# Inf Studs",
+    "01# moonjump (Press B)",
+    "04# Inf Hearts"
+   ]
+  },
+  {
+   "id": "7B021C62485D604C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "01# moonjump (Press B)",
+    "02# Inf Studs",
+    "03# Inf Building Blocks",
+    "04# Inf Hearts"
+   ]
+  }
+ ]
+}

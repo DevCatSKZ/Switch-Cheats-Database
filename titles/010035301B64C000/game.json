@@ -1,0 +1,19 @@
+{
+ "id": "010035301B64C000",
+ "name": "Tough Law",
+ "publisher": "Cledman Games",
+ "released": "20230921",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0B49741A5080F1D2",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*HP OFF Jericoss",
+    "*HP"
+   ]
+  }
+ ]
+}

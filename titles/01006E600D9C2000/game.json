@@ -1,0 +1,19 @@
+{
+ "id": "01006E600D9C2000",
+ "name": "Defend Your Castle",
+ "publisher": "XGen Studios",
+ "released": "20190425",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "71CEAD463A463746",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "points99999",
+    "inf health"
+   ]
+  }
+ ]
+}

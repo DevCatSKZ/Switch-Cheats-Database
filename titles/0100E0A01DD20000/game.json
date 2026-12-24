@@ -1,0 +1,29 @@
+{
+ "id": "0100E0A01DD20000",
+ "name": "Beyond Good & Evil - 20th Anniversary Edition",
+ "publisher": "Ubisoft",
+ "released": "20240625",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "505D9B393FB14E66",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "food 99",
+    "peal 99",
+    "friend food 99",
+    "credit x4",
+    "credit 1m",
+    "hp",
+    "for info",
+    "food 85",
+    "read hp",
+    "read qty",
+    "pear qty",
+    "for info end"
+   ]
+  }
+ ]
+}

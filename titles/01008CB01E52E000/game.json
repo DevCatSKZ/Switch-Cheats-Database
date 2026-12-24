@@ -1,0 +1,21 @@
+{
+ "id": "01008CB01E52E000",
+ "name": "DOOM + DOOM II",
+ "publisher": "Bethesda",
+ "released": "20240808",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4AD27BBD4BF026C9",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "inf bullets",
+    "inf shells",
+    "inf rockets",
+    "inf cells"
+   ]
+  }
+ ]
+}

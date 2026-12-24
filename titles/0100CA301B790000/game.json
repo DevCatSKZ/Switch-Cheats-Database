@@ -1,0 +1,22 @@
+{
+ "id": "0100CA301B790000",
+ "name": "Guns and Spurs 2",
+ "publisher": "Soedesco",
+ "released": "20231124",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9057548F8CB772B7",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*Ammo OFF Jericoss",
+    "*Ammo 8",
+    "*HP OFF",
+    "*HP",
+    "*Ammo 8"
+   ]
+  }
+ ]
+}

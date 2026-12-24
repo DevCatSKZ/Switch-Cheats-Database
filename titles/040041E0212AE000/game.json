@@ -1,0 +1,19 @@
+{
+ "id": "040041E0212AE000",
+ "name": "Fast Fusion",
+ "publisher": "Shin’en Multimedia",
+ "released": "20250605",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "E76E60EF4FE21DEC",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Coins 99999",
+    "Boost full"
+   ]
+  }
+ ]
+}

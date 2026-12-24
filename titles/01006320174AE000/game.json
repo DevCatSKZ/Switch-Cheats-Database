@@ -1,0 +1,24 @@
+{
+ "id": "01006320174AE000",
+ "name": "Mato Anomalies",
+ "publisher": "PLAION",
+ "released": "20230310",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "81D1A2E2C2BB7BF8",
+   "version": "1.01",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "hp 1000",
+    "one hit kill",
+    "gold 1000000",
+    "exp x16",
+    "skill pts 100",
+    "devil one hit kill",
+    "off"
+   ]
+  }
+ ]
+}

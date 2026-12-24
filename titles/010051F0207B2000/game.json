@@ -1,0 +1,96 @@
+{
+ "id": "010051F0207B2000",
+ "name": "Tomodachi Life: Living the Dream",
+ "publisher": "Nintendo",
+ "released": "20260416",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B39FEF373FB12154",
+   "version": "1.0.4",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code",
+    "Infinite Money",
+    "99 items on change",
+    "99 Wishes (get/Use one)",
+    "Mii Quick level up"
+   ]
+  },
+  {
+   "id": "A1EFE1B6BBB0328F",
+   "version": "1.0.2",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Restore Code/Off Enable",
+    "coins 1m",
+    "food qty 10",
+    "cloths qty 10",
+    "wishes 10",
+    "wishing fountain level 10",
+    "wishes 10",
+    "wishes 10",
+    "Infinite Money",
+    "99 items on change",
+    "99 Wishes (get/Use one)",
+    "Mii Quick level up",
+    "Restore Code"
+   ]
+  },
+  {
+   "id": "86867CB7D07E4437",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": "ZGamer30, Az91, patjenova etc. @GBATemp",
+   "names": [
+    "Restore Code",
+    "Infinite Money",
+    "99 items on change",
+    "99 Wishes (get/Use one)",
+    "Restore Code",
+    "Infinite Money",
+    "99 items on change",
+    "99 Wishes (get/Use one)",
+    "Mii Quick level up"
+   ]
+  },
+  {
+   "id": "56BF85BD53541346",
+   "version": "1.0.0",
+   "cheats": 15,
+   "credits": "Nintendo",
+   "names": [
+    "60 FPS Max",
+    "30 FPS Max (Default)",
+    "Freeze money $999,999 (by @Lifeenjoyer2601)",
+    "Restore Code",
+    "Infinite Money",
+    "99 items on change",
+    "99 Wishes (get/Use one)",
+    "Cheats by TomSwitch",
+    "coins 1m",
+    "food qty 10",
+    "cloths qty 10",
+    "wishes 10",
+    "wishing fountain level 10",
+    "wishes 10",
+    "wishes 10"
+   ]
+  },
+  {
+   "id": "6291E14453EE6309",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code",
+    "Infinite Money",
+    "99 items on change",
+    "99 Wishes (get/Use one)",
+    "Mii Quick level up"
+   ]
+  }
+ ]
+}

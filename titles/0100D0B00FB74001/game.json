@@ -1,0 +1,24 @@
+{
+ "id": "0100D0B00FB74001",
+ "name": "XCOM 2",
+ "publisher": "2K",
+ "released": "20200529",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "D76A84B068F61C70",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS",
+    "480p Locked",
+    "544p Locked",
+    "656p Locked",
+    "720p Locked",
+    "Disable Resolution Lock(Re-enable D RES)"
+   ]
+  }
+ ]
+}

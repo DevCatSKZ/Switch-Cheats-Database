@@ -1,0 +1,34 @@
+{
+ "id": "0100B98019068000",
+ "name": "Pepper Grinder",
+ "publisher": "Devolver Digital",
+ "released": "20240328",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "47337C1651487388",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "  moonjump",
+    "diamon x4",
+    "hp",
+    "big coin 100",
+    "diamond 1m",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "C91E9D09FADCAED6",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "0100FC10255FC000",
+ "name": "Trials of Olympus",
+ "publisher": "EpiXR Games",
+ "released": "20260226",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C97BDAA42B9410D3",
+   "version": "1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "inf jump and higher jump"
+   ]
+  }
+ ]
+}

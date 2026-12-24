@@ -1,0 +1,19 @@
+{
+ "id": "010072400E04A000",
+ "name": "Pokémon Café ReMix",
+ "publisher": "Nintendo",
+ "released": "20200623",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2B242D6BB478F127",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Inf Movement 88",
+    "*Max Bellotas 8888888"
+   ]
+  }
+ ]
+}

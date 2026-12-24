@@ -1,0 +1,29 @@
+{
+ "id": "010045C0112F8000",
+ "name": "Off The Road Unleashed",
+ "publisher": "Dogbyte Games",
+ "released": "20210826",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5E8316D212D6D7BD",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  },
+  {
+   "id": "CDE75C3CF8E3E50D",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

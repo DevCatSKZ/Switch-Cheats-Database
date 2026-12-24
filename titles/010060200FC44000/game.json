@@ -1,0 +1,19 @@
+{
+ "id": "010060200FC44000",
+ "name": "Family Feud®",
+ "publisher": "Ubisoft",
+ "released": "20201112",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D3E9FBC256313540",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "you have 10000 @by TomSwitch",
+    "opponent have 0 @by TomSwitch"
+   ]
+  }
+ ]
+}

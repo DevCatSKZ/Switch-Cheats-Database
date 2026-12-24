@@ -1,0 +1,23 @@
+{
+ "id": "010010401BC1A000",
+ "name": "Double Dragon Gaiden : Rise of the Dragons",
+ "publisher": "Joystick IP",
+ "released": "20230727",
+ "regions": "HK",
+ "builds": [
+  {
+   "id": "5D072C126CE0DBA1",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "coins x16",
+    "hp 999 when hit and ohk if enabled",
+    "enable ohk above",
+    "disable hp 999 above",
+    "sp full",
+    "Off enable"
+   ]
+  }
+ ]
+}

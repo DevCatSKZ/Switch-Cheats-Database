@@ -1,0 +1,22 @@
+{
+ "id": "010083A00B2DA000",
+ "name": "アライアンス・アライブ HDリマスター",
+ "publisher": "フリュー",
+ "released": "20191010",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "89B3007E82AE104A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Zeny",
+    "HP1st",
+    "AP1st",
+    "HP2nd",
+    "AP2nd"
+   ]
+  }
+ ]
+}

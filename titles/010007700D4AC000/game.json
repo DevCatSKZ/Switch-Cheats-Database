@@ -1,0 +1,26 @@
+{
+ "id": "010007700D4AC000",
+ "name": "The Forbidden Arts",
+ "publisher": "Stingbot Games",
+ "released": "20190807",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "47834DD89CC22747",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "INF HP",
+    "Always Can Shoot FireBall",
+    "Inf SP",
+    "Moon Jump (Field)",
+    "Inf HP",
+    "Invincible",
+    "Moon Jump",
+    "HP",
+    "Free FireBall"
+   ]
+  }
+ ]
+}

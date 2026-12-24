@@ -1,0 +1,19 @@
+{
+ "id": "0100924013162000",
+ "name": "Isolation Story",
+ "publisher": "Elushis",
+ "released": "20201222",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AC81F731198BBA41",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Status",
+    "Max Money"
+   ]
+  }
+ ]
+}

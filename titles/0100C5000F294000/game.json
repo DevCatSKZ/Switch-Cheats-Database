@@ -1,0 +1,19 @@
+{
+ "id": "0100C5000F294000",
+ "name": "Battle Brothers – A Turn Based Tactical RPG",
+ "publisher": "Ukiyo Publishing",
+ "released": "20210311",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "51B44A165A981DA6",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Gold",
+    "gold"
+   ]
+  }
+ ]
+}

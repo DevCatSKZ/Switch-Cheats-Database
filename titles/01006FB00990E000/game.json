@@ -1,0 +1,21 @@
+{
+ "id": "01006FB00990E000",
+ "name": "Azure Reflections",
+ "publisher": "Phoenixx",
+ "released": "20180830",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "72BBC4CA4A543699",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf SP",
+    "Inf Lives",
+    "Invincible",
+    "Inf Barrier (OFF:ZL)"
+   ]
+  }
+ ]
+}

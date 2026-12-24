@@ -1,0 +1,30 @@
+{
+ "id": "0100FF9003F10000",
+ "name": "Splasher",
+ "publisher": "Plug In Digital",
+ "released": "20171026",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EFDB994EC18A3A4F",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "  hover moonjump",
+    "yellow ink 700",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "84052A5D8A59604C",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold ZR)"
+   ]
+  }
+ ]
+}

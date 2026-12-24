@@ -1,0 +1,39 @@
+{
+ "id": "010081A01565A000",
+ "name": "パックマンワールド リ・パック",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20220825",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "98E3DDB2B92F4B61",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "pie",
+    "dots",
+    "life",
+    "ZR high jump",
+    "first item qty",
+    "life in maze",
+    "ZR game think you have 99",
+    "ZL hover",
+    "ZL hover"
+   ]
+  },
+  {
+   "id": "4C58810EA9FA7C56",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Lives",
+    "Infinite Dot Pellets",
+    "2 Items 999",
+    "Infinite Lives in Maze Puzzle"
+   ]
+  }
+ ]
+}

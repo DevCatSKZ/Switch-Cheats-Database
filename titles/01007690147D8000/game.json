@@ -1,0 +1,21 @@
+{
+ "id": "01007690147D8000",
+ "name": "Ruvato : Original Complex",
+ "publisher": "DAEWON MEDIA",
+ "released": "20210707",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "B37F668E6958BA44",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Dash 5",
+    "ATK 20",
+    "Parts 10000",
+    "HP 10"
+   ]
+  }
+ ]
+}

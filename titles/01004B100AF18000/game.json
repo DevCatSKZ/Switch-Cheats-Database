@@ -1,0 +1,67 @@
+{
+ "id": "01004B100AF18000",
+ "name": "Disgaea 1 Complete",
+ "publisher": "NIS America",
+ "released": "20181009",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "18B01C2123631637",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "99999 Mana",
+    "Max HL",
+    "999999 Money"
+   ]
+  },
+  {
+   "id": "81F7AB934AD9A6DC",
+   "version": null,
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "Unlimited HL",
+    "Unlimited SP",
+    "Quick Max LV",
+    "Quick Max Weapon Mastery LV",
+    "Quick Max Special LV",
+    "Quick Max Mana",
+    "Max Customer Rank",
+    "Max Bonus Gauge",
+    "Max Yeas in Dark Assembly",
+    "Max Nays in Dark Assembly",
+    "200000 HP in Netherworld Hospital",
+    "50000 SP in Netherworld Hospital",
+    "300 DEC. in Netherworld Hospital",
+    "0 HP in Netherworld Hospital",
+    "0 SP in Netherworld Hospital",
+    "0 DEC. in Netherworld Hospital",
+    "Press L3 Instant Win",
+    "1st Character Unlimited HP",
+    "1st Character Max Stats",
+    "Unlimited HL",
+    "980000 HP for Prize in Netherworld Hospital",
+    "490000 SP for Prize in Netherworld Hospital",
+    "300 DEC. for Prize in Netherworld Hospital"
+   ]
+  },
+  {
+   "id": "BF963CA291D09C51",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "필수코드",
+    "무한점프",
+    "전용 스킬 계승 가능",
+    "유물 99",
+    "귀중품 1개와 미션소품 획득",
+    "모든 허물 획득",
+    "모든 카무이 획득",
+    "소비 아이템 99"
+   ]
+  }
+ ]
+}

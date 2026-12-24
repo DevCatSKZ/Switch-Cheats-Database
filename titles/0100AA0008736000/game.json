@@ -1,0 +1,19 @@
+{
+ "id": "0100AA0008736000",
+ "name": "Nihilumbra",
+ "publisher": "BeautiFun Games",
+ "released": "20180503",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BBF8EB91E352E244",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Color Not Decrease by jhmiller",
+    "B Moonjump by jhmiller"
+   ]
+  }
+ ]
+}

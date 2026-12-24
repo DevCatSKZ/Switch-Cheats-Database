@@ -1,0 +1,20 @@
+{
+ "id": "01007E100EFA8000",
+ "name": "Habroxia",
+ "publisher": "Lillymo Games",
+ "released": "20190926",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "6BC96AB409D90D32",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Dpad < refill hp",
+    "Dpad > money"
+   ]
+  }
+ ]
+}

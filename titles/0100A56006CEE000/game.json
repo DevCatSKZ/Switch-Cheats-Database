@@ -1,0 +1,18 @@
+{
+ "id": "0100A56006CEE000",
+ "name": "Pawarumi",
+ "publisher": "Manufacture 43",
+ "released": "20190724",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "93301EE57E1E4A4E",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "No Damage"
+   ]
+  }
+ ]
+}

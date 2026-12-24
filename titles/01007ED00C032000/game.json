@@ -1,0 +1,32 @@
+{
+ "id": "01007ED00C032000",
+ "name": "Sparklite",
+ "publisher": "Silver Lining",
+ "released": "20191114",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D0E79C23F66C2C42",
+   "version": "1.6.12",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP to Max - Atmosphere",
+    "HP - SXOS",
+    "Inf Energy",
+    "Inf Item Usage"
+   ]
+  },
+  {
+   "id": "BFAFBB54899F1441",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Gold x50k",
+    "Inf Item Usage",
+    "Inf Energy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100E4F016262000",
+ "name": "Krut: The Mythic Wings",
+ "publisher": "Blowfish Studios",
+ "released": "20220712",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "93FBA1F3BEB581CD",
+   "version": "1.0.3",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "sp",
+    "money"
+   ]
+  }
+ ]
+}

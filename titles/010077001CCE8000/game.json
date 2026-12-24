@@ -1,0 +1,30 @@
+{
+ "id": "010077001CCE8000",
+ "name": "Star of Providence",
+ "publisher": "Bigmode",
+ "released": "20250220",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "5F7AF50B024D47EB",
+   "version": "1.0.1",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "master",
+    "hp full (may affect more than hero)",
+    "ammo 300",
+    "bomb 6",
+    "coins 10k",
+    "For info",
+    "bomb",
+    "ammo",
+    "hp",
+    "hp",
+    "ammo",
+    "end",
+    "end"
+   ]
+  }
+ ]
+}

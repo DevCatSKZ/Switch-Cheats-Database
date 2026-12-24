@@ -1,0 +1,19 @@
+{
+ "id": "0100F3100DA46000",
+ "name": "初音ミク Project DIVA MEGA39's",
+ "publisher": "セガ",
+ "released": "20200213",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "CADFCD07E6596093",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Achievement rate"
+   ]
+  }
+ ]
+}

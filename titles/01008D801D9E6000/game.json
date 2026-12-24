@@ -1,0 +1,19 @@
+{
+ "id": "01008D801D9E6000",
+ "name": "Trash Punk",
+ "publisher": "Baltoro Games",
+ "released": "20231225",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4E5B78CACC762A50",
+   "version": "1.3.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf.HP",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

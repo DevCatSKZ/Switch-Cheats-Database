@@ -1,0 +1,24 @@
+{
+ "id": "010024C01BAD0000",
+ "name": "Berserk Boy",
+ "publisher": "BERSERKBOY GAMES",
+ "released": "20240306",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "FDE0220429908914",
+   "version": "1.0.6",
+   "cheats": 7,
+   "credits": "Nasir ",
+   "names": [
+    "  mj",
+    "Activate ptr search",
+    "Clear buffer",
+    "Pointer to buffer",
+    "1",
+    "2",
+    "3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "0100B970138FA000",
+ "name": "Curse of the Sea Rats",
+ "publisher": "PQube",
+ "released": "20230406",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1E5A8ACF2BC55652",
+   "version": "1.0.14",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hero hp=1000",
+    "ep no dec",
+    " ZL all hp = 1",
+    "c 1M",
+    "g 1M",
+    "qty 100",
+    "read stats",
+    "î‚¦ ZL all hp = 1"
+   ]
+  }
+ ]
+}

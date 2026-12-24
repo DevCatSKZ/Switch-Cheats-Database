@@ -1,0 +1,25 @@
+{
+ "id": "010029600EAE4000",
+ "name": "Arcade Archives VS. CASTLEVANIA",
+ "publisher": "HAMSTER",
+ "released": "20191017",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7B4F8C2530BB4564",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Energy unlimited",
+    "Add Hearts MAX with ZR",
+    "Infinite Life",
+    "Infinite Lives",
+    "Time Stop (Time 0 = ZL)",
+    "Invincible",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "010038B00F142000",
+ "name": "Kaze and the Wild Masks",
+ "publisher": "Soedesco",
+ "released": "20210326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2F1789637369AB41",
+   "version": "2.5.3",
+   "cheats": 6,
+   "credits": "Kaze and the Wild Masks 2.5.3 TID: 010038B00F142000 BID: 2F1789637369AB41",
+   "names": [
+    "Jump in Midair",
+    "Invincibility",
+    " Disable Swimming",
+    "Infinite Time Bonus Stages",
+    "Always Get Gold Medal in Time Trials",
+    "Get 1 Crystal/Kill 1 Enemy in Bonus Stages to Get Prize"
+   ]
+  },
+  {
+   "id": "3F1E5C8189629F4F",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "1p invicible",
+    "super jump",
+    "slow jump",
+    "inf get crystal big on",
+    "inf get crystal big off",
+    "inf get crystal big off",
+    "inf get crystal big on"
+   ]
+  },
+  {
+   "id": "7A1598FA5877F246",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "1p invicible",
+    "super jump",
+    "slow jump",
+    "inf get crystal big on",
+    "inf get crystal big off",
+    "inf get crystal big off",
+    "inf get crystal big on"
+   ]
+  }
+ ]
+}

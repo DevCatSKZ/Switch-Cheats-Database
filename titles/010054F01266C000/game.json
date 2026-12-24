@@ -1,0 +1,21 @@
+{
+ "id": "010054F01266C000",
+ "name": "Prehistoric Dude",
+ "publisher": "Ratalaika Games",
+ "released": "20200814",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AFEEA14FF3229A77",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Drank Energy unlimited",
+    "Fruits unlimited",
+    "Weapon unlimited"
+   ]
+  }
+ ]
+}

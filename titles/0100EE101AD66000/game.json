@@ -1,0 +1,22 @@
+{
+ "id": "0100EE101AD66000",
+ "name": "Slave Zero X",
+ "publisher": "Beep",
+ "released": "20240411",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "7D09E382FD87FCD4",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "hp",
+    "sp",
+    "money 1m",
+    "grenade",
+    "Off enable"
+   ]
+  }
+ ]
+}

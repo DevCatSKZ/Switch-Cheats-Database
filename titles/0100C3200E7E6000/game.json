@@ -1,0 +1,19 @@
+{
+ "id": "0100C3200E7E6000",
+ "name": "Black Legend",
+ "publisher": "Warcave",
+ "released": "20210325",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "AC35C0188EE353D0",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Gold",
+    "Action Point and Movement Point"
+   ]
+  }
+ ]
+}

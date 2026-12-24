@@ -1,0 +1,63 @@
+{
+ "id": "010069400B6BE000",
+ "name": "For The King",
+ "publisher": "Curve Digital",
+ "released": "20190509",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5105F83D319C8143",
+   "version": "1.0.4",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Player 1 9 Moves",
+    "Player 1 9 Focus",
+    "Player 1 999 HP",
+    "Player 1 Level 14",
+    "Player 1 999 Gold",
+    "Player 2 9 Moves",
+    "Player 2 9 Focus",
+    "Player 2 999 HP",
+    "Player 2 Level 14",
+    "Player 2 999 Gold",
+    "Player 3 9 Moves",
+    "Player 3 9 Focus",
+    "Player 3 999 HP",
+    "Player 3 Level 14",
+    "Player 3 999 Gold",
+    "Created by Snakes of CheatsHunter Discord"
+   ]
+  },
+  {
+   "id": "45BC618B7067A346",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Up 1 level after battle (Press Minus)",
+    "Infinite Movement",
+    "HP max",
+    "Max Focus value",
+    "Max money",
+    "Focus value doesn't decrease",
+    "Max HP level x10"
+   ]
+  },
+  {
+   "id": "7E00252E0CDC2E4C",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "专注值上限",
+    "金钱最大",
+    "专注值不减",
+    "战斗胜利时常按-键升满级",
+    "最大HP上限突破",
+    "无限移动",
+    "HP最大"
+   ]
+  }
+ ]
+}

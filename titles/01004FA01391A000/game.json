@@ -1,0 +1,27 @@
+{
+ "id": "01004FA01391A000",
+ "name": "War Of Stealth - assassin",
+ "publisher": "Elusor",
+ "released": "20210422",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4C328C448D094A41",
+   "version": "1.1.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "HP",
+    "Stamina",
+    "Lantern",
+    "Energy Cells",
+    "Item1",
+    "Item2",
+    "Item3",
+    "Item4",
+    "Item5",
+    "Item6"
+   ]
+  }
+ ]
+}

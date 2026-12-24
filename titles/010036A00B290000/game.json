@@ -1,0 +1,20 @@
+{
+ "id": "010036A00B290000",
+ "name": "FullBlast (JP)",
+ "publisher": "eastasiasoft",
+ "released": "20181004",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "C2D7A3622913C742",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Inf Boms",
+    "Invincible"
+   ]
+  }
+ ]
+}

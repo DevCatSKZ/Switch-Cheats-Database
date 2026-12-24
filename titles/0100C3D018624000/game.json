@@ -1,0 +1,22 @@
+{
+ "id": "0100C3D018624000",
+ "name": "Quartet",
+ "publisher": "Something Classic",
+ "released": "20260512",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "46BE119E47C60DFB",
+   "version": "1.4.0b",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "qty 99",
+    "hero hp fill",
+    "ap fill",
+    "enemy hp 1"
+   ]
+  }
+ ]
+}

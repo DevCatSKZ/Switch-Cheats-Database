@@ -1,0 +1,39 @@
+{
+ "id": "0100D7F01E49C000",
+ "name": "Tomba! Special Edition",
+ "publisher": "Limited Run Games",
+ "released": "20240801",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "85333A19D9A362C0",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Lives",
+    " Moonjump",
+    "Infinite Time + Fuel Go kart",
+    "-",
+    "All Items",
+    "Hit Pigs anywhere"
+   ]
+  },
+  {
+   "id": "B64816774A8B47CD",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Lives",
+    " Moonjump",
+    "Infinite Time + Fuel Go kart",
+    "-",
+    "All Items",
+    "Hit Pigs anywhere"
+   ]
+  }
+ ]
+}

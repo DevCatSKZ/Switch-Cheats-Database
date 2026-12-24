@@ -1,0 +1,21 @@
+{
+ "id": "010019A0038FA000",
+ "name": "ACA NEOGEO FATAL FURY SPECIAL",
+ "publisher": "HAMSTER",
+ "released": "20170713",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BF06160B4D5E2FA6",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P2 NO HP",
+    "P2 NO HP",
+    "P1 Infinite HP"
+   ]
+  }
+ ]
+}

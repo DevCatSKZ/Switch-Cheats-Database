@@ -1,0 +1,26 @@
+{
+ "id": "010037A00F5E2000",
+ "name": "Wonder Blade",
+ "publisher": "East2west Games",
+ "released": "20201029",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D5E27670148BA14A",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "@TomSwitch",
+    "Potion 100",
+    "SP 100",
+    "Coins",
+    "Inf MP",
+    "Moon Jump",
+    "Speed UP",
+    "Inf HP",
+    "@TomSwitch"
+   ]
+  }
+ ]
+}

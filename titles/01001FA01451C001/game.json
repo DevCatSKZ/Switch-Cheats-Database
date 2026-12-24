@@ -1,0 +1,28 @@
+{
+ "id": "01001FA01451C001",
+ "name": "Prinny Presents NIS Classics Volume 1: Phantom Brave / Soul Nomad & the World Eaters Update (older)",
+ "publisher": "NIS America",
+ "released": "20210831",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9894331947EACC47",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf. HP (AMS only)",
+    "Max Stats (AMS only)",
+    "Ash Inf. HP",
+    "Ash Max Stats",
+    "Marona Inf. HP",
+    "Marona Max Stats",
+    "Inf. Mana",
+    "Max EXP after Battle",
+    "Max Money (BOR)",
+    "(R) Increase Money +100 (BOR) (AMS only)",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010024600C794000",
+ "name": "Hellpoint",
+ "publisher": "tinyBuild Games",
+ "released": "20210225",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "3776E7BBC7C01E43",
+   "version": "1.0.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

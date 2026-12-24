@@ -1,0 +1,21 @@
+{
+ "id": "010021101EDE8000",
+ "name": "Golf vs Zombies",
+ "publisher": "Untold Tales",
+ "released": "20240726",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "78F2B272157BFE89",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "no add",
+    "credit",
+    "par 0"
+   ]
+  }
+ ]
+}

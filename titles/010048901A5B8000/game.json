@@ -1,0 +1,23 @@
+{
+ "id": "010048901A5B8000",
+ "name": "Masarada Town Story",
+ "publisher": "sugar star",
+ "released": "20231223",
+ "regions": "HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D836C194066412AE",
+   "version": "1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Max ATK",
+    "Max DEF",
+    "Max LCK",
+    "Max Money"
+   ]
+  }
+ ]
+}

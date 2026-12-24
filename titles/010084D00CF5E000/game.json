@@ -1,0 +1,66 @@
+{
+ "id": "010084D00CF5E000",
+ "name": "NARUTO SHIPPUDEN™: Ultimate Ninja® STORM 4 ROAD TO BORUTO",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20200424",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "D3016FC0C0402DFB",
+   "version": "1.1.0",
+   "cheats": 6,
+   "credits": "-",
+   "names": [
+    "01# Inf Money",
+    "02# Inf Time",
+    "03# P1 Inf HP",
+    "04# P1 Inf Chakra",
+    "05# ZL Inf Avatar",
+    "06# P2 instant dead (press R stick)"
+   ]
+  },
+  {
+   "id": "71CDEB75B75FA30E",
+   "version": null,
+   "cheats": 7,
+   "credits": "gbatemp",
+   "names": [
+    "01# Inf Money",
+    "02# Inf Time",
+    "03# P1 Inf HP",
+    "04# P1 Inf Chakra",
+    "05# ZL Inf Avatar",
+    "06# P2 instant dead (press R stick)",
+    "03# P1 Inf HP"
+   ]
+  },
+  {
+   "id": "D3016FC0C04020DF",
+   "version": null,
+   "cheats": 6,
+   "credits": "0",
+   "names": [
+    "01# Inf Money",
+    "02# Inf Time",
+    "03# P1 Inf HP",
+    "04# P1 Inf Chakra",
+    "05# ZL Inf Avatar",
+    "06# P2 instant dead (press R stick)"
+   ]
+  },
+  {
+   "id": "D3016FC0C0402DF8",
+   "version": null,
+   "cheats": 6,
+   "credits": "Xebek",
+   "names": [
+    "01# Inf Money",
+    "02# Inf Time",
+    "03# P1 Inf HP",
+    "04# P1 Inf Chakra",
+    "05# ZL Inf Avatar",
+    "06# P2 instant dead (press R stick)"
+   ]
+  }
+ ]
+}

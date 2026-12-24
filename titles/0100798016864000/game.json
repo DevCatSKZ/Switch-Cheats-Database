@@ -1,0 +1,19 @@
+{
+ "id": "0100798016864000",
+ "name": "이스 IX -몬스트룸 녹스-",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20220120",
+ "regions": "KR",
+ "builds": [
+  {
+   "id": "017A93D627FD61EC",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60FPS",
+    "30FPS"
+   ]
+  }
+ ]
+}

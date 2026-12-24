@@ -1,0 +1,31 @@
+{
+ "id": "01008F600F2D0000",
+ "name": "Remothered: Tormented Fathers",
+ "publisher": "Stormind Games",
+ "released": "20190906",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EB57CF3434044523",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "NO MOVE RICHARD FELTON",
+    "MOVE SPEED 30X",
+    "NO MOVE RICHARD FELTON L on R off",
+    "NO MOVE RICHARD FELTON L on R off"
+   ]
+  },
+  {
+   "id": "C817FA3B253C70B5",
+   "version": "1.1.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "NO MOVE RICHARD FELTON",
+    "MOVE SPEED 30X"
+   ]
+  }
+ ]
+}

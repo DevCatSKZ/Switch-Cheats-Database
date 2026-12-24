@@ -1,0 +1,19 @@
+{
+ "id": "0100EFC010398000",
+ "name": "Aborigenus",
+ "publisher": "Drageus Games",
+ "released": "20200110",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "63FD61894F94112F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP"
+   ]
+  }
+ ]
+}

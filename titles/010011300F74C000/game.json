@@ -1,0 +1,31 @@
+{
+ "id": "010011300F74C000",
+ "name": "MO:Astray",
+ "publisher": "ＲＡＹＡＲＫ",
+ "released": "20200910",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6C3210E6DB52484A",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "hold L and control w right stick @tomSwitch"
+   ]
+  },
+  {
+   "id": "D0621765DE125240",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible (ON/OFF Plus/Minus)",
+    "Speed Up (Hold ZR)",
+    "Range Up",
+    "Invincible (ON/OFF Plus/Minus)"
+   ]
+  }
+ ]
+}

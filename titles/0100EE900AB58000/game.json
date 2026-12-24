@@ -1,0 +1,24 @@
+{
+ "id": "0100EE900AB58000",
+ "name": "BLAZBLUE CENTRALFICTION Special Edition",
+ "publisher": "アークシステムワークス",
+ "released": "20190207",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "1C1F052D10A63EEF",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "#01# Inf Coins",
+    "#02# Player Inf HP",
+    "#03# Player Inf Barrier Gauge",
+    "#04# Player Inf Heat Gauge",
+    "#05# CPU 1-Hit Kill",
+    "#06# CPU NO Barrier Gauge",
+    "#07# CPU NO Heat Gauge"
+   ]
+  }
+ ]
+}

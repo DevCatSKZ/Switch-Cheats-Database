@@ -1,0 +1,25 @@
+{
+ "id": "01002AF009470000",
+ "name": "Shantae: Half- Genie Hero Ultimate Edition (JP)",
+ "publisher": "オーイズミ・アミュージオ",
+ "released": "20180531",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "6559C96F6A92504D",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Armor",
+    "Inf Bullets",
+    "Inf Shells",
+    "Inf Rockets",
+    "Inf Cells",
+    "Moon Jump",
+    "Invincible"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "0100EB2001DCC000",
+ "name": "ACA NEOGEO THE KING OF FIGHTERS '94",
+ "publisher": "HAMSTER",
+ "released": "20170316",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "11433C3AFEE06E02",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf Time Smoker1",
+    "P1 Play as Rugal Lose for Form 2 Smoker1",
+    "P1 Infinite HP Optantic",
+    "P1 Infinite Super Optantic",
+    "P2 NO HP Optantic",
+    "P2 NO Super Optantic",
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P2 NO HP",
+    "P2 NO Super"
+   ]
+  },
+  {
+   "id": "E121A5898AF4A0D9",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "hitanywhere",
+    "Inf Round Time",
+    "No Health CPU",
+    "No Super CPU",
+    "Inf Health P1",
+    "hitanywhere",
+    "P1 is Rugal Lose 1 Round for Form 2",
+    "hitanywhere",
+    "Inf Super P1"
+   ]
+  }
+ ]
+}

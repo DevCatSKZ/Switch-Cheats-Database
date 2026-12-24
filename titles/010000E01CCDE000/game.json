@@ -1,0 +1,26 @@
+{
+ "id": "010000E01CCDE000",
+ "name": "Wizard Hunter: The End of the Magic World",
+ "publisher": "Red Fables",
+ "released": "20231228",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "612542B328FC6C1B",
+   "version": "1.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max Resource",
+    "Walk through Walls",
+    "Moon Jump",
+    "Inf HP",
+    "Invincible",
+    "Speed Up",
+    "Inf MP",
+    "Inf HP (Crystal)",
+    "Invincible (Crystal)"
+   ]
+  }
+ ]
+}

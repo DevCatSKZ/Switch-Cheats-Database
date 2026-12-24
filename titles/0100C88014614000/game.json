@@ -1,0 +1,22 @@
+{
+ "id": "0100C88014614000",
+ "name": "Dark Water: Slime Invader",
+ "publisher": "TROOOZE",
+ "released": "20210318",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "9B1E3922172A594B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Health",
+    "Infinite Health",
+    "Infinite Health",
+    "Grandma HP"
+   ]
+  }
+ ]
+}

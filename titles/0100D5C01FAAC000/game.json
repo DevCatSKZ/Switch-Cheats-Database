@@ -1,0 +1,31 @@
+{
+ "id": "0100D5C01FAAC000",
+ "name": "Goblin Slayer -ANOTHER ADVENTURER- NIGHTMARE FEAST",
+ "publisher": "RED ART GAMES",
+ "released": "20241115",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "479500C611E77B8F",
+   "version": "1.00",
+   "cheats": 14,
+   "credits": "GOBLIN SLAYER -ANOTHER ADVENTURER- NIGHTMARE FEAST 1.00 TID: 0100D5C01FAAC000 BID: 479500C611E77B8F",
+   "names": [
+    "master code",
+    "hp refill",
+    "ap inf",
+    "mp inf",
+    "action inf",
+    "money 1000000",
+    "store items not decrease",
+    "item add not decrease",
+    "trap use inf",
+    "exp x 4",
+    "exp x 16",
+    "rank exp x 4",
+    "rank exp x 16",
+    "ohk"
+   ]
+  }
+ ]
+}

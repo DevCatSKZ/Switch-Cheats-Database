@@ -1,0 +1,22 @@
+{
+ "id": "01008050130EE000",
+ "name": "Gunslugs",
+ "publisher": "Orange Pixel",
+ "released": "20201103",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3B14BBCEE9DDE7CB",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Ammo",
+    "Moon Jump",
+    "Inf HP",
+    "Speed Up",
+    "Max Coin"
+   ]
+  }
+ ]
+}

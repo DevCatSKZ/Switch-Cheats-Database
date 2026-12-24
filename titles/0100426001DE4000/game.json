@@ -1,0 +1,20 @@
+{
+ "id": "0100426001DE4000",
+ "name": "Arcade Archives Atomic Robo-Kid",
+ "publisher": "HAMSTER",
+ "released": "20181115",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A7015107CF210C4C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Invincible (OFF ZL)",
+    "Inf Lives",
+    "Time 999"
+   ]
+  }
+ ]
+}

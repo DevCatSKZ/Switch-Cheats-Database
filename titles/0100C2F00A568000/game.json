@@ -1,0 +1,22 @@
+{
+ "id": "0100C2F00A568000",
+ "name": "Shio",
+ "publisher": "Coconut Island Games",
+ "released": "20180823",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "98FFC4D49752C04A",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "JUMP ANYWHERE",
+    "1P NORMAL SPEED",
+    "1P 1.25X SPEED",
+    "1P 1.5X SPEED",
+    "1P 1.75X SPEED"
+   ]
+  }
+ ]
+}

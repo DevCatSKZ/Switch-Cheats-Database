@@ -1,0 +1,56 @@
+{
+ "id": "0100DE600BEEE000",
+ "name": "SAINTS ROW®: THE THIRD™ - THE FULL PACKAGE",
+ "publisher": "PLAION",
+ "released": "20190510",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "A8631EDCC0013045",
+   "version": "1.6.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS",
+    "unlimited ammo"
+   ]
+  },
+  {
+   "id": "C619CC7FE091C312",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Money",
+    "Infinite ammo no reload Equipped Weapon",
+    "Infinite ammo no reload Machine Gun",
+    "Infinite ammo no reload Shotgun",
+    "Infinite ammo no reload AK",
+    "Infinite ammo no reload Grenade Launcher",
+    "Infinite Health",
+    "Cars drive 3x faster",
+    "Walk/Drive Through Walls"
+   ]
+  },
+  {
+   "id": "FFEDEB38F462558E",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "Infinite Money",
+    "Infnite Health",
+    "Infnite Health",
+    "Infnite Health",
+    "Infinite ammo no reload Pistol",
+    "Infinite ammo no reload Machine Gun",
+    "Infinite ammo no reload Shotgun",
+    "Infinite ammo no reload AK",
+    "Infinite ammo no reload Grenade Launcher"
+   ]
+  }
+ ]
+}

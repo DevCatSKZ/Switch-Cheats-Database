@@ -1,0 +1,21 @@
+{
+ "id": "01004CC018D22000",
+ "name": "Monster destroyer",
+ "publisher": "Elusor",
+ "released": "20220806",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D84505496AA9A670",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Level don't inc, allows you to level up with less",
+    "Level don't inc off",
+    "coins x1024, change lsl for other multiplier",
+    "coins x1024 off"
+   ]
+  }
+ ]
+}

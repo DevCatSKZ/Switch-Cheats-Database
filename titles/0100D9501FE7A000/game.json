@@ -1,0 +1,22 @@
+{
+ "id": "0100D9501FE7A000",
+ "name": "Sugardew Island",
+ "publisher": "Rokaplay",
+ "released": "20250307",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B3E2444F8F0A6C58",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "cheats off",
+    "stamina",
+    "item - 2nd+99",
+    "money 8888888",
+    "harmony - sell one item"
+   ]
+  }
+ ]
+}

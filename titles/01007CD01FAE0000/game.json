@@ -1,0 +1,31 @@
+{
+ "id": "01007CD01FAE0000",
+ "name": "BAKERU",
+ "publisher": "Spike Chunsoft",
+ "released": "20240903",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "C7108BF4BEFD8FC0",
+   "version": null,
+   "cheats": 14,
+   "credits": "TheZero",
+   "names": [
+    "Speed 1.25x",
+    "Infinite HP",
+    "Infinite Henge",
+    "Y and B Moonjump",
+    "Coins 99999",
+    "All Stages Collectables",
+    "restore code beda",
+    "gold 9999",
+    "inf energy of change",
+    "movement speed usually 2.5x hold down and R to 5x L 1x",
+    "hold R high jump",
+    "No blood deduction when racing",
+    "racing time stop counting down",
+    "restore code beda"
+   ]
+  }
+ ]
+}

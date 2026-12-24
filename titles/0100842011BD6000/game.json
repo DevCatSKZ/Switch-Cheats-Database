@@ -1,0 +1,25 @@
+{
+ "id": "0100842011BD6000",
+ "name": "Umihara Kawase BaZooKa!",
+ "publisher": "ININ Games",
+ "released": "20201030",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CC45E98BFBEC91A8",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Lives",
+    "Inf SP",
+    "Inf Time",
+    "Stage Clear (Hold ZL & ZR & UP)",
+    "Moon Jump",
+    "Invincible",
+    "Speed UP"
+   ]
+  }
+ ]
+}

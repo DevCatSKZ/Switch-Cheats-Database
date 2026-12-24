@@ -1,0 +1,18 @@
+{
+ "id": "01008280119B2000",
+ "name": "Lair of the Clockwork God",
+ "publisher": "Ant Workshop",
+ "released": "20200904",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A438AAA96812FE44",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Moon Jump"
+   ]
+  }
+ ]
+}

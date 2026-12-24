@@ -1,0 +1,18 @@
+{
+ "id": "0100632014A12000",
+ "name": "Castle Heroes",
+ "publisher": "Piotr Skalski",
+ "released": "20210402",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "32EDE94479396CE1",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Pink Potion"
+   ]
+  }
+ ]
+}

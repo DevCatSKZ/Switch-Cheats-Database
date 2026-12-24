@@ -1,0 +1,20 @@
+{
+ "id": "0100E43009320000",
+ "name": "Zoids Wild: King of Blast (JP)",
+ "publisher": "タカラトミー",
+ "released": "20190228",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "BCC92811606BD64F",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "#01#  Player Infinite HP",
+    "#02#  Player Infinite Super",
+    "#03#  CPU 1-Hit Kill"
+   ]
+  }
+ ]
+}

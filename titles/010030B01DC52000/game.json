@@ -1,0 +1,49 @@
+{
+ "id": "010030B01DC52000",
+ "name": "Constance",
+ "publisher": "btf",
+ "released": "20260501",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4E8E4E5B2FD64A0E",
+   "version": "1.1.1",
+   "cheats": 32,
+   "credits": "No",
+   "names": [
+    "Constance v1.1.1 herowang original code",
+    "Restore Code",
+    "Player Invincibility",
+    "Traps Do Not Respawn (May Pass Through)",
+    "Infinite Jump",
+    "Infinite Paint",
+    "Movement Speed ×2",
+    "Movement Speed ×3",
+    "Shop Purchase Resource Doubled (No Decrease, Instead Increase)",
+    "Drop Quantity ×5",
+    "Constance v1.1.1 herowang original code",
+    "Cheats by TomSwitch",
+    "CConPlayerPotion _potionCount 10",
+    "CConPlayerPotion _current 150",
+    "CConCharacterHealth baseHealth 50",
+    "CConCharacterHealth Current 50",
+    "CConPlayerPaint baseWillpower 20",
+    "CConPlayerPaint regenDelayAfterChange 0",
+    "CConPlayerPaint regenSpeed 25",
+    "SConEntityConfig_Player_Movement maxMoveSpeed",
+    "ZL hover  moonjump",
+    "No Respawn",
+    "pay nothing",
+    "pay -1000",
+    "has off",
+    "has",
+    "For info",
+    "on health change save pointer",
+    "base will power",
+    "regen speed",
+    " hp full on hit (all)",
+    "end"
+   ]
+  }
+ ]
+}

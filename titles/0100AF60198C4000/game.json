@@ -1,0 +1,27 @@
+{
+ "id": "0100AF60198C4000",
+ "name": "クトゥルフ神話RPG 水晶の呼び声 Plus",
+ "publisher": "レジスタ",
+ "released": "20230302",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "04412F942E20AA4B",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf SkillPoint",
+    "Max Status (1P)",
+    "Max Status (2P)",
+    "Max Status (3P)",
+    "Max Status (4P)",
+    "Max Status (5P)",
+    "Max Status (6P)",
+    "Max Status (7P)",
+    "Max Status (8P)",
+    "Max Status (9P)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100ED90137C6000",
+ "name": "Red Colony",
+ "publisher": "RunicCodes",
+ "released": "20210118",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "668D86248CB21165",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Speed Up",
+    "Jump Mod (Hold B)",
+    "Walk Through Walls (Hold L3)",
+    "Sexy Code (Hold X or R3)"
+   ]
+  }
+ ]
+}

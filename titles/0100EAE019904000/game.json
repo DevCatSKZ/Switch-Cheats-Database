@@ -1,0 +1,29 @@
+{
+ "id": "0100EAE019904000",
+ "name": "Atelier Marie Remake: The Alchemist of Salburg",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20230713",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "743CD6A40363900C",
+   "version": "1.0.0a",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "♯ 1. Unl. Money",
+    "♯ 2. Unl. Knowledge",
+    "♯ 3. Unl. Reputation",
+    "♯ 4. Inf. HP",
+    "♯ 5. Inf. MP",
+    "♯ 6a One Punch Man (OHK)",
+    "♯ 6b Damage Multiplier (2x)",
+    "♯ 6c Damage Multiplier (4x)",
+    "♯ 6d Damage Multiplier (5x)",
+    "♯ 7a XP Multiplier (After Battle & Synthesis) (2x)",
+    "♯ 8a XP Multiplier (After Battle & Synthesis) (4x)",
+    "♯ 9a XP Multiplier (After Battle & Synthesis) (8x)"
+   ]
+  }
+ ]
+}

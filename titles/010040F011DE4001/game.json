@@ -1,0 +1,20 @@
+{
+ "id": "010040F011DE4001",
+ "name": "Devious Dungeon Collection",
+ "publisher": "Ratalaika Games",
+ "released": "20200813",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "94F8F5DB3D8E0A47",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HP Max",
+    "Money",
+    "Moonjump"
+   ]
+  }
+ ]
+}

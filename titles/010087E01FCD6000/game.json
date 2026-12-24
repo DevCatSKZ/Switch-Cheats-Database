@@ -1,0 +1,25 @@
+{
+ "id": "010087E01FCD6000",
+ "name": "Cuisineer",
+ "publisher": "Marvelous (XSEED)",
+ "released": "20250128",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "ACD959FBAECADE00",
+   "version": "2.0.27",
+   "cheats": 8,
+   "credits": "someone",
+   "names": [
+    "cheats off",
+    "hp",
+    "moneyx4",
+    "money no decrease",
+    " item30 when pick one (x)",
+    "one hit kill",
+    "player point x16",
+    "enemy point zero"
+   ]
+  }
+ ]
+}

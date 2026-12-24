@@ -1,0 +1,49 @@
+{
+ "id": "0100D2400AFB0000",
+ "name": "ACA NEOGEO CROSSED SWORDS",
+ "publisher": "HAMSTER",
+ "released": "20180823",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7CC18779B44CC2E4",
+   "version": "1.0.1",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite MP",
+    "P1 Money 9999",
+    "P2 Infinite HP",
+    "P2 Infinite MP",
+    "P2 Money 9999",
+    "P1 Infinite HP",
+    "P1 Infinite MP",
+    "P2 Money 9999",
+    "P2 Infinite MP",
+    "P2 Infinite HP",
+    "P1 Money 9999"
+   ]
+  },
+  {
+   "id": "1DA52476C29E672A",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite MP",
+    "P1 Money 9999",
+    "P2 Infinite HP",
+    "P2 Infinite MP",
+    "P2 Money 9999",
+    "P2 Infinite MP",
+    "P1 Infinite HP",
+    "P2 Money 9999",
+    "P1 Infinite MP",
+    "P1 Money 9999",
+    "P2 Infinite HP"
+   ]
+  }
+ ]
+}

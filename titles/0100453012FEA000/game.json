@@ -1,0 +1,77 @@
+{
+ "id": "0100453012FEA000",
+ "name": "Green Hell",
+ "publisher": "Forever Entertainment",
+ "released": "20201008",
+ "regions": "EU/US",
+ "builds": [
+  {
+   "id": "D3A8F87E96C94045",
+   "version": "2.0.0",
+   "cheats": 31,
+   "credits": null,
+   "names": [
+    "Mastercode",
+    "01# Inf Health",
+    "Inf Health (off)",
+    "02# Inf Stamina",
+    "Inf Stamina (off)",
+    "03# Inf Energy",
+    "Inf Energy (off)",
+    "04# Inf Sanity",
+    "Inf Sanity (off)",
+    "05# No Thirst",
+    "No Thirst (off)",
+    "06# Inf Oxygen",
+    "Inf Oxygen (off)",
+    "07# Inf Nutrition Carbo",
+    "Inf Nutrition Carbo (off)",
+    "08# Inf Nutrition Protein",
+    "Inf Nutrition Protein (off)",
+    "09# Inf Nutrition Fat",
+    "Inf Nutrition Fat (off)",
+    "10# No Dirtiness",
+    "No Dirtiness (off)",
+    "11# Inf Item Durability",
+    "Inf Item Durability (off)",
+    "12# Have item to craft",
+    "Have item to craft (off)",
+    "13# Godmode",
+    "Godmode (off)",
+    "14# Moonjump",
+    "15# Jump Up",
+    "16# Speed Up",
+    "Mastercode"
+   ]
+  },
+  {
+   "id": "0B0ED086A895204C",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Jump Up",
+    "Speed Up",
+    "Inf Health",
+    "Inf Energy",
+    "Inf oxygen"
+   ]
+  },
+  {
+   "id": "87AB66D783094E44",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Energy",
+    "Inf oxygen",
+    "Moon Jump",
+    "Jump Up",
+    "Speed Up",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010065000D25C000",
+ "name": "Clan N",
+ "publisher": "Creamative",
+ "released": "20200806",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A853D6A12B29F4E8",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Projectile Weapon",
+    "Quick Charge",
+    "Inf SP",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

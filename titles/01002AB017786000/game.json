@@ -1,0 +1,27 @@
+{
+ "id": "01002AB017786000",
+ "name": "Moorhuhn Jump and Run 'Traps and Treasures 2'",
+ "publisher": "Higgs Games",
+ "released": "20220414",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EB0019A05E18403D",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Life no dec",
+    "HP no dec",
+    "Inf second jump",
+    "Can Jump",
+    "Freeze time",
+    "Life no dec off",
+    "HP no dec off",
+    "Inf second jump off",
+    "Can Jump off",
+    "Freeze time off"
+   ]
+  }
+ ]
+}

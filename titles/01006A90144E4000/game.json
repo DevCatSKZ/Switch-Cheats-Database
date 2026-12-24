@@ -1,0 +1,20 @@
+{
+ "id": "01006A90144E4000",
+ "name": "A Long Way Down",
+ "publisher": "Forever Entertainment",
+ "released": "20210401",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F80363545EAA634A",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*Inf HP P1 Jericoss",
+    "*Inf Powder 88888888",
+    "*Inf Powder 88888888"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0100C6801E0FA000",
+ "name": "Anime Girls: Sun of a Beach",
+ "publisher": "Halva Studio",
+ "released": "20240314",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "51FCAB1F4B802366",
+   "version": "1.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Bullet",
+    "Max Gun Power",
+    "Max $",
+    "Inf Health",
+    "Inf Stamina",
+    "Speed Up",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

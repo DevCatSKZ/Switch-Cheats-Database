@@ -1,0 +1,21 @@
+{
+ "id": "0100EE501708C000",
+ "name": "ラジルギ２",
+ "publisher": "BEEP",
+ "released": "20240328",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "F6322FBE2DBAEA3E",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf LG Bomb",
+    "Time Stop",
+    "Inf Battery",
+    "Inf Battery2"
+   ]
+  }
+ ]
+}

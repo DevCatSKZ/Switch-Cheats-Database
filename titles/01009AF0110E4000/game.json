@@ -1,0 +1,19 @@
+{
+ "id": "01009AF0110E4000",
+ "name": "Thunder Paw",
+ "publisher": "Ratalaika Games",
+ "released": "20200320",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D724828447669524",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "*Inf Hp L stick press",
+    "*Inf Hp disable when you fall into a hole"
+   ]
+  }
+ ]
+}

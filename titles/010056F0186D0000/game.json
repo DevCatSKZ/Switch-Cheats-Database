@@ -1,0 +1,25 @@
+{
+ "id": "010056F0186D0000",
+ "name": "Alterity Experience",
+ "publisher": "Dolores Ent.",
+ "released": "20221027",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5F7DD081547C56CB",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)",
+    "RRS 50%",
+    "RRS 66%",
+    "RRS 100%",
+    "RRS 120%"
+   ]
+  }
+ ]
+}

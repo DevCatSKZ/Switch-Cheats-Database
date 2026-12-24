@@ -1,0 +1,53 @@
+{
+ "id": "01003D90058FC000",
+ "name": "CrossCode",
+ "publisher": "Deck 13",
+ "released": "20200709",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "21B127E9667F3CCB",
+   "version": null,
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "Devil Trigger(inf Sp)",
+    "Sergey Hax",
+    "Enable witch time",
+    "No element overheat",
+    "Fast Level up",
+    "sp pointer(asm-backed)",
+    "atk",
+    "focus ptr 2",
+    "def",
+    "dmgfctr",
+    "Circuit pointer setup",
+    "Cp Normal",
+    "Cp Fire",
+    "Cp Cold",
+    "Cp wave",
+    "Cp force",
+    "Dmgfctor Hack off",
+    "Dmgfctor Hack edit cave",
+    "+-> enable for allies",
+    "+-> enable for enemies(4x)",
+    "1 hit ko off",
+    "1 hit ko cave"
+   ]
+  },
+  {
+   "id": "BCCABE04AAA3BD58",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Cp Normal",
+    "Cp Fire",
+    "Cp Cold",
+    "Cp next",
+    "Cp Next+1",
+    "Fast Level up"
+   ]
+  }
+ ]
+}

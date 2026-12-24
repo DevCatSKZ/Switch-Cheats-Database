@@ -1,0 +1,20 @@
+{
+ "id": "010035301766A000",
+ "name": "Operation Wolf Returns: First Mission",
+ "publisher": "Microids",
+ "released": "20230921",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "296CF76CB7810950",
+   "version": null,
+   "cheats": 3,
+   "credits": " optantic",
+   "names": [
+    "Infinite HP",
+    "P1 Infinite Ammo",
+    "P2 Infinite Ammo"
+   ]
+  }
+ ]
+}

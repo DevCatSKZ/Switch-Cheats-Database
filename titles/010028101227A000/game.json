@@ -1,0 +1,22 @@
+{
+ "id": "010028101227A000",
+ "name": "Meganoid",
+ "publisher": "Orange Pixel",
+ "released": "20200908",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "10318952DAD3D9E1",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max HP",
+    "Inf HP",
+    "Invincible",
+    "Moon Jump",
+    "Inf Dynamite"
+   ]
+  }
+ ]
+}

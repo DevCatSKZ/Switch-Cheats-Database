@@ -1,0 +1,25 @@
+{
+ "id": "0100D1D027E96000",
+ "name": "Castlevania: Belmont's Curse Demo",
+ "publisher": "KONAMI",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "07C3F500203A719B",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "HP 1000",
+    "MaxHP 1000",
+    "MP 1000",
+    "Max MP 1000",
+    "XP=XP needed to level up",
+    "Moon jump (jump gravity 5)",
+    "Hold ZL to rise",
+    "Hold ZL to rise off (restore)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "01000E2003FA0000",
+ "name": "MIGHTY GUNVOLT BURST",
+ "publisher": "Inti Creates",
+ "released": "20170615",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E621CC4F5AC77B1C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold X)",
+    "Inf HP",
+    "Invincible"
+   ]
+  }
+ ]
+}

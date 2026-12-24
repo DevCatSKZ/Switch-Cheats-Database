@@ -1,0 +1,18 @@
+{
+ "id": "010007501A588000",
+ "name": "TRON: Identity",
+ "publisher": "Bithell Games",
+ "released": "20230411",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0DA3F0F5C3C04A6C",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "unlimited play for me"
+   ]
+  }
+ ]
+}

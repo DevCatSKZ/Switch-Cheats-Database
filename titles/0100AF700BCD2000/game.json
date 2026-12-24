@@ -1,0 +1,41 @@
+{
+ "id": "0100AF700BCD2000",
+ "name": "Game Dev Story",
+ "publisher": "Kairosoft",
+ "released": "20181011",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B783994A7721864B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf Directionality Point",
+    "Max Point",
+    "Money",
+    "Inf Floppy",
+    "Point"
+   ]
+  },
+  {
+   "id": "EAF9C6474584AE4A",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Money",
+    "Floppys 999",
+    "Direction Points 99",
+    "Fun 999",
+    "Creativity 999",
+    "Graphics 999",
+    "Sound 999",
+    "Bugs 0",
+    "Hype 99",
+    "Fame 99"
+   ]
+  }
+ ]
+}

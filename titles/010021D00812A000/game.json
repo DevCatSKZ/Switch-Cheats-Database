@@ -1,0 +1,37 @@
+{
+ "id": "010021D00812A000",
+ "name": "Arcade Archives VS. SUPER MARIO BROS.",
+ "publisher": "HAMSTER",
+ "released": "20171222",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "35244CBEA8258FCD",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Only 1 Coin for Life(set extend 100)",
+    "Only 1 Coin for Life(set extend 150)",
+    "Only 1 Coin for Life(set extend 200)",
+    "Only 1 Coin for Life(set extend 250)",
+    "Invincibility",
+    "Original Code by ネオ•グランゾン"
+   ]
+  },
+  {
+   "id": "82FFF40B9CEA383D",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Time Stop (Time 0 = ZL)",
+    "Moon Jump",
+    "Invincible",
+    "Inf Star Power",
+    "Inf Fire Mario (Small = ZR)"
+   ]
+  }
+ ]
+}

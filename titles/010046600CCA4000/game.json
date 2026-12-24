@@ -1,0 +1,21 @@
+{
+ "id": "010046600CCA4000",
+ "name": "Kotodama: The 7 Mysteries of Fujisawa",
+ "publisher": "PQube",
+ "released": "20190604",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1AC1DD4498520448",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Number of times",
+    "Inf Challenge",
+    "Time Stop",
+    "Happy Gage (Hold L, ZL, R, ZR)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "0100F08026D0C000",
+ "name": "DRAGON QUEST MONSTERS: The Withered World DEMO",
+ "publisher": "SQUARE ENIX",
+ "released": null,
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "5F93174ED502CEBA",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "talent point 100",
+    "gold 1m",
+    " moonjump",
+    " fast",
+    "if alive full hp (all)",
+    "ohk",
+    "my monster mp full",
+    "For info",
+    "mp read (all)",
+    "end"
+   ]
+  }
+ ]
+}

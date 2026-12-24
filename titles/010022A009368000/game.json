@@ -1,0 +1,23 @@
+{
+ "id": "010022A009368000",
+ "name": "Voxel Shot for Nintendo Switch（ボクセルショット）",
+ "publisher": "SAT-BOX",
+ "released": "20180419",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "C022F11A85E1AA4E",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Time Recovery (Hold R)",
+    "Invincible",
+    "Inf Bullet",
+    "Speed Up",
+    "Inf Heart"
+   ]
+  }
+ ]
+}

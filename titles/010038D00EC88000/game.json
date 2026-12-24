@@ -1,0 +1,18 @@
+{
+ "id": "010038D00EC88000",
+ "name": "Grand Brix Shooter",
+ "publisher": "Intragames",
+ "released": "20190829",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "233EF0208ADFEF4F",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Energy unlimited"
+   ]
+  }
+ ]
+}

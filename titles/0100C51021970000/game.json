@@ -1,0 +1,53 @@
+{
+ "id": "0100C51021970000",
+ "name": "Guns of Fury",
+ "publisher": "Gelato Games",
+ "released": "20250213",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "668145EA9D1C92A2",
+   "version": "1.4.0",
+   "cheats": 9,
+   "credits": "NeoGranzon",
+   "names": [
+    "Inf.Gold",
+    "Inf.HP",
+    "Inf.Grenades",
+    "Inf.Ammo",
+    "Original Code by ネオ•グランゾン",
+    "hack enable",
+    " hp",
+    "ammo",
+    "grenade"
+   ]
+  },
+  {
+   "id": "77ADC7937359BEAD",
+   "version": "1.4.0",
+   "cheats": 7,
+   "credits": "AFox",
+   "names": [
+    "Infinite HP",
+    "Infinite Bullet",
+    "Infinite Grenade",
+    "hack enable",
+    "hp",
+    "ammo",
+    "grenade"
+   ]
+  },
+  {
+   "id": "E544B84DDAA7CAEC",
+   "version": null,
+   "cheats": 4,
+   "credits": "Optantic",
+   "names": [
+    "Infinite HP",
+    "Infinite Bullet",
+    "Infinite Grenade",
+    "Coins 999999"
+   ]
+  }
+ ]
+}

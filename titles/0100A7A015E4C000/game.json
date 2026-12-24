@@ -1,0 +1,27 @@
+{
+ "id": "0100A7A015E4C000",
+ "name": "Touhou Genso Wanderer -Lotus Labyrinth R-",
+ "publisher": "Phoenixx",
+ "released": "20210930",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7546A496EBC6DCBC",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf HP (Hit Points)",
+    "Inf SP (Satiety Points)",
+    "Inf MP (Power)",
+    "Inf Money",
+    "16x Money",
+    "Inf DP (Dungeon Points)",
+    "16x DP",
+    "16x EXP",
+    "16x Equip EXP",
+    "16x Skill EXP"
+   ]
+  }
+ ]
+}

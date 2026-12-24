@@ -1,0 +1,26 @@
+{
+ "id": "01003CF00DCFA000",
+ "name": "The Alliance Alive HD Remastered",
+ "publisher": "NIS America",
+ "released": "20191008",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4DF9DA0BD7A61546",
+   "version": "1.03",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "press - if code stop working",
+    "One hit kill non hero",
+    "HP and SP fill",
+    "Azura HP SP 500",
+    "Galil HP SP 500",
+    "PRESS - IF CODE STOP WORKING",
+    "PRESS - IF CODE STOP WORKING",
+    "press - if code stop working",
+    "HP and SP full"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "01005E90194E0000",
+ "name": "Monster Menu The Scavenger's Cookbook Demo",
+ "publisher": "NIS America",
+ "released": null,
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "E44DB6CAB7018E42",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "stamina full",
+    "qty99 view inventory to activate",
+    "qty0 as above so you can move fast",
+    "condition 100%",
+    "hp full during dungeon explore",
+    "  ohk",
+    " attacker hp fill",
+    "shard 10000",
+    "Read all hp (for DIY hacking)",
+    "Off enable"
+   ]
+  }
+ ]
+}

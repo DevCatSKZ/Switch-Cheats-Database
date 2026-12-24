@@ -1,0 +1,19 @@
+{
+ "id": "010091C013F6E000",
+ "name": "Monument",
+ "publisher": "Andrei Ivashentsev",
+ "released": "20210708",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "87A8E5BB5C72FE72",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp shield",
+    "ammo"
+   ]
+  }
+ ]
+}

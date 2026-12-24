@@ -1,0 +1,23 @@
+{
+ "id": "01006DB004566000",
+ "name": "Caveman Warriors",
+ "publisher": "JanduSoft",
+ "released": "20171205",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AA14F75E7C738844",
+   "version": "2.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Life",
+    "Stamina",
+    "HP",
+    "off",
+    "Inf Stamina",
+    "Inf Hp"
+   ]
+  }
+ ]
+}

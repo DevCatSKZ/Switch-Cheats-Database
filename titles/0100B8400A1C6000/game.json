@@ -1,0 +1,24 @@
+{
+ "id": "0100B8400A1C6000",
+ "name": "Bloons TD 5",
+ "publisher": "Ninja Kiwi",
+ "released": "20180613",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A514B9687031515D",
+   "version": "3.8.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "inf hearts",
+    "inf money",
+    "99999 dollars",
+    "9999 coins",
+    "Monkey Tokens",
+    "Infinite Lives",
+    "Max Monkey Money"
+   ]
+  }
+ ]
+}

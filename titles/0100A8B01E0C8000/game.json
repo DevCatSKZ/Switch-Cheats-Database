@@ -1,0 +1,23 @@
+{
+ "id": "0100A8B01E0C8000",
+ "name": "Shin chan: Shiro and the Coal Town",
+ "publisher": "neos",
+ "released": "20241024",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B6ACB0F1227E5A35",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "shinchan speed 2x",
+    "Money not reduced",
+    "Fishing 1 Turn",
+    "Inf Watering Can",
+    "Items not consumed",
+    "Inventory Qty 88"
+   ]
+  }
+ ]
+}

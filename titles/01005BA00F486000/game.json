@@ -1,0 +1,21 @@
+{
+ "id": "01005BA00F486000",
+ "name": "クレヨンしんちゃん 『オラと博士の夏休み』 ～おわらない七日間の旅～",
+ "publisher": "ネオス",
+ "released": "20210715",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "581B2B50678F2941",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "shinchan speed normal",
+    "shinchan speed 1.5x",
+    "shinchan speed 2x",
+    "shinchan speed 5x"
+   ]
+  }
+ ]
+}

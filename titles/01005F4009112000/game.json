@@ -1,0 +1,33 @@
+{
+ "id": "01005F4009112000",
+ "name": "Nightmare Boy: The New Horizons of Reigns of Dreams, a Metroidvania journey with little rusty nightmares, the empire of knight final boss",
+ "publisher": "Badland Publishing",
+ "released": "20180116",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "BE7051CB9022834A",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite MP",
+    "Gems 999999"
+   ]
+  },
+  {
+   "id": "023D9CE57D7FF64B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite MP",
+    "Gems 99999",
+    "Gems 99999",
+    "Gems 99999"
+   ]
+  }
+ ]
+}

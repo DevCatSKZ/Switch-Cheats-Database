@@ -1,0 +1,23 @@
+{
+ "id": "010061600BF7E000",
+ "name": "ACA NEOGEO STRIKERS 1945 PLUS",
+ "publisher": "HAMSTER",
+ "released": "20181018",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C356ED633D2BF7FC",
+   "version": "1.0.2",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Inf Lives",
+    "P1 Inf Bombs",
+    "P1 Instand Bomber Availability",
+    "P1 Max Fire Power",
+    "P1 Inf Super Shot",
+    "P1 Invincible"
+   ]
+  }
+ ]
+}

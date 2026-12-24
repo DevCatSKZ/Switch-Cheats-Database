@@ -1,0 +1,35 @@
+{
+ "id": "01007330027EE000",
+ "name": "Ultra Street Fighter® II: The Final Challengers",
+ "publisher": "CAPCOM",
+ "released": "20170526",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "8726F5E816B001B2",
+   "version": "1.1.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "Buddy Infinite Super",
+    "Buddy Infinite HP",
+    "ZL P1 Teleport"
+   ]
+  },
+  {
+   "id": "2AE749ED04831745",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP v100",
+    "P1 Infinite Super",
+    "Buddy Infinite Super",
+    "Buddy Infinite HP",
+    "ZL P1 Teleport"
+   ]
+  }
+ ]
+}

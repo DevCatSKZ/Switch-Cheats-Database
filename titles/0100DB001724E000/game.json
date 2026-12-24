@@ -1,0 +1,26 @@
+{
+ "id": "0100DB001724E000",
+ "name": "Monster Hunter Rise: Sunbreak",
+ "publisher": "CAPCOM",
+ "released": null,
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7802B51E6C8C6335",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS",
+    "Game Speed x2 (Hold L3)",
+    "Game Speed x2 (Hold L3) & SlowMo (Hold L)",
+    "120 FPS",
+    "Handheld RRS 10% (72p)",
+    "Default Handheld RRS 75% (540p)",
+    "Handheld RRS 100% (720p)",
+    "Handheld RRS 150% (1080p)"
+   ]
+  }
+ ]
+}

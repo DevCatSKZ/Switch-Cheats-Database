@@ -1,0 +1,25 @@
+{
+ "id": "0100A3B017568000",
+ "name": "クトゥルフ神話RPG 血塗られた天女伝説",
+ "publisher": "レジスタ",
+ "released": "20220421",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "2EADC7A14888CDCA",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf SkillPoint",
+    "Max Status (1P)",
+    "Max Status (2P)",
+    "Max Status (3P)",
+    "Max Status (4P)",
+    "Max Status (5P)",
+    "Max Status (6P)",
+    "Max Status (7P)"
+   ]
+  }
+ ]
+}

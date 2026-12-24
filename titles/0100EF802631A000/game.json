@@ -1,0 +1,22 @@
+{
+ "id": "0100EF802631A000",
+ "name": "Bluey's Quest For The Golden Pen",
+ "publisher": "PM Studios",
+ "released": "20260528",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B34A5D9F6322D859",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Speed x2",
+    "Moon jump ZL+B",
+    "Lollies 8 (Level00)",
+    "Collectibles Dictionary",
+    "QuestRequirementSave requirementCount"
+   ]
+  }
+ ]
+}

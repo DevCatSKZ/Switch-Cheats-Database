@@ -1,0 +1,45 @@
+{
+ "id": "010099F013898000",
+ "name": "World War Z",
+ "publisher": "Saber Interactive Incorporated",
+ "released": "20211102",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0100AD80208A8000",
+   "version": "1.50",
+   "cheats": 15,
+   "credits": "Blitzo227",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "MASTER CODE MUST BE ON (Share Code)",
+    "Player Health Not Decrease",
+    "Player Inf Skill Gauge",
+    "(Press Right Stick Button) Max Ultimate Art/Special Gauge",
+    "Inf Support/Partner Gauge",
+    "Instant Kill",
+    "Max Kimatsu Point 777777 (View Menu)",
+    "Max Kimatsu Point Obtain 888888",
+    "Kimatsu points Obtain x2",
+    "Kimatsu points Obtain x4",
+    "Kimatsu points Obtain x8",
+    "Kimatsu points Obtain x16",
+    "Kimatsu points Obtain x32",
+    "Inf Time"
+   ]
+  },
+  {
+   "id": "05CA2D8BFAE05719",
+   "version": "1.0.8",
+   "cheats": 5,
+   "credits": "SuperEvilEgg",
+   "names": [
+    "无限血量和子弹",
+    "关闭无限子弹",
+    "关闭无限生命",
+    "锁定子弹免换弹",
+    "锁定生命"
+   ]
+  }
+ ]
+}

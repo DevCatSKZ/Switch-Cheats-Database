@@ -1,0 +1,26 @@
+{
+ "id": "0100C07018CA6001",
+ "name": "Baten Kaitos ⅠHD Remaster",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": null,
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C271AFE5627D2169",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "pointer prep",
+    "hp full",
+    "exp x16",
+    "Off enable",
+    "exp 1000",
+    "atk 999",
+    "def 999",
+    "agl 999",
+    "vit 999"
+   ]
+  }
+ ]
+}

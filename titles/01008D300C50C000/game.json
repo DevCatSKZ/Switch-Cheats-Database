@@ -1,0 +1,108 @@
+{
+ "id": "01008D300C50C000",
+ "name": "Super Nintendo Entertainment System™ – Nintendo Classics",
+ "publisher": "Nintendo",
+ "released": "20190905",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "951770BE7167042F",
+   "version": "5.0.0",
+   "cheats": 27,
+   "credits": null,
+   "names": [
+    "ptr search",
+    "game memory ptr",
+    "Super Punch out",
+    "if Playing:Super P",
+    "hp full",
+    "rest 5",
+    "one hit kill",
+    "super charge",
+    "Super Punch out end",
+    "Wild gun",
+    "if Playing: Wild Gu",
+    "P1 life 9",
+    "Wild gun end",
+    "A link to the past",
+    "ptr search 2",
+    "if Playing: The Leg",
+    "coins",
+    "heats full",
+    "A link to the past end",
+    "BOF II",
+    "if Playing: BOF2",
+    "heats full bof2",
+    "BOF II end",
+    "Super Metroid",
+    "if Playing: Super Metroid",
+    "hp",
+    "Super Metroid end"
+   ]
+  },
+  {
+   "id": "F7D265663A74F228",
+   "version": "3.9.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Breath of fire II pointer",
+    "title check Breath of fire II",
+    "Breath of fire II hp",
+    "Super Metroid pointer",
+    "title check Super Metroid",
+    "Rocket 230",
+    "Energy 1499",
+    "energy backup",
+    "bomb 50",
+    "For info",
+    "title ptr",
+    "end"
+   ]
+  },
+  {
+   "id": "46CFFEEFE486D553",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Aspect Ratio 4:3",
+    "Aspect Ratio 16:9"
+   ]
+  },
+  {
+   "id": "5667FBC45986B522",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Get KONG Letters From Anywhere",
+    "Get Banana Bunches From Anywhere",
+    "Get Most Single Bananas",
+    "Get Life Balloons From Anywhere",
+    "Get Life Balloons From Anywhere2",
+    "Invincibility",
+    "Jump In Midair",
+    "03# Inf Star power",
+    "01# Max Lives",
+    "04# Change Mario",
+    "02# Inf Jump"
+   ]
+  },
+  {
+   "id": "EDAC20E98757406E",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "s metroid 999 hp",
+    "s metroid 255 msl",
+    "s metroid 99 p msl",
+    "s metroid 99 pbomb",
+    "mario w L stick 99 lives",
+    "mario w Zr star in box",
+    "mario w R stick feather in box"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "010080701B376000",
+ "name": "リトルプリンセス マール王国の人形姫２",
+ "publisher": "日本一ソフトウェア",
+ "released": "20231221",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "FD65A23315EDEE86",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Max Status (4P)"
+   ]
+  }
+ ]
+}

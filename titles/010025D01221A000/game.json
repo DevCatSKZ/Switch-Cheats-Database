@@ -1,0 +1,29 @@
+{
+ "id": "010025D01221A000",
+ "name": "Alex Kidd in Miracle World DX",
+ "publisher": "Max Ent Games",
+ "released": "20210622",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4A14C2625F66DB48",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "inf lives",
+    "buy without money",
+    "get money to have max",
+    "invincible on / Ghosts can kill",
+    "invincible off",
+    "01# High Jump No Gravity",
+    "02# Inf Health",
+    "Inf Health (off)",
+    "03# Money X16",
+    "Money X16 (off)",
+    "04# moonjump",
+    "inf item use"
+   ]
+  }
+ ]
+}

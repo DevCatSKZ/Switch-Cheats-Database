@@ -1,0 +1,22 @@
+{
+ "id": "0100410016E82000",
+ "name": "No Place for Bravery",
+ "publisher": "Ysbryd Games",
+ "released": "20220922",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FF82E119649917BF",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "off",
+    "Have 99",
+    "gold=1048576 when acquired",
+    "Have item",
+    "Hero's stats full"
+   ]
+  }
+ ]
+}

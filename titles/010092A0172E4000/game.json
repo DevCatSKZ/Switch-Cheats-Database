@@ -1,0 +1,29 @@
+{
+ "id": "010092A0172E4000",
+ "name": "It Takes Two - On Card DLC",
+ "publisher": "Electronic Arts",
+ "released": "20221104",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C4067E8CB3258656",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)",
+    "60 FPS (Alternative two)",
+    "30 FPS (Default, Alternative two)",
+    "RRS 50%",
+    "RRS 66%",
+    "RRS 75%",
+    "RRS 100%",
+    "RRS 120%",
+    "RRS Default"
+   ]
+  }
+ ]
+}

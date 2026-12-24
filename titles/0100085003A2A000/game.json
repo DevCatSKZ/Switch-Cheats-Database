@@ -1,0 +1,21 @@
+{
+ "id": "0100085003A2A000",
+ "name": "Cartoon Network: Battle Crashers",
+ "publisher": "Game Mill",
+ "released": "20171031",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "B43C9C3C416D344E",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "All Characters Infinite HP",
+    "Finn and Jake Infinite Super Meter",
+    "All other Characters Infinite Super Meter",
+    "All Characters Gems 99999"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "01003F601025E000",
+ "name": "Dex",
+ "publisher": "QubicGames",
+ "released": "20200724",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F0A4874A7FA53947",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Invincible",
+    "Moon Jump",
+    "Speed Up"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "0100C7300EEE4000",
+ "name": "Zombie Army Trilogy",
+ "publisher": "RebellionInteract",
+ "released": "20200331",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "54211726D36A8D9C",
+   "version": "1.0.2",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "INF HP - possibly Not Working",
+    "Inf Ammo Clips - Selective",
+    "The gun doesn't load",
+    "Unlimited Focus Time",
+    "InfAmmoClips Issues",
+    "01# Inf Health",
+    "02# Inf Focus",
+    "03# Inf Springfield m1903 ammo",
+    "04# Inf Colt m1911 ammo",
+    "05# Inf 12-gauge ammo",
+    "o Infinite Health",
+    "o Infinite Stielhandgranate",
+    "o Infinite Land Mine",
+    "60 FPS",
+    "Default 30 FPS",
+    "01 # Inf Health"
+   ]
+  }
+ ]
+}

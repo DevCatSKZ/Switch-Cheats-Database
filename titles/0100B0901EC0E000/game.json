@@ -1,0 +1,21 @@
+{
+ "id": "0100B0901EC0E000",
+ "name": "Alien Survivors: To Starship Resurrection",
+ "publisher": "TROOOZE",
+ "released": "20240509",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6D43951EC594605D",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max Exp",
+    "Lv.1,50(Minus,Plus)",
+    "Speed Up"
+   ]
+  }
+ ]
+}

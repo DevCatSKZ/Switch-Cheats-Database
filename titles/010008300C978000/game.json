@@ -1,0 +1,21 @@
+{
+ "id": "010008300C978000",
+ "name": "Arcade Archives IMAGE FIGHT",
+ "publisher": "HAMSTER",
+ "released": "20190523",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "607440A612128046",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Ships unlimited",
+    "Inf Option",
+    "Invincible (OFF ZL)",
+    "Inf Lives"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100D59022590000",
+ "name": "Scott Pilgrim EX",
+ "publisher": "Tribute Games",
+ "released": "20260303",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "E8DC5C9E4F0810E7",
+   "version": "1.0.0.13755",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hp gp 1000",
+    "money 1m"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100691018650000",
+ "name": "One True Hero",
+ "publisher": "No Gravity Games",
+ "released": "20221020",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "F880175C155D7D58",
+   "version": "1.0.2m",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    " mj",
+    "gem x4",
+    "hp full",
+    "skill pts 99",
+    "Off enable"
+   ]
+  }
+ ]
+}

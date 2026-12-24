@@ -1,0 +1,36 @@
+{
+ "id": "010099C022B96000",
+ "name": "Super Mario Galaxy",
+ "publisher": "Nintendo",
+ "released": "20251002",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0B4724E22D51A00B",
+   "version": "1.2.0",
+   "cheats": 19,
+   "credits": "Breeze beta99o",
+   "names": [
+    "  coins 100",
+    "  star bits 1000",
+    "life 6",
+    "save moonjump vector",
+    "  moonjump",
+    " red star power",
+    "mario 99",
+    " bee mode",
+    "bee guage full",
+    "air gauge full",
+    "Off enable",
+    "For info",
+    "form",
+    "vector",
+    "end",
+    "end",
+    "  crystal 100",
+    "life full",
+    "Off enable"
+   ]
+  }
+ ]
+}

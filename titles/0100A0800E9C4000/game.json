@@ -1,0 +1,30 @@
+{
+ "id": "0100A0800E9C4000",
+ "name": "The Witcher 3: Wild Hunt – Complete Edition",
+ "publisher": "CD PROJEKT",
+ "released": null,
+ "regions": null,
+ "builds": [
+  {
+   "id": "D27FD8A515077F34",
+   "version": "4.04b",
+   "cheats": 13,
+   "credits": "cHEAT",
+   "names": [
+    "The Witcher 3 4.0.4 by @aldi_lmg",
+    "Lock blood",
+    "Lock Blood (Off)",
+    "Infinite Stamina",
+    "Infinite Stamina (Off)",
+    "Maximum adrenaline",
+    "Maximum adrenaline (Off)",
+    "Infinite oxygen",
+    "Infinite oxygen (Off)",
+    "Kill with one strike",
+    "Kill with one strike (Off)",
+    "Infinite Horse Endurance",
+    "Instant Level 100"
+   ]
+  }
+ ]
+}

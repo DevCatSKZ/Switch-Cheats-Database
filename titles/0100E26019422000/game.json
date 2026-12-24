@@ -1,0 +1,23 @@
+{
+ "id": "0100E26019422000",
+ "name": "ONI : Road to be the Mightiest Oni",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20230309",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "FB152FB431677E62",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "max skill",
+    "max skill off",
+    "max kazemaru stamina",
+    "max kazemaru stamina off",
+    "extract 500 and deafeat 1000 enemies after battle",
+    "extract 500 and deafeat 1000 enemies after battle off"
+   ]
+  }
+ ]
+}

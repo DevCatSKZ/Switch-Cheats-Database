@@ -1,0 +1,20 @@
+{
+ "id": "0100E5E012744000",
+ "name": "Micro Pico Racers",
+ "publisher": "Zerouno Games",
+ "released": "20200924",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9889BEA1EAA23C42",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Nitro (Hold X)",
+    "Always 1st",
+    "Time Stop"
+   ]
+  }
+ ]
+}

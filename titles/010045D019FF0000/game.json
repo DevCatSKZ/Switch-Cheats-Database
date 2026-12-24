@@ -1,0 +1,25 @@
+{
+ "id": "010045D019FF0000",
+ "name": "Arcade Archives THE NEWZEALAND STORY",
+ "publisher": "HAMSTER",
+ "released": "20230126",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "29CE3C79D6826F72",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Lives",
+    "Inf.Time",
+    "Invincibility",
+    "Always EXTEND",
+    "Select Weapon(1=Arrows,2=Bombs,4=Flames,8=Laser)",
+    "Select Stage(0=1,13=Last)",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "0100ABC02450C000",
+ "name": "BEFORE I GO",
+ "publisher": "J's Labratory",
+ "released": "20260413",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "D0C2411A80E45FEF",
+   "version": "1.1.0",
+   "cheats": 27,
+   "credits": "BEFORE I GO 1.1.0 TID: 0100ABC02450C000 BID: D0C2411A80E45FEF",
+   "names": [
+    "PlayerPersistentData MaxHealth 10",
+    "PlayerPersistentData MaxEnergy 10",
+    "PlayerPersistentData Money 1m",
+    "PlayerPersistentData Crystal 1m",
+    "PlayerAbilityData bChargedAttack",
+    "Player mVelocity.y",
+    "Player Health 10",
+    "Player Energy 10",
+    "Player bCheatInvincible",
+    "Player bCheatInvincible off",
+    "Player bCheatInfiniteEnergy",
+    "Player bCheatInfiniteEnergy off",
+    "Restore Code (Use after unchecking any cheats below)",
+    "Moon Jump (Hold B to moon jump)",
+    "Damage Multiplier x2",
+    "Damage Multiplier x4",
+    "Damage Multiplier x8",
+    "Damage Multiplier x16",
+    "Damage Multiplier x31",
+    "invincible",
+    "inf HP",
+    "inf Energy",
+    "Money x2",
+    "Money x4",
+    "Money x8",
+    "Money x16",
+    "Money x20"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "id": "01006A800016E000",
+ "name": "Super Smash Bros. Ultimate",
+ "publisher": "Nintendo",
+ "released": "20181207",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "730C2141EEBF9885",
+   "version": "13.0.3",
+   "cheats": 21,
+   "credits": "xtatso & @zzpong",
+   "names": [
+    "1P Invincible",
+    "OFF 1P Invincible",
+    "Boss No Move",
+    "CPU No Move",
+    "OFF CPU No Move",
+    "OHK",
+    "OFF OHK",
+    "Movement Normal",
+    "Movement x1.25",
+    "Movement x1.5",
+    "Movement x1.75",
+    "Movement x2",
+    "Jump Normal",
+    "Jump x1.25",
+    "Jump x1.5",
+    "Jump x1.75",
+    "Jump x2",
+    "999.0 DMG",
+    "OFF 999.0 DMG",
+    "999999D Money",
+    "OFF 999999D Money"
+   ]
+  },
+  {
+   "id": "CBD5A9B56EA859BA",
+   "version": "13.0.2",
+   "cheats": 25,
+   "credits": "Panda",
+   "names": [
+    "1p invincible",
+    "1p invincible off",
+    "cpu no move",
+    "cpu no move off",
+    "hitkill on",
+    "hitkill off",
+    "run+speed normal",
+    "run+speed 1.25x",
+    "run+speed 1.5x",
+    "run+speed 1.75x",
+    "run+speed 2x",
+    "jump up normal",
+    "jump up 1.25x",
+    "jump up 1.5x",
+    "jump up 1.75x",
+    "jump up 2x",
+    "999.0 damager on",
+    "999.0 damager off",
+    "GOD MODE ON",
+    "GOD MODE OFF",
+    "1 HIT KILL ON",
+    "1 HIT KILL OFF",
+    "999999D MONEY ON",
+    "999999D MONEY OFF",
+    "boss no move"
+   ]
+  },
+  {
+   "id": "B9B166DF1DB90BAF",
+   "version": "13.0.1",
+   "cheats": 22,
+   "credits": "Jasonclarke1986 | Avassalador",
+   "names": [
+    "120 FPS (Emulator)",
+    "Default 60 FPS",
+    "30 FPS",
+    "1p invincible",
+    "1p invincible off",
+    "cpu no move",
+    "cpu no move off",
+    "hitkill on",
+    "hitkill off",
+    "run+speed normal",
+    "run+speed 1.25x",
+    "run+speed 1.5x",
+    "run+speed 1.75x",
+    "run+speed 2x",
+    "jump up normal",
+    "jump up 1.25x",
+    "jump up 1.5x",
+    "jump up 1.75x",
+    "jump up 2x",
+    "999.0 damager on",
+    "999.0 damager off",
+    "999.0 damage on"
+   ]
+  },
+  {
+   "id": "2EF410F4D4D2D279",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Always Bowser",
+    "Inf. Hp",
+    "Giga Bowser",
+    "Master Hand"
+   ]
+  },
+  {
+   "id": "4590C9BB2C530754",
+   "version": "1.12.0",
+   "cheats": 16,
+   "credits": "Reclaimer Shawn",
+   "names": [
+    "Player 3 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Starting HP",
+    "Player 7 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Starting HP",
+    "Player 1 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Starting HP",
+    "Player 8 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Starting HP",
+    "Player 2 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Starting HP",
+    "Player 4 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Starting HP",
+    "Player 6 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Starting HP",
+    "Player 5 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Starting HP",
+    "Player 1 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
+    "Player 2 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
+    "Player 3 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
+    "Player 4 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
+    "Player 5 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
+    "Player 6 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
+    "Player 7 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
+    "Player 8 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star"
+   ]
+  },
+  {
+   "id": "06646FDDD47A619F",
+   "version": null,
+   "cheats": 3,
+   "credits": "xtatu",
+   "names": [
+    "hit kill",
+    "hit kill off",
+    "all cpu no move"
+   ]
+  },
+  {
+   "id": "1B4270CED2653872",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Have x255 Stocks"
+   ]
+  },
+  {
+   "id": "343D891A4BCF0684",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9.999.999 Gold",
+    "9.999.999 Sp"
+   ]
+  },
+  {
+   "id": "3EAE0063B12FD81E",
+   "version": null,
+   "cheats": 10,
+   "credits": "Mike35",
+   "names": [
+    "1P Invincible",
+    "Boss No Move",
+    "CPU No Move",
+    "Movement x2",
+    "Jump x2",
+    "999.0 DMG",
+    "999999D Money",
+    "999.999.999 Gold",
+    "999.999.999 Spirit Points",
+    "P1 0% damage(ZL+down)"
+   ]
+  },
+  {
+   "id": "4A3F8ED7DCCE3AD4",
+   "version": null,
+   "cheats": 8,
+   "credits": "xtatu",
+   "names": [
+    "cpu no move",
+    "boss no move",
+    "All Players Instant KO",
+    "jump up +run speed normal",
+    "jump up+run speed 2x",
+    "jump up+run speed 3x",
+    "jump up+run speed 5x",
+    "1p invicible"
+   ]
+  },
+  {
+   "id": "77104350C9768709",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "120 FPS (Emulator)",
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "7A77E0D95E57814C",
+   "version": null,
+   "cheats": 13,
+   "credits": "James12",
+   "names": [
+    "cpu no move",
+    "boss no move",
+    "1p invicible",
+    "hit kill",
+    "hit kill off",
+    "2hit Sandbag's",
+    "all cpu no move",
+    "speed move normal",
+    "speed move 2x",
+    "speed move 3x",
+    "jump+run up normal",
+    "jump+run up 2x",
+    "jump+run up 3x"
+   ]
+  },
+  {
+   "id": "875F34E0D735B604",
+   "version": null,
+   "cheats": 19,
+   "credits": "xtatu",
+   "names": [
+    "hit range normal",
+    "hit range 2x",
+    "hit range 10x",
+    "hit range 30x",
+    "invincible R pad throw off+hit kill+disable invicible",
+    "all cpu no move",
+    "speed move normal",
+    "speed move 2x",
+    "speed move 3x",
+    "jump+run up normal",
+    "jump+run up 2x",
+    "jump+run up 3x",
+    "hit kill",
+    "hit kill off",
+    "all cpu no move",
+    "hit rangex30",
+    "hit range2x",
+    "hit range10x",
+    "all cpu no move"
+   ]
+  },
+  {
+   "id": "9825A8B3C3904A82",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "cpu no move",
+    "cpu boss no move",
+    "1p invincible",
+    "hit kill",
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "9FE4E3C363968930",
+   "version": null,
+   "cheats": 8,
+   "credits": "Patjenova version 7.0.0",
+   "names": [
+    "01# P1 0% damage(ZL+down",
+    "02# P2 999% damage(ZL+right)",
+    "03# P3 999% damage(ZL+Left)",
+    "04# P4 999% damage(ZL+UP)",
+    "05# P5 999% damage(ZR+down)",
+    "06# P6 999% damage(ZR+right)",
+    "07# P7 999% damage(ZR+Left)",
+    "08# P8 999% damage(ZR+UP)"
+   ]
+  },
+  {
+   "id": "B0CB5479F051741A",
+   "version": null,
+   "cheats": 9,
+   "credits": "xtatu",
+   "names": [
+    "hit kill both",
+    "hit kill both off",
+    "no move cpu",
+    "no move cpuoff",
+    "all boss no move attack",
+    "all boss no move attack off",
+    "all boss no move attack off",
+    "no move cpuoff",
+    "no move cpu off"
+   ]
+  },
+  {
+   "id": "D45361E905C9E3C1",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "01# P1 0% damage(ZL+down)",
+    "02# P2 999% damage(ZL+right)",
+    "03# P3 999% damage(ZL+Left)",
+    "04# P4 999% damage(ZL+UP)",
+    "05# P5 999% damage(ZR+down)",
+    "06# P6 999% damage(ZR+right)",
+    "07# P7 999% damage(ZR+Left)",
+    "08# P8 999% damage(ZR+UP)",
+    "01# P1 0% damage(ZL+down",
+    "Inf. Hp",
+    "Master Hand",
+    "Giga Bowser"
+   ]
+  },
+  {
+   "id": "FD471EB458C915E7",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "9.999.999 Gold",
+    "9.999.999 Sp",
+    "999.999.999 Spirit Points",
+    "999.999.999 Gold"
+   ]
+  }
+ ]
+}

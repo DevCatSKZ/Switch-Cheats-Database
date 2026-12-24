@@ -1,0 +1,22 @@
+{
+ "id": "010082D014B98000",
+ "name": "Wife Quest",
+ "publisher": "eastasiasoft",
+ "released": "20220316",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9B33414BF1F4504C",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

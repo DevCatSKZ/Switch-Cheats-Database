@@ -1,0 +1,29 @@
+{
+ "id": "010026A018DE2000",
+ "name": "BIOMORPH",
+ "publisher": "Lucid Dreams Studio",
+ "released": "20250403",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "192508361C1481E6",
+   "version": "2.0.27545",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Life is the largest",
+    "Maximum ammunition",
+    "turn off startup",
+    " moonjump (may moonjump boss)",
+    "hp",
+    "ammo",
+    "Off enable",
+    "kill player mod",
+    "hp full  ohk",
+    "Off enable",
+    "value read"
+   ]
+  }
+ ]
+}

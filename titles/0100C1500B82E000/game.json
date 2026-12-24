@@ -1,0 +1,20 @@
+{
+ "id": "0100C1500B82E000",
+ "name": "The World Ends with You®: Final Remix",
+ "publisher": "Nintendo",
+ "released": "20181012",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "2A5408063198B646",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "100 Percent Sync",
+    "50 Base PP",
+    "500 Hits"
+   ]
+  }
+ ]
+}

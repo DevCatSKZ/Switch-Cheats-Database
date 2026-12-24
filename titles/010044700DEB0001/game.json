@@ -1,0 +1,40 @@
+{
+ "id": "010044700DEB0001",
+ "name": "Assassin’s Creed®: The Rebel Collection - Assassin’s Creed Rogue",
+ "publisher": "Ubisoft",
+ "released": null,
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "3DEF0E36AA8C6592",
+   "version": "1.0.1",
+   "cheats": 23,
+   "credits": "patjenova version 1.0.1 fix test",
+   "names": [
+    "01# Inf Health",
+    "02# Inf Air",
+    "03# inf schip health",
+    "Infinite / Max Health",
+    "Infinite/Max Money",
+    "Infinite Pistol Ammo",
+    "Infinite Smoke Bombs",
+    "Infinite Metal",
+    "Infinite Wood",
+    "Infinite Rock",
+    "Infinite Cloth",
+    "Infinite Tobacco",
+    "Infinite Berserk Darts",
+    "Infinite Sleep Darts",
+    "Infinite Ship Health",
+    "No Reload Pistol",
+    "Infinite Heavy Shot",
+    "Infinite Burning Oil Barrels",
+    "Infinite Rope Darts",
+    "30 fps (default)",
+    "60 fps",
+    "Infinite Ship Health",
+    "03# inf ship health"
+   ]
+  }
+ ]
+}

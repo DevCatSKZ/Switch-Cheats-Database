@@ -1,0 +1,40 @@
+{
+ "id": "0100549008C9C000",
+ "name": "Mages of Mystralia",
+ "publisher": "Borealys Games",
+ "released": "20190129",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DE32B7731B63FE48",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Mana unlimited",
+    "Infinite Health ON",
+    "Infinite Health OFF",
+    "Infinite Mana ON",
+    "Infinite Mana OFF"
+   ]
+  },
+  {
+   "id": "876049D0D3D7CA4A",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Infinite Health ON",
+    "Infinite Health OFF",
+    "Infinite Mana ON",
+    "Infinite Mana OFF",
+    "Infinite Health ON",
+    "Infinite Health OFF",
+    "Infinite Mana ON",
+    "Infinite Mana OFF"
+   ]
+  }
+ ]
+}

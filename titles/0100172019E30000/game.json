@@ -1,0 +1,21 @@
+{
+ "id": "0100172019E30000",
+ "name": "Sandream",
+ "publisher": "BluSped Studio",
+ "released": "20230706",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4A9EDFE956105B58",
+   "version": "1.178",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Moon Jump",
+    "Walk through Walls (Hold:ZL)",
+    "Speed Up"
+   ]
+  }
+ ]
+}

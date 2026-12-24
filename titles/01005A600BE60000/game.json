@@ -1,0 +1,20 @@
+{
+ "id": "01005A600BE60000",
+ "name": "Fall of Light: Darkest Edition",
+ "publisher": "Digerati",
+ "released": "20180830",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4FE377F89A528A42",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "light",
+    "life",
+    "stamina"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "010058F01DF8C000",
+ "name": "Funko Fusion",
+ "publisher": "10:10 Games",
+ "released": "20241206",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F0787926C4CFF8F1",
+   "version": "2.4.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "max money",
+    "max money off",
+    "hold ZL for max hp",
+    "max stamina",
+    "max stamina off",
+    "coin 900000",
+    "coin 900000 off",
+    "free use off",
+    "free use all",
+    "free use multi only",
+    "hp read",
+    "timer read"
+   ]
+  }
+ ]
+}

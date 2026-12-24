@@ -1,0 +1,31 @@
+{
+ "id": "01002FA00DE72000",
+ "name": "BDSM: Big Drunk Satanic Massacre",
+ "publisher": "Big Way",
+ "released": "20191010",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7DCD7A8BB4D3DE46",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Ammo",
+    "Inf Health",
+    "all Wiki Items Unlocked",
+    "Upgrade Points x99"
+   ]
+  },
+  {
+   "id": "B51ED813DDD61748",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Ammo",
+    "Inf Health"
+   ]
+  }
+ ]
+}

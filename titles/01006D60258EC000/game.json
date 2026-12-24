@@ -1,0 +1,35 @@
+{
+ "id": "01006D60258EC000",
+ "name": "Ariana and the Elder Codex",
+ "publisher": "Idea Factory",
+ "released": "20260324",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "73140E0A9688F3E8",
+   "version": "1.0.1",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "master code",
+    "invincible",
+    "hp",
+    "skill ncd",
+    "jump inf",
+    "equip points inf",
+    "crystal 1M",
+    "challenge time freeze",
+    "Enemy instance stun",
+    "exp x4",
+    "exp x16",
+    "speed x1.5",
+    "speed x2",
+    "stun x3",
+    "stun in 1 hit",
+    "damage x3",
+    "damage x5",
+    "ohk"
+   ]
+  }
+ ]
+}

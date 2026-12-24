@@ -1,0 +1,18 @@
+{
+ "id": "01000B600F918000",
+ "name": "Aeon Must Die!",
+ "publisher": "Focus Entertainment",
+ "released": "20211014",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "10AC397225817D31",
+   "version": "1.0.2",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Invincible (Keep temperture stable)"
+   ]
+  }
+ ]
+}

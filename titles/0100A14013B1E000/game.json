@@ -1,0 +1,18 @@
+{
+ "id": "0100A14013B1E000",
+ "name": "Doug Hates His Job",
+ "publisher": "Super Villain Games",
+ "released": "20210305",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "B99305304DF99C41",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Invulnerable in beat em up section"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "01006BD001E06000",
+ "name": "Minecraft: Nintendo Switch Edition",
+ "publisher": "Mojang",
+ "released": "20170511",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5176E298CDD82227",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS",
+    "fly"
+   ]
+  }
+ ]
+}

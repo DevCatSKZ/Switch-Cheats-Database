@@ -1,0 +1,32 @@
+{
+ "id": "0100DC701A388000",
+ "name": "THE KING OF FIGHTERS XIII GLOBAL MATCH",
+ "publisher": "SNK",
+ "released": "20231116",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8C3704DA8ED39372",
+   "version": "1.0.2",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "HP does not decrease",
+    "Energy tank always full",
+    "Speed Gauge is always full",
+    "P1",
+    "hp 100%",
+    "guard 100%",
+    "bar1 100%",
+    "bar2 100%",
+    "count 3",
+    "P2",
+    "hp 10%",
+    "guard 1%",
+    "bar1 0%",
+    "bar2 0%",
+    "count 0"
+   ]
+  }
+ ]
+}

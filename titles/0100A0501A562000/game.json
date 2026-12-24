@@ -1,0 +1,20 @@
+{
+ "id": "0100A0501A562000",
+ "name": "S.O.L Search of Light",
+ "publisher": "Firenut",
+ "released": "20240425",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5B598A17FF42F3A9",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Inf Tears"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "010013C010C5C000",
+ "name": "Banner of the Maid",
+ "publisher": "2P Games",
+ "released": "20200812",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "1D054498CF18F143",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "money",
+    "我方士气4倍",
+    "我方HP不减",
+    "HP不减关闭",
+    "消耗道具不减",
+    "英勇攻击无限次使用（敌我通用）",
+    "士气倍率还原",
+    "武器耐久不减",
+    "我方士气2倍",
+    "英勇攻击无限次使用 关闭"
+   ]
+  },
+  {
+   "id": "435CC4987292944F",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "消耗道具不减",
+    "士气倍率还原",
+    "武器耐久不减",
+    "HP不减关闭",
+    "英勇攻击无限次使用（敌我通用）",
+    "我方士气2倍",
+    "我方HP不减",
+    "英勇攻击无限次使用 关闭",
+    "我方士气4倍"
+   ]
+  },
+  {
+   "id": "A8EC2A50DFFAF94F",
+   "version": null,
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "Restore / OFF",
+    "Weapon Durability No Decrease",
+    "Consumable Items No Decrease",
+    "Allied HP No Decrease",
+    "Unlimited Heroic Attack - Allies and Enemies",
+    "Allied Morale x2",
+    "Allied Morale x4",
+    "Allied EXP x2",
+    "Allied EXP x4",
+    "Allied EXP x8",
+    "Allied EXP x32",
+    "Allied EXP x64",
+    "Shopping Money No Decrease",
+    "EXP x2 - Alternate",
+    "EXP x4 - Alternate",
+    "EXP x8 - Alternate",
+    "EXP x16 - Alternate",
+    "EXP Fixed 100",
+    "Weapon No Decrease - Alternate",
+    "Item No Decrease - Alternate",
+    "Reputation Gain x16",
+    "Reputation Gain x64"
+   ]
+  }
+ ]
+}

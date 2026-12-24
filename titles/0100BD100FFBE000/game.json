@@ -1,0 +1,116 @@
+{
+ "id": "0100BD100FFBE000",
+ "name": "STAR WARS™ Episode I Racer",
+ "publisher": "Aspyr",
+ "released": "20200623",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "425007690F14DCB7",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Lap 4 Timer 00:00",
+    "Lap 3 Timer 00:00",
+    "Press D-Pad Right for Final Lap 5/5",
+    "Press R-Stick to access Debug Menu",
+    "Lap 2 Timer 00:00",
+    "Lap 5 Timer 00:00",
+    "Max Truguts",
+    "Lap 1 Timer 00:00",
+    "Unlock All Pod Racers",
+    "Press L-Stick for Final Lap 3/3",
+    "Always First Place",
+    "All Races Completed",
+    "Press D-Pad Left for Final Lap 4/4"
+   ]
+  },
+  {
+   "id": "4E91E35363A552D2",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Unlock All Pod Racers",
+    "Press R-stick to Access Debug Menu",
+    "Inf. Truguts 999999",
+    "All Races Completed",
+    "Always 1st Place",
+    "Lap 2 Timer 00:00",
+    "Press D-Pad Right for Final Lap 5/5",
+    "Infinite Truguts 99999",
+    "Lap 4 Timer 00:00",
+    "Lap 1 Timer 00:00",
+    "Lap 3 Timer 00:00",
+    "Press L-Stick for Final Lap 3/3",
+    "Press D-Pad Left for Final Lap 4/4",
+    "Lap 5 Timer 00:00",
+    "Always First Place",
+    "Max Truguts"
+   ]
+  },
+  {
+   "id": "6B81A9A7D4D34552",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Lap 3 Timer 00:00",
+    "Lap 5 Timer 00:00",
+    "Lap 4 Timer 00:00",
+    "Always First Place",
+    "Press D-Pad Right for Final Lap 5/5",
+    "Unlock All Pod Racers",
+    "All Races Completed",
+    "Lap 2 Timer 00:00",
+    "Lap 1 Timer 00:00",
+    "Press L-Stick for Final Lap 3/3",
+    "Max Truguts",
+    "Press D-Pad Left for Final Lap 4/4"
+   ]
+  },
+  {
+   "id": "C695BB70759D44C6",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Press R-Stick to access Debug Menu",
+    "Always First Place",
+    "Lap 5 Timer 00:00",
+    "Press L-Stick for Final Lap 3/3",
+    "Lap 1 Timer 00:00",
+    "Lap 2 Timer 00:00",
+    "Max Truguts",
+    "Lap 3 Timer 00:00",
+    "Press D-Pad Left for Final Lap 4/4",
+    "Unlock All Pod Racers",
+    "All Races Completed",
+    "Press D-Pad Right for Final Lap 5/5",
+    "Lap 4 Timer 00:00"
+   ]
+  },
+  {
+   "id": "D52E6079456D9E2A",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Press R-Stick to access Debug Menu",
+    "Always First Place",
+    "Max Truguts",
+    "Unlock All Pod Racers",
+    "All Races Completed",
+    "Lap 1 Timer 00:00",
+    "Lap 2 Timer 00:00",
+    "Lap 3 Timer 00:00",
+    "Lap 4 Timer 00:00",
+    "Lap 5 Timer 00:00",
+    "Press L-Stick for Final Lap 3/3",
+    "Press D-Pad Left for Final Lap 4/4",
+    "Press D-Pad Right for Final Lap 5/5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "0100FD101186C000",
+ "name": "Life is Strange 2",
+ "publisher": "Square Enix Europe LTD",
+ "released": "20230202",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "BF0088C59D7E97C0",
+   "version": "1.1.0",
+   "cheats": 22,
+   "credits": null,
+   "names": [
+    "coin",
+    "Default RRS 80%",
+    "RRS 100%",
+    "Default Filtering Type-1 (Simple Bilinear)",
+    "Filtering Type-5 (Gaussian)",
+    "AA Method OFF",
+    "AA Method FXAA",
+    "Default AA Method TAA",
+    "Default Disable TAAU",
+    "Default Enable TAAU",
+    "AA Off",
+    "AA Very Low",
+    "AA Low",
+    "Default AA Medium",
+    "AA High",
+    "AA Very High",
+    "AA Max",
+    "SSAO Off",
+    "Default Anisotropic Filtering Off",
+    "Anisotropic Filtering 4x",
+    "Anisotropic Filtering 8x",
+    "Anisotropic Filtering 16x"
+   ]
+  }
+ ]
+}

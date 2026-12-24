@@ -1,0 +1,23 @@
+{
+ "id": "01005CA019E58000",
+ "name": "Nightmare Reaper",
+ "publisher": "Feardemic",
+ "released": "20230518",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "D1FCDF23E22F3F39",
+   "version": "1.01",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "coin x16",
+    "coin 10000",
+    "ammo no dec",
+    "no reload",
+    "hp no dec",
+    "Off enable"
+   ]
+  }
+ ]
+}

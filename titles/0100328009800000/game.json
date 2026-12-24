@@ -1,0 +1,22 @@
+{
+ "id": "0100328009800000",
+ "name": "Arcade Archives EXCITEBIKE",
+ "publisher": "HAMSTER",
+ "released": "20180921",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8A1BDE094FFFB53C",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Time Stop",
+    "No Overheat",
+    "Speed Up (B)",
+    "No Fall",
+    "Moon Jump (ZL)"
+   ]
+  }
+ ]
+}

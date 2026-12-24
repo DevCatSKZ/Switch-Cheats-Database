@@ -1,0 +1,19 @@
+{
+ "id": "01006C301B7C2000",
+ "name": "Dr. Fetus' Mean Meat Machine",
+ "publisher": "Headup Games",
+ "released": "20230622",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "E40E3190323908B9",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    " no down",
+    " freeze time"
+   ]
+  }
+ ]
+}

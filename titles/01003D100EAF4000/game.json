@@ -1,0 +1,19 @@
+{
+ "id": "01003D100EAF4000",
+ "name": "鷹の爪VSハエの羽団",
+ "publisher": "MoonGlass",
+ "released": "20191031",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "56B2E6241792D94E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "010035A0044E8000",
+ "name": "JYDGE",
+ "publisher": "10tons",
+ "released": "20171019",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8728EFBC0732AA2F",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Credits Collected after battle by jhmiller",
+    "No Reload by jhmiller",
+    "Special by jhmiller"
+   ]
+  }
+ ]
+}

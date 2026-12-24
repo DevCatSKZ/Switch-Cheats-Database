@@ -1,0 +1,30 @@
+{
+ "id": "010064400B138000",
+ "name": "V-Rally 4",
+ "publisher": "Nacon",
+ "released": "20190306",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "EB8A679B5DDD0060",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Money MAX",
+    "60 FPS",
+    "Default 30 FPS",
+    "Money"
+   ]
+  },
+  {
+   "id": "C07B867928055E3D",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money"
+   ]
+  }
+ ]
+}

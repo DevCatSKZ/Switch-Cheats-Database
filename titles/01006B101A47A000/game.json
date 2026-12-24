@@ -1,0 +1,21 @@
+{
+ "id": "01006B101A47A000",
+ "name": "The Legend of Steel Empire",
+ "publisher": "ININ Games",
+ "released": "20240123",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D1C82B352237578D",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "inf vital",
+    "lives",
+    "bombs",
+    "max weapon lv"
+   ]
+  }
+ ]
+}

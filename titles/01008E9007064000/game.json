@@ -1,0 +1,72 @@
+{
+ "id": "01008E9007064000",
+ "name": "WorldNeverland - Elnea Kingdom",
+ "publisher": "althi",
+ "released": "20180315",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "28E19D6F448E5046",
+   "version": "1.5.6",
+   "cheats": 6,
+   "credits": "Eiffel2018",
+   "names": [
+    "16x Exp earning rate",
+    "Invincible + One hit kill",
+    "16x Job/Explore/School Points earning rate",
+    "Invincible w/o One hit kill",
+    "Max Money",
+    "999 items"
+   ]
+  },
+  {
+   "id": "478010AD3501A94B",
+   "version": null,
+   "cheats": 6,
+   "credits": "Eiffell2018",
+   "names": [
+    "Max Money",
+    "999 items",
+    "16x Job/Explore/School Points earning rate",
+    "16x Exp earning rate",
+    "Invincible w/o One hit kill",
+    "Invincible + One hit kill"
+   ]
+  },
+  {
+   "id": "60550640FC4F7C4D",
+   "version": null,
+   "cheats": 5,
+   "credits": "tuatusmx",
+   "names": [
+    "Money Freeze (Bea never decreases)",
+    "16x Item Gain ONLY",
+    "16x Explore Points",
+    "16x EXP",
+    "16x Job/School Points"
+   ]
+  },
+  {
+   "id": "6D89B45F36F95A4D",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money 9.999.999"
+   ]
+  },
+  {
+   "id": "A07AEF606B787740",
+   "version": null,
+   "cheats": 5,
+   "credits": "tuatusmx",
+   "names": [
+    "Money Freeze (Bea never decreases)",
+    "16x Item Gain ONLY",
+    "16x Explore Points",
+    "16x EXP",
+    "16x Job/School Points"
+   ]
+  }
+ ]
+}

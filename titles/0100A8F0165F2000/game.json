@@ -1,0 +1,23 @@
+{
+ "id": "0100A8F0165F2000",
+ "name": "Headland",
+ "publisher": "Northplay",
+ "released": "20220113",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "6B85214AE4DA299F",
+   "version": "1.2.1",
+   "cheats": 6,
+   "credits": "Headland v1.2.1(v65536) TID=0100A8F0165F2000 BID=6B85214AE4DA299F ",
+   "names": [
+    "Created by Eiffel2018, enjoy!",
+    "500% Experience",
+    "500% Resource and Count",
+    "Resource never decrease",
+    "Invincible (Not suggest)",
+    "Created by Eiffel2018, enjoy!"
+   ]
+  }
+ ]
+}

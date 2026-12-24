@@ -1,0 +1,20 @@
+{
+ "id": "0100553006F36000",
+ "name": "ワンピース 海賊無双３ デラックスエディション",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20171221",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "38C57174E8CB6A34",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "HITANYWHERE ALL",
+    "HIT RANGE 30X",
+    "HITANYWHERE ALL"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "010034500641A000",
+ "name": "Attack on Titan 2: Final Battle (US version) - Retail Only",
+ "publisher": "KOEI TECMO AMERICA",
+ "released": "20180320",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "586EA519C1CDFAE7",
+   "version": "1.0.14",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "9999999 money",
+    "01 Material 999",
+    "02 Material 999",
+    "03 Material 999",
+    "04 Material 999",
+    "05 materials 999",
+    "06 materials 999",
+    "5 health",
+    "5 blade",
+    "5 gas",
+    "5 flash",
+    "60 FPS",
+    "Default 30 FPS",
+    "03 Material 999",
+    "04 Material 999"
+   ]
+  },
+  {
+   "id": "81CDD5AA269F3505",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "SNK 9999999 money (tout)",
+    "SNK 9999999 money (tout 2)",
+    "life pils",
+    "elimination 999"
+   ]
+  }
+ ]
+}

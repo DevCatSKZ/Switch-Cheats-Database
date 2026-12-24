@@ -1,0 +1,19 @@
+{
+ "id": "010083201F234000",
+ "name": "Hollow Cocoon",
+ "publisher": "Regista",
+ "released": "20240725",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "F5B039D1056DD92B",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "some items 99"
+   ]
+  }
+ ]
+}

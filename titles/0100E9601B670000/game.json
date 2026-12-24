@@ -1,0 +1,24 @@
+{
+ "id": "0100E9601B670000",
+ "name": "Slasher - Sword RPG Impact Simulator",
+ "publisher": "GOGAME CONSOLE PUBLISHER",
+ "released": "20230525",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "9504B605D23106E8",
+   "version": "0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max Stamina",
+    "Inf Stamina",
+    "Inf HP",
+    "Speed Up",
+    "Dash Speed Up",
+    "Moon Jump",
+    "Max Gold"
+   ]
+  }
+ ]
+}

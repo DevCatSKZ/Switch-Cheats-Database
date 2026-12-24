@@ -1,0 +1,29 @@
+{
+ "id": "01007A5018178000",
+ "name": "Dust & Neon",
+ "publisher": "Rogue Games",
+ "released": "20230216",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8072ABFF51FA1156",
+   "version": "1.1.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "HP Inf",
+    "HP Inf Off",
+    "Ammo Inf",
+    "Ammo Inf Off",
+    "Coins and Cores No Decrease",
+    "Coins No Decrease Off",
+    "Cores No Decrease Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Cores x4",
+    "Cores x4 Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

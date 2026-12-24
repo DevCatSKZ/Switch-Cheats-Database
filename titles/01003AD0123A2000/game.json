@@ -1,0 +1,19 @@
+{
+ "id": "01003AD0123A2000",
+ "name": "Good Night, Knight",
+ "publisher": "QubicGames",
+ "released": "20210402",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AFE32BEDBD98F691",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "enemies no attack on",
+    "enemies no attack off"
+   ]
+  }
+ ]
+}

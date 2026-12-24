@@ -1,0 +1,21 @@
+{
+ "id": "0100DF2019B1E000",
+ "name": "Schildmaid MX",
+ "publisher": "eastasiasoft",
+ "released": "20251126",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B254644E837395B7",
+   "version": "3.0.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ship no dec",
+    "level 8",
+    "DC"
+   ]
+  }
+ ]
+}

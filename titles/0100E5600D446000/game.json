@@ -1,0 +1,66 @@
+{
+ "id": "0100E5600D446000",
+ "name": "Ni no Kuni: Wrath of the White Witch",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20190920",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "C32B29CB5FBA96D9",
+   "version": "1.0.2",
+   "cheats": 29,
+   "credits": null,
+   "names": [
+    "01# inf Money",
+    "02# inf Casino coins",
+    "03# inf HP",
+    "04# inf MP",
+    "05# Max Xp",
+    "06# Max Attributes",
+    "Ultrawidescreen 21:9",
+    "Add Stamp Cards with minus",
+    "Max Money 99 999 999",
+    "Max Casino coins 999 999",
+    "oliver inf HP",
+    "oliver inf MP",
+    "Max Xp oliver add level 1 for battle",
+    "60 FPS (Must be enabled at boot)",
+    "60 FPS",
+    "Max Physic. Atk",
+    "Max Magic. Atk",
+    "Max Evades",
+    "Money/Duit",
+    "Lvl Up After Battle Always",
+    "Inf HP",
+    "Inf MP",
+    "Inf Money (deact before access FF&CC)",
+    "God Mode Oliver (deact before access FF&CC)",
+    "Inf Magic Oliver (deact before access FF&CC)",
+    "God Mode Esther (deact before access FF&CC)",
+    "Inf Magic Esther (deact before access FF&CC)",
+    "God Mode Swaine (deact before access FF&CC)",
+    "Inf Magic Swaine (deact before access FF&CC)"
+   ]
+  },
+  {
+   "id": "45F10C499223A9E4",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Money",
+    "99999999 Gold",
+    "Inf HP (God Mode)",
+    "Lvl Up After Battle",
+    "Max HP",
+    "Max MP",
+    "Max Phy Atk",
+    "Max Phy Def",
+    "Max Mag Atk",
+    "Max Mag Def",
+    "Max Evade",
+    "Max Hit Rate"
+   ]
+  }
+ ]
+}

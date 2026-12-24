@@ -1,0 +1,39 @@
+{
+ "id": "01006CF00CF60000",
+ "name": "NARUTO SHIPPUDEN™: Ultimate Ninja® STORM 4 ROAD TO BORUTO",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20200424",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "D3016FC0C0402DFB",
+   "version": "1.1.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Inf Money",
+    "02# Inf Time",
+    "03# P1 Inf HP",
+    "04# P1 Inf Chakra",
+    "05# ZL Inf Avatar",
+    "06# P2 instant dead (press R stick)"
+   ]
+  },
+  {
+   "id": "FC2D8E44186E60C3",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "money",
+    "02# Inf Time",
+    "03# P1 Inf HP",
+    "04# P1 Inf Chakra",
+    "05# ZL Inf Avatar",
+    "06# P2 instant dead (press R stick)",
+    "03# P1 Inf HP",
+    "01#money"
+   ]
+  }
+ ]
+}

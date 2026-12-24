@@ -1,0 +1,38 @@
+{
+ "id": "01007D101CF18000",
+ "name": "Edge of Sanity",
+ "publisher": "Daedalic Entertainment",
+ "released": "20240913",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "ACB1249491DD1AE9",
+   "version": "1.1.9",
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "master code",
+    "set up",
+    "hp inf",
+    "stamina inf",
+    "lamp fuel inf",
+    "no stress",
+    "items clone TomSwitch note1",
+    "weapon use inf note2",
+    "stealth note3",
+    "speed x2",
+    "speed x3",
+    "quicker kill",
+    "notes",
+    "note 1 credit to TomSwitch",
+    "Drop and pick up",
+    "note 2",
+    "only weapons",
+    "note 3",
+    "close up to worms creature still get hit",
+    "notes end",
+    "master code"
+   ]
+  }
+ ]
+}

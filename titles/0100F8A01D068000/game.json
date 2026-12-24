@@ -1,0 +1,26 @@
+{
+ "id": "0100F8A01D068000",
+ "name": "英雄傳說 黎之軌跡 for Nintendo Switch",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": "20240229",
+ "regions": "HK",
+ "builds": [
+  {
+   "id": "6118AD617884C404",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "mira 1m",
+    "exp x2",
+    "qty 99",
+    " fill hp ep cp (everybody)",
+    "hero fill & ohk (free hand combat)",
+    "view hero fill (ZL)",
+    "crystal 1000",
+    "have 1",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "0100ADF0096F2000",
+ "name": "Samurai Aces for Nintendo Switch",
+ "publisher": "City Connection",
+ "released": "20180215",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "49CF469A110921E7",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power",
+    "P1 Infinite Bombs",
+    "P1 Infinite Lives",
+    "P1 Max Power",
+    "P2 Infinite Bombs",
+    "P2 Infinite Lives",
+    "P2 Max Power"
+   ]
+  }
+ ]
+}

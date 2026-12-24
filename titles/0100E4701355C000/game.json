@@ -1,0 +1,43 @@
+{
+ "id": "0100E4701355C000",
+ "name": "Sword of the Necromancer",
+ "publisher": "Grimorio of Games",
+ "released": "20210128",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "8486D9D7E525D331",
+   "version": "2.0.4",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "view stats to find pointers(+)",
+    "reset pointers",
+    "Pointer to buffer values (for info)",
+    "stm max 30",
+    "stm 30",
+    "hp max 28",
+    "hp 28",
+    "magic 23",
+    "swd 63",
+    "view stats to find pointers(+)",
+    "hack hp stm str magic"
+   ]
+  },
+  {
+   "id": "B4E61E315D54142F",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Max ATK",
+    "Inf HP",
+    "Max HP",
+    "Max ST",
+    "Max MAG",
+    "Inf ST",
+    "Max DEF"
+   ]
+  }
+ ]
+}

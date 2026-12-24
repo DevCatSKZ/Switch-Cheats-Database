@@ -1,0 +1,22 @@
+{
+ "id": "0100E1301FEDC000",
+ "name": "Under Defeat",
+ "publisher": "Clear River Games",
+ "released": "20250206",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1CC6E9FA89FF25A9",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "life no dec",
+    "bomb no dec",
+    "turn off asm cheats",
+    "life 3",
+    "bomb 3"
+   ]
+  }
+ ]
+}

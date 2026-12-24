@@ -1,0 +1,23 @@
+{
+ "id": "01001C601B8D8000",
+ "name": "マクロス -Shooting Insight-",
+ "publisher": "ブシロード",
+ "released": "20240314",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "8280E0827135CCD1",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Speed Up",
+    "Inf HP",
+    "Inf Assist Attack",
+    "Time Stop",
+    "Max Weapon Lv"
+   ]
+  }
+ ]
+}

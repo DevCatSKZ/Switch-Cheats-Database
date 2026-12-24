@@ -1,0 +1,55 @@
+{
+ "id": "0100375019B2E000",
+ "name": "The Mageseeker: A League of Legends Story™",
+ "publisher": "Riot Forge",
+ "released": "20230418",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "65DD0A8AC9E58CEB",
+   "version": "1.0.3",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "CharacterMovementSylas dashCooldown",
+    "CharacterControllerSylas _isInvincible",
+    "CharacterMovementSylas dashDistance",
+    "CharacterMovementSylas dashDuration",
+    "ScriptableCharacterStats _health",
+    "ScriptableCharacterStats _health",
+    "ScriptableCharacterStats _attackDamage",
+    "ScriptableCharacterStats _movementSpeed",
+    "CurrencyCollection _essences",
+    "CharacterControllerSylas _maxMana",
+    "CharacterControllerSylas _currentMana",
+    "PotionController _numberOfUsesRemaining",
+    "For info",
+    "IsInvincible",
+    "TakeDamageFrom",
+    "FixedUpdate",
+    "get_CopyCooldown",
+    "end"
+   ]
+  },
+  {
+   "id": "6BFE3AB84EE53B5E",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "№ 1. Invincible to player",
+    "№ 2. Movement speed 2x",
+    "№ 3. Dash No Cooldown",
+    "№ 4. Attack Power 5x",
+    "№ 5. Currency Received 5x",
+    "№ 6. Currency do not decrease",
+    "№ 7. Protion do not decrease",
+    "№ 8. Mana do not decrease",
+    "money max",
+    "hp full",
+    "ohk",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100E510143EC000",
+ "name": "Bloody Bunny, The Game",
+ "publisher": "QuantumPeaks",
+ "released": "20210311",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E69EDD44C3CD35DF",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

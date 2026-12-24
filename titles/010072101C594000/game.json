@@ -1,0 +1,23 @@
+{
+ "id": "010072101C594000",
+ "name": "Dungeonoid 2 Awakening",
+ "publisher": "eastasiasoft",
+ "released": "20240207",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A5F6A9D124B9E6D6",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "heart full",
+    "coin x16",
+    "Y full",
+    "X ready",
+    "time freeze",
+    "Off enable"
+   ]
+  }
+ ]
+}

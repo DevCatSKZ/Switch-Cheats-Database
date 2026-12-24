@@ -1,0 +1,26 @@
+{
+ "id": "01000BE0156B2000",
+ "name": "Nexomon",
+ "publisher": "PQube",
+ "released": "20210917",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "5AFEF0A8BCB47841",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Nexotraps x999",
+    "Golden Traps x999",
+    "Coins x999999",
+    "01# Inf Golden Traps",
+    "03# Inf Stamina",
+    "04# Inf Money",
+    "05# Walk Through Walls",
+    "06# Items X50",
+    "07# Exp Multiplier x4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010022700E7D6000",
+ "name": "FAR: Lone Sails",
+ "publisher": "Assemble Entertainment",
+ "released": "20190818",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "CE59C773211A1A49",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

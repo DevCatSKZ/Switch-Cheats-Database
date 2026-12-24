@@ -1,0 +1,33 @@
+{
+ "id": "0100CCC0153F6000",
+ "name": "Big Rumble Boxing: Creed Champions",
+ "publisher": "Survios",
+ "released": "20210903",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "995105D3E4E6C234",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "normal speed",
+    "slow speed 0.75x",
+    "slow speed 0.5x",
+    "freezes speed",
+    "Powerful Punch",
+    "01# P1 Inf Health",
+    "02# P1 Inf Super",
+    "03# P1 Inf Block",
+    "04# P2 No Health (ZR+Up)",
+    "05# P2 No Super (ZR+Right)",
+    "06# P2 No Block (ZR+Down)",
+    "3x speed",
+    "2x speed",
+    "1p to enemies invincible R pad",
+    "normal speed",
+    "slow speed 0.75x"
+   ]
+  }
+ ]
+}

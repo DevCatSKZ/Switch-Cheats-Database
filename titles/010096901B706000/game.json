@@ -1,0 +1,20 @@
+{
+ "id": "010096901B706000",
+ "name": "Adore",
+ "publisher": "QUByte Interactive",
+ "released": "20230803",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "079F4F1DBC05F1BC",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "hp full",
+    "Off enable",
+    "Inf HP"
+   ]
+  }
+ ]
+}

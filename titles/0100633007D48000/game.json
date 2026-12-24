@@ -1,0 +1,116 @@
+{
+ "id": "0100633007D48000",
+ "name": "Hollow Knight – Nintendo Switch 2 Edition",
+ "publisher": "Team Cherry",
+ "released": "20260205",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "FB968CFB649A5842",
+   "version": "1.4.3.2",
+   "cheats": 11,
+   "credits": "OSan",
+   "names": [
+    "Infinite HP",
+    "Infinite MP",
+    "Geo 999999",
+    "Invincible",
+    "Infinite Jump permanent after saved",
+    "576p Default Res for Handheld",
+    "720p Default Res for Docked",
+    "1080p Res",
+    "Infinite Health",
+    "Infinite Money",
+    "Infinite Soul"
+   ]
+  },
+  {
+   "id": "0F699E90D708D863",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "Currency/Resources",
+    "№ 1. Max Geo",
+    "Currency/Resources",
+    "Player Stats",
+    "№ 2. Infinite HP",
+    "№ 3. Max/Inf Soul",
+    "Player Stats",
+    "Inventory/Tools",
+    "№ 4. Complete All Maps",
+    "Inventory/Tools",
+    "Movement/Combat",
+    "№ 5. One Hit Kill",
+    "№ 6. Faster Walk Speed",
+    "№ 7. B Moonjump",
+    "№ 8. ZR Walk Through Walls",
+    "Movement/Combat"
+   ]
+  },
+  {
+   "id": "155C8506C654FB4D",
+   "version": null,
+   "cheats": 9,
+   "credits": "ZiT866",
+   "names": [
+    "Moon Jump",
+    "Walk through Walls (Hold ZR)",
+    "Infinite HP",
+    "Infinite MP",
+    "Geo 999999",
+    "Invincible",
+    "Infinite Jump permanent after saved",
+    "Speed Up",
+    "Walk through Walls (Hold ZR)"
+   ]
+  },
+  {
+   "id": "67A6793CBA7C71FE",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "Currency/Resources",
+    "№ 1. Max Geo",
+    "Currency/Resources",
+    "Player Stats",
+    "№ 2. Infinite HP",
+    "№ 3. Max/Inf Soul",
+    "Player Stats",
+    "Movement/Combat",
+    "№ 4. One Hit Kill",
+    "№ 5. Faster Walk Speed",
+    "№ 6. Moonjump",
+    "№ 7. Walk Through Walls",
+    "Movement/Combat"
+   ]
+  },
+  {
+   "id": "D1CEB177087BE472",
+   "version": null,
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "Currency/Resources",
+    "№ 1. Max Geo",
+    "Currency/Resources",
+    "Player Stats",
+    "№ 2. Infinite HP",
+    "№ 3. Max/Inf Soul",
+    "Player Stats",
+    "Inventory/Tools",
+    "Inventory/Tools",
+    "Movement/Combat",
+    "№ 5. One Hit Kill",
+    "№ 6. Faster Walk Speed",
+    "№ 7. Moonjump",
+    "№ 8. Walk Through Walls",
+    "Movement/Combat"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "010067F024F28000",
+ "name": "空之軌跡 the 1st 體驗版",
+ "publisher": "Clouded Leopard Entertainment",
+ "released": null,
+ "regions": "CN",
+ "builds": [
+  {
+   "id": "FBD3D1C7E433A2BB",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "crystals 5000",
+    "Off enable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "0100C8B00D2BE000",
+ "name": "Radical Rabbit Stew",
+ "publisher": "Pugstorm",
+ "released": "20200716",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3D23184747F25B4D",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Heart",
+    "Invincible",
+    "Speed Up"
+   ]
+  }
+ ]
+}

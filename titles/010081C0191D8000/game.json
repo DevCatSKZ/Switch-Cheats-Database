@@ -1,0 +1,31 @@
+{
+ "id": "010081C0191D8000",
+ "name": "Rune Factory 3 Special",
+ "publisher": "Marvelous Europe",
+ "released": "20230905",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "C2CFBA98AB20C0D7",
+   "version": "1.0.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "gold 1M",
+    "str 100",
+    "int 100",
+    "vit 100",
+    "hp max hack",
+    "rp max hack",
+    "slot 1 Executioner",
+    "slot 1 qty 1",
+    "slot 1 qty 15",
+    "slot 1-35 qty 15",
+    "normal time",
+    "slow time",
+    "hour",
+    "day"
+   ]
+  }
+ ]
+}

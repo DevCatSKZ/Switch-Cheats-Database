@@ -1,0 +1,27 @@
+{
+ "id": "0100CD6023C84000",
+ "name": "Achilles: Survivor",
+ "publisher": "Dark Point Games",
+ "released": "20251029",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "163585C5E3885A04",
+   "version": "1.0",
+   "cheats": 10,
+   "credits": "ake0908",
+   "names": [
+    "hp full",
+    "exp x10",
+    "resource 10000",
+    "power level 25 on upgrade",
+    "upgrade pts 10000",
+    "time x10",
+    "time div 10",
+    "Off enable",
+    " hp full",
+    " time x10"
+   ]
+  }
+ ]
+}

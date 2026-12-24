@@ -1,0 +1,21 @@
+{
+ "id": "010038B01D2CA000",
+ "name": "Dementium: The Ward",
+ "publisher": "Atooi",
+ "released": "20231012",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "8C3B2AA4CDA1E98B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP Inf On",
+    "HP Inf Off",
+    "Ammo Inf On",
+    "Ammo Inf Off"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "010006900EF5E000",
+ "name": "Pacific Wings",
+ "publisher": "Sprakelsoft",
+ "released": "20190823",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "2A74DEB620163DBC",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Lives unlimited"
+   ]
+  }
+ ]
+}

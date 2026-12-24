@@ -1,0 +1,22 @@
+{
+ "id": "010024B00F9D0000",
+ "name": "テラリア",
+ "publisher": "スパイク・チュンソフト",
+ "released": "20191219",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "1F53E00D05581144",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf Oxygen",
+    "Inf Heart",
+    "Inf Mana"
+   ]
+  }
+ ]
+}

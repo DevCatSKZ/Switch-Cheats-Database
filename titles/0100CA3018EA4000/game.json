@@ -1,0 +1,19 @@
+{
+ "id": "0100CA3018EA4000",
+ "name": "Undungeon",
+ "publisher": "tinyBuild Games",
+ "released": "20220929",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6A5B168E1D2C6647",
+   "version": "0.002",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

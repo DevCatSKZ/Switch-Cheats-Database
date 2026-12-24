@@ -1,0 +1,92 @@
+{
+ "id": "01006FE013472000",
+ "name": "Mario Party™ Superstars",
+ "publisher": "Nintendo",
+ "released": "20211029",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "2841E26D7FB8AA17",
+   "version": "1.1.1",
+   "cheats": 31,
+   "credits": null,
+   "names": [
+    "- Player Top Left -",
+    "L/R | 10/0 Moves",
+    "→/← +/-1 Coin | ↑/↓ 999/0 Coins",
+    "→/← +/-1 Star | ↑/↓ 99/0 Stars",
+    "→/← Switch Item 1 | ↑/↓ Have/Delete Item 1",
+    "→/← Switch Item 2 | ↑/↓ Have/Delete Item 2",
+    "→/← Switch Item 3 | ↑/↓ Have/Delete Item 3",
+    "- Player Top Right -",
+    "L/R | 10/0 Moves",
+    "→/← +/-1 Coin | ↑/↓ 999/0 Coins",
+    "→/← +/-1 Star | ↑/↓ 99/0 Stars",
+    "→/← Switch Item 1 | ↑/↓ Have/Delete Item 1",
+    "→/← Switch Item 2 | ↑/↓ Have/Delete Item 2",
+    "→/← Switch Item 3 | ↑/↓ Have/Delete Item 3",
+    "- Player Bottom Left -",
+    "L/R | 10/0 Moves",
+    "→/← +/-1 Coin | ↑/↓ 999/0 Coins",
+    "→/← +/-1 Star | ↑/↓ 99/0 Stars",
+    "→/← Switch Item 1 | ↑/↓ Have/Delete Item 1",
+    "→/← Switch Item 2 | ↑/↓ Have/Delete Item 2",
+    "→/← Switch Item 3 | ↑/↓ Have/Delete Item 3",
+    "- Player Bottom Right -",
+    "L/R | 10/0 Moves",
+    "→/← +/-1 Coin | ↑/↓ 999/0 Coins",
+    "→/← +/-1 Star | ↑/↓ 99/0 Stars",
+    "→/← Switch Item 1 | ↑/↓ Have/Delete Item 1",
+    "→/← Switch Item 2 | ↑/↓ Have/Delete Item 2",
+    "→/← Switch Item 3 | ↑/↓ Have/Delete Item 3",
+    "- Misc. -",
+    "Inf. Coins",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "0413A570BF2B3AA7",
+   "version": null,
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "- Player Top Left -",
+    "L/R | 10/0 Moves",
+    "→/← | 999/0 Coins",
+    "→/← | 10/0 Stars",
+    "- Player Top Right -",
+    "L/R | 10/0 Moves",
+    "→/← | 999/0 Coins",
+    "→/← | 10/0 Stars",
+    "- Player Bottom Left -",
+    "L/R | 10/0 Moves",
+    "→/← | 999/0 Coins",
+    "→/← | 10/0 Stars",
+    "- Player Bottom Right -",
+    "L/R | 10/0 Moves",
+    "→/← | 999/0 Coins",
+    "→/← | 10/0 Stars",
+    "- Misc. -",
+    "Inf. Coins",
+    "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "0849177680386645",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf Coins in Village",
+    "Inf Coins Upper Left Player",
+    "0 Coins Upper Left Player",
+    "Inf Coins Upper Right Player",
+    "0 Coins Upper Right Player",
+    "Inf Coins Bottom Left Player",
+    "0 Coin Bottom Left Player",
+    "Inf Coins Bottom Right Player",
+    "0 Coins Bottom Right Player"
+   ]
+  }
+ ]
+}

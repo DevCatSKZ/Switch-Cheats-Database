@@ -1,0 +1,22 @@
+{
+ "id": "01008EE012CD4000",
+ "name": "Legends of Ethernal",
+ "publisher": "Lucid Dreams Studio",
+ "released": "20201030",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6426EB51F081AA45",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "*Inf Hp 8 @Jericoss",
+    "*Inf Stamina @Jericoss",
+    "Inf Life",
+    "Inf Stamina",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

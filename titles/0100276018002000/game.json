@@ -1,0 +1,35 @@
+{
+ "id": "0100276018002000",
+ "name": "Chenso Club",
+ "publisher": "Aurora Punks",
+ "released": "20220901",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "314761C8FD30894F",
+   "version": "1.0.1",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "- Chenso Club -",
+    "(ZL+B) Moonjump",
+    "(L) Speed Up",
+    "Invincible",
+    "Inf. Health",
+    "Insta-Kill",
+    "Items no Cooldown",
+    "Inf. Chenso Tokens",
+    "Follower x2",
+    "Follower x4",
+    "Follower x16",
+    "Follower x32",
+    "Max Followers",
+    "Low Gravity",
+    "Dash Distance x2",
+    "Dash Distance x4",
+    "Credits: crazy_p",
+    "- Chenso Club -"
+   ]
+  }
+ ]
+}

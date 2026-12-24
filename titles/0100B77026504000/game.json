@@ -1,0 +1,22 @@
+{
+ "id": "0100B77026504000",
+ "name": "DUNGEON RAZE",
+ "publisher": "Phoenixx",
+ "released": "20260618",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "01D6756CBD246988",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "off cheat",
+    "gold",
+    "life",
+    "stats hack",
+    "stars"
+   ]
+  }
+ ]
+}

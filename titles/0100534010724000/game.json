@@ -1,0 +1,21 @@
+{
+ "id": "0100534010724000",
+ "name": "GALAK-Z: The Void: Deluxe Edition",
+ "publisher": "Golem Entertainment",
+ "released": null,
+ "regions": "EU",
+ "builds": [
+  {
+   "id": "8CC6E94AACEF664E",
+   "version": null,
+   "cheats": 4,
+   "credits": "ZIT866",
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Inf Shield",
+    "Inf Missile"
+   ]
+  }
+ ]
+}

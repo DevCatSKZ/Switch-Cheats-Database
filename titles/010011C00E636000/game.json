@@ -1,0 +1,20 @@
+{
+ "id": "010011C00E636000",
+ "name": "Dusk Diver 酉閃町 -ダスクダイバー ユウセンチョウ-",
+ "publisher": "JUSTDAN",
+ "released": "20191024",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "2D05E2FC4BED8CF5",
+   "version": "1.1.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Mask Shard of Chaos 999",
+    "Max Money",
+    "Skill Points 99k"
+   ]
+  }
+ ]
+}

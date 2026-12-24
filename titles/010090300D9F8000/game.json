@@ -1,0 +1,23 @@
+{
+ "id": "010090300D9F8000",
+ "name": "デーモンクリスタル２ ナイザー",
+ "publisher": "レジスタ",
+ "released": "20190328",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "4F806F1A4AE09A4A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Fireball",
+    "Inf Lives",
+    "Inf Key",
+    "Stage Clear (Hold ZL)",
+    "All Item",
+    "Time Stop"
+   ]
+  }
+ ]
+}

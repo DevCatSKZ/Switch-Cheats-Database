@@ -1,0 +1,35 @@
+{
+ "id": "01003F901A0CA000",
+ "name": "Petit Petit Petit",
+ "publisher": "MOSS",
+ "released": "20231211",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "807CEB51CB6B972F",
+   "version": "1.1.0",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "get ptr",
+    "hp max 1000",
+    "hp 1000",
+    "Recovery",
+    "Defence",
+    "MoveSpeed",
+    "AttackMight",
+    "AttackSpeedCorrection",
+    "DurationCorrection",
+    "AttackAreaCorrection",
+    "CoolDownCorrection",
+    "AmountCorrection",
+    "RevivalCorrection",
+    "AcquisitionAreaCorrection",
+    "Luck",
+    "GrowthCorrection",
+    "GreedCorrection",
+    "KnockBackCorrection"
+   ]
+  }
+ ]
+}

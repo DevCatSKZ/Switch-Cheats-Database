@@ -1,0 +1,23 @@
+{
+ "id": "0100ABC01DC2C000",
+ "name": "Unicorn Overlord DEMO",
+ "publisher": "SEGA",
+ "released": null,
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7703DF8CA1C0D6E1",
+   "version": "1.00",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Valor 10",
+    "demo time full",
+    "money 1m",
+    "inventory 99",
+    "honor 1000",
+    "Off enable"
+   ]
+  }
+ ]
+}

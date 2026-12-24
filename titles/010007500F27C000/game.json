@@ -1,0 +1,19 @@
+{
+ "id": "010007500F27C000",
+ "name": "Detective Pikachu Returns",
+ "publisher": "Nintendo",
+ "released": "20231006",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A2A5ABEF988ABAA2",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS"
+   ]
+  }
+ ]
+}

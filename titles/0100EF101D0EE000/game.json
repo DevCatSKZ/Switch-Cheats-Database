@@ -1,0 +1,20 @@
+{
+ "id": "0100EF101D0EE000",
+ "name": "Prince of Persia: The Lost Crown DEMO",
+ "publisher": "Ubisoft",
+ "released": null,
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F34B163F0D1C1674",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "qty 999999",
+    "super 3",
+    "hp"
+   ]
+  }
+ ]
+}

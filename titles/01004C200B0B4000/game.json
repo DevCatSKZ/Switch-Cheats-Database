@@ -1,0 +1,19 @@
+{
+ "id": "01004C200B0B4000",
+ "name": "Alwa's Awakening",
+ "publisher": "Elden Pixels",
+ "released": "20180927",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "772B6432411F3E4A",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Health"
+   ]
+  }
+ ]
+}

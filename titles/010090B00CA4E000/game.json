@@ -1,0 +1,56 @@
+{
+ "id": "010090B00CA4E000",
+ "name": "キャプテン翼 RISE OF NEW CHAMPIONS",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20200827",
+ "regions": "HK/JP",
+ "builds": [
+  {
+   "id": "CEEC669E42948B98",
+   "version": "1.46",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Coins do not decrease but increase",
+    "Ignore the number of times to select the performance group",
+    "Unlimited Ability Points",
+    "Maximum after Items increase",
+    "Max Our Team physical strength",
+    "Team V ZONE is always full",
+    "The opponent's physical strength is cleared",
+    "The opponent's V ZONE is cleared",
+    "Max Card level",
+    "Get friendship points 100x",
+    "Record SSS",
+    "opponent Team can't move",
+    "Quick Shot",
+    "Stop Game Time"
+   ]
+  },
+  {
+   "id": "BEC9C11A24000CF9",
+   "version": null,
+   "cheats": 17,
+   "credits": null,
+   "names": [
+    "Max PP",
+    "Home Score 99",
+    "Away Score 0",
+    "Home Inf V Zone Gage",
+    "Away V Zone Gage 0",
+    "Home Inf Spirit Gage",
+    "Away Spirit Gage 0",
+    "Home Max Status",
+    "Big Head Mode",
+    "Home Inf Spirit Gage",
+    "Away Spirit Gage 0",
+    "Home All Character Max POW",
+    "Home All Character Max OFE",
+    "Home All Character Max DFE",
+    "Home All Character Max SPD",
+    "Away Score 0",
+    "Home All Character Max TEC"
+   ]
+  }
+ ]
+}

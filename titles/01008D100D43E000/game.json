@@ -1,0 +1,68 @@
+{
+ "id": "01008D100D43E000",
+ "name": "Saints Row IV®: Re-Elected™",
+ "publisher": "PLAION",
+ "released": "20200327",
+ "regions": "EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "B6CFBB9BB8F8A2E7",
+   "version": "1.8.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "3FFE0E20EC5360DA",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite health",
+    "Infinite Money",
+    "999 Clusters"
+   ]
+  },
+  {
+   "id": "5AEE4A11A2391D4D",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Inf health",
+    "02# Max Money",
+    "03# No reload",
+    "04# 999 ammo",
+    "05# 999 Clusters",
+    "06# Max XP"
+   ]
+  },
+  {
+   "id": "D9BE4EFEE8168234",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS"
+   ]
+  },
+  {
+   "id": "E601D29108935CBA",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Inf health",
+    "02# Max Money",
+    "03# No reload",
+    "04# 999 ammo",
+    "05# 999 Clusters",
+    "06# Max XP"
+   ]
+  }
+ ]
+}

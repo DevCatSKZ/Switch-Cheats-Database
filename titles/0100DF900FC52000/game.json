@@ -1,0 +1,20 @@
+{
+ "id": "0100DF900FC52000",
+ "name": "Tiny Gladiators",
+ "publisher": "BoomBit Games",
+ "released": "20191122",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "90EBCB0FD4322E45",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Speed Up",
+    "One Hit Kill"
+   ]
+  }
+ ]
+}

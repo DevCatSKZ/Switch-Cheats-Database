@@ -1,0 +1,23 @@
+{
+ "id": "01008A100A028000",
+ "name": "FOX n FORESTS",
+ "publisher": "astragon",
+ "released": "20180517",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "280589B597ABE848",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "MAX Coins - Disable",
+    "MAX Coins - Enable",
+    "UNL Health - Disable",
+    "Freeze Mana - Enable",
+    "UNL Health - Enable",
+    "Freeze Mana - Disable"
+   ]
+  }
+ ]
+}

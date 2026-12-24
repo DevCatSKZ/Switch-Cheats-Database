@@ -1,0 +1,23 @@
+{
+ "id": "010071F0228CA000",
+ "name": "LABYRINTH OF THE DEMON KING",
+ "publisher": "Top Hat Studios",
+ "released": "20250513",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "DE26B43C3D21B3A3",
+   "version": "1.81",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "master",
+    "HP",
+    "Stamina",
+    "Items Max",
+    "Moon Jump",
+    "master"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "010020900E7A8000",
+ "name": "Rush Rally 3",
+ "publisher": "Brownmonster",
+ "released": "20191223",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F34F281FADF48532",
+   "version": "1.0.156",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    " freeze time",
+    "Off enable",
+    "coins 1m display",
+    "coins 1m actual"
+   ]
+  }
+ ]
+}

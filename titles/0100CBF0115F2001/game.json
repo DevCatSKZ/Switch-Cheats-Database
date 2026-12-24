@@ -1,0 +1,22 @@
+{
+ "id": "0100CBF0115F2001",
+ "name": "Slain / Valfaris Big Sugar Bundle",
+ "publisher": "Silver Lining Interactive",
+ "released": null,
+ "regions": null,
+ "builds": [
+  {
+   "id": "F4DEC1D076552E4B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf SP",
+    "Speed Up",
+    "Invincible"
+   ]
+  }
+ ]
+}

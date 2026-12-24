@@ -1,0 +1,30 @@
+{
+ "id": "010017A0128C4000",
+ "name": "JoJo's Bizarre Adventure: All-Star Battle R",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20220902",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3D4E3A9252AA6C63",
+   "version": "2.3.3",
+   "cheats": 2,
+   "credits": "Broncos1230",
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super"
+   ]
+  },
+  {
+   "id": "C7EDB92F7610C690",
+   "version": "1.1.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "- Player 1000",
+    "- Enemy 1",
+    "coin 1M"
+   ]
+  }
+ ]
+}

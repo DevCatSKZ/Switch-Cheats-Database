@@ -1,0 +1,19 @@
+{
+ "id": "0100120024E9C000",
+ "name": "Heroes of Mount Dragon",
+ "publisher": "indie.io",
+ "released": "20250925",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "F542ADA3F8FCBAAA",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    " hp",
+    " mp"
+   ]
+  }
+ ]
+}

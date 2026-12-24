@@ -1,0 +1,92 @@
+{
+ "id": "01006F301AE9C000",
+ "name": "Grounded",
+ "publisher": "Microsoft Studios",
+ "released": "20240416",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "F50C38B64DE532F7",
+   "version": "1.12",
+   "cheats": 24,
+   "credits": "?",
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "Mastercode Must Be ON",
+    "Inf Health",
+    "Inf Food/Hunger",
+    "Inf Thirst & Hunger & Oxygen",
+    "Inf Stamina",
+    "Moon Jump",
+    "Speed Up",
+    "01# Infinite Stamina",
+    "02# No Thirst",
+    "03# Infinite Oxygen",
+    "04# Infinite Items Use",
+    "05# Infinite Tools Durability",
+    "06# One Hit Kill",
+    "07# Brainpower x8",
+    "08# Raw Science x8",
+    "09# Ignore Crafting Requirement",
+    "10# Easy Building/Min. Building Requirement",
+    "11# Infinite Jumps",
+    "12# Infinite Analyzer Charges",
+    "13# Freeze Daytime",
+    "14# Max Milk Molar When Opening Menu",
+    "15# Max Mega Milk Molar When Opening Menu",
+    "16# Unlock All Crafting"
+   ]
+  },
+  {
+   "id": "542182C84DCDC04B",
+   "version": "1.03",
+   "cheats": 17,
+   "credits": "panda",
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "00# Mastercode 81FA8F0",
+    "01# Infinite Health",
+    "02# Infinite Stamina",
+    "03# No Hunger",
+    "04# No Thirst",
+    "05# Infinite Oxygen",
+    "06# Infinite Items",
+    "07# Infinite Tools Durability",
+    "08# One Hit Kill",
+    "09# Brainpower x8",
+    "10# Raw Science x8",
+    "11# Ignore Crafting Requirement",
+    "12# Easy Building/Min. Building Requirement",
+    "13# Infinite Jumps",
+    "13# Infinite Analyzer Charges",
+    "14# Freeze Daytime"
+   ]
+  },
+  {
+   "id": "A0FE04D33C315329",
+   "version": "1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Thirst & Hunger & Oxygen",
+    "Inf Stamina",
+    "Moon Jump",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "30C71B46C100EC39",
+   "version": null,
+   "cheats": 5,
+   "credits": "https://gbatemp.net/threads/grounded.654041/",
+   "names": [
+    "Inf Health",
+    "Inf Thirst & Hunger & Oxygen",
+    "Inf Stamina",
+    "Moon Jump",
+    "Speed Up"
+   ]
+  }
+ ]
+}

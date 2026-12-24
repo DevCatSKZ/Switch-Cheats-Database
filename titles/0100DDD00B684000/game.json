@@ -1,0 +1,21 @@
+{
+ "id": "0100DDD00B684000",
+ "name": "中華大仙",
+ "publisher": "ジョイフルテーブル",
+ "released": "20180906",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "37BAB4D99968F748",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf F",
+    "Inf Lives",
+    "Inf P"
+   ]
+  }
+ ]
+}

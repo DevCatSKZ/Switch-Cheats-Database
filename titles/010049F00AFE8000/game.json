@@ -1,0 +1,26 @@
+{
+ "id": "010049F00AFE8000",
+ "name": "ACA NeoGeo: Samurai Shodown V Special",
+ "publisher": "HAMSTER",
+ "released": "20190418",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "8E14F03D9792789C",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Inf Time",
+    "1P Inf Health",
+    "1P Longer Energy Gauge Length",
+    "1P Max POW",
+    "1P Max Sword Power",
+    "1P Longer Sword Power Gauge",
+    "CPU No Rage",
+    "CPU No Sword Power",
+    "Inf Time"
+   ]
+  }
+ ]
+}

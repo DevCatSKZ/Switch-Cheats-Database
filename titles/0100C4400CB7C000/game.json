@@ -1,0 +1,41 @@
+{
+ "id": "0100C4400CB7C000",
+ "name": "BLADE ARCUS Rebellion from Shining",
+ "publisher": "セガ",
+ "released": "20190314",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "80B750F7AB6A6D9B",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "#01# Player Infinite HP",
+    "#02# Player Infinite Super",
+    "#03# Player Infinite Support",
+    "#04# Player Infinite AP",
+    "#05# CPU 1-Hit Kill",
+    "#06# CPU No Super",
+    "#07# CPU No Support",
+    "#08# CPU No AP"
+   ]
+  },
+  {
+   "id": "E4FFB041ED1E1B44",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "#01# Player Infinite HP",
+    "#02# Player Infinite Super",
+    "#03# Player Infinite Support",
+    "#04# Player Infinite AP",
+    "#05# CPU 1-Hit Kill",
+    "#06# CPU No Super",
+    "#07# CPU No Support",
+    "#08# CPU No AP"
+   ]
+  }
+ ]
+}

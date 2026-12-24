@@ -1,0 +1,24 @@
+{
+ "id": "0100E54024086000",
+ "name": "Bloodshed",
+ "publisher": "Headup Games",
+ "released": "20251023",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "8D0CC3191DCE0D4E",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hp 200",
+    "exp x10",
+    "For info",
+    "kill count",
+    "hp all",
+    "end"
+   ]
+  }
+ ]
+}

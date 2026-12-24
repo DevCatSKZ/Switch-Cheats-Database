@@ -1,0 +1,38 @@
+{
+ "id": "0100D03021920000",
+ "name": "Never Grave: The Witch and The Curse",
+ "publisher": "Pocketpair",
+ "released": "20260305",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C9E29556249C3100",
+   "version": "1.0.2",
+   "cheats": 21,
+   "credits": "Ryan Chaves",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "jump X1.5",
+    "jump X2",
+    "jump X2.5",
+    "2x damage to enemy",
+    "4x damage to enemy",
+    "8x damage to enemy",
+    "16x damage to enemy",
+    "Damage -1 (Player Damage Received -1)",
+    "MP inf",
+    "1 Hit Kill",
+    "1 Hit Kill v2",
+    "MASTER RESTORE/OFF ENABLE",
+    "Movement speed 1.5 times",
+    "Movement speed 2 times",
+    "Movement speed 3 times",
+    "Movement speed 3 times",
+    "Invincibility Duration Multiplier x31",
+    "jump X1.5",
+    "jump X2",
+    "jump X2.5"
+   ]
+  }
+ ]
+}

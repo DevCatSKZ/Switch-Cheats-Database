@@ -1,0 +1,22 @@
+{
+ "id": "01006F0004FB4000",
+ "name": "ACA NeoGeo: The King of Fighters '96",
+ "publisher": "HAMSTER",
+ "released": "20171228",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "4935E4EF30E27318",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P2 NO HP",
+    "P2 NO Super",
+    "hitanywhere"
+   ]
+  }
+ ]
+}

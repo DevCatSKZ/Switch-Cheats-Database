@@ -1,0 +1,20 @@
+{
+ "id": "01008E500BF62000",
+ "name": "MagiCat",
+ "publisher": "Toge Productions",
+ "released": "20180920",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "833D81CC2E69914C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump (Hold A)",
+    "Inf Life",
+    "Inf Medicine"
+   ]
+  }
+ ]
+}

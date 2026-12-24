@@ -1,0 +1,31 @@
+{
+ "id": "01009F3011004000",
+ "name": "No Straight Roads",
+ "publisher": "Fireshine Games",
+ "released": "20200825",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "56DE406668FA3CE1",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf SP"
+   ]
+  },
+  {
+   "id": "EF9D1821B0A08A90",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf SP"
+   ]
+  }
+ ]
+}

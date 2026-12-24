@@ -1,0 +1,70 @@
+{
+ "id": "010001300D14A000",
+ "name": "Castle Crashers Remastered",
+ "publisher": "The Behemoth",
+ "released": "20190917",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5E85F631BFA6930E",
+   "version": "1.0.7",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "SetMember hook part 2 (needed by the cheats below)",
+    "Castle Crashers SetMember hook (needed by the cheats below)",
+    "Infinite health (players)",
+    "Infinite magic (players)",
+    "Potions, bombs and beefies never run out",
+    "Gold never goes down (free shopping)",
+    "One-hit kills (anything with health that is not a player)",
+    "Max gold (99999)",
+    "EXP x10",
+    "Max stats (strength, magic, defense, agility 25)"
+   ]
+  },
+  {
+   "id": "EF5B33316A45337D",
+   "version": "1.0.5",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "HP fill",
+    "HP fill off"
+   ]
+  },
+  {
+   "id": "9CF2AF5B7FD156BC",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Inf Gold",
+    "SetMember hook part 2 (needed by the cheats below)",
+    "Infinite health (players)",
+    "Infinite magic (players)",
+    "Potions, bombs and beefies never run out",
+    "Gold never goes down (free shopping)",
+    "One-hit kills (anything with health that is not a player)",
+    "Max gold (99999)",
+    "Castle Crashers SetMember hook (needed by the cheats below)",
+    "EXP x10",
+    "Max stats (strength, magic, defense, agility 25)"
+   ]
+  },
+  {
+   "id": "14F313FD9D44962C",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "99999 money",
+    "inf hp",
+    "xp+",
+    "level 9999",
+    "xp+",
+    "xp+"
+   ]
+  }
+ ]
+}

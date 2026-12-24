@@ -1,0 +1,22 @@
+{
+ "id": "0100BF8006EC6000",
+ "name": "Arcade Archives ELEVATOR ACTION",
+ "publisher": "HAMSTER",
+ "released": "20190314",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "577ACAADDD8D907B",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Inf.Lives",
+    "Invincibility",
+    "Lamp never fall",
+    "Original Code by ネオ•グランゾン"
+   ]
+  }
+ ]
+}

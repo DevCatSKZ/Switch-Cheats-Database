@@ -1,0 +1,23 @@
+{
+ "id": "0100205017398000",
+ "name": "Fit Boxing Fist of the North Star -You are already thin- (JP)",
+ "publisher": "イマジニア",
+ "released": "20221222",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "9C5D6E39780F23BB",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Max Fit Points",
+    "#02. 2x KO count",
+    "#03. 2x Damage to Boss",
+    "#04. No Damage to Player",
+    "#05. All Just or Miss"
+   ]
+  }
+ ]
+}

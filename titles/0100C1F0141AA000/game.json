@@ -1,0 +1,42 @@
+{
+ "id": "0100C1F0141AA000",
+ "name": "サイバーシャドウ",
+ "publisher": "インティ・クリエイツ",
+ "released": "20210126",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "8C4EC67060489192",
+   "version": "1.0.4",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP",
+    "SP",
+    "MoonJump",
+    "Money"
+   ]
+  },
+  {
+   "id": "7AB40E8A9691C2C3",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "Terrain damage is invalid",
+    "Fine Soul 8 times",
+    "SP does not decrease",
+    "Character stays in the air ZL open",
+    "Jumping power increase",
+    "Invincible",
+    "Character stays in the air ZR closes",
+    "Fine Soul 4 times",
+    "Fine Soul 6 times",
+    "Moon Jump",
+    "Speed Up",
+    "Invincible (OFF ZR)",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

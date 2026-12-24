@@ -1,0 +1,18 @@
+{
+ "id": "010015800F93C000",
+ "name": "Darius Burst Another Chronicle EX+ (JP)",
+ "publisher": "タイトー",
+ "released": "20210225",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "E6AF25ECBD97A207",
+   "version": "1.0.2",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "1p invicible"
+   ]
+  }
+ ]
+}

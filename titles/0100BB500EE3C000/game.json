@@ -1,0 +1,20 @@
+{
+ "id": "0100BB500EE3C000",
+ "name": "Oddworld: Munch's Oddysee",
+ "publisher": "Oddworld Inhabitants",
+ "released": "20200514",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7FD2ABDD308A998E",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Max SpooceShrub",
+    "Inf HP"
+   ]
+  }
+ ]
+}

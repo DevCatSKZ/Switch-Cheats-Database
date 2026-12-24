@@ -1,0 +1,40 @@
+{
+ "id": "01002B801B7D2000",
+ "name": "Space Adventure Cobra - The Awakening",
+ "publisher": "Microids",
+ "released": "20250826",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "5A80CE400F068B12",
+   "version": "0.01.40",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hp",
+    "sp",
+    " hover   moonjump",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "1EEBD6497A39DAFB",
+   "version": null,
+   "cheats": 11,
+   "credits": "Breeze beta99m",
+   "names": [
+    "master",
+    "HP",
+    "HP Armaroid",
+    "Ohk",
+    "Guided Fire",
+    "Special",
+    "Explosive Cigar",
+    "Moon Jump (L3 Speed Up)",
+    "Big Jump",
+    "Hover",
+    "master"
+   ]
+  }
+ ]
+}

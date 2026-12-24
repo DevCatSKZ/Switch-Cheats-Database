@@ -1,0 +1,18 @@
+{
+ "id": "0100AD10185F8000",
+ "name": "Nintendo World Championships: NES Edition",
+ "publisher": "Nintendo",
+ "released": "20240718",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B9BEAB0B3ADC694D",
+   "version": "1.1.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "coin 1000"
+   ]
+  }
+ ]
+}

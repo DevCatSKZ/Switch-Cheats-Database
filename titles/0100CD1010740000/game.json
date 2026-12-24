@@ -1,0 +1,37 @@
+{
+ "id": "0100CD1010740000",
+ "name": "Jay and Silent Bob: Mall Brawl",
+ "publisher": "The Media Indie Exchange",
+ "released": "20200507",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "9FA43604F9EE9343",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "BOB Invincible",
+    "BOB Inf Health",
+    "JAY Inf Health",
+    "BOB Moon Jump",
+    "JAY Moon Jump",
+    "JAY Invincible"
+   ]
+  },
+  {
+   "id": "F79075633C5B7B40",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "JAY Moon Jump",
+    "JAY Invincible",
+    "JAY Inf Health",
+    "BOB Moon Jump",
+    "BOB Invincible",
+    "BOB Inf Health"
+   ]
+  }
+ ]
+}

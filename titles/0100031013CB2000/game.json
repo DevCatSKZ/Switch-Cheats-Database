@@ -1,0 +1,22 @@
+{
+ "id": "0100031013CB2000",
+ "name": "Endless Memories",
+ "publisher": "Clickteam",
+ "released": "20221007",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4BAA9E8369300BC7",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "off",
+    "ammo no reduction",
+    "HP and SP full",
+    "off",
+    "ammo no reduction"
+   ]
+  }
+ ]
+}

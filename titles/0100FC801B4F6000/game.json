@@ -1,0 +1,19 @@
+{
+ "id": "0100FC801B4F6000",
+ "name": "Apploval",
+ "publisher": "AnelaGamesStudio",
+ "released": "20230518",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EAC55455D8592EAF",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Speed UP"
+   ]
+  }
+ ]
+}

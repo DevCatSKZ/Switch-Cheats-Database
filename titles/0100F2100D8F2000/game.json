@@ -1,0 +1,23 @@
+{
+ "id": "0100F2100D8F2000",
+ "name": "Battle Supremacy - Ground Assault",
+ "publisher": "Atypical Games",
+ "released": "20190905",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "F6452D5B121008A8",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP",
+    "Missiles Inf",
+    "Missiles Inf Off",
+    "Secondary Weapon Inf",
+    "Secondary Weapon Inf Off",
+    "Made by jhmiller"
+   ]
+  }
+ ]
+}

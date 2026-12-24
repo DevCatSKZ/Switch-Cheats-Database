@@ -1,0 +1,73 @@
+{
+ "id": "0100787018198000",
+ "name": "Aragami 2",
+ "publisher": "Silver Lining",
+ "released": "20221110",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3FFD52E56DD8ADB3",
+   "version": "1.0.30195.0",
+   "cheats": 27,
+   "credits": null,
+   "names": [
+    "Jump(B)",
+    "Moving speedX2",
+    "Moving speedX3",
+    "HP",
+    "Endurance",
+    "60 FPS",
+    "30 FPS (Default",
+    "master code",
+    "Freeze Stamina",
+    "Freeze HP",
+    "Inf Double Jumps",
+    "Inf Double Jumps (off)",
+    "Stealth",
+    "Stealth (off)",
+    "Inf Ability Points",
+    "Inf Ability Points (off)",
+    "Money Multiplier",
+    "Money Multiplier (off)",
+    "Exp Multiplier",
+    "Exp Multiplier (off)",
+    "Instant Cooldown Abilities",
+    "Instant Cooldown Abilities (off)",
+    "Cpu No Stamina",
+    "Cpu No Stamina (off)",
+    "Inf Items",
+    "Inf Items (off)",
+    "master code"
+   ]
+  },
+  {
+   "id": "BF27B8C6E997C22D",
+   "version": "1.0.30195.0",
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "mastercode",
+    "01# Godmode",
+    "Godmode (off)",
+    "02# Inf Stamina",
+    "Inf Stamina (off)",
+    "03# Inf Double Jumps",
+    "Inf Double Jumps (off)",
+    "04# Stealth",
+    "Stealth (off)",
+    "05# Inf Ability Points",
+    "Inf Ability Points (off)",
+    "06# Money Multiplier",
+    "Money Multiplier (off)",
+    "07# Exp Multiplier",
+    "Exp Multiplier (off)",
+    "08# Instant Cooldown Abilities",
+    "Instant Cooldown Abilities (off)",
+    "09# Cpu No Stamina",
+    "Cpu No Stamina (off)",
+    "10# Inf Items",
+    "Inf Items (off)"
+   ]
+  }
+ ]
+}

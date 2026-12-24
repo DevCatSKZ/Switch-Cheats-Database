@@ -1,0 +1,25 @@
+{
+ "id": "01008E101E868000",
+ "name": "Bum Simulator",
+ "publisher": "Console Labs",
+ "released": "20240716",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7DA00BF2776CA5E4",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": "https://github.com/tomvita/",
+   "names": [
+    "hp",
+    "energy",
+    "food",
+    "drink",
+    "money",
+    "for info",
+    "stats read",
+    "for info end"
+   ]
+  }
+ ]
+}

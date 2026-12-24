@@ -1,0 +1,19 @@
+{
+ "id": "0100E3F0200BE000",
+ "name": "Trio Adventures",
+ "publisher": "GAME NACIONAL",
+ "released": "20241207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5DA6B65518ADD7E4",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "  moon jump",
+    "î‚¦ î‚¡ moon jump"
+   ]
+  }
+ ]
+}

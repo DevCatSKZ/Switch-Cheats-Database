@@ -1,0 +1,20 @@
+{
+ "id": "010085401A454000",
+ "name": "Jujutsu Kaisen Cursed Clash",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20240202",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "7C724F497564C027",
+   "version": "1.4.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "sp",
+    "Inf Money"
+   ]
+  }
+ ]
+}

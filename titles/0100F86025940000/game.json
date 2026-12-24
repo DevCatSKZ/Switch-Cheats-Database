@@ -1,0 +1,25 @@
+{
+ "id": "0100F86025940000",
+ "name": "Mystic Explorer",
+ "publisher": "Wise Games",
+ "released": "20260326",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "9D0E5974DB5793BE",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "hp 1000",
+    "exp x10",
+    "gold 10000",
+    "gamemanager -> player stats",
+    "player : PlayerStats gold",
+    "player : PlayerStats skillPointText",
+    "player : PlayerStats experience"
+   ]
+  }
+ ]
+}

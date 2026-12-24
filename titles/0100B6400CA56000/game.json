@@ -1,0 +1,61 @@
+{
+ "id": "0100B6400CA56000",
+ "name": "DAEMON X MACHINA™",
+ "publisher": "Nintendo",
+ "released": "20190913",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "937209E79E2E0E5D",
+   "version": "1.4.2a",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Default Enable Dynamic Resolution",
+    "Disable Dynamic Resolution",
+    "01# Infinite VP",
+    "Infinite VP (off)",
+    "02# Infinite FEMTO",
+    "Infinite FEMTO (off)",
+    "03# Infinite Stamina",
+    "Infinite Stamina (off)",
+    "04# Infinite Money",
+    "05# Infinite Shoulder Weapon Ammo",
+    "Infinite Shoulder Weapon Ammo (off)",
+    "06# Infinite Ammo",
+    "Infinite Ammo (off)"
+   ]
+  },
+  {
+   "id": "619D3570BF6B9B7B",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Get Money Max Not reduce",
+    "Gets HP inf",
+    "Mechanical mobile power unlimited",
+    "Infinite femtosecond laser pulse energy",
+    "Infinite Shoulder Weapon Missile"
+   ]
+  },
+  {
+   "id": "CE8A42E1A1C73B26",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "01# Inf VP",
+    "02# Inf Femto",
+    "03# Inf Stamina",
+    "04# Inf Money",
+    "05# 999 Shoulder rockets",
+    "06# Max Grim Reaper",
+    "Inf HP parts",
+    "Infinite Stamina (Outer)"
+   ]
+  }
+ ]
+}

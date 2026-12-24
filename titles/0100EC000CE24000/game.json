@@ -1,0 +1,22 @@
+{
+ "id": "0100EC000CE24000",
+ "name": "Mech Rage",
+ "publisher": "Drageus Games",
+ "released": "20181223",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B117CBA20EB26A4F",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Invincible",
+    "Inf Beam",
+    "Speed Up",
+    "Max Money"
+   ]
+  }
+ ]
+}

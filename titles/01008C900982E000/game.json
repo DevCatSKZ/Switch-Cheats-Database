@@ -1,0 +1,27 @@
+{
+ "id": "01008C900982E000",
+ "name": "Arcade Archives Solomon's Key",
+ "publisher": "HAMSTER",
+ "released": "20190606",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "44F1B4597BF9050E",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf.Time",
+    "Inf.Lives",
+    "Inf.Fireballs",
+    "One Fairy for extra life",
+    "Finish Stage Now",
+    "Infinite Fairy",
+    "Infinite Life",
+    "Infinite Magic",
+    "Moon Jump (Hold X)",
+    "Infinite Lives"
+   ]
+  }
+ ]
+}

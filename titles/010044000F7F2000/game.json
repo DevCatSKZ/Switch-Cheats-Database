@@ -1,0 +1,58 @@
+{
+ "id": "010044000F7F2000",
+ "name": "Windbound",
+ "publisher": "PLAION",
+ "released": "20200828",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "195D347B5FC2FD40",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Health",
+    "Inf Stamina",
+    "Max Stamina",
+    "Walking Speed Up",
+    "Dash Speed Up",
+    "Swimming Speed Up",
+    "inf item usage on",
+    "inf item usage off"
+   ]
+  },
+  {
+   "id": "C66DF87114D6A44B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "stamina @arismnedy64",
+    "inf hp @arismnedy64",
+    "1 inf hp",
+    "2 stamina"
+   ]
+  },
+  {
+   "id": "FABE51450032974D",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "hit range",
+    "hit range off",
+    "1p speed off",
+    "1p speed 2x",
+    "1p speed 5x",
+    "Inf Health",
+    "Inf Stamina",
+    "Moon Jump",
+    "Max Stamina",
+    "Walking Speed Up",
+    "Dash Speed Up",
+    "Swimming Speed Up"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01002B8014440000",
+ "name": "Tales of Symphonia Remastered (JP)",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20230216",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "BCFDC7A6A7181E9F",
+   "version": "1.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Off",
+    "HP & TP full",
+    "HP & TP full & very high ATK and INT",
+    "60 FPS (Game speed x2)",
+    "30 FPS (Default)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "010009D018A06000",
+ "name": "SWORD ART ONLINE Fractured Daydream",
+ "publisher": "バンダイナムコエンターテインメント",
+ "released": "20241003",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "1A6C27F8DCFE45CB",
+   "version": "1.6.0",
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "Master Code (includes share functions)",
+    "Restore Code",
+    "Moonjump",
+    "inf Special (admin)",
+    "Inf Awakening",
+    "No SkillCD",
+    "Inf Flight time",
+    "inf Bullets",
+    "Time stop",
+    "Dmg mod - Player 0 dmg",
+    "Dmg mod - Player 0 healing dmg",
+    "Dmg mod - Enemy dmg x2",
+    "Dmg mod - Enemy dmg x4",
+    "Dmg mod - Enemy instakill",
+    "inf Deathmarks",
+    "inf Sniper Bullets",
+    "Exp booster",
+    "+-> x2",
+    "+-> x4",
+    "+-> x8",
+    "+-> x16",
+    "Unlock Skills(temp)",
+    "Does not save",
+    "Clip flag",
+    "Gravity switch"
+   ]
+  },
+  {
+   "id": "3AAA28C9CB8367B9",
+   "version": "1.1.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "fly energy full",
+    "hp full",
+    "ncd",
+    "coins 1m",
+    "material 1000",
+    "xs 1000"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "0100A6C011B10000",
+ "name": "Bridge Strike",
+ "publisher": "Drageus Games",
+ "released": "20200605",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "863C6D1966C8217F",
+   "version": "1.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Inf HP",
+    "Inf MP",
+    "Inf SP",
+    "Speed UP (Hold ZL)",
+    "Bullet Speed UP",
+    "Invincible (Push ZR)",
+    "Inf Lives",
+    "Max Coin",
+    "Inf Fuel"
+   ]
+  }
+ ]
+}

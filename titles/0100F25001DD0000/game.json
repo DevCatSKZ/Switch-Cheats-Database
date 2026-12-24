@@ -1,0 +1,21 @@
+{
+ "id": "0100F25001DD0000",
+ "name": "Arcade Archives DOUBLE DRAGON",
+ "publisher": "HAMSTER",
+ "released": "20180118",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "EE8FF8AB280B735F",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Lives",
+    "P2 Infinite HP",
+    "P2 Infinite Lives"
+   ]
+  }
+ ]
+}

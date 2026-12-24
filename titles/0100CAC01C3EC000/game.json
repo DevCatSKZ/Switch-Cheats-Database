@@ -1,0 +1,28 @@
+{
+ "id": "0100CAC01C3EC000",
+ "name": "Grace of Letoile",
+ "publisher": "KEMCO",
+ "released": "20231109",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0ED64E0FD2D1D949",
+   "version": "1.0.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Max AXL",
+    "Inf HP (1P)",
+    "Inf MP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf MP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf MP (3P)",
+    "Max Status (3P)",
+    "Please turn on the code for the number of people"
+   ]
+  }
+ ]
+}

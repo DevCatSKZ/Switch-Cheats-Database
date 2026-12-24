@@ -1,0 +1,44 @@
+{
+ "id": "0100FBB0180FE000",
+ "name": "Blossom Tales II: The Minotaur Prince",
+ "publisher": "Playtonic Friends",
+ "released": "20220816",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "D4A88C43051B6978",
+   "version": "22.07.13",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Hearts max = 10",
+    "Stamina max = 200",
+    "Hearts full",
+    "Stamina full",
+    "Coins 1000",
+    "Qty = 100",
+    "apple = 50",
+    "off ASM",
+    "can fab",
+    "No deduction with fab",
+    "Qty = 99",
+    "Apple = 50",
+    "hp",
+    "stamina"
+   ]
+  },
+  {
+   "id": "09CDDE0C4F884143",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Stamina",
+    "Running Speed",
+    "Coins 9999",
+    "Always Have 1 Key"
+   ]
+  }
+ ]
+}

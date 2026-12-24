@@ -1,0 +1,36 @@
+{
+ "id": "010010900F7B4000",
+ "name": "Bubble Bobble 4 Friends: The Baron is Back!",
+ "publisher": "ININ Games",
+ "released": "20200331",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "59EAA7668C1E904F",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf Skill",
+    "Invincible",
+    "Lives unlimited",
+    "Moon Jump",
+    "Speed Up"
+   ]
+  },
+  {
+   "id": "5C7115E0D9C0D241",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Moon Jump",
+    "Speed Up",
+    "Invincible",
+    "Inf Skill",
+    "Inf Skill"
+   ]
+  }
+ ]
+}

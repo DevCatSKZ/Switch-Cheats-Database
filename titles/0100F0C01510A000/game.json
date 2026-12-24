@@ -1,0 +1,23 @@
+{
+ "id": "0100F0C01510A000",
+ "name": "クトゥルフ神話RPG 瘴気の海に眠る少女",
+ "publisher": "レジスタ",
+ "released": "20210729",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "07E588DEE173734D",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf SkillPoint",
+    "Max Status (1P)",
+    "Max Status (2P)",
+    "Max Status (3P)",
+    "Max Status (4P)",
+    "Max Status (5P)"
+   ]
+  }
+ ]
+}

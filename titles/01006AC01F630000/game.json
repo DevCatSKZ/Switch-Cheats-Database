@@ -1,0 +1,32 @@
+{
+ "id": "01006AC01F630000",
+ "name": "Sword of the Necromancer: Resurrection",
+ "publisher": "Grimorio of Games",
+ "released": "20250123",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7C37B073B19F3CCF",
+   "version": null,
+   "cheats": 15,
+   "credits": " sword of the necromancer resurrection from 1.0.4 to 1.0.5",
+   "names": [
+    "Master Code",
+    "Inf. HP",
+    "Inf. MP",
+    "Inf. Arrow",
+    "Summon Quick CD",
+    "Inf. Item Use",
+    "Max Item On Gain",
+    "XP x8",
+    "XP x16",
+    "L Hover/L+B Moon Jump",
+    "SPD x1.5",
+    "SPD x2",
+    "DMG x2",
+    "DMG x4",
+    "OHK"
+   ]
+  }
+ ]
+}

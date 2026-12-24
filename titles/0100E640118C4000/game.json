@@ -1,0 +1,24 @@
+{
+ "id": "0100E640118C4000",
+ "name": "黄泉ヲ裂ク華(Retail Only)",
+ "publisher": "エクスペリエンス",
+ "released": "20201015",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "9B2D93106CB1DF4A",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "1P Max HP/MP (Hold ZL)",
+    "2P Max HP/MP (Hold ZL)",
+    "3P Max HP/MP (Hold ZL)",
+    "4P Max HP/MP (Hold ZL)",
+    "5P Max HP/MP (Hold ZL)",
+    "6P Max HP/MP (Hold ZL)",
+    "Max Exp (Hold ZR)"
+   ]
+  }
+ ]
+}

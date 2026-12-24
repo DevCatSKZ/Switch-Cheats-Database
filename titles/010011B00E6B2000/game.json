@@ -1,0 +1,19 @@
+{
+ "id": "010011B00E6B2000",
+ "name": "Pocket Arcade Story",
+ "publisher": "Kairosoft",
+ "released": "20200430",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "759961046D584045",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "Max Heart"
+   ]
+  }
+ ]
+}

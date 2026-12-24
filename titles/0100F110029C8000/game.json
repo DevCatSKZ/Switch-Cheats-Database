@@ -1,0 +1,22 @@
+{
+ "id": "0100F110029C8000",
+ "name": "Yooka-Laylee",
+ "publisher": "Playtonic Friends",
+ "released": "20171214",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "743C88F0F1C33DBB",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "#No Damage",
+    "#Airmeter",
+    "01# moonjump",
+    "02# inf health",
+    "03# inf energy"
+   ]
+  }
+ ]
+}

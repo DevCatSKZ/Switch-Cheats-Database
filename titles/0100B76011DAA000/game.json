@@ -1,0 +1,26 @@
+{
+ "id": "0100B76011DAA000",
+ "name": "Taxi Chaos",
+ "publisher": "Lion Castle",
+ "released": "20210223",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "ED6980128B99108A",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "SPEED CAR ACCELERATION NORMAL",
+    "SPEED CAR ACCELERATION 2X",
+    "SPEED CAR ACCELERATION 3X",
+    "SPEED CAR ACCELERATION 5X",
+    "SPEED CAR ACCELERATION 10X",
+    "SPEED CAR ACCELERATION 31X",
+    "Time 90",
+    "Money 1M",
+    "moon jump"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "0100B57011488000",
+ "name": "Hyper Echelon",
+ "publisher": "GangoGames",
+ "released": "20220513",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C920E632A1B1160F",
+   "version": "1.0.4",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Normal",
+    "Unlimited shield",
+    "Unlimited bomb",
+    "Unlimited slow",
+    "Shield last forever"
+   ]
+  }
+ ]
+}

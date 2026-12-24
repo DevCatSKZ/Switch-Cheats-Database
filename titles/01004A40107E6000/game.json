@@ -1,0 +1,19 @@
+{
+ "id": "01004A40107E6000",
+ "name": "이스 VIII -Lacrimosa of DANA-",
+ "publisher": "NIHONICHI",
+ "released": "20200528",
+ "regions": "KR",
+ "builds": [
+  {
+   "id": "6A450B7B798A5340",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60FPS",
+    "30FPS"
+   ]
+  }
+ ]
+}

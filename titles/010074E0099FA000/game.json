@@ -1,0 +1,35 @@
+{
+ "id": "010074E0099FA000",
+ "name": "Grave Danger",
+ "publisher": "Joindots",
+ "released": "20180628",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "00A4A69C29C73B42",
+   "version": "1.1.0",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "Moon Jump (1P)",
+    "High Jump (1P)",
+    "Speed Up (1P)",
+    "Dash Speed Up (1P)",
+    "Inf HP (1P)",
+    "Invincible (1P)",
+    "Moon Jump (2P)",
+    "High Jump (2P)",
+    "Speed Up (2P)",
+    "Dash Speed Up (2P)",
+    "Inf HP (2P)",
+    "Invincible (2P)",
+    "Moon Jump (3P)",
+    "High Jump (3P)",
+    "Speed Up (3P)",
+    "Dash Speed Up (3P)",
+    "Inf HP (3P)",
+    "Invincible (3P)"
+   ]
+  }
+ ]
+}

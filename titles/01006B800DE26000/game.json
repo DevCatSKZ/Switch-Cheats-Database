@@ -1,0 +1,18 @@
+{
+ "id": "01006B800DE26000",
+ "name": "Crimzon Clover - World EXplosion",
+ "publisher": "KOMODO",
+ "released": "20201029",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "7F112D4C048E9EEE",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "inf lives"
+   ]
+  }
+ ]
+}

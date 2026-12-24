@@ -1,0 +1,29 @@
+{
+ "id": "01008CB0179D4000",
+ "name": "Aeternum Quest",
+ "publisher": "Elushis",
+ "released": "20220225",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4DB3BD944F42F843",
+   "version": "1.0.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf HP (1P)",
+    "Inf MP (1P)",
+    "Max Status (1P)",
+    "Inf HP (2P)",
+    "Inf MP (2P)",
+    "Max Status (2P)",
+    "Inf HP (3P)",
+    "Inf MP (3P)",
+    "Max Status (3P)",
+    "Inf HP (4P)",
+    "Inf MP (4P)",
+    "Max Status (4P)"
+   ]
+  }
+ ]
+}

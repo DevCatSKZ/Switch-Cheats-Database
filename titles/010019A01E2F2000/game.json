@@ -1,0 +1,44 @@
+{
+ "id": "010019A01E2F2000",
+ "name": "Metroid Prime 4 Beyond",
+ "publisher": "Nintendo",
+ "released": "20251204",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8275FBE1EC5191C2",
+   "version": "1.1.0",
+   "cheats": 27,
+   "credits": "Metroid Prime 4: Beyond 1.1.0 TID: 010019A01E2F2000 BID: 8275FBE1EC5191C2",
+   "names": [
+    "Off enable",
+    "ammo",
+    "hp",
+    " superjump",
+    "For info",
+    "boss hp",
+    "boss hp -1",
+    "boss hp -1 off",
+    "end",
+    "end",
+    "master",
+    "HP",
+    "Max Ammo/Crystals/Bike Boost",
+    "Inf Force Field (Exit R3)",
+    "Missile No Decrease",
+    "Dmg Multiplier (Boss)",
+    "Inf Jump",
+    "Moon Jump",
+    "Speed x2",
+    "Speed x4",
+    "Speed x2 (Hold L3)",
+    "Speed x4 (Hold L3)",
+    "Walk Through Walls (Hold L)",
+    "Restore Code",
+    "Inf Missles",
+    "Inf Energy",
+    "One Hit Kill"
+   ]
+  }
+ ]
+}

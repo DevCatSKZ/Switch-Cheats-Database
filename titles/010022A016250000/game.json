@@ -1,0 +1,22 @@
+{
+ "id": "010022A016250000",
+ "name": "Hokko Life",
+ "publisher": "Team17",
+ "released": "20220927",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D9D13603133F3D89",
+   "version": "1.0.5",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "cheats off",
+    " item/money+99",
+    " item/money not decrease",
+    "î‚¦ item/money+99",
+    "î‚§ item/money not decrease"
+   ]
+  }
+ ]
+}

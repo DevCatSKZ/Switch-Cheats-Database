@@ -1,0 +1,19 @@
+{
+ "id": "0100CAC015A8A000",
+ "name": "Crisis Wing",
+ "publisher": "eastasiasoft",
+ "released": "20210922",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "C0CFAEA6A0BD3942",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "inf lives (opg)",
+    "inf bombs (opg)"
+   ]
+  }
+ ]
+}

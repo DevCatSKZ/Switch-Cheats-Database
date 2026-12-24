@@ -1,0 +1,20 @@
+{
+ "id": "0100CB000A142000",
+ "name": "Phoenix Wright: Ace Attorney Trilogy",
+ "publisher": "CAPCOM",
+ "released": "20190409",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "12B57556658E4F44",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "All episodes appear",
+    "Inf Impression 2,3",
+    "Inf Impression 1"
+   ]
+  }
+ ]
+}

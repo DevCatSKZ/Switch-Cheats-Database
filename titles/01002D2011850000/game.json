@@ -1,0 +1,24 @@
+{
+ "id": "01002D2011850000",
+ "name": "Shovel Knight: Shovel of Hope",
+ "publisher": "Yacht Club Games",
+ "released": "20200416",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6DA1D223E4557E3D",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "01# moonjump",
+    "02# Max Health",
+    "03# Max gold",
+    "04# Max magic",
+    "05# Invincible",
+    "06# Speed up (press",
+    "06# Speed up (press"
+   ]
+  }
+ ]
+}

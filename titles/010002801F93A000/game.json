@@ -1,0 +1,20 @@
+{
+ "id": "010002801F93A000",
+ "name": "Voidwrought Demo",
+ "publisher": "Kwalee",
+ "released": null,
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5E9F1D6ED8004C96",
+   "version": "0.25.09",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    " moonjump",
+    "hp",
+    "Off enable"
+   ]
+  }
+ ]
+}

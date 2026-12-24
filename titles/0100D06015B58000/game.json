@@ -1,0 +1,21 @@
+{
+ "id": "0100D06015B58000",
+ "name": "Miraculous: Rise of the Sphinx",
+ "publisher": "Game Mill",
+ "released": "20221025",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0CAFE20D98847B76",
+   "version": "1.01.06",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Off",
+    "HP full",
+    "add orb x 256"
+   ]
+  }
+ ]
+}

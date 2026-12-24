@@ -1,0 +1,24 @@
+{
+ "id": "0100F5A017FE8000",
+ "name": "Twin Blades of the Three Kingdoms",
+ "publisher": "UNICO",
+ "released": "20220526",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "315BA17FD941C553",
+   "version": "1.0.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "EXP normal",
+    "EXP X2",
+    "EXP X4",
+    "EXP X8",
+    "EXP X16",
+    "Start every battle with max HP and MP",
+    "One hit kill"
+   ]
+  }
+ ]
+}

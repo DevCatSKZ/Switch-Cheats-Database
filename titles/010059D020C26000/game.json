@@ -1,0 +1,98 @@
+{
+ "id": "010059D020C26000",
+ "name": "MARVEL Cosmic Invasion",
+ "publisher": "Dotemu",
+ "released": "20251201",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "7B827B4BA182E5DC",
+   "version": "1.0.5",
+   "cheats": 9,
+   "credits": "WiduraGoez & Deadqool",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "P1 Inf Health Not Decrease",
+    "P1 Inf Power Attack Not Decrease",
+    "P1 Inf Special Focus Power",
+    "Invincible",
+    "P1 Max Hit x999 Combo",
+    "Score Multiplier 8x",
+    "Easier to Complete Challenge",
+    "Inf. Lives (Credits)"
+   ]
+  },
+  {
+   "id": "E4A93D7011427696",
+   "version": "1.0.3",
+   "cheats": 16,
+   "credits": "RuTracker",
+   "names": [
+    "Always Max Score (Campaign)",
+    "Always Max Score (Arcade)",
+    "Always Max Combo (Campaign & Arcade",
+    "Inf. HP (Campaign & Arcade)",
+    "Inf. Special Attack (Campaign & Arcade)",
+    "Inf. Unique Attack (Campaign & Arcade)",
+    "Inf. Credits (Arcade)",
+    "Master Restore/Off Enable",
+    "P1 Inf Health Not Decrease",
+    "P1 Inf Power Attack Not Decrease",
+    "P1 Inf Special Focus Power",
+    "Invincible",
+    "P1 Max Hit x999 Combo",
+    "Score Multiplier 8x",
+    "Easier to Complete Challenge",
+    "Inf. Lives (Credits)"
+   ]
+  },
+  {
+   "id": "D72DF31AD403322F",
+   "version": "1.0.2",
+   "cheats": 9,
+   "credits": "Breeze beta99r ",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "P1 Inf Health Not Decrease",
+    "P1 Inf Power Attack Not Decrease",
+    "P1 Inf Special Focus Power",
+    "Invincible",
+    "P1 Max Hit x999 Combo",
+    "Score Multiplier 8x",
+    "Easier to Complete Challenge",
+    "Inf. Lives (Credits)"
+   ]
+  },
+  {
+   "id": "477B20D002D199EF",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": "Breeze beta99r ",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "P1 Inf Health Not Decrease",
+    "P1 Inf Power Attack Not Decrease",
+    "P1 Inf Special Focus Power",
+    "P1 Max Hit x999 Combo",
+    " hp, mp, sp"
+   ]
+  },
+  {
+   "id": "7473B4335A2E83F3",
+   "version": null,
+   "cheats": 9,
+   "credits": "WiduraGoez",
+   "names": [
+    "MASTER RESTORE/OFF ENABLE",
+    "P1 Inf Health Not Decrease",
+    "P1 Inf Power Attack Not Decrease",
+    "P1 Inf Special Focus Power",
+    "Invincible",
+    "P1 Max Hit x999 Combo",
+    "Score Multiplier 8x",
+    "Easier to Complete Challenge",
+    "Inf. Lives"
+   ]
+  }
+ ]
+}

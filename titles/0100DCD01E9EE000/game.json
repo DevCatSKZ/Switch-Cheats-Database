@@ -1,0 +1,31 @@
+{
+ "id": "0100DCD01E9EE000",
+ "name": "LUNAR Remastered Collection",
+ "publisher": "GungHo America",
+ "released": "20250418",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "E5B50F82E777550B",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "No Battle on Touch Enemy ZL to Battle",
+    "HP 999 in Battle",
+    "MP 999 in Battle",
+    "Attack 255 in Battle",
+    "Defense 255 in Battle",
+    "EXP 100 after battle ignore display",
+    "No Battle on Touch Enemy ZL to Battle",
+    "Infinite Running Time",
+    "HP 999 in Battle",
+    "MP 999 in Battle",
+    "Attack 255 in Battle",
+    "Attack Defense 255 in Battle",
+    "EXP 100 after battle",
+    "EXP 100 after battle ignore display"
+   ]
+  }
+ ]
+}

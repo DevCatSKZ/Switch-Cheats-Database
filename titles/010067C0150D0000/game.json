@@ -1,0 +1,19 @@
+{
+ "id": "010067C0150D0000",
+ "name": "Dragons: Legends of The Nine Realms",
+ "publisher": "Outright Games",
+ "released": "20220923",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "C357055026D9706E",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hp 200",
+    "shards 8000"
+   ]
+  }
+ ]
+}

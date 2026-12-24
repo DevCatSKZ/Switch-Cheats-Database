@@ -1,0 +1,20 @@
+{
+ "id": "0100BE500BEA2000",
+ "name": "Transistor",
+ "publisher": "Supergiant Games",
+ "released": "20181101",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "7ED6B28290C61CBE",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf HP2",
+    "Enemy Won't Attack"
+   ]
+  }
+ ]
+}

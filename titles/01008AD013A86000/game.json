@@ -1,0 +1,23 @@
+{
+ "id": "01008AD013A86000",
+ "name": "Lost Ruins",
+ "publisher": "DANGEN Entertainment",
+ "released": "20220606",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "5454F6FD2D27BD48",
+   "version": "1.0.10.12",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "HP & MP Inf",
+    "HP & MP Inf Off",
+    "Coins x4",
+    "Coins x4 Off",
+    "Coins No Decrease",
+    "Coins No Decrease Off"
+   ]
+  }
+ ]
+}

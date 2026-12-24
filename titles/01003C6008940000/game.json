@@ -1,0 +1,37 @@
+{
+ "id": "01003C6008940000",
+ "name": "GUNBIRD for Nintendo Switch",
+ "publisher": "City Connection",
+ "released": "20180208",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "5783A91C341B29E4",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power"
+   ]
+  },
+  {
+   "id": "C6A4443809D9FA0A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Infinite Bombs",
+    "P1 Max Power",
+    "P2 Infinite Lives",
+    "P2 Infinite Bombs",
+    "P2 Max Power"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "0100A9D01C446000",
+ "name": "DRAGON QUEST VII Reimagined",
+ "publisher": "SQUARE ENIX",
+ "released": "20260205",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "AB06020960EDD828",
+   "version": "1.1.0",
+   "cheats": 28,
+   "credits": "zell",
+   "names": [
+    "Inf.Gold",
+    "Hero Lv99",
+    "Kiefer Lv99",
+    "Maribel Lv99",
+    "Hero Inf.HP&MP",
+    "Kiefer Inf.HP&MP",
+    "Maribel Inf.HP&MP",
+    "Hero Max HP&MP&Status",
+    "Kiefer Max HP&MP&Status",
+    "Maribel Max HP&MP&Status",
+    "Original Code by ネオ•グランゾン",
+    "Master Code",
+    "Ruff Lv99",
+    "Ruff Inf.HP&MP",
+    "Ruff Max HP&MP&Status",
+    "HP",
+    "MP",
+    "OHK=hold ZR to instant kill",
+    "XP x4",
+    "XP x16",
+    "XP x64",
+    "Max XP",
+    "Coin x4",
+    "Coin x16",
+    "Coin x64",
+    "Items 900",
+    "Inf.Items",
+    "OHK"
+   ]
+  }
+ ]
+}

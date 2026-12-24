@@ -1,0 +1,28 @@
+{
+ "id": "0100158023696000",
+ "name": "SaGa Emerald Beyond",
+ "publisher": "ARC SYSTEM WORKS",
+ "released": "20251002",
+ "regions": "HK/KR",
+ "builds": [
+  {
+   "id": "E5A353462E035F95",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "Max Star",
+    "Inf HP (1P)",
+    "Inf HP (2P)",
+    "Inf HP (3P)",
+    "Inf HP (4P)",
+    "Inf HP (5P)",
+    "Inf LP (1P)",
+    "Inf LP (2P)",
+    "Inf LP (3P)",
+    "Inf LP (4P)",
+    "Inf LP (5P)"
+   ]
+  }
+ ]
+}

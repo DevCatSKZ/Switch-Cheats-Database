@@ -1,0 +1,43 @@
+{
+ "id": "010053000B986000",
+ "name": "Road Redemption",
+ "publisher": "Tripwire Interactive",
+ "released": "20181106",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "314920E043074742",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "99999999 Money",
+    "99999999 Experience",
+    "Infinite Nitro"
+   ]
+  },
+  {
+   "id": "90B2CBD13A1F4249",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "01# Inf Health",
+    "02# Inf Nitro",
+    "03# Money Multiplier",
+    "04# Exp Multiplier"
+   ]
+  },
+  {
+   "id": "2E690A37BE3BB244",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money"
+   ]
+  }
+ ]
+}

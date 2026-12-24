@@ -1,0 +1,27 @@
+{
+ "id": "01004070022F0000",
+ "name": "Ittle Dew 2+",
+ "publisher": "Nicalis",
+ "released": "20171114",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FBB317949968AC41",
+   "version": "1.0.2",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf Heart by jhmiller"
+   ]
+  },
+  {
+   "id": "B375F9C4583E074B",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Inf Heart"
+   ]
+  }
+ ]
+}

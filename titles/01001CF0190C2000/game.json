@@ -1,0 +1,21 @@
+{
+ "id": "01001CF0190C2000",
+ "name": "Insomnis",
+ "publisher": "MERIDIEM GAMES",
+ "released": "20221027",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4C6727375D877B90",
+   "version": "1.01",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)"
+   ]
+  }
+ ]
+}

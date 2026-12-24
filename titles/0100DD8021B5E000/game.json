@@ -1,0 +1,28 @@
+{
+ "id": "0100DD8021B5E000",
+ "name": "Into the Restless Ruins",
+ "publisher": "Wales Interactive",
+ "released": "20250515",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "2E324D8DEC2E8CAA",
+   "version": "1.1.0",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "starting BP 50",
+    "hand size base 50",
+    "hand size 50",
+    "torch full",
+    "damage x4",
+    "relics 100",
+    "hp no dec",
+    "Off enable",
+    "For info",
+    "BP read",
+    "end"
+   ]
+  }
+ ]
+}

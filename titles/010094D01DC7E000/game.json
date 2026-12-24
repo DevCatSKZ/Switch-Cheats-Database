@@ -1,0 +1,29 @@
+{
+ "id": "010094D01DC7E000",
+ "name": "Tales of the Shire: A The Lord of The Rings™ Game",
+ "publisher": "Fictions",
+ "released": "20260325",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "80876AF5CEF98E23",
+   "version": null,
+   "cheats": 12,
+   "credits": "@morarin gbatemp",
+   "names": [
+    "MasterCode",
+    "ZL MoveSpeed x2",
+    "FriendLevelMax(add)",
+    "FreeShopping",
+    "NoReduceMoney",
+    "NoReduceWateringCan",
+    "CookKeepItems",
+    "EasyFishing",
+    "UnlockAllOutfits",
+    "UnlockAllDevOutfits",
+    "ZR+ZL UnlockAllRecipe&StationRecipe & AddAllIngredients&Seasoning",
+    "ExpandBackpack(100)"
+   ]
+  }
+ ]
+}

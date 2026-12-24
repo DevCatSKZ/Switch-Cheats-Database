@@ -1,0 +1,21 @@
+{
+ "id": "01004A0013790000",
+ "name": "DungeonTop",
+ "publisher": "QubicGames",
+ "released": "20201226",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "05FE9024B0AC5146",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Status",
+    "Max Status P4",
+    "Max Status P2",
+    "Max Status P3"
+   ]
+  }
+ ]
+}

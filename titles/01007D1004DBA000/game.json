@@ -1,0 +1,20 @@
+{
+ "id": "01007D1004DBA000",
+ "name": "ACA NeoGeo: Spin Master",
+ "publisher": "HAMSTER",
+ "released": "20170914",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "FE6ADBF2941B2D54",
+   "version": "1.0.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Lives",
+    "Invincible",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

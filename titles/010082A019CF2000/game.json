@@ -1,0 +1,19 @@
+{
+ "id": "010082A019CF2000",
+ "name": "Swordbreaker: Origins",
+ "publisher": "Sometimes You",
+ "released": "20230505",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "1FDC0E54EBAE95A8",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "no dying",
+    "Off enable"
+   ]
+  }
+ ]
+}

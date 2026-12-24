@@ -1,0 +1,26 @@
+{
+ "id": "0100685015A1A000",
+ "name": "アリス・ギア・アイギスCS ～コンチェルト オブ シミュラトリックス～",
+ "publisher": "MAGES.",
+ "released": "20220908",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "A811C097210060DB",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Restore Code (For Cancel Below Cheats)",
+    "#01. Earn Money (5x)",
+    "#02. Purchase wont decrease money",
+    "#03. Rank Exp (5x)",
+    "#04. Inf Hp",
+    "#05. To Enemy Damage (3x)",
+    "#06. Inf Self Ammo",
+    "#07. Inf SP",
+    "#08. SP Fast Increase"
+   ]
+  }
+ ]
+}

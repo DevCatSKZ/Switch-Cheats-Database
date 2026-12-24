@@ -1,0 +1,25 @@
+{
+ "id": "01007A90223D8000",
+ "name": "Apple Knight 2",
+ "publisher": "Limitless",
+ "released": "20250313",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "769F21BB2405DB89",
+   "version": "2.2.6",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Moonjump",
+    "Inf. Double Jumps",
+    "Inf. Health",
+    "Inf. Abilities",
+    "All Chests Found (AMS only)",
+    "Inf. Lives",
+    "Max Money",
+    "Credits: crazy_p"
+   ]
+  }
+ ]
+}

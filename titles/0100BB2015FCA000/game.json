@@ -1,0 +1,21 @@
+{
+ "id": "0100BB2015FCA000",
+ "name": "Squad 51 vs. the Flying Saucers",
+ "publisher": "WhisperGames",
+ "released": "20230316",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "DD4F8858BB96EA80",
+   "version": "1.8",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "life 10",
+    "off",
+    "Weapon Charged",
+    "off"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "010090C014D3C000",
+ "name": "Rogue Explorer",
+ "publisher": "eastasiasoft",
+ "released": "20210818",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7C7AAD88B10A5D4D",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Unlimited consuming Coins",
+    "Unlimited consuming Items",
+    "8x EXP",
+    "Invincible (Not suggest)",
+    "Invincible - off"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "01007E301AA90000",
+ "name": "Professor Layton and the New World of Steam",
+ "publisher": "LEVEL5",
+ "released": "20261209",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "CFEB7D84B13A6AB5",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "SaveUserData.TotalCoin 500",
+    "SaveUserData.TotalPoint"
+   ]
+  }
+ ]
+}

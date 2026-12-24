@@ -1,0 +1,18 @@
+{
+ "id": "01005C8005F34000",
+ "name": "Teslagrad",
+ "publisher": "Rain",
+ "released": "20171207",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6290D08CEB02EA4D",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Moon Jump"
+   ]
+  }
+ ]
+}

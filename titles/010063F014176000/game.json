@@ -1,0 +1,19 @@
+{
+ "id": "010063F014176000",
+ "name": "Danganronpa V3: Killing Harmony Anniversary Edition",
+ "publisher": "Spike Chunsoft US",
+ "released": "20211203",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "6CBEE0573826FF73",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

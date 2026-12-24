@@ -1,0 +1,29 @@
+{
+ "id": "0100A4301AA0C000",
+ "name": "METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version",
+ "publisher": "KONAMI",
+ "released": "20231024",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "3F60F1F5C6195FF4",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (default)"
+   ]
+  },
+  {
+   "id": "9E762F59BA61292A",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (default)"
+   ]
+  }
+ ]
+}

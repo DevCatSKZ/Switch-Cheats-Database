@@ -1,0 +1,25 @@
+{
+ "id": "010056C025FE0000",
+ "name": "Shardpunk",
+ "publisher": "Retrovibe",
+ "released": "20260326",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B86F130FB19006FF",
+   "version": "1.2.18",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "ActionPoints",
+    "HP",
+    "ShelterAP",
+    "inventory qty off",
+    "inventory qty no dec off",
+    "inventory qty 99",
+    "inventory qty no dec",
+    "InventoryItem _size 0"
+   ]
+  }
+ ]
+}

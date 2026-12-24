@@ -1,0 +1,26 @@
+{
+ "id": "010095702714A000",
+ "name": "Gurei",
+ "publisher": "Astrolabe Games",
+ "released": "20260723",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6B7DF894D28284B7",
+   "version": "1.132b",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    " moonjump",
+    " hover  move up",
+    " player health max+",
+    "PlayerHealth PlayerCurrentHealth",
+    "PlayerData basicMovementSpeed",
+    "For info",
+    "health",
+    "player state health",
+    "end"
+   ]
+  }
+ ]
+}

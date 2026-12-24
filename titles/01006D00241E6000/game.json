@@ -1,0 +1,22 @@
+{
+ "id": "01006D00241E6000",
+ "name": "Unrailed 2: Back on Track",
+ "publisher": "Indoor Astronaut",
+ "released": "20260611",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7F905307009BCB3A",
+   "version": null,
+   "cheats": 5,
+   "credits": "卡耐基的反复手",
+   "names": [
+    "master",
+    "cartridge no cd(插卡无cd)",
+    "All Wagons Ghost(全部车厢幽灵化)",
+    "  cartridge level max(插卡满级)",
+    "  bolts(螺栓)* 9999"
+   ]
+  }
+ ]
+}

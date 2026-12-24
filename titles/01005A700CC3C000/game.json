@@ -1,0 +1,22 @@
+{
+ "id": "01005A700CC3C000",
+ "name": "Mana Spark",
+ "publisher": "QubicGames",
+ "released": "20181222",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "527A6996351DF24F",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "inf hp40",
+    "HP 15",
+    "max HP 15",
+    "Coins 100000 must get one to take effect",
+    "Soul 10000 must get one to take effect"
+   ]
+  }
+ ]
+}

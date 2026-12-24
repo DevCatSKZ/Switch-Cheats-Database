@@ -1,0 +1,27 @@
+{
+ "id": "010072601DB8C000",
+ "name": "Shadow of the Ninja - Reborn",
+ "publisher": "ININ Games",
+ "released": "20240829",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "FC9D43EAC31B67C2",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Restor",
+    "Timer stop",
+    "Inf. Items",
+    "Gold Max",
+    "Inf. HP",
+    "ZL+X fly ,release and push ZL again can stand on air",
+    "ZR+Y change item",
+    "ZR+Y change item to fire dragon finally",
+    "ZR+Y change item to Mobile Drones finally",
+    "Original Code by herowang"
+   ]
+  }
+ ]
+}

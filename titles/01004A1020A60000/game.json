@@ -1,0 +1,26 @@
+{
+ "id": "01004A1020A60000",
+ "name": "GladMort",
+ "publisher": "PixelHeart",
+ "released": "20250327",
+ "regions": "AU/EU/JP/KR/US",
+ "builds": [
+  {
+   "id": "C30A2D719AAF3A38",
+   "version": "1.0.0",
+   "cheats": 9,
+   "credits": "Optantic",
+   "names": [
+    "Infinite Armor",
+    "Infinite Jump",
+    "Have All Weapons",
+    "ZL+UDL Change Charge Weapon Type",
+    "Quick Charge Weapon",
+    "Infinite Lives",
+    "Invincible",
+    "armour",
+    "life 5"
+   ]
+  }
+ ]
+}

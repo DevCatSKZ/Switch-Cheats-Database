@@ -1,0 +1,12 @@
+[www.cheatslips.com]
+
+[credits: Creature in the Well v1.0.1]
+
+[Creature in the Well v1.0.1 TID: 01007C600D778000 BID: 4329F538F6A82A49]
+
+[infinite health]
+580F0000 0535EBA8
+580F1000 00000028
+580F1000 00000380
+780F0000 000008C0
+640F0000 00000000 00000064

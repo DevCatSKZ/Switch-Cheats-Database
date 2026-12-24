@@ -1,0 +1,23 @@
+{
+ "id": "010000401313A000",
+ "name": "Demong Hunter",
+ "publisher": "TROOOZE",
+ "released": "20201029",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "F97054189A86DE4F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Attack X",
+    "Inf Attack A",
+    "Inf Attack Y",
+    "Inf HP",
+    "Inf Evasion",
+    "Max ATK"
+   ]
+  }
+ ]
+}

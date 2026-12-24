@@ -1,0 +1,25 @@
+{
+ "id": "010045A0193CE000",
+ "name": "Monster Menu The Scavenger's Cookbook",
+ "publisher": "NIS America",
+ "released": "20230523",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "F6DDDBD1D51F4B78",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "  ohk",
+    " attacker hp fill",
+    "shard 10000",
+    "stamina full",
+    "hp full during dungeon explore",
+    "condition 100%",
+    "weight 0",
+    "Off enable"
+   ]
+  }
+ ]
+}

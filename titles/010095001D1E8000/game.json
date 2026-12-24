@@ -1,0 +1,21 @@
+{
+ "id": "010095001D1E8000",
+ "name": "雷電NOVA",
+ "publisher": "モス",
+ "released": "20241031",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "E0EE6FB6CACDE51B",
+   "version": "1.0.1",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp",
+    "bomb",
+    "power up free"
+   ]
+  }
+ ]
+}

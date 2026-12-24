@@ -1,0 +1,25 @@
+{
+ "id": "01002AA004DB4000",
+ "name": "ACA NeoGeo: Burning Fight",
+ "publisher": "HAMSTER",
+ "released": "20170928",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "BDEE92E5EC9697C6",
+   "version": "1.0.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Lives",
+    "P2 Infinite HP",
+    "P2 Infinite Lives",
+    "P2 Infinite Lives",
+    "P1 Infinite Lives",
+    "P1 Infinite HP",
+    "P2 Infinite HP"
+   ]
+  }
+ ]
+}

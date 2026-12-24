@@ -1,0 +1,19 @@
+{
+ "id": "01003E3014AFE000",
+ "name": "WRC 10 The Official Game",
+ "publisher": "Nacon",
+ "released": "20220329",
+ "regions": "AU/EU/HK/US",
+ "builds": [
+  {
+   "id": "79649F5F657361AF",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "0100C3300D8C4000",
+ "name": "The Touryst",
+ "publisher": "Shin’en Multimedia",
+ "released": "20191121",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "0B66B82E9902A3C1",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money MAX"
+   ]
+  },
+  {
+   "id": "7DCDA84F355F527F",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Money"
+   ]
+  }
+ ]
+}

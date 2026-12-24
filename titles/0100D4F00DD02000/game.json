@@ -1,0 +1,65 @@
+{
+ "id": "0100D4F00DD02000",
+ "name": "DOOM II (Classic)",
+ "publisher": "Bethesda",
+ "released": "20190726",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1F6C11F9AE3C2148",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Armor",
+    "Inf Bullets",
+    "Inf Shotgun Rounds",
+    "Inf Rockets",
+    "Inf Cells"
+   ]
+  },
+  {
+   "id": "5BF6780E838C1E47",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Lights On IDBEHOLDL",
+    "Inf Armor and Health",
+    "Keys Firearms Ammo IDKFA",
+    "God Mode IDDQD"
+   ]
+  },
+  {
+   "id": "6A881B176CC04D49",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf HP AP",
+    "Inf Ammo",
+    "Have Weapons Keys and Inf Ammo",
+    "IDBEHOLD L",
+    "Low Time",
+    "Inf HealthArmor",
+    "IDDQD On",
+    "IDKFA"
+   ]
+  },
+  {
+   "id": "B23620B7C664034B",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Armor",
+    "Inf Bullets",
+    "Inf Shells",
+    "Inf Rockets",
+    "Inf Cells"
+   ]
+  }
+ ]
+}

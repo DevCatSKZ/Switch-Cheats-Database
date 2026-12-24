@@ -1,0 +1,18 @@
+{
+ "id": "010005D01FFC4000",
+ "name": "LAPIN",
+ "publisher": "CFK",
+ "released": "20251009",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "53CFCCBC092FB9E7",
+   "version": "1.0.3",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "  hover moonjump"
+   ]
+  }
+ ]
+}

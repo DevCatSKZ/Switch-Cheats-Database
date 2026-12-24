@@ -1,0 +1,19 @@
+{
+ "id": "0100BC501355A000",
+ "name": "電車でＧＯ！！ はしろう山手線",
+ "publisher": "スクウェア・エニックス",
+ "released": "20210318",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "72556BDF87FF54EA",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "99km/h Up dpad",
+    "0km/h ZL pad"
+   ]
+  }
+ ]
+}

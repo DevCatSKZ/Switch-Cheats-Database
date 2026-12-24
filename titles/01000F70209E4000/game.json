@@ -1,0 +1,21 @@
+{
+ "id": "01000F70209E4000",
+ "name": "Casual Sport Series: Hockey",
+ "publisher": "Revulo Games",
+ "released": "20241011",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "43C02489330D1AD1",
+   "version": "1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "  inf time (ZL+ZR zero time)",
+    "give me your score",
+    "cheats off",
+    "î‚¦ î‚§ inf time (ZL+ZR zero time)"
+   ]
+  }
+ ]
+}

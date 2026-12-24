@@ -1,0 +1,32 @@
+{
+ "id": "0100B08023EB8000",
+ "name": "The NameLess: Slay Dragon",
+ "publisher": "WhisperGames",
+ "released": "20250828",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "46AE9130A159CDDB",
+   "version": "1.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "coins 10k",
+    "fatigue 0",
+    "durability no dec",
+    "hp full",
+    "mp full",
+    "wp full",
+    "For info",
+    "item 1 qty 99",
+    "equipment 1 durability 99",
+    "hp combat",
+    "hp map",
+    "stats",
+    "qty",
+    "hp",
+    "end"
+   ]
+  }
+ ]
+}

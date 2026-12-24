@@ -1,0 +1,21 @@
+{
+ "id": "0100F8900ADC8000",
+ "name": "Beekyr Reloaded",
+ "publisher": "Akaoni Studio",
+ "released": "20180614",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A68D66C915322E4F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Lives on",
+    "never lose special off",
+    "Inf Lives off",
+    "never lose special on"
+   ]
+  }
+ ]
+}

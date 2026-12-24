@@ -1,0 +1,18 @@
+{
+ "id": "01003EF0118D2000",
+ "name": "Reed 2",
+ "publisher": "Ratalaika Games",
+ "released": "20200508",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D93FA66964036F0E",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Moon Jump"
+   ]
+  }
+ ]
+}

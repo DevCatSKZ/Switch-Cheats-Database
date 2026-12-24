@@ -1,0 +1,23 @@
+{
+ "id": "01008F9017F8C000",
+ "name": "They Always Run",
+ "publisher": "Plug In Digital",
+ "released": "20220519",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "14485C26D327F52A",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "ZR+UP Invincible ON ZR+DOWN off",
+    "Infinite SP",
+    "Run Speed 1.25x",
+    "ZL+B Moonjump",
+    "GP 999999"
+   ]
+  }
+ ]
+}

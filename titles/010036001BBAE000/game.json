@@ -1,0 +1,21 @@
+{
+ "id": "010036001BBAE000",
+ "name": "Vostok 2061",
+ "publisher": "Big Way",
+ "released": "20230809",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "A7833A29BBB58648",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "score x16",
+    "ammo",
+    "hp",
+    "Off enable"
+   ]
+  }
+ ]
+}

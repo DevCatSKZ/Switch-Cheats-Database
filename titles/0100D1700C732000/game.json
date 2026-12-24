@@ -1,0 +1,21 @@
+{
+ "id": "0100D1700C732000",
+ "name": "Monster Slayers",
+ "publisher": "Digerati",
+ "released": "20190405",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "341CD937B9A177A5",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "gold 1M",
+    "level 1",
+    "instant level 15",
+    "points 1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0100E6E00AF44000",
+ "name": "Octogeddon",
+ "publisher": "All Yes Good",
+ "released": "20190516",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "51AE5DF244C2F1EE",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible"
+   ]
+  }
+ ]
+}

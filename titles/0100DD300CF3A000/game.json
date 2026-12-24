@@ -1,0 +1,25 @@
+{
+ "id": "0100DD300CF3A000",
+ "name": "Timespinner",
+ "publisher": "Lunar Ray Games",
+ "released": "20190604",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "95947700181F5C61",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "999 HP v100",
+    "999 Aura",
+    "999 Sand",
+    "Can Double Jump",
+    "Infinite Double Jump",
+    "999999 Entropy",
+    "Energy unlimited",
+    "Instant Magic"
+   ]
+  }
+ ]
+}

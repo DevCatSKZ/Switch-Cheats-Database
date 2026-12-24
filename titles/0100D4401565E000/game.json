@@ -1,0 +1,62 @@
+{
+ "id": "0100D4401565E000",
+ "name": "PAC-MAN WORLD Re-PAC",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20220826",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0058D033DAA48B17",
+   "version": "1.0.2",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "576p Overall Resolution (Handheld's Performance Mode)",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Resolution Mode)",
+    "810p Overall Resolution (Docked's Performance Mode)",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Resolution Mode)",
+    "Inf HP - fall damage",
+    "Inf HP",
+    "Inf Lives",
+    "995 Pac Pellots",
+    "ZR temp 99 fruit",
+    "Max maze lives",
+    " ZR high jump",
+    " Instant finish Maze"
+   ]
+  },
+  {
+   "id": "A6742C9FD2D34157",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "ZR high jump",
+    "Inf HP - fall damage",
+    "Inf Lives",
+    "995 Pac Pellots",
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "576p Overall Resolution (Handheld's Performance Mode)",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Resolution Mode)",
+    "810p Overall Resolution (Docked's Performance Mode)",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Resolution Mode)",
+    "Inf HP",
+    "ZR temp 99 fruit",
+    "Max maze lives"
+   ]
+  }
+ ]
+}

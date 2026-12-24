@@ -1,0 +1,21 @@
+{
+ "id": "010072801D190000",
+ "name": "Slaughter: The Lost Outpost",
+ "publisher": "VenomizedArt",
+ "released": "20231110",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "5A490D18E57E4E8A",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "*HP OFF Jericoss",
+    "*HP",
+    "*Ammo OFF",
+    "*Ammo"
+   ]
+  }
+ ]
+}

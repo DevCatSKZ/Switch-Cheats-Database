@@ -1,0 +1,18 @@
+{
+ "id": "010087901ED04000",
+ "name": "なつもん！ ２０世紀の夏休み",
+ "publisher": "Spike Chunsoft",
+ "released": "20240620",
+ "regions": "HK",
+ "builds": [
+  {
+   "id": "5AC3CE1D5D5805AE",
+   "version": "1.0.2",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "stm no dec"
+   ]
+  }
+ ]
+}

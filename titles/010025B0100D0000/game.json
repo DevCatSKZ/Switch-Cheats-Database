@@ -1,0 +1,32 @@
+{
+ "id": "010025B0100D0000",
+ "name": "Sports Story",
+ "publisher": "Sidebar Games",
+ "released": "20221223",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "54274C14E7A05FAE",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Off",
+    "Money no decrease when buying",
+    "Shots don't decrease",
+    "items qty 99"
+   ]
+  },
+  {
+   "id": "49A60B9FB8A62BF3",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Money doesn't decrease when buying",
+    "Infinite items",
+    "Unlimited shots"
+   ]
+  }
+ ]
+}

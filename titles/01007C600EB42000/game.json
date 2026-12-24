@@ -1,0 +1,35 @@
+{
+ "id": "01007C600EB42000",
+ "name": "No More Heroes 3",
+ "publisher": "Grasshopper Manufacture",
+ "released": "20210827",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "8F55F6F72C9E9F4E",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Unlimited Energy",
+    "Max UC Money",
+    "Max WESN",
+    "Instant Kill (Not Suggest)"
+   ]
+  },
+  {
+   "id": "C3AF706F3F7844EA",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Unlimited Energy",
+    "Max UC Money",
+    "Instant Kill (Not Suggest)",
+    "Max WESN"
+   ]
+  }
+ ]
+}

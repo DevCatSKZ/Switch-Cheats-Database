@@ -1,0 +1,18 @@
+{
+ "id": "0100850011FDA000",
+ "name": "Drift Racing Madness",
+ "publisher": "Kodobur Yazilim",
+ "released": "20210222",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "DA2839FCE6E16A4E",
+   "version": "1.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "money 100k"
+   ]
+  }
+ ]
+}

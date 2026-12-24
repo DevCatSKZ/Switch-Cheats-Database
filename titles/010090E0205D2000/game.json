@@ -1,0 +1,36 @@
+{
+ "id": "010090E0205D2000",
+ "name": "Wizardry: The Five Ordeals",
+ "publisher": "Game*Spark Publishing",
+ "released": "20250130",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "646F9A2692143DE7",
+   "version": "2.0.20220713a",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    " hp 1000",
+    "mage mp no dec",
+    "priest mp no dec",
+    "priest mp no dec 1",
+    "    change coordinate",
+    " location restore",
+    " location save",
+    "Pointer to save location",
+    "bonus 90",
+    "set to max pt",
+    "For info",
+    "exp read",
+    "level 1 x=0, y=0",
+    " mage MP 9",
+    " priest MP 9",
+    "read Y",
+    "level read",
+    "end",
+    "Off enable"
+   ]
+  }
+ ]
+}

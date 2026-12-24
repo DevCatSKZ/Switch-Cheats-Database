@@ -1,0 +1,25 @@
+{
+ "id": "01001D4023C60000",
+ "name": "Day of the Shell",
+ "publisher": "Entalto Publishing",
+ "released": "20250729",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8B9D9D061FD6E65B",
+   "version": "1.1",
+   "cheats": 8,
+   "credits": "Day of the Shell 1.1 TID: 01001D4023C60000 BID: 8B9D9D061FD6E65B",
+   "names": [
+    "ohk",
+    "hp",
+    "gold",
+    "Off enable",
+    "For info",
+    "hp all",
+    "end",
+    "end"
+   ]
+  }
+ ]
+}

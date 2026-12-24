@@ -1,0 +1,20 @@
+{
+ "id": "01000F20102AC000",
+ "name": "The Copper Canyon Dixie Dash",
+ "publisher": "AlternativeSoftware",
+ "released": "20200423",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "2FBE522F4DBAD51E",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "LV1 Energy unlimited",
+    "LV2 Energy unlimited",
+    "LV3 Energy unlimited"
+   ]
+  }
+ ]
+}

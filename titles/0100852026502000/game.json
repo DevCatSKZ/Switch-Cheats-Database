@@ -1,0 +1,20 @@
+{
+ "id": "0100852026502000",
+ "name": "Tyrant's Realm",
+ "publisher": "Plug In Digital",
+ "released": "20260813",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "88D57EB2ED5323E1",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch(enable to restore ASM)",
+    "hp and stm full",
+    "coin"
+   ]
+  }
+ ]
+}

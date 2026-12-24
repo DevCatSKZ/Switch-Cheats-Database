@@ -1,0 +1,23 @@
+{
+ "id": "0100D85013754000",
+ "name": "Elliot",
+ "publisher": "JanduSoft",
+ "released": "20201224",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "428980F461AB5B44",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump @by TomSwitch",
+    "Inf Y @by TomSwitch",
+    "Dash Speed Up",
+    "Walk Speed Up",
+    "Moon Jump",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  }
+ ]
+}

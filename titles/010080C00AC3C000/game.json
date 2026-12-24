@@ -1,0 +1,23 @@
+{
+ "id": "010080C00AC3C000",
+ "name": "Caveman Chuck",
+ "publisher": "PrimeBit Games",
+ "released": "20200121",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "D1A4590FBB68204B",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Heart",
+    "Inf Life",
+    "Inf Time",
+    "Inf Bone",
+    "Inf Stone"
+   ]
+  }
+ ]
+}

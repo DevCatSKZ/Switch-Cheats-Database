@@ -1,0 +1,26 @@
+{
+ "id": "01005C7015D30000",
+ "name": "Tales of Kenzera: ZAU",
+ "publisher": "Electronic Arts",
+ "released": "20240423",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0CCE09C23816FA6A",
+   "version": "1.0.2",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Speed Up",
+    "Invincible",
+    "sp always 8",
+    "Off enable",
+    " hp full (use when not attacking)",
+    "hp pointer code",
+    "sp pointer code",
+    " hover   up"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "01004F701966E000",
+ "name": "DRAINUS",
+ "publisher": "PLAYISM",
+ "released": "20230202",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "D0E15EC304C98B76",
+   "version": "1.1.4",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "off",
+    "life no dec",
+    "Battery 99",
+    "S-Bomb Full",
+    "Guard Full"
+   ]
+  }
+ ]
+}

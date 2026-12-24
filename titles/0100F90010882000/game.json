@@ -1,0 +1,55 @@
+{
+ "id": "0100F90010882000",
+ "name": "Ys Origin",
+ "publisher": "Dotemu",
+ "released": "20201001",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "11C2B5B0961CD855",
+   "version": "2021.04.08",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "inf 999999 EP matias3ds",
+    "Max Gold",
+    "Inf SP",
+    "Inf HP",
+    "Max STR",
+    "Max DEF",
+    "Moon Jump",
+    "Speed UP",
+    "Invincible",
+    "MAX ATK",
+    "MAX DEF",
+    "ENERGY",
+    "MAX HP",
+    "Oxygen",
+    "SP",
+    "JUMP",
+    "CRITICAL",
+    "inf 999999 EP matias3ds",
+    "SPEED UP"
+   ]
+  },
+  {
+   "id": "31FC374BE830F17E",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "inf 999999 EP matias3ds",
+    "Max Gold",
+    "Inf SP",
+    "Inf HP",
+    "Max STR",
+    "Max DEF",
+    "Moon Jump",
+    "Speed UP",
+    "Invincible",
+    "inf 999999 EP matias3ds",
+    "inf 999999 EP"
+   ]
+  }
+ ]
+}

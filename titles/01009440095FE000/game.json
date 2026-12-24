@@ -1,0 +1,19 @@
+{
+ "id": "01009440095FE000",
+ "name": "Pode",
+ "publisher": "Henchman&Goon",
+ "released": "20180621",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "1022C3CEA1E0F546",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moonjump Rock by jhmiller",
+    "Moonjump Star by jhmiller"
+   ]
+  }
+ ]
+}

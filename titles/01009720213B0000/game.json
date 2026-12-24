@@ -1,0 +1,30 @@
+{
+ "id": "01009720213B0000",
+ "name": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "released": "20260828",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A91A62F1EF498080",
+   "version": "1.0.2",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "master",
+    "Timer Freeze",
+    "Timer Reset",
+    "Timer Less",
+    "Home Goals 99",
+    "Away Goals 0",
+    "Inf Stamina",
+    "Inf Skill Meter",
+    "off cheat",
+    "exp 100000",
+    "tickets 100000",
+    "en score 0",
+    "player score 100"
+   ]
+  }
+ ]
+}

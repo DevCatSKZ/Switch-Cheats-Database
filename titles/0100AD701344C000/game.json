@@ -1,0 +1,41 @@
+{
+ "id": "0100AD701344C000",
+ "name": "Mighty Goose",
+ "publisher": "PLAYISM",
+ "released": "20210605",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "A45E10D137D7FB6C",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Unlimited Tank Life",
+    "Unlimited shells",
+    "Unlimited sub weapon",
+    "Unlimited Bullets",
+    "MAX Stampede Slot",
+    "5x Combos",
+    "10x Combos",
+    "BOSS Quick kill",
+    "Gold x5",
+    "Gold 10x",
+    "Free Shopping"
+   ]
+  },
+  {
+   "id": "230115D50145B816",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP",
+    "Ammo",
+    "Money",
+    "Secondary weapon"
+   ]
+  }
+ ]
+}

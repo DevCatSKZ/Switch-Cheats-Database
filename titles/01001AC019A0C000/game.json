@@ -1,0 +1,22 @@
+{
+ "id": "01001AC019A0C000",
+ "name": "Songs of Conquest",
+ "publisher": "Coffee Stain",
+ "released": "20250617",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "4CCD57106100AA12",
+   "version": "1.5.6",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    " resource set hack",
+    " size full   ohk",
+    "For info",
+    "xp read",
+    "end"
+   ]
+  }
+ ]
+}

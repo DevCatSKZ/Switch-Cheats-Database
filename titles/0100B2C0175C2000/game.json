@@ -1,0 +1,35 @@
+{
+ "id": "0100B2C0175C2000",
+ "name": "Might & Magic - Clash of Heroes : Definitive Edition",
+ "publisher": "Dotemu",
+ "released": "20230720",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "58A71A8A87A2CA11",
+   "version": "1.0.2",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    " hp max   hp 0",
+    " ap full   ap 0",
+    "lots of res after buy",
+    "Off enable",
+    "î‚¥ hp max î‚¥ î‚¦ hp 0",
+    "î‚¤ ap full î‚¤ î‚¦ ap 0",
+    "î‚¤ ap full î‚¤ î‚¦ ap 0"
+   ]
+  },
+  {
+   "id": "4B4A72D51461E41A",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "*HP 888 Jericoss",
+    "* HP Max",
+    "* 88 Movimiento L Stick"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "0100CCF00F5BC000",
+ "name": "Outpost Delta",
+ "publisher": "Hidden Achievement",
+ "released": "20201020",
+ "regions": "AU/EU/KR/US",
+ "builds": [
+  {
+   "id": "923A91015F81B947",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Energy",
+    "Speed Up (Hold L3)",
+    "Moon Jump",
+    "Walk Through Walls (Hold L)"
+   ]
+  },
+  {
+   "id": "E339C1E93E63C242",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "gravity",
+    "granades"
+   ]
+  }
+ ]
+}

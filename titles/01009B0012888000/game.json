@@ -1,0 +1,21 @@
+{
+ "id": "01009B0012888000",
+ "name": "Birthday of Midnight",
+ "publisher": "Ratalaika Games",
+ "released": "20201002",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1F0D0B00618A9A4B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "DRight",
+    "DUp",
+    "DDown",
+    "DLeft"
+   ]
+  }
+ ]
+}

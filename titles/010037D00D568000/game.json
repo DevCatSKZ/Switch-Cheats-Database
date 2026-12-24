@@ -1,0 +1,45 @@
+{
+ "id": "010037D00D568000",
+ "name": "The Swords of Ditto: Mormo's Curse",
+ "publisher": "Devolver Digital",
+ "released": "20190502",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "FCB264311604CA8B",
+   "version": "1.4.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "inf hp",
+    "Money 执行者NO.X",
+    "Divine Coin 执行者NO.X",
+    "Time stop 执行者NO.X",
+    "Reset days 执行者NO.X",
+    "SWORD grade 99 执行者NO.X",
+    "Divine Coin 执行者NO.X",
+    "Money 执行者NO.X",
+    "Reset days 执行者NO.X",
+    "SWORD grade 99 执行者NO.X",
+    "Money",
+    "Divine Coin",
+    "Time stop",
+    "Reset days",
+    "SWORD grade 99"
+   ]
+  },
+  {
+   "id": "998578D430BC7D3F",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "金钱最大",
+    "天数重置",
+    "SWORD等级",
+    "神域纪念币",
+    "时间停止"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "010052A00A306000",
+ "name": "ACA NeoGeo: Ninja Combat",
+ "publisher": "HAMSTER",
+ "released": "20180531",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "82C4A7A267C13022",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Lives",
+    "P1 Max Power",
+    "P1 Infinite HP",
+    "P2 Infinite Lives",
+    "P2 Max Power",
+    "P2 Infinite HP"
+   ]
+  }
+ ]
+}

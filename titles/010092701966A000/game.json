@@ -1,0 +1,22 @@
+{
+ "id": "010092701966A000",
+ "name": "Little Witch Nobeta",
+ "publisher": "Idea Factory",
+ "released": "20230307",
+ "regions": "US",
+ "builds": [
+  {
+   "id": "7E2AA1ED5A6F65FA",
+   "version": "1.1.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "bars full",
+    "coins x4",
+    "charged",
+    "Off enable",
+    " moonjump"
+   ]
+  }
+ ]
+}

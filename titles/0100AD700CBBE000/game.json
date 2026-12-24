@@ -1,0 +1,35 @@
+{
+ "id": "0100AD700CBBE000",
+ "name": "Shadows of Adam",
+ "publisher": "CIRCLE Ent.",
+ "released": "20190503",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "B90544EF4061B848",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "Speed Up (Hold ZR)",
+    "Walk Through Walls (Hold ZL)",
+    "Max Status (1P)",
+    "Inf HP (4P)",
+    "Inf HP (2P)",
+    "Walk Through Walls (Hold ZL)",
+    "Inf AP (2P)",
+    "Max Status (5P)",
+    "Inf HP (3P)",
+    "Inf AP (1P)",
+    "Max Status (3P)",
+    "Inf HP (5P)",
+    "Inf AP (5P)",
+    "Max Status (2P)",
+    "Inf AP (4P)",
+    "Inf HP (1P)",
+    "Max Status (4P)",
+    "Inf AP (3P)"
+   ]
+  }
+ ]
+}

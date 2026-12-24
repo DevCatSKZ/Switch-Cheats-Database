@@ -1,0 +1,27 @@
+{
+ "id": "010031B0145B4000",
+ "name": "Road 96",
+ "publisher": "PLAION",
+ "released": "20210816",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "EAF3511193618B2A",
+   "version": "1.05",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "01008D700AB14000",
+ "name": "The Bug Butcher",
+ "publisher": "2Awesome Studio",
+ "released": "20181108",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "1763C8105148364A",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Score MAX",
+    "Coin MAX",
+    "Inf Life",
+    "Invincible",
+    "Inf Dash",
+    "Dash Speed Up",
+    "Reset Timer (ZL)",
+    "Inf Laser"
+   ]
+  },
+  {
+   "id": "F529FA78F576C24A",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Score MAX",
+    "Coin MAX",
+    "Inf Life",
+    "Invincible",
+    "Inf Dash",
+    "Dash Speed Up",
+    "Reset Timer (ZL)",
+    "Inf Laser"
+   ]
+  }
+ ]
+}

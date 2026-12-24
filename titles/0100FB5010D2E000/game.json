@@ -1,0 +1,37 @@
+{
+ "id": "0100FB5010D2E000",
+ "name": "3000th Duel",
+ "publisher": "Neopopcorn",
+ "released": "20200219",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "0081AC782552804F",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Walk through Walls (Hold R) (Hold R+L)",
+    "Moon Jump",
+    "Inf HP",
+    "Inf MP",
+    "Inf Stamina",
+    "Invincible"
+   ]
+  },
+  {
+   "id": "0A555073F1F52645",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Walk through Walls (Hold R) (Hold R+L)",
+    "Moon Jump",
+    "Inf HP",
+    "Inf MP",
+    "Inf Stamina",
+    "Moon Jump"
+   ]
+  }
+ ]
+}

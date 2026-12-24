@@ -1,0 +1,21 @@
+{
+ "id": "01009FE01BEA6000",
+ "name": "QuitToday",
+ "publisher": "JUSTDAN",
+ "released": "20251022",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8BD94543A145AFBB",
+   "version": "1.0.7",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "HP 10",
+    "coins 10000",
+    "charge 100",
+    "book 15"
+   ]
+  }
+ ]
+}

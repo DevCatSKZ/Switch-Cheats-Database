@@ -1,0 +1,50 @@
+{
+ "id": "010007B010FCC000",
+ "name": "Sniper Elite 4",
+ "publisher": "RebellionInteract",
+ "released": "20201117",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "4EEA2970DF38ECE1",
+   "version": "1.0.3",
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)",
+    "60 FPS (Alternative 2)",
+    "30 FPS (Default, Alternative 2)",
+    "60 FPS (Alternative 3)",
+    "30 FPS (Default, Alternative 3)",
+    "01# Ammo 255",
+    "02# Bpm60",
+    "03# XP 1000000",
+    "Invincible",
+    "Invincible - Restore"
+   ]
+  },
+  {
+   "id": "BBFD41DF5BA37D79",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "ammo 255 @tomvita",
+    "bpm60 @tomvita",
+    "XP 1000000 @tomvita",
+    "Invincible @Eiffel2018",
+    "Invincible - Restore @Eiffel2018",
+    "60 FPS",
+    "Default 30 FPS",
+    "Thompson Ammo @Jialeyne19",
+    "Thompson ammo @Jialeyne19",
+    "01# Ammo 255",
+    "02# Bpm60",
+    "03# XP 1000000"
+   ]
+  }
+ ]
+}

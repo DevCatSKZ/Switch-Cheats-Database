@@ -1,0 +1,23 @@
+{
+ "id": "0100F8E01D61A000",
+ "name": "Pretty Girls Klondike Solitaire PLUS",
+ "publisher": "eastasiasoft",
+ "released": "20240215",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "B2BE85EDB843D95C",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "TIME 0",
+    "Inf COMBO",
+    "Inf HINT",
+    "Inf SHUFFLE",
+    "Inf EXPOSE",
+    "Inf UNDO"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "0100D9901DD98000",
+ "name": "Spark The Electric Jester 3",
+ "publisher": "FreakZone Games",
+ "released": "20240725",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "3329DC0B822F3C48",
+   "version": "1.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "hp full",
+    "energy full",
+    "one hit kill",
+    " moonjump",
+    "coin x4",
+    "coin 100000 in shop",
+    "For info",
+    "coin read",
+    "end"
+   ]
+  }
+ ]
+}

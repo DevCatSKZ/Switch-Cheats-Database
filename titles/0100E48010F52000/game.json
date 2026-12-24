@@ -1,0 +1,26 @@
+{
+ "id": "0100E48010F52000",
+ "name": "グノーシア",
+ "publisher": "プチデポット",
+ "released": "20200430",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "C22B26791E9066A9",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Max Status",
+    "Max Lv",
+    "Sex Male (Hold - & Left)",
+    "Sex Woman (Hold - & Right)",
+    "Sex Asexual (Hold - & Y)",
+    "Max EX",
+    "LOOP 999 (Hold - & Up)",
+    "LOOP 1 (Hold - & Down)",
+    "ROUND 1 (Hold -)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "010032B013CE4000",
+ "name": "Razion EX",
+ "publisher": "NGDEV",
+ "released": "20210916",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "96CD3B41506ED18C",
+   "version": "1.0.3",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf.Credits",
+    "Invincibilty",
+    "Inf.Max X"
+   ]
+  }
+ ]
+}

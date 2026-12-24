@@ -1,0 +1,24 @@
+{
+ "id": "0100F7701778A000",
+ "name": "Dark Blood Reborn -ダークブラッド・リボーン-",
+ "publisher": "レジスタ",
+ "released": "20220428",
+ "regions": "JP",
+ "builds": [
+  {
+   "id": "AC20360BEF270347",
+   "version": "1.0.0",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Max ATK",
+    "Max DEF",
+    "Max MAG",
+    "Max SPD",
+    "Max Gold",
+    "Max Mana"
+   ]
+  }
+ ]
+}

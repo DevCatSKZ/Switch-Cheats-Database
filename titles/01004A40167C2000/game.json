@@ -1,0 +1,47 @@
+{
+ "id": "01004A40167C2000",
+ "name": "奇々怪界 黒マントの謎",
+ "publisher": "ナツメアタリ",
+ "released": "20220421",
+ "regions": "HK/JP/KR",
+ "builds": [
+  {
+   "id": "9BED1358D3166D88",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "Infinite Time",
+    "P1 Infinite Bombs",
+    "P1 Infinite Lives",
+    "P1 Max Power",
+    "P1 Coins 999",
+    "P1 Infinite Shields",
+    "P1 ZL+UDL Change Weapon"
+   ]
+  },
+  {
+   "id": "905749621EAF1B75",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "（งツ）ว Required Codes",
+    "（งツ）ว Restore Code",
+    "#01. Inf. Health",
+    "#02. Inf. Bombs",
+    "#03. No Pwr-Dn. when hit.",
+    "#04. 8x Coins Multiplier",
+    "#05. Freeze Timer",
+    "#06. (ZL) Max Weapon Level",
+    "#07. (ZR) Change to Blue Weapon",
+    "#08. (LT) Change to Red Weapon",
+    "#09. (RT) Change to Green Weapon",
+    "#10. (LStick) Add Shield (Absorbs 10 Hits)",
+    "- khuong ツ -",
+    "（งツ）ว Required Codes"
+   ]
+  }
+ ]
+}

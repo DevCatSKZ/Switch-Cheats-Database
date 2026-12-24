@@ -1,0 +1,25 @@
+{
+ "id": "0100B5B01AC50000",
+ "name": "Lucky Tower Ultimate",
+ "publisher": "AMC Games",
+ "released": "20260416",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "AFE27BDB9B2BE2CE",
+   "version": "1.0.14",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "jump function asm",
+    "stats : CharacterStats movementSpeed",
+    "stats : CharacterStats jumpForce",
+    "currentArmorValue",
+    "Helmet currentArmorVal",
+    "StandardWeaponInstance Weapon DamageCaused",
+    "<CurrentWeapon>k__BackingField : Weapon DamageCaused",
+    "<CurrentWeapon>k__BackingField : Weapon ThrowDamage"
+   ]
+  }
+ ]
+}

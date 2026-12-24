@@ -1,0 +1,42 @@
+{
+ "id": "010082501DAF2000",
+ "name": "Hero of Fate",
+ "publisher": "Happy Player",
+ "released": "20240118",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "61C6EECE55CC7DFA",
+   "version": "3.1.0.12",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "g x4",
+    "hp full",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "349976952AEA8592",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Max Coins",
+    "Max Thropy",
+    "Max Rainbow Crystal"
+   ]
+  },
+  {
+   "id": "EC41B6C0CCC15421",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf. Coins (DarkKaizer)",
+    "Inf. Trophy (DarkKaizer)",
+    "Inf. Rainbow Crystal (DarkKaizer)"
+   ]
+  }
+ ]
+}

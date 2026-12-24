@@ -1,0 +1,50 @@
+{
+ "id": "0100E5400BE64000",
+ "name": "R-Type Dimensions EX",
+ "publisher": "Tozai Games",
+ "released": "20181128",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A9BAB930855CED47",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Begin With Invincibility",
+    "Max Missiles on Pick Up",
+    "Max Pod Power on Pick Up",
+    "Max Bits on Pick Up"
+   ]
+  },
+  {
+   "id": "D13345DE88C6F94F",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Begin With Invincibility",
+    "Max Missiles on Pick Up",
+    "Max Pod Power on Pick Up",
+    "Max Bits on Pick Up"
+   ]
+  },
+  {
+   "id": "9987904475EA8346",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Begin With Invincibility",
+    "Max Missiles on Pick Up",
+    "Max Pod Power on Pick Up",
+    "Max Bits on Pick Up",
+    "Max Bits on Pick Up",
+    "Max Bits on Pick Up",
+    "Max Pod Power on Pick Up",
+    "Begin With Invincibility",
+    "Max Missiles on Pick Up"
+   ]
+  }
+ ]
+}

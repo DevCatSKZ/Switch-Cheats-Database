@@ -1,0 +1,18 @@
+{
+ "id": "010037D017F3C000",
+ "name": "Sailing Era",
+ "publisher": "BILIBILI HK",
+ "released": "20230720",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "EF06902B96845D0D",
+   "version": "1.0.2",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "exp 999999"
+   ]
+  }
+ ]
+}

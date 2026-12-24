@@ -1,0 +1,21 @@
+{
+ "id": "0100111004460000",
+ "name": "SONIC FORCES™ Digital Bonus Edition",
+ "publisher": "SEGA",
+ "released": "20171107",
+ "regions": "AU/EU",
+ "builds": [
+  {
+   "id": "6D9EA94F8AAC00A8",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "inf boost",
+    "60 FPS",
+    "30 FPS (default)",
+    "inf boost"
+   ]
+  }
+ ]
+}

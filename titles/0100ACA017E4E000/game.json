@@ -1,0 +1,93 @@
+{
+ "id": "0100ACA017E4E000",
+ "name": "NBA 2K23",
+ "publisher": "2K",
+ "released": "20220909",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "00CD19B40C36B34B",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alt)",
+    "30 FPS (Default, Alt)"
+   ]
+  },
+  {
+   "id": "04E52719F8472C43",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS (Alt)",
+    "30 FPS (Alt, Default)",
+    "60 FPS",
+    "30 FPS (Default)"
+   ]
+  },
+  {
+   "id": "7E8BA5483C4F5B45",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)"
+   ]
+  },
+  {
+   "id": "7F528F2C7BBF814C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)"
+   ]
+  },
+  {
+   "id": "8C496B844DD69A4E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alt)",
+    "30 FPS (Default, Alt)"
+   ]
+  },
+  {
+   "id": "C24D50430A608A4F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alt)",
+    "30 FPS (Default, Alt)"
+   ]
+  },
+  {
+   "id": "DA72F711ABF45649",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "60 FPS (Alternative)",
+    "30 FPS (Default, Alternative)"
+   ]
+  }
+ ]
+}

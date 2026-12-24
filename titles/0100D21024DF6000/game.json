@@ -1,0 +1,22 @@
+{
+ "id": "0100D21024DF6000",
+ "name": "KAZUMA KANEKO'S TSUKUYOMI",
+ "publisher": "COLOPL",
+ "released": "20260423",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "7EB3607F2CDA1906",
+   "version": "1.0.2",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Cheats by TomSwitch",
+    "energy no dec",
+    "hp",
+    "Player energy",
+    "Player hp=max"
+   ]
+  }
+ ]
+}

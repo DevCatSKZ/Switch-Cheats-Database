@@ -1,0 +1,20 @@
+{
+ "id": "0100074020D62000",
+ "name": "Glowpop",
+ "publisher": "Punnu Games",
+ "released": "20250307",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "6A07B0DD4C412BDD",
+   "version": "1.0.3",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "  hover moonjump",
+    "flag 4",
+    "save used 0"
+   ]
+  }
+ ]
+}

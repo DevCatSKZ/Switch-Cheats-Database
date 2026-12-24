@@ -1,0 +1,21 @@
+{
+ "id": "0100C67015076000",
+ "name": "Legend of Keepers: Career of a Dungeon Manager",
+ "publisher": "Goblinz Studio",
+ "released": "20210429",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "29CCA88A99029547",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "AUTO WIN",
+    "AUTO WIN OFF",
+    "3 PLAYER NO TURN ATTACK ON",
+    "3 PLAYER NO TURN ATTACK OFF"
+   ]
+  }
+ ]
+}

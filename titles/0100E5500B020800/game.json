@@ -1,0 +1,31 @@
+{
+ "id": "0100E5500B020800",
+ "name": "Neko Navy Daydream Edition",
+ "publisher": "Fruitbat Factory",
+ "released": "20190110",
+ "regions": "AU/EU/HK/JP/US",
+ "builds": [
+  {
+   "id": "FBD5D6C83ED9A340",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite Lives",
+    "Max Power",
+    "Infinite Credits"
+   ]
+  },
+  {
+   "id": "FF16116308DF4E4B",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite Lives",
+    "Max Power",
+    "Infinite Credits"
+   ]
+  }
+ ]
+}

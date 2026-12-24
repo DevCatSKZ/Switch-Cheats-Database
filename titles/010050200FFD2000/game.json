@@ -1,0 +1,27 @@
+{
+ "id": "010050200FFD2000",
+ "name": "Arcade Archives TwinBee",
+ "publisher": "HAMSTER",
+ "released": "20191205",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "95BE6CAE58392DD9",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Infinite Life",
+    "Invincible",
+    "Rapid Fire",
+    "Beam",
+    "Speed (ZL)",
+    "Barrier (Y)",
+    "Avatar (X)",
+    "3way (L)",
+    "Ball (R)",
+    "Annihilation (ZR)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "0100F2400D434000",
+ "name": "MachiKnights -Blood bagos-",
+ "publisher": "CFK",
+ "released": "20190509",
+ "regions": "AU/EU/HK/JP/KR/US",
+ "builds": [
+  {
+   "id": "8EB9F6FB15B3428B",
+   "version": "1.0.6",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "9999999 Money"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+[From MAX-CHEATS.com by optantic for FINAL FANTASY IX]
+
+[999999 GP after battle]
+04100000 9423AB90 000F423F
+
+[999999 EXP after battle]
+04100000 9423AB94 000F423F
+
+[99 AP after battle]
+01100000 9423AB98 00000063
+
+[999999 GP después de la batalla]
+04100000 9423AB90 000F423F
+
+[999999 EXP después de la batalla]
+04100000 9423AB94 000F423F
+
+[99 AP después de la batalla]
+01100000 9423AB98 00000063

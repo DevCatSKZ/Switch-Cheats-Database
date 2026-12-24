@@ -1,0 +1,42 @@
+{
+ "id": "0100BF600BF26000",
+ "name": "Chocobo's Mystery Dungeon: Every Buddy!",
+ "publisher": "SQUARE ENIX",
+ "released": "20190320",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "C51FC4337E825148",
+   "version": "1.0.1",
+   "cheats": 25,
+   "credits": null,
+   "names": [
+    "Max Money on Update (Enable)",
+    "Max Money on Update (Disable)",
+    "Add 999 BuddyPoints on Update (Enable)",
+    "Add 999 BuddyPoints on Update (Disable)",
+    "HP does not decrease (Player and Buddy) (Enable)",
+    "HP does not decrease (Player and Buddy) (Disable)",
+    "SP does not decrease (Player and Buddy) (Enable)",
+    "SP does not decrease (Player and Buddy) (Disable)",
+    "EP (Hunger) does not decrease (Player and Buddy) (Enable)",
+    "EP (Hunger) does not decrease (Player and Buddy) (Disable)",
+    "Enemy drops 999 JobPoints",
+    "Enemy drops 9999 JobPoints",
+    "Enemy drops Normal Amount JobPoints",
+    "100 Percent Normal Item Drop Rate (Enable)",
+    "100 Percent Normal Item Drop Rate (Disable)",
+    "100 Percent Rare Item Drop Rate (Enable)",
+    "100 Percent Rare Item Drop Rate (Disable)",
+    "100 Percent JopPoints Drop Rate (Enable)",
+    "100 Percent JopPoints Drop Rate (Disable)",
+    "100 Percent Gil Drop Rate (Enable)",
+    "100 Percent Gil Drop Rate (Disable)",
+    "100 Percent Item Steal Rate (Enable)",
+    "100 Percent Item Steal Rate (Disable)",
+    "100 Percent BuddyPoints Drop Rate (Enable)",
+    "100 Percent BuddyPoints Drop Rate (Disable)"
+   ]
+  }
+ ]
+}

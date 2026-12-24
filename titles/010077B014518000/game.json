@@ -1,0 +1,21 @@
+{
+ "id": "010077B014518000",
+ "name": "Stitchy in Tooki Trouble",
+ "publisher": "Forever Entertainment",
+ "released": "20210415",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "511C939D3EA8A74A",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "01# Inf Jump",
+    "02# Inf Lives",
+    "03# Every corn is a life",
+    "04# Inf Hearts"
+   ]
+  }
+ ]
+}

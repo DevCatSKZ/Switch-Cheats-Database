@@ -1,0 +1,23 @@
+{
+ "id": "01004FD00D66A000",
+ "name": "Caladrius Blaze",
+ "publisher": "H2 INTERACTIVE",
+ "released": "20190718",
+ "regions": "AU/EU/HK/KR/US",
+ "builds": [
+  {
+   "id": "CDD1C03D9879B8C4",
+   "version": "1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Ships unlimited",
+    "P1 Bombs unlimited",
+    "P1 Ether Chip unlimited",
+    "P2 Ships unlimited",
+    "P2 Bombs unlimited",
+    "P2 Ether Chip unlimited"
+   ]
+  }
+ ]
+}

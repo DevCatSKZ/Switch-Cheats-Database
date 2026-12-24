@@ -1,0 +1,39 @@
+{
+ "id": "010081B01777C000",
+ "name": "THEATRHYTHM FINAL BAR LINE",
+ "publisher": "SQUARE ENIX",
+ "released": "20230216",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "D5184DADFB82B39C",
+   "version": "1.0.3",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "№ 1. Inf. HP",
+    "№ 2. 8x EXP",
+    "№ 3. 5x Damage",
+    "№ 4. 2.5x Increasing Rate of Summon Bar",
+    "№ 5. Item does not decrease",
+    "№ 6. Unlock Key does not decrease",
+    "№ 7. AutoPlay (not suggest)"
+   ]
+  },
+  {
+   "id": "5CC7A76ED820CF4C",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "100% RRS 720p Default Handheld/1080p Docked",
+    "95% RRS 684p Handheld/1026p Default Docked",
+    "90% RRS 648p Handheld/972p Docked",
+    "80% RRS 576p Handheld/864p Docked",
+    "70% RRS 504p Handheld/756p Docked",
+    "60% RRS 432p Handheld/648p Docked",
+    "50% RRS 360p Handheld/540p Docked"
+   ]
+  }
+ ]
+}

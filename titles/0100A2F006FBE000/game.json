@@ -1,0 +1,22 @@
+{
+ "id": "0100A2F006FBE000",
+ "name": "Cat Quest",
+ "publisher": "Kepler Interactive",
+ "released": "20171110",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "0A4D71A302961148",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "99999999 GP",
+    "9999999 EXP for lv up more",
+    "99999 EXP for lv up less",
+    "9999999 EXP",
+    "999999 EXP"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "0100E25008E68000",
+ "name": "My Time at Portia",
+ "publisher": "Focus Entertainment",
+ "released": "20190416",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "981A2D07E0947446",
+   "version": "1.4.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Max Inf Money on",
+    "Freeze SkillPoints on",
+    "Inf Endurance On",
+    "Inf Stamina On",
+    "Mission Reward EXP Booster on",
+    "Farm Upgrade cost gold only on",
+    "Unlock Inv.Slot for free on",
+    "Unlock Inv.Slot for free off",
+    "Farm Upgrade cost gold only off",
+    "Inf Stamina Off",
+    "Mission Reward EXP Booster off",
+    "Hold ZL when split Items to get 999",
+    "Freeze SkillPoints off",
+    "Max Inf Money off",
+    "Inf Endurance Off"
+   ]
+  },
+  {
+   "id": "5A8D16ACE656D54B",
+   "version": "1.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max Inf Money off",
+    "Max Inf Money on"
+   ]
+  },
+  {
+   "id": "0F91DA8517FF2C47",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "ZL Have all Items you need",
+    "Max Inf Money on",
+    "Hold ZL when split Items to get 999",
+    "Freeze SkillPoints on",
+    "Inf Endurance On - hold RS to remove circle",
+    "Inf Stamina On",
+    "Mission Reward EXP Booster on",
+    "Farm Upgrade cost gold only on",
+    "All Cheats off",
+    "60 FPS",
+    "Default 30 FPS",
+    "Unlock Inv.Slot for free on"
+   ]
+  },
+  {
+   "id": "2BF861EB8A9D184A",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "5FC2C9CE6C79D64A",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Max Inf Money off",
+    "Inf Stamina On",
+    "Mission Reward EXP Booster off",
+    "Max Inf Money on",
+    "Farm Upgrade cost gold only off",
+    "Inf Endurance Off",
+    "Unlock Inv.Slot for free off",
+    "Freeze SkillPoints on",
+    "Unlock Inv.Slot for free on",
+    "Hold ZL when split Items to get 999",
+    "Mission Reward EXP Booster on",
+    "Farm Upgrade cost gold only on",
+    "Inf Endurance On",
+    "Freeze SkillPoints off",
+    "Inf Stamina Off"
+   ]
+  },
+  {
+   "id": "7A11FEE67D77DF44",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Max Inf Money on",
+    "Freeze SkillPoints on",
+    "Inf Endurance On",
+    "Inf Stamina On",
+    "Mission Reward EXP Booster on",
+    "Farm Upgrade cost gold only on",
+    "Unlock Inv.Slot for free on",
+    "Unlock Inv.Slot for free off",
+    "Mission Reward EXP Booster off",
+    "Inf Stamina Off",
+    "Farm Upgrade cost gold only off",
+    "Hold ZL when split Items to get 999",
+    "Freeze SkillPoints off",
+    "Max Inf Money off",
+    "Inf Endurance Off"
+   ]
+  },
+  {
+   "id": "DD16F4688AB7004B",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Inf Endurance Off",
+    "Mission Reward EXP Booster off",
+    "Unlock Inv.Slot for free off",
+    "Inf Endurance On",
+    "Hold ZL when split Items to get 999",
+    "Inf Stamina On",
+    "Freeze SkillPoints on",
+    "Farm Upgrade cost gold only on",
+    "Mission Reward EXP Booster on",
+    "Unlock Inv.Slot for free on",
+    "Farm Upgrade cost gold only off",
+    "Max Inf Money off",
+    "Inf Stamina Off",
+    "Max Inf Money on",
+    "Freeze SkillPoints off"
+   ]
+  }
+ ]
+}

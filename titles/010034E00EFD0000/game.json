@@ -1,0 +1,44 @@
+{
+ "id": "010034E00EFD0000",
+ "name": "MISTOVER",
+ "publisher": "KRAFTON",
+ "released": "20191010",
+ "regions": "AU/EU/US",
+ "builds": [
+  {
+   "id": "72353029E0DD9843",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf Food",
+    "Inf Sight Range"
+   ]
+  },
+  {
+   "id": "9B3B5F6D3D95AE4C",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "99 mil Gold",
+    "Inf Food",
+    "Inf Light"
+   ]
+  },
+  {
+   "id": "A845C02558E6E447",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP 999 Expedition",
+    "Inf luminosity 999 Expedition",
+    "Inf HP 9999 Expedition",
+    "Inf Money 1,000,000,000",
+    "Inf luminosity 9999 Expedition",
+    "Inf Money 1,000,000,000"
+   ]
+  }
+ ]
+}

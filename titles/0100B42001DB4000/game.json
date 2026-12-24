@@ -1,0 +1,41 @@
+{
+ "id": "0100B42001DB4000",
+ "name": "ACA NeoGeo: The King of Fighters '98",
+ "publisher": "HAMSTER",
+ "released": "20170309",
+ "regions": "AU/EU/JP/US",
+ "builds": [
+  {
+   "id": "A45E6532566B6592",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Inf Character Select Turn off after",
+    "Inf Round Time",
+    "P1 Infinite HP",
+    "P1 Inf Super Advanced",
+    "P1 Inf Super Extra",
+    "P1 Never Dizzy",
+    "P2 NO Super Advanced",
+    "P2 NO HP",
+    "CPU Always Dizzy",
+    "hitanywhere",
+    "hitanywhere",
+    "hitanywhere"
+   ]
+  },
+  {
+   "id": "1E7696EE3BF2324E",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP",
+    "P1 Infinite Super",
+    "P2 NO HP",
+    "P2 NO Super"
+   ]
+  }
+ ]
+}
