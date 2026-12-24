@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `CB29E9113A190FCE` | 1.0.1 | 57 | [cheats/CB29E9113A190FCE.txt](cheats/CB29E9113A190FCE.txt) |
+| `CB29E9113A190FCE` | 1.0.1 | 56 | [cheats/CB29E9113A190FCE.txt](cheats/CB29E9113A190FCE.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -12,7 +12,7 @@
 
 Credits: gbatemp.net
 
-<details><summary>57 cheats</summary>
+<details><summary>56 cheats</summary>
 
 - master
 - exp x 16
@@ -70,6 +70,5 @@ Credits: gbatemp.net
 - dam x 2
 - master
 - end
-- master
 
 </details>

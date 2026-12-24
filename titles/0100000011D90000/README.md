@@ -6,8 +6,8 @@
 |---|---|---:|---|
 | `A16802625E7826BF` | 1.3.2 | 1 | [cheats/A16802625E7826BF.txt](cheats/A16802625E7826BF.txt) |
 | `94CEAE325C205C4B` | 1.3.0 | 962 | [cheats/94CEAE325C205C4B.txt](cheats/94CEAE325C205C4B.txt) |
-| `EA058A067CBD6943` | 1.1.0 | 42 | [cheats/EA058A067CBD6943.txt](cheats/EA058A067CBD6943.txt) |
-| `F87FC6075104EC4D` | 1.0.0 | 26 | [cheats/F87FC6075104EC4D.txt](cheats/F87FC6075104EC4D.txt) |
+| `EA058A067CBD6943` | 1.1.0 | 41 | [cheats/EA058A067CBD6943.txt](cheats/EA058A067CBD6943.txt) |
+| `F87FC6075104EC4D` | 1.0.0 | 25 | [cheats/F87FC6075104EC4D.txt](cheats/F87FC6075104EC4D.txt) |
 | `1B5215DF918BA04B` | ? | 120 | [cheats/1B5215DF918BA04B.txt](cheats/1B5215DF918BA04B.txt) |
 | `35B9D8779B195141` | ? | 2 | [cheats/35B9D8779B195141.txt](cheats/35B9D8779B195141.txt) |
 | `BC259F7EE8E79A49` | ? | 95 | [cheats/BC259F7EE8E79A49.txt](cheats/BC259F7EE8E79A49.txt) |
@@ -1000,7 +1000,7 @@ Credits: Narem12
 
 Credits: 8BitWonder
 
-<details><summary>42 cheats</summary>
+<details><summary>41 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Invincible
@@ -1025,7 +1025,6 @@ Credits: 8BitWonder
 - \* Palkia (Pearl)
 - 60 FPS
 - 30 FPS
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Max Pokedollars 1.1
 - Shiny Pokemon OFF (HOLD ZL)
@@ -1051,7 +1050,7 @@ Credits: 8BitWonder
 
 Credits: 8BitWonder
 
-<details><summary>26 cheats</summary>
+<details><summary>25 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Invincible
@@ -1076,7 +1075,6 @@ Credits: 8BitWonder
 - \* Palkia (Pearl)
 - 60 FPS
 - 30 FPS
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 

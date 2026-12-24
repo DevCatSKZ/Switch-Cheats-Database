@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0EDBC12F53AEB997` | 1.0.105 | 19 | [cheats/0EDBC12F53AEB997.txt](cheats/0EDBC12F53AEB997.txt) |
+| `0EDBC12F53AEB997` | 1.0.105 | 18 | [cheats/0EDBC12F53AEB997.txt](cheats/0EDBC12F53AEB997.txt) |
 | `68CE5826B316692B` | ? | 8 | [cheats/68CE5826B316692B.txt](cheats/68CE5826B316692B.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 0EDBC12F53AEB997 (v1.0.105)
 
-<details><summary>19 cheats</summary>
+<details><summary>18 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Invincible
@@ -20,7 +20,6 @@
 - 5x Money gain
 - Infinite Jump
 - Infinite Stolen Weapon Usage
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - p1. life unlimited
 - p2. unlimited life

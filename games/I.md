@@ -20,7 +20,7 @@
 | [Illusion of L'Phalcia](../titles/01000B700EC22000/README.md) | `01000B700EC22000` | 1 | 31 |
 | [Immortal Redneck](../titles/01000F400435A000/README.md) | `01000F400435A000` | 1 | 6 |
 | [Immortals Fenyx Rising™](../titles/01004A600EC0A000/README.md) | `01004A600EC0A000` | 9 | 102 |
-| [Imp of the Sun](../titles/01003C4016B12000/README.md) | `01003C4016B12000` | 1 | 9 |
+| [Imp of the Sun](../titles/01003C4016B12000/README.md) | `01003C4016B12000` | 1 | 8 |
 | [IMPLOSION](../titles/0100737003190000/README.md) | `0100737003190000` | 1 | 7 |
 | [In My Shadow](../titles/010022A01537A000/README.md) | `010022A01537A000` | 2 | 12 |
 | [In rays of the Light](../titles/0100A760129A0000/README.md) | `0100A760129A0000` | 1 | 2 |
@@ -37,7 +37,7 @@
 | [Inscryption](../titles/010027F017B12000/README.md) | `010027F017B12000` | 1 | 3 |
 | [Inside Grass: A little adventure](../titles/0100EC7012D34000/README.md) | `0100EC7012D34000` | 1 | 5 |
 | [Insomnis](../titles/01001CF0190C2000/README.md) | `01001CF0190C2000` | 1 | 4 |
-| [Into the Dead 2](../titles/01000F700DECE000/README.md) | `01000F700DECE000` | 2 | 19 |
+| [Into the Dead 2](../titles/01000F700DECE000/README.md) | `01000F700DECE000` | 2 | 18 |
 | [Into the Restless Ruins](../titles/0100DD8021B5E000/README.md) | `0100DD8021B5E000` | 1 | 11 |
 | [Intrepid Izzy](../titles/0100897019402000/README.md) | `0100897019402000` | 1 | 6 |
 | [Inukari - Chase of Deception](../titles/010082301754C000/README.md) | `010082301754C000` | 1 | 5 |

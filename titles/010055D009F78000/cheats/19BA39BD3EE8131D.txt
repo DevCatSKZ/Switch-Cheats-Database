@@ -293,10 +293,6 @@
 610B01C0 00000000 000000FF
 20000000
 
-[Highlight Pointer Code]
-580B0000 01A3CA48
-580B1000 00021068
-
 [{Fire Emblem Three Houses V1.0.2]
 
 [Mode : Classic]

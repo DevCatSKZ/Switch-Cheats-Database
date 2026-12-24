@@ -62,7 +62,7 @@
 | [Knightin'+](../titles/01005F8010D98000/README.md) | `01005F8010D98000` | 1 | 6 |
 | [Knights of Braveland](../titles/010064001A6EE000/README.md) | `010064001A6EE000` | 1 | 5 |
 | [Knights of Grayfang](../titles/01006CD01D78C000/README.md) | `01006CD01D78C000` | 2 | 10 |
-| [Koa and the Five Pirates of Mara](../titles/0100C57019BA2000/README.md) | `0100C57019BA2000` | 1 | 9 |
+| [Koa and the Five Pirates of Mara](../titles/0100C57019BA2000/README.md) | `0100C57019BA2000` | 1 | 8 |
 | [Kokoro Clover Season1](../titles/01006AE018924000/README.md) | `01006AE018924000` | 1 | 1 |
 | [Kong: Survivor Instinct](../titles/0100D400244D4000/README.md) | `0100D400244D4000` | 2 | 40 |
 | [KonoSuba: God's Blessing on this Wonderful World! Labyrinth of Hope and the Gathering Adventurers Plus (JP)](../titles/01004920105FC000/README.md) | `01004920105FC000` | 1 | 26 |

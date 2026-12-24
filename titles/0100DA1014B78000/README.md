@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `095B0D3F9B1FBD3E` | 1.0.0 | 21 | [cheats/095B0D3F9B1FBD3E.txt](cheats/095B0D3F9B1FBD3E.txt) |
+| `095B0D3F9B1FBD3E` | 1.0.0 | 20 | [cheats/095B0D3F9B1FBD3E.txt](cheats/095B0D3F9B1FBD3E.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 095B0D3F9B1FBD3E (v1.0.0)
 
-<details><summary>21 cheats</summary>
+<details><summary>20 cheats</summary>
 
 - Master Code (includes share functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -30,7 +30,6 @@
 - \#14. 2.8x Jumping Height (Hold ZL)
 - \#15. Tokens 99
 - \#16. EXP 1000000
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 

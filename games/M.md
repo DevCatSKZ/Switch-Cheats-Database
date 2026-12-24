@@ -33,7 +33,7 @@
 | [Mario + Rabbids Kingdom Battle](../titles/010067300059A000/README.md) | `010067300059A000` | 1 | 22 |
 | [MARIO + RABBIDS SPARKS OF HOPE](../titles/0100317013770000/README.md) | `0100317013770000` | 5 | 76 |
 | [Mario Golf™: Super Rush](../titles/0100C9C00E25C000/README.md) | `0100C9C00E25C000` | 3 | 23 |
-| [Mario Kart 8 Deluxe](../titles/0100152000022000/README.md) | `0100152000022000` | 17 | 312 |
+| [Mario Kart 8 Deluxe](../titles/0100152000022000/README.md) | `0100152000022000` | 17 | 309 |
 | [Mario Party™ Superstars](../titles/01006FE013472000/README.md) | `01006FE013472000` | 3 | 59 |
 | [Mario Strikers™: Battle League](../titles/010019401051C000/README.md) | `010019401051C000` | 7 | 252 |
 | [Mario Tennis™ Aces](../titles/0100BDE00862A000/README.md) | `0100BDE00862A000` | 8 | 45 |
@@ -83,8 +83,8 @@
 | [Mercenaries Saga Chronicles](../titles/0100273008FBC000/README.md) | `0100273008FBC000` | 1 | 51 |
 | [Mercenaries Wings: The False Phoenix](../titles/010094500C216000/README.md) | `010094500C216000` | 1 | 1 |
 | [Mercenary Kings: Reloaded Edition](../titles/0100F900046C4000/README.md) | `0100F900046C4000` | 1 | 7 |
-| [METAL DOGS](../titles/0100A6E01681C000/README.md) | `0100A6E01681C000` | 2 | 26 |
-| [METAL GEAR SOLID - Master Collection Version](../titles/0100C1301A9C2000/README.md) | `0100C1301A9C2000` | 1 | 44 |
+| [METAL DOGS](../titles/0100A6E01681C000/README.md) | `0100A6E01681C000` | 2 | 25 |
+| [METAL GEAR SOLID - Master Collection Version](../titles/0100C1301A9C2000/README.md) | `0100C1301A9C2000` | 1 | 43 |
 | [Metal Gear Solid 2: Sons of Liberty](../titles/0100A4301AA0C001/README.md) | `0100A4301AA0C001` | 2 | 53 |
 | [METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version](../titles/0100A4301AA0C000/README.md) | `0100A4301AA0C000` | 2 | 4 |
 | [Metal Gear Solid 3: Snake Eater](../titles/010047F01AA10001/README.md) | `010047F01AA10001` | 2 | 67 |
@@ -103,7 +103,7 @@
 | [METRO QUESTER](../titles/010046301C3F0000/README.md) | `010046301C3F0000` | 1 | 6 |
 | [Metro: Last Light Redux](../titles/0100F0400E850000/README.md) | `0100F0400E850000` | 1 | 42 |
 | [Metroid Prime 4 Beyond](../titles/010019A01E2F2000/README.md) | `010019A01E2F2000` | 1 | 27 |
-| [Metroid Prime Remastered](../titles/010012101468C000/README.md) | `010012101468C000` | 1 | 48 |
+| [Metroid Prime Remastered](../titles/010012101468C000/README.md) | `010012101468C000` | 1 | 47 |
 | [Metroid™ Dread](../titles/010093801237C000/README.md) | `010093801237C000` | 6 | 202 |
 | [Mezmeratu](../titles/010015C01EE2A000/README.md) | `010015C01EE2A000` | 1 | 3 |
 | [Micro Pico Racers](../titles/0100E5E012744000/README.md) | `0100E5E012744000` | 1 | 3 |
@@ -190,9 +190,9 @@
 | [Morkull Ascend to the Gods](../titles/0100216025F8C000/README.md) | `0100216025F8C000` | 1 | 17 |
 | [Morkull Ragast's Rage](../titles/0100A1301EECC000/README.md) | `0100A1301EECC000` | 1 | 9 |
 | [Morphite](../titles/0100776003F0C000/README.md) | `0100776003F0C000` | 1 | 13 |
-| [Mortal Kombat 11](../titles/0100F2200C984000/README.md) | `0100F2200C984000` | 23 | 273 |
+| [Mortal Kombat 11](../titles/0100F2200C984000/README.md) | `0100F2200C984000` | 23 | 272 |
 | [Mortal Kombat: Legacy Kollection](../titles/01005E902232A000/README.md) | `01005E902232A000` | 1 | 4 |
-| [Mortal Kombat™ 1](../titles/01006560184E6000/README.md) | `01006560184E6000` | 10 | 704 |
+| [Mortal Kombat™ 1](../titles/01006560184E6000/README.md) | `01006560184E6000` | 10 | 703 |
 | [Mortal Shell](../titles/0100154019A7C000/README.md) | `0100154019A7C000` | 2 | 189 |
 | [Moss: The Forgotten Relic](../titles/01003E201E810000/README.md) | `01003E201E810000` | 2 | 6 |
 | [Mother Russia Bleeds](../titles/0100D9C00AA52000/README.md) | `0100D9C00AA52000` | 1 | 5 |

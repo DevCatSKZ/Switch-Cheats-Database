@@ -55,7 +55,7 @@
 | [SDガンダム ジージェネレーション クロスレイズ プラチナムエディション(Retail Only)](../titles/010055700CEA8000/README.md) | `010055700CEA8000` | 1 | 16 |
 | [SDガンダム ジージェネレーション クロスレイズ プレミアムGサウンドエディション](../titles/010022900D3EC000/README.md) | `010022900D3EC000` | 7 | 174 |
 | [SD건담 배틀 얼라이언스](../titles/010080001783A000/README.md) | `010080001783A000` | 3 | 126 |
-| [SD건담 지 제네레이션 제네시스 for Nintendo Switch](../titles/0100CEE0140CE000/README.md) | `0100CEE0140CE000` | 2 | 16 |
+| [SD건담 지 제네레이션 제네시스 for Nintendo Switch](../titles/0100CEE0140CE000/README.md) | `0100CEE0140CE000` | 2 | 15 |
 | [Sea Horizon](../titles/0100ED401918A000/README.md) | `0100ED401918A000` | 1 | 6 |
 | [Sea of Solitude: The Director’s Cut](../titles/0100AFE012BA2000/README.md) | `0100AFE012BA2000` | 1 | 16 |
 | [Sea of Stars](../titles/01008C0016544000/README.md) | `01008C0016544000` | 8 | 121 |
@@ -103,7 +103,7 @@
 | [Shattered: Tale of the Forgotten King](../titles/0100A0F0180D6000/README.md) | `0100A0F0180D6000` | 1 | 15 |
 | [Sherlock Holmes: Crimes and Punishments](../titles/0100651014DBA000/README.md) | `0100651014DBA000` | 1 | 10 |
 | [Sherlock Holmes: The Devil’s Daughter](../titles/010020F014DBE000/README.md) | `010020F014DBE000` | 1 | 10 |
-| [Shieldmaiden: Remix Edition](../titles/01005C0016188000/README.md) | `01005C0016188000` | 1 | 9 |
+| [Shieldmaiden: Remix Edition](../titles/01005C0016188000/README.md) | `01005C0016188000` | 1 | 8 |
 | [Shieldwall Chronicles: Swords of the North](../titles/0100C7E01442C000/README.md) | `0100C7E01442C000` | 1 | 3 |
 | [Shikhondo - Soul Eater](../titles/010061400A990000/README.md) | `010061400A990000` | 1 | 2 |
 | [Shikhondo: BluePieta](../titles/0100FB0029F3E000/README.md) | `0100FB0029F3E000` | 1 | 2 |
@@ -111,7 +111,7 @@
 | [Shin chan: Shiro and the Coal Town](../titles/01007B601C608000/README.md) | `01007B601C608000` | 1 | 3 |
 | [Shin chan: Shiro and the Coal Town](../titles/0100A8B01E0C8000/README.md) | `0100A8B01E0C8000` | 1 | 6 |
 | [Shin Megami Tensei III Nocturne HD Remaster](../titles/01003B0012DC2000/README.md) | `01003B0012DC2000` | 4 | 70 |
-| [Shin Megami Tensei V](../titles/010063B012DC6000/README.md) | `010063B012DC6000` | 4 | 221 |
+| [Shin Megami Tensei V](../titles/010063B012DC6000/README.md) | `010063B012DC6000` | 4 | 220 |
 | [Shin Megami Tensei V](../titles/0100B870126CE000/README.md) | `0100B870126CE000` | 1 | 119 |
 | [Shin Megami Tensei V: Vengeance](../titles/010069C01AB82000/README.md) | `010069C01AB82000` | 6 | 132 |
 | [Shin Megami Tensei V: Vengeance](../titles/0100FD401AB0E000/README.md) | `0100FD401AB0E000` | 1 | 8 |
@@ -158,7 +158,7 @@
 | [Skelattack](../titles/01001A900F862000/README.md) | `01001A900F862000` | 1 | 2 |
 | [Skelethrone: The Chronicles of Ericona](../titles/0100E3401EC1E000/README.md) | `0100E3401EC1E000` | 1 | 8 |
 | [Skellboy](../titles/01008CA00CF34000/README.md) | `01008CA00CF34000` | 2 | 10 |
-| [Skul: The Hero Slayer](../titles/0100ACF013E9A000/README.md) | `0100ACF013E9A000` | 3 | 31 |
+| [Skul: The Hero Slayer](../titles/0100ACF013E9A000/README.md) | `0100ACF013E9A000` | 3 | 30 |
 | [Skull Island: Rise of Kong](../titles/01002C501AEDE000/README.md) | `01002C501AEDE000` | 1 | 6 |
 | [Skullgirls 2nd Encore](../titles/010046B00DE62000/README.md) | `010046B00DE62000` | 1 | 3 |
 | [Skully](../titles/0100D7B011654000/README.md) | `0100D7B011654000` | 2 | 9 |
@@ -236,10 +236,10 @@
 | [Space Elite Force](../titles/0100707011722000/README.md) | `0100707011722000` | 1 | 4 |
 | [Space Elite Force II](../titles/010084F0123AC000/README.md) | `010084F0123AC000` | 1 | 6 |
 | [Space Grunts](../titles/0100AE701287E000/README.md) | `0100AE701287E000` | 1 | 2 |
-| [Space Invaders Forever](../titles/0100F0C012C10000/README.md) | `0100F0C012C10000` | 1 | 13 |
+| [Space Invaders Forever](../titles/0100F0C012C10000/README.md) | `0100F0C012C10000` | 1 | 12 |
 | [Space Revenge](../titles/0100E0D014C4C000/README.md) | `0100E0D014C4C000` | 1 | 5 |
 | [Space Robinson](../titles/0100795011D68000/README.md) | `0100795011D68000` | 1 | 4 |
-| [Space Tail: Every Journey Leads Home](../titles/0100C37019BC2000/README.md) | `0100C37019BC2000` | 1 | 11 |
+| [Space Tail: Every Journey Leads Home](../titles/0100C37019BC2000/README.md) | `0100C37019BC2000` | 1 | 10 |
 | [Spark The Electric Jester 3](../titles/0100D9901DD98000/README.md) | `0100D9901DD98000` | 1 | 10 |
 | [Sparklite](../titles/01007ED00C032000/README.md) | `01007ED00C032000` | 2 | 7 |
 | [Spectacular Sparky](../titles/010009F011FB2000/README.md) | `010009F011FB2000` | 2 | 10 |
@@ -308,15 +308,15 @@
 | [Stitchy in Tooki Trouble](../titles/010077B014518000/README.md) | `010077B014518000` | 1 | 4 |
 | [StormEdge](../titles/010093001DFF2000/README.md) | `010093001DFF2000` | 1 | 11 |
 | [Story of a Gladiator](../titles/0100D5D00DAF2000/README.md) | `0100D5D00DAF2000` | 1 | 11 |
-| [STORY OF SEASONS: A Wonderful Life](../titles/01001F0019804000/README.md) | `01001F0019804000` | 2 | 74 |
-| [STORY OF SEASONS: A Wonderful Life](../titles/010076801929A000/README.md) | `010076801929A000` | 7 | 203 |
+| [STORY OF SEASONS: A Wonderful Life](../titles/01001F0019804000/README.md) | `01001F0019804000` | 2 | 72 |
+| [STORY OF SEASONS: A Wonderful Life](../titles/010076801929A000/README.md) | `010076801929A000` | 7 | 201 |
 | [STORY OF SEASONS: A Wonderful Life (EU)](../titles/0100F940192A0000/README.md) | `0100F940192A0000` | 1 | 7 |
 | [STORY OF SEASONS: Friends of Mineral Town](../titles/0100AA000EEB2000/README.md) | `0100AA000EEB2000` | 4 | 282 |
 | [STORY OF SEASONS: Friends of Mineral Town](../titles/0100ED400EEC2000/README.md) | `0100ED400EEC2000` | 8 | 566 |
 | [STORY OF SEASONS: Grand Bazaar](../titles/010056901ED1A000/README.md) | `010056901ED1A000` | 8 | 256 |
 | [Story of Seasons: Grand Bazaar Nintendo Switch™ 2 Edition](../titles/0100DD901ED24000/README.md) | `0100DD901ED24000` | 2 | 52 |
 | [STORY OF SEASONS: Pioneers of Olive Town](../titles/010013E013220000/README.md) | `010013E013220000` | 2 | 365 |
-| [STORY OF SEASONS: Pioneers of Olive Town](../titles/010082E012A84000/README.md) | `010082E012A84000` | 8 | 1,723 |
+| [STORY OF SEASONS: Pioneers of Olive Town](../titles/010082E012A84000/README.md) | `010082E012A84000` | 8 | 1,722 |
 | [Straimium Immortaly](../titles/0100DA000D71A000/README.md) | `0100DA000D71A000` | 1 | 3 |
 | [Stranded Deep](../titles/01004F4014C62000/README.md) | `01004F4014C62000` | 1 | 26 |
 | [Stranded Sails - Explorers of the Cursed Islands](../titles/010078D00E8F4000/README.md) | `010078D00E8F4000` | 1 | 3 |
@@ -356,7 +356,7 @@
 | [Super Mario 3D All-Stars](../titles/010049900F546002/README.md) | `010049900F546002` | 3 | 89 |
 | [Super Mario 3D All-Stars](../titles/010049900F546003/README.md) | `010049900F546003` | 3 | 76 |
 | [Super Mario 64 Port](../titles/054507E0B7552000/README.md) | `054507E0B7552000` | 5 | 64 |
-| [Super Mario Bros. Wonder](../titles/010015100B514000/README.md) | `010015100B514000` | 4 | 116 |
+| [Super Mario Bros. Wonder](../titles/010015100B514000/README.md) | `010015100B514000` | 4 | 115 |
 | [Super Mario Galaxy](../titles/010099C022B96000/README.md) | `010099C022B96000` | 1 | 19 |
 | [Super Mario Galaxy™ 2](../titles/0100FD8022DAA000/README.md) | `0100FD8022DAA000` | 3 | 32 |
 | [Super Mario Maker™ 2 + Nintendo Switch Online Bundle](../titles/01009B90006DC000/README.md) | `01009B90006DC000` | 5 | 165 |

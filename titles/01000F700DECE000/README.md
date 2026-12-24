@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `6C2E85A41EB3FB4A` | 1.0.1 | 17 | [cheats/6C2E85A41EB3FB4A.txt](cheats/6C2E85A41EB3FB4A.txt) |
+| `6C2E85A41EB3FB4A` | 1.0.1 | 16 | [cheats/6C2E85A41EB3FB4A.txt](cheats/6C2E85A41EB3FB4A.txt) |
 | `5DA7219E9C868B40` | ? | 2 | [cheats/5DA7219E9C868B40.txt](cheats/5DA7219E9C868B40.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -13,7 +13,7 @@
 
 Credits: Mike35
 
-<details><summary>17 cheats</summary>
+<details><summary>16 cheats</summary>
 
 - Ammo and Gas 8
 - Granades 3
@@ -26,7 +26,6 @@ Credits: Mike35
 - 10x Dog Exp
 - 10x Kills in Arcade mode
 - Created by Eiffel2018
-- CREATED BY EIFFEL2018
 - CREATED BY EIFFEL2018
 - Granadas 3
 - Inf Ammo

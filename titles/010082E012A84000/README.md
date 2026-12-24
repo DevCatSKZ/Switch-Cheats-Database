@@ -7,7 +7,7 @@
 | `BEBC5ACDDB4E124F` | 1.1.0 | 359 | [cheats/BEBC5ACDDB4E124F.txt](cheats/BEBC5ACDDB4E124F.txt) |
 | `125B5C959EE61041` | ? | 346 | [cheats/125B5C959EE61041.txt](cheats/125B5C959EE61041.txt) |
 | `35538F1462E51141` | ? | 346 | [cheats/35538F1462E51141.txt](cheats/35538F1462E51141.txt) |
-| `4410C92B04087143` | ? | 295 | [cheats/4410C92B04087143.txt](cheats/4410C92B04087143.txt) |
+| `4410C92B04087143` | ? | 294 | [cheats/4410C92B04087143.txt](cheats/4410C92B04087143.txt) |
 | `9A4BF855FB940C4D` | ? | 19 | [cheats/9A4BF855FB940C4D.txt](cheats/9A4BF855FB940C4D.txt) |
 | `A4095ADD59310847` | ? | 2 | [cheats/A4095ADD59310847.txt](cheats/A4095ADD59310847.txt) |
 | `AB82DAD4706E0747` | ? | 7 | [cheats/AB82DAD4706E0747.txt](cheats/AB82DAD4706E0747.txt) |
@@ -1089,7 +1089,7 @@
 
 ## 4410C92B04087143
 
-<details><summary>295 cheats</summary>
+<details><summary>294 cheats</summary>
 
 - (ZL) Stop Time \| (ZR) Resume Time
 - Inf. Stamina
@@ -1368,7 +1368,6 @@
 - CREDITS: BBHARK, CRAZY\_P, IMNOOB, MERLIN555
 - - Master Item Slot 1 Row 2 -
 - Black Pansy
-- CREDITS: BBHARK, CRAZY\_P, IMNOOB, MERLIN555
 - Have Max Sprite Coins
 - Have Max Sprite Points
 - Have Inf. Stamina

@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A164C9DAB8988B11` | ? | 9 | [cheats/A164C9DAB8988B11.txt](cheats/A164C9DAB8988B11.txt) |
+| `A164C9DAB8988B11` | ? | 8 | [cheats/A164C9DAB8988B11.txt](cheats/A164C9DAB8988B11.txt) |
 | `AD8FA9F610DB1015` | ? | 10 | [cheats/AD8FA9F610DB1015.txt](cheats/AD8FA9F610DB1015.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## A164C9DAB8988B11
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - HP 100/100
 - Moon Jump
@@ -19,7 +19,6 @@
 - Inf. Wine
 - Invincible - off
 - Created by Eiffel2018
-- CREATED BY EIFFEL2018
 - CREATED BY EIFFEL2018
 - Created by Eiffel2018
 

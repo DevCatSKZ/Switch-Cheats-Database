@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2E9D4A761AB93843` | 1.0.0 | 13 | [cheats/2E9D4A761AB93843.txt](cheats/2E9D4A761AB93843.txt) |
+| `2E9D4A761AB93843` | 1.0.0 | 12 | [cheats/2E9D4A761AB93843.txt](cheats/2E9D4A761AB93843.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 2E9D4A761AB93843 (v1.0.0)
 
-<details><summary>13 cheats</summary>
+<details><summary>12 cheats</summary>
 
 - Both Modes - Inf Lives ON
 - Both Modes - Inf Lives ON
@@ -22,7 +22,6 @@
 - Y ShotType BombL
 - X ShotType LaserL
 - B ShotType TLaser
-- MASTER CODE
 - MASTER CODE
 - Master code
 

@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9F15FCD4717ADA85` | ? | 10 | [cheats/9F15FCD4717ADA85.txt](cheats/9F15FCD4717ADA85.txt) |
+| `9F15FCD4717ADA85` | ? | 9 | [cheats/9F15FCD4717ADA85.txt](cheats/9F15FCD4717ADA85.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 9F15FCD4717ADA85
 
-<details><summary>10 cheats</summary>
+<details><summary>9 cheats</summary>
 
 - （งツ）ว Restore Code (For Nintendo Switch)
 - Required Codes
@@ -20,7 +20,6 @@
 - - khuong ツ -
 - REQUIRED CODES
 - （งツ）ว Restore Code (For Nintendo Switch)
-- REQUIRED CODES
 - Required Codes
 
 </details>

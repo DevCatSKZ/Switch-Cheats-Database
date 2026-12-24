@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A9AF6300AADEF1D1` | 1.0.2 | 18 | [cheats/A9AF6300AADEF1D1.txt](cheats/A9AF6300AADEF1D1.txt) |
+| `A9AF6300AADEF1D1` | 1.0.2 | 17 | [cheats/A9AF6300AADEF1D1.txt](cheats/A9AF6300AADEF1D1.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## A9AF6300AADEF1D1 (v1.0.2)
 
-<details><summary>18 cheats</summary>
+<details><summary>17 cheats</summary>
 
 - Invincible
 - 5x Enemy Killed
@@ -27,7 +27,6 @@
 - 1/4 Gold Spending in Beneath
 - Zero Shard Spending in Beneath
 - Created by Eiffel2018
-- CREATED BY EIFFEL2018
 - CREATED BY EIFFEL2018
 - Created by Eiffel2018
 

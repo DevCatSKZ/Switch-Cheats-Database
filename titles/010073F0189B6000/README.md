@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `044367B7FB3E5E29` | 3.2.0 | 17 | [cheats/044367B7FB3E5E29.txt](cheats/044367B7FB3E5E29.txt) |
-| `74068320E985798B` | 1.3.1 | 20 | [cheats/74068320E985798B.txt](cheats/74068320E985798B.txt) |
-| `53967A9A2C270EC4` | 1.2.0 | 19 | [cheats/53967A9A2C270EC4.txt](cheats/53967A9A2C270EC4.txt) |
-| `AA9C314357506BA5` | 1.1.0 | 19 | [cheats/AA9C314357506BA5.txt](cheats/AA9C314357506BA5.txt) |
-| `8750FDF251607F0F` | 1.0.0 | 19 | [cheats/8750FDF251607F0F.txt](cheats/8750FDF251607F0F.txt) |
+| `74068320E985798B` | 1.3.1 | 19 | [cheats/74068320E985798B.txt](cheats/74068320E985798B.txt) |
+| `53967A9A2C270EC4` | 1.2.0 | 18 | [cheats/53967A9A2C270EC4.txt](cheats/53967A9A2C270EC4.txt) |
+| `AA9C314357506BA5` | 1.1.0 | 18 | [cheats/AA9C314357506BA5.txt](cheats/AA9C314357506BA5.txt) |
+| `8750FDF251607F0F` | 1.0.0 | 18 | [cheats/8750FDF251607F0F.txt](cheats/8750FDF251607F0F.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -42,7 +42,7 @@ Credits: 2K417
 
 Credits: Eiffel2018
 
-<details><summary>20 cheats</summary>
+<details><summary>19 cheats</summary>
 
 - Master Code (includes share functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -60,7 +60,6 @@ Credits: Eiffel2018
 - №12. Damage Multiplier 5x
 - №13. Show Debug Info
 - №14. Turn back time (Hold ZR+L3)
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 - № 8. Items 99
@@ -69,7 +68,7 @@ Credits: Eiffel2018
 
 ## 53967A9A2C270EC4 (v1.2.0)
 
-<details><summary>19 cheats</summary>
+<details><summary>18 cheats</summary>
 
 - Master Code (includes share functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -87,7 +86,6 @@ Credits: Eiffel2018
 - №12. Damage Multiplier 5x
 - №13. Show Debug Info
 - №14. Turn back time (Hold ZR+L3)
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 
@@ -95,7 +93,7 @@ Credits: Eiffel2018
 
 ## AA9C314357506BA5 (v1.1.0)
 
-<details><summary>19 cheats</summary>
+<details><summary>18 cheats</summary>
 
 - Master Code (includes share functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -113,7 +111,6 @@ Credits: Eiffel2018
 - №12. Damage Multiplier 5x
 - №13. Show Debug Info
 - №14. Turn back time (Hold ZR+L3)
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 
@@ -121,7 +118,7 @@ Credits: Eiffel2018
 
 ## 8750FDF251607F0F (v1.0.0)
 
-<details><summary>19 cheats</summary>
+<details><summary>18 cheats</summary>
 
 - Master Code (includes share functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -139,7 +136,6 @@ Credits: Eiffel2018
 - №12. Damage Multiplier 5x
 - №13. Show Debug Info
 - №14. Turn back time (Hold ZR+L3)
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 

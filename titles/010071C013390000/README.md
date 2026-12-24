@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `D8278814BC44E5D3` | 1.0.7 | 6 | [cheats/D8278814BC44E5D3.txt](cheats/D8278814BC44E5D3.txt) |
-| `0A0D955453215B3F` | 1.0.1 | 9 | [cheats/0A0D955453215B3F.txt](cheats/0A0D955453215B3F.txt) |
+| `0A0D955453215B3F` | 1.0.1 | 8 | [cheats/0A0D955453215B3F.txt](cheats/0A0D955453215B3F.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -24,7 +24,7 @@
 
 ## 0A0D955453215B3F (v1.0.1)
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Invincible
@@ -32,7 +32,6 @@
 - 1000 EP Speed
 - Infinite TP
 - Resource hack (5x obtain, no reduce)
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 

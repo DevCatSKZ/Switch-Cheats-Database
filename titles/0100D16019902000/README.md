@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FDFA9A52DFA8D915` | 1.0.0 | 47 | [cheats/FDFA9A52DFA8D915.txt](cheats/FDFA9A52DFA8D915.txt) |
+| `FDFA9A52DFA8D915` | 1.0.0 | 46 | [cheats/FDFA9A52DFA8D915.txt](cheats/FDFA9A52DFA8D915.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -12,7 +12,7 @@
 
 Credits: khuong
 
-<details><summary>47 cheats</summary>
+<details><summary>46 cheats</summary>
 
 - Master Code (includes share functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -53,7 +53,6 @@ Credits: khuong
 - № 6. Max Potentiality Action Point
 - Restore Code (Use after unchecking any cheats below)
 - № 8. Money does not decrease
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 - ZL+ZR hp,sp,boost fill
 - Level 99

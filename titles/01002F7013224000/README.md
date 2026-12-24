@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54DE72AFB1AFCC43` | 1.0.2 | 16 | [cheats/54DE72AFB1AFCC43.txt](cheats/54DE72AFB1AFCC43.txt) |
 | `D626F7A72AF54744` | 1.0.2 | 44 | [cheats/D626F7A72AF54744.txt](cheats/D626F7A72AF54744.txt) |
-| `B07BB37077D3A54C` | 1.0.1 | 21 | [cheats/B07BB37077D3A54C.txt](cheats/B07BB37077D3A54C.txt) |
+| `B07BB37077D3A54C` | 1.0.1 | 20 | [cheats/B07BB37077D3A54C.txt](cheats/B07BB37077D3A54C.txt) |
 | `BC2F4AAC1278A545` | ? | 2 | [cheats/BC2F4AAC1278A545.txt](cheats/BC2F4AAC1278A545.txt) |
 | `BFD5BD430097654C` | ? | 39 | [cheats/BFD5BD430097654C.txt](cheats/BFD5BD430097654C.txt) |
 | `D5E60CEDFEECDC41` | ? | 7 | [cheats/D5E60CEDFEECDC41.txt](cheats/D5E60CEDFEECDC41.txt) |
@@ -89,7 +89,7 @@
 
 ## B07BB37077D3A54C (v1.0.1)
 
-<details><summary>21 cheats</summary>
+<details><summary>20 cheats</summary>
 
 - One hit kill
 - One hit kill and player HP and RP fill
@@ -103,7 +103,6 @@
 - Freeze time
 - 60 FPS
 - 30 FPS
-- MASTER CODE FOR SLOT POINTER
 - MASTER CODE FOR SLOT POINTER
 - money 999999999
 - fodder 50000

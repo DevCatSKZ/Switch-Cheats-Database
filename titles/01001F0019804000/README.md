@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `93747E10D2E58CB4` | 1.0.1 | 62 | [cheats/93747E10D2E58CB4.txt](cheats/93747E10D2E58CB4.txt) |
+| `93747E10D2E58CB4` | 1.0.1 | 60 | [cheats/93747E10D2E58CB4.txt](cheats/93747E10D2E58CB4.txt) |
 | `0D949C276FA7CC9E` | ? | 12 | [cheats/0D949C276FA7CC9E.txt](cheats/0D949C276FA7CC9E.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 93747E10D2E58CB4 (v1.0.1)
 
-<details><summary>62 cheats</summary>
+<details><summary>60 cheats</summary>
 
 - - STORY OF SEASONS A Wonderful Life -
 - 60 FPS
@@ -72,8 +72,6 @@
 - № 6. Inf. Items
 - № 7. ZL/ZR Change Item Slot 1 (ZL+ZR Reset)
 - THE CHEAT CODES ARE ORIGINALLY DEVELOPED BY @CRAZY\_P
-- THE CHEAT CODES ARE ORIGINALLY DEVELOPED BY @CRAZY\_P
-- The cheat codes are originally developed by @Crazy\_P
 - - STORY OF SEASONS A Wonderful Life -
 
 </details>

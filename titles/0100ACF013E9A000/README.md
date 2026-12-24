@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `50C426454C25A063` | 1.7.6 | 12 | [cheats/50C426454C25A063.txt](cheats/50C426454C25A063.txt) |
 | `5279C0D5E3A4C2AD` | ? | 10 | [cheats/5279C0D5E3A4C2AD.txt](cheats/5279C0D5E3A4C2AD.txt) |
-| `9CD50457D78ED3BB` | ? | 9 | [cheats/9CD50457D78ED3BB.txt](cheats/9CD50457D78ED3BB.txt) |
+| `9CD50457D78ED3BB` | ? | 8 | [cheats/9CD50457D78ED3BB.txt](cheats/9CD50457D78ED3BB.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -48,7 +48,7 @@
 
 ## 9CD50457D78ED3BB
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - Invincible
 - Instant Cooldown for Skill
@@ -56,7 +56,6 @@
 - Infinite Air Jump
 - 9999999 bones/coin/darkcite
 - Created by Eiffel2018, enjoy!
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 

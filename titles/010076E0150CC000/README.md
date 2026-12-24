@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `98B20F02EF446776` | 1.0.8 | 12 | [cheats/98B20F02EF446776.txt](cheats/98B20F02EF446776.txt) |
+| `98B20F02EF446776` | 1.0.8 | 11 | [cheats/98B20F02EF446776.txt](cheats/98B20F02EF446776.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 98B20F02EF446776 (v1.0.8)
 
-<details><summary>12 cheats</summary>
+<details><summary>11 cheats</summary>
 
 - Invincible
 - Infinite SP/MP
@@ -21,7 +21,6 @@
 - Infinite Skill Stone
 - Infinite Moves
 - Master Code, Created by Eiffel2018
-- MASTER CODE, CREATED BY EIFFEL2018
 - MASTER CODE, CREATED BY EIFFEL2018
 - Master Code, Created by Eiffel2018
 

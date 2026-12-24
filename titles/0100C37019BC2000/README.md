@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `C5E18AD101C1B6DE` | 1.0.0s | 11 | [cheats/C5E18AD101C1B6DE.txt](cheats/C5E18AD101C1B6DE.txt) |
+| `C5E18AD101C1B6DE` | 1.0.0s | 10 | [cheats/C5E18AD101C1B6DE.txt](cheats/C5E18AD101C1B6DE.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## C5E18AD101C1B6DE (v1.0.0s)
 
-<details><summary>11 cheats</summary>
+<details><summary>10 cheats</summary>
 
 - master code
 - ZL hoover
@@ -20,7 +20,6 @@
 - health
 - 60 FPS
 - 30 FPS (Default)
-- MASTER CODE
 - MASTER CODE
 - master code
 

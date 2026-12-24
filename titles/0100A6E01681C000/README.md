@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C4E99A309F64124E` | 1.0.4 | 14 | [cheats/C4E99A309F64124E.txt](cheats/C4E99A309F64124E.txt) |
-| `C08BE8DE6E40E54F` | 1.0.1 | 12 | [cheats/C08BE8DE6E40E54F.txt](cheats/C08BE8DE6E40E54F.txt) |
+| `C08BE8DE6E40E54F` | 1.0.1 | 11 | [cheats/C08BE8DE6E40E54F.txt](cheats/C08BE8DE6E40E54F.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -32,7 +32,7 @@
 
 ## C08BE8DE6E40E54F (v1.0.1)
 
-<details><summary>12 cheats</summary>
+<details><summary>11 cheats</summary>
 
 - Restore Codes
 - \#01a Invincible
@@ -43,7 +43,6 @@
 - \#05. 300% Running Speed
 - \#06. 5x EXP
 - \#07. Free Shop Items
-- RESTORE CODES
 - RESTORE CODES
 - Restore Codes
 

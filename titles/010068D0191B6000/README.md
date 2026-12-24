@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `864A25AD21856649` | 1.0.0 | 12 | [cheats/864A25AD21856649.txt](cheats/864A25AD21856649.txt) |
+| `864A25AD21856649` | 1.0.0 | 11 | [cheats/864A25AD21856649.txt](cheats/864A25AD21856649.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 864A25AD21856649 (v1.0.0)
 
-<details><summary>12 cheats</summary>
+<details><summary>11 cheats</summary>
 
 - Master Code (include shared functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -21,7 +21,6 @@
 - \#05. One-Hit-Kill
 - \#06. Inf. Data
 - \#07. Fast Jack Move Gauge
-- MASTER CODE (INCLUDE SHARED FUNCTIONS)
 - MASTER CODE (INCLUDE SHARED FUNCTIONS)
 - Master Code (include shared functions)
 

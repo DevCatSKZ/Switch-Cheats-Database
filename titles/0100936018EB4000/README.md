@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `5E341429F2C9B2C5` | 1.0.2 | 62 | [cheats/5E341429F2C9B2C5.txt](cheats/5E341429F2C9B2C5.txt) |
+| `5E341429F2C9B2C5` | 1.0.2 | 60 | [cheats/5E341429F2C9B2C5.txt](cheats/5E341429F2C9B2C5.txt) |
 | `ECF483EF8F957D50` | 1.0.1 | 55 | [cheats/ECF483EF8F957D50.txt](cheats/ECF483EF8F957D50.txt) |
 | `5CD4D359AFE5A266` | ? | 14 | [cheats/5CD4D359AFE5A266.txt](cheats/5CD4D359AFE5A266.txt) |
 
@@ -12,7 +12,7 @@
 
 ## 5E341429F2C9B2C5 (v1.0.2)
 
-<details><summary>62 cheats</summary>
+<details><summary>60 cheats</summary>
 
 - - Bokujou Monogatari Welcome! Wandafururaifu -
 - 60 FPS
@@ -73,8 +73,6 @@
 - № 6. Inf. Items
 - № 7. ZL/ZR Change Item Slot 1 (ZL+ZR Reset)
 - THE CHEAT CODES ARE ORIGINALLY DEVELOPED BY @CRAZY\_P
-- THE CHEAT CODES ARE ORIGINALLY DEVELOPED BY @CRAZY\_P
-- The cheat codes are originally developed by @Crazy\_P
 - - Bokujou Monogatari Welcome! Wandafururaifu -
 
 </details>

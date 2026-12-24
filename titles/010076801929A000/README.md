@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7EB6AA5DE87C0562` | 1.0.2 | 11 | [cheats/7EB6AA5DE87C0562.txt](cheats/7EB6AA5DE87C0562.txt) |
 | `FDBD3A3B672290F8` | 1.0.2 | 89 | [cheats/FDBD3A3B672290F8.txt](cheats/FDBD3A3B672290F8.txt) |
-| `31F04134CF9813D8` | 1.0.1 | 62 | [cheats/31F04134CF9813D8.txt](cheats/31F04134CF9813D8.txt) |
+| `31F04134CF9813D8` | 1.0.1 | 60 | [cheats/31F04134CF9813D8.txt](cheats/31F04134CF9813D8.txt) |
 | `0100936018EB4000` | ? | 10 | [cheats/0100936018EB4000.txt](cheats/0100936018EB4000.txt) |
 | `0D949C276FA7CC9E` | ? | 12 | [cheats/0D949C276FA7CC9E.txt](cheats/0D949C276FA7CC9E.txt) |
 | `462EFD38041F9ABA` | ? | 10 | [cheats/462EFD38041F9ABA.txt](cheats/462EFD38041F9ABA.txt) |
@@ -134,7 +134,7 @@ Credits: @crazy\_p gbatemp
 
 Credits: crazy\_p
 
-<details><summary>62 cheats</summary>
+<details><summary>60 cheats</summary>
 
 - - STORY OF SEASONS A Wonderful Life -
 - 60 FPS
@@ -195,8 +195,6 @@ Credits: crazy\_p
 - № 6. Inf. Items
 - № 7. ZL/ZR Change Item Slot 1 (ZL+ZR Reset)
 - THE CHEAT CODES ARE ORIGINALLY DEVELOPED BY @CRAZY\_P
-- THE CHEAT CODES ARE ORIGINALLY DEVELOPED BY @CRAZY\_P
-- The cheat codes are originally developed by @Crazy\_P
 - - STORY OF SEASONS A Wonderful Life -
 
 </details>

@@ -4,7 +4,7 @@
 
 | Game | Title ID | Builds | Cheats |
 |---|---|---:|---:|
-| [HAAK](../titles/0100822012D76000/README.md) | `0100822012D76000` | 2 | 18 |
+| [HAAK](../titles/0100822012D76000/README.md) | `0100822012D76000` | 2 | 17 |
 | [Habroxia](../titles/01007E100EFA8000/README.md) | `01007E100EFA8000` | 1 | 3 |
 | [Hadean Tactics](../titles/0100CA1015DEC000/README.md) | `0100CA1015DEC000` | 1 | 4 |
 | [Hades](../titles/0100535012974000/README.md) | `0100535012974000` | 6 | 39 |
@@ -47,7 +47,7 @@
 | [Hellmut: The Badass from Hell](../titles/0100A0300D1A0000/README.md) | `0100A0300D1A0000` | 1 | 4 |
 | [Hello Kitty Island Adventure](../titles/010027901C89C000/README.md) | `010027901C89C000` | 1 | 5 |
 | [Hellpoint](../titles/010024600C794000/README.md) | `010024600C794000` | 1 | 2 |
-| [Helvetii](../titles/010089701934C000/README.md) | `010089701934C000` | 1 | 21 |
+| [Helvetii](../titles/010089701934C000/README.md) | `010089701934C000` | 1 | 20 |
 | [Hentai Girls Panic](../titles/01000BD01E5EE000/README.md) | `01000BD01E5EE000` | 1 | 3 |
 | [Hentai Number Place](../titles/01002C801DCE2000/README.md) | `01002C801DCE2000` | 1 | 3 |
 | [Hentai RPG: Isekai Journey](../titles/010025A019C02000/README.md) | `010025A019C02000` | 1 | 9 |

@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `7F8E71143A9B0813` | 1.0.2 | 16 | [cheats/7F8E71143A9B0813.txt](cheats/7F8E71143A9B0813.txt) |
+| `7F8E71143A9B0813` | 1.0.2 | 15 | [cheats/7F8E71143A9B0813.txt](cheats/7F8E71143A9B0813.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 7F8E71143A9B0813 (v1.0.2)
 
-<details><summary>16 cheats</summary>
+<details><summary>15 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Invincible (Original mode)
@@ -25,7 +25,6 @@
 - Infinite Bombs (MBL Arrange mode)
 - Invincible (MBL Arcade mode)
 - Infinite Bombs (MBL Arcade mode)
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 

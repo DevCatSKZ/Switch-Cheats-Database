@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3B60E2E7E6D1F348` | 1.0.0 | 18 | [cheats/3B60E2E7E6D1F348.txt](cheats/3B60E2E7E6D1F348.txt) |
+| `3B60E2E7E6D1F348` | 1.0.0 | 17 | [cheats/3B60E2E7E6D1F348.txt](cheats/3B60E2E7E6D1F348.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 3B60E2E7E6D1F348 (v1.0.0)
 
-<details><summary>18 cheats</summary>
+<details><summary>17 cheats</summary>
 
 - DpadLeft to refresh Charactor pointers
 - Item no decrease
@@ -27,7 +27,6 @@
 - P3 HP max
 - P3 Sanity
 - P3 Sanity max
-- DPADLEFT TO REFRESH CHARACTOR POINTERS
 - DPADLEFT TO REFRESH CHARACTOR POINTERS
 - DpadLeft to refresh Charactor pointers
 

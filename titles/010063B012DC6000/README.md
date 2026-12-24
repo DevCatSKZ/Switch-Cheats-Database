@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `019FBFE7738EA314` | 1.0.2 | 32 | [cheats/019FBFE7738EA314.txt](cheats/019FBFE7738EA314.txt) |
 | `68FED4970010ACF3` | 1.0.2 | 163 | [cheats/68FED4970010ACF3.txt](cheats/68FED4970010ACF3.txt) |
-| `A6A06F3BAEFE4D75` | 1.0.1 | 20 | [cheats/A6A06F3BAEFE4D75.txt](cheats/A6A06F3BAEFE4D75.txt) |
+| `A6A06F3BAEFE4D75` | 1.0.1 | 19 | [cheats/A6A06F3BAEFE4D75.txt](cheats/A6A06F3BAEFE4D75.txt) |
 | `4828BBB9E91E8024` | ? | 6 | [cheats/4828BBB9E91E8024.txt](cheats/4828BBB9E91E8024.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -222,7 +222,7 @@
 
 ## A6A06F3BAEFE4D75 (v1.0.1)
 
-<details><summary>20 cheats</summary>
+<details><summary>19 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Godmode (HP & MP not decrease) Will dead if enemy too strong
@@ -232,7 +232,6 @@
 - Consumables not decrease
 - 5x Exp
 - 65x Exp
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Items dont decrease
 - Items dont decrease disable

@@ -64,8 +64,8 @@
 | [Death's Gambit: Afterlife](../titles/01006A0015812000/README.md) | `01006A0015812000` | 5 | 56 |
 | [Deathless. The Hero Quest](../titles/0100BF5024286000/README.md) | `0100BF5024286000` | 1 | 3 |
 | [DEATHRUN TV](../titles/010025B01585A000/README.md) | `010025B01585A000` | 1 | 5 |
-| [Deathsmiles I・II (Update)](../titles/01009120119B4002/README.md) | `01009120119B4002` | 1 | 13 |
-| [Deathsmiles I・II Update](../titles/01009120119B4001/README.md) | `01009120119B4001` | 1 | 16 |
+| [Deathsmiles I・II (Update)](../titles/01009120119B4002/README.md) | `01009120119B4002` | 1 | 12 |
+| [Deathsmiles I・II Update](../titles/01009120119B4001/README.md) | `01009120119B4001` | 1 | 15 |
 | [Decay of Logos](../titles/010027700FD2E000/README.md) | `010027700FD2E000` | 1 | 10 |
 | [Decline's Drops](../titles/01009A30226B8000/README.md) | `01009A30226B8000` | 1 | 5 |
 | [Deep Rock Galactic: Survivor](../titles/01003EC027CC8000/README.md) | `01003EC027CC8000` | 1 | 40 |
@@ -86,7 +86,7 @@
 | [Demon Turf](../titles/0100FF5015492000/README.md) | `0100FF5015492000` | 1 | 2 |
 | [Demon Turf: Neon Splash](../titles/010010C017B28000/README.md) | `010010C017B28000` | 1 | 2 |
 | [Demon's Tier+](../titles/0100161011458000/README.md) | `0100161011458000` | 1 | 8 |
-| [DEMON'S TILT](../titles/0100BE800E6D8000/README.md) | `0100BE800E6D8000` | 1 | 5 |
+| [DEMON'S TILT](../titles/0100BE800E6D8000/README.md) | `0100BE800E6D8000` | 1 | 4 |
 | [Demong Hunter](../titles/010000401313A000/README.md) | `010000401313A000` | 1 | 6 |
 | [DEMONS' NIGHT FEVER](../titles/0100B8E026374000/README.md) | `0100B8E026374000` | 1 | 20 |
 | [Descenders](../titles/0100D4600D0E4000/README.md) | `0100D4600D0E4000` | 1 | 1 |
@@ -235,7 +235,7 @@
 | [Dungeon Core](../titles/0100A3101A4E6000/README.md) | `0100A3101A4E6000` | 1 | 9 |
 | [Dungeon Limbus](../titles/0100CAB012FCC000/README.md) | `0100CAB012FCC000` | 1 | 13 |
 | [DUNGEON RAZE](../titles/0100B77026504000/README.md) | `0100B77026504000` | 1 | 5 |
-| [Dungeonoid](../titles/01002130136C0000/README.md) | `01002130136C0000` | 1 | 17 |
+| [Dungeonoid](../titles/01002130136C0000/README.md) | `01002130136C0000` | 1 | 16 |
 | [Dungeonoid 2 Awakening](../titles/010072101C594000/README.md) | `010072101C594000` | 1 | 6 |
 | [Dungeons of Paint](../titles/01005DF023FC2000/README.md) | `01005DF023FC2000` | 1 | 2 |
 | [DungeonTop](../titles/01004A0013790000/README.md) | `01004A0013790000` | 1 | 4 |

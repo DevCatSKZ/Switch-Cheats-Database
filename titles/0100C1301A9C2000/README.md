@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `C6F3280D8983A1BB` | ? | 44 | [cheats/C6F3280D8983A1BB.txt](cheats/C6F3280D8983A1BB.txt) |
+| `C6F3280D8983A1BB` | ? | 43 | [cheats/C6F3280D8983A1BB.txt](cheats/C6F3280D8983A1BB.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## C6F3280D8983A1BB
 
-<details><summary>44 cheats</summary>
+<details><summary>43 cheats</summary>
 
 - Master Code (includes share functions)
 - ♯ 1. God Mode
@@ -53,7 +53,6 @@
 - ♯38. Have Hankerchief
 - ♯39. Have Suppressor Active
 - - khuong ツ -
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 

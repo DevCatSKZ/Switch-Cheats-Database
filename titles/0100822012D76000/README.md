@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `E0C62608B361B344` | 1.4.0 | 5 | [cheats/E0C62608B361B344.txt](cheats/E0C62608B361B344.txt) |
-| `758C4FC2ED63CD43` | 1.0.1 | 13 | [cheats/758C4FC2ED63CD43.txt](cheats/758C4FC2ED63CD43.txt) |
+| `758C4FC2ED63CD43` | 1.0.1 | 12 | [cheats/758C4FC2ED63CD43.txt](cheats/758C4FC2ED63CD43.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -23,7 +23,7 @@
 
 ## 758C4FC2ED63CD43 (v1.0.1)
 
-<details><summary>13 cheats</summary>
+<details><summary>12 cheats</summary>
 
 -  hover
 -  moon jump
@@ -36,7 +36,6 @@
 - MASTER
 - î‚§ Hover2
 - î‚§ hover
-- MASTER
 - master
 
 </details>

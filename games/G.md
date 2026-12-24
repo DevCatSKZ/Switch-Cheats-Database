@@ -53,7 +53,7 @@
 | [Giana Sisters: Twisted Dreams - Owltimate Edition](../titles/01003830092B8000/README.md) | `01003830092B8000` | 1 | 1 |
 | [GIGA WRECKER ALT.](../titles/010045F00BFC2000/README.md) | `010045F00BFC2000` | 2 | 6 |
 | [GIGA WRECKER ALT.](../titles/0100A4900EDDE000/README.md) | `0100A4900EDDE000` | 1 | 5 |
-| [GigaBash](../titles/010067301335A000/README.md) | `010067301335A000` | 6 | 20 |
+| [GigaBash](../titles/010067301335A000/README.md) | `010067301335A000` | 6 | 19 |
 | [GIGANTIC ARMY](../titles/010067A00D35E000/README.md) | `010067A00D35E000` | 1 | 6 |
 | [Gigantosaurus The Game](../titles/01002C400E526000/README.md) | `01002C400E526000` | 1 | 6 |
 | [Gigantosaurus: Dino Kart](../titles/01001890167FE000/README.md) | `01001890167FE000` | 1 | 101 |
@@ -127,7 +127,7 @@
 | [Grounded](../titles/01006F301AE9C000/README.md) | `01006F301AE9C000` | 4 | 51 |
 | [Gryphon Knight Epic: Definitive Edition](../titles/0100A16011872000/README.md) | `0100A16011872000` | 1 | 10 |
 | [Guacamelee! 2](../titles/01007E100456C000/README.md) | `01007E100456C000` | 3 | 35 |
-| [Guacamelee! Super Turbo Championship Edition](../titles/0100BAE00B470000/README.md) | `0100BAE00B470000` | 1 | 8 |
+| [Guacamelee! Super Turbo Championship Edition](../titles/0100BAE00B470000/README.md) | `0100BAE00B470000` | 1 | 7 |
 | [Guilty Gear -Strive- Nintendo Switch Edition](../titles/0100A6D0223CC000/README.md) | `0100A6D0223CC000` | 1 | 1 |
 | [Guilty Gear -Strive- Nintendo Switch Edition](../titles/0100AB401F136000/README.md) | `0100AB401F136000` | 6 | 234 |
 | [Gun Crazy](../titles/01009630106A6000/README.md) | `01009630106A6000` | 1 | 5 |

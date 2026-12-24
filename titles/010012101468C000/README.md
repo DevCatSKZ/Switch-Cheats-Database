@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `67C9CA1428222752` | 1.0.0 | 48 | [cheats/67C9CA1428222752.txt](cheats/67C9CA1428222752.txt) |
+| `67C9CA1428222752` | 1.0.0 | 47 | [cheats/67C9CA1428222752.txt](cheats/67C9CA1428222752.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 67C9CA1428222752 (v1.0.0)
 
-<details><summary>48 cheats</summary>
+<details><summary>47 cheats</summary>
 
 - off
 - Inf ammo
@@ -20,7 +20,6 @@
 - (B) Moonjump
 - Infinite Missiles
 - Infinite Bombs
-- OFF
 - OFF
 - Invincibility and Insta-Kill
 - Disable Invincibility/Insta-Kill

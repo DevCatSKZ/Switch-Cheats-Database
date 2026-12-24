@@ -160,9 +160,9 @@
 | [Rune Dice](../titles/0100F5102672C000/README.md) | `0100F5102672C000` | 1 | 5 |
 | [Rune Factory 3 Special](../titles/010081C0191D8000/README.md) | `010081C0191D8000` | 1 | 14 |
 | [Rune Factory 3 Special](../titles/0100E000191B4000/README.md) | `0100E000191B4000` | 1 | 47 |
-| [Rune Factory 3 Special (JP)](../titles/01001EF017BE6000/README.md) | `01001EF017BE6000` | 1 | 36 |
+| [Rune Factory 3 Special (JP)](../titles/01001EF017BE6000/README.md) | `01001EF017BE6000` | 1 | 35 |
 | [Rune Factory 4 Special](../titles/010051D00E3A4000/README.md) | `010051D00E3A4000` | 3 | 68 |
-| [Rune Factory 5](../titles/01002F7013224000/README.md) | `01002F7013224000` | 6 | 129 |
+| [Rune Factory 5](../titles/01002F7013224000/README.md) | `01002F7013224000` | 6 | 128 |
 | [Rune Factory 5: Limited Edition (retail only)](../titles/0100CDC013238000/README.md) | `0100CDC013238000` | 4 | 95 |
 | [Rune Factory: Guardians of Azuma](../titles/010022A02008C000/README.md) | `010022A02008C000` | 7 | 160 |
 | [Rune Factory: Guardians of Azuma](../titles/01003AF0200B0000/README.md) | `01003AF0200B0000` | 3 | 72 |

@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `1A9F7090D7FFFABC` | ? | 3 | [cheats/1A9F7090D7FFFABC.txt](cheats/1A9F7090D7FFFABC.txt) |
-| `1F8C627626069B69` | ? | 16 | [cheats/1F8C627626069B69.txt](cheats/1F8C627626069B69.txt) |
+| `1F8C627626069B69` | ? | 15 | [cheats/1F8C627626069B69.txt](cheats/1F8C627626069B69.txt) |
 | `591CA4B00E5D84DD` | ? | 3 | [cheats/591CA4B00E5D84DD.txt](cheats/591CA4B00E5D84DD.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -22,7 +22,7 @@
 
 ## 1F8C627626069B69
 
-<details><summary>16 cheats</summary>
+<details><summary>15 cheats</summary>
 
 - Master Code
 - Invincible
@@ -37,7 +37,6 @@
 - Special skill no reduce hp
 - Unlock all Characters
 - Restore Code
-- MASTER CODE
 - MASTER CODE
 - Master Code
 

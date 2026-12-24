@@ -4,20 +4,19 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `184FC082F199328E` | 1.0.0 | 8 | [cheats/184FC082F199328E.txt](cheats/184FC082F199328E.txt) |
+| `184FC082F199328E` | 1.0.0 | 7 | [cheats/184FC082F199328E.txt](cheats/184FC082F199328E.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 184FC082F199328E (v1.0.0)
 
-<details><summary>8 cheats</summary>
+<details><summary>7 cheats</summary>
 
 - Invincible
 - Infinite SP
 - 99999 Coin
 - 9999 Silver
 - Created by Eiffel2018, enjoy!
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 

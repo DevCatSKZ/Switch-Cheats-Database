@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `89048449BA238C8C` | 1.2.0 | 224 | [cheats/89048449BA238C8C.txt](cheats/89048449BA238C8C.txt) |
-| `19BA39BD3EE8131D` | ? | 51 | [cheats/19BA39BD3EE8131D.txt](cheats/19BA39BD3EE8131D.txt) |
+| `19BA39BD3EE8131D` | ? | 50 | [cheats/19BA39BD3EE8131D.txt](cheats/19BA39BD3EE8131D.txt) |
 | `47CA26D2AA77D0BA` | ? | 133 | [cheats/47CA26D2AA77D0BA.txt](cheats/47CA26D2AA77D0BA.txt) |
 | `9454F2C47F827602` | ? | 50 | [cheats/9454F2C47F827602.txt](cheats/9454F2C47F827602.txt) |
 | `CECF500CEA4C214C` | ? | 189 | [cheats/CECF500CEA4C214C.txt](cheats/CECF500CEA4C214C.txt) |
@@ -250,7 +250,7 @@ Credits: Juan
 
 Credits: https://gbatemp.net/members/meko.496943/
 
-<details><summary>51 cheats</summary>
+<details><summary>50 cheats</summary>
 
 - Fire Emblem Three Houses V1.0.2
 - Set Money to Max after change
@@ -301,7 +301,6 @@ Credits: https://gbatemp.net/members/meko.496943/
 - Fire Emblem Three Houses V1.0.2
 - Highlight - 1 Health X+-\>
 - Highlight - Max Health X+\<-
-- Highlight Pointer Code
 - Mode : Classic
 
 </details>

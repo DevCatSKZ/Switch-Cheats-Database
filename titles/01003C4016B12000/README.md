@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `01A402F1F5E95AE1` | 1.0.0 | 9 | [cheats/01A402F1F5E95AE1.txt](cheats/01A402F1F5E95AE1.txt) |
+| `01A402F1F5E95AE1` | 1.0.0 | 8 | [cheats/01A402F1F5E95AE1.txt](cheats/01A402F1F5E95AE1.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 01A402F1F5E95AE1 (v1.0.0)
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - Upgrade points 20000
 - Master code for codes below
@@ -18,7 +18,6 @@
 - fire
 - attack
 - Moon Jump
-- MASTER CODE FOR CODES BELOW
 - MASTER CODE FOR CODES BELOW
 - Master code for codes below
 

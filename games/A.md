@@ -277,7 +277,7 @@
 | [ARK: Survival Evolved](../titles/0100D4A00B284000/README.md) | `0100D4A00B284000` | 4 | 192 |
 | [Arkanoid - Eternal Battle](../titles/010091D01597C000/README.md) | `010091D01597C000` | 1 | 2 |
 | [Arkanoid vs. Space Invaders](../titles/0100C56012C96000/README.md) | `0100C56012C96000` | 1 | 1 |
-| [Arkham Horror: Mother's Embrace](../titles/010069A010606000/README.md) | `010069A010606000` | 1 | 18 |
+| [Arkham Horror: Mother's Embrace](../titles/010069A010606000/README.md) | `010069A010606000` | 1 | 17 |
 | [Armed 7 DX](../titles/0100C5B0113A0000/README.md) | `0100C5B0113A0000` | 1 | 4 |
 | [Armed Emeth](../titles/0100BC90155D6000/README.md) | `0100BC90155D6000` | 1 | 17 |
 | [Armored Lab Force VULVEHICLES](../titles/01001B901A6E6000/README.md) | `01001B901A6E6000` | 1 | 5 |

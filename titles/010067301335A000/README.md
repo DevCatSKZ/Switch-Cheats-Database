@@ -7,7 +7,7 @@
 | `E250BE553747FF31` | 1.0.39 | 2 | [cheats/E250BE553747FF31.txt](cheats/E250BE553747FF31.txt) |
 | `89CEFDEC53D581A4` | 1.0.31 | 2 | [cheats/89CEFDEC53D581A4.txt](cheats/89CEFDEC53D581A4.txt) |
 | `329DEB5DDD534C60` | 1.0.24 | 2 | [cheats/329DEB5DDD534C60.txt](cheats/329DEB5DDD534C60.txt) |
-| `A34C2F90993D5B14` | 1.0.2 | 10 | [cheats/A34C2F90993D5B14.txt](cheats/A34C2F90993D5B14.txt) |
+| `A34C2F90993D5B14` | 1.0.2 | 9 | [cheats/A34C2F90993D5B14.txt](cheats/A34C2F90993D5B14.txt) |
 | `3ED7AB567CB162F7` | 1.0.19 | 2 | [cheats/3ED7AB567CB162F7.txt](cheats/3ED7AB567CB162F7.txt) |
 | `EF72A8FCEDA36394` | 1.0.10 | 2 | [cheats/EF72A8FCEDA36394.txt](cheats/EF72A8FCEDA36394.txt) |
 
@@ -48,7 +48,7 @@ Credits: Breeze beta99d GIGABASH 1.0.24 TID: 010067301335A000 BID: 329DEB5DDD534
 
 ## A34C2F90993D5B14 (v1.0.2)
 
-<details><summary>10 cheats</summary>
+<details><summary>9 cheats</summary>
 
 - Master code
 - Player has unlimited blood (need to be punched first)
@@ -57,7 +57,6 @@ Credits: Breeze beta99d GIGABASH 1.0.24 TID: 010067301335A000 BID: 329DEB5DDD534
 - Maximize Giga Energy after transforming to S-Class.
 - Restore Code
 - Original Code by herowang
-- MASTER CODE
 - MASTER CODE
 - Master code
 

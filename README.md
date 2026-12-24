@@ -1,6 +1,6 @@
 # Switch Cheats Database
 
-**3,579 games · 6,071 builds · 148,093 cheats** (updated 2026-12-24)
+**3,579 games · 6,071 builds · 148,025 cheats** (updated 2026-12-24)
 
 Cheat codes for Nintendo Switch games: every game on its own page, every build as its own
 file, and ready-made packages. | Cheat-Codes für Switch-Spiele: jedes Spiel mit eigener Seite,
@@ -18,8 +18,8 @@ jeder Build als eigene Datei, dazu fertige Komplettpakete.
 | [Animal Crossing: New Horizons](titles/01006F8002326000/README.md) | 34 | 4,803 |
 | [Monster Hunter Rise](titles/0100B04011742000/README.md) | 37 | 2,359 |
 | [Pokémon Sword](titles/0100ABF008968000/README.md) | 9 | 2,196 |
-| [Pokémon Brilliant Diamond](titles/0100000011D90000/README.md) | 8 | 1,838 |
-| [STORY OF SEASONS: Pioneers of Olive Town](titles/010082E012A84000/README.md) | 8 | 1,723 |
+| [Pokémon Brilliant Diamond](titles/0100000011D90000/README.md) | 8 | 1,836 |
+| [STORY OF SEASONS: Pioneers of Olive Town](titles/010082E012A84000/README.md) | 8 | 1,722 |
 | [The Legend of Zelda™: Tears of the Kingdom](titles/0100F2C0115B6000/README.md) | 11 | 1,598 |
 | [Diablo III: Eternal Collection](titles/01001B300B9BE000/README.md) | 21 | 1,538 |
 | [Pokémon Shield](titles/01008DB008C2C000/README.md) | 10 | 1,462 |

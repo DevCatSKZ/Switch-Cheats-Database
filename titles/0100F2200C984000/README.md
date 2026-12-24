@@ -18,7 +18,7 @@
 | `600436311AFC7F24` | ? | 2 | [cheats/600436311AFC7F24.txt](cheats/600436311AFC7F24.txt) |
 | `618A891E4A49D835` | ? | 14 | [cheats/618A891E4A49D835.txt](cheats/618A891E4A49D835.txt) |
 | `69CFB1478185A732` | ? | 13 | [cheats/69CFB1478185A732.txt](cheats/69CFB1478185A732.txt) |
-| `71F12F744212CBE8` | ? | 16 | [cheats/71F12F744212CBE8.txt](cheats/71F12F744212CBE8.txt) |
+| `71F12F744212CBE8` | ? | 15 | [cheats/71F12F744212CBE8.txt](cheats/71F12F744212CBE8.txt) |
 | `7DD420A59EE310DD` | ? | 8 | [cheats/7DD420A59EE310DD.txt](cheats/7DD420A59EE310DD.txt) |
 | `A18F8879B9A93F3B` | ? | 13 | [cheats/A18F8879B9A93F3B.txt](cheats/A18F8879B9A93F3B.txt) |
 | `B87694BCC4E7C77E` | ? | 9 | [cheats/B87694BCC4E7C77E.txt](cheats/B87694BCC4E7C77E.txt) |
@@ -319,7 +319,7 @@ Credits: Smoker1, DaBlackDeath
 
 ## 71F12F744212CBE8
 
-<details><summary>16 cheats</summary>
+<details><summary>15 cheats</summary>
 
 - Inf Round Time
 - Inf Round Time SX Pointer
@@ -333,7 +333,6 @@ Credits: Smoker1, DaBlackDeath
 - Easy Fatalities ON - BlackDeath
 - Easy Fatalities OFF - BlackDeath
 - Unlock Collection + Chars + Stages (Off) - BlackDeath
-- UNLOCK COLLECTION CHARS STAGES ON BLACKDEATH
 - UNLOCK COLLECTION CHARS STAGES ON BLACKDEATH
 - Unlock Collection Chars Stages ON BlackDeath
 - CPU 1Hit Death

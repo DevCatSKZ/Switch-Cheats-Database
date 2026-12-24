@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D446B00CFA1EED5B` | 1.0.1 | 36 | [cheats/D446B00CFA1EED5B.txt](cheats/D446B00CFA1EED5B.txt) |
+| `D446B00CFA1EED5B` | 1.0.1 | 35 | [cheats/D446B00CFA1EED5B.txt](cheats/D446B00CFA1EED5B.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## D446B00CFA1EED5B (v1.0.1)
 
-<details><summary>36 cheats</summary>
+<details><summary>35 cheats</summary>
 
 - Master Code (includes share functions)
 - № 1. Money do not decrease
@@ -46,7 +46,6 @@
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Money x4
 - Money x2
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 
 </details>

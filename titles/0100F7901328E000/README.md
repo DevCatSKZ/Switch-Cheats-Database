@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `54268CB72A5FFCE3` | 1.0.7 | 7 | [cheats/54268CB72A5FFCE3.txt](cheats/54268CB72A5FFCE3.txt) |
-| `5684331512E5C6EF` | 1.0.2 | 9 | [cheats/5684331512E5C6EF.txt](cheats/5684331512E5C6EF.txt) |
-| `B66099E2EFD1AD06` | 1.0.1 | 9 | [cheats/B66099E2EFD1AD06.txt](cheats/B66099E2EFD1AD06.txt) |
+| `5684331512E5C6EF` | 1.0.2 | 8 | [cheats/5684331512E5C6EF.txt](cheats/5684331512E5C6EF.txt) |
+| `B66099E2EFD1AD06` | 1.0.1 | 8 | [cheats/B66099E2EFD1AD06.txt](cheats/B66099E2EFD1AD06.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -26,7 +26,7 @@
 
 ## 5684331512E5C6EF (v1.0.2)
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Invincible
@@ -34,7 +34,6 @@
 - 1000 EP Speed
 - Infinite TP
 - Resource hack (5x obtain, no reduce)
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 
@@ -42,7 +41,7 @@
 
 ## B66099E2EFD1AD06 (v1.0.1)
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Invincible
@@ -50,7 +49,6 @@
 - 1000 EP Speed
 - Infinite TP
 - Resource hack (5x obtain, no reduce)
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 

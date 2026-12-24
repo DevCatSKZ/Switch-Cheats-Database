@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `F780A21406F4AA4E` | ? | 17 | [cheats/F780A21406F4AA4E.txt](cheats/F780A21406F4AA4E.txt) |
+| `F780A21406F4AA4E` | ? | 16 | [cheats/F780A21406F4AA4E.txt](cheats/F780A21406F4AA4E.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## F780A21406F4AA4E
 
-<details><summary>17 cheats</summary>
+<details><summary>16 cheats</summary>
 
 - P1 no fall
 - P2 no fall
@@ -26,7 +26,6 @@
 - P1 Power Stones 99
 - P1 Power points 99
 - P1 Have Special
-- REACH BOTTOM OF SCREEN TO ACTIVATE, CODES BELOW NEEDS THIS
 - REACH BOTTOM OF SCREEN TO ACTIVATE, CODES BELOW NEEDS THIS
 - Reach bottom of screen to activate, codes below needs this
 

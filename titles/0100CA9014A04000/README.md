@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `18455A3B2AE872D7` | 1.0.0 | 16 | [cheats/18455A3B2AE872D7.txt](cheats/18455A3B2AE872D7.txt) |
+| `18455A3B2AE872D7` | 1.0.0 | 15 | [cheats/18455A3B2AE872D7.txt](cheats/18455A3B2AE872D7.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 18455A3B2AE872D7 (v1.0.0)
 
-<details><summary>16 cheats</summary>
+<details><summary>15 cheats</summary>
 
 - master code
 - Player HP and SP fill
@@ -25,7 +25,6 @@
 - Quick Gain GP (Vol.1)
 - Quick Gain Chim (Vol.1)
 - Chim Add After Used (Vol.1)
-- MASTER CODE
 - MASTER CODE
 - master code
 

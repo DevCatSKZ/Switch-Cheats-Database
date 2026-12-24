@@ -9,10 +9,10 @@
 | `4B7A0BB5AE57E627` | 2.4.0 | 27 | [cheats/4B7A0BB5AE57E627.txt](cheats/4B7A0BB5AE57E627.txt) |
 | `13296B64DFA7A131` | 2.3.0 | 15 | [cheats/13296B64DFA7A131.txt](cheats/13296B64DFA7A131.txt) |
 | `BDA8F5E6A0F87F36` | 2.1.0 | 8 | [cheats/BDA8F5E6A0F87F36.txt](cheats/BDA8F5E6A0F87F36.txt) |
-| `937E57FF64D21ECD` | 2.0.0 | 28 | [cheats/937E57FF64D21ECD.txt](cheats/937E57FF64D21ECD.txt) |
+| `937E57FF64D21ECD` | 2.0.0 | 27 | [cheats/937E57FF64D21ECD.txt](cheats/937E57FF64D21ECD.txt) |
 | `96DFD1769E560C27` | 1.8.0 | 4 | [cheats/96DFD1769E560C27.txt](cheats/96DFD1769E560C27.txt) |
-| `4792ABA465F04534` | 1.7.2 | 11 | [cheats/4792ABA465F04534.txt](cheats/4792ABA465F04534.txt) |
-| `FE1B230800D4933C` | 1.7.1 | 74 | [cheats/FE1B230800D4933C.txt](cheats/FE1B230800D4933C.txt) |
+| `4792ABA465F04534` | 1.7.2 | 10 | [cheats/4792ABA465F04534.txt](cheats/4792ABA465F04534.txt) |
+| `FE1B230800D4933C` | 1.7.1 | 73 | [cheats/FE1B230800D4933C.txt](cheats/FE1B230800D4933C.txt) |
 | `1CD9216A21737FB4` | 1.5.0 | 2 | [cheats/1CD9216A21737FB4.txt](cheats/1CD9216A21737FB4.txt) |
 | `068615923F4D3887` | ? | 3 | [cheats/068615923F4D3887.txt](cheats/068615923F4D3887.txt) |
 | `2452C49BC26EC159` | ? | 5 | [cheats/2452C49BC26EC159.txt](cheats/2452C49BC26EC159.txt) |
@@ -187,7 +187,7 @@ Credits: ZΣЯӨ
 
 Credits: Marioking99 "Bubba" (Legendary MKDS hacker)
 
-<details><summary>28 cheats</summary>
+<details><summary>27 cheats</summary>
 
 - Restore Codes
 - Can use all Parts and Characters without Unlock
@@ -197,7 +197,6 @@ Credits: Marioking99 "Bubba" (Legendary MKDS hacker)
 - Double Size (original by @Optantic)
 - Confuse Enemies (original by @xtatu)
 - Speed Up Acceleration (original by @xtatu)
-- RESTORE CODES
 - RESTORE CODES
 - 99999 VR/BR
 - 1 VR/BR
@@ -233,7 +232,7 @@ Credits: Marioking99 "Bubba" (Legendary MKDS hacker)
 
 ## 4792ABA465F04534 (v1.7.2)
 
-<details><summary>11 cheats</summary>
+<details><summary>10 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Can use all Parts and Characters without Unlock
@@ -244,14 +243,13 @@ Credits: Marioking99 "Bubba" (Legendary MKDS hacker)
 - Confuse Enemies (original by @xtatu)
 - Speed Up Acceleration (original by @xtatu)
 - CREATED BY EIFFEL2018, ENJOY!
-- CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 
 </details>
 
 ## FE1B230800D4933C (v1.7.1)
 
-<details><summary>74 cheats</summary>
+<details><summary>73 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Can use all Parts and Characters without Unlock
@@ -325,7 +323,6 @@ Credits: Marioking99 "Bubba" (Legendary MKDS hacker)
 - BIGGER KART INKLING GIRL
 - 99 battle coins
 - cpu no move
-- CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 
 </details>

@@ -8,7 +8,7 @@
   {
    "id": "CB29E9113A190FCE",
    "version": "1.0.1",
-   "cheats": 57,
+   "cheats": 56,
    "credits": "gbatemp.net",
    "names": [
     "master",
@@ -66,8 +66,7 @@
     "enemy surrender quick",
     "dam x 2",
     "master",
-    "end",
-    "master"
+    "end"
    ]
   }
  ]

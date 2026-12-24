@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `FF773E90972D544E` | 1.2.0 | 11 | [cheats/FF773E90972D544E.txt](cheats/FF773E90972D544E.txt) |
-| `CD6E42AEE7934F4D` | 1.0.0 | 37 | [cheats/CD6E42AEE7934F4D.txt](cheats/CD6E42AEE7934F4D.txt) |
+| `CD6E42AEE7934F4D` | 1.0.0 | 36 | [cheats/CD6E42AEE7934F4D.txt](cheats/CD6E42AEE7934F4D.txt) |
 | `B37398A1B68747B7` | ? | 33 | [cheats/B37398A1B68747B7.txt](cheats/B37398A1B68747B7.txt) |
 | `F91868B88F60D3D5` | ? | 35 | [cheats/F91868B88F60D3D5.txt](cheats/F91868B88F60D3D5.txt) |
 
@@ -35,7 +35,7 @@ Credits: Narem12
 
 Credits: tomvita
 
-<details><summary>37 cheats</summary>
+<details><summary>36 cheats</summary>
 
 - master
 - Coin
@@ -59,7 +59,6 @@ Credits: tomvita
 - î‚¦ î‚£ Fire Mario
 - î‚¡ MoonJump
 - î‚¦ î‚¢ Tall Mario
-- MASTER
 - Cheats by WinBom
 - 99 Gold Coins
 - 999 Purple Coins

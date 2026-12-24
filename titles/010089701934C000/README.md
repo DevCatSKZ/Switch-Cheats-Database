@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `5AEA32C501E4C03B` | 1.0.0 | 21 | [cheats/5AEA32C501E4C03B.txt](cheats/5AEA32C501E4C03B.txt) |
+| `5AEA32C501E4C03B` | 1.0.0 | 20 | [cheats/5AEA32C501E4C03B.txt](cheats/5AEA32C501E4C03B.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 5AEA32C501E4C03B (v1.0.0)
 
-<details><summary>21 cheats</summary>
+<details><summary>20 cheats</summary>
 
 - off
 - R hover
@@ -29,7 +29,6 @@
 - 810p Overall Resolution
 - 900p Overall Resolution
 - 1080p Overall Resolution (Docked's Default)
-- OFF
 - OFF
 - off
 - Hero full HP

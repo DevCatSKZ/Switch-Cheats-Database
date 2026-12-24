@@ -4,19 +4,18 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `4B632573CA5C160E` | 1.10 | 12 | [cheats/4B632573CA5C160E.txt](cheats/4B632573CA5C160E.txt) |
+| `4B632573CA5C160E` | 1.10 | 11 | [cheats/4B632573CA5C160E.txt](cheats/4B632573CA5C160E.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 4B632573CA5C160E (v1.10)
 
-<details><summary>12 cheats</summary>
+<details><summary>11 cheats</summary>
 
 - Restore Codes and function used in \#01 & \#02
 - \#01 Invincible
 - \#02 One-Hit-Kill
 - \#03. EP never decrease
-- RESTORE CODES AND FUNCTION USED IN \#01 & \#02
 - RESTORE CODES AND FUNCTION USED IN \#01 & \#02
 - Restore Codes and function used in \#01 & \#02
 - \#01. Invincible

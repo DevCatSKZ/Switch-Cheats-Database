@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `0D9649011312F62E` | 1.1.1 | 200 | [cheats/0D9649011312F62E.txt](cheats/0D9649011312F62E.txt) |
-| `65619A04B8A04B10` | 1.0.2 | 145 | [cheats/65619A04B8A04B10.txt](cheats/65619A04B8A04B10.txt) |
-| `BB891294DA55675E` | 1.0.2 | 214 | [cheats/BB891294DA55675E.txt](cheats/BB891294DA55675E.txt) |
+| `65619A04B8A04B10` | 1.0.2 | 144 | [cheats/65619A04B8A04B10.txt](cheats/65619A04B8A04B10.txt) |
+| `BB891294DA55675E` | 1.0.2 | 213 | [cheats/BB891294DA55675E.txt](cheats/BB891294DA55675E.txt) |
 | `FDFA9A52DFA8D915` | 1.0.0 | 21 | [cheats/FDFA9A52DFA8D915.txt](cheats/FDFA9A52DFA8D915.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -220,7 +220,7 @@
 
 ## 65619A04B8A04B10 (v1.0.2)
 
-<details><summary>145 cheats</summary>
+<details><summary>144 cheats</summary>
 
 - Master Code (includes share functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -353,7 +353,6 @@
 - MIN GFX QUALITY
 - DEFAULT GFX QUALITY
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 - №12. 4x Movement Speed (Hold B)
 - № 9. 13x Exp
@@ -372,7 +371,7 @@
 
 ## BB891294DA55675E (v1.0.2)
 
-<details><summary>214 cheats</summary>
+<details><summary>213 cheats</summary>
 
 - Master Code (includes share functions)
 - Restore Code (Use after unchecking any cheats below)
@@ -504,7 +503,6 @@
 - MAX GFX QUALITY
 - MIN GFX QUALITY
 - DEFAULT GFX QUALITY
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - Master Code (includes share functions)
 - №15. No Encounter (By Sly-Cooper) Hold ZL

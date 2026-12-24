@@ -8,7 +8,7 @@
 | [F.I.S.T.: Forged In Shadow Torch (JP)](../titles/01008EB017F3E000/README.md) | `01008EB017F3E000` | 1 | 52 |
 | [Fable of Fairy Stones:妖精石物語](../titles/0100E3D0103CE000/README.md) | `0100E3D0103CE000` | 1 | 4 |
 | [Factorio – Nintendo Switch™ 2 Edition](../titles/01004200189F4000/README.md) | `01004200189F4000` | 1 | 17 |
-| [Fae Farm](../titles/010073F0189B6000/README.md) | `010073F0189B6000` | 5 | 94 |
+| [Fae Farm](../titles/010073F0189B6000/README.md) | `010073F0189B6000` | 5 | 90 |
 | [Faerie Afterlight](../titles/0100C5B01BB32000/README.md) | `0100C5B01BB32000` | 1 | 5 |
 | [Fairune Collection](../titles/01008A6009758000/README.md) | `01008A6009758000` | 1 | 10 |
 | [Fairy Elements](../titles/01008AF018D1E000/README.md) | `01008AF018D1E000` | 1 | 33 |
@@ -62,7 +62,7 @@
 | [Fight of Animals: Arena](../titles/0100AC6015996000/README.md) | `0100AC6015996000` | 1 | 3 |
 | [Fight of Gods](../titles/01002F600C684000/README.md) | `01002F600C684000` | 2 | 9 |
 | [Fight of Steel: Infinity Warrior](../titles/010021901966C000/README.md) | `010021901966C000` | 2 | 6 |
-| [Fight'N Rage](../titles/0100C7D00E730000/README.md) | `0100C7D00E730000` | 3 | 22 |
+| [Fight'N Rage](../titles/0100C7D00E730000/README.md) | `0100C7D00E730000` | 3 | 21 |
 | [FIGHTING EX LAYER ANOTHER DASH](../titles/0100D02014048000/README.md) | `0100D02014048000` | 1 | 2 |
 | [Fights in Tight Spaces](../titles/0100126017B46000/README.md) | `0100126017B46000` | 1 | 6 |
 | [Figment](../titles/0100118009C68000/README.md) | `0100118009C68000` | 1 | 4 |
@@ -93,7 +93,7 @@
 | [Fire Emblem Warriors](../titles/0100F15003E64000/README.md) | `0100F15003E64000` | 2 | 339 |
 | [Fire Emblem Warriors: Three Hopes](../titles/010071F0143EA000/README.md) | `010071F0143EA000` | 3 | 159 |
 | [Fire Emblem™ Engage](../titles/0100A6301214E000/README.md) | `0100A6301214E000` | 5 | 295 |
-| [Fire Emblem™: Three Houses](../titles/010055D009F78000/README.md) | `010055D009F78000` | 6 | 674 |
+| [Fire Emblem™: Three Houses](../titles/010055D009F78000/README.md) | `010055D009F78000` | 6 | 673 |
 | [Firegirl: Hack 'n Splash Rescue DX](../titles/0100DAF016D48000/README.md) | `0100DAF016D48000` | 1 | 17 |
 | [Firework](../titles/0100BA9012B36000/README.md) | `0100BA9012B36000` | 1 | 2 |
 | [Firework](../titles/0100CD10266C2000/README.md) | `0100CD10266C2000` | 1 | 2 |
@@ -128,12 +128,12 @@
 | [Freedom Planet](../titles/0100EB800B614000/README.md) | `0100EB800B614000` | 1 | 4 |
 | [Freedom Planet 2](../titles/01009A301B6D8000/README.md) | `01009A301B6D8000` | 1 | 9 |
 | [FREEDOM WARS Remastered](../titles/010075201F578000/README.md) | `010075201F578000` | 2 | 68 |
-| [Frido](../titles/01003FA0196D8000/README.md) | `01003FA0196D8000` | 1 | 7 |
+| [Frido](../titles/01003FA0196D8000/README.md) | `01003FA0196D8000` | 1 | 6 |
 | [Frogun Deluxe Edition](../titles/0100A0A018D3A000/README.md) | `0100A0A018D3A000` | 2 | 6 |
 | [From Space](../titles/010015F018C3C000/README.md) | `010015F018C3C000` | 1 | 2 |
 | [FRONT MISSION 1st: Remake](../titles/0100F200178F4000/README.md) | `0100F200178F4000` | 5 | 61 |
 | [Front Mission 2: Remake](../titles/0100C4E018A24000/README.md) | `0100C4E018A24000` | 2 | 25 |
-| [Front Mission 3: Remake](../titles/01007E6019872000/README.md) | `01007E6019872000` | 1 | 57 |
+| [Front Mission 3: Remake](../titles/01007E6019872000/README.md) | `01007E6019872000` | 1 | 56 |
 | [Frostpunk](../titles/0100B1C0249B4000/README.md) | `0100B1C0249B4000` | 1 | 72 |
 | [Fuga: Melodies of Steel](../titles/01000130120EE000/README.md) | `01000130120EE000` | 1 | 7 |
 | [Fuga: Melodies of Steel 2](../titles/01003F501907A000/README.md) | `01003F501907A000` | 2 | 20 |

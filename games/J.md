@@ -6,7 +6,7 @@
 |---|---|---:|---:|
 | [Jack 'n' Hat](../titles/0100CF001426A000/README.md) | `0100CF001426A000` | 1 | 12 |
 | [Jack Axe](../titles/0100EF500EF42000/README.md) | `0100EF500EF42000` | 1 | 5 |
-| [Jack Move](../titles/010068D0191B6000/README.md) | `010068D0191B6000` | 1 | 12 |
+| [Jack Move](../titles/010068D0191B6000/README.md) | `010068D0191B6000` | 1 | 11 |
 | [JackQuest: The Tale of the Sword](../titles/0100C80009ABE000/README.md) | `0100C80009ABE000` | 1 | 1 |
 | [Jamestown+](../titles/010000100C4B8000/README.md) | `010000100C4B8000` | 1 | 9 |
 | [Japanese Rural Life Adventure](../titles/0100ECB027316000/README.md) | `0100ECB027316000` | 4 | 52 |

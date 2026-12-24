@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `81BC80747439C04C` | 1.0.0 | 9 | [cheats/81BC80747439C04C.txt](cheats/81BC80747439C04C.txt) |
+| `81BC80747439C04C` | 1.0.0 | 8 | [cheats/81BC80747439C04C.txt](cheats/81BC80747439C04C.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 81BC80747439C04C (v1.0.0)
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - master code
 - One hit kill
@@ -18,7 +18,6 @@
 - ZL hover
 - God mode
 - One hit kill off
-- MASTER CODE
 - MASTER CODE
 - master code
 

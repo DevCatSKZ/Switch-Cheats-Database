@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A446D1E967710943` | 1.3.0 | 150 | [cheats/A446D1E967710943.txt](cheats/A446D1E967710943.txt) |
+| `A446D1E967710943` | 1.3.0 | 149 | [cheats/A446D1E967710943.txt](cheats/A446D1E967710943.txt) |
 | `2B1765D404F1F416` | 1.23.0 | 13 | [cheats/2B1765D404F1F416.txt](cheats/2B1765D404F1F416.txt) |
 | `0B714AF5C1C92A66` | 1.19.0 | 12 | [cheats/0B714AF5C1C92A66.txt](cheats/0B714AF5C1C92A66.txt) |
 | `1A7751F3742CD9E6` | 1.18.0 | 13 | [cheats/1A7751F3742CD9E6.txt](cheats/1A7751F3742CD9E6.txt) |
@@ -19,7 +19,7 @@
 
 ## A446D1E967710943 (v1.3.0)
 
-<details><summary>150 cheats</summary>
+<details><summary>149 cheats</summary>
 
 - Master Code (includes share functions)
 - № 1. Invulnerable
@@ -157,7 +157,6 @@
 - Default Detail Mode Low
 - Detail Mode Medium
 - Detail Mode High
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - MASTER CODE (INCLUDES SHARE FUNCTIONS)
 - P1 Infinite HP
 - P1 Infinite Fatal Blow

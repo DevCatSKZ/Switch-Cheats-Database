@@ -130,8 +130,8 @@
 | [Blossom Tales II: The Minotaur Prince](../titles/0100FBB0180FE000/README.md) | `0100FBB0180FE000` | 2 | 19 |
 | [Blossom Tales: The Sleeping King](../titles/0100C1000706C000/README.md) | `0100C1000706C000` | 2 | 13 |
 | [Blue Fire](../titles/010073B010F6E000/README.md) | `010073B010F6E000` | 2 | 12 |
-| [BLUE REFLECTION TIE/帝](../titles/0100F7901328E000/README.md) | `0100F7901328E000` | 3 | 25 |
-| [BLUE REFLECTION: Second Light](../titles/010071C013390000/README.md) | `010071C013390000` | 2 | 15 |
+| [BLUE REFLECTION TIE/帝](../titles/0100F7901328E000/README.md) | `0100F7901328E000` | 3 | 23 |
+| [BLUE REFLECTION: Second Light](../titles/010071C013390000/README.md) | `010071C013390000` | 2 | 14 |
 | [Blue Rider](../titles/01006A600B5E6000/README.md) | `01006A600B5E6000` | 1 | 1 |
 | [Bluey's Quest For The Golden Pen](../titles/0100EF802631A000/README.md) | `0100EF802631A000` | 1 | 5 |
 | [Bomb Rush Cyberfunk](../titles/0100317014B7C000/README.md) | `0100317014B7C000` | 1 | 1 |

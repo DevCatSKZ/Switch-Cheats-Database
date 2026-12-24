@@ -8,7 +8,7 @@
 | [TACTICAL BANDITS](../titles/010074A01CD34000/README.md) | `010074A01CD34000` | 1 | 3 |
 | [Tactics Ogre: Reborn](../titles/0100E12013C1A000/README.md) | `0100E12013C1A000` | 3 | 128 |
 | [Tad the Lost Explorer. Craziest and Madness Edition](../titles/01003CB01A9FA000/README.md) | `01003CB01A9FA000` | 2 | 23 |
-| [Tails Of Iron](../titles/0100EF3013F60000/README.md) | `0100EF3013F60000` | 2 | 19 |
+| [Tails Of Iron](../titles/0100EF3013F60000/README.md) | `0100EF3013F60000` | 2 | 18 |
 | [Tails of Iron 2: Whiskers of Winter](../titles/01002A701DB9E000/README.md) | `01002A701DB9E000` | 1 | 44 |
 | [Take Me To The Dungeon!!](../titles/0100A69025238000/README.md) | `0100A69025238000` | 1 | 8 |
 | [Takotan](../titles/0100761012B0C000/README.md) | `0100761012B0C000` | 1 | 3 |
@@ -36,7 +36,7 @@
 | [TCG Card Shop Simulator](../titles/010079D02773C000/README.md) | `010079D02773C000` | 1 | 2 |
 | [Tcheco in the Castle of Lucio](../titles/0100F43011E5A000/README.md) | `0100F43011E5A000` | 1 | 3 |
 | [Team Sonic Racing](../titles/010092B0091D0000/README.md) | `010092B0091D0000` | 2 | 3 |
-| [Tears of Avia](../titles/010076E0150CC000/README.md) | `010076E0150CC000` | 1 | 12 |
+| [Tears of Avia](../titles/010076E0150CC000/README.md) | `010076E0150CC000` | 1 | 11 |
 | [Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants](../titles/0100C7601CDAC000/README.md) | `0100C7601CDAC000` | 1 | 5 |
 | [Teenage Mutant Ninja Turtles: Mutants Unleashed](../titles/010013001BD62000/README.md) | `010013001BD62000` | 1 | 2 |
 | [Teenage Mutant Ninja Turtles: Shredder's Revenge - Anniversary Edition](../titles/0100FE701475A000/README.md) | `0100FE701475A000` | 9 | 96 |
@@ -56,7 +56,7 @@
 | [TEVI](../titles/010098401CEC4000/README.md) | `010098401CEC4000` | 1 | 6 |
 | [That Time I Got Reincarnated as a Slime ISEKAI Chronicles](../titles/010078C01A3C0000/README.md) | `010078C01A3C0000` | 1 | 8 |
 | [The Addams Family: Mansion Mayhem](../titles/01007B701315E000/README.md) | `01007B701315E000` | 2 | 12 |
-| [The Alliance Alive HD Remastered](../titles/01003CF00DCFA000/README.md) | `01003CF00DCFA000` | 1 | 9 |
+| [The Alliance Alive HD Remastered](../titles/01003CF00DCFA000/README.md) | `01003CF00DCFA000` | 1 | 8 |
 | [The Bard's Tale ARPG: Remastered and Resnarkled](../titles/0100CD500DDAE000/README.md) | `0100CD500DDAE000` | 1 | 6 |
 | [The Binding of Isaac: Afterbirth+](../titles/010021C000B6A000/README.md) | `010021C000B6A000` | 8 | 861 |
 | [The Binding of Isaac: Afterbirth+](../titles/01005B9002312000/README.md) | `01005B9002312000` | 1 | 4 |
@@ -99,7 +99,7 @@
 | [The Hong Kong Massacre](../titles/0100EA9016A3C000/README.md) | `0100EA9016A3C000` | 1 | 6 |
 | [THE HOUSE OF THE DEAD 2: Remake](../titles/010016601D136000/README.md) | `010016601D136000` | 1 | 5 |
 | [THE HOUSE OF THE DEAD 2: Remake](../titles/01007A3024D10000/README.md) | `01007A3024D10000` | 1 | 4 |
-| [THE HOUSE OF THE DEAD: Remake](../titles/010088401495E000/README.md) | `010088401495E000` | 2 | 13 |
+| [THE HOUSE OF THE DEAD: Remake](../titles/010088401495E000/README.md) | `010088401495E000` | 2 | 12 |
 | [The Incredible Adventures of Super Panda](../titles/0100D1500F6DC000/README.md) | `0100D1500F6DC000` | 1 | 3 |
 | [THE KING OF FIGHTERS XIII GLOBAL MATCH](../titles/0100DC701A388000/README.md) | `0100DC701A388000` | 1 | 15 |
 | [The King's Bird](../titles/010020500BD98000/README.md) | `010020500BD98000` | 1 | 2 |
@@ -111,7 +111,7 @@
 | [The Last Dead End](../titles/0100AAD011592000/README.md) | `0100AAD011592000` | 1 | 5 |
 | [The Last Dragon Slayer](../titles/010000501492E000/README.md) | `010000501492E000` | 2 | 10 |
 | [The Last Faith](../titles/0100C69018E4A000/README.md) | `0100C69018E4A000` | 4 | 88 |
-| [The Last Friend](../titles/010007901467A000/README.md) | `010007901467A000` | 1 | 10 |
+| [The Last Friend](../titles/010007901467A000/README.md) | `010007901467A000` | 1 | 9 |
 | [The Last Hero of Nostalgaia](../titles/0100B1C019988000/README.md) | `0100B1C019988000` | 1 | 27 |
 | [The Last Kids on Earth and the Staff of Doom](../titles/0100C27011544000/README.md) | `0100C27011544000` | 2 | 8 |
 | [THE LAST REMNANT Remastered](../titles/0100AC800D022000/README.md) | `0100AC800D022000` | 2 | 59 |
@@ -133,7 +133,7 @@
 | [The Legend of Nayuta: Boundless Trails](../titles/01009C901ACEE000/README.md) | `01009C901ACEE000` | 2 | 12 |
 | [The Legend of Ninja](../titles/0100C5A01327E000/README.md) | `0100C5A01327E000` | 1 | 8 |
 | [The Legend of Steel Empire](../titles/01006B101A47A000/README.md) | `01006B101A47A000` | 1 | 4 |
-| [The Legend of Tianding](../titles/0100AD90155FC000/README.md) | `0100AD90155FC000` | 2 | 27 |
+| [The Legend of Tianding](../titles/0100AD90155FC000/README.md) | `0100AD90155FC000` | 2 | 26 |
 | [The Legend of Zelda: Breath of the Wild](../titles/01007EF00011E000/README.md) | `01007EF00011E000` | 7 | 812 |
 | [The Legend of Zelda: Echoes of Wisdom](../titles/01008CF01BAAC000/README.md) | `01008CF01BAAC000` | 4 | 156 |
 | [The Legend of Zelda: Ocarina of Time](../titles/0400486024DEC000/README.md) | `0400486024DEC000` | 1 | 47 |
@@ -246,10 +246,10 @@
 | [Touhou Luna Nights](../titles/0100D850131B0000/README.md) | `0100D850131B0000` | 1 | 23 |
 | [Touhou Shoujo Tale of Beautiful Memories](../titles/010056201862C000/README.md) | `010056201862C000` | 1 | 11 |
 | [TOUHOU Spell Bubble](../titles/0100E9D00D6C2000/README.md) | `0100E9D00D6C2000` | 1 | 3 |
-| [Touken Ranbu Warriors](../titles/0100DC9016C7C000/README.md) | `0100DC9016C7C000` | 1 | 7 |
+| [Touken Ranbu Warriors](../titles/0100DC9016C7C000/README.md) | `0100DC9016C7C000` | 1 | 6 |
 | [Towa and the Guardians of the Sacred Tree](../titles/0100F52019002000/README.md) | `0100F52019002000` | 1 | 29 |
 | [Towaga: Among Shadows](../titles/010062900E610000/README.md) | `010062900E610000` | 1 | 3 |
-| [Tower Princess](../titles/0100DA1014B78000/README.md) | `0100DA1014B78000` | 1 | 21 |
+| [Tower Princess](../titles/0100DA1014B78000/README.md) | `0100DA1014B78000` | 1 | 20 |
 | [Towertale](../titles/0100F6200F77E000/README.md) | `0100F6200F77E000` | 1 | 6 |
 | [Townsmen - A Kingdom Rebuilt](../titles/010049E00BA34000/README.md) | `010049E00BA34000` | 1 | 5 |
 | [Toy Story 3 Complete Edition](../titles/01001DC025BC4000/README.md) | `01001DC025BC4000` | 1 | 10 |

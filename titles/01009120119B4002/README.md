@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A662532E2D1410DD` | 1.0.2 | 13 | [cheats/A662532E2D1410DD.txt](cheats/A662532E2D1410DD.txt) |
+| `A662532E2D1410DD` | 1.0.2 | 12 | [cheats/A662532E2D1410DD.txt](cheats/A662532E2D1410DD.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## A662532E2D1410DD (v1.0.2)
 
-<details><summary>13 cheats</summary>
+<details><summary>12 cheats</summary>
 
 - Created by Eiffel2018, enjoy!
 - Invincible (Original mode)
@@ -22,7 +22,6 @@
 - Invincible (Arcade mode)
 - Infinite Bombs (Arcade mode)
 - Items Counter Never Decrease (Arcade mode)
-- CREATED BY EIFFEL2018, ENJOY!
 - CREATED BY EIFFEL2018, ENJOY!
 - Created by Eiffel2018, enjoy!
 

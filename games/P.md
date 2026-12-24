@@ -8,7 +8,7 @@
 | [PAC-MAN WORLD 2 Re-PAC](../titles/0100C2801CFB8000/README.md) | `0100C2801CFB8000` | 4 | 75 |
 | [PAC-MAN WORLD Re-PAC](../titles/0100D4401565E000/README.md) | `0100D4401565E000` | 2 | 37 |
 | [Pacific Wings](../titles/010006900EF5E000/README.md) | `010006900EF5E000` | 1 | 1 |
-| [Paint the Town Red](../titles/010026E013EFC000/README.md) | `010026E013EFC000` | 1 | 18 |
+| [Paint the Town Red](../titles/010026E013EFC000/README.md) | `010026E013EFC000` | 1 | 17 |
 | [Pang Adventures](../titles/010087300B730000/README.md) | `010087300B730000` | 2 | 6 |
 | [Pankapu](../titles/0100635006C32000/README.md) | `0100635006C32000` | 1 | 3 |
 | [Panty Party](../titles/01002BD00CB86000/README.md) | `01002BD00CB86000` | 1 | 6 |
@@ -77,7 +77,7 @@
 | [Pode](../titles/01009440095FE000/README.md) | `01009440095FE000` | 1 | 2 |
 | [Pokken Tournament DX](../titles/0100B3F000BE2000/README.md) | `0100B3F000BE2000` | 1 | 13 |
 | [Pokémon Blattgrüne Edition](../titles/0100FD6023430000/README.md) | `0100FD6023430000` | 1 | 457 |
-| [Pokémon Brilliant Diamond](../titles/0100000011D90000/README.md) | `0100000011D90000` | 8 | 1,838 |
+| [Pokémon Brilliant Diamond](../titles/0100000011D90000/README.md) | `0100000011D90000` | 8 | 1,836 |
 | [Pokémon Café ReMix](../titles/010072400E04A000/README.md) | `010072400E04A000` | 1 | 2 |
 | [Pokémon FireRed (English Version)](../titles/0100554023408000/README.md) | `0100554023408000` | 1 | 32 |
 | [Pokémon FireRed (Italian Version)](../titles/010092302342A000/README.md) | `010092302342A000` | 1 | 19 |
