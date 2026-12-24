@@ -118,7 +118,7 @@
 | [The Last Shot](../titles/010093901DAF8000/README.md) | `010093901DAF8000` | 1 | 1 |
 | [The Last Spell](../titles/0100F7101906A000/README.md) | `0100F7101906A000` | 1 | 3 |
 | [The Legend of Cyber Cowboy](../titles/0100B6C02137A000/README.md) | `0100B6C02137A000` | 1 | 5 |
-| [The Legend of Dark Witch](../titles/0100B1900F0B6000/README.md) | `0100B1900F0B6000` | 3 | 63 |
+| [The Legend of Dark Witch](../titles/0100B1900F0B6000/README.md) | `0100B1900F0B6000` | 3 | 56 |
 | [The Legend of Heroes Ao no Kiseki: Kai (JP)](../titles/010085B01388A000/README.md) | `010085B01388A000` | 1 | 6 |
 | [The Legend of Heroes: Trails beyond the Horizon](../titles/01007B102141A000/README.md) | `01007B102141A000` | 2 | 46 |
 | [The Legend of Heroes: Trails from Zero](../titles/01001920156C2000/README.md) | `01001920156C2000` | 3 | 26 |
@@ -134,7 +134,7 @@
 | [The Legend of Ninja](../titles/0100C5A01327E000/README.md) | `0100C5A01327E000` | 1 | 8 |
 | [The Legend of Steel Empire](../titles/01006B101A47A000/README.md) | `01006B101A47A000` | 1 | 4 |
 | [The Legend of Tianding](../titles/0100AD90155FC000/README.md) | `0100AD90155FC000` | 2 | 27 |
-| [The Legend of Zelda: Breath of the Wild](../titles/01007EF00011E000/README.md) | `01007EF00011E000` | 7 | 813 |
+| [The Legend of Zelda: Breath of the Wild](../titles/01007EF00011E000/README.md) | `01007EF00011E000` | 7 | 812 |
 | [The Legend of Zelda: Echoes of Wisdom](../titles/01008CF01BAAC000/README.md) | `01008CF01BAAC000` | 4 | 156 |
 | [The Legend of Zelda: Ocarina of Time](../titles/0400486024DEC000/README.md) | `0400486024DEC000` | 1 | 47 |
 | [The Legend of Zelda™: Link’s Awakening](../titles/01006BB00C6F0000/README.md) | `01006BB00C6F0000` | 2 | 167 |
@@ -149,19 +149,19 @@
 | [The Lost Child](../titles/01008A000A404000/README.md) | `01008A000A404000` | 1 | 5 |
 | [The Lost Cube](../titles/01000F2013CF8000/README.md) | `01000F2013CF8000` | 1 | 7 |
 | [The Mageseeker: A League of Legends Story™](../titles/0100375019B2E000/README.md) | `0100375019B2E000` | 2 | 30 |
-| [The Messenger](../titles/0100DC300AC78000/README.md) | `0100DC300AC78000` | 5 | 66 |
+| [The Messenger](../titles/0100DC300AC78000/README.md) | `0100DC300AC78000` | 5 | 64 |
 | [The Mummy Demastered](../titles/0100496004194000/README.md) | `0100496004194000` | 1 | 12 |
 | [The NameLess: Slay Dragon](../titles/0100B08023EB8000/README.md) | `0100B08023EB8000` | 1 | 15 |
 | [The Ninja Saviors: Return of the Warriors](../titles/0100AD100E8B2000/README.md) | `0100AD100E8B2000` | 1 | 1 |
 | [The Ninja Warriors Once Again (ザ・ニンジャウォーリアーズ ワンスアゲイン)](../titles/010036200CF6A000/README.md) | `010036200CF6A000` | 2 | 15 |
 | [The Outbound Ghost](../titles/01000BC01801A000/README.md) | `01000BC01801A000` | 1 | 13 |
-| [The Outer Worlds](../titles/0100626011656000/README.md) | `0100626011656000` | 5 | 129 |
+| [The Outer Worlds](../titles/0100626011656000/README.md) | `0100626011656000` | 5 | 127 |
 | [The Pale Beyond](../titles/010008F0159D4000/README.md) | `010008F0159D4000` | 1 | 7 |
 | [The Pathless](../titles/0100D5501522C000/README.md) | `0100D5501522C000` | 1 | 100 |
 | [The Pedestrian Demo](../titles/01009E201D726000/README.md) | `01009E201D726000` | 1 | 2 |
 | [The Persistence](../titles/010050101127C000/README.md) | `010050101127C000` | 1 | 7 |
 | [The Phantom](../titles/010013A01CE90000/README.md) | `010013A01CE90000` | 2 | 14 |
-| [The Pinball Arcade](../titles/0100CD300880E000/README.md) | `0100CD300880E000` | 1 | 34 |
+| [The Pinball Arcade](../titles/0100CD300880E000/README.md) | `0100CD300880E000` | 1 | 28 |
 | [The Plucky Squire](../titles/01006BD018B54000/README.md) | `01006BD018B54000` | 2 | 115 |
 | [The Princess Guide](../titles/0100E6A00B960000/README.md) | `0100E6A00B960000` | 1 | 22 |
 | [The Pyraplex](../titles/0100BBD00D9D6000/README.md) | `0100BBD00D9D6000` | 1 | 5 |
@@ -202,7 +202,7 @@
 | [Thief Simulator](../titles/0100CE400E34E000/README.md) | `0100CE400E34E000` | 1 | 4 |
 | [This is Fine : Maximum Cope](../titles/01000BA024B56000/README.md) | `01000BA024B56000` | 1 | 5 |
 | [This Strange Realm of Mine](../titles/0100C7C00F77C000/README.md) | `0100C7C00F77C000` | 1 | 4 |
-| [This War of Mine: Complete Edition](../titles/0100A8700BC2A000/README.md) | `0100A8700BC2A000` | 1 | 10 |
+| [This War of Mine: Complete Edition](../titles/0100A8700BC2A000/README.md) | `0100A8700BC2A000` | 1 | 9 |
 | [Thronefall](../titles/010032F01F488000/README.md) | `010032F01F488000` | 1 | 3 |
 | [Through the Nightmares](../titles/0100F3C021D42000/README.md) | `0100F3C021D42000` | 1 | 6 |
 | [Thunder Paw](../titles/01009AF0110E4000/README.md) | `01009AF0110E4000` | 1 | 2 |
@@ -223,7 +223,7 @@
 | [ToeJam & Earl: Back in the Groove!](../titles/0100B5200BB7C000/README.md) | `0100B5200BB7C000` | 2 | 6 |
 | [Toki](../titles/0100F3400A432000/README.md) | `0100F3400A432000` | 2 | 6 |
 | [TOKOYO: The Tower of Perpetuity](../titles/01001F7014F14000/README.md) | `01001F7014F14000` | 1 | 5 |
-| [Tokyo Mirage Sessions \#FE Encore (Asia)](../titles/0100A9400C9C2000/README.md) | `0100A9400C9C2000` | 1 | 210 |
+| [Tokyo Mirage Sessions \#FE Encore (Asia)](../titles/0100A9400C9C2000/README.md) | `0100A9400C9C2000` | 1 | 202 |
 | [Tokyo Xanadu eX+](../titles/0100E8901E74C000/README.md) | `0100E8901E74C000` | 1 | 7 |
 | [Tomb Raider I-III Remastered](../titles/010024601BB16000/README.md) | `010024601BB16000` | 3 | 71 |
 | [Tomb Raider IV-VI Remastered](../titles/0100BC101C896000/README.md) | `0100BC101C896000` | 1 | 28 |
@@ -273,7 +273,7 @@
 | [Trials Rising](../titles/01003E800A102000/README.md) | `01003E800A102000` | 1 | 8 |
 | [TRIANGLE STRATEGY™](../titles/0100CC80140F8000/README.md) | `0100CC80140F8000` | 4 | 299 |
 | [Trifox](../titles/0100391015642000/README.md) | `0100391015642000` | 1 | 4 |
-| [Trine 2: Complete Story](../titles/010064E00A932000/README.md) | `010064E00A932000` | 1 | 8 |
+| [Trine 2: Complete Story](../titles/010064E00A932000/README.md) | `010064E00A932000` | 1 | 7 |
 | [Trine 3: The Artifacts of Power](../titles/0100DEC00A934000/README.md) | `0100DEC00A934000` | 1 | 7 |
 | [Trine 5: A Clockwork Conspiracy](../titles/0100E2701A888000/README.md) | `0100E2701A888000` | 1 | 6 |
 | [Trine Enchanted Edition](../titles/0100D9000A930000/README.md) | `0100D9000A930000` | 1 | 4 |
@@ -301,10 +301,10 @@
 | [Twin Blades of the Three Kingdoms](../titles/0100F5A017FE8000/README.md) | `0100F5A017FE8000` | 1 | 7 |
 | [Two Parsecs From Earth](../titles/0100BCE012894000/README.md) | `0100BCE012894000` | 2 | 4 |
 | [Two Point Campus](../titles/0100D4A012FF2000/README.md) | `0100D4A012FF2000` | 3 | 123 |
-| [Two Point Hospital™](../titles/010031200E044000/README.md) | `010031200E044000` | 7 | 99 |
+| [Two Point Hospital™](../titles/010031200E044000/README.md) | `010031200E044000` | 7 | 93 |
 | [Two Strikes](../titles/010075B0206D6000/README.md) | `010075B0206D6000` | 1 | 3 |
-| [TY the Tasmanian Tiger® 2: Bush Rescue™ HD](../titles/0100BC701417A000/README.md) | `0100BC701417A000` | 2 | 57 |
+| [TY the Tasmanian Tiger® 2: Bush Rescue™ HD](../titles/0100BC701417A000/README.md) | `0100BC701417A000` | 2 | 55 |
 | [TY the Tasmanian Tiger® 4: Bush Rescue Returns™](../titles/0100F91018628000/README.md) | `0100F91018628000` | 4 | 21 |
-| [TY the Tasmanian Tiger® HD](../titles/010038400C2FE000/README.md) | `010038400C2FE000` | 4 | 58 |
+| [TY the Tasmanian Tiger® HD](../titles/010038400C2FE000/README.md) | `010038400C2FE000` | 4 | 57 |
 | [Tyr : Chains of Valhalla](../titles/01003B200C6CA000/README.md) | `01003B200C6CA000` | 1 | 3 |
 | [Tyrant's Realm](../titles/0100852026502000/README.md) | `0100852026502000` | 1 | 3 |

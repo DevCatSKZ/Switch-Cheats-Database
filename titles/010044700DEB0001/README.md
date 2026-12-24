@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3DEF0E36AA8C6592` | 1.0.1 | 23 | [cheats/3DEF0E36AA8C6592.txt](cheats/3DEF0E36AA8C6592.txt) |
+| `3DEF0E36AA8C6592` | 1.0.1 | 22 | [cheats/3DEF0E36AA8C6592.txt](cheats/3DEF0E36AA8C6592.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -12,7 +12,7 @@
 
 Credits: patjenova version 1.0.1 fix test
 
-<details><summary>23 cheats</summary>
+<details><summary>22 cheats</summary>
 
 - 01\# Inf Health
 - 02\# Inf Air
@@ -35,7 +35,6 @@ Credits: patjenova version 1.0.1 fix test
 - Infinite Rope Darts
 - 30 fps (default)
 - 60 fps
-- Infinite Ship Health
 - 03\# inf ship health
 
 </details>

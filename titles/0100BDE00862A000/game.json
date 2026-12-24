@@ -8,7 +8,7 @@
   {
    "id": "32487E7E3D94954E",
    "version": "3.1.1",
-   "cheats": 20,
+   "cheats": 16,
    "credits": null,
    "names": [
     "Inf. Super",
@@ -26,11 +26,7 @@
     "R Stick Opponent Full Energy Player Zero Energy",
     "Player 1 max Super Press Right Stick",
     "P1 max energy Press Left Stick",
-    "L Player Full Energy Opponent Zero Energy",
-    "#01# Player Infinite Super",
-    "#02# CPU No Super",
-    "#03# Player never KO",
-    "#04# CPU 1-Hit KO"
+    "L Player Full Energy Opponent Zero Energy"
    ]
   },
   {
@@ -58,7 +54,7 @@
   {
    "id": "88EF9ECB522D12DB",
    "version": "1.7.0",
-   "cheats": 8,
+   "cheats": 6,
    "credits": null,
    "names": [
     "02 CPU No Super",
@@ -66,8 +62,6 @@
     "01 PLAYER INFINITE SUPER",
     "02 CPU NO SUPER",
     "CPU No Super",
-    "01 PLAYER INFINITE SUPER",
-    "02 CPU NO SUPER",
     "From MAX-CHEATS.com by eco95 for Mario Tennis ACE (For v2.1.0)"
    ]
   },

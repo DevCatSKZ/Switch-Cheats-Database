@@ -25,7 +25,7 @@
 | [In My Shadow](../titles/010022A01537A000/README.md) | `010022A01537A000` | 2 | 12 |
 | [In rays of the Light](../titles/0100A760129A0000/README.md) | `0100A760129A0000` | 1 | 2 |
 | [In Sound Mind](../titles/01006DF014682000/README.md) | `01006DF014682000` | 3 | 33 |
-| [INAZUMA ELEVEN: Victory Road](../titles/0100B36008F90000/README.md) | `0100B36008F90000` | 10 | 908 |
+| [INAZUMA ELEVEN: Victory Road](../titles/0100B36008F90000/README.md) | `0100B36008F90000` | 10 | 907 |
 | [INAZUMA ELEVEN: Victory Road Worldwide Beta Test Demo "Leave Your Inazuma Mark on the World!"](../titles/010066401D88E000/README.md) | `010066401D88E000` | 1 | 10 |
 | [Indivisible](../titles/01001D3003FDE000/README.md) | `01001D3003FDE000` | 1 | 10 |
 | [Inexistence Rebirth](../titles/010001D014348000/README.md) | `010001D014348000` | 1 | 7 |

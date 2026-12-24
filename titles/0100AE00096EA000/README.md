@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `815A2C19D1767896` | 1.0.1 | 39 | [cheats/815A2C19D1767896.txt](cheats/815A2C19D1767896.txt) |
-| `0C869F41B8B9175E` | ? | 15 | [cheats/0C869F41B8B9175E.txt](cheats/0C869F41B8B9175E.txt) |
+| `0C869F41B8B9175E` | ? | 13 | [cheats/0C869F41B8B9175E.txt](cheats/0C869F41B8B9175E.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -57,7 +57,7 @@
 
 ## 0C869F41B8B9175E
 
-<details><summary>15 cheats</summary>
+<details><summary>13 cheats</summary>
 
 - Infinite Magic
 - Infinite Special
@@ -69,8 +69,6 @@
 - Infinite Magic 3p
 - Infinite Special 3p
 - Infinite Magic 4p
-- Infinite Special 4p
-- Infinite Special 4p
 - Infinite Special 4p
 - Lincle Crossbows rapid inf Y
 - Infinite Specia

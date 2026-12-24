@@ -1,6 +1,6 @@
 # Switch Cheats Database
 
-**3,579 games · 6,071 builds · 148,500 cheats** (updated 2026-12-24)
+**3,579 games · 6,071 builds · 148,093 cheats** (updated 2026-12-24)
 
 Cheat codes for Nintendo Switch games: every game on its own page, every build as its own
 file, and ready-made packages. | Cheat-Codes für Switch-Spiele: jedes Spiel mit eigener Seite,
@@ -12,18 +12,18 @@ jeder Build als eigene Datei, dazu fertige Komplettpakete.
 
 | Most cheats | Builds | Cheats |
 |---|---:|---:|
-| [Pokémon Scarlet](titles/0100A3D008C5C000/README.md) | 12 | 8,042 |
-| [Pokémon Violet](titles/01008F6008C5E000/README.md) | 12 | 7,507 |
-| [Pokémon Legends: Z-A](titles/0100F43008C44000/README.md) | 6 | 7,297 |
-| [Animal Crossing: New Horizons](titles/01006F8002326000/README.md) | 34 | 4,809 |
-| [Monster Hunter Rise](titles/0100B04011742000/README.md) | 37 | 2,360 |
-| [Pokémon Sword](titles/0100ABF008968000/README.md) | 9 | 2,211 |
+| [Pokémon Scarlet](titles/0100A3D008C5C000/README.md) | 12 | 8,039 |
+| [Pokémon Violet](titles/01008F6008C5E000/README.md) | 12 | 7,505 |
+| [Pokémon Legends: Z-A](titles/0100F43008C44000/README.md) | 6 | 7,287 |
+| [Animal Crossing: New Horizons](titles/01006F8002326000/README.md) | 34 | 4,803 |
+| [Monster Hunter Rise](titles/0100B04011742000/README.md) | 37 | 2,359 |
+| [Pokémon Sword](titles/0100ABF008968000/README.md) | 9 | 2,196 |
 | [Pokémon Brilliant Diamond](titles/0100000011D90000/README.md) | 8 | 1,838 |
 | [STORY OF SEASONS: Pioneers of Olive Town](titles/010082E012A84000/README.md) | 8 | 1,723 |
 | [The Legend of Zelda™: Tears of the Kingdom](titles/0100F2C0115B6000/README.md) | 11 | 1,598 |
-| [Diablo III: Eternal Collection](titles/01001B300B9BE000/README.md) | 21 | 1,544 |
-| [Pokémon Shield](titles/01008DB008C2C000/README.md) | 10 | 1,478 |
-| [Xenoblade Chronicles™ 3](titles/010074F013262000/README.md) | 9 | 1,340 |
+| [Diablo III: Eternal Collection](titles/01001B300B9BE000/README.md) | 21 | 1,538 |
+| [Pokémon Shield](titles/01008DB008C2C000/README.md) | 10 | 1,462 |
+| [Xenoblade Chronicles™ 3](titles/010074F013262000/README.md) | 9 | 1,339 |
 | [Cult of the Lamb](titles/01002E7016C46000/README.md) | 18 | 1,163 |
 | [DRAGON BALL Z : KAKAROT + A NEW POWER AWAKENS SET](titles/010051C0134F8000/README.md) | 14 | 1,083 |
 | [CRISIS CORE –FINAL FANTASY VII– REUNION](titles/01004BC0166CC000/README.md) | 5 | 1,021 |

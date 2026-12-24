@@ -1297,9 +1297,6 @@
 [Zelda: Costume Default @CJB]
 01100000 487E5E76 00000033
 
-[1p inf heath @made by xtatu]
-04000000 000102B0 1E37F009
-
 [NO WORK FIRE,ICE,RAIN]
 
 [Size Up]

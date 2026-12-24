@@ -9,7 +9,7 @@
 | `47CA26D2AA77D0BA` | ? | 133 | [cheats/47CA26D2AA77D0BA.txt](cheats/47CA26D2AA77D0BA.txt) |
 | `9454F2C47F827602` | ? | 50 | [cheats/9454F2C47F827602.txt](cheats/9454F2C47F827602.txt) |
 | `CECF500CEA4C214C` | ? | 189 | [cheats/CECF500CEA4C214C.txt](cheats/CECF500CEA4C214C.txt) |
-| `F0142D706FD2323B` | ? | 30 | [cheats/F0142D706FD2323B.txt](cheats/F0142D706FD2323B.txt) |
+| `F0142D706FD2323B` | ? | 27 | [cheats/F0142D706FD2323B.txt](cheats/F0142D706FD2323B.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -709,7 +709,7 @@ Credits: Mike35
 
 Credits: Fire Emblem: Three Houses update V.1.1.1
 
-<details><summary>30 cheats</summary>
+<details><summary>27 cheats</summary>
 
 - money max
 - renown max
@@ -736,10 +736,7 @@ Credits: Fire Emblem: Three Houses update V.1.1.1
 - Max Movement Point（L to switch on）
 - Inf. Divine pulses
 - Max Movement Point（L to switch on）
-- Max Movement Point（L to switch on）
 - Max Movement Point（R to switch off）
-- Max Movement Point（R to switch off）
-- Press ZL Enemy dont move
 - Press ZL Enemy dont move
 
 </details>

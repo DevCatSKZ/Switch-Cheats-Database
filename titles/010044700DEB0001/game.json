@@ -8,7 +8,7 @@
   {
    "id": "3DEF0E36AA8C6592",
    "version": "1.0.1",
-   "cheats": 23,
+   "cheats": 22,
    "credits": "patjenova version 1.0.1 fix test",
    "names": [
     "01# Inf Health",
@@ -32,7 +32,6 @@
     "Infinite Rope Darts",
     "30 fps (default)",
     "60 fps",
-    "Infinite Ship Health",
     "03# inf ship health"
    ]
   }

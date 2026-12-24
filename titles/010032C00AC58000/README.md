@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2CDB9B9D70010E88` | 1.0.1 | 33 | [cheats/2CDB9B9D70010E88.txt](cheats/2CDB9B9D70010E88.txt) |
+| `2CDB9B9D70010E88` | 1.0.1 | 31 | [cheats/2CDB9B9D70010E88.txt](cheats/2CDB9B9D70010E88.txt) |
 | `DEB6B520BB1E0352` | ? | 30 | [cheats/DEB6B520BB1E0352.txt](cheats/DEB6B520BB1E0352.txt) |
 | `ED2C2056AF00B1C7` | ? | 8 | [cheats/ED2C2056AF00B1C7.txt](cheats/ED2C2056AF00B1C7.txt) |
 
@@ -14,7 +14,7 @@
 
 Credits: Xalace
 
-<details><summary>33 cheats</summary>
+<details><summary>31 cheats</summary>
 
 - 1p invicible
 - 1p speed2x
@@ -41,8 +41,6 @@ Credits: Xalace
 - Max Level - 200/Infinite
 - Max Discipline All - 999,999
 - Unlimited Item qty thanks @Falo
-- 60 FPS
-- 1p invicible
 - max stamina
 - max stamina off
 - max item

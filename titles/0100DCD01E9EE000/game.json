@@ -8,7 +8,7 @@
   {
    "id": "E5B50F82E777550B",
    "version": null,
-   "cheats": 14,
+   "cheats": 13,
    "credits": null,
    "names": [
     "No Battle on Touch Enemy ZL to Battle",
@@ -23,8 +23,7 @@
     "MP 999 in Battle",
     "Attack 255 in Battle",
     "Attack Defense 255 in Battle",
-    "EXP 100 after battle",
-    "EXP 100 after battle ignore display"
+    "EXP 100 after battle"
    ]
   }
  ]

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2EF3BB19EAC3B0A5` | 1.5.0 | 22 | [cheats/2EF3BB19EAC3B0A5.txt](cheats/2EF3BB19EAC3B0A5.txt) |
 | `BA5C311BACCD1480` | 1.0.4 | 27 | [cheats/BA5C311BACCD1480.txt](cheats/BA5C311BACCD1480.txt) |
-| `FE3816FA8946E340` | 1.0.3 | 38 | [cheats/FE3816FA8946E340.txt](cheats/FE3816FA8946E340.txt) |
+| `FE3816FA8946E340` | 1.0.3 | 37 | [cheats/FE3816FA8946E340.txt](cheats/FE3816FA8946E340.txt) |
 | `14C62FBD356EB81B` | ? | 7 | [cheats/14C62FBD356EB81B.txt](cheats/14C62FBD356EB81B.txt) |
 | `2D532E9C1B773907` | ? | 52 | [cheats/2D532E9C1B773907.txt](cheats/2D532E9C1B773907.txt) |
 | `A1B50A4CE91A2C90` | ? | 74 | [cheats/A1B50A4CE91A2C90.txt](cheats/A1B50A4CE91A2C90.txt) |
@@ -80,7 +80,7 @@
 
 Credits: pkk2023
 
-<details><summary>38 cheats</summary>
+<details><summary>37 cheats</summary>
 
 - 1. Master Code (must on)
 - 2. Master Code 2 (must on)
@@ -115,7 +115,6 @@ Credits: pkk2023
 - inventory qty 88
 - stm full
 - Off enable
-- After a glide jump, hold B to ascend (high)
 - Happy Energy Gain Multiplier
 - Fishing Related
 - Market related

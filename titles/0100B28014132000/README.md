@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `810CBA3D7DB83EC0` | 1.0.3 | 10 | [cheats/810CBA3D7DB83EC0.txt](cheats/810CBA3D7DB83EC0.txt) |
-| `60B4E42155E07989` | ? | 5 | [cheats/60B4E42155E07989.txt](cheats/60B4E42155E07989.txt) |
+| `60B4E42155E07989` | ? | 4 | [cheats/60B4E42155E07989.txt](cheats/60B4E42155E07989.txt) |
 | `AEA6B2652EA9E34B` | ? | 18 | [cheats/AEA6B2652EA9E34B.txt](cheats/AEA6B2652EA9E34B.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -29,13 +29,12 @@
 
 ## 60B4E42155E07989
 
-<details><summary>5 cheats</summary>
+<details><summary>4 cheats</summary>
 
 - speed attack
 - 1p invincible
 - enemies no attack off
 - enemies no attack on
-- 1p invincible
 
 </details>
 

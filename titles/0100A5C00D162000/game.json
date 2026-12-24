@@ -60,7 +60,7 @@
   {
    "id": "80537FB47433794B",
    "version": null,
-   "cheats": 18,
+   "cheats": 16,
    "credits": null,
    "names": [
     "P1 Infinite HP",
@@ -73,14 +73,12 @@
     "inferno mode+speed",
     "normal mode+speed",
     "1p invicible",
-    "1p invicible",
     "No Damage Off",
     "No Damage On",
     "P1 add 1 HP (tap ZL to activate)",
     "P2 add 1 HP (tap ZL to activate)",
     "Unlock Hard Mode Off",
-    "Unlock Hard Mode On",
-    "1p invicible"
+    "Unlock Hard Mode On"
    ]
   },
   {

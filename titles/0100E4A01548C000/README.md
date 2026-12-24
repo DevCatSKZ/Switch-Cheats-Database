@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `85EB6295023DD394` | 1.0.1 | 28 | [cheats/85EB6295023DD394.txt](cheats/85EB6295023DD394.txt) |
+| `85EB6295023DD394` | 1.0.1 | 26 | [cheats/85EB6295023DD394.txt](cheats/85EB6295023DD394.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 85EB6295023DD394 (v1.0.1)
 
-<details><summary>28 cheats</summary>
+<details><summary>26 cheats</summary>
 
 - SPIRIT
 - SPIRIT 9999
@@ -38,7 +38,5 @@
 - NOZOMI HP
 - RYOTARO HP
 - LUCK  PERSONAGE PHY STATUE
-- 60 FPS
-- SPIRIT
 
 </details>

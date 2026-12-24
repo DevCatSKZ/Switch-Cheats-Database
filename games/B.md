@@ -30,21 +30,21 @@
 | [Baten Kaitos II HD Remaster (Asia)](../titles/0100A86018CA8002/README.md) | `0100A86018CA8002` | 1 | 15 |
 | [Baten Kaitos ⅠHD Remaster](../titles/0100C07018CA6001/README.md) | `0100C07018CA6001` | 1 | 9 |
 | [Baten KaitosⅡ HD Remaster](../titles/0100C07018CA6002/README.md) | `0100C07018CA6002` | 1 | 5 |
-| [Batman: Arkham Asylum](../titles/0100E870163CA000/README.md) | `0100E870163CA000` | 2 | 48 |
-| [Batman: Arkham City](../titles/01003F00163CE000/README.md) | `01003F00163CE000` | 3 | 53 |
-| [Batman: Arkham Knight](../titles/0100ACD0163D0000/README.md) | `0100ACD0163D0000` | 3 | 69 |
+| [Batman: Arkham Asylum](../titles/0100E870163CA000/README.md) | `0100E870163CA000` | 2 | 39 |
+| [Batman: Arkham City](../titles/01003F00163CE000/README.md) | `01003F00163CE000` | 3 | 44 |
+| [Batman: Arkham Knight](../titles/0100ACD0163D0000/README.md) | `0100ACD0163D0000` | 3 | 49 |
 | [Batora: Lost Haven](../titles/0100A93016BF4000/README.md) | `0100A93016BF4000` | 1 | 7 |
 | [Battle Axe](../titles/0100747011890000/README.md) | `0100747011890000` | 1 | 35 |
 | [Battle Brothers – A Turn Based Tactical RPG](../titles/0100C5000F294000/README.md) | `0100C5000F294000` | 1 | 2 |
-| [Battle Chasers: Nightwar](../titles/0100551001D88000/README.md) | `0100551001D88000` | 1 | 17 |
+| [Battle Chasers: Nightwar](../titles/0100551001D88000/README.md) | `0100551001D88000` | 1 | 16 |
 | [Battle Hunters](../titles/0100A3B011EDE000/README.md) | `0100A3B011EDE000` | 1 | 16 |
 | [Battle of Elementals BURST (JP)](../titles/0100F9E00ED30000/README.md) | `0100F9E00ED30000` | 1 | 7 |
-| [Battle Princess Madelyn](../titles/0100C4D0093EA000/README.md) | `0100C4D0093EA000` | 2 | 12 |
+| [Battle Princess Madelyn](../titles/0100C4D0093EA000/README.md) | `0100C4D0093EA000` | 2 | 11 |
 | [Battle Princess Madelyn Royal Edition](../titles/0100A7500DF64000/README.md) | `0100A7500DF64000` | 1 | 6 |
 | [Battle Supremacy - Ground Assault](../titles/0100F2100D8F2000/README.md) | `0100F2100D8F2000` | 1 | 6 |
 | [Bayonetta Origins Cereza and the Lost Demon](../titles/0100CF5010FEC000/README.md) | `0100CF5010FEC000` | 1 | 34 |
 | [Bayonetta™](../titles/010076F0049A2000/README.md) | `010076F0049A2000` | 2 | 36 |
-| [Bayonetta™ 2](../titles/01007960049A0000/README.md) | `01007960049A0000` | 3 | 61 |
+| [Bayonetta™ 2](../titles/01007960049A0000/README.md) | `01007960049A0000` | 3 | 58 |
 | [Bayonetta™ 3](../titles/01004A4010FEA000/README.md) | `01004A4010FEA000` | 4 | 131 |
 | [BDSM: Big Drunk Satanic Massacre](../titles/01002FA00DE72000/README.md) | `01002FA00DE72000` | 2 | 6 |
 | [BE-A Walker](../titles/01003A1010E3C000/README.md) | `01003A1010E3C000` | 1 | 5 |
@@ -158,7 +158,7 @@
 | [BraveDungeon -The Meaning of Justice-](../titles/010068A00DAFC000/README.md) | `010068A00DAFC000` | 1 | 6 |
 | [Braveland Trilogy](../titles/0100A5B00D3D2000/README.md) | `0100A5B00D3D2000` | 1 | 4 |
 | [Bravely Default II](../titles/0100B6801137E000/README.md) | `0100B6801137E000` | 1 | 8 |
-| [BRAVELY DEFAULT™ II](../titles/01006DC010326000/README.md) | `01006DC010326000` | 2 | 53 |
+| [BRAVELY DEFAULT™ II](../titles/01006DC010326000/README.md) | `01006DC010326000` | 2 | 51 |
 | [Bravery and Greed](../titles/0100F60017D4E000/README.md) | `0100F60017D4E000` | 2 | 20 |
 | [Brawlout](../titles/01001FD0040F4000/README.md) | `01001FD0040F4000` | 1 | 3 |
 | [Brawlout](../titles/010060200A4BE000/README.md) | `010060200A4BE000` | 1 | 3 |

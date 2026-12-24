@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `621EE66A6743D750` | 1.0.1 | 17 | [cheats/621EE66A6743D750.txt](cheats/621EE66A6743D750.txt) |
-| `ADC8FED84D846EE8` | ? | 31 | [cheats/ADC8FED84D846EE8.txt](cheats/ADC8FED84D846EE8.txt) |
+| `ADC8FED84D846EE8` | ? | 22 | [cheats/ADC8FED84D846EE8.txt](cheats/ADC8FED84D846EE8.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -35,7 +35,7 @@
 
 ## ADC8FED84D846EE8
 
-<details><summary>31 cheats</summary>
+<details><summary>22 cheats</summary>
 
 - Enable DRS
 - Disable DRS (default)
@@ -59,14 +59,5 @@
 - exp x4
 - exp x16
 - exp x32
-- RRS 50% (360p)
-- RRS 66.6667% (480p)
-- RRS 75% (540p)
-- RRS 90% (648p)
-- RRS 100% (720p)
-- RRS 66.6667% (720p Docked)
-- RRS 75% (812p Docked)
-- RRS 83.33% (900p Docked)
-- RRS 100 % (1080p Docked)
 
 </details>

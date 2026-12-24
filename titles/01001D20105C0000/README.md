@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3CAA8A15D6B681FF` | 1.0.0 | 112 | [cheats/3CAA8A15D6B681FF.txt](cheats/3CAA8A15D6B681FF.txt) |
+| `3CAA8A15D6B681FF` | 1.0.0 | 111 | [cheats/3CAA8A15D6B681FF.txt](cheats/3CAA8A15D6B681FF.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 3CAA8A15D6B681FF (v1.0.0)
 
-<details><summary>112 cheats</summary>
+<details><summary>111 cheats</summary>
 
 - Darius Old Version
 - 1P Inf.Lives
@@ -123,6 +123,5 @@
 - 2P Always Multi Homing Napalm
 - 2P Always Hyper Arm
 - Original Code by ネオ•グランゾン
-- 2P Always Gold Arm
 
 </details>

@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `92C78BB3DCBBC3F7` | 1.1.2 | 107 | [cheats/92C78BB3DCBBC3F7.txt](cheats/92C78BB3DCBBC3F7.txt) |
+| `92C78BB3DCBBC3F7` | 1.1.2 | 106 | [cheats/92C78BB3DCBBC3F7.txt](cheats/92C78BB3DCBBC3F7.txt) |
 | `1EC9082CB52ECAF5` | ? | 149 | [cheats/1EC9082CB52ECAF5.txt](cheats/1EC9082CB52ECAF5.txt) |
 | `2E071B4562D6656B` | ? | 96 | [cheats/2E071B4562D6656B.txt](cheats/2E071B4562D6656B.txt) |
 
@@ -12,7 +12,7 @@
 
 ## 92C78BB3DCBBC3F7 (v1.1.2)
 
-<details><summary>107 cheats</summary>
+<details><summary>106 cheats</summary>
 
 - Xenoblade Chronicles v1.1.2
 - Health Loop
@@ -94,7 +94,6 @@
 - Chain attack damage multiplier restoration
 - Open Orb Smelting Menu
 - Xenoblade Chronicles v1.1.2
-- HP inf
 - No fall damage
 - Jump Like Hulk
 - Always full Party Gauge

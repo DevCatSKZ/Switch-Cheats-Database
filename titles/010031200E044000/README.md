@@ -9,7 +9,7 @@
 | `13265E4EBA0F0D41` | ? | 2 | [cheats/13265E4EBA0F0D41.txt](cheats/13265E4EBA0F0D41.txt) |
 | `296658DE5EF59049` | ? | 2 | [cheats/296658DE5EF59049.txt](cheats/296658DE5EF59049.txt) |
 | `49BFAD179AF06E42` | ? | 4 | [cheats/49BFAD179AF06E42.txt](cheats/49BFAD179AF06E42.txt) |
-| `C3C6A6DC345FE046` | ? | 46 | [cheats/C3C6A6DC345FE046.txt](cheats/C3C6A6DC345FE046.txt) |
+| `C3C6A6DC345FE046` | ? | 40 | [cheats/C3C6A6DC345FE046.txt](cheats/C3C6A6DC345FE046.txt) |
 | `DB0700010FEE8447` | ? | 2 | [cheats/DB0700010FEE8447.txt](cheats/DB0700010FEE8447.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -102,7 +102,7 @@
 
 ## C3C6A6DC345FE046
 
-<details><summary>46 cheats</summary>
+<details><summary>40 cheats</summary>
 
 - 01\# max money
 - max money (off)
@@ -144,12 +144,6 @@
 - Instant Refill Applicant List (off)
 - 20\# Instant Research
 - Instant Research (off)
-- Max Staff Level (off)
-- Instant Refill Applicant List (off)
-- 19\# Instant Refill Applicant List
-- Instant Refill Applicant List (off)
-- Instant Research (off)
-- Instant Refill Applicant List (off)
 
 </details>
 

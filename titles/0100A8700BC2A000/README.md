@@ -4,18 +4,17 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9862926EE995657A` | 1.0.4 | 10 | [cheats/9862926EE995657A.txt](cheats/9862926EE995657A.txt) |
+| `9862926EE995657A` | 1.0.4 | 9 | [cheats/9862926EE995657A.txt](cheats/9862926EE995657A.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 9862926EE995657A (v1.0.4)
 
-<details><summary>10 cheats</summary>
+<details><summary>9 cheats</summary>
 
 - Main
 - ItemsNotReduced
 - Main
-- ItemsNotReduced
 - Off enable
 - qty hack
 - built time 0

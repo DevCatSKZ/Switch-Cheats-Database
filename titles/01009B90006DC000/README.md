@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3EBB1EB2FFFB029A` | ? | 31 | [cheats/3EBB1EB2FFFB029A.txt](cheats/3EBB1EB2FFFB029A.txt) |
 | `60B80D35E3DB7606` | ? | 21 | [cheats/60B80D35E3DB7606.txt](cheats/60B80D35E3DB7606.txt) |
-| `E7101FE3BB2C4BAC` | ? | 47 | [cheats/E7101FE3BB2C4BAC.txt](cheats/E7101FE3BB2C4BAC.txt) |
+| `E7101FE3BB2C4BAC` | ? | 42 | [cheats/E7101FE3BB2C4BAC.txt](cheats/E7101FE3BB2C4BAC.txt) |
 | `E74294B43F76EF2A` | ? | 22 | [cheats/E74294B43F76EF2A.txt](cheats/E74294B43F76EF2A.txt) |
 | `EDB8FEEDE2BFA3FF` | ? | 49 | [cheats/EDB8FEEDE2BFA3FF.txt](cheats/EDB8FEEDE2BFA3FF.txt) |
 
@@ -80,7 +80,7 @@
 
 ## E7101FE3BB2C4BAC
 
-<details><summary>47 cheats</summary>
+<details><summary>42 cheats</summary>
 
 - 01\# Moonjump all modes (press B)
 - 02\# 99 coins all modes
@@ -118,15 +118,10 @@
 - Toggle No Clip
 - Teleport To Goal (X+Y+L+R)
 - Power-Up Wheel (ZL + D-Pad)
-- Unlimited Bullet Hat
-- Unlimited Propeller Hat Uses
 - AUTOMATIC CANNON HAT RAPIDFIRE
 - Automatic Cannon Hat RapidFire
 - Instantly Fully Charged Cannons (Beta)
-- Automatic Cannon Hat RapidFire
-- Instantly Fully Charged Cannons (Beta)
 - Unlimited Bullet Hat
-- Unlimited Propeller Hat Uses
 - AUTOMATIC CANNON HAT RAPIDFIRE
 - Unlimited Propeller Hat Uses
 

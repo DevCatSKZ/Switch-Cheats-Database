@@ -7,7 +7,7 @@
 | `8B40EBBA7244C94A` | 1.6 | 17 | [cheats/8B40EBBA7244C94A.txt](cheats/8B40EBBA7244C94A.txt) |
 | `21A35D07D6E6C2F0` | ? | 5 | [cheats/21A35D07D6E6C2F0.txt](cheats/21A35D07D6E6C2F0.txt) |
 | `88C0CD2F98B39F8B` | ? | 5 | [cheats/88C0CD2F98B39F8B.txt](cheats/88C0CD2F98B39F8B.txt) |
-| `C8FDF722E6BACFFA` | ? | 9 | [cheats/C8FDF722E6BACFFA.txt](cheats/C8FDF722E6BACFFA.txt) |
+| `C8FDF722E6BACFFA` | ? | 8 | [cheats/C8FDF722E6BACFFA.txt](cheats/C8FDF722E6BACFFA.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -65,9 +65,8 @@ Credits: Wolfenstein: Youngblood Deluxe Edition V1.5
 
 Credits: Crédit DaBlackDeath et Patjenova
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
-- Trial to Full UNTESTED
 - Trial to Full UNTESTED
 - No Damage
 - 05\# Inf Health Player - not sister

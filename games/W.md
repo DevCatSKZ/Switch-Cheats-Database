@@ -22,7 +22,7 @@
 | [Warp Drive](../titles/0100EED010722000/README.md) | `0100EED010722000` | 1 | 2 |
 | [Warrior Cats: Clans of the Forest](../titles/01005D4028F1C000/README.md) | `01005D4028F1C000` | 1 | 34 |
 | [WarriOrb](../titles/010032700EAC4000/README.md) | `010032700EAC4000` | 1 | 4 |
-| [WARRIORS OROCHI 4 Ultimate - Retail Only](../titles/010016A00AEC0000/README.md) | `010016A00AEC0000` | 2 | 28 |
+| [WARRIORS OROCHI 4 Ultimate - Retail Only](../titles/010016A00AEC0000/README.md) | `010016A00AEC0000` | 2 | 26 |
 | [WARRIORS: Abyss](../titles/01005AE0209A8000/README.md) | `01005AE0209A8000` | 2 | 36 |
 | [Wathitdew Record™ Game Studio BATTLEFIELD](../titles/01003A9019DE2000/README.md) | `01003A9019DE2000` | 1 | 3 |
 | [Wavetale](../titles/01001FB017B36000/README.md) | `01001FB017B36000` | 1 | 9 |
@@ -39,7 +39,7 @@
 | [What Happened - Through Worlds](../titles/010014701F99A000/README.md) | `010014701F99A000` | 1 | 1 |
 | [While the Iron's Hot](../titles/010075E01C1B4000/README.md) | `010075E01C1B4000` | 1 | 10 |
 | [WHIP! WHIP!](../titles/0100B5600A88C000/README.md) | `0100B5600A88C000` | 1 | 4 |
-| [Whipseey and the Lost Atlas](../titles/010017500E7E0000/README.md) | `010017500E7E0000` | 1 | 4 |
+| [Whipseey and the Lost Atlas](../titles/010017500E7E0000/README.md) | `010017500E7E0000` | 1 | 2 |
 | [White Day: A Labyrinth Named School](../titles/010076601839C000/README.md) | `010076601839C000` | 1 | 2 |
 | [Who Wants to Be a Millionaire?](../titles/010027F0128EA000/README.md) | `010027F0128EA000` | 1 | 1 |
 | [Wife Quest](../titles/010082D014B98000/README.md) | `010082D014B98000` | 1 | 5 |
@@ -66,7 +66,7 @@
 | [WiZmans World Re;Try](../titles/01009370231D2000/README.md) | `01009370231D2000` | 1 | 8 |
 | [Wobbly Life](../titles/010039501F11C000/README.md) | `010039501F11C000` | 2 | 6 |
 | [Wolfenstein II®: The New Colossus™](../titles/01009040091E0000/README.md) | `01009040091E0000` | 2 | 30 |
-| [Wolfenstein: Youngblood](../titles/01003BD00CAAE000/README.md) | `01003BD00CAAE000` | 4 | 36 |
+| [Wolfenstein: Youngblood](../titles/01003BD00CAAE000/README.md) | `01003BD00CAAE000` | 4 | 35 |
 | [Wolflame](../titles/01003380113A2000/README.md) | `01003380113A2000` | 1 | 4 |
 | [Wolfstride](../titles/0100052012B02000/README.md) | `0100052012B02000` | 1 | 5 |
 | [Wonder Blade](../titles/010037A00F5E2000/README.md) | `010037A00F5E2000` | 1 | 9 |

@@ -4,16 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A0BD46B324ABDB68` | ? | 3 | [cheats/A0BD46B324ABDB68.txt](cheats/A0BD46B324ABDB68.txt) |
+| `A0BD46B324ABDB68` | ? | 1 | [cheats/A0BD46B324ABDB68.txt](cheats/A0BD46B324ABDB68.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## A0BD46B324ABDB68
 
-<details><summary>3 cheats</summary>
+<details><summary>1 cheats</summary>
 
-- 99999999 Money
-- 99999999 Money
 - 99999999 Money
 
 </details>

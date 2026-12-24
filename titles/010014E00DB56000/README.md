@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BEDAE701DD8565CD` | 1.0.3 | 61 | [cheats/BEDAE701DD8565CD.txt](cheats/BEDAE701DD8565CD.txt) |
 | `7FCC506562E0F696` | ? | 118 | [cheats/7FCC506562E0F696.txt](cheats/7FCC506562E0F696.txt) |
-| `92A6C699E4BAE7DA` | ? | 83 | [cheats/92A6C699E4BAE7DA.txt](cheats/92A6C699E4BAE7DA.txt) |
+| `92A6C699E4BAE7DA` | ? | 77 | [cheats/92A6C699E4BAE7DA.txt](cheats/92A6C699E4BAE7DA.txt) |
 | `CA86DBB44A335EAD` | ? | 123 | [cheats/CA86DBB44A335EAD.txt](cheats/CA86DBB44A335EAD.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -206,7 +206,7 @@
 
 ## 92A6C699E4BAE7DA
 
-<details><summary>83 cheats</summary>
+<details><summary>77 cheats</summary>
 
 - 9999999 Money
 - Max Memory HM
@@ -285,12 +285,6 @@
 - Slot 3 Max Stat
 - Water properties free of injury after equipping any chip
 - scan rate after battle Max
-- Max Memory HM
-- Slot 1 Level 99
-- Max Money HM
-- Max Money HM
-- scan rate after battle Max
-- Max Money HM
 
 </details>
 

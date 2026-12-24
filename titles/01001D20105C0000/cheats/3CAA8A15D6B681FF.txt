@@ -807,13 +807,6 @@
 
 [-----Darius New Version-----]
 
-[2P Always Gold Arm]
-580F0000 0265B4A8
-580F1000 00000130
-580F1000 00000070
-780F0000 00002B98
-610F0000 00000000 00000002
-
 [-----(Darius Extra Versio-----n)]
 
 [Darius II Dual Screen]

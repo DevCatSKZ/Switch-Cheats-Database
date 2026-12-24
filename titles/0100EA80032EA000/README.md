@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `AEE6DCCC06D9C05B` | 1.0.0 | 62 | [cheats/AEE6DCCC06D9C05B.txt](cheats/AEE6DCCC06D9C05B.txt) |
+| `AEE6DCCC06D9C05B` | 1.0.0 | 61 | [cheats/AEE6DCCC06D9C05B.txt](cheats/AEE6DCCC06D9C05B.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## AEE6DCCC06D9C05B (v1.0.0)
 
-<details><summary>62 cheats</summary>
+<details><summary>61 cheats</summary>
 
 - Start with 99 Lives
 - Time = 999
@@ -57,7 +57,6 @@
 - 999.999.999 Score (Westen)
 - 999.999.999 Score CHS
 - Inf. 99 Coins CHS
-- hit kill enermy all+moon jump B pad
 - Inf. 99 Coins (Westen)
 - Down Down Down (Press ZL key)
 - Down Down Down Yoshi (Press ZL key)

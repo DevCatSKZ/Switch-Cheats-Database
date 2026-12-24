@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `93A84D948C179001` | 1.0.0 | 35 | [cheats/93A84D948C179001.txt](cheats/93A84D948C179001.txt) |
+| `93A84D948C179001` | 1.0.0 | 34 | [cheats/93A84D948C179001.txt](cheats/93A84D948C179001.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 93A84D948C179001 (v1.0.0)
 
-<details><summary>35 cheats</summary>
+<details><summary>34 cheats</summary>
 
 - Mastercode
 - Max Health
@@ -46,6 +46,5 @@
 - Item 6 x99 Spanish
 - Inf Health 999 HP Spanish
 - Item 1 x99 English
-- Item 10 x99 Spanish
 
 </details>

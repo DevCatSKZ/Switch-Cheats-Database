@@ -7,7 +7,7 @@
 | `D8261850CF552890` | 1.0.3 | 9 | [cheats/D8261850CF552890.txt](cheats/D8261850CF552890.txt) |
 | `965107E5A2CE0A3D` | ? | 8 | [cheats/965107E5A2CE0A3D.txt](cheats/965107E5A2CE0A3D.txt) |
 | `985EA0225C2D2AE3` | ? | 6 | [cheats/985EA0225C2D2AE3.txt](cheats/985EA0225C2D2AE3.txt) |
-| `BAE5C2E836DF8E72` | ? | 35 | [cheats/BAE5C2E836DF8E72.txt](cheats/BAE5C2E836DF8E72.txt) |
+| `BAE5C2E836DF8E72` | ? | 34 | [cheats/BAE5C2E836DF8E72.txt](cheats/BAE5C2E836DF8E72.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -57,7 +57,7 @@
 
 ## BAE5C2E836DF8E72
 
-<details><summary>35 cheats</summary>
+<details><summary>34 cheats</summary>
 
 - Beyond The Black Stump Complete
 - Unlock Infrarang
@@ -89,7 +89,6 @@
 - Debug Level Select Unlock
 - Unlock Boomerang
 - Speed up x2 (press LS)
-- 300 Opals/Rainbow Scales
 - Unlock Second Boomerang + Wheel
 - Zero Total Game Time
 - Highlight All Collectables

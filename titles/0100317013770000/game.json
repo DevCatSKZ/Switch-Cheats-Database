@@ -111,15 +111,14 @@
   {
    "id": "E0D6E12107F2C660",
    "version": null,
-   "cheats": 6,
+   "cheats": 5,
    "credits": null,
    "names": [
     "off",
     "999999 coins min",
     "Hero HP reload",
     "60 FPS",
-    "30 FPS (Default)",
-    "off"
+    "30 FPS (Default)"
    ]
   }
  ]

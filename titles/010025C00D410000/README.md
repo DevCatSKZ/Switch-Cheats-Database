@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `48A7577F4E740FED` | 1.0.4 | 9 | [cheats/48A7577F4E740FED.txt](cheats/48A7577F4E740FED.txt) |
-| `2A38895C5E732182` | ? | 98 | [cheats/2A38895C5E732182.txt](cheats/2A38895C5E732182.txt) |
+| `2A38895C5E732182` | ? | 97 | [cheats/2A38895C5E732182.txt](cheats/2A38895C5E732182.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -27,7 +27,7 @@
 
 ## 2A38895C5E732182
 
-<details><summary>98 cheats</summary>
+<details><summary>97 cheats</summary>
 
 - Infinite hp
 - Z3 E crystal is not reduced
@@ -126,6 +126,5 @@
 - Inf Crystals 9999
 - Inf Hp
 - Zero I - Weak Boss (L&RSC)
-- Zero I - Weak Boss(L&RSC)
 
 </details>

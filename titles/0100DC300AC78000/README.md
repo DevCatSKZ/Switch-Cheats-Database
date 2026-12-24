@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FB6206B43C698A4B` | 1.8.0 | 35 | [cheats/FB6206B43C698A4B.txt](cheats/FB6206B43C698A4B.txt) |
+| `FB6206B43C698A4B` | 1.8.0 | 33 | [cheats/FB6206B43C698A4B.txt](cheats/FB6206B43C698A4B.txt) |
 | `EABD92AD1CDC0E43` | 1.3.0 | 8 | [cheats/EABD92AD1CDC0E43.txt](cheats/EABD92AD1CDC0E43.txt) |
 | `EDE81745C5421D45` | 1.2.0 | 8 | [cheats/EDE81745C5421D45.txt](cheats/EDE81745C5421D45.txt) |
 | `2A979C3FDF717642` | 1.1.0 | 7 | [cheats/2A979C3FDF717642.txt](cheats/2A979C3FDF717642.txt) |
@@ -16,7 +16,7 @@
 
 Credits: The Messenger  TID 0100DC300AC78000 BID fb6206b43c698a4b
 
-<details><summary>35 cheats</summary>
+<details><summary>33 cheats</summary>
 
 - 1p invicible
 - speed game normal
@@ -24,7 +24,6 @@ Credits: The Messenger  TID 0100DC300AC78000 BID fb6206b43c698a4b
 - speed game 1.5
 - speed game 1.75
 - \*Moon Jump Jericoss
-- speed game 1.75
 - speed game 1.25
 - speed game 1.5
 - speed game 1.75
@@ -34,7 +33,6 @@ Credits: The Messenger  TID 0100DC300AC78000 BID fb6206b43c698a4b
 - Invicible
 - Inf Jump
 - Money\*16
-- speed game 1.75
 - Invincible
 - Instant kill of miscellaneous soldiers
 - Instant kill boss

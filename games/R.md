@@ -63,9 +63,9 @@
 | [ReSetna](../titles/01008AE026542000/README.md) | `01008AE026542000` | 1 | 23 |
 | [Resident Evil](../titles/010050F00BC1A000/README.md) | `010050F00BC1A000` | 2 | 86 |
 | [Resident Evil 0](../titles/010097000BC10000/README.md) | `010097000BC10000` | 1 | 142 |
-| [resident evil 4](../titles/010099A00BC1E000/README.md) | `010099A00BC1E000` | 2 | 251 |
+| [resident evil 4](../titles/010099A00BC1E000/README.md) | `010099A00BC1E000` | 2 | 250 |
 | [Resident Evil 5](../titles/010018100CD46000/README.md) | `010018100CD46000` | 3 | 191 |
-| [Resident Evil 6](../titles/01002A000CD48000/README.md) | `01002A000CD48000` | 2 | 85 |
+| [Resident Evil 6](../titles/01002A000CD48000/README.md) | `01002A000CD48000` | 2 | 84 |
 | [Resident Evil Revelations](../titles/0100643002136000/README.md) | `0100643002136000` | 2 | 103 |
 | [Resident Evil Revelations 2](../titles/010095300212A000/README.md) | `010095300212A000` | 3 | 42 |
 | [Rest in Pieces](../titles/01004A600EB3E000/README.md) | `01004A600EB3E000` | 1 | 2 |
@@ -141,14 +141,14 @@
 | [RollerCoaster Tycoon Adventures Deluxe](../titles/0100C7801C038000/README.md) | `0100C7801C038000` | 1 | 1 |
 | [RollerCoaster Tycoon® Classic](../titles/01003D101FF0C000/README.md) | `01003D101FF0C000` | 1 | 2 |
 | [Rolling Gunner](../titles/010076200CA16000/README.md) | `010076200CA16000` | 1 | 4 |
-| [Roman Rumble in Las Vegum - Asterix & Obelix XXL 2](../titles/010050400BD38000/README.md) | `010050400BD38000` | 5 | 8 |
+| [Roman Rumble in Las Vegum - Asterix & Obelix XXL 2](../titles/010050400BD38000/README.md) | `010050400BD38000` | 5 | 6 |
 | [ROMANCE OF THE THREE KINGDOMS 8 REMAKE](../titles/0100C2A01A730000/README.md) | `0100C2A01A730000` | 1 | 4 |
 | [Romancing SaGa -Minstrel Song- Remastered](../titles/01004A6017E8A000/README.md) | `01004A6017E8A000` | 1 | 8 |
 | [Romancing SaGa 2](../titles/01001F600829A000/README.md) | `01001F600829A000` | 1 | 10 |
 | [Romancing SaGa 2 (JP)](../titles/01002A1004B34000/README.md) | `01002A1004B34000` | 1 | 3 |
 | [Romancing Saga 2: Revenge of the Seven](../titles/010045301B86C000/README.md) | `010045301B86C000` | 3 | 286 |
 | [Romancing SaGa 2: Revenge of the Seven Demo](../titles/010014901E71E000/README.md) | `010014901E71E000` | 1 | 4 |
-| [Romancing SaGa 3](../titles/0100D0400D27A000/README.md) | `0100D0400D27A000` | 1 | 39 |
+| [Romancing SaGa 3](../titles/0100D0400D27A000/README.md) | `0100D0400D27A000` | 1 | 37 |
 | [Roots of Pacha](../titles/010091801BF70000/README.md) | `010091801BF70000` | 1 | 4 |
 | [Roulette at Aces Casino](../titles/01005D3012322000/README.md) | `01005D3012322000` | 1 | 1 |
 | [RPM - Road Punk Mayhem](../titles/010073201E69A000/README.md) | `010073201E69A000` | 1 | 3 |

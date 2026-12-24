@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FADC5BB443B6D715` | 1.0.3 | 34 | [cheats/FADC5BB443B6D715.txt](cheats/FADC5BB443B6D715.txt) |
+| `FADC5BB443B6D715` | 1.0.3 | 28 | [cheats/FADC5BB443B6D715.txt](cheats/FADC5BB443B6D715.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## FADC5BB443B6D715 (v1.0.3)
 
-<details><summary>34 cheats</summary>
+<details><summary>28 cheats</summary>
 
 - Ball 1 Victory GOTTLIEB
 - Ball 1 BgSht ElDor FireBall Genie GOTTLIEB
@@ -32,12 +32,6 @@
 - Ball 1 LAHero Shown as 2 DATA EAST
 - Ball 1 Diner WILLIAMS
 - Ball 1 8BallDel BALLY
-- Ball 1 FunHouse WILLIAMS
-- Ball1 ElviraPartyMon BALLY
-- Ball 1 JBot Junk NoFear SStiff TMagic WILLIAMS
-- Ball1 ElviraPartyMon BALLY
-- Ball 1 8BallDel BALLY
-- Ball1 ElviraPartyMon BALLY
 - Always Ball 1 BgSht Genie
 - Always Ball 1 MedMad TalesAK MBash TZone NFear SStiff TMagic
 - Always Ball 1 AtMars

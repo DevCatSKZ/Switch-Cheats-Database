@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C949E2576F532C43` | 1.0.2 | 13 | [cheats/C949E2576F532C43.txt](cheats/C949E2576F532C43.txt) |
 | `C8F7A25E31377144` | ? | 28 | [cheats/C8F7A25E31377144.txt](cheats/C8F7A25E31377144.txt) |
-| `DA78949BB4161F40` | ? | 28 | [cheats/DA78949BB4161F40.txt](cheats/DA78949BB4161F40.txt) |
+| `DA78949BB4161F40` | ? | 14 | [cheats/DA78949BB4161F40.txt](cheats/DA78949BB4161F40.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -67,7 +67,7 @@
 
 ## DA78949BB4161F40
 
-<details><summary>28 cheats</summary>
+<details><summary>14 cheats</summary>
 
 - Exp Rate x16
 - Soulstones Always Drop (after 1 normal drop)
@@ -83,19 +83,5 @@
 - MoveSpeed x1.5
 - Soulstones Rate x6
 - Healing Incense Max
-- Exp Rate x16
-- Exp Rate x4
-- Exp Rate x8
-- Get Pre-Order Weapons
-- Healing Incense Max
-- MoveSpeed x1.5
-- MoveSpeed x2
-- No Skill Cooldown
-- Press L to Max Affinity
-- Soulstones Always Drop (after 1 normal drop)
-- Soulstones Rate x4
-- Soulstones Rate x5
-- Soulstones Rate x6
-- Unlimited HP
 
 </details>

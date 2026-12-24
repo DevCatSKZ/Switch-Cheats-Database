@@ -23,17 +23,17 @@
 | [Salt and Sanctuary](../titles/0100D250083B4000/README.md) | `0100D250083B4000` | 3 | 31 |
 | [Samba de Amigo : Party Central](../titles/01006990184DC000/README.md) | `01006990184DC000` | 1 | 1 |
 | [Samurai Academy: Paws of Fury](../titles/0100900023DBE000/README.md) | `0100900023DBE000` | 1 | 5 |
-| [Samurai Aces for Nintendo Switch](../titles/0100ADF0096F2000/README.md) | `0100ADF0096F2000` | 1 | 12 |
+| [Samurai Aces for Nintendo Switch](../titles/0100ADF0096F2000/README.md) | `0100ADF0096F2000` | 1 | 6 |
 | [Samurai Aces III: Sengoku Cannon for Nintendo Switch™](../titles/0100C0E008340000/README.md) | `0100C0E008340000` | 1 | 4 |
 | [Samurai Bringer](../titles/01007E30176E6000/README.md) | `01007E30176E6000` | 4 | 276 |
 | [Samurai Defender: Ninja Warfare](../titles/01002B400873C000/README.md) | `01002B400873C000` | 2 | 8 |
-| [Samurai Jack: Battle Through Time](../titles/01006C600E46E000/README.md) | `01006C600E46E000` | 1 | 53 |
+| [Samurai Jack: Battle Through Time](../titles/01006C600E46E000/README.md) | `01006C600E46E000` | 1 | 52 |
 | [SAMURAI MAIDEN](../titles/01003CE018AF6000/README.md) | `01003CE018AF6000` | 5 | 91 |
 | [Samurai Riot Definitive Edition](../titles/010043100BFFA000/README.md) | `010043100BFFA000` | 1 | 11 |
 | [SAMURAI SHODOWN](../titles/01002DF00F76C000/README.md) | `01002DF00F76C000` | 4 | 21 |
 | [SAMURAI SHODOWN](../titles/010066501069C000/README.md) | `010066501069C000` | 1 | 6 |
 | [SAMURAI SPIRITS](../titles/01008FC00D964000/README.md) | `01008FC00D964000` | 4 | 11 |
-| [SAMURAI WARRIORS 5](../titles/0100B28014132000/README.md) | `0100B28014132000` | 3 | 33 |
+| [SAMURAI WARRIORS 5](../titles/0100B28014132000/README.md) | `0100B28014132000` | 3 | 32 |
 | [SAMURAI WARRIORS 5 \[DLC 800\]](../titles/0100B28014132800/README.md) | `0100B28014132800` | 2 | 34 |
 | [SANABI](../titles/01000AA018F24000/README.md) | `01000AA018F24000` | 2 | 4 |
 | [Sandream](../titles/0100172019E30000/README.md) | `0100172019E30000` | 1 | 4 |
@@ -63,7 +63,7 @@
 | [Seek Hearts](../titles/010075D0101FA000/README.md) | `010075D0101FA000` | 1 | 25 |
 | [SEGA AGES Out Run](../titles/0100D4D00AC62000/README.md) | `0100D4D00AC62000` | 1 | 1 |
 | [SEGA AGES Sonic The Hedgehog](../titles/010051F00AC5E000/README.md) | `010051F00AC5E000` | 1 | 1 |
-| [SEGA AGES Sonic The Hedgehog 2](../titles/01000D200C614000/README.md) | `01000D200C614000` | 1 | 13 |
+| [SEGA AGES Sonic The Hedgehog 2](../titles/01000D200C614000/README.md) | `01000D200C614000` | 1 | 11 |
 | [SEGA AGES Thunder Force AC](../titles/0100D0800C612000/README.md) | `0100D0800C612000` | 1 | 6 |
 | [SEGA AGES Thunder Force IV](../titles/0100D6800AC5C000/README.md) | `0100D6800AC5C000` | 1 | 2 |
 | [SEGA AGES Wonder Boy: Monster Land](../titles/01001E700AC60000/README.md) | `01001E700AC60000` | 1 | 5 |
@@ -118,7 +118,7 @@
 | [Shing!](../titles/01007C200FC64000/README.md) | `01007C200FC64000` | 1 | 6 |
 | [Shining Resonance Refrain](../titles/01009A5009A9E000/README.md) | `01009A5009A9E000` | 1 | 17 |
 | [Shinobi Blade](../titles/0100006013A4A000/README.md) | `0100006013A4A000` | 1 | 6 |
-| [SHINOBI NON GRATA](../titles/01002350196EA000/README.md) | `01002350196EA000` | 1 | 7 |
+| [SHINOBI NON GRATA](../titles/01002350196EA000/README.md) | `01002350196EA000` | 1 | 6 |
 | [Shinobi Spirits S: Legend of Heroes](../titles/0100B0300E8B6000/README.md) | `0100B0300E8B6000` | 1 | 8 |
 | [SHINOBI: Art of Vengeance](../titles/010046701B488000/README.md) | `010046701B488000` | 1 | 40 |
 | [SHINOBI: Art of Vengeance DEMO](../titles/0100F18024020000/README.md) | `0100F18024020000` | 1 | 5 |
@@ -133,7 +133,7 @@
 | [Shovel Knight: King of Cards](../titles/01008B20022AA000/README.md) | `01008B20022AA000` | 1 | 15 |
 | [Shovel Knight: Shovel of Hope](../titles/01002D2011850000/README.md) | `01002D2011850000` | 1 | 7 |
 | [Shovel Knight: Specter of Torment](../titles/01001180021FA000/README.md) | `01001180021FA000` | 1 | 12 |
-| [Shovel Knight: Treasure Trove](../titles/010057D0021E8000/README.md) | `010057D0021E8000` | 2 | 23 |
+| [Shovel Knight: Treasure Trove](../titles/010057D0021E8000/README.md) | `010057D0021E8000` | 2 | 21 |
 | [Shu](../titles/01001DE0076A4000/README.md) | `01001DE0076A4000` | 2 | 7 |
 | [Sid Meier’s Civilization VI](../titles/010044500C182000/README.md) | `010044500C182000` | 2 | 20 |
 | [Sifu](../titles/01007B5017A12000/README.md) | `01007B5017A12000` | 4 | 353 |
@@ -179,11 +179,11 @@
 | [Slayin 2](../titles/01004E900EDDA000/README.md) | `01004E900EDDA000` | 1 | 5 |
 | [Slime Rancher: Plortable Edition](../titles/0100B9C0148D0000/README.md) | `0100B9C0148D0000` | 1 | 2 |
 | [Slots of Poker at Aces Casino](../titles/0100023012640000/README.md) | `0100023012640000` | 1 | 1 |
-| [SMASHING THE BATTLE](../titles/01002AA00C974000/README.md) | `01002AA00C974000` | 1 | 10 |
+| [SMASHING THE BATTLE](../titles/01002AA00C974000/README.md) | `01002AA00C974000` | 1 | 9 |
 | [SMASHING THE BATTLE GHOST SOUL](../titles/010089B0155F8000/README.md) | `010089B0155F8000` | 1 | 2 |
 | [Smelter](../titles/0100B45010E9C000/README.md) | `0100B45010E9C000` | 2 | 7 |
 | [SMURFS KART](../titles/01009790186FE000/README.md) | `01009790186FE000` | 2 | 20 |
-| [Snack World: The Dungeon Crawl – Gold (EU)](../titles/0100F2800D46E000/README.md) | `0100F2800D46E000` | 1 | 69 |
+| [Snack World: The Dungeon Crawl – Gold (EU)](../titles/0100F2800D46E000/README.md) | `0100F2800D46E000` | 1 | 68 |
 | [SNACK WORLD: THE DUNGEON CRAWL — GOLD](../titles/010010400D46A000/README.md) | `010010400D46A000` | 3 | 85 |
 | [Snezhinka](../titles/01005810211FA000/README.md) | `01005810211FA000` | 1 | 5 |
 | [Sniper](../titles/0100839010DD6000/README.md) | `0100839010DD6000` | 1 | 2 |
@@ -343,7 +343,7 @@
 | [Sunless Sea: Zubmariner Edition](../titles/01005A700ECF8000/README.md) | `01005A700ECF8000` | 1 | 7 |
 | [Sunwards](../titles/010039A019B20000/README.md) | `010039A019B20000` | 1 | 15 |
 | [SUPER BOMBERMAN COLLECTION](../titles/01002D4023E52000/README.md) | `01002D4023E52000` | 1 | 106 |
-| [Super Bomberman R](../titles/01007AD00013E000/README.md) | `01007AD00013E000` | 2 | 6 |
+| [Super Bomberman R](../titles/01007AD00013E000/README.md) | `01007AD00013E000` | 2 | 5 |
 | [SUPER BOMBERMAN R 2](../titles/0100B87017D94000/README.md) | `0100B87017D94000` | 2 | 14 |
 | [Super Bullet Break](../titles/0100CDA016FAA000/README.md) | `0100CDA016FAA000` | 1 | 5 |
 | [Super Daryl Deluxe](../titles/010078800869A000/README.md) | `010078800869A000` | 1 | 4 |
@@ -359,7 +359,7 @@
 | [Super Mario Bros. Wonder](../titles/010015100B514000/README.md) | `010015100B514000` | 4 | 116 |
 | [Super Mario Galaxy](../titles/010099C022B96000/README.md) | `010099C022B96000` | 1 | 19 |
 | [Super Mario Galaxy™ 2](../titles/0100FD8022DAA000/README.md) | `0100FD8022DAA000` | 3 | 32 |
-| [Super Mario Maker™ 2 + Nintendo Switch Online Bundle](../titles/01009B90006DC000/README.md) | `01009B90006DC000` | 5 | 170 |
+| [Super Mario Maker™ 2 + Nintendo Switch Online Bundle](../titles/01009B90006DC000/README.md) | `01009B90006DC000` | 5 | 165 |
 | [Super Mario Odyssey](../titles/0100000000010000/README.md) | `0100000000010000` | 3 | 73 |
 | [Super Mario Party Jamboree](../titles/0100965017338000/README.md) | `0100965017338000` | 3 | 77 |
 | [Super Mario Party™](../titles/010036B0034E4000/README.md) | `010036B0034E4000` | 2 | 173 |
@@ -377,9 +377,9 @@
 | [Super Pixel Racers](../titles/0100F5100E9DE000/README.md) | `0100F5100E9DE000` | 1 | 2 |
 | [Super Punch Patrol](../titles/01001F90122B2000/README.md) | `01001F90122B2000` | 1 | 4 |
 | [Super Putty Squad](../titles/0100331005E8E000/README.md) | `0100331005E8E000` | 1 | 3 |
-| [SUPER ROBOT WARS Y](../titles/010063301BD50000/README.md) | `010063301BD50000` | 5 | 145 |
+| [SUPER ROBOT WARS Y](../titles/010063301BD50000/README.md) | `010063301BD50000` | 5 | 143 |
 | [Super Saurio Fly](../titles/01004CF00A60E000/README.md) | `01004CF00A60E000` | 1 | 6 |
-| [Super Smash Bros. Ultimate](../titles/01006A800016E000/README.md) | `01006A800016E000` | 18 | 186 |
+| [Super Smash Bros. Ultimate](../titles/01006A800016E000/README.md) | `01006A800016E000` | 18 | 184 |
 | [Super Street: Racer](../titles/010074200E910000/README.md) | `010074200E910000` | 1 | 3 |
 | [Super Toy Cars](../titles/0100384009344000/README.md) | `0100384009344000` | 1 | 4 |
 | [Super Toy Cars Offroad](../titles/0100B65013636000/README.md) | `0100B65013636000` | 1 | 1 |

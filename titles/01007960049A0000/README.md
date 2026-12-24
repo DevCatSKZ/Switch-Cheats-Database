@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `F19B2E01E1794F93` | 1.2.0 | 24 | [cheats/F19B2E01E1794F93.txt](cheats/F19B2E01E1794F93.txt) |
-| `40EA84ADF0A7BC26` | ? | 32 | [cheats/40EA84ADF0A7BC26.txt](cheats/40EA84ADF0A7BC26.txt) |
+| `40EA84ADF0A7BC26` | ? | 29 | [cheats/40EA84ADF0A7BC26.txt](cheats/40EA84ADF0A7BC26.txt) |
 | `7AE22DDABCE854F5` | ? | 5 | [cheats/7AE22DDABCE854F5.txt](cheats/7AE22DDABCE854F5.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -43,7 +43,7 @@
 
 ## 40EA84ADF0A7BC26
 
-<details><summary>32 cheats</summary>
+<details><summary>29 cheats</summary>
 
 - Inf. Health
 - Inf. 99999999 Halos
@@ -73,9 +73,6 @@
 - damage0
 - hitanywhere gun
 - inf health+protection hit+damger0
-- Witchs Recipes x99
-- Witchs Recipes x99
-- Witchs Recipes x99
 - 1p invelcible mode
 
 </details>

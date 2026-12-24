@@ -4,10 +4,10 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `32487E7E3D94954E` | 3.1.1 | 20 | [cheats/32487E7E3D94954E.txt](cheats/32487E7E3D94954E.txt) |
+| `32487E7E3D94954E` | 3.1.1 | 16 | [cheats/32487E7E3D94954E.txt](cheats/32487E7E3D94954E.txt) |
 | `A9B238505A969318` | 1.9.0 | 4 | [cheats/A9B238505A969318.txt](cheats/A9B238505A969318.txt) |
 | `F5942324C223CD16` | 1.8.0 | 2 | [cheats/F5942324C223CD16.txt](cheats/F5942324C223CD16.txt) |
-| `88EF9ECB522D12DB` | 1.7.0 | 8 | [cheats/88EF9ECB522D12DB.txt](cheats/88EF9ECB522D12DB.txt) |
+| `88EF9ECB522D12DB` | 1.7.0 | 6 | [cheats/88EF9ECB522D12DB.txt](cheats/88EF9ECB522D12DB.txt) |
 | `4B9A64DED26C6E46` | 1.6.0 | 2 | [cheats/4B9A64DED26C6E46.txt](cheats/4B9A64DED26C6E46.txt) |
 | `9FDA2C32E8DE3EBF` | 1.10.0 | 4 | [cheats/9FDA2C32E8DE3EBF.txt](cheats/9FDA2C32E8DE3EBF.txt) |
 | `52CC27E48904C407` | ? | 2 | [cheats/52CC27E48904C407.txt](cheats/52CC27E48904C407.txt) |
@@ -17,7 +17,7 @@
 
 ## 32487E7E3D94954E (v3.1.1)
 
-<details><summary>20 cheats</summary>
+<details><summary>16 cheats</summary>
 
 - Inf. Super
 - No Super CPU
@@ -35,10 +35,6 @@
 - Player 1 max Super Press Right Stick
 - P1 max energy Press Left Stick
 - L Player Full Energy Opponent Zero Energy
-- \#01\# Player Infinite Super
-- \#02\# CPU No Super
-- \#03\# Player never KO
-- \#04\# CPU 1-Hit KO
 
 </details>
 
@@ -64,15 +60,13 @@
 
 ## 88EF9ECB522D12DB (v1.7.0)
 
-<details><summary>8 cheats</summary>
+<details><summary>6 cheats</summary>
 
 - 02 CPU No Super
 - Infinite Super
 - 01 PLAYER INFINITE SUPER
 - 02 CPU NO SUPER
 - CPU No Super
-- 01 PLAYER INFINITE SUPER
-- 02 CPU NO SUPER
 - From MAX-CHEATS.com by eco95 for Mario Tennis ACE (For v2.1.0)
 
 </details>

@@ -21,10 +21,10 @@
 | `71F12F744212CBE8` | ? | 16 | [cheats/71F12F744212CBE8.txt](cheats/71F12F744212CBE8.txt) |
 | `7DD420A59EE310DD` | ? | 8 | [cheats/7DD420A59EE310DD.txt](cheats/7DD420A59EE310DD.txt) |
 | `A18F8879B9A93F3B` | ? | 13 | [cheats/A18F8879B9A93F3B.txt](cheats/A18F8879B9A93F3B.txt) |
-| `B87694BCC4E7C77E` | ? | 17 | [cheats/B87694BCC4E7C77E.txt](cheats/B87694BCC4E7C77E.txt) |
+| `B87694BCC4E7C77E` | ? | 9 | [cheats/B87694BCC4E7C77E.txt](cheats/B87694BCC4E7C77E.txt) |
 | `C8C44BCA0E8FA163` | ? | 12 | [cheats/C8C44BCA0E8FA163.txt](cheats/C8C44BCA0E8FA163.txt) |
 | `DB4DA7BF6AF18D4A` | ? | 13 | [cheats/DB4DA7BF6AF18D4A.txt](cheats/DB4DA7BF6AF18D4A.txt) |
-| `DBF3CF1A67412D92` | ? | 21 | [cheats/DBF3CF1A67412D92.txt](cheats/DBF3CF1A67412D92.txt) |
+| `DBF3CF1A67412D92` | ? | 20 | [cheats/DBF3CF1A67412D92.txt](cheats/DBF3CF1A67412D92.txt) |
 | `DFE3C7C2880CE91D` | ? | 7 | [cheats/DFE3C7C2880CE91D.txt](cheats/DFE3C7C2880CE91D.txt) |
 | `E5EFEF0CABB585CC` | ? | 4 | [cheats/E5EFEF0CABB585CC.txt](cheats/E5EFEF0CABB585CC.txt) |
 
@@ -381,7 +381,7 @@ Credits: Smoker1 and DaBlackDeath
 
 ## B87694BCC4E7C77E
 
-<details><summary>17 cheats</summary>
+<details><summary>9 cheats</summary>
 
 - HIT RANGE 30X
 - Inf Fatal Blows P1
@@ -392,14 +392,6 @@ Credits: Smoker1 and DaBlackDeath
 - Unlock Collection + Shao Kahn + Frost (Off)
 - CPU instant Kill
 - Inf Health P1
-- CPU instant Kill
-- Inf Fatal Blows P1
-- Inf Health P1
-- Inf Interactions P1
-- Inf Round Time
-- Inf Super P1
-- Unlock Collection + Shao Kahn + Frost (Off)
-- Unlock Collection + Shao Kahn + Frost (On)
 
 </details>
 
@@ -448,7 +440,7 @@ Credits: patjenova
 
 Credits: DaBlackDeath, Smoker1, Patjenova, DSRules
 
-<details><summary>21 cheats</summary>
+<details><summary>20 cheats</summary>
 
 - 02\# P1 Inf health
 - 03\# Inf Interactions
@@ -468,7 +460,6 @@ Credits: DaBlackDeath, Smoker1, Patjenova, DSRules
 - 10\# Unlock Collection Chars Stages ON
 - 11\# Unlock Collection Chars Stages OFF
 - 06\# CPU NO Enhanced Moves Alt
-- 10\# Unlock Collection Chars Stages ON
 - 08\# CPU No Fatal Blows Corrected
 - 07\# CPU NO Interactions Alt
 

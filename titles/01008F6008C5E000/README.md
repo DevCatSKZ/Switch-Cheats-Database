@@ -12,7 +12,7 @@
 | `296DA6688BA61D11` | 1.3.1 | 785 | [cheats/296DA6688BA61D11.txt](cheats/296DA6688BA61D11.txt) |
 | `AC70E41BB699CB9F` | 1.3.0 | 683 | [cheats/AC70E41BB699CB9F.txt](cheats/AC70E41BB699CB9F.txt) |
 | `92A2F1DDB9523799` | 1.2.0 | 1,359 | [cheats/92A2F1DDB9523799.txt](cheats/92A2F1DDB9523799.txt) |
-| `14C369FA85B5D3CB` | 1.1.0 | 805 | [cheats/14C369FA85B5D3CB.txt](cheats/14C369FA85B5D3CB.txt) |
+| `14C369FA85B5D3CB` | 1.1.0 | 803 | [cheats/14C369FA85B5D3CB.txt](cheats/14C369FA85B5D3CB.txt) |
 | `F7F74F8045642CBE` | 1.0.1 | 438 | [cheats/F7F74F8045642CBE.txt](cheats/F7F74F8045642CBE.txt) |
 | `959ED651BF1AE0CC` | 1.0.0 | 67 | [cheats/959ED651BF1AE0CC.txt](cheats/959ED651BF1AE0CC.txt) |
 | `DA7D68D91AB5FA3C` | ? | 29 | [cheats/DA7D68D91AB5FA3C.txt](cheats/DA7D68D91AB5FA3C.txt) |
@@ -6261,7 +6261,7 @@ Credits: Thx for GBATemp
 
 Credits: danielsanz
 
-<details><summary>805 cheats</summary>
+<details><summary>803 cheats</summary>
 
 - Inf. PP
 - Inf. Health
@@ -6332,7 +6332,6 @@ Credits: danielsanz
 - 8x candy EXP (v1.1.0)
 - 16x candy EXP (v1.1.0)
 - 32x candy EXP (v1.1.0)
-- 100% Fast capture on(v1.1.0)
 - Tera Orb Recharges After Battle
 - Disable Tera Orb Code
 - 4x Shiny Chance
@@ -6991,7 +6990,6 @@ Credits: danielsanz
 - Encounter Pokemon 1009\# Clodsire
 - Encounter Pokemon 1010\# Annihilape
 - Encounter \#0155 Cyndaquil (v1.1.0)
-- 100% Fast capture on(v1.1.0)
 - Enco. Item None (v1.1.0)
 - Enco. Item Masterball (v1.1.0)
 - Enco. Item Rare Candy (v1.1.0)

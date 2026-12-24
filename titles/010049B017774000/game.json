@@ -94,7 +94,7 @@
   {
    "id": "0100217014266000",
    "version": null,
-   "cheats": 9,
+   "cheats": 8,
    "credits": null,
    "names": [
     "Jump",
@@ -104,8 +104,7 @@
     "Moon Jump",
     "Moving Speed",
     "Moving Speed Recovery",
-    "Max Money",
-    "Moving speed recovery"
+    "Max Money"
    ]
   },
   {

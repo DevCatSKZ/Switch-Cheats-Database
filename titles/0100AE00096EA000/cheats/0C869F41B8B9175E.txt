@@ -35,12 +35,6 @@
 
 [Zelda Musou: Hyrule All Stars DX]
 
-[Infinite Special 4p]
-02100000 9005A624 00000303
-
-[Infinite Special 4p]
-02100000 9005A624 00000303
-
 [ZELDA MUSOU: HYRULE ALL STARS DX]
 
 [Lincle Crossbows rapid inf Y]

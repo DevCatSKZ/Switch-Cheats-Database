@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `65C66922BB286344` | ? | 39 | [cheats/65C66922BB286344.txt](cheats/65C66922BB286344.txt) |
+| `65C66922BB286344` | ? | 37 | [cheats/65C66922BB286344.txt](cheats/65C66922BB286344.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 65C66922BB286344
 
-<details><summary>39 cheats</summary>
+<details><summary>37 cheats</summary>
 
 - Player 1 Battle Status
 - Player 2 Battle Status
@@ -42,7 +42,6 @@
 - Player 8 Status
 - Select Encounter (OFF:hold ZL)
 - Player 6 Status
-- Select Encounter (OFF:hold ZL)
 - Player 1 Art
 - Player 3 Status
 - Player 7 Status
@@ -50,6 +49,5 @@
 - Size Up
 - Speed Up
 - Player 4 Status
-- Select Encounter (OFF:hold ZL)
 
 </details>

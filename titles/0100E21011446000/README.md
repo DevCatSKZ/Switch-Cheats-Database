@@ -13,7 +13,7 @@
 | `9E55490635FD56AF` | ? | 4 | [cheats/9E55490635FD56AF.txt](cheats/9E55490635FD56AF.txt) |
 | `BCD9FDDEBA070270` | ? | 19 | [cheats/BCD9FDDEBA070270.txt](cheats/BCD9FDDEBA070270.txt) |
 | `E4BE86E6B192931E` | ? | 4 | [cheats/E4BE86E6B192931E.txt](cheats/E4BE86E6B192931E.txt) |
-| `EE762E3C16403A53` | ? | 84 | [cheats/EE762E3C16403A53.txt](cheats/EE762E3C16403A53.txt) |
+| `EE762E3C16403A53` | ? | 83 | [cheats/EE762E3C16403A53.txt](cheats/EE762E3C16403A53.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -191,7 +191,7 @@ Credits: Gbatemp
 
 Credits: Hazerou
 
-<details><summary>84 cheats</summary>
+<details><summary>83 cheats</summary>
 
 - 1p run speed normal
 - 1p run speed 1.25x
@@ -270,7 +270,6 @@ Credits: Hazerou
 - 2nd P.P.B. +HP Recovery
 - Monstie's Size Toggle ZR+DPad/R STICK
 - 2nd P.P.B. -Damage Taken
-- 1p run speed 1.75x
 - 2nd P.P.B. +Damage Dealt
 - 2nd P.P.B. +Kinship Gauge
 - 2nd P.P.B. -Purchase Price

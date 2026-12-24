@@ -7,7 +7,7 @@
 | `761CD556AB357C87` | 1.0.5 | 94 | [cheats/761CD556AB357C87.txt](cheats/761CD556AB357C87.txt) |
 | `4382212487D292D0` | ? | 11 | [cheats/4382212487D292D0.txt](cheats/4382212487D292D0.txt) |
 | `4A64EDCB99DE833C` | ? | 1 | [cheats/4A64EDCB99DE833C.txt](cheats/4A64EDCB99DE833C.txt) |
-| `7D68E9E4670405A4` | ? | 13 | [cheats/7D68E9E4670405A4.txt](cheats/7D68E9E4670405A4.txt) |
+| `7D68E9E4670405A4` | ? | 11 | [cheats/7D68E9E4670405A4.txt](cheats/7D68E9E4670405A4.txt) |
 | `9F310253603704D9` | ? | 10 | [cheats/9F310253603704D9.txt](cheats/9F310253603704D9.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -141,7 +141,7 @@
 
 ## 7D68E9E4670405A4
 
-<details><summary>13 cheats</summary>
+<details><summary>11 cheats</summary>
 
 - 1p enermy inf health
 - 1p enermy inf health disable
@@ -152,9 +152,7 @@
 - R power user recover hp+TTD+speed move 5x
 - R power user recover hp+TTD+speed move 3x
 - 1p hitkill
-- 1p hitkill
 - 1p enermy inf health disable
-- 1p hitkill
 - 1p inf health
 
 </details>

@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0EFFE4AF1DEC3A79` | 1.0.1 | 39 | [cheats/0EFFE4AF1DEC3A79.txt](cheats/0EFFE4AF1DEC3A79.txt) |
+| `0EFFE4AF1DEC3A79` | 1.0.1 | 38 | [cheats/0EFFE4AF1DEC3A79.txt](cheats/0EFFE4AF1DEC3A79.txt) |
 | `78F37BB55D015BE3` | 1.0.0 | 70 | [cheats/78F37BB55D015BE3.txt](cheats/78F37BB55D015BE3.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 0EFFE4AF1DEC3A79 (v1.0.1)
 
-<details><summary>39 cheats</summary>
+<details><summary>38 cheats</summary>
 
 - Off enable
 - walking
@@ -37,7 +37,6 @@
 - Moon Jump V2
 - Speed Up
 - Walk through Walls (Hold:ZL)
-- Mario Max Status (Test Code)
 - Mario Max Status (Test Code)
 - Restore code
 - 9999 coins (get or lose 1)

@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `A0A745DA9AE25946` | 2.2.0 | 3 | [cheats/A0A745DA9AE25946.txt](cheats/A0A745DA9AE25946.txt) |
-| `146EAADFE847C841` | ? | 3 | [cheats/146EAADFE847C841.txt](cheats/146EAADFE847C841.txt) |
+| `146EAADFE847C841` | ? | 2 | [cheats/146EAADFE847C841.txt](cheats/146EAADFE847C841.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -21,10 +21,9 @@
 
 ## 146EAADFE847C841
 
-<details><summary>3 cheats</summary>
+<details><summary>2 cheats</summary>
 
 - Story Mode Infinite Lives
-- Money 9999999
 - Money 9999999
 
 </details>

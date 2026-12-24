@@ -437,7 +437,7 @@
   {
    "id": "B8498ED0166A71C9",
    "version": null,
-   "cheats": 138,
+   "cheats": 132,
    "credits": null,
    "names": [
     "Disable RRS Lock for Handheld (Re-enable DRS)",
@@ -553,15 +553,12 @@
     "MIN GFX QUALITY",
     "DEFAULT GFX QUALITY",
     "Disable RRS Lock for Handheld (Re-enable DRS)",
-    "60 FPS & VSYNC OFF",
     "60 FPS",
     "60 FPS Gameplay + 30 FPS Cutscene v1",
     "30 FPS",
     "60 FPS Gameplay + 30 FPS Cutscene v2",
-    "30 FPS",
     "60 FPS Gameplay + 30 FPS Cutscene v1",
     "Upscale Quality Type-0",
-    "Disable RRS Lock for Handheld (Re-enable DRS)",
     "60 FPS",
     "30 FPS (default)",
     "60 FPS",
@@ -569,15 +566,12 @@
     "60 FPS",
     "60 FPS",
     "60 FPS",
-    "30 FPS",
-    "60 FPS Gameplay + 30 FPS Cutscene v2",
     "30 FPS",
     "Handheld RRS 50% (360p)",
     "60 FPS",
     "60 FPS",
     "Enable DRS (Handheld 360p<=>720p) (Docked 540p<=>1080p)",
-    "60 FPS",
-    "Handheld RRS 50% (360p)"
+    "60 FPS"
    ]
   },
   {

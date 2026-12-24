@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3FB33205C25D3436` | 1.0.0 | 28 | [cheats/3FB33205C25D3436.txt](cheats/3FB33205C25D3436.txt) |
+| `3FB33205C25D3436` | 1.0.0 | 24 | [cheats/3FB33205C25D3436.txt](cheats/3FB33205C25D3436.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 3FB33205C25D3436 (v1.0.0)
 
-<details><summary>28 cheats</summary>
+<details><summary>24 cheats</summary>
 
 - MAX Shell
 - NAX MIRA
@@ -36,9 +36,5 @@
 - 98 items after sale
 - Existing items to 90
 - Max Level after viewing main menu
-- Battle Cancel 1P (Hold ZR)
-- Battle Cancel 1P (Hold ZR)
-- Battle Cancel 1P (Hold ZR)
-- Battle Cancel 1P (Hold ZR)
 
 </details>

@@ -7,7 +7,7 @@
 | `C3CF52BF2B05D731` | 1.3.0 | 169 | [cheats/C3CF52BF2B05D731.txt](cheats/C3CF52BF2B05D731.txt) |
 | `0496D4B4C6AE1CF4` | ? | 9 | [cheats/0496D4B4C6AE1CF4.txt](cheats/0496D4B4C6AE1CF4.txt) |
 | `3A2D1227979971E5` | ? | 2 | [cheats/3A2D1227979971E5.txt](cheats/3A2D1227979971E5.txt) |
-| `5A982FA25220E4DF` | ? | 181 | [cheats/5A982FA25220E4DF.txt](cheats/5A982FA25220E4DF.txt) |
+| `5A982FA25220E4DF` | ? | 180 | [cheats/5A982FA25220E4DF.txt](cheats/5A982FA25220E4DF.txt) |
 | `908CD685037018E9` | ? | 15 | [cheats/908CD685037018E9.txt](cheats/908CD685037018E9.txt) |
 | `935EBE83C4A06583` | ? | 86 | [cheats/935EBE83C4A06583.txt](cheats/935EBE83C4A06583.txt) |
 
@@ -216,7 +216,7 @@
 
 ## 5A982FA25220E4DF
 
-<details><summary>181 cheats</summary>
+<details><summary>180 cheats</summary>
 
 - inf hp link @made by arismendy64 on gbatemp
 - Rupees x9999999 @made by CJB
@@ -377,7 +377,6 @@
 - Zelda: Costume 2 @CJB
 - Zelda: Costume 3 @CJB
 - Zelda: Costume Default @CJB
-- 1p inf heath @made by xtatu
 - Size Up
 - Moon Jump
 - Walk Through Walls + Invincible

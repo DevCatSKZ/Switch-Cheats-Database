@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A6471636B3AED24F` | 1.0.0 | 14 | [cheats/A6471636B3AED24F.txt](cheats/A6471636B3AED24F.txt) |
+| `A6471636B3AED24F` | 1.0.0 | 13 | [cheats/A6471636B3AED24F.txt](cheats/A6471636B3AED24F.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## A6471636B3AED24F (v1.0.0)
 
-<details><summary>14 cheats</summary>
+<details><summary>13 cheats</summary>
 
 - nfinite HP
 - P1 Infinite Super
@@ -22,7 +22,6 @@
 - P1 Infinite Super
 - NFINITE HP
 - P2 NO HP
-- NFINITE HP
 - HITANYWHERE BOTH
 - INFINITE HP
 - infinite HP

@@ -8,7 +8,7 @@
   {
    "id": "421C5411B487EB4D",
    "version": "3.0.1/4.0.0",
-   "cheats": 396,
+   "cheats": 394,
    "credits": "all codes creator from gbatemp",
    "names": [
     "60 FPS",
@@ -404,9 +404,7 @@
     "#1, Enable Inf HP",
     "#1, Enable Inf HP",
     "#2, 1 Hit Kill",
-    "#4, HP will not decrease",
-    "100% Fast capture on(v3.0.1)",
-    "Items No decrease v3.0.1"
+    "#4, HP will not decrease"
    ]
   },
   {
@@ -6831,7 +6829,7 @@
   {
    "id": "B26A631109A29124",
    "version": "1.0.1",
-   "cheats": 785,
+   "cheats": 784,
    "credits": "Alex_Sanchez",
    "names": [
     "60 FPS",
@@ -7607,7 +7605,6 @@
     "100% Capture Rate (off) (v1.0.1)",
     "Shiny (on) v1.0.1",
     "Shiny (off) v1.0.1",
-    "Encounter #912 Quaxly (v1.0.1)",
     "Encounter Item Exp. Candy XL (v1.0.1)",
     "Game-speed-1.0x v1.0.1",
     "Game-speed-1.5x v1.0.1",

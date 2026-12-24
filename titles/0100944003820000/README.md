@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `9000CC23F2376946` | ? | 4 | [cheats/9000CC23F2376946.txt](cheats/9000CC23F2376946.txt) |
-| `E226101567D1BE44` | ? | 6 | [cheats/E226101567D1BE44.txt](cheats/E226101567D1BE44.txt) |
+| `E226101567D1BE44` | ? | 5 | [cheats/E226101567D1BE44.txt](cheats/E226101567D1BE44.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -22,13 +22,12 @@
 
 ## E226101567D1BE44
 
-<details><summary>6 cheats</summary>
+<details><summary>5 cheats</summary>
 
 - P1 Inf. HP
 - P1 Inf. Super
 - CPU NO HP (Instant kill)
 - CPU NO Super
 - One Hit Kill (Hold ZL & ZR)
-- CPU NO Super
 
 </details>

@@ -38,7 +38,7 @@
 | [LEGO® 2K Drive](../titles/0100739018020000/README.md) | `0100739018020000` | 1 | 5 |
 | [LEGO® CITY Undercover](../titles/01003A30012C0000/README.md) | `01003A30012C0000` | 1 | 4 |
 | [LEGO® CITY Undercover](../titles/010085500130A000/README.md) | `010085500130A000` | 2 | 8 |
-| [LEGO® DC Super-Villains](../titles/010070D009FEC000/README.md) | `010070D009FEC000` | 1 | 45 |
+| [LEGO® DC Super-Villains](../titles/010070D009FEC000/README.md) | `010070D009FEC000` | 1 | 44 |
 | [LEGO® Harry Potter™ Collection](../titles/010052A00B5D2000/README.md) | `010052A00B5D2000` | 1 | 6 |
 | [LEGO® Horizon Adventures™](../titles/010073C01AF34000/README.md) | `010073C01AF34000` | 3 | 42 |
 | [LEGO® Horizon Adventures™ \[DLC 800\]](../titles/010073C01AF34800/README.md) | `010073C01AF34800` | 1 | 7 |
@@ -65,7 +65,7 @@
 | [Little Big Adventure - Twinsen's Quest](../titles/0100BB901FA12000/README.md) | `0100BB901FA12000` | 1 | 10 |
 | [Little Big Workshop](../titles/0100F6B01188E000/README.md) | `0100F6B01188E000` | 1 | 8 |
 | [Little Inferno](../titles/0100B18001D8E000/README.md) | `0100B18001D8E000` | 1 | 6 |
-| [Little Kitty, Big City](../titles/01000A4019FA2000/README.md) | `01000A4019FA2000` | 4 | 54 |
+| [Little Kitty, Big City](../titles/01000A4019FA2000/README.md) | `01000A4019FA2000` | 4 | 52 |
 | [Little Nightmares Complete Edition](../titles/01002FC00412C000/README.md) | `01002FC00412C000` | 1 | 90 |
 | [Little Nightmares II](../titles/010097100EDD6000/README.md) | `010097100EDD6000` | 2 | 96 |
 | [Little Nightmares III](../titles/010066101A55A000/README.md) | `010066101A55A000` | 1 | 3 |
@@ -107,6 +107,6 @@
 | [LumenTale: Memories of Trey](../titles/010063D024008000/README.md) | `010063D024008000` | 1 | 37 |
 | [Lumione](../titles/01001E80154B8000/README.md) | `01001E80154B8000` | 2 | 2 |
 | [Luna & Monsters Tower Defense -The deprived magical kingdom-](../titles/0100B9501B7DE000/README.md) | `0100B9501B7DE000` | 1 | 5 |
-| [LUNAR Remastered Collection](../titles/0100DCD01E9EE000/README.md) | `0100DCD01E9EE000` | 1 | 14 |
+| [LUNAR Remastered Collection](../titles/0100DCD01E9EE000/README.md) | `0100DCD01E9EE000` | 1 | 13 |
 | [Lynked: Banner of the Spark](../titles/0100711022E24000/README.md) | `0100711022E24000` | 1 | 12 |
 | [Lysfanga : The Time Shift Warrior](../titles/0100ED601B876000/README.md) | `0100ED601B876000` | 1 | 4 |

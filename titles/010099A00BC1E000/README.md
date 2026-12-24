@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `82C2A04A21D3E0B8` | 1.0.2 | 123 | [cheats/82C2A04A21D3E0B8.txt](cheats/82C2A04A21D3E0B8.txt) |
-| `8CEAF0D2AE48A935` | ? | 128 | [cheats/8CEAF0D2AE48A935.txt](cheats/8CEAF0D2AE48A935.txt) |
+| `8CEAF0D2AE48A935` | ? | 127 | [cheats/8CEAF0D2AE48A935.txt](cheats/8CEAF0D2AE48A935.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -141,7 +141,7 @@
 
 ## 8CEAF0D2AE48A935
 
-<details><summary>128 cheats</summary>
+<details><summary>127 cheats</summary>
 
 - Size Up (Hold R)
 - Speed Up (Hold B)
@@ -247,7 +247,6 @@
 - Mine Thrower With Scope
 - Handgun
 - Leon Mafia
-- MORE TIME BOULDERS AND LAKE BOSS
 - Infinite Max Health (LEON) Kill Yourself (Press ZR+R3)
 - Have XL case\]\[Infinite Max Health (LEON) Kill Yourself (Press ZR+R3)
 - Have XL case, Use either at start of game or exit to a new area and code will take effect

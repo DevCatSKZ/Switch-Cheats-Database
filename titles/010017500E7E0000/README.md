@@ -4,17 +4,15 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `25CE48F161DDF0CB` | 1.1.0 | 4 | [cheats/25CE48F161DDF0CB.txt](cheats/25CE48F161DDF0CB.txt) |
+| `25CE48F161DDF0CB` | 1.1.0 | 2 | [cheats/25CE48F161DDF0CB.txt](cheats/25CE48F161DDF0CB.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 25CE48F161DDF0CB (v1.1.0)
 
-<details><summary>4 cheats</summary>
+<details><summary>2 cheats</summary>
 
 - Lives unlimited
-- Add MAX Coins with R
-- Add MAX Coins with R
 - Add MAX Coins with R
 
 </details>

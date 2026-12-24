@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `061D2A06CD700785` | 1.1.0 | 66 | [cheats/061D2A06CD700785.txt](cheats/061D2A06CD700785.txt) |
+| `061D2A06CD700785` | 1.1.0 | 65 | [cheats/061D2A06CD700785.txt](cheats/061D2A06CD700785.txt) |
 | `2A797A895C35383B` | ? | 19 | [cheats/2A797A895C35383B.txt](cheats/2A797A895C35383B.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 061D2A06CD700785 (v1.1.0)
 
-<details><summary>66 cheats</summary>
+<details><summary>65 cheats</summary>
 
 - Speed Up
 - Rise (Hold Up)
@@ -54,7 +54,6 @@
 - C4 - Infinite Health/Stamina/Can Dash
 - C4 - Infinite Ammo/Items v3
 - Max Mercenaries Points (disable before finish or game will crash)
-- Training Mode
 - Unlock All Chapter & S Rank
 - First person perspective ON：(L+ZL+R) OFF：(L+ZL+ZR )
 - rapid speed knife x5

@@ -232,7 +232,7 @@
   {
    "id": "875F34E0D735B604",
    "version": null,
-   "cheats": 19,
+   "cheats": 17,
    "credits": "xtatu",
    "names": [
     "hit range normal",
@@ -249,11 +249,9 @@
     "jump+run up 3x",
     "hit kill",
     "hit kill off",
-    "all cpu no move",
     "hit rangex30",
     "hit range2x",
-    "hit range10x",
-    "all cpu no move"
+    "hit range10x"
    ]
   },
   {

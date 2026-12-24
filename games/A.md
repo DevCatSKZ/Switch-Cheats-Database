@@ -64,7 +64,7 @@
 | [ACA NeoGeo: Ninja Commando](../titles/01007E800AFB6000/README.md) | `01007E800AFB6000` | 1 | 6 |
 | [ACA NeoGeo: Pulstar](../titles/01008EA008712000/README.md) | `01008EA008712000` | 1 | 14 |
 | [ACA NeoGeo: Real Bout Fatal Fury](../titles/010030F008730000/README.md) | `010030F008730000` | 1 | 9 |
-| [ACA NeoGeo: Real Bout Fatal Fury 2](../titles/0100CF3008798000/README.md) | `0100CF3008798000` | 1 | 14 |
+| [ACA NeoGeo: Real Bout Fatal Fury 2](../titles/0100CF3008798000/README.md) | `0100CF3008798000` | 1 | 13 |
 | [ACA NeoGeo: Robo Army](../titles/01000C9004FA2000/README.md) | `01000C9004FA2000` | 1 | 12 |
 | [ACA NeoGeo: Samurai Shodown IV](../titles/010047F001DBC000/README.md) | `010047F001DBC000` | 1 | 5 |
 | [ACA NeoGeo: Samurai Shodown V](../titles/01000C800AFD6000/README.md) | `01000C800AFD6000` | 1 | 6 |
@@ -107,7 +107,7 @@
 | [Adventures of Pip](../titles/01002B5012004000/README.md) | `01002B5012004000` | 1 | 6 |
 | [Aegis Defenders](../titles/01008E6006502000/README.md) | `01008E6006502000` | 1 | 5 |
 | [Aeon Must Die!](../titles/01000B600F918000/README.md) | `01000B600F918000` | 1 | 1 |
-| [Aeterna Noctis](../titles/0100EB60159E4000/README.md) | `0100EB60159E4000` | 4 | 131 |
+| [Aeterna Noctis](../titles/0100EB60159E4000/README.md) | `0100EB60159E4000` | 4 | 129 |
 | [AeternoBlade II: Infinity](../titles/0100AE500E76A000/README.md) | `0100AE500E76A000` | 1 | 12 |
 | [Aeternum Quest](../titles/01008CB0179D4000/README.md) | `01008CB0179D4000` | 1 | 12 |
 | [AEW: Fight Forever](../titles/0100BD10190C0000/README.md) | `0100BD10190C0000` | 1 | 103 |
@@ -169,7 +169,7 @@
 | [Angry Video Game Nerd I & II Deluxe](../titles/010084500C7DC000/README.md) | `010084500C7DC000` | 2 | 7 |
 | [Anima: Gate of Memories](../titles/0100706005B6A000/README.md) | `0100706005B6A000` | 1 | 5 |
 | [Anima: Gate of Memories - The Nameless Chronicles](../titles/01007A400B3F8000/README.md) | `01007A400B3F8000` | 1 | 5 |
-| [Animal Crossing: New Horizons](../titles/01006F8002326000/README.md) | `01006F8002326000` | 34 | 4,809 |
+| [Animal Crossing: New Horizons](../titles/01006F8002326000/README.md) | `01006F8002326000` | 34 | 4,803 |
 | [ANIMAL WELL](../titles/010020D01AD24000/README.md) | `010020D01AD24000` | 1 | 4 |
 | [Anime Girls: Sun of a Beach](../titles/0100C6801E0FA000/README.md) | `0100C6801E0FA000` | 1 | 7 |
 | [ANIMUS](../titles/010097600C322000/README.md) | `010097600C322000` | 1 | 3 |
@@ -303,7 +303,7 @@
 | [ASSASSIN’S CREED® THE EZIO COLLECTION - Assassin’s Creed Revelations](../titles/0100670014482002/README.md) | `0100670014482002` | 1 | 13 |
 | [ASSASSIN’S CREED®: THE EZIO COLLECTION](../titles/0100670014482000/README.md) | `0100670014482000` | 4 | 110 |
 | [Assassin’s Creed®: The Rebel Collection - Assassin’s Creed IV Black Flag](../titles/010044700DEB0000/README.md) | `010044700DEB0000` | 1 | 12 |
-| [Assassin’s Creed®: The Rebel Collection - Assassin’s Creed Rogue](../titles/010044700DEB0001/README.md) | `010044700DEB0001` | 1 | 23 |
+| [Assassin’s Creed®: The Rebel Collection - Assassin’s Creed Rogue](../titles/010044700DEB0001/README.md) | `010044700DEB0001` | 1 | 22 |
 | [Assault Android Cactus+](../titles/0100DF200B24C000/README.md) | `0100DF200B24C000` | 1 | 1 |
 | [Astalon: Tears of the Earth](../titles/01004A2013ACE000/README.md) | `01004A2013ACE000` | 2 | 13 |
 | [Astebreed](../titles/010057A00C1F6000/README.md) | `010057A00C1F6000` | 1 | 10 |

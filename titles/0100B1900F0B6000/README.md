@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `688F083106E7467D` | 1.1.0 | 18 | [cheats/688F083106E7467D.txt](cheats/688F083106E7467D.txt) |
+| `688F083106E7467D` | 1.1.0 | 11 | [cheats/688F083106E7467D.txt](cheats/688F083106E7467D.txt) |
 | `D469AA790876B5F6` | ? | 24 | [cheats/D469AA790876B5F6.txt](cheats/D469AA790876B5F6.txt) |
 | `F062735CE0525729` | ? | 21 | [cheats/F062735CE0525729.txt](cheats/F062735CE0525729.txt) |
 
@@ -12,7 +12,7 @@
 
 ## 688F083106E7467D (v1.1.0)
 
-<details><summary>18 cheats</summary>
+<details><summary>11 cheats</summary>
 
 - Moon Jump
 - Speed MAX
@@ -21,15 +21,8 @@
 - Power MAX
 - Inf Capacity
 - Invincible
-- Power MAX
-- Invincible
-- Wing MAX
-- Inf Capacity
 - Inf Capacity Code by ??B
 - Invincible Code by ??B
-- Power MAX
-- Inf Capacity
-- Invincible
 - Inf Capacity) Code by ??B
 - Invincible) Code by ??B
 

@@ -30,7 +30,7 @@
 | `69B97948A0CFFC01` | ? | 12 | [cheats/69B97948A0CFFC01.txt](cheats/69B97948A0CFFC01.txt) |
 | `6CA850A07A3497DF` | ? | 4 | [cheats/6CA850A07A3497DF.txt](cheats/6CA850A07A3497DF.txt) |
 | `6CDEC176EA1D12C5` | ? | 72 | [cheats/6CDEC176EA1D12C5.txt](cheats/6CDEC176EA1D12C5.txt) |
-| `79D55D0394AC2820` | ? | 109 | [cheats/79D55D0394AC2820.txt](cheats/79D55D0394AC2820.txt) |
+| `79D55D0394AC2820` | ? | 108 | [cheats/79D55D0394AC2820.txt](cheats/79D55D0394AC2820.txt) |
 | `9B50DDD970E50DD5` | ? | 80 | [cheats/9B50DDD970E50DD5.txt](cheats/9B50DDD970E50DD5.txt) |
 | `9D9DBB8329D039C4` | ? | 136 | [cheats/9D9DBB8329D039C4.txt](cheats/9D9DBB8329D039C4.txt) |
 | `B09F83B9EF28C00D` | ? | 97 | [cheats/B09F83B9EF28C00D.txt](cheats/B09F83B9EF28C00D.txt) |
@@ -2064,7 +2064,7 @@
 
 ## 79D55D0394AC2820
 
-<details><summary>109 cheats</summary>
+<details><summary>108 cheats</summary>
 
 - 60 FPS
 - 30 FPS
@@ -2170,7 +2170,6 @@
 - Have Special Ammo Quick CD
 - Have Inf Wyvernheart
 - ∞ Stamina
-- MAX ATK 1300 ON (Works in Quest)
 - MAX ATK 1300 OFF (Works in Quest)
 - 100% Affinity ON
 - 100% Affinity OFF

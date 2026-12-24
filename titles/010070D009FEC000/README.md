@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `711C52FC37606D45` | 1.0.8 | 45 | [cheats/711C52FC37606D45.txt](cheats/711C52FC37606D45.txt) |
+| `711C52FC37606D45` | 1.0.8 | 44 | [cheats/711C52FC37606D45.txt](cheats/711C52FC37606D45.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 711C52FC37606D45 (v1.0.8)
 
-<details><summary>45 cheats</summary>
+<details><summary>44 cheats</summary>
 
 - P1 Infinite Health
 - P2 Infinite Health
@@ -56,6 +56,5 @@
 - Hold L & ALevel 18 Studs
 - Hold L & ALevel 19 Studs
 - Hold L & ALevel 20 Studs
-- Level Studs
 
 </details>

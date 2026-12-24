@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `6D5DB3434CCF63F2` | 1.0.3 | 53 | [cheats/6D5DB3434CCF63F2.txt](cheats/6D5DB3434CCF63F2.txt) |
+| `6D5DB3434CCF63F2` | 1.0.3 | 52 | [cheats/6D5DB3434CCF63F2.txt](cheats/6D5DB3434CCF63F2.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 6D5DB3434CCF63F2 (v1.0.3)
 
-<details><summary>53 cheats</summary>
+<details><summary>52 cheats</summary>
 
 - money
 - blue soul
@@ -64,6 +64,5 @@
 - DEFAULT GFX QUALITY
 - hit range3x
 - \* Inf Range Weapons
-- 60 FPS
 
 </details>

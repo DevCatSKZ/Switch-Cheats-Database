@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `CD57B23FA4BBAD65` | 1.9.0 | 150 | [cheats/CD57B23FA4BBAD65.txt](cheats/CD57B23FA4BBAD65.txt) |
-| `DE0B6AC4EFC1DDA7` | 1.8.2 | 206 | [cheats/DE0B6AC4EFC1DDA7.txt](cheats/DE0B6AC4EFC1DDA7.txt) |
+| `DE0B6AC4EFC1DDA7` | 1.8.2 | 205 | [cheats/DE0B6AC4EFC1DDA7.txt](cheats/DE0B6AC4EFC1DDA7.txt) |
 | `A12F75F49B36F4B8` | 1.8.1 | 47 | [cheats/A12F75F49B36F4B8.txt](cheats/A12F75F49B36F4B8.txt) |
 | `8E9978D50BDD20B4` | 1.6.0 | 359 | [cheats/8E9978D50BDD20B4.txt](cheats/8E9978D50BDD20B4.txt) |
 | `16A91992BBA71201` | 1.11.0 | 22 | [cheats/16A91992BBA71201.txt](cheats/16A91992BBA71201.txt) |
@@ -177,7 +177,7 @@ Credits: breezer
 
 Credits: Gamerjin
 
-<details><summary>206 cheats</summary>
+<details><summary>205 cheats</summary>
 
 - Master Code
 - Moonjump ZL+X
@@ -384,7 +384,6 @@ Credits: Gamerjin
 - Speed x4 ZL+B
 - Experimental Health "blocker"?
 - durability doesnt decrease
-- sword spin lvl 3
 
 </details>
 

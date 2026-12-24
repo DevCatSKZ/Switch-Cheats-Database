@@ -7,7 +7,7 @@
 | `BD81FEF7E65A788B` | 1.7.0 | 3 | [cheats/BD81FEF7E65A788B.txt](cheats/BD81FEF7E65A788B.txt) |
 | `EBE7B75A6C67814A` | 1.5.0 | 3 | [cheats/EBE7B75A6C67814A.txt](cheats/EBE7B75A6C67814A.txt) |
 | `A9FB2947A86384AA` | 1.4.0 | 4 | [cheats/A9FB2947A86384AA.txt](cheats/A9FB2947A86384AA.txt) |
-| `689CA7B6CE68BF90` | 1.3.0 | 6 | [cheats/689CA7B6CE68BF90.txt](cheats/689CA7B6CE68BF90.txt) |
+| `689CA7B6CE68BF90` | 1.3.0 | 4 | [cheats/689CA7B6CE68BF90.txt](cheats/689CA7B6CE68BF90.txt) |
 | `C38678C1D242D6F5` | 1.2.0.0 | 2 | [cheats/C38678C1D242D6F5.txt](cheats/C38678C1D242D6F5.txt) |
 | `0CF694C10AF10FA8` | 1.1.0 | 2 | [cheats/0CF694C10AF10FA8.txt](cheats/0CF694C10AF10FA8.txt) |
 
@@ -46,13 +46,11 @@
 
 ## 689CA7B6CE68BF90 (v1.3.0)
 
-<details><summary>6 cheats</summary>
+<details><summary>4 cheats</summary>
 
 - 99.999.999 Bucks
 - 99.999.99 Gold Bucks
-- 99.999.99 Gold Bucks
 - 99.999.999 Bucks
-- 99.999.99 Gold Bucks
 - 99.999.99 Gold Bucks
 
 </details>

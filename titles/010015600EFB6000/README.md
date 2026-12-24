@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `43D16253CD0BDD2A` | 1.0.0 | 63 | [cheats/43D16253CD0BDD2A.txt](cheats/43D16253CD0BDD2A.txt) |
+| `43D16253CD0BDD2A` | 1.0.0 | 57 | [cheats/43D16253CD0BDD2A.txt](cheats/43D16253CD0BDD2A.txt) |
 | `DC72232650D79885` | 1.0.0 | 40 | [cheats/DC72232650D79885.txt](cheats/DC72232650D79885.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 43D16253CD0BDD2A (v1.0.0)
 
-<details><summary>63 cheats</summary>
+<details><summary>57 cheats</summary>
 
 - Slot 1 x99
 - Gain 5k Gold
@@ -53,17 +53,11 @@
 - P4 Profession martial artist
 - P1 Luck MAX
 - Bag 1～15 x99
-- Bag 1～15 x99
 - Gold
 - No Encount (ON:- OFF:+)
-- No Encount (ON:- OFF:+)
-- P1 Luck MAX
 - P1 Luck MAX
 - Profession Hero (Hold L)
-- Profession Hero (Hold L)
 - Profession Sage (Hold R)
-- Profession Sage (Hold R)
-- Speed Up (Push ZR & ZL)
 - Speed Up (Push ZR & ZL)
 - P1 MP
 - Hero - Infinite HP

@@ -352,7 +352,7 @@
   {
    "id": "B87694BCC4E7C77E",
    "version": null,
-   "cheats": 17,
+   "cheats": 9,
    "credits": null,
    "names": [
     "HIT RANGE 30X",
@@ -363,15 +363,7 @@
     "Inf Interactions P1",
     "Unlock Collection + Shao Kahn + Frost (Off)",
     "CPU instant Kill",
-    "Inf Health P1",
-    "CPU instant Kill",
-    "Inf Fatal Blows P1",
-    "Inf Health P1",
-    "Inf Interactions P1",
-    "Inf Round Time",
-    "Inf Super P1",
-    "Unlock Collection + Shao Kahn + Frost (Off)",
-    "Unlock Collection + Shao Kahn + Frost (On)"
+    "Inf Health P1"
    ]
   },
   {
@@ -418,7 +410,7 @@
   {
    "id": "DBF3CF1A67412D92",
    "version": null,
-   "cheats": 21,
+   "cheats": 20,
    "credits": "DaBlackDeath, Smoker1, Patjenova, DSRules",
    "names": [
     "02# P1 Inf health",
@@ -439,7 +431,6 @@
     "10# Unlock Collection Chars Stages ON",
     "11# Unlock Collection Chars Stages OFF",
     "06# CPU NO Enhanced Moves Alt",
-    "10# Unlock Collection Chars Stages ON",
     "08# CPU No Fatal Blows Corrected",
     "07# CPU NO Interactions Alt"
    ]

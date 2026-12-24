@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3C10EC35C5EF4C36` | 1.0.3 | 18 | [cheats/3C10EC35C5EF4C36.txt](cheats/3C10EC35C5EF4C36.txt) |
 | `98397A1041989465` | 1.0.3 | 23 | [cheats/98397A1041989465.txt](cheats/98397A1041989465.txt) |
-| `E43525F22282A477` | 1.0.2 | 34 | [cheats/E43525F22282A477.txt](cheats/E43525F22282A477.txt) |
+| `E43525F22282A477` | 1.0.2 | 32 | [cheats/E43525F22282A477.txt](cheats/E43525F22282A477.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -73,7 +73,7 @@ Credits: pspmaster updated, credits to KaitoB(怪盗B, w552122353, zzpong
 
 Credits: Leonel
 
-<details><summary>34 cheats</summary>
+<details><summary>32 cheats</summary>
 
 - Restore Code (Use after unchecking any cheats below)
 - \#01. Invincible
@@ -107,7 +107,5 @@ Credits: Leonel
 - Docked RRS 810p
 - Docked RRS 900p (DRS's MIN)
 - Docked RRS 1080p (DRS's MAX)
-- 60 FPS
-- \#01. Invincible
 
 </details>

@@ -4,20 +4,19 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `6064A722673D68EF` | ? | 7 | [cheats/6064A722673D68EF.txt](cheats/6064A722673D68EF.txt) |
+| `6064A722673D68EF` | ? | 6 | [cheats/6064A722673D68EF.txt](cheats/6064A722673D68EF.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 6064A722673D68EF
 
-<details><summary>7 cheats</summary>
+<details><summary>6 cheats</summary>
 
 - Infinite HP
 - Invincible
 - Infinite Soul
 - Infinite Jump
 - Infinite Soul OFF
-- Infinite Jump OFF
 - Infinite Jump OFF
 
 </details>

@@ -69,7 +69,7 @@
 | [Hokko Life](../titles/010022A016250000/README.md) | `010022A016250000` | 1 | 5 |
 | [Hollow Cocoon](../titles/010083201F234000/README.md) | `010083201F234000` | 1 | 2 |
 | [Hollow Knight – Nintendo Switch 2 Edition](../titles/0100633007D48000/README.md) | `0100633007D48000` | 5 | 67 |
-| [Hollow Knight: Silksong](../titles/010013C00E930000/README.md) | `010013C00E930000` | 12 | 545 |
+| [Hollow Knight: Silksong](../titles/010013C00E930000/README.md) | `010013C00E930000` | 12 | 505 |
 | [Hopping Girl Kohane EX](../titles/0100D2B018F5C000/README.md) | `0100D2B018F5C000` | 1 | 10 |
 | [Hopping girl KOHANE Jumping Kingdom: Princess of the Black Rabbit](../titles/010087800EE5A000/README.md) | `010087800EE5A000` | 1 | 10 |
 | [Horace](../titles/010086D011EB8000/README.md) | `010086D011EB8000` | 1 | 2 |
@@ -92,7 +92,7 @@
 | [HYPERCHARGE Unboxed](../titles/0100A8B00F0B4000/README.md) | `0100A8B00F0B4000` | 1 | 76 |
 | [Hyperspace Delivery Service](../titles/010049000F6B0000/README.md) | `010049000F6B0000` | 1 | 14 |
 | [HYPERWIRED](../titles/0100DC50271C4000/README.md) | `0100DC50271C4000` | 1 | 9 |
-| [Hyrule Warriors: Age of Calamity](../titles/01002B00111A2000/README.md) | `01002B00111A2000` | 6 | 462 |
+| [Hyrule Warriors: Age of Calamity](../titles/01002B00111A2000/README.md) | `01002B00111A2000` | 6 | 461 |
 | [Hyrule Warriors: Age of Calamity](../titles/0100A2C01320E000/README.md) | `0100A2C01320E000` | 1 | 1 |
 | [Hyrule Warriors: Age of Imprisonment](../titles/04003F40232DE000/README.md) | `04003F40232DE000` | 1 | 7 |
-| [Hyrule Warriors: Definitive Edition](../titles/0100AE00096EA000/README.md) | `0100AE00096EA000` | 2 | 54 |
+| [Hyrule Warriors: Definitive Edition](../titles/0100AE00096EA000/README.md) | `0100AE00096EA000` | 2 | 52 |

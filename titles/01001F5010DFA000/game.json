@@ -8,7 +8,7 @@
   {
    "id": "AEE8F150DDA1B5A8",
    "version": "1.1.1",
-   "cheats": 177,
+   "cheats": 175,
    "credits": "all codes creator",
    "names": [
     "60 FPS",
@@ -183,8 +183,6 @@
     "#13. Inf. Challenge Time (On)",
     "#13a. Inf. Challenge Time (Off)",
     "Mastercode",
-    "EzResearchTasks (On)",
-    "EzResearchTasks (Off)",
     "#01. PokeBalls and items never decrease",
     "#02. 101 Crafting Materials and Quest Items",
     "#24. Sorting Pokemon Pasture"
@@ -390,7 +388,7 @@
   {
    "id": "7FCAD279539DE183",
    "version": "1.0.0",
-   "cheats": 141,
+   "cheats": 140,
    "credits": "Tree",
    "names": [
     "Codecave Mastercode",
@@ -532,7 +530,6 @@
     "최대 포켓 크기",
     "무적 + 적의 생명력 최대 1(즉사살)",
     "반짝이는 포켓몬 좌/우 D-pad Off/On",
-    "60 FPS (WARNING)",
     "최대 모든 볼 슬롯 1-10"
    ]
   }

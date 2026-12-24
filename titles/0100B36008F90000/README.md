@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `06DA764115889906` | 5.0.0 | 94 | [cheats/06DA764115889906.txt](cheats/06DA764115889906.txt) |
-| `14BE72AC54194506` | 3.1.0 | 108 | [cheats/14BE72AC54194506.txt](cheats/14BE72AC54194506.txt) |
+| `14BE72AC54194506` | 3.1.0 | 107 | [cheats/14BE72AC54194506.txt](cheats/14BE72AC54194506.txt) |
 | `6AD137442CC7AD68` | 3.0.0 | 97 | [cheats/6AD137442CC7AD68.txt](cheats/6AD137442CC7AD68.txt) |
 | `F99F0CE4FC4567ED` | 2.0.1 | 118 | [cheats/F99F0CE4FC4567ED.txt](cheats/F99F0CE4FC4567ED.txt) |
 | `AB26BCDD6F11B8B9` | 2.0.0 | 58 | [cheats/AB26BCDD6F11B8B9.txt](cheats/AB26BCDD6F11B8B9.txt) |
@@ -124,7 +124,7 @@ Credits: LaMano
 
 Credits: LaMano
 
-<details><summary>108 cheats</summary>
+<details><summary>107 cheats</summary>
 
 - master
 - General
@@ -145,7 +145,6 @@ Credits: LaMano
 - Items
 - Item 99999 (Activates In Inventory menu)
 - Selected Item 1
-- Selected Item 99999
 - Selected Item 99999
 - Selected Item x8 (Press R3)
 - Item Not Decrease

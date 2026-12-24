@@ -47,9 +47,6 @@
 [hit kill off]
 04000000 006A2290 6DBB2BEB
 
-[all cpu no move]
-04000000 002D8E30 D65F03C0
-
 [BOSS NO WORK]
 
 [hit rangex30]
@@ -60,6 +57,3 @@
 
 [hit range10x]
 04000000 024D6C40 1E24900A
-
-[all cpu no move]
-04000000 002D8E30 D65F03C0

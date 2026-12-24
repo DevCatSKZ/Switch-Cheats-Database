@@ -45,7 +45,7 @@
   {
    "id": "E7E57340FB0313D1",
    "version": null,
-   "cheats": 32,
+   "cheats": 23,
    "credits": "--",
    "names": [
     "Enable DRS",
@@ -70,16 +70,7 @@
     "combo x 4",
     "combo x 8",
     "combo x 16",
-    "Skill points not decrease hold X & Y",
-    "RRS 50% (360p)",
-    "RRS 66.6667% (480p)",
-    "RRS 75% (540p)",
-    "RRS 90% (648p)",
-    "RRS 100% (720p)",
-    "RRS 66.6667% (720p Docked)",
-    "RRS 75% (812p Docked)",
-    "RRS 83.33% (900p Docked)",
-    "RRS 100 % (1080p Docked)"
+    "Skill points not decrease hold X & Y"
    ]
   }
  ]

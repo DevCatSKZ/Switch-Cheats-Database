@@ -5,11 +5,11 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `B1F12FD919EAE86A` | 2.0.2 | 250 | [cheats/B1F12FD919EAE86A.txt](cheats/B1F12FD919EAE86A.txt) |
-| `BCE5D5393B5AA3A8` | 2.0.1 | 820 | [cheats/BCE5D5393B5AA3A8.txt](cheats/BCE5D5393B5AA3A8.txt) |
-| `8A1C86C437394B69` | 2.0.0 | 2,989 | [cheats/8A1C86C437394B69.txt](cheats/8A1C86C437394B69.txt) |
+| `BCE5D5393B5AA3A8` | 2.0.1 | 817 | [cheats/BCE5D5393B5AA3A8.txt](cheats/BCE5D5393B5AA3A8.txt) |
+| `8A1C86C437394B69` | 2.0.0 | 2,987 | [cheats/8A1C86C437394B69.txt](cheats/8A1C86C437394B69.txt) |
 | `179C3843B984F878` | 1.0.3 | 91 | [cheats/179C3843B984F878.txt](cheats/179C3843B984F878.txt) |
 | `7FC4289C78877148` | 1.0.2 | 204 | [cheats/7FC4289C78877148.txt](cheats/7FC4289C78877148.txt) |
-| `7222E13ECF6ADB32` | 1.0.0/1.0.1 | 2,943 | [cheats/7222E13ECF6ADB32.txt](cheats/7222E13ECF6ADB32.txt) |
+| `7222E13ECF6ADB32` | 1.0.0/1.0.1 | 2,938 | [cheats/7222E13ECF6ADB32.txt](cheats/7222E13ECF6ADB32.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -276,7 +276,7 @@ Credits: Narem12
 
 Credits: Mike35
 
-<details><summary>820 cheats</summary>
+<details><summary>817 cheats</summary>
 
 - Restore Code (Use after unchecking any cheats below)
 - № 1. Disable Autosave
@@ -1092,11 +1092,8 @@ Credits: Mike35
 - Shiny Encounter
 - №52. Max/Infinite Mega Energy
 - \#AZFloette
-- \#C128 0123 Scyther
 - \#C129 0124 Jynx
-- \#C362 0357 Tropius
 - \#C363 0358 Chimecho
-- \#C513 0508 Stoutland
 - \#C514 0509 Purrloin
 
 </details>
@@ -1105,7 +1102,7 @@ Credits: Mike35
 
 Credits: RickSyn
 
-<details><summary>2,989 cheats</summary>
+<details><summary>2,987 cheats</summary>
 
 - Objetos no disminuyen
 - Shiny
@@ -3431,9 +3428,7 @@ Credits: RickSyn
 - №58. Stop Time
 - №59. Control Time
 - №60. Stop Time Mega Dimension
-- \#D2 6IV On
 - Restore Code (Use after unchecking any cheats below)
-- \#D2 6IV On
 - \#D6 0001 Bulbasaur
 - \#D7 0002 Ivysaur
 - \#D8 0003 Venusaur
@@ -4416,7 +4411,7 @@ Credits: TheZero
 
 Credits: TheZero
 
-<details><summary>2,943 cheats</summary>
+<details><summary>2,938 cheats</summary>
 
 - money 1M
 - qty 900
@@ -7293,7 +7288,6 @@ Credits: TheZero
 - 100% Catch Rate
 -  qty
 - Off enable
-- Restore save
 - No move cooldown)
 - \#A15 Game Speed-5x v1.0.1
 - \#AZFloette
@@ -7345,12 +7339,8 @@ Credits: TheZero
 - \#E18 990x Lumiose Galette
 - \#F2 Candy XP S 99
 - \#F3 All XP Candy
-- \#AZFloette
-- \#C128 0123 Scyther
 - \#C129 0124 Jynx
-- \#C362 0357 Tropius
 - \#C363 0358 Chimecho
-- \#C513 0508 Stoutland
 - \#C514 0509 Purrloin
 - Mega Shards x900
 - Absolite

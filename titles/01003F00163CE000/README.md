@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8983C5A34B178E5C` | 1.0.2 | 14 | [cheats/8983C5A34B178E5C.txt](cheats/8983C5A34B178E5C.txt) |
 | `ADC8FED84D846EE8` | ? | 7 | [cheats/ADC8FED84D846EE8.txt](cheats/ADC8FED84D846EE8.txt) |
-| `E7E57340FB0313D1` | ? | 32 | [cheats/E7E57340FB0313D1.txt](cheats/E7E57340FB0313D1.txt) |
+| `E7E57340FB0313D1` | ? | 23 | [cheats/E7E57340FB0313D1.txt](cheats/E7E57340FB0313D1.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -51,7 +51,7 @@ Credits: ZeemExodia
 
 Credits: --
 
-<details><summary>32 cheats</summary>
+<details><summary>23 cheats</summary>
 
 - Enable DRS
 - Disable DRS (default)
@@ -76,14 +76,5 @@ Credits: --
 - combo x 8
 - combo x 16
 - Skill points not decrease hold X & Y
-- RRS 50% (360p)
-- RRS 66.6667% (480p)
-- RRS 75% (540p)
-- RRS 90% (648p)
-- RRS 100% (720p)
-- RRS 66.6667% (720p Docked)
-- RRS 75% (812p Docked)
-- RRS 83.33% (900p Docked)
-- RRS 100 % (1080p Docked)
 
 </details>

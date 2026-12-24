@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `05DE5A7F20BD1532` | 1.0.0 | 47 | [cheats/05DE5A7F20BD1532.txt](cheats/05DE5A7F20BD1532.txt) |
+| `05DE5A7F20BD1532` | 1.0.0 | 45 | [cheats/05DE5A7F20BD1532.txt](cheats/05DE5A7F20BD1532.txt) |
 | `9A7AD92F9A3E38E2` | ? | 6 | [cheats/9A7AD92F9A3E38E2.txt](cheats/9A7AD92F9A3E38E2.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -13,7 +13,7 @@
 
 Credits: ake0908
 
-<details><summary>47 cheats</summary>
+<details><summary>45 cheats</summary>
 
 - Max Money
 - Inf HP Seth
@@ -60,8 +60,6 @@ Credits: ake0908
 - max when use item off
 - max when use money on
 - max when use money off
-- Bloody Shield Count
-- Bloody Shield Count
 
 </details>
 

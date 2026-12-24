@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `E853C44FDF18B88F` | 4.0.1 | 20 | [cheats/E853C44FDF18B88F.txt](cheats/E853C44FDF18B88F.txt) |
+| `E853C44FDF18B88F` | 4.0.1 | 18 | [cheats/E853C44FDF18B88F.txt](cheats/E853C44FDF18B88F.txt) |
 | `F6A5B20E04316D19` | 1.1.0 | 47 | [cheats/F6A5B20E04316D19.txt](cheats/F6A5B20E04316D19.txt) |
 | `066E47B7E18919A7` | ? | 23 | [cheats/066E47B7E18919A7.txt](cheats/066E47B7E18919A7.txt) |
 | `5ED21FB245DE6FD6` | ? | 17 | [cheats/5ED21FB245DE6FD6.txt](cheats/5ED21FB245DE6FD6.txt) |
@@ -17,7 +17,7 @@
 
 ## E853C44FDF18B88F (v4.0.1)
 
-<details><summary>20 cheats</summary>
+<details><summary>18 cheats</summary>
 
 - 01\# All Cubes x999 And Lab Points 9999
 - 02\# P1 Max health and Max Stats
@@ -37,8 +37,6 @@
 - 07\# Ability Spheres x999
 - 60 FPS
 - Default 30 FPS
-- 07\# Ability Spheres x999
-- 07\# Ability Spheres x999
 
 </details>
 

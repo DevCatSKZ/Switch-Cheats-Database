@@ -11,7 +11,7 @@
 | `16F4915DF864674D` | 1.1.0 | 120 | [cheats/16F4915DF864674D.txt](cheats/16F4915DF864674D.txt) |
 | `60887A25B6652991` | 1.0.0 | 130 | [cheats/60887A25B6652991.txt](cheats/60887A25B6652991.txt) |
 | `4F971CC669C78AC0` | ? | 80 | [cheats/4F971CC669C78AC0.txt](cheats/4F971CC669C78AC0.txt) |
-| `B6BE4A6B83D4F237` | ? | 318 | [cheats/B6BE4A6B83D4F237.txt](cheats/B6BE4A6B83D4F237.txt) |
+| `B6BE4A6B83D4F237` | ? | 317 | [cheats/B6BE4A6B83D4F237.txt](cheats/B6BE4A6B83D4F237.txt) |
 | `B76CD24AF02ACEA2` | ? | 157 | [cheats/B76CD24AF02ACEA2.txt](cheats/B76CD24AF02ACEA2.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -932,7 +932,7 @@
 
 ## B6BE4A6B83D4F237
 
-<details><summary>318 cheats</summary>
+<details><summary>317 cheats</summary>
 
 - Xenoblade Chronicles 3 v2.1.0
 - invisibilidade ativada
@@ -1015,7 +1015,6 @@
 - Ferramenta de desbloqueio de acessórios inabalável (DLC)
 - A capacidade de aumento cresce e desbloqueia ferramentas inabaláveis
 - Xenoblade Chronicles 3 v2.1.0
-- Velocidade de movimento 3,0 vezes
 - 투명화 켜짐
 - 스텔스 끄기
 - 2배 데미지

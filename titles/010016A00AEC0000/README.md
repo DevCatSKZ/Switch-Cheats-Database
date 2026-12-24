@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `5C9CCD358BE85FC9` | 1.0.13 | 14 | [cheats/5C9CCD358BE85FC9.txt](cheats/5C9CCD358BE85FC9.txt) |
-| `C99DA50E73027754` | ? | 14 | [cheats/C99DA50E73027754.txt](cheats/C99DA50E73027754.txt) |
+| `C99DA50E73027754` | ? | 12 | [cheats/C99DA50E73027754.txt](cheats/C99DA50E73027754.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -32,7 +32,7 @@
 
 ## C99DA50E73027754
 
-<details><summary>14 cheats</summary>
+<details><summary>12 cheats</summary>
 
 - 999 Courage Affix
 - 999 Flame Affix
@@ -45,8 +45,6 @@
 - 9999 Def
 - 6000 Hp
 - 6000 Atk
-- 9999 Def
-- 9999 Def
 - 9999 Def
 
 </details>

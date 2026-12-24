@@ -48,7 +48,7 @@
 | [Empire of Sin](../titles/010058600E530000/README.md) | `010058600E530000` | 1 | 1 |
 | [ENDER LILIES: Quietus of the Knights](../titles/0100CCF012E9A000/README.md) | `0100CCF012E9A000` | 5 | 31 |
 | [ENDER MAGNOLIA-Bloom in the mist-](../titles/0100EF901E552000/README.md) | `0100EF901E552000` | 3 | 39 |
-| [Endless Memories](../titles/0100031013CB2000/README.md) | `0100031013CB2000` | 1 | 5 |
+| [Endless Memories](../titles/0100031013CB2000/README.md) | `0100031013CB2000` | 1 | 3 |
 | [Endless Ocean™ Luminous](../titles/010067B017588000/README.md) | `010067B017588000` | 1 | 3 |
 | [Endurance - space action](../titles/010045C011DF6000/README.md) | `010045C011DF6000` | 1 | 6 |
 | [Enraged Red Ogre](../titles/0100A6501BFCA000/README.md) | `0100A6501BFCA000` | 1 | 12 |

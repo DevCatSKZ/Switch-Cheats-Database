@@ -14,7 +14,7 @@
 | [NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS](../titles/0100D2D0190A4000/README.md) | `0100D2D0190A4000` | 1 | 4 |
 | [NASCAR Arcade Rush](../titles/0100D9701A266000/README.md) | `0100D9701A266000` | 1 | 4 |
 | [NASCAR Heat Ultimate Edition+](../titles/0100DC7013938000/README.md) | `0100DC7013938000` | 2 | 12 |
-| [NBA 2K Playgrounds 2](../titles/01001AE00C1B2000/README.md) | `01001AE00C1B2000` | 6 | 20 |
+| [NBA 2K Playgrounds 2](../titles/01001AE00C1B2000/README.md) | `01001AE00C1B2000` | 6 | 18 |
 | [NBA 2K21](../titles/0100E24011D1E000/README.md) | `0100E24011D1E000` | 1 | 2 |
 | [NBA 2K22](../titles/0100B94014F8E000/README.md) | `0100B94014F8E000` | 3 | 6 |
 | [NBA 2K23](../titles/0100ACA017E4E000/README.md) | `0100ACA017E4E000` | 7 | 28 |
@@ -44,7 +44,7 @@
 | [New Pokémon Snap™](../titles/0100F4300BF2C000/README.md) | `0100F4300BF2C000` | 2 | 5 |
 | [New Star Manager](../titles/010082900C5FA000/README.md) | `010082900C5FA000` | 2 | 2 |
 | [New Super Lucky's Tale](../titles/010017700B6C2000/README.md) | `010017700B6C2000` | 3 | 34 |
-| [New Super Mario Bros. U Deluxe](../titles/0100EA80032EA000/README.md) | `0100EA80032EA000` | 1 | 62 |
+| [New Super Mario Bros. U Deluxe](../titles/0100EA80032EA000/README.md) | `0100EA80032EA000` | 1 | 61 |
 | [New Tales from the Borderlands](../titles/01002B7013440000/README.md) | `01002B7013440000` | 1 | 2 |
 | [New York Mysteries: Power of Art](../titles/010025201C0F6000/README.md) | `010025201C0F6000` | 1 | 1 |
 | [Nexomon](../titles/01000BE0156B2000/README.md) | `01000BE0156B2000` | 1 | 9 |
@@ -53,17 +53,17 @@
 | [Ni no Kuni: Wrath of the White Witch](../titles/0100E5600D446000/README.md) | `0100E5600D446000` | 2 | 41 |
 | [Ni no Kuni™ II: Revenant Kingdom PRINCE'S EDITION](../titles/0100BE7013E06000/README.md) | `0100BE7013E06000` | 2 | 35 |
 | [Niche - a genetics survival game](../titles/01000EC010BF4000/README.md) | `01000EC010BF4000` | 1 | 1 |
-| [Nickelodeon All-Star Brawl](../titles/0100DCF013740000/README.md) | `0100DCF013740000` | 1 | 4 |
+| [Nickelodeon All-Star Brawl](../titles/0100DCF013740000/README.md) | `0100DCF013740000` | 1 | 3 |
 | [Nickelodeon All-Star Brawl 2](../titles/010010701AFB2000/README.md) | `010010701AFB2000` | 1 | 3 |
 | [Nickelodeon Extreme Tennis: Next!](../titles/0100AA0026346000/README.md) | `0100AA0026346000` | 1 | 6 |
 | [Nickelodeon Kart Racers](../titles/0100D6200933C000/README.md) | `0100D6200933C000` | 1 | 4 |
 | [Nickelodeon Kart Racers 2: Grand Prix](../titles/0100EBC00FE14000/README.md) | `0100EBC00FE14000` | 1 | 1 |
 | [Nicktoons & The Dice of Destiny](../titles/0100668022DF4000/README.md) | `0100668022DF4000` | 1 | 4 |
-| [NieR:Automata The End of YoRHa Edition](../titles/010056B015FE8000/README.md) | `010056B015FE8000` | 3 | 75 |
+| [NieR:Automata The End of YoRHa Edition](../titles/010056B015FE8000/README.md) | `010056B015FE8000` | 3 | 73 |
 | [NieR:Automata The End of YoRHa Edition](../titles/0100B8E016F76000/README.md) | `0100B8E016F76000` | 1 | 20 |
 | [Night Slashers: Remake](../titles/010093801FECE000/README.md) | `010093801FECE000` | 2 | 8 |
 | [Night Swarm](../titles/010016A0252C4000/README.md) | `010016A0252C4000` | 1 | 10 |
-| [Nightmare Boy: The New Horizons of Reigns of Dreams, a Metroidvania journey with little rusty nightmares, the empire of knight final boss](../titles/01005F4009112000/README.md) | `01005F4009112000` | 2 | 8 |
+| [Nightmare Boy: The New Horizons of Reigns of Dreams, a Metroidvania journey with little rusty nightmares, the empire of knight final boss](../titles/01005F4009112000/README.md) | `01005F4009112000` | 2 | 6 |
 | [Nightmare Reaper](../titles/01005CA019E58000/README.md) | `01005CA019E58000` | 1 | 6 |
 | [Nightmare：The Lunatic](../titles/01001F302542E000/README.md) | `01001F302542E000` | 1 | 5 |
 | [Nights of Azure 2: Bride of the New Moon](../titles/0100628004BCE000/README.md) | `0100628004BCE000` | 1 | 8 |

@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A2358A849B896320` | ? | 23 | [cheats/A2358A849B896320.txt](cheats/A2358A849B896320.txt) |
+| `A2358A849B896320` | ? | 21 | [cheats/A2358A849B896320.txt](cheats/A2358A849B896320.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## A2358A849B896320
 
-<details><summary>23 cheats</summary>
+<details><summary>21 cheats</summary>
 
 - 99.999 Exp
 - Hp Part 1
@@ -22,7 +22,6 @@
 - Mp Part 2
 - Mp Part 2
 - Hp Part 2
-- Mp Part 2
 - Inf MP
 - Status MAX
 - Inf HP
@@ -34,6 +33,5 @@
 - Hp Part 1
 - Mp Part 2
 - Max HP
-- Mp Part 2
 
 </details>

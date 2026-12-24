@@ -15,7 +15,7 @@
 | `949F85FCF0608A26` | ? | 10 | [cheats/949F85FCF0608A26.txt](cheats/949F85FCF0608A26.txt) |
 | `9B710D5867004CF8` | ? | 12 | [cheats/9B710D5867004CF8.txt](cheats/9B710D5867004CF8.txt) |
 | `B3F2295C66E60D22` | ? | 110 | [cheats/B3F2295C66E60D22.txt](cheats/B3F2295C66E60D22.txt) |
-| `B8498ED0166A71C9` | ? | 138 | [cheats/B8498ED0166A71C9.txt](cheats/B8498ED0166A71C9.txt) |
+| `B8498ED0166A71C9` | ? | 132 | [cheats/B8498ED0166A71C9.txt](cheats/B8498ED0166A71C9.txt) |
 | `CD53729B7AE2D794` | ? | 39 | [cheats/CD53729B7AE2D794.txt](cheats/CD53729B7AE2D794.txt) |
 | `CE094B2B58E4D0C8` | ? | 10 | [cheats/CE094B2B58E4D0C8.txt](cheats/CE094B2B58E4D0C8.txt) |
 | `E1B2D4B711D6A248` | ? | 78 | [cheats/E1B2D4B711D6A248.txt](cheats/E1B2D4B711D6A248.txt) |
@@ -449,7 +449,7 @@ Credits: @Eiffel and @patjenova, @GBATemp
 
 ## B8498ED0166A71C9
 
-<details><summary>138 cheats</summary>
+<details><summary>132 cheats</summary>
 
 - Disable RRS Lock for Handheld (Re-enable DRS)
 - 60 FPS & VSYNC OFF
@@ -564,15 +564,12 @@ Credits: @Eiffel and @patjenova, @GBATemp
 - MIN GFX QUALITY
 - DEFAULT GFX QUALITY
 - Disable RRS Lock for Handheld (Re-enable DRS)
-- 60 FPS & VSYNC OFF
 - 60 FPS
 - 60 FPS Gameplay + 30 FPS Cutscene v1
 - 30 FPS
 - 60 FPS Gameplay + 30 FPS Cutscene v2
-- 30 FPS
 - 60 FPS Gameplay + 30 FPS Cutscene v1
 - Upscale Quality Type-0
-- Disable RRS Lock for Handheld (Re-enable DRS)
 - 60 FPS
 - 30 FPS (default)
 - 60 FPS
@@ -580,15 +577,12 @@ Credits: @Eiffel and @patjenova, @GBATemp
 - 60 FPS
 - 60 FPS
 - 60 FPS
-- 30 FPS
-- 60 FPS Gameplay + 30 FPS Cutscene v2
 - 30 FPS
 - Handheld RRS 50% (360p)
 - 60 FPS
 - 60 FPS
 - Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
 - 60 FPS
-- Handheld RRS 50% (360p)
 
 </details>
 

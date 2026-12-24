@@ -98,6 +98,3 @@
 
 [EXP 100 after battle]
 04000000 269A20A0 00000064
-
-[EXP 100 after battle ignore display]
-04000000 21954CDC 00000064

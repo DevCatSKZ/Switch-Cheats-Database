@@ -9,7 +9,7 @@
 | [Ufouria 2: The Saga](../titles/010064701E116000/README.md) | `010064701E116000` | 1 | 5 |
 | [Ugly](../titles/0100E64019EAE000/README.md) | `0100E64019EAE000` | 1 | 2 |
 | [Ultra Age](../titles/01008D4015904000/README.md) | `01008D4015904000` | 5 | 213 |
-| [Ultra Age](../titles/0100DDB015CDA000/README.md) | `0100DDB015CDA000` | 1 | 6 |
+| [Ultra Age](../titles/0100DDB015CDA000/README.md) | `0100DDB015CDA000` | 1 | 4 |
 | [Ultra Kaiju Monster Rancher](../titles/01008E0019388000/README.md) | `01008E0019388000` | 1 | 19 |
 | [Ultra Street Fighter® II: The Final Challengers](../titles/01007330027EE000/README.md) | `01007330027EE000` | 2 | 10 |
 | [Ultracore](../titles/0100E5C00DC46000/README.md) | `0100E5C00DC46000` | 1 | 8 |

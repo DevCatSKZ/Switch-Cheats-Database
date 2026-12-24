@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `965EAB9CEB8EB867` | 1.4.1 | 10 | [cheats/965EAB9CEB8EB867.txt](cheats/965EAB9CEB8EB867.txt) |
 | `CEF8A524ED1F33D8` | 1.1.33182 | 29 | [cheats/CEF8A524ED1F33D8.txt](cheats/CEF8A524ED1F33D8.txt) |
-| `02248634AB6A28C5` | 1.0.28891 | 109 | [cheats/02248634AB6A28C5.txt](cheats/02248634AB6A28C5.txt) |
+| `02248634AB6A28C5` | 1.0.28891 | 69 | [cheats/02248634AB6A28C5.txt](cheats/02248634AB6A28C5.txt) |
 | `6396EF0DE36BD908` | 1.0.28650 | 58 | [cheats/6396EF0DE36BD908.txt](cheats/6396EF0DE36BD908.txt) |
 | `CCB78A34B0605A36` | 1.0.28561 | 73 | [cheats/CCB78A34B0605A36.txt](cheats/CCB78A34B0605A36.txt) |
 | `96109F9C83B26235` | 1.0.28497 | 64 | [cheats/96109F9C83B26235.txt](cheats/96109F9C83B26235.txt) |
@@ -78,7 +78,7 @@ Credits: Crypy45
 
 Credits: opplyst & cheatslips
 
-<details><summary>109 cheats</summary>
+<details><summary>69 cheats</summary>
 
 - Master codes
 - Invincible
@@ -140,46 +140,6 @@ Credits: opplyst & cheatslips
 - Game time set to 10h
 - Others end
 - Master codes
-- Hp inf
-- Silk inf
-- Jump inf hold L1 off
-- Sub weapon & reserve liquid 99
-- No knock back
-- Frost immune
-- Air dash inf and instance use
-- Quick slash charge
-- Free to shop
-- Can change equip
-- Memory locket 10
-- Attack range x1.5
-- Attack range x2
-- Attack range x3
-- Attack range x6
-- Walk speed x1.5
-- Walk speed x2
-- Damage x2
-- Damage x4
-- Oh
-- Quill
-- Double jump
-- Wall jump
-- Charge slash
-- Drifter cloak
-- Super jump
-- Needolin
-- Grapplehook
-- Enemy list unlock
-- Have all maps locations
-- Map out all rooms
-- All teleports unlock
-- Journal page unlock
-- Complete quests
-- Flea Juggle per x5 save
-- Flea Juggle per x10 save
-- Time play slower x2
-- Time play slower x4
-- Game time set to 1h
-- Game time set to 10h
 - Restore Code (Use after unchecking any cheats below)
 - № 1. Max Shells
 - № 2. Max/Infinite Rosaries

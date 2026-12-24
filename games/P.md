@@ -16,7 +16,7 @@
 | [Panzer Dragoon: Remake](../titles/0100C6A00E94A000/README.md) | `0100C6A00E94A000` | 1 | 1 |
 | [Panzer Paladin](../titles/01004AE0108E0000/README.md) | `01004AE0108E0000` | 1 | 7 |
 | [Paper Mario™: The Origami King](../titles/0100A3900C3E2000/README.md) | `0100A3900C3E2000` | 2 | 61 |
-| [Paper Mario™: The Thousand-Year Door](../titles/0100ECD018EBE000/README.md) | `0100ECD018EBE000` | 2 | 109 |
+| [Paper Mario™: The Thousand-Year Door](../titles/0100ECD018EBE000/README.md) | `0100ECD018EBE000` | 2 | 108 |
 | [Paradise Killer](../titles/01007FB010DC8000/README.md) | `01007FB010DC8000` | 1 | 89 |
 | [Parry Nightmare](../titles/0100EFA022DD0000/README.md) | `0100EFA022DD0000` | 1 | 2 |
 | [Part Time UFO](../titles/01006B5012B32000/README.md) | `01006B5012B32000` | 1 | 2 |
@@ -26,7 +26,7 @@
 | [Paw Paw Paw](../titles/01008E2013144000/README.md) | `01008E2013144000` | 1 | 10 |
 | [Pawarumi](../titles/0100A56006CEE000/README.md) | `0100A56006CEE000` | 1 | 1 |
 | [PC Building Simulator](../titles/010072800CBE8000/README.md) | `010072800CBE8000` | 3 | 3 |
-| [PEACH BALL 閃乱カグラ](../titles/010082500350E000/README.md) | `010082500350E000` | 1 | 3 |
+| [PEACH BALL 閃乱カグラ](../titles/010082500350E000/README.md) | `010082500350E000` | 1 | 1 |
 | [Penny-Punching Princess](../titles/0100C510049E0000/README.md) | `0100C510049E0000` | 2 | 12 |
 | [Penny’s Big Breakaway](../titles/0100CA901AA9C000/README.md) | `0100CA901AA9C000` | 1 | 2 |
 | [Pepper Grinder](../titles/0100B98019068000/README.md) | `0100B98019068000` | 2 | 9 |
@@ -36,7 +36,7 @@
 | [Persona 3 Portable](../titles/0100DCD01525A000/README.md) | `0100DCD01525A000` | 2 | 93 |
 | [Persona 4 Golden](../titles/010062B01525C000/README.md) | `010062B01525C000` | 3 | 95 |
 | [Persona 5 Royal](../titles/01005CA01580E000/README.md) | `01005CA01580E000` | 2 | 144 |
-| [Persona 5 Royal (Asia)](../titles/01004B10157F2000/README.md) | `01004B10157F2000` | 2 | 90 |
+| [Persona 5 Royal (Asia)](../titles/01004B10157F2000/README.md) | `01004B10157F2000` | 2 | 49 |
 | [Persona 5 Tactica](../titles/010087701B092000/README.md) | `010087701B092000` | 1 | 17 |
 | [Persona® 5 Strikers](../titles/0100801011C3E000/README.md) | `0100801011C3E000` | 1 | 21 |
 | [Petit Petit Petit](../titles/01003F901A0CA000/README.md) | `01003F901A0CA000` | 1 | 18 |
@@ -82,15 +82,15 @@
 | [Pokémon FireRed (English Version)](../titles/0100554023408000/README.md) | `0100554023408000` | 1 | 32 |
 | [Pokémon FireRed (Italian Version)](../titles/010092302342A000/README.md) | `010092302342A000` | 1 | 19 |
 | [Pokémon Leaf Green (English Version)](../titles/010034D02340E000/README.md) | `010034D02340E000` | 1 | 166 |
-| [Pokémon Legends: Arceus](../titles/01001F5010DFA000/README.md) | `01001F5010DFA000` | 5 | 491 |
-| [Pokémon Legends: Z-A](../titles/0100F43008C44000/README.md) | `0100F43008C44000` | 6 | 7,297 |
+| [Pokémon Legends: Arceus](../titles/01001F5010DFA000/README.md) | `01001F5010DFA000` | 5 | 488 |
+| [Pokémon Legends: Z-A](../titles/0100F43008C44000/README.md) | `0100F43008C44000` | 6 | 7,287 |
 | [Pokémon Mystery Dungeon™: Rescue Team DX](../titles/01003D200BAA2000/README.md) | `01003D200BAA2000` | 2 | 101 |
 | [Pokémon Pokopia](../titles/0400A3A01EE4C000/README.md) | `0400A3A01EE4C000` | 1 | 11 |
-| [Pokémon Scarlet](../titles/0100A3D008C5C000/README.md) | `0100A3D008C5C000` | 12 | 8,042 |
-| [Pokémon Shield](../titles/01008DB008C2C000/README.md) | `01008DB008C2C000` | 10 | 1,478 |
+| [Pokémon Scarlet](../titles/0100A3D008C5C000/README.md) | `0100A3D008C5C000` | 12 | 8,039 |
+| [Pokémon Shield](../titles/01008DB008C2C000/README.md) | `01008DB008C2C000` | 10 | 1,462 |
 | [Pokémon Shining Pearl](../titles/010018E011D92000/README.md) | `010018E011D92000` | 7 | 745 |
-| [Pokémon Sword](../titles/0100ABF008968000/README.md) | `0100ABF008968000` | 9 | 2,211 |
-| [Pokémon Violet](../titles/01008F6008C5E000/README.md) | `01008F6008C5E000` | 12 | 7,507 |
+| [Pokémon Sword](../titles/0100ABF008968000/README.md) | `0100ABF008968000` | 9 | 2,196 |
+| [Pokémon Violet](../titles/01008F6008C5E000/README.md) | `01008F6008C5E000` | 12 | 7,505 |
 | [Pokémon™: Let’s Go, Eevee!](../titles/0100187003A36000/README.md) | `0100187003A36000` | 3 | 82 |
 | [Pokémon™: Let’s Go, Pikachu!](../titles/010003F003A34000/README.md) | `010003F003A34000` | 3 | 83 |
 | [Polandball: Can Into Space](../titles/0100A3500B4EC000/README.md) | `0100A3500B4EC000` | 1 | 3 |

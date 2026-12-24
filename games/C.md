@@ -23,7 +23,7 @@
 | [Caravan SandWitch](../titles/0100D5801E904000/README.md) | `0100D5801E904000` | 1 | 2 |
 | [Card-en-Ciel Nintendo Switch 2 Edition](../titles/0100E6B01BD3A000/README.md) | `0100E6B01BD3A000` | 1 | 4 |
 | [CARRION](../titles/0100B1600E9AE000/README.md) | `0100B1600E9AE000` | 1 | 2 |
-| [Cars 3: Driven to Win](../titles/0100744001588000/README.md) | `0100744001588000` | 1 | 3 |
+| [Cars 3: Driven to Win](../titles/0100744001588000/README.md) | `0100744001588000` | 1 | 1 |
 | [Cars 3: Driven to Win](../titles/01008D1001512000/README.md) | `01008D1001512000` | 1 | 4 |
 | [Cartoon Network: Battle Crashers](../titles/0100085003A2A000/README.md) | `0100085003A2A000` | 1 | 4 |
 | [Cartoon Network: Battle Crashers](../titles/010010B003A26000/README.md) | `010010B003A26000` | 1 | 4 |
@@ -62,7 +62,7 @@
 | [Chained Beasts](../titles/0100B04026946800/README.md) | `0100B04026946800` | 1 | 34 |
 | [Chained Echoes](../titles/0100C510166F0000/README.md) | `0100C510166F0000` | 6 | 93 |
 | [CHAOS CODE -NEW SIGN OF CATASTROPHE-](../titles/01007600115CE000/README.md) | `01007600115CE000` | 1 | 3 |
-| [Chasm](../titles/0100DE200C350000/README.md) | `0100DE200C350000` | 1 | 23 |
+| [Chasm](../titles/0100DE200C350000/README.md) | `0100DE200C350000` | 1 | 21 |
 | [Chenso Club](../titles/0100276018002000/README.md) | `0100276018002000` | 1 | 18 |
 | [Chernobylite Complete Edition](../titles/01000AB01F9C0000/README.md) | `01000AB01F9C0000` | 1 | 7 |
 | [Child of Light® Ultimate Edition](../titles/01007D000AD8A000/README.md) | `01007D000AD8A000` | 1 | 13 |
@@ -119,7 +119,7 @@
 | [Copperbell](../titles/0100C5A0115C4000/README.md) | `0100C5A0115C4000` | 1 | 3 |
 | [Core Keeper](../titles/010070201D1BA000/README.md) | `010070201D1BA000` | 3 | 11 |
 | [Cosmic Star Heroine](../titles/010067C00A776000/README.md) | `010067C00A776000` | 1 | 7 |
-| [Cotton Reboot! (JP)](../titles/01003DD00F94A000/README.md) | `01003DD00F94A000` | 1 | 7 |
+| [Cotton Reboot! (JP)](../titles/01003DD00F94A000/README.md) | `01003DD00F94A000` | 1 | 5 |
 | [Counter Crossline: Crime War](../titles/010041E01949A000/README.md) | `010041E01949A000` | 1 | 3 |
 | [Crash Bandicoot N Sane Trilogy](../titles/0100D1B006744000/README.md) | `0100D1B006744000` | 1 | 14 |
 | [Crash Bandicoot™ 4: It’s About Time](../titles/010073401175E000/README.md) | `010073401175E000` | 3 | 211 |
@@ -163,7 +163,7 @@
 | [Cuisineer](../titles/010087E01FCD6000/README.md) | `010087E01FCD6000` | 1 | 8 |
 | [Culdcept BEGINS](../titles/01004F4024504000/README.md) | `01004F4024504000` | 1 | 9 |
 | [Cult of the Lamb](../titles/01002E7016C46000/README.md) | `01002E7016C46000` | 18 | 1,163 |
-| [Cuphead](../titles/0100A5C00D162000/README.md) | `0100A5C00D162000` | 6 | 89 |
+| [Cuphead](../titles/0100A5C00D162000/README.md) | `0100A5C00D162000` | 6 | 87 |
 | [Curse of the Dead Gods](../titles/0100D4A0118EA000/README.md) | `0100D4A0118EA000` | 2 | 4 |
 | [Curse of the Sea Rats](../titles/0100B970138FA000/README.md) | `0100B970138FA000` | 1 | 9 |
 | [Cursed Castilla](../titles/0100ED700B376000/README.md) | `0100ED700B376000` | 1 | 8 |

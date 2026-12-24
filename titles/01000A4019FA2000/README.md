@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0AC3416B1906BE85` | ? | 4 | [cheats/0AC3416B1906BE85.txt](cheats/0AC3416B1906BE85.txt) |
+| `0AC3416B1906BE85` | ? | 2 | [cheats/0AC3416B1906BE85.txt](cheats/0AC3416B1906BE85.txt) |
 | `5391D7D51021C26B` | ? | 10 | [cheats/5391D7D51021C26B.txt](cheats/5391D7D51021C26B.txt) |
 | `BC4FA431DE1A3600` | ? | 30 | [cheats/BC4FA431DE1A3600.txt](cheats/BC4FA431DE1A3600.txt) |
 | `C7152DA887A736DE` | ? | 10 | [cheats/C7152DA887A736DE.txt](cheats/C7152DA887A736DE.txt) |
@@ -13,10 +13,8 @@
 
 ## 0AC3416B1906BE85
 
-<details><summary>4 cheats</summary>
+<details><summary>2 cheats</summary>
 
-- ez obj
-- ez obj off
 - ez obj
 - ez obj off
 

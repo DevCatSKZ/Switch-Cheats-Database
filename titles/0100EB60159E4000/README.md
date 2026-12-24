@@ -7,7 +7,7 @@
 | `7B0A450883BA2321` | 3.2.000 | 14 | [cheats/7B0A450883BA2321.txt](cheats/7B0A450883BA2321.txt) |
 | `0CBD71E6D09C0C3E` | 1.1.005 | 12 | [cheats/0CBD71E6D09C0C3E.txt](cheats/0CBD71E6D09C0C3E.txt) |
 | `38118245F23B2522` | ? | 2 | [cheats/38118245F23B2522.txt](cheats/38118245F23B2522.txt) |
-| `9E47489DDAFA3530` | ? | 103 | [cheats/9E47489DDAFA3530.txt](cheats/9E47489DDAFA3530.txt) |
+| `9E47489DDAFA3530` | ? | 101 | [cheats/9E47489DDAFA3530.txt](cheats/9E47489DDAFA3530.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -66,7 +66,7 @@ Credits: Deadqool
 
 ## 9E47489DDAFA3530
 
-<details><summary>103 cheats</summary>
+<details><summary>101 cheats</summary>
 
 - 60 FPS
 - 30 FPS
@@ -154,11 +154,9 @@ Credits: Deadqool
 - Default 60 FPS
 - 60 FPS
 - 60 FPS
-- 60 FPS
 - Default 60 FPS
 - 60 FPS
 - Default 30 FPS
-- 60 FPS v2
 - 60 FPS
 - 60 FPS
 - 60 FPS

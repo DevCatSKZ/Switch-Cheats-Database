@@ -50,7 +50,7 @@
 | [Ghosts 'n Goblins Resurrection](../titles/0100D6200F2BA000/README.md) | `0100D6200F2BA000` | 2 | 38 |
 | [Ghoulboy](../titles/0100A9500C606000/README.md) | `0100A9500C606000` | 3 | 10 |
 | [GhoulBoy (グールボーイ)](../titles/0100C9D00C8E2000/README.md) | `0100C9D00C8E2000` | 1 | 4 |
-| [Giana Sisters: Twisted Dreams - Owltimate Edition](../titles/01003830092B8000/README.md) | `01003830092B8000` | 1 | 2 |
+| [Giana Sisters: Twisted Dreams - Owltimate Edition](../titles/01003830092B8000/README.md) | `01003830092B8000` | 1 | 1 |
 | [GIGA WRECKER ALT.](../titles/010045F00BFC2000/README.md) | `010045F00BFC2000` | 2 | 6 |
 | [GIGA WRECKER ALT.](../titles/0100A4900EDDE000/README.md) | `0100A4900EDDE000` | 1 | 5 |
 | [GigaBash](../titles/010067301335A000/README.md) | `010067301335A000` | 6 | 20 |
@@ -120,7 +120,7 @@
 | [GRIME II](../titles/010003402954C000/README.md) | `010003402954C000` | 1 | 6 |
 | [GrimGrimoire OnceMore](../titles/0100189018E56000/README.md) | `0100189018E56000` | 1 | 4 |
 | [Grimvalor](../titles/01001C700F518000/README.md) | `01001C700F518000` | 1 | 6 |
-| [Grindstone](../titles/0100538012496000/README.md) | `0100538012496000` | 1 | 13 |
+| [Grindstone](../titles/0100538012496000/README.md) | `0100538012496000` | 1 | 11 |
 | [Grit and Valor - 1949](../titles/01006DC020A08000/README.md) | `01006DC020A08000` | 1 | 3 |
 | [Grood](../titles/01005240121F2000/README.md) | `01005240121F2000` | 1 | 1 |
 | [GROOVE COASTER WAI WAI PARTY!!!!](../titles/0100EB500D92E000/README.md) | `0100EB500D92E000` | 3 | 17 |

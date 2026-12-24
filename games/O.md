@@ -39,7 +39,7 @@
 | [One More Gate : A Wakfu Legend Complete Edition](../titles/0100DAA01B108000/README.md) | `0100DAA01B108000` | 1 | 8 |
 | [ONE PIECE ODYSSEY Deluxe Edition](../titles/0100D9601A994000/README.md) | `0100D9601A994000` | 1 | 133 |
 | [ONE PIECE Unlimited World Red Deluxe Edition](../titles/0100574002AF4000/README.md) | `0100574002AF4000` | 1 | 28 |
-| [ONE PIECE 海賊無双4 Nintendo Switch 2 Edition](../titles/010089C00DA6A000/README.md) | `010089C00DA6A000` | 3 | 42 |
+| [ONE PIECE 海賊無双4 Nintendo Switch 2 Edition](../titles/010089C00DA6A000/README.md) | `010089C00DA6A000` | 3 | 40 |
 | [ONE PIECE: PIRATE WARRIORS 3 - Deluxe Edition](../titles/0100774009CF6000/README.md) | `0100774009CF6000` | 1 | 16 |
 | [ONE PIECE: PIRATE WARRIORS 4](../titles/01008FE00E2F6000/README.md) | `01008FE00E2F6000` | 10 | 149 |
 | [ONE PIECE: PIRATE WARRIORS 4](../titles/0100BA400E2F4000/README.md) | `0100BA400E2F4000` | 2 | 20 |
@@ -50,7 +50,7 @@
 | [Onigo Hunter](../titles/0100D0001B5FC000/README.md) | `0100D0001B5FC000` | 1 | 30 |
 | [Onimusha 2: Samurai's Destiny](../titles/01008FD01FD42000/README.md) | `01008FD01FD42000` | 1 | 91 |
 | [Onimusha: Warlords](../titles/0100416008A12000/README.md) | `0100416008A12000` | 2 | 19 |
-| [ONINAKI](../titles/01001AF00CE54000/README.md) | `01001AF00CE54000` | 3 | 69 |
+| [ONINAKI](../titles/01001AF00CE54000/README.md) | `01001AF00CE54000` | 3 | 55 |
 | [Onion Force](../titles/0100E37012E08000/README.md) | `0100E37012E08000` | 1 | 4 |
 | [Ooblets](../titles/0100BA101712A000/README.md) | `0100BA101712A000` | 1 | 31 |
 | [Operation Hardcore](../titles/010039C00A45C000/README.md) | `010039C00A45C000` | 1 | 5 |

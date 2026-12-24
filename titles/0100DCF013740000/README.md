@@ -4,17 +4,16 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `96637D97114249AE` | ? | 4 | [cheats/96637D97114249AE.txt](cheats/96637D97114249AE.txt) |
+| `96637D97114249AE` | ? | 3 | [cheats/96637D97114249AE.txt](cheats/96637D97114249AE.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 96637D97114249AE
 
-<details><summary>4 cheats</summary>
+<details><summary>3 cheats</summary>
 
 - 1p invincible
 - hit range normal
 - hit range 1.25x
-- 1p invincible
 
 </details>

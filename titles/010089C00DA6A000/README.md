@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `20AFAC2934B74A51` | ? | 2 | [cheats/20AFAC2934B74A51.txt](cheats/20AFAC2934B74A51.txt) |
-| `43DF498AFEDEE217` | ? | 35 | [cheats/43DF498AFEDEE217.txt](cheats/43DF498AFEDEE217.txt) |
+| `43DF498AFEDEE217` | ? | 33 | [cheats/43DF498AFEDEE217.txt](cheats/43DF498AFEDEE217.txt) |
 | `F9D1ECEBB1F2D952` | ? | 5 | [cheats/F9D1ECEBB1F2D952.txt](cheats/F9D1ECEBB1F2D952.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -21,7 +21,7 @@
 
 ## 43DF498AFEDEE217
 
-<details><summary>35 cheats</summary>
+<details><summary>33 cheats</summary>
 
 - Berry does not diminish
 - Berry 999,999,999
@@ -55,8 +55,6 @@
 - hit range 8x all characts
 - hit range 31x all characts
 - hit distance reduction
-- Invincible
-- Invincible
 - speed game 2x
 
 </details>

@@ -8,7 +8,7 @@
   {
    "id": "05DE5A7F20BD1532",
    "version": "1.0.0",
-   "cheats": 47,
+   "cheats": 45,
    "credits": "ake0908",
    "names": [
     "Max Money",
@@ -55,9 +55,7 @@
     "max when use item on",
     "max when use item off",
     "max when use money on",
-    "max when use money off",
-    "Bloody Shield Count",
-    "Bloody Shield Count"
+    "max when use money off"
    ]
   },
   {

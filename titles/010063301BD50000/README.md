@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `80783B69AA4A8EA1` | 1.1.2 | 21 | [cheats/80783B69AA4A8EA1.txt](cheats/80783B69AA4A8EA1.txt) |
+| `80783B69AA4A8EA1` | 1.1.2 | 19 | [cheats/80783B69AA4A8EA1.txt](cheats/80783B69AA4A8EA1.txt) |
 | `5A2559C560181E0E` | 1.0.3 | 8 | [cheats/5A2559C560181E0E.txt](cheats/5A2559C560181E0E.txt) |
 | `7CA99E80658A4F76` | 1.0.3 | 42 | [cheats/7CA99E80658A4F76.txt](cheats/7CA99E80658A4F76.txt) |
 | `6050E1FB69FF6473` | 1.0.2 | 29 | [cheats/6050E1FB69FF6473.txt](cheats/6050E1FB69FF6473.txt) |
@@ -16,7 +16,7 @@
 
 Credits: SRW ALL
 
-<details><summary>21 cheats</summary>
+<details><summary>19 cheats</summary>
 
 - 合計ターン数 0
 - 合計クレジット
@@ -37,8 +37,6 @@ Credits: SRW ALL
 - クレジット最大獲得（戦闘後にメカを倒す）
 - 最高スコア(戦闘後任意のメカを倒す)
 - Original Code by ネオ•グランゾン
-- Inf.MxP(休憩)
-- 全員SP最大(ステージ上)
 
 </details>
 

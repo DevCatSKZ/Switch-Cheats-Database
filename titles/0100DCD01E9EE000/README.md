@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `E5B50F82E777550B` | ? | 14 | [cheats/E5B50F82E777550B.txt](cheats/E5B50F82E777550B.txt) |
+| `E5B50F82E777550B` | ? | 13 | [cheats/E5B50F82E777550B.txt](cheats/E5B50F82E777550B.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## E5B50F82E777550B
 
-<details><summary>14 cheats</summary>
+<details><summary>13 cheats</summary>
 
 - No Battle on Touch Enemy ZL to Battle
 - HP 999 in Battle
@@ -25,6 +25,5 @@
 - Attack 255 in Battle
 - Attack Defense 255 in Battle
 - EXP 100 after battle
-- EXP 100 after battle ignore display
 
 </details>

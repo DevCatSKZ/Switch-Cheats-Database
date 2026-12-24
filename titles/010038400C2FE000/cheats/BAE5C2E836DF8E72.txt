@@ -126,9 +126,6 @@
 04000000 0034F8C4 42000000
 20000000
 
-[300 Opals/Rainbow Scales]
-04000000 0036BEC0 0000012C
-
 [3DS: 3196-7934]
 
 [Unlock Second Boomerang + Wheel]

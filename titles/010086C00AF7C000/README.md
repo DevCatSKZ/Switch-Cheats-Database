@@ -5,15 +5,15 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C7DAB27F22ACD2ED` | 2.2.0 | 27 | [cheats/C7DAB27F22ACD2ED.txt](cheats/C7DAB27F22ACD2ED.txt) |
-| `994C5FA1497445FF` | 1.8.0 | 14 | [cheats/994C5FA1497445FF.txt](cheats/994C5FA1497445FF.txt) |
+| `994C5FA1497445FF` | 1.8.0 | 8 | [cheats/994C5FA1497445FF.txt](cheats/994C5FA1497445FF.txt) |
 | `0D5772548B8E6D08` | 1.3.0 | 14 | [cheats/0D5772548B8E6D08.txt](cheats/0D5772548B8E6D08.txt) |
 | `6D79FE2D5451B8C6` | 1.2.0 | 14 | [cheats/6D79FE2D5451B8C6.txt](cheats/6D79FE2D5451B8C6.txt) |
 | `20FD1A80A9C3985D` | 1.1.0 | 12 | [cheats/20FD1A80A9C3985D.txt](cheats/20FD1A80A9C3985D.txt) |
-| `042A9D9EEBC14B3C` | ? | 18 | [cheats/042A9D9EEBC14B3C.txt](cheats/042A9D9EEBC14B3C.txt) |
+| `042A9D9EEBC14B3C` | ? | 10 | [cheats/042A9D9EEBC14B3C.txt](cheats/042A9D9EEBC14B3C.txt) |
 | `91DD8DA34FC975FD` | ? | 21 | [cheats/91DD8DA34FC975FD.txt](cheats/91DD8DA34FC975FD.txt) |
 | `93706FD3B59F1513` | ? | 14 | [cheats/93706FD3B59F1513.txt](cheats/93706FD3B59F1513.txt) |
 | `C65B6C18D3DE5189` | ? | 28 | [cheats/C65B6C18D3DE5189.txt](cheats/C65B6C18D3DE5189.txt) |
-| `DCFCCD795D18F3F9` | ? | 18 | [cheats/DCFCCD795D18F3F9.txt](cheats/DCFCCD795D18F3F9.txt) |
+| `DCFCCD795D18F3F9` | ? | 10 | [cheats/DCFCCD795D18F3F9.txt](cheats/DCFCCD795D18F3F9.txt) |
 | `F014C53D501D35CF` | ? | 3 | [cheats/F014C53D501D35CF.txt](cheats/F014C53D501D35CF.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -54,7 +54,7 @@
 
 ## 994C5FA1497445FF (v1.8.0)
 
-<details><summary>14 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - Money 9999999
 - Gasha Point 9999
@@ -64,12 +64,6 @@
 - The Soul of Youkai (Red) x99 (1st)
 - The Soul of Youkai (Gold) x99 (1st)
 - Special Souls x999 (1st)
-- Special Souls x999 (1st)
-- The Soul of Youkai (Gold) x99 (1st)
-- Food and Tools x99 (1st)
-- Food and Tools x99 (1st)
-- Special Souls x999 (1st)
-- The Soul of Youkai (Gold) x99 (1st)
 
 </details>
 
@@ -136,7 +130,7 @@
 
 ## 042A9D9EEBC14B3C
 
-<details><summary>18 cheats</summary>
+<details><summary>10 cheats</summary>
 
 - Money 9999999
 - Gasha Point 9999
@@ -148,14 +142,6 @@
 - The Soul of Youkai (Gold) x99 (1st)
 - Special Souls x999 (1st)
 - B button Super Dash
-- The Soul of Youkai (Gold) x99 (1st)
-- Special Souls x999 (1st)
-- Equipped x99 (1st)
-- Food and Tools x99 (1st)
-- Equipped x99 (1st)
-- Food and Tools x99 (1st)
-- Special Souls x999 (1st)
-- The Soul of Youkai (Gold) x99 (1st)
 
 </details>
 
@@ -245,7 +231,7 @@
 
 ## DCFCCD795D18F3F9
 
-<details><summary>18 cheats</summary>
+<details><summary>10 cheats</summary>
 
 - Money 9999999
 - Gasha Point 9999
@@ -257,14 +243,6 @@
 - The Soul of Youkai (Gold) x99 (1st)
 - Special Souls x999 (1st)
 - B button Super Dash
-- Equipped x99 (1st)
-- Special Souls x999 (1st)
-- Food and Tools x99 (1st)
-- The Soul of Youkai (Gold) x99 (1st)
-- Equipped x99 (1st)
-- Food and Tools x99 (1st)
-- Special Souls x999 (1st)
-- The Soul of Youkai (Gold) x99 (1st)
 
 </details>
 

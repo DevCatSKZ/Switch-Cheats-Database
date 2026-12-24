@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `33463E11899166BB` | 1.0.0 | 210 | [cheats/33463E11899166BB.txt](cheats/33463E11899166BB.txt) |
+| `33463E11899166BB` | 1.0.0 | 202 | [cheats/33463E11899166BB.txt](cheats/33463E11899166BB.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 33463E11899166BB (v1.0.0)
 
-<details><summary>210 cheats</summary>
+<details><summary>202 cheats</summary>
 
 - 4x Yen
 - 8x Yen
@@ -155,7 +155,6 @@
 - Middle Character Infinite Health and EP Gamerjin dsrules
 - Bottom Character Infinite Health and EP Gamerjin dsrules
 - Aoi HP 9999 out battle dsrules no se si son de este juego
-- Kiria Stats 255 out battle
 - Inf Master Seals Ichisuke
 - 99 Detritus
 - 99 Macca Converter
@@ -167,16 +166,12 @@
 - Touma Stage Rank 20 activate the cheat and go into battle
 - Kiria Stage Rank 20 activate the cheat and go into battle
 - ITSUKI RESISTANCE dsrules Gamerjin
-- TOUMA RESISTANCE
-- Kiria Stats 255 out battle
 - Itens infinitos em batalha (Desativar)
 - Kiria Stats 255 fora de batalha
 - todo item com manequim
-- TOUMA RESISTANCE
 - 8x incenso
 - INCENSOS
 - Inf todos os níveis Star Prestige
-- INCENSOS
 - Infinite Yen
 - Items 0 X
 - Todos os trajes de personagem com traje de Splash Resort
@@ -196,7 +191,6 @@
 - SP 30x
 - 2x incenso
 - 4x incenso
-- 8x incenso
 - 99 marcos
 - Super Skill Book (Ativar)
 - Super Skill Book (Desativar)
@@ -212,10 +206,8 @@
 - Kiria HP 9999 fora de batalha
 - Kiria EP 999 fora de batalha
 - Selos Mestre de Inf
-- Inf todos os níveis Star Prestige
 - Todas as fantasias
 - Todas as fantasias de personagens sem traje Splash Resort
-- Todos os trajes de personagem com traje de Splash Resort
 - 16 times of experience
 - Aoi Statistics 255 out of battle
 - Inf Master Stamps

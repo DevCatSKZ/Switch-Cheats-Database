@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `A16802625E7826BF` | 1.3.2 | 211 | [cheats/A16802625E7826BF.txt](cheats/A16802625E7826BF.txt) |
-| `DBDDD13845ACD2BD` | 1.3.1 | 64 | [cheats/DBDDD13845ACD2BD.txt](cheats/DBDDD13845ACD2BD.txt) |
+| `DBDDD13845ACD2BD` | 1.3.1 | 63 | [cheats/DBDDD13845ACD2BD.txt](cheats/DBDDD13845ACD2BD.txt) |
 | `3518BF2EAD557FE6` | 1.3.0 | 412 | [cheats/3518BF2EAD557FE6.txt](cheats/3518BF2EAD557FE6.txt) |
-| `BDD027F80FAB4EF4` | 1.1.0 | 163 | [cheats/BDD027F80FAB4EF4.txt](cheats/BDD027F80FAB4EF4.txt) |
+| `BDD027F80FAB4EF4` | 1.1.0 | 148 | [cheats/BDD027F80FAB4EF4.txt](cheats/BDD027F80FAB4EF4.txt) |
 | `B56CA071216570E8` | 1.0.0 | 147 | [cheats/B56CA071216570E8.txt](cheats/B56CA071216570E8.txt) |
 | `116A8E9D8DE993B7` | ? | 27 | [cheats/116A8E9D8DE993B7.txt](cheats/116A8E9D8DE993B7.txt) |
 | `42481AFD45D3D4F1` | ? | 101 | [cheats/42481AFD45D3D4F1.txt](cheats/42481AFD45D3D4F1.txt) |
@@ -237,7 +237,7 @@
 
 ## DBDDD13845ACD2BD (v1.3.1)
 
-<details><summary>64 cheats</summary>
+<details><summary>63 cheats</summary>
 
 - Default Gender (v1.3.1)
 - Eggs Hatch Faster (v1.3.1)
@@ -302,7 +302,6 @@
 - Always Sassy Nature (v1.3.1)
 - Serious Nature (v1.3.1)
 - Timid Nature (v1.3.1)
-- Bashful Nature (v1.3.1)
 
 </details>
 
@@ -727,7 +726,7 @@
 
 ## BDD027F80FAB4EF4 (v1.1.0)
 
-<details><summary>163 cheats</summary>
+<details><summary>148 cheats</summary>
 
 - (v1.1.0) Always "Best" Rated Attack IV Wild/Egg/Fossil Pokemon
 - (v1.1.0) Always "Best" Rated Special Defense IV Wild/Egg/Fossil Pokemon
@@ -875,23 +874,8 @@
 - Select Litten
 - Select Popplio
 - Encounter Selected Pokemon (Hold R)
-- (v1.1.0) Set PokeDollars to 8,888,800
-- (v1.1.0) Set Watts to 8,888,800
-- (v1.1.0) Set BP (Battle Points) to 8,800
-- (v1.1.0) Catch Rate set to 100% Capture
-- (v1.1.0) Eggs Hatch Faster
-- (v1.1.0) Nursey Staff Always Have an Egg
-- (v1.1.0) Always Star Shiny Wild/Egg/Fossil Pokemon
-- (v1.1.0) Always All "Best" Rated IVs Wild/Egg/Fossil Pokemon
-- (v1.1.0) Always 4 "Best" Rated IVs (w/0 ATK) Wild/Egg/Fossil Pokemon
-- (v1.1.0) Always 4 "Best" Rated IVs (w/0 Spe) Wild/Egg/Fossil Pokemon
-- (v1.1.0) Always 4 "Best" Rated IVs (w/0 ATK & Spe) Wild/Egg/Fossil Pokemon
-- (v1.1.0) Active Purple Beam at Non-Active Den (Hold R)
-- (v1.1.0) Deactivate Beam at Den (Hold L)
-- (v1.1.0) Always All "Best" Rated IVs Raid Pokemon
 - (v1.1.0) Always 4 "Best" Rated IVs (w/0 ATK) Raid Pokemon
 - (v1.1.0) Always 4 "Best" Rated IVs (w/0 Spe) Raid Pokemon
-- (v1.1.0) Always 4 "Best" Rated IVs (w/0 ATK & Spe) Raid Pokemon
 
 </details>
 

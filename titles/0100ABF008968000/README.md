@@ -4,15 +4,15 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A3B75BCD3311385A` | 1.3.2 | 170 | [cheats/A3B75BCD3311385A.txt](cheats/A3B75BCD3311385A.txt) |
+| `A3B75BCD3311385A` | 1.3.2 | 169 | [cheats/A3B75BCD3311385A.txt](cheats/A3B75BCD3311385A.txt) |
 | `4628A512B1D93D37` | 1.3.1 | 89 | [cheats/4628A512B1D93D37.txt](cheats/4628A512B1D93D37.txt) |
 | `479BD2B581F4BC6A` | 1.3.0 | 423 | [cheats/479BD2B581F4BC6A.txt](cheats/479BD2B581F4BC6A.txt) |
 | `490648316CC1CCDC` | 1.1.0 | 276 | [cheats/490648316CC1CCDC.txt](cheats/490648316CC1CCDC.txt) |
-| `8DAFEDBB5BE81C2C` | 1.0.0 | 356 | [cheats/8DAFEDBB5BE81C2C.txt](cheats/8DAFEDBB5BE81C2C.txt) |
+| `8DAFEDBB5BE81C2C` | 1.0.0 | 344 | [cheats/8DAFEDBB5BE81C2C.txt](cheats/8DAFEDBB5BE81C2C.txt) |
 | `0123456789ABCDEF` | ? | 77 | [cheats/0123456789ABCDEF.txt](cheats/0123456789ABCDEF.txt) |
 | `157ABFB96262AEB9` | ? | 263 | [cheats/157ABFB96262AEB9.txt](cheats/157ABFB96262AEB9.txt) |
 | `5A7EEBF172343616` | ? | 295 | [cheats/5A7EEBF172343616.txt](cheats/5A7EEBF172343616.txt) |
-| `9D2DB721A9894075` | ? | 262 | [cheats/9D2DB721A9894075.txt](cheats/9D2DB721A9894075.txt) |
+| `9D2DB721A9894075` | ? | 260 | [cheats/9D2DB721A9894075.txt](cheats/9D2DB721A9894075.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -20,7 +20,7 @@
 
 Credits: Original cheats by members of the Nintendo Switch cheat community, primarily Eiffel2018, AnalogMan, TomSwitch, CrazyP, SkyQueen, ZiT, and other contributors. Compiled, cleaned, and organized from multiple public sources.
 
-<details><summary>170 cheats</summary>
+<details><summary>169 cheats</summary>
 
 - 01\# Shiny Pokemon (Square:HOLD R Star:HOLD ZR)
 - 02\# PP is not reduced
@@ -179,7 +179,6 @@ Credits: Original cheats by members of the Nintendo Switch cheat community, prim
 - Enable IV Judge (off)
 - 20\# Items are not reduced
 - Items are not reduced (off)
-- 31\# All Key items
 - Pokemon Slot 1 999 HP
 - Pokemon Slot 2 999 HP
 - Pokemon Slot 3 999 HP
@@ -1014,7 +1013,7 @@ Credits: Th3Alic3
 
 Credits: TritochUK
 
-<details><summary>356 cheats</summary>
+<details><summary>344 cheats</summary>
 
 - Max Money
 - Max Watts
@@ -1360,18 +1359,6 @@ Credits: TritochUK
 - 29\# All treasure Items x999
 - 30\# All Ingredients x1
 - 31\# All Key items
-- Pokemon Slot 1 999 HP
-- Pokemon Slot 2 999 HP
-- Pokemon Slot 3 999 HP
-- Pokemon Slot 4 999 HP
-- Pokemon Slot 5 999 HP
-- Pokemon Slot 6 999 HP
-- Pokemon Slot 1 Infinite PP
-- Pokemon Slot 2 Infinite PP
-- Pokemon Slot 3 Infinite PP
-- Pokemon Slot 4 Infinite PP
-- Pokemon Slot 5 Infinite PP
-- Pokemon Slot 6 Infinite PP
 
 </details>
 
@@ -2039,7 +2026,7 @@ Credits: I did not make this
 
 Credits: (no tested) place or rename .txt file in sxos/titles/0100ABF008968000/cheats/   or atmospshere/contents/0100ABF008968000/cheats/ to 9d2db721a9894075.txt 
 
-<details><summary>262 cheats</summary>
+<details><summary>260 cheats</summary>
 
 - (v1.1.1) Set PokeDollars to 8,888,800
 - (v1.1.1) Set Watts to 8,888,800
@@ -2143,7 +2130,6 @@ Credits: (no tested) place or rename .txt file in sxos/titles/0100ABF008968000/c
 - 11\# EXP x2
 - 21\# Pokemon Slot 3 999 HP
 - v1.1.0 Always Encounter: Cosmog
-- Hidden Ability (Hold R)
 - (V1.1.1) ALWAYS FEMALE WILD/EGG/FOSSIL POKEMON
 - v1.1.0 Always Encounter: Kyurem (Blue)
 - 07\# Static Money
@@ -2185,7 +2171,6 @@ Credits: (no tested) place or rename .txt file in sxos/titles/0100ABF008968000/c
 - v1.1.0 Always Encounter: Marshadow
 - (v1.1.0) Always Calm Nature Wild/Egg/Fossil Pokemon
 - 20000000\[(v1.1.1) Always Female Wild/Egg/Fossil Pokemon
-- (v1.1.1) Always Female Wild/Egg/Fossil Pokemon
 - 01\# Shiny Pokemon (Square:HOLD R Star:HOLD ZR)
 - 02\# PP is not reduced
 - PP is not reduced (off)

@@ -8,7 +8,7 @@
   {
    "id": "6D5DB3434CCF63F2",
    "version": "1.0.3",
-   "cheats": 53,
+   "cheats": 52,
    "credits": null,
    "names": [
     "money",
@@ -62,8 +62,7 @@
     "MIN GFX QUALITY",
     "DEFAULT GFX QUALITY",
     "hit range3x",
-    "* Inf Range Weapons",
-    "60 FPS"
+    "* Inf Range Weapons"
    ]
   }
  ]

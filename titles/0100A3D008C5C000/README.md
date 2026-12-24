@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `421C5411B487EB4D` | 3.0.1/4.0.0 | 396 | [cheats/421C5411B487EB4D.txt](cheats/421C5411B487EB4D.txt) |
+| `421C5411B487EB4D` | 3.0.1/4.0.0 | 394 | [cheats/421C5411B487EB4D.txt](cheats/421C5411B487EB4D.txt) |
 | `C01884F294C053C4` | 3.0.0 | 511 | [cheats/C01884F294C053C4.txt](cheats/C01884F294C053C4.txt) |
 | `C0D85FF5B8C86436` | 2.0.2 | 673 | [cheats/C0D85FF5B8C86436.txt](cheats/C0D85FF5B8C86436.txt) |
 | `5E6184BF537537E9` | 2.0.1 | 697 | [cheats/5E6184BF537537E9.txt](cheats/5E6184BF537537E9.txt) |
@@ -13,7 +13,7 @@
 | `6EE2D5E3216EBDA5` | 1.3.0 | 776 | [cheats/6EE2D5E3216EBDA5.txt](cheats/6EE2D5E3216EBDA5.txt) |
 | `8382EAA890A804FD` | 1.2.0 | 1,205 | [cheats/8382EAA890A804FD.txt](cheats/8382EAA890A804FD.txt) |
 | `A4B74EBC314F616A` | 1.1.0 | 708 | [cheats/A4B74EBC314F616A.txt](cheats/A4B74EBC314F616A.txt) |
-| `B26A631109A29124` | 1.0.1 | 785 | [cheats/B26A631109A29124.txt](cheats/B26A631109A29124.txt) |
+| `B26A631109A29124` | 1.0.1 | 784 | [cheats/B26A631109A29124.txt](cheats/B26A631109A29124.txt) |
 | `068615923F4D3887` | ? | 417 | [cheats/068615923F4D3887.txt](cheats/068615923F4D3887.txt) |
 | `CA44E7DD62E61A2A` | ? | 89 | [cheats/CA44E7DD62E61A2A.txt](cheats/CA44E7DD62E61A2A.txt) |
 
@@ -23,7 +23,7 @@
 
 Credits: all codes creator from gbatemp
 
-<details><summary>396 cheats</summary>
+<details><summary>394 cheats</summary>
 
 - 60 FPS
 - Default 30 FPS
@@ -419,8 +419,6 @@ Credits: all codes creator from gbatemp
 - \#1, Enable Inf HP
 - \#2, 1 Hit Kill
 - \#4, HP will not decrease
-- 100% Fast capture on(v3.0.1)
-- Items No decrease v3.0.1
 
 </details>
 
@@ -6855,7 +6853,7 @@ Credits: gbatemp
 
 Credits: Alex\_Sanchez
 
-<details><summary>785 cheats</summary>
+<details><summary>784 cheats</summary>
 
 - 60 FPS
 - Default 30 FPS
@@ -7630,7 +7628,6 @@ Credits: Alex\_Sanchez
 - 100% Capture Rate (off) (v1.0.1)
 - Shiny (on) v1.0.1
 - Shiny (off) v1.0.1
-- Encounter \#912 Quaxly (v1.0.1)
 - Encounter Item Exp. Candy XL (v1.0.1)
 - Game-speed-1.0x v1.0.1
 - Game-speed-1.5x v1.0.1

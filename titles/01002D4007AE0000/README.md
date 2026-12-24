@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `381EBB12FB9A8C78` | 1.0.1 | 53 | [cheats/381EBB12FB9A8C78.txt](cheats/381EBB12FB9A8C78.txt) |
+| `381EBB12FB9A8C78` | 1.0.1 | 51 | [cheats/381EBB12FB9A8C78.txt](cheats/381EBB12FB9A8C78.txt) |
 | `B46F93E6EE5F4298` | ? | 14 | [cheats/B46F93E6EE5F4298.txt](cheats/B46F93E6EE5F4298.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 381EBB12FB9A8C78 (v1.0.1)
 
-<details><summary>53 cheats</summary>
+<details><summary>51 cheats</summary>
 
 - mm2 inf  hp
 - mm2 invincibility
@@ -40,7 +40,6 @@
 - MM1 Invurnerable
 - Master Code
 - MM1 Infinite Magnet Beam
-- mm6 inf hp
 - MM1 Unlock All Weapons
 - MM1 Infinite Iceman Power
 - MM1 Infinite Gutsman Power
@@ -65,7 +64,6 @@
 - Inf.Energy 1
 - Inf.Energy 2
 - Inf.Energy 3
-- mm6 inf hp
 
 </details>
 

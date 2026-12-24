@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `B1662BB6D8542F4A` | ? | 10 | [cheats/B1662BB6D8542F4A.txt](cheats/B1662BB6D8542F4A.txt) |
+| `B1662BB6D8542F4A` | ? | 9 | [cheats/B1662BB6D8542F4A.txt](cheats/B1662BB6D8542F4A.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## B1662BB6D8542F4A
 
-<details><summary>10 cheats</summary>
+<details><summary>9 cheats</summary>
 
 - \#01\# Infinite HP
 - \#02\# Infinite SP
@@ -20,7 +20,6 @@
 - \#06\# GiantSpanner no cooldown
 - \#07\# Mine no cooldown
 - \#08\# Magnet no cooldown
-- \#09\# Repair no cooldown
 - \#09\# Repair no cooldown
 
 </details>

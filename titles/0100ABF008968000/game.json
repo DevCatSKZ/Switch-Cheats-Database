@@ -8,7 +8,7 @@
   {
    "id": "A3B75BCD3311385A",
    "version": "1.3.2",
-   "cheats": 170,
+   "cheats": 169,
    "credits": "Original cheats by members of the Nintendo Switch cheat community, primarily Eiffel2018, AnalogMan, TomSwitch, CrazyP, SkyQueen, ZiT, and other contributors. Compiled, cleaned, and organized from multiple public sources.",
    "names": [
     "01# Shiny Pokemon (Square:HOLD R Star:HOLD ZR)",
@@ -168,7 +168,6 @@
     "Enable IV Judge (off)",
     "20# Items are not reduced",
     "Items are not reduced (off)",
-    "31# All Key items",
     "Pokemon Slot 1 999 HP",
     "Pokemon Slot 2 999 HP",
     "Pokemon Slot 3 999 HP",
@@ -998,7 +997,7 @@
   {
    "id": "8DAFEDBB5BE81C2C",
    "version": "1.0.0",
-   "cheats": 356,
+   "cheats": 344,
    "credits": "TritochUK",
    "names": [
     "Max Money",
@@ -1344,19 +1343,7 @@
     "28# All tm and tr",
     "29# All treasure Items x999",
     "30# All Ingredients x1",
-    "31# All Key items",
-    "Pokemon Slot 1 999 HP",
-    "Pokemon Slot 2 999 HP",
-    "Pokemon Slot 3 999 HP",
-    "Pokemon Slot 4 999 HP",
-    "Pokemon Slot 5 999 HP",
-    "Pokemon Slot 6 999 HP",
-    "Pokemon Slot 1 Infinite PP",
-    "Pokemon Slot 2 Infinite PP",
-    "Pokemon Slot 3 Infinite PP",
-    "Pokemon Slot 4 Infinite PP",
-    "Pokemon Slot 5 Infinite PP",
-    "Pokemon Slot 6 Infinite PP"
+    "31# All Key items"
    ]
   },
   {
@@ -2021,7 +2008,7 @@
   {
    "id": "9D2DB721A9894075",
    "version": null,
-   "cheats": 262,
+   "cheats": 260,
    "credits": "(no tested) place or rename .txt file in sxos/titles/0100ABF008968000/cheats/   or atmospshere/contents/0100ABF008968000/cheats/ to 9d2db721a9894075.txt ",
    "names": [
     "(v1.1.1) Set PokeDollars to 8,888,800",
@@ -2126,7 +2113,6 @@
     "11# EXP x2",
     "21# Pokemon Slot 3 999 HP",
     "v1.1.0 Always Encounter: Cosmog",
-    "Hidden Ability (Hold R)",
     "(V1.1.1) ALWAYS FEMALE WILD/EGG/FOSSIL POKEMON",
     "v1.1.0 Always Encounter: Kyurem (Blue)",
     "07# Static Money",
@@ -2168,7 +2154,6 @@
     "v1.1.0 Always Encounter: Marshadow",
     "(v1.1.0) Always Calm Nature Wild/Egg/Fossil Pokemon",
     "20000000[(v1.1.1) Always Female Wild/Egg/Fossil Pokemon",
-    "(v1.1.1) Always Female Wild/Egg/Fossil Pokemon",
     "01# Shiny Pokemon (Square:HOLD R Star:HOLD ZR)",
     "02# PP is not reduced",
     "PP is not reduced (off)",

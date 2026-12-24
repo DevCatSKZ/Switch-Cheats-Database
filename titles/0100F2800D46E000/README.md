@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `929C0BEA2BF097F7` | 1.0.0 | 69 | [cheats/929C0BEA2BF097F7.txt](cheats/929C0BEA2BF097F7.txt) |
+| `929C0BEA2BF097F7` | 1.0.0 | 68 | [cheats/929C0BEA2BF097F7.txt](cheats/929C0BEA2BF097F7.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 929C0BEA2BF097F7 (v1.0.0)
 
-<details><summary>69 cheats</summary>
+<details><summary>68 cheats</summary>
 
 - 01\# GOLD MAX
 - 02\# Instant Gelatto level 6 (press L+right)
@@ -79,7 +79,6 @@
 - Max DC Rank
 - Shop Jara Lv10
 - Max Geloyalty Rank
-- Gold max
 - Gold max
 
 </details>

@@ -17,7 +17,7 @@
 | [Danger Gazers](../titles/0100B3901324A000/README.md) | `0100B3901324A000` | 1 | 4 |
 | [Danmaku Unlimited 3](../titles/0100417007F78000/README.md) | `0100417007F78000` | 2 | 7 |
 | [Darius Burst Another Chronicle EX+ (JP)](../titles/010015800F93C000/README.md) | `010015800F93C000` | 1 | 1 |
-| [Darius Cozmic Collection Arcade](../titles/01001D20105C0000/README.md) | `01001D20105C0000` | 1 | 112 |
+| [Darius Cozmic Collection Arcade](../titles/01001D20105C0000/README.md) | `01001D20105C0000` | 1 | 111 |
 | [Darius Cozmic Collection Console](../titles/01000330105BE000/README.md) | `01000330105BE000` | 1 | 3 |
 | [Dariusburst: Another Chronicle EX+](../titles/010043F013044000/README.md) | `010043F013044000` | 1 | 9 |
 | [Dark Blood Reborn -ダークブラッド・リボーン-](../titles/0100F7701778A000/README.md) | `0100F7701778A000` | 1 | 7 |
@@ -106,11 +106,11 @@
 | [Devious Dungeon Collection](../titles/010040F011DE4001/README.md) | `010040F011DE4001` | 1 | 3 |
 | [Devious Dungeon Collection Update](../titles/010040F011DE4002/README.md) | `010040F011DE4002` | 1 | 3 |
 | [Dex](../titles/01003F601025E000/README.md) | `01003F601025E000` | 1 | 4 |
-| [Diablo III: Eternal Collection](../titles/01001B300B9BE000/README.md) | `01001B300B9BE000` | 21 | 1,544 |
+| [Diablo III: Eternal Collection](../titles/01001B300B9BE000/README.md) | `01001B300B9BE000` | 21 | 1,538 |
 | [Diablo® II: Resurrected™](../titles/0100726014352000/README.md) | `0100726014352000` | 21 | 128 |
 | [Diabolic](../titles/0100F73011456000/README.md) | `0100F73011456000` | 1 | 4 |
 | [Die After Sunset](../titles/01007C7018F8C000/README.md) | `01007C7018F8C000` | 2 | 9 |
-| [Digimon Story Cyber Sleuth: Complete Edition](../titles/010014E00DB56000/README.md) | `010014E00DB56000` | 4 | 385 |
+| [Digimon Story Cyber Sleuth: Complete Edition](../titles/010014E00DB56000/README.md) | `010014E00DB56000` | 4 | 379 |
 | [Digimon Story Time Stranger](../titles/010062E01FE0C000/README.md) | `010062E01FE0C000` | 3 | 196 |
 | [Digimon Story Time Stranger](../titles/0100A15026080000/README.md) | `0100A15026080000` | 1 | 7 |
 | [Digimon Survive](../titles/010047500B7B2000/README.md) | `010047500B7B2000` | 4 | 126 |
@@ -155,7 +155,7 @@
 | [Doomsday Hunters](../titles/0100A2C00E916000/README.md) | `0100A2C00E916000` | 1 | 16 |
 | [DOOM® Eternal](../titles/0100B1A00D8CE000/README.md) | `0100B1A00D8CE000` | 12 | 472 |
 | [Door Kickers: Action Squad](../titles/01005ED00CD70000/README.md) | `01005ED00CD70000` | 1 | 7 |
-| [DORAEMON STORY OF SEASONS](../titles/010073700E412000/README.md) | `010073700E412000` | 4 | 17 |
+| [DORAEMON STORY OF SEASONS](../titles/010073700E412000/README.md) | `010073700E412000` | 4 | 16 |
 | [DORAEMON STORY OF SEASONS: Friends of the Great Kingdom](../titles/01008EE0177A8000/README.md) | `01008EE0177A8000` | 6 | 171 |
 | [Dosa Divas](../titles/01000AC023AFA000/README.md) | `01000AC023AFA000` | 1 | 10 |
 | [DOTORI](../titles/0100DBD013C92000/README.md) | `0100DBD013C92000` | 1 | 2 |
@@ -182,7 +182,7 @@
 | [DRAGON BALL XENOVERSE 2 for Nintendo Switch](../titles/010078D000F88000/README.md) | `010078D000F88000` | 20 | 356 |
 | [DRAGON BALL Z : KAKAROT + A NEW POWER AWAKENS SET](../titles/010051C0134F8000/README.md) | `010051C0134F8000` | 14 | 1,083 |
 | [DRAGON BALL: Sparking! ZERO](../titles/010035F022078000/README.md) | `010035F022078000` | 4 | 279 |
-| [DRAGON BALL® FighterZ](../titles/0100A250097F0000/README.md) | `0100A250097F0000` | 16 | 608 |
+| [DRAGON BALL® FighterZ](../titles/0100A250097F0000/README.md) | `0100A250097F0000` | 16 | 602 |
 | [Dragon Blaze for Nintendo Switch](../titles/010099B00A2DC000/README.md) | `010099B00A2DC000` | 1 | 6 |
 | [Dragon Is Dead](../titles/0100EB80244E8000/README.md) | `0100EB80244E8000` | 1 | 16 |
 | [Dragon Lapis](../titles/010076F012CD8000/README.md) | `010076F012CD8000` | 1 | 24 |
@@ -192,7 +192,7 @@
 | [Dragon Quest](../titles/0100EFC00EFB2000/README.md) | `0100EFC00EFB2000` | 2 | 19 |
 | [Dragon Quest (JP)](../titles/0100A5500E488000/README.md) | `0100A5500E488000` | 1 | 11 |
 | [Dragon Quest 1-2 HD-2D Remake](../titles/0100D7C01F254000/README.md) | `0100D7C01F254000` | 1 | 26 |
-| [Dragon Quest Builders](../titles/010008900705C000/README.md) | `010008900705C000` | 1 | 35 |
+| [Dragon Quest Builders](../titles/010008900705C000/README.md) | `010008900705C000` | 1 | 34 |
 | [DRAGON QUEST BUILDERS Revive Alefgard! (JP)](../titles/01007B5002F56000/README.md) | `01007B5002F56000` | 1 | 45 |
 | [DRAGON QUEST BUILDERS™ 2](../titles/010042000A986000/README.md) | `010042000A986000` | 5 | 174 |
 | [Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD-](../titles/010040B0270A2000/README.md) | `010040B0270A2000` | 1 | 7 |
@@ -200,12 +200,12 @@
 | [DRAGON QUEST II: Luminaries of the Legendary Line](../titles/010062200EFB4000/README.md) | `010062200EFB4000` | 2 | 84 |
 | [DRAGON QUEST III HD-2D Remake](../titles/01003E601E324000/README.md) | `01003E601E324000` | 3 | 110 |
 | [Dragon Quest III: and into the Legend (JP)](../titles/01002A800E490000/README.md) | `01002A800E490000` | 1 | 46 |
-| [DRAGON QUEST III: The Seeds of Salvation](../titles/010015600EFB6000/README.md) | `010015600EFB6000` | 2 | 103 |
+| [DRAGON QUEST III: The Seeds of Salvation](../titles/010015600EFB6000/README.md) | `010015600EFB6000` | 2 | 97 |
 | [DRAGON QUEST MONSTERS: The Dark Prince](../titles/0100A77018EA0000/README.md) | `0100A77018EA0000` | 7 | 316 |
 | [DRAGON QUEST MONSTERS: The Dark Prince (DEMO)](../titles/010058E01AC2C000/README.md) | `010058E01AC2C000` | 1 | 6 |
 | [DRAGON QUEST MONSTERS: The Withered World](../titles/01000F1021FB0000/README.md) | `01000F1021FB0000` | 1 | 86 |
 | [DRAGON QUEST MONSTERS: The Withered World DEMO](../titles/0100F08026D0C000/README.md) | `0100F08026D0C000` | 1 | 11 |
-| [DRAGON QUEST TREASURES](../titles/010049B017774000/README.md) | `010049B017774000` | 3 | 91 |
+| [DRAGON QUEST TREASURES](../titles/010049B017774000/README.md) | `010049B017774000` | 3 | 90 |
 | [DRAGON QUEST VII Reimagined](../titles/0100A9D01C446000/README.md) | `0100A9D01C446000` | 1 | 28 |
 | [DRAGON QUEST VII Reimagined Demo](../titles/010021701C45E000/README.md) | `010021701C45E000` | 1 | 8 |
 | [Dragon Quest X Offline](../titles/0100E2E0152E4000/README.md) | `0100E2E0152E4000` | 2 | 89 |
@@ -215,7 +215,7 @@
 | [Dragon Sinker](../titles/0100356009860000/README.md) | `0100356009860000` | 1 | 9 |
 | [Dragon Star Varnir](../titles/01001C60148CC000/README.md) | `01001C60148CC000` | 2 | 20 |
 | [Dragon Star Varnir (EU)](../titles/0100A8B014930000/README.md) | `0100A8B014930000` | 1 | 10 |
-| [Dragon's Dogma: Dark Arisen](../titles/010032C00AC58000/README.md) | `010032C00AC58000` | 3 | 71 |
+| [Dragon's Dogma: Dark Arisen](../titles/010032C00AC58000/README.md) | `010032C00AC58000` | 3 | 69 |
 | [Dragon's Lair Trilogy](../titles/010027100C544000/README.md) | `010027100C544000` | 1 | 1 |
 | [DragonFangZ - The Rose & Dungeon of Time](../titles/0100DA0006F50000/README.md) | `0100DA0006F50000` | 1 | 11 |
 | [Dragons: Legends of The Nine Realms](../titles/010067C0150D0000/README.md) | `010067C0150D0000` | 1 | 2 |

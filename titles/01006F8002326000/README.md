@@ -26,17 +26,17 @@
 | `8C81A85AA4C1990B` | ? | 28 | [cheats/8C81A85AA4C1990B.txt](cheats/8C81A85AA4C1990B.txt) |
 | `8F2CB7A9774959C8` | ? | 55 | [cheats/8F2CB7A9774959C8.txt](cheats/8F2CB7A9774959C8.txt) |
 | `9429FC5202937D7F` | ? | 95 | [cheats/9429FC5202937D7F.txt](cheats/9429FC5202937D7F.txt) |
-| `A210C7E78216E42B` | ? | 254 | [cheats/A210C7E78216E42B.txt](cheats/A210C7E78216E42B.txt) |
+| `A210C7E78216E42B` | ? | 252 | [cheats/A210C7E78216E42B.txt](cheats/A210C7E78216E42B.txt) |
 | `A31F81D41E1039C5` | ? | 478 | [cheats/A31F81D41E1039C5.txt](cheats/A31F81D41E1039C5.txt) |
 | `AC5309B683630CED` | ? | 89 | [cheats/AC5309B683630CED.txt](cheats/AC5309B683630CED.txt) |
-| `B0D6D16556B61BF5` | ? | 557 | [cheats/B0D6D16556B61BF5.txt](cheats/B0D6D16556B61BF5.txt) |
+| `B0D6D16556B61BF5` | ? | 556 | [cheats/B0D6D16556B61BF5.txt](cheats/B0D6D16556B61BF5.txt) |
 | `CBF780093C874152` | ? | 69 | [cheats/CBF780093C874152.txt](cheats/CBF780093C874152.txt) |
 | `E0A8E2D6018ED365` | ? | 89 | [cheats/E0A8E2D6018ED365.txt](cheats/E0A8E2D6018ED365.txt) |
 | `E2D890A4D19FAD02` | ? | 208 | [cheats/E2D890A4D19FAD02.txt](cheats/E2D890A4D19FAD02.txt) |
 | `E43B24AF5D84F44C` | ? | 79 | [cheats/E43B24AF5D84F44C.txt](cheats/E43B24AF5D84F44C.txt) |
 | `E4BBD879D326A0AD` | ? | 107 | [cheats/E4BBD879D326A0AD.txt](cheats/E4BBD879D326A0AD.txt) |
 | `E5759E5B7E31411B` | ? | 27 | [cheats/E5759E5B7E31411B.txt](cheats/E5759E5B7E31411B.txt) |
-| `F829A27213D46F9F` | ? | 295 | [cheats/F829A27213D46F9F.txt](cheats/F829A27213D46F9F.txt) |
+| `F829A27213D46F9F` | ? | 292 | [cheats/F829A27213D46F9F.txt](cheats/F829A27213D46F9F.txt) |
 | `FDC1632048FACFBD` | ? | 116 | [cheats/FDC1632048FACFBD.txt](cheats/FDC1632048FACFBD.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -2680,7 +2680,7 @@ Credits: Arch9SK7
 
 Credits: Myself, with use of the Animal Crossing New Horizons editor
 
-<details><summary>254 cheats</summary>
+<details><summary>252 cheats</summary>
 
 - Chat Buffer to Slot 1(ZR+D-Pad Right: Item ID\|ZR + D-Pad Left: Modifier)
 - Empty Pockets (Plus+L)
@@ -2931,10 +2931,8 @@ Credits: Myself, with use of the Animal Crossing New Horizons editor
 - All Sea Creatures
 - Instant Text Speed
 - Upgrade Nooks Cranny
-- Southern Hemisphere
 - Unlock all Reactions 1.5.1
 - Save Slot Teleporter
-- Southern Hemisphere
 - ant Text Speed
 
 </details>
@@ -3526,7 +3524,7 @@ Credits: ARCH9SK7 (SkyQueen)
 
 ## B0D6D16556B61BF5
 
-<details><summary>557 cheats</summary>
+<details><summary>556 cheats</summary>
 
 - 01\# Speed Up (Press B)
 - 02\# Walk through Walls (Hold L)
@@ -3843,7 +3841,6 @@ Credits: ARCH9SK7 (SkyQueen)
 - 6
 - Slot 1: Bunny DIY Recipe 15
 - Slot 1: Bunny DIY Recipe 27
-- Game Speed Up (UP & B : ON ,Down & B : OFF)
 - 36
 - 36
 - 28
@@ -4725,7 +4722,7 @@ Credits: SkyQueen
 
 Credits: All people contributed to make it ?
 
-<details><summary>295 cheats</summary>
+<details><summary>292 cheats</summary>
 
 - 01\# Speed Up (Press B)
 - 02\# Walk through Walls (Hold L)
@@ -4911,7 +4908,6 @@ Credits: All people contributed to make it ?
 - Box 20 props are changed to dry bags
 - Slot1 Gold shovel
 - Slot1 Gold slingshot
-- KK part 2(L+A)
 - Box 10 props changed to town backpack
 - Slot 08 ladder (unlimited)
 - Slot 38 Nook Ticket (L+B)
@@ -4938,7 +4934,6 @@ Credits: All people contributed to make it ?
 - Slot2 x30
 - Slot 35 Sagittarius Fragment (L+B)
 - Box 18 props changed to messenger bag
-- KK part 1(L+B)
 - Slot 22 orange (unlimited)
 - Furniture 7 L+right
 - Slot 26 Pisces Fragment (L+B)
@@ -4971,7 +4966,6 @@ Credits: All people contributed to make it ?
 - Wreaths 1 L+down
 - Slot 12 Softwood (L+B)
 - Slot1 Gold net
-- KK part 3(L+X)
 - Furniture 18 Plus+B
 - Furniture 19 Plus+X
 - Furniture 15 R+right

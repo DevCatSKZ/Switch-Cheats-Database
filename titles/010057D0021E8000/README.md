@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `1FE2563D9B1FF9B4` | ? | 13 | [cheats/1FE2563D9B1FF9B4.txt](cheats/1FE2563D9B1FF9B4.txt) |
+| `1FE2563D9B1FF9B4` | ? | 11 | [cheats/1FE2563D9B1FF9B4.txt](cheats/1FE2563D9B1FF9B4.txt) |
 | `B9C8987A2F5EE46E` | ? | 10 | [cheats/B9C8987A2F5EE46E.txt](cheats/B9C8987A2F5EE46E.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## 1FE2563D9B1FF9B4
 
-<details><summary>13 cheats</summary>
+<details><summary>11 cheats</summary>
 
 - Speed Up
 - Size Up
@@ -19,13 +19,11 @@
 - ATK Speed
 - Moon Jump
 - 100 Red Skulls Specter Knight
-- Moon Jump
 - Infinite Tonic Plague Knight
 - 99999 GP
 - Unlock Challenge Mode Sound Mode
 - Max HP Upgrade
 - All Relics All Curios
-- Moon Jump
 
 </details>
 

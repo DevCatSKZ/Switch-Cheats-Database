@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D0222F29AB9BB64C` | 1.0.2 | 17 | [cheats/D0222F29AB9BB64C.txt](cheats/D0222F29AB9BB64C.txt) |
+| `D0222F29AB9BB64C` | 1.0.2 | 16 | [cheats/D0222F29AB9BB64C.txt](cheats/D0222F29AB9BB64C.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## D0222F29AB9BB64C (v1.0.2)
 
-<details><summary>17 cheats</summary>
+<details><summary>16 cheats</summary>
 
 - Money MAX
 - Inf Hp
@@ -24,7 +24,6 @@
 - 99999999 Money
 - \*P1 +88 Overcharge
 - \*Advantage Points 8888 All
-- 99999 Money
 - Inf Hp
 - Inf Hp All
 - Inf Hp All arismendy64

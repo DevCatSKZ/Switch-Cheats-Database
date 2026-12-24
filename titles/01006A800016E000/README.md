@@ -16,7 +16,7 @@
 | `4A3F8ED7DCCE3AD4` | ? | 8 | [cheats/4A3F8ED7DCCE3AD4.txt](cheats/4A3F8ED7DCCE3AD4.txt) |
 | `77104350C9768709` | ? | 3 | [cheats/77104350C9768709.txt](cheats/77104350C9768709.txt) |
 | `7A77E0D95E57814C` | ? | 13 | [cheats/7A77E0D95E57814C.txt](cheats/7A77E0D95E57814C.txt) |
-| `875F34E0D735B604` | ? | 19 | [cheats/875F34E0D735B604.txt](cheats/875F34E0D735B604.txt) |
+| `875F34E0D735B604` | ? | 17 | [cheats/875F34E0D735B604.txt](cheats/875F34E0D735B604.txt) |
 | `9825A8B3C3904A82` | ? | 6 | [cheats/9825A8B3C3904A82.txt](cheats/9825A8B3C3904A82.txt) |
 | `9FE4E3C363968930` | ? | 8 | [cheats/9FE4E3C363968930.txt](cheats/9FE4E3C363968930.txt) |
 | `B0CB5479F051741A` | ? | 9 | [cheats/B0CB5479F051741A.txt](cheats/B0CB5479F051741A.txt) |
@@ -257,7 +257,7 @@ Credits: James12
 
 Credits: xtatu
 
-<details><summary>19 cheats</summary>
+<details><summary>17 cheats</summary>
 
 - hit range normal
 - hit range 2x
@@ -273,11 +273,9 @@ Credits: xtatu
 - jump+run up 3x
 - hit kill
 - hit kill off
-- all cpu no move
 - hit rangex30
 - hit range2x
 - hit range10x
-- all cpu no move
 
 </details>
 

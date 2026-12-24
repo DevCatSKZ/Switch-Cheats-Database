@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `AEE8F150DDA1B5A8` | 1.1.1 | 177 | [cheats/AEE8F150DDA1B5A8.txt](cheats/AEE8F150DDA1B5A8.txt) |
+| `AEE8F150DDA1B5A8` | 1.1.1 | 175 | [cheats/AEE8F150DDA1B5A8.txt](cheats/AEE8F150DDA1B5A8.txt) |
 | `66F15C281EFA7ADD` | 1.1.0 | 37 | [cheats/66F15C281EFA7ADD.txt](cheats/66F15C281EFA7ADD.txt) |
 | `BEF291F2639F7AFE` | 1.0.2 | 53 | [cheats/BEF291F2639F7AFE.txt](cheats/BEF291F2639F7AFE.txt) |
 | `5E42071600D2BF1D` | 1.0.1 | 83 | [cheats/5E42071600D2BF1D.txt](cheats/5E42071600D2BF1D.txt) |
-| `7FCAD279539DE183` | 1.0.0 | 141 | [cheats/7FCAD279539DE183.txt](cheats/7FCAD279539DE183.txt) |
+| `7FCAD279539DE183` | 1.0.0 | 140 | [cheats/7FCAD279539DE183.txt](cheats/7FCAD279539DE183.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -16,7 +16,7 @@
 
 Credits: all codes creator
 
-<details><summary>177 cheats</summary>
+<details><summary>175 cheats</summary>
 
 - 60 FPS
 - Default 30 FPS
@@ -190,8 +190,6 @@ Credits: all codes creator
 - \#13. Inf. Challenge Time (On)
 - \#13a. Inf. Challenge Time (Off)
 - Mastercode
-- EzResearchTasks (On)
-- EzResearchTasks (Off)
 - \#01. PokeBalls and items never decrease
 - \#02. 101 Crafting Materials and Quest Items
 - \#24. Sorting Pokemon Pasture
@@ -400,7 +398,7 @@ Credits: VKninCFW
 
 Credits: Tree
 
-<details><summary>141 cheats</summary>
+<details><summary>140 cheats</summary>
 
 - Codecave Mastercode
 - 01\# Inf Health Battle
@@ -541,7 +539,6 @@ Credits: Tree
 - 최대 포켓 크기
 - 무적 + 적의 생명력 최대 1(즉사살)
 - 반짝이는 포켓몬 좌/우 D-pad Off/On
-- 60 FPS (WARNING)
 - 최대 모든 볼 슬롯 1-10
 
 </details>

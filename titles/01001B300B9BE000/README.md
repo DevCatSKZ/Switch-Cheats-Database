@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2607A74F5DF7754C` | 2.7.7.92380 | 116 | [cheats/2607A74F5DF7754C.txt](cheats/2607A74F5DF7754C.txt) |
 | `8972613A7CA4E46D` | 1.7.0 | 128 | [cheats/8972613A7CA4E46D.txt](cheats/8972613A7CA4E46D.txt) |
-| `C0F4B9FFFFA1F5DD` | 1.6.0 | 114 | [cheats/C0F4B9FFFFA1F5DD.txt](cheats/C0F4B9FFFFA1F5DD.txt) |
+| `C0F4B9FFFFA1F5DD` | 1.6.0 | 109 | [cheats/C0F4B9FFFFA1F5DD.txt](cheats/C0F4B9FFFFA1F5DD.txt) |
 | `A3E80174BF5AE455` | 1.3.0 | 17 | [cheats/A3E80174BF5AE455.txt](cheats/A3E80174BF5AE455.txt) |
 | `46B754C506E2EE0A` | 1.2.0 | 22 | [cheats/46B754C506E2EE0A.txt](cheats/46B754C506E2EE0A.txt) |
 | `2D117920406C4B15` | 1.1.0 | 10 | [cheats/2D117920406C4B15.txt](cheats/2D117920406C4B15.txt) |
@@ -16,7 +16,7 @@
 | `2AC6DB9E14898083` | ? | 134 | [cheats/2AC6DB9E14898083.txt](cheats/2AC6DB9E14898083.txt) |
 | `49824031540BD731` | ? | 101 | [cheats/49824031540BD731.txt](cheats/49824031540BD731.txt) |
 | `4CC6E18934FEDEE1` | ? | 22 | [cheats/4CC6E18934FEDEE1.txt](cheats/4CC6E18934FEDEE1.txt) |
-| `74D150E5615F16A5` | ? | 64 | [cheats/74D150E5615F16A5.txt](cheats/74D150E5615F16A5.txt) |
+| `74D150E5615F16A5` | ? | 63 | [cheats/74D150E5615F16A5.txt](cheats/74D150E5615F16A5.txt) |
 | `886ECE1A03D81E52` | ? | 45 | [cheats/886ECE1A03D81E52.txt](cheats/886ECE1A03D81E52.txt) |
 | `9B9E182991F3F5B5` | ? | 34 | [cheats/9B9E182991F3F5B5.txt](cheats/9B9E182991F3F5B5.txt) |
 | `9E482902ED2B3EBD` | ? | 45 | [cheats/9E482902ED2B3EBD.txt](cheats/9E482902ED2B3EBD.txt) |
@@ -290,7 +290,7 @@ Credits: James45
 
 ## C0F4B9FFFFA1F5DD (v1.6.0)
 
-<details><summary>114 cheats</summary>
+<details><summary>109 cheats</summary>
 
 - kanai box nao consome materiais
 - Desbloqueie 150 niveis apos um grande passe misterioso
@@ -337,11 +337,6 @@ Credits: James45
 - Fechar bloqueio de dinheiro 9999999999
 - 100% de chance de atualizar Gemas Lendarias
 - Recompensa de atualizacao de gema lendaria 20 vezes
-- All Material 777
-- Blood Fragment 500
-- Inf HP
-- Inf Skill Guage
-- Money
 - 卡奈魔盒不消耗材料
 - 关闭卡奈魔盒不消耗材料
 - 宝石打孔器等材料锁定99
@@ -897,7 +892,7 @@ Credits: 91WII / MDCNYM
 
 Credits: 2B
 
-<details><summary>64 cheats</summary>
+<details><summary>63 cheats</summary>
 
 - ↙ ★ jester's exclusive codes ↘
 - ★ Spoof all DLC and licenses (D4/D2R/etc.)
@@ -910,7 +905,6 @@ Credits: 2B
 - ✖ (Off) Can always change loadout/skills
 - ✖ (Off) Instant town portal
 - ✖ (Off) Drop any item
-- ✖ (Off) Allow seasonal items offline
 - ✖ (Off) Allow seasonal items offline
 - 10% Probability of Immemorial
 - Inf HP ON

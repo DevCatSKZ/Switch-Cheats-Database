@@ -34,7 +34,7 @@
   {
    "id": "3F7B53D09B3B4672",
    "version": null,
-   "cheats": 39,
+   "cheats": 37,
    "credits": null,
    "names": [
     "60 FPS",
@@ -58,7 +58,6 @@
     "All Gallery Art",
     "Highlight All Collectables LS on RS off",
     "All Gooboo Steve",
-    "Level Select Right Dpad",
     "Mirror World On",
     "Inf Health",
     "Force FPS 60",
@@ -74,8 +73,7 @@
     "Speed up x4 (press LS)",
     "Force 60 FPS",
     "Level Select Menu Right Dpad",
-    "truck speed",
-    "Level Select Menu Right Dpad"
+    "truck speed"
    ]
   }
  ]

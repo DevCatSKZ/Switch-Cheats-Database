@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2F81A2EC9B298B37` | 1.0.1 | 78 | [cheats/2F81A2EC9B298B37.txt](cheats/2F81A2EC9B298B37.txt) |
-| `0100217014266000` | ? | 9 | [cheats/0100217014266000.txt](cheats/0100217014266000.txt) |
+| `0100217014266000` | ? | 8 | [cheats/0100217014266000.txt](cheats/0100217014266000.txt) |
 | `6464CF665ABC9842` | ? | 4 | [cheats/6464CF665ABC9842.txt](cheats/6464CF665ABC9842.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -97,7 +97,7 @@
 
 ## 0100217014266000
 
-<details><summary>9 cheats</summary>
+<details><summary>8 cheats</summary>
 
 - Jump
 - Moving speed
@@ -107,7 +107,6 @@
 - Moving Speed
 - Moving Speed Recovery
 - Max Money
-- Moving speed recovery
 
 </details>
 

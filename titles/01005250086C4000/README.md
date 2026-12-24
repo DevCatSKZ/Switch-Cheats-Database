@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `ECE85107B8DC81DB` | 1.0.0 | 86 | [cheats/ECE85107B8DC81DB.txt](cheats/ECE85107B8DC81DB.txt) |
+| `ECE85107B8DC81DB` | 1.0.0 | 85 | [cheats/ECE85107B8DC81DB.txt](cheats/ECE85107B8DC81DB.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## ECE85107B8DC81DB (v1.0.0)
 
-<details><summary>86 cheats</summary>
+<details><summary>85 cheats</summary>
 
 - Lives unlimited
 - Lives unlimited
@@ -33,7 +33,6 @@
 - X Challenge Energy unlimited ZR
 - x8 Credits unlimited
 - x8 Energy unlimited (R)
-- X Challenge Energy unlimited (ZR)
 - Energy unlimited \[R
 - Energy unlimited \[ZR
 - X Challenge Energy unlimited \[ZR

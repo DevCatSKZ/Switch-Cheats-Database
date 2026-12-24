@@ -4,7 +4,7 @@
 
 | Game | Title ID | Builds | Cheats |
 |---|---|---:|---:|
-| [F.I.S.T.: Forged In Shadow Torch](../titles/01009F8017F48000/README.md) | `01009F8017F48000` | 2 | 195 |
+| [F.I.S.T.: Forged In Shadow Torch](../titles/01009F8017F48000/README.md) | `01009F8017F48000` | 2 | 194 |
 | [F.I.S.T.: Forged In Shadow Torch (JP)](../titles/01008EB017F3E000/README.md) | `01008EB017F3E000` | 1 | 52 |
 | [Fable of Fairy Stones:妖精石物語](../titles/0100E3D0103CE000/README.md) | `0100E3D0103CE000` | 1 | 4 |
 | [Factorio – Nintendo Switch™ 2 Edition](../titles/01004200189F4000/README.md) | `01004200189F4000` | 1 | 17 |
@@ -26,7 +26,7 @@
 | [FANTASY HERO ～unsigned legacy～](../titles/0100767008502000/README.md) | `0100767008502000` | 1 | 7 |
 | [FANTASY LIFE i: The Girl Who Steals Time](../titles/0100755017EE0000/README.md) | `0100755017EE0000` | 9 | 890 |
 | [FANTASY LIFE i: The Girl Who Steals Time](../titles/0100755017EE0025/README.md) | `0100755017EE0025` | 1 | 106 |
-| [Fantasy Strike](../titles/0100944003820000/README.md) | `0100944003820000` | 2 | 10 |
+| [Fantasy Strike](../titles/0100944003820000/README.md) | `0100944003820000` | 2 | 9 |
 | [FAR: Changing Tides](../titles/01008A0014A92000/README.md) | `01008A0014A92000` | 1 | 2 |
 | [FAR: Lone Sails](../titles/010022700E7D6000/README.md) | `010022700E7D6000` | 1 | 2 |
 | [Farm Frenzy: Refreshed](../titles/0100FD90152F2000/README.md) | `0100FD90152F2000` | 1 | 5 |
@@ -84,7 +84,7 @@
 | [FINAL FANTASY X/X-2 HD Remaster (JP)](../titles/0100FE500D0CA000/README.md) | `0100FE500D0CA000` | 1 | 7 |
 | [FINAL FANTASY XII THE ZODIAC AGE](../titles/0100EB100AB42000/README.md) | `0100EB100AB42000` | 2 | 67 |
 | [FINAL FANTASY XV POCKET EDITION HD](../titles/010068F00AA78000/README.md) | `010068F00AA78000` | 1 | 2 |
-| [FINAL FANTASY® CRYSTAL CHRONICLES™ Remastered Edition](../titles/0100CE4010AAC000/README.md) | `0100CE4010AAC000` | 2 | 52 |
+| [FINAL FANTASY® CRYSTAL CHRONICLES™ Remastered Edition](../titles/0100CE4010AAC000/README.md) | `0100CE4010AAC000` | 2 | 47 |
 | [FINAL FORMATION](../titles/0100E2F020C1C000/README.md) | `0100E2F020C1C000` | 1 | 10 |
 | [Final Light, The Prison](../titles/01001BA00AE4E000/README.md) | `01001BA00AE4E000` | 2 | 5 |
 | [FINAL SWORD](../titles/01001900112B2000/README.md) | `01001900112B2000` | 1 | 25 |
@@ -93,7 +93,7 @@
 | [Fire Emblem Warriors](../titles/0100F15003E64000/README.md) | `0100F15003E64000` | 2 | 339 |
 | [Fire Emblem Warriors: Three Hopes](../titles/010071F0143EA000/README.md) | `010071F0143EA000` | 3 | 159 |
 | [Fire Emblem™ Engage](../titles/0100A6301214E000/README.md) | `0100A6301214E000` | 5 | 295 |
-| [Fire Emblem™: Three Houses](../titles/010055D009F78000/README.md) | `010055D009F78000` | 6 | 677 |
+| [Fire Emblem™: Three Houses](../titles/010055D009F78000/README.md) | `010055D009F78000` | 6 | 674 |
 | [Firegirl: Hack 'n Splash Rescue DX](../titles/0100DAF016D48000/README.md) | `0100DAF016D48000` | 1 | 17 |
 | [Firework](../titles/0100BA9012B36000/README.md) | `0100BA9012B36000` | 1 | 2 |
 | [Firework](../titles/0100CD10266C2000/README.md) | `0100CD10266C2000` | 1 | 2 |

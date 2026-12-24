@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `18E851C890FB050F` | 1.2.0 | 1 | [cheats/18E851C890FB050F.txt](cheats/18E851C890FB050F.txt) |
-| `6834F132C82C8580` | 1.1.0 | 4 | [cheats/6834F132C82C8580.txt](cheats/6834F132C82C8580.txt) |
+| `6834F132C82C8580` | 1.1.0 | 2 | [cheats/6834F132C82C8580.txt](cheats/6834F132C82C8580.txt) |
 | `54B68B533375C472` | ? | 1 | [cheats/54B68B533375C472.txt](cheats/54B68B533375C472.txt) |
 | `98569F4E50AF13EC` | ? | 1 | [cheats/98569F4E50AF13EC.txt](cheats/98569F4E50AF13EC.txt) |
 | `C7D8C40CE277EE1D` | ? | 1 | [cheats/C7D8C40CE277EE1D.txt](cheats/C7D8C40CE277EE1D.txt) |
@@ -22,10 +22,8 @@
 
 ## 6834F132C82C8580 (v1.1.0)
 
-<details><summary>4 cheats</summary>
+<details><summary>2 cheats</summary>
 
-- Inf. Hearts
-- Inf. Hearts
 - Inf. Hearts
 - Inf. Hearts
 

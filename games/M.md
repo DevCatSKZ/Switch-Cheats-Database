@@ -31,12 +31,12 @@
 | [Marenian Tavern Story: Patty and the Hungry God](../titles/010040E00C2D2000/README.md) | `010040E00C2D2000` | 1 | 7 |
 | [Mario & Luigi: Brothership](../titles/01006D0017F7A000/README.md) | `01006D0017F7A000` | 2 | 243 |
 | [Mario + Rabbids Kingdom Battle](../titles/010067300059A000/README.md) | `010067300059A000` | 1 | 22 |
-| [MARIO + RABBIDS SPARKS OF HOPE](../titles/0100317013770000/README.md) | `0100317013770000` | 5 | 77 |
+| [MARIO + RABBIDS SPARKS OF HOPE](../titles/0100317013770000/README.md) | `0100317013770000` | 5 | 76 |
 | [Mario Golf™: Super Rush](../titles/0100C9C00E25C000/README.md) | `0100C9C00E25C000` | 3 | 23 |
 | [Mario Kart 8 Deluxe](../titles/0100152000022000/README.md) | `0100152000022000` | 17 | 312 |
 | [Mario Party™ Superstars](../titles/01006FE013472000/README.md) | `01006FE013472000` | 3 | 59 |
 | [Mario Strikers™: Battle League](../titles/010019401051C000/README.md) | `010019401051C000` | 7 | 252 |
-| [Mario Tennis™ Aces](../titles/0100BDE00862A000/README.md) | `0100BDE00862A000` | 8 | 51 |
+| [Mario Tennis™ Aces](../titles/0100BDE00862A000/README.md) | `0100BDE00862A000` | 8 | 45 |
 | [Mario vs. Donkey Kong™](../titles/0100B99019412000/README.md) | `0100B99019412000` | 2 | 30 |
 | [Mark of The Deep](../titles/010036601EB1E000/README.md) | `010036601EB1E000` | 1 | 15 |
 | [Mark of the Ninja: Remastered](../titles/01009A700A538000/README.md) | `01009A700A538000` | 1 | 10 |
@@ -46,7 +46,7 @@
 | [Marsupilami 2 - Salsa Palombia DEMO](../titles/01000990277CA000/README.md) | `01000990277CA000` | 1 | 5 |
 | [Marsupilami 2 Salsa Palombia](../titles/01006AC025AAC000/README.md) | `01006AC025AAC000` | 1 | 3 |
 | [MARVEL Cosmic Invasion](../titles/010059D020C26000/README.md) | `010059D020C26000` | 5 | 49 |
-| [MARVEL ULTIMATE ALLIANCE 3: The Black Order](../titles/010060700AC50000/README.md) | `010060700AC50000` | 8 | 153 |
+| [MARVEL ULTIMATE ALLIANCE 3: The Black Order](../titles/010060700AC50000/README.md) | `010060700AC50000` | 8 | 151 |
 | [MARVEL vs. CAPCOM Fighting Collection: Arcade Classics](../titles/0100FDA01E222000/README.md) | `0100FDA01E222000` | 3 | 72 |
 | [Mary Skelter 2](../titles/01003DE00C95E000/README.md) | `01003DE00C95E000` | 5 | 104 |
 | [Mary Skelter Finale](../titles/0100530014438000/README.md) | `0100530014438000` | 1 | 113 |
@@ -67,12 +67,12 @@
 | [Mega Man 11](../titles/0100B0C0086B0000/README.md) | `0100B0C0086B0000` | 2 | 24 |
 | [Mega Man Battle Network Legacy Collection Vol.1](../titles/010038E016264000/README.md) | `010038E016264000` | 1 | 21 |
 | [Mega Man Battle Network Legacy Collection Vol.2](../titles/0100734016266000/README.md) | `0100734016266000` | 1 | 34 |
-| [Mega Man Legacy Collection](../titles/01002D4007AE0000/README.md) | `01002D4007AE0000` | 2 | 67 |
+| [Mega Man Legacy Collection](../titles/01002D4007AE0000/README.md) | `01002D4007AE0000` | 2 | 65 |
 | [Mega Man Legacy Collection 2](../titles/0100842008EC4000/README.md) | `0100842008EC4000` | 2 | 9 |
 | [Mega Man Star Force Legacy Collection](../titles/0100C99024EDE000/README.md) | `0100C99024EDE000` | 2 | 85 |
 | [Mega Man X Legacy Collection](../titles/01005C60086BE000/README.md) | `01005C60086BE000` | 1 | 73 |
-| [Mega Man X Legacy Collection 2](../titles/01005250086C4000/README.md) | `01005250086C4000` | 1 | 86 |
-| [Mega Man Zero/ZX Legacy Collection](../titles/010025C00D410000/README.md) | `010025C00D410000` | 2 | 107 |
+| [Mega Man X Legacy Collection 2](../titles/01005250086C4000/README.md) | `01005250086C4000` | 1 | 85 |
+| [Mega Man Zero/ZX Legacy Collection](../titles/010025C00D410000/README.md) | `010025C00D410000` | 2 | 106 |
 | [Megabonk Smash](../titles/01001DC026698000/README.md) | `01001DC026698000` | 1 | 5 |
 | [Megabyte Punch](../titles/0100FC700F942000/README.md) | `0100FC700F942000` | 1 | 4 |
 | [Megadimension Neptunia VII](../titles/010006F011220000/README.md) | `010006F011220000` | 1 | 6 |
@@ -110,7 +110,7 @@
 | [Miden Tower](../titles/01001EB011D38000/README.md) | `01001EB011D38000` | 1 | 31 |
 | [Midnight Deluxe](../titles/01000FB008900000/README.md) | `01000FB008900000` | 1 | 4 |
 | [Midnight Fight Express](../titles/0100646019558000/README.md) | `0100646019558000` | 1 | 7 |
-| [Might & Magic - Clash of Heroes : Definitive Edition](../titles/0100B2C0175C2000/README.md) | `0100B2C0175C2000` | 2 | 10 |
+| [Might & Magic - Clash of Heroes : Definitive Edition](../titles/0100B2C0175C2000/README.md) | `0100B2C0175C2000` | 2 | 9 |
 | [Mighty Goose](../titles/0100AD701344C000/README.md) | `0100AD701344C000` | 2 | 16 |
 | [MIGHTY GUNVOLT BURST](../titles/01000E2003FA0000/README.md) | `01000E2003FA0000` | 1 | 3 |
 | [Mighty Morphin Power Rangers: Rita's Rewind](../titles/0100CAC01C2E4000/README.md) | `0100CAC01C2E4000` | 2 | 33 |
@@ -146,7 +146,7 @@
 | [Moero Crystal H](../titles/01004EB0119AC000/README.md) | `01004EB0119AC000` | 1 | 2 |
 | [Momodora: Reverie Under the Moonlight](../titles/01004A400C320000/README.md) | `01004A400C320000` | 2 | 5 |
 | [Mon-Yu](../titles/010037101A4CE000/README.md) | `010037101A4CE000` | 1 | 4 |
-| [MONARK](../titles/0100E4A01548C000/README.md) | `0100E4A01548C000` | 1 | 28 |
+| [MONARK](../titles/0100E4A01548C000/README.md) | `0100E4A01548C000` | 1 | 26 |
 | [MONKEY BARRELS](../titles/0100FBD00ED24000/README.md) | `0100FBD00ED24000` | 2 | 5 |
 | [Monkey King: Master of the Clouds](../titles/01004C500B8E0000/README.md) | `01004C500B8E0000` | 2 | 9 |
 | [Monochrome Order](../titles/010075200F1CA000/README.md) | `010075200F1CA000` | 1 | 12 |
@@ -159,12 +159,12 @@
 | [Monster Hunter Generations Ultimate™](../titles/0100770008DD8000/README.md) | `0100770008DD8000` | 3 | 122 |
 | [MONSTER HUNTER GENERATIONS ULTIMATE™ Demo](../titles/0100E6400B1EA000/README.md) | `0100E6400B1EA000` | 1 | 2 |
 | [MONSTER HUNTER RISE](../titles/010093A01305C000/README.md) | `010093A01305C000` | 2 | 39 |
-| [Monster Hunter Rise](../titles/0100B04011742000/README.md) | `0100B04011742000` | 37 | 2,360 |
+| [Monster Hunter Rise](../titles/0100B04011742000/README.md) | `0100B04011742000` | 37 | 2,359 |
 | [Monster Hunter Rise: Sunbreak](../titles/0100B04011743089/README.md) | `0100B04011743089` | 1 | 77 |
 | [Monster Hunter Rise: Sunbreak](../titles/0100DB001724E000/README.md) | `0100DB001724E000` | 1 | 9 |
 | [Monster Hunter Stories](../titles/010069301B1D4000/README.md) | `010069301B1D4000` | 2 | 145 |
 | [Monster Hunter Stories 2: Wings of Ruin](../titles/010042501329E000/README.md) | `010042501329E000` | 1 | 8 |
-| [Monster Hunter Stories 2: Wings of Ruin](../titles/0100E21011446000/README.md) | `0100E21011446000` | 10 | 181 |
+| [Monster Hunter Stories 2: Wings of Ruin](../titles/0100E21011446000/README.md) | `0100E21011446000` | 10 | 180 |
 | [Monster Jam Steel Titans](../titles/010095C00F354000/README.md) | `010095C00F354000` | 1 | 2 |
 | [Monster Menu The Scavenger's Cookbook](../titles/010045A0193CE000/README.md) | `010045A0193CE000` | 1 | 8 |
 | [Monster Menu The Scavenger's Cookbook Demo](../titles/01005E90194E0000/README.md) | `01005E90194E0000` | 1 | 10 |
@@ -190,7 +190,7 @@
 | [Morkull Ascend to the Gods](../titles/0100216025F8C000/README.md) | `0100216025F8C000` | 1 | 17 |
 | [Morkull Ragast's Rage](../titles/0100A1301EECC000/README.md) | `0100A1301EECC000` | 1 | 9 |
 | [Morphite](../titles/0100776003F0C000/README.md) | `0100776003F0C000` | 1 | 13 |
-| [Mortal Kombat 11](../titles/0100F2200C984000/README.md) | `0100F2200C984000` | 23 | 282 |
+| [Mortal Kombat 11](../titles/0100F2200C984000/README.md) | `0100F2200C984000` | 23 | 273 |
 | [Mortal Kombat: Legacy Kollection](../titles/01005E902232A000/README.md) | `01005E902232A000` | 1 | 4 |
 | [Mortal Kombat™ 1](../titles/01006560184E6000/README.md) | `01006560184E6000` | 10 | 704 |
 | [Mortal Shell](../titles/0100154019A7C000/README.md) | `0100154019A7C000` | 2 | 189 |

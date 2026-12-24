@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D02CD50295124A48` | 1.3.4 | 23 | [cheats/D02CD50295124A48.txt](cheats/D02CD50295124A48.txt) |
 | `03FE981064A8E44F` | ? | 13 | [cheats/03FE981064A8E44F.txt](cheats/03FE981064A8E44F.txt) |
-| `80537FB47433794B` | ? | 18 | [cheats/80537FB47433794B.txt](cheats/80537FB47433794B.txt) |
+| `80537FB47433794B` | ? | 16 | [cheats/80537FB47433794B.txt](cheats/80537FB47433794B.txt) |
 | `E5F6265D8D486648` | ? | 11 | [cheats/E5F6265D8D486648.txt](cheats/E5F6265D8D486648.txt) |
 | `F381D8EDE77AE347` | ? | 18 | [cheats/F381D8EDE77AE347.txt](cheats/F381D8EDE77AE347.txt) |
 | `FFE6641915CD2F4C` | ? | 6 | [cheats/FFE6641915CD2F4C.txt](cheats/FFE6641915CD2F4C.txt) |
@@ -65,7 +65,7 @@
 
 ## 80537FB47433794B
 
-<details><summary>18 cheats</summary>
+<details><summary>16 cheats</summary>
 
 - P1 Infinite HP
 - P2 Infinite HP
@@ -77,14 +77,12 @@
 - inferno mode+speed
 - normal mode+speed
 - 1p invicible
-- 1p invicible
 - No Damage Off
 - No Damage On
 - P1 add 1 HP (tap ZL to activate)
 - P2 add 1 HP (tap ZL to activate)
 - Unlock Hard Mode Off
 - Unlock Hard Mode On
-- 1p invicible
 
 </details>
 

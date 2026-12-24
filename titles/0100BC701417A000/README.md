@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `1F8808E4FC7516D2` | 1.0.1 | 18 | [cheats/1F8808E4FC7516D2.txt](cheats/1F8808E4FC7516D2.txt) |
-| `3F7B53D09B3B4672` | ? | 39 | [cheats/3F7B53D09B3B4672.txt](cheats/3F7B53D09B3B4672.txt) |
+| `3F7B53D09B3B4672` | ? | 37 | [cheats/3F7B53D09B3B4672.txt](cheats/3F7B53D09B3B4672.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -36,7 +36,7 @@
 
 ## 3F7B53D09B3B4672
 
-<details><summary>39 cheats</summary>
+<details><summary>37 cheats</summary>
 
 - 60 FPS
 - 30 FPS
@@ -59,7 +59,6 @@
 - All Gallery Art
 - Highlight All Collectables LS on RS off
 - All Gooboo Steve
-- Level Select Right Dpad
 - Mirror World On
 - Inf Health
 - Force FPS 60
@@ -76,6 +75,5 @@
 - Force 60 FPS
 - Level Select Menu Right Dpad
 - truck speed
-- Level Select Menu Right Dpad
 
 </details>

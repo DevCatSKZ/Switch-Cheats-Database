@@ -8,7 +8,7 @@
 | `5B76A43B231EB640` | 1.6.2225577 | 10 | [cheats/5B76A43B231EB640.txt](cheats/5B76A43B231EB640.txt) |
 | `29C71F06D781EFF1` | 1.1.2028814 | 22 | [cheats/29C71F06D781EFF1.txt](cheats/29C71F06D781EFF1.txt) |
 | `262444E011E629AB` | 1.0.2011220 | 3 | [cheats/262444E011E629AB.txt](cheats/262444E011E629AB.txt) |
-| `E0D6E12107F2C660` | ? | 6 | [cheats/E0D6E12107F2C660.txt](cheats/E0D6E12107F2C660.txt) |
+| `E0D6E12107F2C660` | ? | 5 | [cheats/E0D6E12107F2C660.txt](cheats/E0D6E12107F2C660.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
@@ -113,13 +113,12 @@
 
 ## E0D6E12107F2C660
 
-<details><summary>6 cheats</summary>
+<details><summary>5 cheats</summary>
 
 - off
 - 999999 coins min
 - Hero HP reload
 - 60 FPS
 - 30 FPS (Default)
-- off
 
 </details>

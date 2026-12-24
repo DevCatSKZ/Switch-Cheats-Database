@@ -55,9 +55,6 @@
 04100000 43D15758 40800000
 20000000
 
-[The Soul of Youkai (Gold) x99 (1st)]
-01100000 4BF051A8 00000063
-
 [NEXT +18H]
 
 [XXXX = ID]
@@ -68,13 +65,7 @@
 
 [NEXT +10H]
 
-[Special Souls x999 (1st)]
-02100000 4BF04B64 000003E7
-
 [NEXT +10H]
-
-[Equipped x99 (1st)]
-02100000 4BEFBF6C 00000001
 
 [NEXT +10H]
 
@@ -86,19 +77,4 @@
 
 [NEXT +18H]
 
-[Food and Tools x99 (1st)]
-01100000 4BEFA02C 00000063
-
 [NEXT +10H]
-
-[Equipped x99 (1st)]
-02100000 4BEFBF6C 00000001
-
-[Food and Tools x99 (1st)]
-01100000 4BEFA02C 00000063
-
-[Special Souls x999 (1st)]
-02100000 4BF04B64 000003E7
-
-[The Soul of Youkai (Gold) x99 (1st)]
-01100000 4BF051A8 00000063

@@ -4,15 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `BEA2CB7D4B453556` | ? | 2 | [cheats/BEA2CB7D4B453556.txt](cheats/BEA2CB7D4B453556.txt) |
+| `BEA2CB7D4B453556` | ? | 1 | [cheats/BEA2CB7D4B453556.txt](cheats/BEA2CB7D4B453556.txt) |
 
 [← All games / Alle Spiele](../../README.md)
 
 ## BEA2CB7D4B453556
 
-<details><summary>2 cheats</summary>
+<details><summary>1 cheats</summary>
 
-- Inf 999 Diamonds
 - Inf 999 Diamonds
 
 </details>

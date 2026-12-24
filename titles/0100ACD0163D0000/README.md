@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `FEAE83DC9E9FB34C` | 1.0.5 | 12 | [cheats/FEAE83DC9E9FB34C.txt](cheats/FEAE83DC9E9FB34C.txt) |
-| `7E82B6E57F467EC4` | 1.0.2 | 42 | [cheats/7E82B6E57F467EC4.txt](cheats/7E82B6E57F467EC4.txt) |
+| `7E82B6E57F467EC4` | 1.0.2 | 22 | [cheats/7E82B6E57F467EC4.txt](cheats/7E82B6E57F467EC4.txt) |
 | `7DC6FDFAD9368F08` | ? | 15 | [cheats/7DC6FDFAD9368F08.txt](cheats/7DC6FDFAD9368F08.txt) |
 
 [← All games / Alle Spiele](../../README.md)
@@ -35,7 +35,7 @@ Credits: ranma99vn
 
 Credits: --
 
-<details><summary>42 cheats</summary>
+<details><summary>22 cheats</summary>
 
 - master code
 - inf Hp
@@ -49,7 +49,6 @@ Credits: --
 - combo x 16
 - RRS 100% (Handheld 720p, Docked 1080p)
 - RRS 75% (default) (Handheld 540p, Docked 810p)
-- combo x 16
 - RRS 50% (360p)
 - RRS 66.6667% (480p)
 - RRS 75% (540p)
@@ -60,25 +59,6 @@ Credits: --
 - RRS 83.33% (900p Docked)
 - RRS 100 % (1080p Docked)
 - master code
-- RRS 50% (360p)
-- RRS 66.6667% (480p)
-- RRS 75% (540p)
-- RRS 90% (648p)
-- RRS 100% (720p)
-- RRS 66.6667% (720p Docked)
-- RRS 75% (812p Docked)
-- RRS 83.33% (900p Docked)
-- RRS 100 % (1080p Docked)
-- RRS 75% (default) (Handheld 540p, Docked 810p)
-- RRS 50% (360p)
-- RRS 66.6667% (480p)
-- RRS 75% (540p)
-- RRS 90% (648p)
-- RRS 100% (720p)
-- RRS 66.6667% (720p Docked)
-- RRS 75% (812p Docked)
-- RRS 83.33% (900p Docked)
-- RRS 100 % (1080p Docked)
 
 </details>
 
