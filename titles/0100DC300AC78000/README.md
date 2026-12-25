@@ -4,15 +4,15 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FB6206B43C698A4B` | 1.8.0 | 33 | [cheats/FB6206B43C698A4B.txt](cheats/FB6206B43C698A4B.txt) |
-| `EABD92AD1CDC0E43` | 1.3.0 | 8 | [cheats/EABD92AD1CDC0E43.txt](cheats/EABD92AD1CDC0E43.txt) |
-| `EDE81745C5421D45` | 1.2.0 | 8 | [cheats/EDE81745C5421D45.txt](cheats/EDE81745C5421D45.txt) |
-| `2A979C3FDF717642` | 1.1.0 | 7 | [cheats/2A979C3FDF717642.txt](cheats/2A979C3FDF717642.txt) |
+| `FB6206B43C698A4B` | 2.0.2 | 33 | [cheats/FB6206B43C698A4B.txt](cheats/FB6206B43C698A4B.txt) |
+| `2A979C3FDF717642` | ? | 7 | [cheats/2A979C3FDF717642.txt](cheats/2A979C3FDF717642.txt) |
 | `D8E60563C302AA41` | ? | 8 | [cheats/D8E60563C302AA41.txt](cheats/D8E60563C302AA41.txt) |
+| `EABD92AD1CDC0E43` | ? | 8 | [cheats/EABD92AD1CDC0E43.txt](cheats/EABD92AD1CDC0E43.txt) |
+| `EDE81745C5421D45` | ? | 8 | [cheats/EDE81745C5421D45.txt](cheats/EDE81745C5421D45.txt) |
 
 [← All games](../../README.md)
 
-## FB6206B43C698A4B (v1.8.0)
+## FB6206B43C698A4B (v2.0.2)
 
 Credits: The Messenger  TID 0100DC300AC78000 BID fb6206b43c698a4b
 
@@ -54,37 +54,7 @@ Credits: The Messenger  TID 0100DC300AC78000 BID fb6206b43c698a4b
 
 </details>
 
-## EABD92AD1CDC0E43 (v1.3.0)
-
-<details><summary>8 cheats</summary>
-
-- Infinite HP
-- Infinite Shurikens
-- Money 99999
-- R button Moonjump
-- Infinite HP
-- Infinite Shurikens
-- Money 99999
-- R button Moonjump
-
-</details>
-
-## EDE81745C5421D45 (v1.2.0)
-
-<details><summary>8 cheats</summary>
-
-- Infinite HP
-- Infinite Shurikens
-- Money 99999
-- R button Moonjump
-- Infinite HP
-- Infinite Shurikens
-- R button Moonjump
-- Money 99999
-
-</details>
-
-## 2A979C3FDF717642 (v1.1.0)
+## 2A979C3FDF717642
 
 <details><summary>7 cheats</summary>
 
@@ -110,5 +80,35 @@ Credits: The Messenger  TID 0100DC300AC78000 BID fb6206b43c698a4b
 - Money 99999
 - Infinite Shurikens
 - R button Moonjump
+
+</details>
+
+## EABD92AD1CDC0E43
+
+<details><summary>8 cheats</summary>
+
+- Infinite HP
+- Infinite Shurikens
+- Money 99999
+- R button Moonjump
+- Infinite HP
+- Infinite Shurikens
+- Money 99999
+- R button Moonjump
+
+</details>
+
+## EDE81745C5421D45
+
+<details><summary>8 cheats</summary>
+
+- Infinite HP
+- Infinite Shurikens
+- Money 99999
+- R button Moonjump
+- Infinite HP
+- Infinite Shurikens
+- R button Moonjump
+- Money 99999
 
 </details>

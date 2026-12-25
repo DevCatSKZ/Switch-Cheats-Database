@@ -6,17 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "BE7051CB9022834A",
-   "version": "1.2.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Infinite HP",
-    "Infinite MP",
-    "Gems 999999"
-   ]
-  },
-  {
    "id": "023D9CE57D7FF64B",
    "version": null,
    "cheats": 3,
@@ -25,6 +14,17 @@
     "Infinite HP",
     "Infinite MP",
     "Gems 99999"
+   ]
+  },
+  {
+   "id": "BE7051CB9022834A",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite MP",
+    "Gems 999999"
    ]
   }
  ]

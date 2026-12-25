@@ -43,7 +43,7 @@
 | [Kingdom Rush Vengeance](../titles/010013E02116C000/README.md) | `010013E02116C000` | 1 | 6 |
 | [Kingdom Two Crowns](../titles/01005EF003FF2000/README.md) | `01005EF003FF2000` | 3 | 17 |
 | [Kingdom's Return: Time-Eating Fruit and the Ancient Monster](../titles/01004B30278CC000/README.md) | `01004B30278CC000` | 1 | 7 |
-| [Kingdom's Return: Time-Eating Fruit and the Ancient Monster Nintendo Switch 2 Edition](../titles/0100A40025FEC000/README.md) | `0100A40025FEC000` | 1 | 8 |
+| [Kingdom's Return: Time-Eating Fruit and the Ancient Monster](../titles/0100A40025FEC000/README.md) | `0100A40025FEC000` | 1 | 8 |
 | [Kingdom: New Lands](../titles/0100BD9004AB6000/README.md) | `0100BD9004AB6000` | 1 | 3 |
 | [Kingdoms of Amalur: Re-Reckoning](../titles/0100EF50132BE000/README.md) | `0100EF50132BE000` | 4 | 59 |
 | [Kingsgrave](../titles/010099201FBFA000/README.md) | `010099201FBFA000` | 1 | 7 |

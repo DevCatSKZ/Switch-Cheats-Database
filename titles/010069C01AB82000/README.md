@@ -5,11 +5,11 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `0A4F14A5C12F470A` | 1.0.3 | 25 | [cheats/0A4F14A5C12F470A.txt](cheats/0A4F14A5C12F470A.txt) |
-| `0EDF3C4A511458A6` | ? | 5 | [cheats/0EDF3C4A511458A6.txt](cheats/0EDF3C4A511458A6.txt) |
-| `541F680F325BD5AC` | ? | 50 | [cheats/541F680F325BD5AC.txt](cheats/541F680F325BD5AC.txt) |
+| `E1BD1040BFBDDAFF` | 1.0.2 | 21 | [cheats/E1BD1040BFBDDAFF.txt](cheats/E1BD1040BFBDDAFF.txt) |
+| `541F680F325BD5AC` | 1.0.1 | 50 | [cheats/541F680F325BD5AC.txt](cheats/541F680F325BD5AC.txt) |
+| `0EDF3C4A511458A6` | 1.0.0 | 5 | [cheats/0EDF3C4A511458A6.txt](cheats/0EDF3C4A511458A6.txt) |
 | `BF963CA291D09C51` | ? | 8 | [cheats/BF963CA291D09C51.txt](cheats/BF963CA291D09C51.txt) |
 | `DEF7D50343261C61` | ? | 23 | [cheats/DEF7D50343261C61.txt](cheats/DEF7D50343261C61.txt) |
-| `E1BD1040BFBDDAFF` | ? | 21 | [cheats/E1BD1040BFBDDAFF.txt](cheats/E1BD1040BFBDDAFF.txt) |
 
 [← All games](../../README.md)
 
@@ -47,19 +47,35 @@ Credits: 2K417
 
 </details>
 
-## 0EDF3C4A511458A6
+## E1BD1040BFBDDAFF (v1.0.2)
 
-<details><summary>5 cheats</summary>
+<details><summary>21 cheats</summary>
 
+- Master Code
+- Restore Code(Use after unchecking any codes below
+- Always Full Moon
+- Always New Moon
+- Normal Moon
+- Show map
+- 99,999 damage when attacking while holding down ZL
+- No damage from attacks (L+Down ON/OFF)
+- MP does not decrease
+- Always Full Magatsuhi
+- All Item in battle
+- All Item out battle(Warning gives broken items)
+- Movement speed 2x
+- Max Makka + Glory (Buy or sell)
 - Moonjump B
-- Item in battle off
-- Item in battle off
-- Item out battle off
-- Item out battle off
+- Complete Book summoning possible even with special demons
+- Guaranteed Item Drop
+- 100% EXP rate from all demons
+- Default skills can be removed
+- Special skills can be inherited
+- 5x EXP gain
 
 </details>
 
-## 541F680F325BD5AC
+## 541F680F325BD5AC (v1.0.1)
 
 Credits: Arch9SK7, Eiffel2018, Kindren, Gamerjin
 
@@ -118,6 +134,18 @@ Credits: Arch9SK7, Eiffel2018, Kindren, Gamerjin
 
 </details>
 
+## 0EDF3C4A511458A6 (v1.0.0)
+
+<details><summary>5 cheats</summary>
+
+- Moonjump B
+- Item in battle off
+- Item in battle off
+- Item out battle off
+- Item out battle off
+
+</details>
+
 ## BF963CA291D09C51
 
 <details><summary>8 cheats</summary>
@@ -160,33 +188,5 @@ Credits: Arch9SK7, Eiffel2018, Kindren, Gamerjin
 - 写せ身全部
 - 神意全部
 - スキルカード全部
-
-</details>
-
-## E1BD1040BFBDDAFF
-
-<details><summary>21 cheats</summary>
-
-- Master Code
-- Restore Code(Use after unchecking any codes below
-- Always Full Moon
-- Always New Moon
-- Normal Moon
-- Show map
-- 99,999 damage when attacking while holding down ZL
-- No damage from attacks (L+Down ON/OFF)
-- MP does not decrease
-- Always Full Magatsuhi
-- All Item in battle
-- All Item out battle(Warning gives broken items)
-- Movement speed 2x
-- Max Makka + Glory (Buy or sell)
-- Moonjump B
-- Complete Book summoning possible even with special demons
-- Guaranteed Item Drop
-- 100% EXP rate from all demons
-- Default skills can be removed
-- Special skills can be inherited
-- 5x EXP gain
 
 </details>

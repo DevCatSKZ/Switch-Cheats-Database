@@ -29,6 +29,30 @@
    ]
   },
   {
+   "id": "FF46A0C56BAD0A32",
+   "version": "3.1.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "RSS 100% (720p HH, 1080p D)",
+    "Default RSS 83.3% (600p HH, 900p D)"
+   ]
+  },
+  {
+   "id": "0D28F064B3A5D030",
+   "version": "3.0.3",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Disable DR - RRS 720p",
+    "Disable DR - RRS 1080p",
+    "Enable DR",
+    "RRS 720p",
+    "RRS 1080p",
+    "Default RRS (600p HH, 900p D)"
+   ]
+  },
+  {
    "id": "B64B9654A7CA59DA",
    "version": "3.0.0a",
    "cheats": 9,
@@ -43,30 +67,6 @@
     "hp always full",
     "ohk",
     "Off enable"
-   ]
-  },
-  {
-   "id": "0D28F064B3A5D030",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "Disable DR - RRS 720p",
-    "Disable DR - RRS 1080p",
-    "Enable DR",
-    "RRS 720p",
-    "RRS 1080p",
-    "Default RRS (600p HH, 900p D)"
-   ]
-  },
-  {
-   "id": "FF46A0C56BAD0A32",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "RSS 100% (720p HH, 1080p D)",
-    "Default RSS 83.3% (600p HH, 900p D)"
    ]
   }
  ]

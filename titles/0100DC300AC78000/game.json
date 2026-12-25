@@ -7,7 +7,7 @@
  "builds": [
   {
    "id": "FB6206B43C698A4B",
-   "version": "1.8.0",
+   "version": "2.0.2",
    "cheats": 33,
    "credits": "The Messenger  TID 0100DC300AC78000 BID fb6206b43c698a4b",
    "names": [
@@ -47,40 +47,8 @@
    ]
   },
   {
-   "id": "EABD92AD1CDC0E43",
-   "version": "1.3.0",
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "Infinite HP",
-    "Infinite Shurikens",
-    "Money 99999",
-    "R button Moonjump",
-    "Infinite HP",
-    "Infinite Shurikens",
-    "Money 99999",
-    "R button Moonjump"
-   ]
-  },
-  {
-   "id": "EDE81745C5421D45",
-   "version": "1.2.0",
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "Infinite HP",
-    "Infinite Shurikens",
-    "Money 99999",
-    "R button Moonjump",
-    "Infinite HP",
-    "Infinite Shurikens",
-    "R button Moonjump",
-    "Money 99999"
-   ]
-  },
-  {
    "id": "2A979C3FDF717642",
-   "version": "1.1.0",
+   "version": null,
    "cheats": 7,
    "credits": null,
    "names": [
@@ -107,6 +75,38 @@
     "Money 99999",
     "Infinite Shurikens",
     "R button Moonjump"
+   ]
+  },
+  {
+   "id": "EABD92AD1CDC0E43",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Shurikens",
+    "Money 99999",
+    "R button Moonjump",
+    "Infinite HP",
+    "Infinite Shurikens",
+    "Money 99999",
+    "R button Moonjump"
+   ]
+  },
+  {
+   "id": "EDE81745C5421D45",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Infinite Shurikens",
+    "Money 99999",
+    "R button Moonjump",
+    "Infinite HP",
+    "Infinite Shurikens",
+    "R button Moonjump",
+    "Money 99999"
    ]
   }
  ]

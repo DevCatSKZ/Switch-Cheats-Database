@@ -6,18 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "9725CCAA784BE34C",
-   "version": "1.1.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Inf HP",
-    "Inf MP",
-    "Invincible",
-    "Get Valls & Skill"
-   ]
-  },
-  {
    "id": "BF4A86CC45871342",
    "version": "1.0.1",
    "cheats": 6,
@@ -51,6 +39,18 @@
    "names": [
     "9999999 Valis",
     "16959 Skill Points"
+   ]
+  },
+  {
+   "id": "9725CCAA784BE34C",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf MP",
+    "Invincible",
+    "Get Valls & Skill"
    ]
   }
  ]

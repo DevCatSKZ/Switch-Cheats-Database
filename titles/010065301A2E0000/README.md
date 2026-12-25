@@ -6,8 +6,8 @@
 |---|---|---:|---|
 | `D214BA64D902AEDA` | 1.1.0 | 52 | [cheats/D214BA64D902AEDA.txt](cheats/D214BA64D902AEDA.txt) |
 | `22C49819E9659642` | 1.0.2 | 19 | [cheats/22C49819E9659642.txt](cheats/22C49819E9659642.txt) |
-| `3F8DB95C54C9B11C` | ? | 83 | [cheats/3F8DB95C54C9B11C.txt](cheats/3F8DB95C54C9B11C.txt) |
-| `7266AEB08847B0FA` | ? | 79 | [cheats/7266AEB08847B0FA.txt](cheats/7266AEB08847B0FA.txt) |
+| `7266AEB08847B0FA` | 1.0.2 | 79 | [cheats/7266AEB08847B0FA.txt](cheats/7266AEB08847B0FA.txt) |
+| `3F8DB95C54C9B11C` | 1.0.1 | 83 | [cheats/3F8DB95C54C9B11C.txt](cheats/3F8DB95C54C9B11C.txt) |
 | `D332528665993801` | ? | 70 | [cheats/D332528665993801.txt](cheats/D332528665993801.txt) |
 
 [← All games](../../README.md)
@@ -97,7 +97,93 @@
 
 </details>
 
-## 3F8DB95C54C9B11C
+## 7266AEB08847B0FA (v1.0.2)
+
+<details><summary>79 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- 360p Overall Resolution
+- 480p Overall Resolution
+- 540p Overall Resolution
+- 612p Overall Resolution
+- 720p Overall Resolution (Handheld's Default)
+- 810p Overall Resolution
+- 900p Overall Resolution
+- 1080p Overall Resolution (Docked's Default)
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- ♯ 1. Can Reopen Treasure Chests (Reload Area)
+- ♯ 2a Move Speed Multiplier (2x) ★
+- ♯ 2b Move Speed Multiplier (3x)
+- ♯ 2c Move Speed Multiplier (4.5x)
+- ♯ 3. No Enemy Wandering
+- ♯ 4. No Enemy Chasing
+- ♯ 5. Ignore Encounter Trigger
+- ♯ 6. No Clip (On)
+- ♯ 7. No Clip (Off)
+- ♯ 8. Survival Skill (x2)
+- ♯ 9. Always Back Attack
+- ♯10. Auto Perfect Dodge
+- ♯11. No Item Use Cooldown
+- ♯12. No Break For Missing Precision Dodge
+- ♯13. Ignore MP Costs
+- ♯14. One Hit Break
+- ♯15. Sphere Bonus Always Max
+- ♯16. Assault Points Always Max
+- ♯17. Escape From Battle Faster
+- ♯18a Party Damage Multiplier (3x) ★
+- ♯18b Party Damage Multiplier (5x)
+- ♯18c Party Damage Multiplier (10x)
+- ♯19a Enemy Damage Multiplier (0x) ★
+- ♯19b Enemy Damage Multiplier (1x)
+- ♯19c Enemy Damage Multiplier (2x)
+- ♯20. Item Drop Rate 100%
+- ♯21. Force Item Drop (MUST CHANGE VALUE BEFORE USE)
+- ♯22a FOL Multiplier (2x) ★
+- ♯22b FOL Multiplier (4x)
+- ♯22c FOL Multiplier (8x)
+- ♯23a XP Multiplier (2x) ★
+- ♯23b XP Multiplier (4x)
+- ♯23c XP Multiplier (8x)
+- ♯23d XP Multiplier (1024x)
+- ♯24a SP Multiplier (2x) ★
+- ♯24b SP Multiplier (4x)
+- ♯24c SP Multiplier (8x)
+- ♯25a BP Multiplier (2x) ★
+- ♯25b BP Multiplier (4x)
+- ♯25c BP Multiplier (8x)
+- ♯26. Unl. BP
+- ♯27. Unl. SP
+- ♯28. No Item Loss (On)
+- ♯29. No Item Loss (Off)
+- ♯30. Always Discovering Talent
+- ♯31. Always 100% Success Rate
+- ♯32. Easier Fishing ()
+- ♯33. Inf. Fish Hooked Timer (Won't Swim Away)
+- ♯34. Always King Sized Fish!
+- ♯35. Always Produce Rare Factor
+- ♯36a Add Rena to Party (L3+R3)
+- ♯36b Add Celine to Party (L3+R3)
+- ♯36c Add Bowman to Party (L3+R3)
+- ♯36d Add Dias to Party (L3+R3)
+- ♯36e Add Precis to Party (L3+R3)
+- ♯36f Add Ashton to Party (L3+R3)
+- ♯36g Add Leon to Party (L3+R3)
+- ♯36h Add Opera to Party (L3+R3)
+- ♯36i Add Ernest to Party (L3+R3)
+- ♯36j Add Noel to Party (L3+R3)
+- ♯36k Add Chisato to Party (L3+R3)
+- ♯36l Add Welch to Party (L3+R3)
+- ♯37. Save Game Anywhere
+- ♯38. Can FF Through Regular NPC Conversations
+- ♯39. Block Test
+- GFX
+- - khuong ツ -
+
+</details>
+
+## 3F8DB95C54C9B11C (v1.0.1)
 
 <details><summary>83 cheats</summary>
 
@@ -184,92 +270,6 @@
 - ♯24. No Item Loss
 - ♯25. Always 100% Success Rate
 - ♯26. Can FF Through Regular NPC Conversations
-
-</details>
-
-## 7266AEB08847B0FA
-
-<details><summary>79 cheats</summary>
-
-- 60 FPS
-- Default 30 FPS
-- 360p Overall Resolution
-- 480p Overall Resolution
-- 540p Overall Resolution
-- 612p Overall Resolution
-- 720p Overall Resolution (Handheld's Default)
-- 810p Overall Resolution
-- 900p Overall Resolution
-- 1080p Overall Resolution (Docked's Default)
-- Master Code (includes share functions)
-- Restore Code (Use after unchecking any cheats below)
-- ♯ 1. Can Reopen Treasure Chests (Reload Area)
-- ♯ 2a Move Speed Multiplier (2x) ★
-- ♯ 2b Move Speed Multiplier (3x)
-- ♯ 2c Move Speed Multiplier (4.5x)
-- ♯ 3. No Enemy Wandering
-- ♯ 4. No Enemy Chasing
-- ♯ 5. Ignore Encounter Trigger
-- ♯ 6. No Clip (On)
-- ♯ 7. No Clip (Off)
-- ♯ 8. Survival Skill (x2)
-- ♯ 9. Always Back Attack
-- ♯10. Auto Perfect Dodge
-- ♯11. No Item Use Cooldown
-- ♯12. No Break For Missing Precision Dodge
-- ♯13. Ignore MP Costs
-- ♯14. One Hit Break
-- ♯15. Sphere Bonus Always Max
-- ♯16. Assault Points Always Max
-- ♯17. Escape From Battle Faster
-- ♯18a Party Damage Multiplier (3x) ★
-- ♯18b Party Damage Multiplier (5x)
-- ♯18c Party Damage Multiplier (10x)
-- ♯19a Enemy Damage Multiplier (0x) ★
-- ♯19b Enemy Damage Multiplier (1x)
-- ♯19c Enemy Damage Multiplier (2x)
-- ♯20. Item Drop Rate 100%
-- ♯21. Force Item Drop (MUST CHANGE VALUE BEFORE USE)
-- ♯22a FOL Multiplier (2x) ★
-- ♯22b FOL Multiplier (4x)
-- ♯22c FOL Multiplier (8x)
-- ♯23a XP Multiplier (2x) ★
-- ♯23b XP Multiplier (4x)
-- ♯23c XP Multiplier (8x)
-- ♯23d XP Multiplier (1024x)
-- ♯24a SP Multiplier (2x) ★
-- ♯24b SP Multiplier (4x)
-- ♯24c SP Multiplier (8x)
-- ♯25a BP Multiplier (2x) ★
-- ♯25b BP Multiplier (4x)
-- ♯25c BP Multiplier (8x)
-- ♯26. Unl. BP
-- ♯27. Unl. SP
-- ♯28. No Item Loss (On)
-- ♯29. No Item Loss (Off)
-- ♯30. Always Discovering Talent
-- ♯31. Always 100% Success Rate
-- ♯32. Easier Fishing ()
-- ♯33. Inf. Fish Hooked Timer (Won't Swim Away)
-- ♯34. Always King Sized Fish!
-- ♯35. Always Produce Rare Factor
-- ♯36a Add Rena to Party (L3+R3)
-- ♯36b Add Celine to Party (L3+R3)
-- ♯36c Add Bowman to Party (L3+R3)
-- ♯36d Add Dias to Party (L3+R3)
-- ♯36e Add Precis to Party (L3+R3)
-- ♯36f Add Ashton to Party (L3+R3)
-- ♯36g Add Leon to Party (L3+R3)
-- ♯36h Add Opera to Party (L3+R3)
-- ♯36i Add Ernest to Party (L3+R3)
-- ♯36j Add Noel to Party (L3+R3)
-- ♯36k Add Chisato to Party (L3+R3)
-- ♯36l Add Welch to Party (L3+R3)
-- ♯37. Save Game Anywhere
-- ♯38. Can FF Through Regular NPC Conversations
-- ♯39. Block Test
-- GFX
-- - khuong ツ -
 
 </details>
 

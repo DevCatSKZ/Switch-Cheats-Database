@@ -15,7 +15,7 @@
 | [Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition](../titles/0400FF500E34A001/README.md) | `0400FF500E34A001` | 1 | 9 |
 | [Xenoblade Chronicles™ 2](../titles/0100E95004038000/README.md) | `0100E95004038000` | 5 | 383 |
 | [Xenoblade Chronicles™ 3](../titles/010074F013262000/README.md) | `010074F013262000` | 9 | 1,339 |
-| [Xenoblade Chronicles™: Definitive Edition – Nintendo Switch™ 2 Edition](../titles/0100FF500E34A000/README.md) | `0100FF500E34A000` | 3 | 351 |
+| [Xenoblade Chronicles™ Definitive Edition](../titles/0100FF500E34A000/README.md) | `0100FF500E34A000` | 3 | 351 |
 | [Xenoblade2 (ゼノブレイド2)](../titles/0100F3400332C000/README.md) | `0100F3400332C000` | 1 | 91 |
 | [Xeodrifter](../titles/01005B5009364000/README.md) | `01005B5009364000` | 2 | 6 |
 | [XEODRIFTER(ゼオドリフター)](../titles/0100CD500B2C6000/README.md) | `0100CD500B2C6000` | 1 | 3 |

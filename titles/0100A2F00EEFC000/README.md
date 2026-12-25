@@ -1,4 +1,4 @@
-# Disney Classic Games Collection
+# Disney Classic Games: Aladdin and The Lion King
 
 **Title ID:** `0100A2F00EEFC000` · **Publisher:** Disney Electronic Content · **Region:** AU/EU/US
 

@@ -1,12 +1,12 @@
-# Xenoblade Chronicles™: Definitive Edition – Nintendo Switch™ 2 Edition
+# Xenoblade Chronicles™ Definitive Edition
 
 **Title ID:** `0100FF500E34A000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `92C78BB3DCBBC3F7` | 1.1.2 | 106 | [cheats/92C78BB3DCBBC3F7.txt](cheats/92C78BB3DCBBC3F7.txt) |
+| `2E071B4562D6656B` | 1.0.0 | 96 | [cheats/2E071B4562D6656B.txt](cheats/2E071B4562D6656B.txt) |
 | `1EC9082CB52ECAF5` | ? | 149 | [cheats/1EC9082CB52ECAF5.txt](cheats/1EC9082CB52ECAF5.txt) |
-| `2E071B4562D6656B` | ? | 96 | [cheats/2E071B4562D6656B.txt](cheats/2E071B4562D6656B.txt) |
 
 [← All games](../../README.md)
 
@@ -120,6 +120,109 @@
 - Fast art recharge
 - Movement speed x2
 - Movement speed x4
+
+</details>
+
+## 2E071B4562D6656B (v1.0.0)
+
+<details><summary>96 cheats</summary>
+
+- 01\# moonjump
+- 02\# P1 Max Health
+- 03\# P1 No Cooldown
+- 04\# P1 Max XP
+- 05\# P2 Max health
+- 06\# P2 No Cooldown
+- 07\# P2 Max XP
+- Max Money
+- 01\# All Max Health
+- 02\# All AP No Cooldown
+- 03\# All Max Abillities
+- 04\# All Max Critical hit range
+- 05\# All Max XP
+- 06\# All Max AP
+- 07\# All Max SP
+- 8 times the amount of material to start
+- 16 times of SP points
+- 16 experience points
+- moonjump
+- noppon stone 999999
+- Collectable and materials 99
+- 2x experience points
+- Unlock All Arts
+- Unlock and Max All Arts
+- Unlock and Max OP All Arts
+- 01\# All Max Health
+- 02\# All AP No Cooldown
+- 03\# All Max Abillities
+- 04\# All Max Critical hit range
+- 05\# All Max XP
+- 06\# All Max AP
+- 07\# All Max SP
+- 08\# moonjump
+- 09\# Speed x 2
+- 10\# Max Money
+- 11\# Party Gauge Max
+- 12\# Unlock map and Landmarks
+- Unlock map and Landmarks(off)
+- 13\# Materials & valuables 50 times
+- Material & valuables (off)
+- Always full Party Gauge (on)
+- Always full Party Gauge (off)
+- No Cooldown (on)
+- No Cooldown (off)
+- Enable Gem Crafting in Menu (on)
+- Enable Gem Crafting in Menu (off)
+- Buy Items for free (on)
+- Buy Items for free (off)
+- Always drop biggest treasure chest (on)
+- Always drop biggest treasure chest (off)
+- No Fall Damage (on)
+- No Fall Damage (off)
+- 5x Jump Velocity (on)
+- 10x Jump Velocity (on)
+- Default Jump Velocity (off)
+- 2x Move Velocity (Hold ZL)
+- 5x Move Velocity (Hold ZL)
+- 10x Move Velocity (Hold ZL)
+- Collectable and Materials 99v2
+- Shulk Talent Art no Cooldown
+- shulk strength
+- Collectable and Materials 90
+- AP x8
+- AP x32
+- All Max Abillities
+- HP Max
+- Affinity Coin x8
+- SP x4
+- SP x8
+- Exp x32
+- All Max XP
+- Critical Rate Max
+- All Max Health
+- Material pick-up x4
+- SP x16
+- Affinity Coin x4
+- Challenge Coin x8
+- Money doesn't decrease
+- Exp x8
+- All AP No Cooldown
+- All Max Critical hit range
+- Affinity exp x8
+- AP x4
+- SP x32
+- Challenge Coin x4
+- P1 Max Health
+- P1 No Cooldown
+- P1 Max XP
+- P2 Max health
+- P2 No Cooldown
+- P2 Max XP
+- Exp x4
+- Exp x16
+- AP x16
+- Material pick-up x8
+- Party Gauge Max
 
 </details>
 
@@ -276,108 +379,5 @@
 - Unlock and Max All Arts
 - Unlock and Max OP All Arts
 - Xenoblade Chronicles v1.1.2
-
-</details>
-
-## 2E071B4562D6656B
-
-<details><summary>96 cheats</summary>
-
-- 01\# moonjump
-- 02\# P1 Max Health
-- 03\# P1 No Cooldown
-- 04\# P1 Max XP
-- 05\# P2 Max health
-- 06\# P2 No Cooldown
-- 07\# P2 Max XP
-- Max Money
-- 01\# All Max Health
-- 02\# All AP No Cooldown
-- 03\# All Max Abillities
-- 04\# All Max Critical hit range
-- 05\# All Max XP
-- 06\# All Max AP
-- 07\# All Max SP
-- 8 times the amount of material to start
-- 16 times of SP points
-- 16 experience points
-- moonjump
-- noppon stone 999999
-- Collectable and materials 99
-- 2x experience points
-- Unlock All Arts
-- Unlock and Max All Arts
-- Unlock and Max OP All Arts
-- 01\# All Max Health
-- 02\# All AP No Cooldown
-- 03\# All Max Abillities
-- 04\# All Max Critical hit range
-- 05\# All Max XP
-- 06\# All Max AP
-- 07\# All Max SP
-- 08\# moonjump
-- 09\# Speed x 2
-- 10\# Max Money
-- 11\# Party Gauge Max
-- 12\# Unlock map and Landmarks
-- Unlock map and Landmarks(off)
-- 13\# Materials & valuables 50 times
-- Material & valuables (off)
-- Always full Party Gauge (on)
-- Always full Party Gauge (off)
-- No Cooldown (on)
-- No Cooldown (off)
-- Enable Gem Crafting in Menu (on)
-- Enable Gem Crafting in Menu (off)
-- Buy Items for free (on)
-- Buy Items for free (off)
-- Always drop biggest treasure chest (on)
-- Always drop biggest treasure chest (off)
-- No Fall Damage (on)
-- No Fall Damage (off)
-- 5x Jump Velocity (on)
-- 10x Jump Velocity (on)
-- Default Jump Velocity (off)
-- 2x Move Velocity (Hold ZL)
-- 5x Move Velocity (Hold ZL)
-- 10x Move Velocity (Hold ZL)
-- Collectable and Materials 99v2
-- Shulk Talent Art no Cooldown
-- shulk strength
-- Collectable and Materials 90
-- AP x8
-- AP x32
-- All Max Abillities
-- HP Max
-- Affinity Coin x8
-- SP x4
-- SP x8
-- Exp x32
-- All Max XP
-- Critical Rate Max
-- All Max Health
-- Material pick-up x4
-- SP x16
-- Affinity Coin x4
-- Challenge Coin x8
-- Money doesn't decrease
-- Exp x8
-- All AP No Cooldown
-- All Max Critical hit range
-- Affinity exp x8
-- AP x4
-- SP x32
-- Challenge Coin x4
-- P1 Max Health
-- P1 No Cooldown
-- P1 Max XP
-- P2 Max health
-- P2 No Cooldown
-- P2 Max XP
-- Exp x4
-- Exp x16
-- AP x16
-- Material pick-up x8
-- Party Gauge Max
 
 </details>

@@ -2,12 +2,12 @@
  "id": "0100755017EE0025",
  "name": "FANTASY LIFE i: The Girl Who Steals Time",
  "publisher": "LEVEL5",
- "released": null,
+ "released": "20250521",
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
    "id": "16DF2D999C7ADAD7",
-   "version": null,
+   "version": "2.1.0",
    "cheats": 106,
    "credits": "[credits: WiduraGoez, TomSwitch, LaMano, pillowbasher, patjenova & iSharingan]",
    "names": [

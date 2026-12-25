@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B166FC2D795D2AA1` | 1.7 | 30 | [cheats/B166FC2D795D2AA1.txt](cheats/B166FC2D795D2AA1.txt) |
 | `758226EAE49FE1BB` | 1.5 | 26 | [cheats/758226EAE49FE1BB.txt](cheats/758226EAE49FE1BB.txt) |
-| `24017817548C5EB7` | 1.1.0 | 26 | [cheats/24017817548C5EB7.txt](cheats/24017817548C5EB7.txt) |
+| `24017817548C5EB7` | 1.3.0 | 26 | [cheats/24017817548C5EB7.txt](cheats/24017817548C5EB7.txt) |
 | `5997FEF7E3BBB649` | ? | 6 | [cheats/5997FEF7E3BBB649.txt](cheats/5997FEF7E3BBB649.txt) |
 | `F0CFD7525A606642` | ? | 6 | [cheats/F0CFD7525A606642.txt](cheats/F0CFD7525A606642.txt) |
 
@@ -82,7 +82,7 @@
 
 </details>
 
-## 24017817548C5EB7 (v1.1.0)
+## 24017817548C5EB7 (v1.3.0)
 
 <details><summary>26 cheats</summary>
 

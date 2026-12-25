@@ -6,11 +6,11 @@
 |---|---|---:|---|
 | `32487E7E3D94954E` | 3.1.1 | 16 | [cheats/32487E7E3D94954E.txt](cheats/32487E7E3D94954E.txt) |
 | `A85C59AEDF83E5C9` | 3.0.0 | 9 | [cheats/A85C59AEDF83E5C9.txt](cheats/A85C59AEDF83E5C9.txt) |
-| `A9B238505A969318` | 1.9.0 | 4 | [cheats/A9B238505A969318.txt](cheats/A9B238505A969318.txt) |
-| `F5942324C223CD16` | 1.8.0 | 2 | [cheats/F5942324C223CD16.txt](cheats/F5942324C223CD16.txt) |
-| `88EF9ECB522D12DB` | 1.7.0 | 6 | [cheats/88EF9ECB522D12DB.txt](cheats/88EF9ECB522D12DB.txt) |
-| `4B9A64DED26C6E46` | 1.6.0 | 2 | [cheats/4B9A64DED26C6E46.txt](cheats/4B9A64DED26C6E46.txt) |
-| `9FDA2C32E8DE3EBF` | 1.10.0 | 4 | [cheats/9FDA2C32E8DE3EBF.txt](cheats/9FDA2C32E8DE3EBF.txt) |
+| `9FDA2C32E8DE3EBF` | 2.3.0 | 4 | [cheats/9FDA2C32E8DE3EBF.txt](cheats/9FDA2C32E8DE3EBF.txt) |
+| `A9B238505A969318` | 2.2.0 | 4 | [cheats/A9B238505A969318.txt](cheats/A9B238505A969318.txt) |
+| `F5942324C223CD16` | 2.1.1 | 2 | [cheats/F5942324C223CD16.txt](cheats/F5942324C223CD16.txt) |
+| `88EF9ECB522D12DB` | 2.1.0 | 6 | [cheats/88EF9ECB522D12DB.txt](cheats/88EF9ECB522D12DB.txt) |
+| `4B9A64DED26C6E46` | 2.0.1 | 2 | [cheats/4B9A64DED26C6E46.txt](cheats/4B9A64DED26C6E46.txt) |
 | `52CC27E48904C407` | ? | 2 | [cheats/52CC27E48904C407.txt](cheats/52CC27E48904C407.txt) |
 
 [← All games](../../README.md)
@@ -54,7 +54,18 @@
 
 </details>
 
-## A9B238505A969318 (v1.9.0)
+## 9FDA2C32E8DE3EBF (v2.3.0)
+
+<details><summary>4 cheats</summary>
+
+- \#01\# Player Infinite Super
+- \#02\# CPU No Super
+- Infinite Super
+- CPU No Super
+
+</details>
+
+## A9B238505A969318 (v2.2.0)
 
 <details><summary>4 cheats</summary>
 
@@ -65,7 +76,7 @@
 
 </details>
 
-## F5942324C223CD16 (v1.8.0)
+## F5942324C223CD16 (v2.1.1)
 
 <details><summary>2 cheats</summary>
 
@@ -74,7 +85,7 @@
 
 </details>
 
-## 88EF9ECB522D12DB (v1.7.0)
+## 88EF9ECB522D12DB (v2.1.0)
 
 <details><summary>6 cheats</summary>
 
@@ -87,23 +98,12 @@
 
 </details>
 
-## 4B9A64DED26C6E46 (v1.6.0)
+## 4B9A64DED26C6E46 (v2.0.1)
 
 <details><summary>2 cheats</summary>
 
 - \#01\# Player Infinite Super
 - Infinite Super
-
-</details>
-
-## 9FDA2C32E8DE3EBF (v1.10.0)
-
-<details><summary>4 cheats</summary>
-
-- \#01\# Player Infinite Super
-- \#02\# CPU No Super
-- Infinite Super
-- CPU No Super
 
 </details>
 

@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `14C878ECCA9D7CB5` | 1.5.3 | 163 | [cheats/14C878ECCA9D7CB5.txt](cheats/14C878ECCA9D7CB5.txt) |
+| `14C878ECCA9D7CB5` | 1.53 | 163 | [cheats/14C878ECCA9D7CB5.txt](cheats/14C878ECCA9D7CB5.txt) |
 | `083096496C84976C` | ? | 8 | [cheats/083096496C84976C.txt](cheats/083096496C84976C.txt) |
 | `11253BFCF0934D84` | ? | 8 | [cheats/11253BFCF0934D84.txt](cheats/11253BFCF0934D84.txt) |
 | `681F1664D737EC88` | ? | 87 | [cheats/681F1664D737EC88.txt](cheats/681F1664D737EC88.txt) |
@@ -17,7 +17,7 @@
 
 [← All games](../../README.md)
 
-## 14C878ECCA9D7CB5 (v1.5.3)
+## 14C878ECCA9D7CB5 (v1.53)
 
 <details><summary>163 cheats</summary>
 

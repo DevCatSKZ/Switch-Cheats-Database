@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D597DE8544D8ED4F` | 1.0.3 | 11 | [cheats/D597DE8544D8ED4F.txt](cheats/D597DE8544D8ED4F.txt) |
+| `D597DE8544D8ED4F` | 1.0.4 | 11 | [cheats/D597DE8544D8ED4F.txt](cheats/D597DE8544D8ED4F.txt) |
 | `A826AD7B5CB6C048` | ? | 9 | [cheats/A826AD7B5CB6C048.txt](cheats/A826AD7B5CB6C048.txt) |
 | `C5821D9CE5C36E4F` | ? | 6 | [cheats/C5821D9CE5C36E4F.txt](cheats/C5821D9CE5C36E4F.txt) |
 
 [← All games](../../README.md)
 
-## D597DE8544D8ED4F (v1.0.3)
+## D597DE8544D8ED4F (v1.0.4)
 
 <details><summary>11 cheats</summary>
 

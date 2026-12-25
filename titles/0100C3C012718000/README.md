@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `BB2DDA80E83D0B2F` | 1.0.8 | 12 | [cheats/BB2DDA80E83D0B2F.txt](cheats/BB2DDA80E83D0B2F.txt) |
+| `2CF52C8DA4468946` | 1.0.7 | 24 | [cheats/2CF52C8DA4468946.txt](cheats/2CF52C8DA4468946.txt) |
 | `138F0C0421E3EE22` | ? | 2 | [cheats/138F0C0421E3EE22.txt](cheats/138F0C0421E3EE22.txt) |
-| `2CF52C8DA4468946` | ? | 24 | [cheats/2CF52C8DA4468946.txt](cheats/2CF52C8DA4468946.txt) |
 | `7263A54A1E58DD45` | ? | 20 | [cheats/7263A54A1E58DD45.txt](cheats/7263A54A1E58DD45.txt) |
 
 [← All games](../../README.md)
@@ -30,16 +30,7 @@
 
 </details>
 
-## 138F0C0421E3EE22
-
-<details><summary>2 cheats</summary>
-
-- 60 FPS
-- Default 30 FPS
-
-</details>
-
-## 2CF52C8DA4468946
+## 2CF52C8DA4468946 (v1.0.7)
 
 <details><summary>24 cheats</summary>
 
@@ -67,6 +58,15 @@
 - 14\# glider (Press R)
 - 15\# explode nearby vehicles (Press R)
 - Cheat functions(off)
+
+</details>
+
+## 138F0C0421E3EE22
+
+<details><summary>2 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
 
 </details>
 

@@ -6,24 +6,6 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "56E611CAC30AED49",
-   "version": "1.2.0",
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "专注保持最大",
-    "秒杀",
-    "Salt Max",
-    "技能宝珠使用不减",
-    "Gold Max",
-    "消费类道具使用不减",
-    "按住B键飘浮",
-    "气力不减",
-    "无敌",
-    "HP不减"
-   ]
-  },
-  {
    "id": "ECF47ADE11877035",
    "version": "1.0.3",
    "cheats": 12,
@@ -58,6 +40,24 @@
     "Status Max",
     "Salt Max",
     "Gold Max"
+   ]
+  },
+  {
+   "id": "56E611CAC30AED49",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "专注保持最大",
+    "秒杀",
+    "Salt Max",
+    "技能宝珠使用不减",
+    "Gold Max",
+    "消费类道具使用不减",
+    "按住B键飘浮",
+    "气力不减",
+    "无敌",
+    "HP不减"
    ]
   }
  ]

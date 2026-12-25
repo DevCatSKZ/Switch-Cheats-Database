@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `0C00FC37B0610FBD` | 1.0.5 | 25 | [cheats/0C00FC37B0610FBD.txt](cheats/0C00FC37B0610FBD.txt) |
+| `2980E59C32A0E147` | 1.0.4 | 171 | [cheats/2980E59C32A0E147.txt](cheats/2980E59C32A0E147.txt) |
 | `1C42BC734E792AFB` | 1.0.3 | 6 | [cheats/1C42BC734E792AFB.txt](cheats/1C42BC734E792AFB.txt) |
-| `2980E59C32A0E147` | ? | 171 | [cheats/2980E59C32A0E147.txt](cheats/2980E59C32A0E147.txt) |
 | `550F2E8B387B4520` | ? | 242 | [cheats/550F2E8B387B4520.txt](cheats/550F2E8B387B4520.txt) |
 | `F1AE192C465BD920` | ? | 141 | [cheats/F1AE192C465BD920.txt](cheats/F1AE192C465BD920.txt) |
 
@@ -46,22 +46,7 @@ Credits: 2K417 (GBATemp)
 
 </details>
 
-## 1C42BC734E792AFB (v1.0.3)
-
-Credits: www.imwmi.com
-
-<details><summary>6 cheats</summary>
-
-- Restore code (to be used after unchecking any of the following cheats)
-- 1.Ancient Magic
-- 2.Broom Maximum Acceleration
-- 3.Magic Potions Quick Finish
-- 4.Rapid plant growth (use before planting)
-- 5.Unlimited shopping
-
-</details>
-
-## 2980E59C32A0E147
+## 2980E59C32A0E147 (v1.0.4)
 
 Credits: @zzpong, @khuong & @patjenova
 
@@ -238,6 +223,21 @@ Credits: @zzpong, @khuong & @patjenova
 - 20\# Inf Broom Boost
 - 21\# Ignore Conjuration Requirements
 - 22\# Remove Items When Sell x100 (For Gear Glitch)
+
+</details>
+
+## 1C42BC734E792AFB (v1.0.3)
+
+Credits: www.imwmi.com
+
+<details><summary>6 cheats</summary>
+
+- Restore code (to be used after unchecking any of the following cheats)
+- 1.Ancient Magic
+- 2.Broom Maximum Acceleration
+- 3.Magic Potions Quick Finish
+- 4.Rapid plant growth (use before planting)
+- 5.Unlimited shopping
 
 </details>
 

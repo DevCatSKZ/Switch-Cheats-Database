@@ -6,18 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "314920E043074742",
-   "version": "1.1.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Infinite Health",
-    "99999999 Money",
-    "99999999 Experience",
-    "Infinite Nitro"
-   ]
-  },
-  {
    "id": "90B2CBD13A1F4249",
    "version": "1.0.3",
    "cheats": 5,
@@ -37,6 +25,18 @@
    "credits": null,
    "names": [
     "Money"
+   ]
+  },
+  {
+   "id": "314920E043074742",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infinite Health",
+    "99999999 Money",
+    "99999999 Experience",
+    "Infinite Nitro"
    ]
   }
  ]

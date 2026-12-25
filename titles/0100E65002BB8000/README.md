@@ -8,7 +8,7 @@
 | `E7F845093E8CBC68` | 1.6.15.13 | 29 | [cheats/E7F845093E8CBC68.txt](cheats/E7F845093E8CBC68.txt) |
 | `54D5695B9F5D8248` | 1.5.4.2 | 34 | [cheats/54D5695B9F5D8248.txt](cheats/54D5695B9F5D8248.txt) |
 | `F24CC94CB6289ED2` | 1.5.4.1 | 11 | [cheats/F24CC94CB6289ED2.txt](cheats/F24CC94CB6289ED2.txt) |
-| `44BA37318C492264` | 1.2.0 | 11 | [cheats/44BA37318C492264.txt](cheats/44BA37318C492264.txt) |
+| `44BA37318C492264` | ? | 11 | [cheats/44BA37318C492264.txt](cheats/44BA37318C492264.txt) |
 | `A5C617C14A7F3F66` | ? | 26 | [cheats/A5C617C14A7F3F66.txt](cheats/A5C617C14A7F3F66.txt) |
 | `C45898E4542ECCDA` | ? | 3 | [cheats/C45898E4542ECCDA.txt](cheats/C45898E4542ECCDA.txt) |
 | `D409E82B9000AA32` | ? | 44 | [cheats/D409E82B9000AA32.txt](cheats/D409E82B9000AA32.txt) |
@@ -134,7 +134,7 @@ Credits: Xiaowen (晓纹)
 
 </details>
 
-## 44BA37318C492264 (v1.2.0)
+## 44BA37318C492264
 
 <details><summary>11 cheats</summary>
 

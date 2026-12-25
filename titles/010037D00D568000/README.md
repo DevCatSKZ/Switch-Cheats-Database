@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FCB264311604CA8B` | 1.4.0 | 15 | [cheats/FCB264311604CA8B.txt](cheats/FCB264311604CA8B.txt) |
+| `FCB264311604CA8B` | 1.18.00 | 15 | [cheats/FCB264311604CA8B.txt](cheats/FCB264311604CA8B.txt) |
 | `998578D430BC7D3F` | ? | 5 | [cheats/998578D430BC7D3F.txt](cheats/998578D430BC7D3F.txt) |
 
 [← All games](../../README.md)
 
-## FCB264311604CA8B (v1.4.0)
+## FCB264311604CA8B (v1.18.00)
 
 <details><summary>15 cheats</summary>
 

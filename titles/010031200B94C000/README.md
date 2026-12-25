@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `11428E3E3BEC214E` | 1.3.0 | 6 | [cheats/11428E3E3BEC214E.txt](cheats/11428E3E3BEC214E.txt) |
-| `CC7797E4EF90C248` | 1.1.0 | 1 | [cheats/CC7797E4EF90C248.txt](cheats/CC7797E4EF90C248.txt) |
+| `11428E3E3BEC214E` | 1.0.3 | 6 | [cheats/11428E3E3BEC214E.txt](cheats/11428E3E3BEC214E.txt) |
+| `CC7797E4EF90C248` | 1.0.1 | 1 | [cheats/CC7797E4EF90C248.txt](cheats/CC7797E4EF90C248.txt) |
 
 [← All games](../../README.md)
 
-## 11428E3E3BEC214E (v1.3.0)
+## 11428E3E3BEC214E (v1.0.3)
 
 <details><summary>6 cheats</summary>
 
@@ -22,7 +22,7 @@
 
 </details>
 
-## CC7797E4EF90C248 (v1.1.0)
+## CC7797E4EF90C248 (v1.0.1)
 
 <details><summary>1 cheats</summary>
 

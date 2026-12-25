@@ -5,12 +5,13 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2607A74F5DF7754C` | 2.7.7.92380 | 116 | [cheats/2607A74F5DF7754C.txt](cheats/2607A74F5DF7754C.txt) |
+| `9B9E182991F3F5B5` | 2.7.6.90885 | 34 | [cheats/9B9E182991F3F5B5.txt](cheats/9B9E182991F3F5B5.txt) |
 | `E5CD0078F196B4ED` | 2.7.1.76692 | 49 | [cheats/E5CD0078F196B4ED.txt](cheats/E5CD0078F196B4ED.txt) |
 | `1DA2A1A648905450` | 2.7.0.74170 | 97 | [cheats/1DA2A1A648905450.txt](cheats/1DA2A1A648905450.txt) |
 | `A3E80174BF5AE455` | 2.6.5.58790 | 17 | [cheats/A3E80174BF5AE455.txt](cheats/A3E80174BF5AE455.txt) |
+| `2D117920406C4B15` | 2.6.3 | 10 | [cheats/2D117920406C4B15.txt](cheats/2D117920406C4B15.txt) |
+| `AB8893B8563CB2FD` | 2.6.3 | 10 | [cheats/AB8893B8563CB2FD.txt](cheats/AB8893B8563CB2FD.txt) |
 | `49824031540BD731` | 2.6.10.71530 | 101 | [cheats/49824031540BD731.txt](cheats/49824031540BD731.txt) |
-| `2D117920406C4B15` | 1.1.0 | 10 | [cheats/2D117920406C4B15.txt](cheats/2D117920406C4B15.txt) |
-| `AB8893B8563CB2FD` | 1.1.0 | 10 | [cheats/AB8893B8563CB2FD.txt](cheats/AB8893B8563CB2FD.txt) |
 | `07615668130A17E6` | ? | 2 | [cheats/07615668130A17E6.txt](cheats/07615668130A17E6.txt) |
 | `2AC6DB9E14898083` | ? | 134 | [cheats/2AC6DB9E14898083.txt](cheats/2AC6DB9E14898083.txt) |
 | `46B754C506E2EE0A` | ? | 22 | [cheats/46B754C506E2EE0A.txt](cheats/46B754C506E2EE0A.txt) |
@@ -18,7 +19,6 @@
 | `74D150E5615F16A5` | ? | 63 | [cheats/74D150E5615F16A5.txt](cheats/74D150E5615F16A5.txt) |
 | `886ECE1A03D81E52` | ? | 45 | [cheats/886ECE1A03D81E52.txt](cheats/886ECE1A03D81E52.txt) |
 | `8972613A7CA4E46D` | ? | 128 | [cheats/8972613A7CA4E46D.txt](cheats/8972613A7CA4E46D.txt) |
-| `9B9E182991F3F5B5` | ? | 34 | [cheats/9B9E182991F3F5B5.txt](cheats/9B9E182991F3F5B5.txt) |
 | `9E482902ED2B3EBD` | ? | 45 | [cheats/9E482902ED2B3EBD.txt](cheats/9E482902ED2B3EBD.txt) |
 | `C0F4B9FFFFA1F5DD` | ? | 109 | [cheats/C0F4B9FFFFA1F5DD.txt](cheats/C0F4B9FFFFA1F5DD.txt) |
 | `CE8303266DA1000B` | ? | 150 | [cheats/CE8303266DA1000B.txt](cheats/CE8303266DA1000B.txt) |
@@ -150,6 +150,49 @@ Credits: James45
 - Pickup range expanded OFF
 - Money
 - Blood Fragment 500
+
+</details>
+
+## 9B9E182991F3F5B5 (v2.7.6.90885)
+
+Credits: Patrick PK
+
+<details><summary>34 cheats</summary>
+
+- Master Code
+- Reset Attribute Overflow Caused by Save Modifier
+- Obtain all DLC Items
+- Drop Seasonal Items
+- Quickly return to the city and Book of Kane Appraisal
+- 100% legendary equipment drop
+- \*Decoration props specially used for inventory display testing
+- \*Drop any items (cattle staff, etc.)
+- 100% Ancient Equipment Drop
+- Unlimited Health
+- Unlimited Energy
+- One Hit Kill
+- Magic Item Drop Rate x1.000.000%
+- Gold Drop Rate x100.000.000%
+- Gold, Blood Rock and Materials Increased x10
+- Gold, Blood Rock and Materials Locked
+- Blood Rock Locked x1337
+- Materials locked x31337
+- Gold Locked 1.337.420.999
+- Maximum After Splitting Special Materials
+- Quick Identification
+- Quick Production
+- Quick Enchantment
+- Quick Kanai’s Box
+- Kanai’s Box Don't Consume Materials
+- Legendary Gems Quick Upgrade
+- Legendary Gems Have Upgrade Chance 100%
+- Legendary Gems Upgraded to the Maximum After 1 Upgrade
+- Secret Realm Progress x1000
+- Legendary Gem Upgrades x10
+- Legendary Gem Upgrades no Longer Reduced
+- EXP Multiplier x256
+- Maximum Level After Upgrade
+- Master Code
 
 </details>
 
@@ -341,6 +384,40 @@ Credits: Jc08
 
 </details>
 
+## 2D117920406C4B15 (v2.6.3)
+
+<details><summary>10 cheats</summary>
+
+- Blood Fragment 500
+- Inf Skill Guage
+- Money
+- All Material 777
+- Inf HP
+- All Material 777
+- Blood Fragment 500
+- Inf HP
+- Inf Skill Guage
+- Money
+
+</details>
+
+## AB8893B8563CB2FD (v2.6.3)
+
+<details><summary>10 cheats</summary>
+
+- Inf Skill Guage
+- Money
+- All Material 777
+- Blood Fragment 500
+- Inf HP
+- All Material 777
+- Blood Fragment 500
+- Inf HP
+- Inf Skill Guage
+- Money
+
+</details>
+
 ## 49824031540BD731 (v2.6.10.71530)
 
 Credits: 91WII / MDCNYM
@@ -448,40 +525,6 @@ Credits: 91WII / MDCNYM
 - D3 AMIIBO Whimsy shire
 - Unlimited D3 AMIIBO Activation
 - Unlimited AMIIBO Activation
-
-</details>
-
-## 2D117920406C4B15 (v1.1.0)
-
-<details><summary>10 cheats</summary>
-
-- Blood Fragment 500
-- Inf Skill Guage
-- Money
-- All Material 777
-- Inf HP
-- All Material 777
-- Blood Fragment 500
-- Inf HP
-- Inf Skill Guage
-- Money
-
-</details>
-
-## AB8893B8563CB2FD (v1.1.0)
-
-<details><summary>10 cheats</summary>
-
-- Inf Skill Guage
-- Money
-- All Material 777
-- Blood Fragment 500
-- Inf HP
-- All Material 777
-- Blood Fragment 500
-- Inf HP
-- Inf Skill Guage
-- Money
 
 </details>
 
@@ -951,49 +994,6 @@ Credits: 2B
 - skill no cooldown OFF
 - skill no cooldown
 - storage limit up max 910
-
-</details>
-
-## 9B9E182991F3F5B5
-
-Credits: Patrick PK
-
-<details><summary>34 cheats</summary>
-
-- Master Code
-- Reset Attribute Overflow Caused by Save Modifier
-- Obtain all DLC Items
-- Drop Seasonal Items
-- Quickly return to the city and Book of Kane Appraisal
-- 100% legendary equipment drop
-- \*Decoration props specially used for inventory display testing
-- \*Drop any items (cattle staff, etc.)
-- 100% Ancient Equipment Drop
-- Unlimited Health
-- Unlimited Energy
-- One Hit Kill
-- Magic Item Drop Rate x1.000.000%
-- Gold Drop Rate x100.000.000%
-- Gold, Blood Rock and Materials Increased x10
-- Gold, Blood Rock and Materials Locked
-- Blood Rock Locked x1337
-- Materials locked x31337
-- Gold Locked 1.337.420.999
-- Maximum After Splitting Special Materials
-- Quick Identification
-- Quick Production
-- Quick Enchantment
-- Quick Kanai’s Box
-- Kanai’s Box Don't Consume Materials
-- Legendary Gems Quick Upgrade
-- Legendary Gems Have Upgrade Chance 100%
-- Legendary Gems Upgraded to the Maximum After 1 Upgrade
-- Secret Realm Progress x1000
-- Legendary Gem Upgrades x10
-- Legendary Gem Upgrades no Longer Reduced
-- EXP Multiplier x256
-- Maximum Level After Upgrade
-- Master Code
 
 </details>
 

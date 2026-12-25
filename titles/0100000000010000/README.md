@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `B424BE150A8E7D78` | 1.4.1 | 31 | [cheats/B424BE150A8E7D78.txt](cheats/B424BE150A8E7D78.txt) |
-| `F5DCCDDB37E97724` | 1.3.0 | 27 | [cheats/F5DCCDDB37E97724.txt](cheats/F5DCCDDB37E97724.txt) |
+| `F5DCCDDB37E97724` | 1.2.0 | 27 | [cheats/F5DCCDDB37E97724.txt](cheats/F5DCCDDB37E97724.txt) |
 | `3CA12DFAAF9C82DA` | 1.0.0 | 15 | [cheats/3CA12DFAAF9C82DA.txt](cheats/3CA12DFAAF9C82DA.txt) |
 
 [← All games](../../README.md)
@@ -48,7 +48,7 @@
 
 </details>
 
-## F5DCCDDB37E97724 (v1.3.0)
+## F5DCCDDB37E97724 (v1.2.0)
 
 <details><summary>27 cheats</summary>
 

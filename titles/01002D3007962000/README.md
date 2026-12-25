@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A2DFD07E5EB5F743` | 1.1.0 | 2 | [cheats/A2DFD07E5EB5F743.txt](cheats/A2DFD07E5EB5F743.txt) |
+| `A2DFD07E5EB5F743` | ? | 2 | [cheats/A2DFD07E5EB5F743.txt](cheats/A2DFD07E5EB5F743.txt) |
 
 [← All games](../../README.md)
 
-## A2DFD07E5EB5F743 (v1.1.0)
+## A2DFD07E5EB5F743
 
 <details><summary>2 cheats</summary>
 

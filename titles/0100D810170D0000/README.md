@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `0240741FC426C6C4` | 1.4 | 12 | [cheats/0240741FC426C6C4.txt](cheats/0240741FC426C6C4.txt) |
+| `976AB66E91F587B8` | 1.3 | 12 | [cheats/976AB66E91F587B8.txt](cheats/976AB66E91F587B8.txt) |
 | `71A1800E1093191B` | 1.1 | 10 | [cheats/71A1800E1093191B.txt](cheats/71A1800E1093191B.txt) |
-| `976AB66E91F587B8` | ? | 12 | [cheats/976AB66E91F587B8.txt](cheats/976AB66E91F587B8.txt) |
 
 [← All games](../../README.md)
 
@@ -31,26 +31,7 @@ Credits: credits to @zzpong, @jhmiller, @2K417 & @TomSwitch
 
 </details>
 
-## 71A1800E1093191B (v1.1)
-
-Credits: tomvita
-
-<details><summary>10 cheats</summary>
-
-- Off enable
--   moonjump
-- hp no dec
-- pipe no dec
-- For info
-- stats
-- pipe 2
-- hp 120
-- end
-- end
-
-</details>
-
-## 976AB66E91F587B8
+## 976AB66E91F587B8 (v1.3)
 
 Credits: Jasting - www.tekqart.com
 
@@ -67,6 +48,25 @@ Credits: Jasting - www.tekqart.com
 - end
 - HP + Immunity To Fire & From Using Jade (jhmiller)
 - OFF HP + Immunity
+- end
+
+</details>
+
+## 71A1800E1093191B (v1.1)
+
+Credits: tomvita
+
+<details><summary>10 cheats</summary>
+
+- Off enable
+-   moonjump
+- hp no dec
+- pipe no dec
+- For info
+- stats
+- pipe 2
+- hp 120
+- end
 - end
 
 </details>

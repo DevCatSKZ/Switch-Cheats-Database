@@ -4,15 +4,15 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `9382989AF9636A1E` | 1.4.1.1 | 4 | [cheats/9382989AF9636A1E.txt](cheats/9382989AF9636A1E.txt) |
 | `5EAE657929360479` | 1.3.0.0 | 4 | [cheats/5EAE657929360479.txt](cheats/5EAE657929360479.txt) |
-| `9382989AF9636A1E` | ? | 4 | [cheats/9382989AF9636A1E.txt](cheats/9382989AF9636A1E.txt) |
 | `B1FB371FB03A6E6A` | ? | 5 | [cheats/B1FB371FB03A6E6A.txt](cheats/B1FB371FB03A6E6A.txt) |
 
 [← All games](../../README.md)
 
-## 5EAE657929360479 (v1.3.0.0)
+## 9382989AF9636A1E (v1.4.1.1)
 
-Credits: Jericoss version 1.3.0
+Credits: Jericoss
 
 <details><summary>4 cheats</summary>
 
@@ -23,9 +23,9 @@ Credits: Jericoss version 1.3.0
 
 </details>
 
-## 9382989AF9636A1E
+## 5EAE657929360479 (v1.3.0.0)
 
-Credits: Jericoss
+Credits: Jericoss version 1.3.0
 
 <details><summary>4 cheats</summary>
 

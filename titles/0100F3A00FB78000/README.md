@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `6911A0B8B685E532` | 1.1.0 | 6 | [cheats/6911A0B8B685E532.txt](cheats/6911A0B8B685E532.txt) |
+| `6911A0B8B685E532` | 1.0.2 | 6 | [cheats/6911A0B8B685E532.txt](cheats/6911A0B8B685E532.txt) |
 
 [← All games](../../README.md)
 
-## 6911A0B8B685E532 (v1.1.0)
+## 6911A0B8B685E532 (v1.0.2)
 
 <details><summary>6 cheats</summary>
 

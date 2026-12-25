@@ -447,6 +447,19 @@
    ]
   },
   {
+   "id": "9049EA1C527A35D7",
+   "version": "1.0.27776",
+   "cheats": 5,
+   "credits": "Az91",
+   "names": [
+    "master",
+    "HP",
+    "Moon Jump",
+    "Speed x2",
+    "master"
+   ]
+  },
+  {
    "id": "1D71738C36145136",
    "version": null,
    "cheats": 21,
@@ -548,19 +561,6 @@
     "time play slower x4",
     "game time set to 1h",
     "game time set to 10h"
-   ]
-  },
-  {
-   "id": "9049EA1C527A35D7",
-   "version": null,
-   "cheats": 5,
-   "credits": "Az91",
-   "names": [
-    "master",
-    "HP",
-    "Moon Jump",
-    "Speed x2",
-    "master"
    ]
   },
   {

@@ -1,4 +1,4 @@
-# Minecraft Dungeons Hero Edition
+# Minecraft Dungeons
 
 **Title ID:** `01006C100EC08000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/KR/US
 

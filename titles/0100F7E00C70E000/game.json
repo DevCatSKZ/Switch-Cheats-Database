@@ -39,22 +39,8 @@
    ]
   },
   {
-   "id": "1C42BC734E792AFB",
-   "version": "1.0.3",
-   "cheats": 6,
-   "credits": "www.imwmi.com",
-   "names": [
-    "Restore code (to be used after unchecking any of the following cheats)",
-    "1.Ancient Magic",
-    "2.Broom Maximum Acceleration",
-    "3.Magic Potions Quick Finish",
-    "4.Rapid plant growth (use before planting)",
-    "5.Unlimited shopping"
-   ]
-  },
-  {
    "id": "2980E59C32A0E147",
-   "version": null,
+   "version": "1.0.4",
    "cheats": 171,
    "credits": "@zzpong, @khuong & @patjenova",
    "names": [
@@ -229,6 +215,20 @@
     "20# Inf Broom Boost",
     "21# Ignore Conjuration Requirements",
     "22# Remove Items When Sell x100 (For Gear Glitch)"
+   ]
+  },
+  {
+   "id": "1C42BC734E792AFB",
+   "version": "1.0.3",
+   "cheats": 6,
+   "credits": "www.imwmi.com",
+   "names": [
+    "Restore code (to be used after unchecking any of the following cheats)",
+    "1.Ancient Magic",
+    "2.Broom Maximum Acceleration",
+    "3.Magic Potions Quick Finish",
+    "4.Rapid plant growth (use before planting)",
+    "5.Unlimited shopping"
    ]
   },
   {

@@ -1,6 +1,6 @@
 # Hadean Tactics
 
-**Title ID:** `0100CA1015DEC000` · **Publisher:** Emberfish Games · **Region:** AU/EU/HK/JP/US
+**Title ID:** `0100CA1015DEC000` · **Publisher:** Emberfish Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

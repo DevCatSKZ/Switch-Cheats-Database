@@ -4,24 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `5814A3099A30B54A` | 1.1.0 | 5 | [cheats/5814A3099A30B54A.txt](cheats/5814A3099A30B54A.txt) |
 | `CD6B72795A650749` | 1.0.3 | 7 | [cheats/CD6B72795A650749.txt](cheats/CD6B72795A650749.txt) |
 | `0DA43DE40287B24A` | ? | 5 | [cheats/0DA43DE40287B24A.txt](cheats/0DA43DE40287B24A.txt) |
+| `5814A3099A30B54A` | ? | 5 | [cheats/5814A3099A30B54A.txt](cheats/5814A3099A30B54A.txt) |
 | `82BCE946568DD041` | ? | 5 | [cheats/82BCE946568DD041.txt](cheats/82BCE946568DD041.txt) |
 
 [← All games](../../README.md)
-
-## 5814A3099A30B54A (v1.1.0)
-
-<details><summary>5 cheats</summary>
-
-- Lives unlimited
-- Time Freeze ON
-- Time Freeze OFF
-- Sonic Enable
-- Baby Robo Enable
-
-</details>
 
 ## CD6B72795A650749 (v1.0.3)
 
@@ -38,6 +26,18 @@
 </details>
 
 ## 0DA43DE40287B24A
+
+<details><summary>5 cheats</summary>
+
+- Lives unlimited
+- Time Freeze ON
+- Time Freeze OFF
+- Sonic Enable
+- Baby Robo Enable
+
+</details>
+
+## 5814A3099A30B54A
 
 <details><summary>5 cheats</summary>
 

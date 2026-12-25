@@ -6,6 +6,24 @@
  "regions": "AU/EU/HK/US",
  "builds": [
   {
+   "id": "DADF52C97D951FBC",
+   "version": "1.80",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Master Code Renemu",
+    "Invincible God Mode",
+    "Unlimited Breathing Technique",
+    "Unlimited Battle Time",
+    "Kimetsu Points 777777 When Opening Menu",
+    "Kimetsu Points Obtain x2",
+    "Kimetsu Points Obtain x4",
+    "Kimetsu Points Obtain x8",
+    "Kimetsu Points Obtain x16",
+    "Kimetsu Points Obtain x32"
+   ]
+  },
+  {
    "id": "E22022FB7024085F",
    "version": "1.50",
    "cheats": 15,
@@ -60,24 +78,6 @@
     "关闭无限生命",
     "锁定子弹免换弹",
     "锁定生命"
-   ]
-  },
-  {
-   "id": "DADF52C97D951FBC",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "Master Code Renemu",
-    "Invincible God Mode",
-    "Unlimited Breathing Technique",
-    "Unlimited Battle Time",
-    "Kimetsu Points 777777 When Opening Menu",
-    "Kimetsu Points Obtain x2",
-    "Kimetsu Points Obtain x4",
-    "Kimetsu Points Obtain x8",
-    "Kimetsu Points Obtain x16",
-    "Kimetsu Points Obtain x32"
    ]
   }
  ]

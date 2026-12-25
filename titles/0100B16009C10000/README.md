@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2AD8FF948353FDFD` | 1.1.0 | 3 | [cheats/2AD8FF948353FDFD.txt](cheats/2AD8FF948353FDFD.txt) |
+| `2AD8FF948353FDFD` | ? | 3 | [cheats/2AD8FF948353FDFD.txt](cheats/2AD8FF948353FDFD.txt) |
 
 [← All games](../../README.md)
 
-## 2AD8FF948353FDFD (v1.1.0)
+## 2AD8FF948353FDFD
 
 <details><summary>3 cheats</summary>
 

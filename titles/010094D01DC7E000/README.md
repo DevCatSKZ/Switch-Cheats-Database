@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `80876AF5CEF98E23` | ? | 12 | [cheats/80876AF5CEF98E23.txt](cheats/80876AF5CEF98E23.txt) |
+| `80876AF5CEF98E23` | 1.0.5 | 12 | [cheats/80876AF5CEF98E23.txt](cheats/80876AF5CEF98E23.txt) |
 
 [← All games](../../README.md)
 
-## 80876AF5CEF98E23
+## 80876AF5CEF98E23 (v1.0.5)
 
 Credits: @morarin gbatemp
 

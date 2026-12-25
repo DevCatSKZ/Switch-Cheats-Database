@@ -101,7 +101,7 @@
 | [Potata: Fairy Flower](../titles/01005FC010EB2000/README.md) | `01005FC010EB2000` | 1 | 3 |
 | [Potion Permit](../titles/010025F0126FE000/README.md) | `010025F0126FE000` | 4 | 133 |
 | [Potion Permit](../titles/0100CDC01E300000/README.md) | `0100CDC01E300000` | 1 | 6 |
-| [Power Rangers: Battle for the Grid - Retail Version](../titles/0100E1E00CF1A000/README.md) | `0100E1E00CF1A000` | 1 | 8 |
+| [Power Rangers: Battle for the Grid](../titles/0100E1E00CF1A000/README.md) | `0100E1E00CF1A000` | 1 | 8 |
 | [PowerSlave Exhumed](../titles/01008E100E416000/README.md) | `01008E100E416000` | 1 | 9 |
 | [Prehistoric Dude](../titles/010054F01266C000/README.md) | `010054F01266C000` | 1 | 4 |
 | [Pretty Girls Klondike Solitaire PLUS](../titles/0100F8E01D61A000/README.md) | `0100F8E01D61A000` | 1 | 6 |

@@ -2,12 +2,12 @@
  "id": "010044700DEB0001",
  "name": "Assassin’s Creed®: The Rebel Collection - Assassin’s Creed Rogue",
  "publisher": "Ubisoft",
- "released": null,
+ "released": "20191206",
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
    "id": "3DEF0E36AA8C6592",
-   "version": "1.0.1",
+   "version": "1.0.0",
    "cheats": 22,
    "credits": "patjenova version 1.0.1 fix test",
    "names": [

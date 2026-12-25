@@ -39,7 +39,7 @@
 | [Tears of Avia](../titles/010076E0150CC000/README.md) | `010076E0150CC000` | 1 | 11 |
 | [Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants](../titles/0100C7601CDAC000/README.md) | `0100C7601CDAC000` | 1 | 5 |
 | [Teenage Mutant Ninja Turtles: Mutants Unleashed](../titles/010013001BD62000/README.md) | `010013001BD62000` | 1 | 2 |
-| [Teenage Mutant Ninja Turtles: Shredder's Revenge - Anniversary Edition](../titles/0100FE701475A000/README.md) | `0100FE701475A000` | 9 | 96 |
+| [Teenage Mutant Ninja Turtles: Shredder's Revenge](../titles/0100FE701475A000/README.md) | `0100FE701475A000` | 9 | 96 |
 | [Teenage Mutant Ninja Turtles: Splintered Fate](../titles/01005CF01E784000/README.md) | `01005CF01E784000` | 4 | 61 |
 | [Teenage Mutant Ninja Turtles: Tactical Takedown](../titles/01009C2023AC0000/README.md) | `01009C2023AC0000` | 1 | 12 |
 | [TENGAI for Nintendo Switch](../titles/0100B2600A398000/README.md) | `0100B2600A398000` | 1 | 6 |
@@ -50,7 +50,7 @@
 | [Teslagrad](../titles/01005C8005F34000/README.md) | `01005C8005F34000` | 1 | 1 |
 | [Teslagrad 2](../titles/010078801815C000/README.md) | `010078801815C000` | 1 | 4 |
 | [TetherGeist](../titles/0100B05026436000/README.md) | `0100B05026436000` | 1 | 3 |
-| [Tetris 99 Retail Bundle](../titles/010040600C5CE000/README.md) | `010040600C5CE000` | 2 | 2 |
+| [Tetris® 99](../titles/010040600C5CE000/README.md) | `010040600C5CE000` | 2 | 2 |
 | [Tetris® Effect: Connected](../titles/0100DE501433A000/README.md) | `0100DE501433A000` | 3 | 115 |
 | [TEVI](../titles/010045D01D17E000/README.md) | `010045D01D17E000` | 1 | 6 |
 | [TEVI](../titles/010098401CEC4000/README.md) | `010098401CEC4000` | 1 | 6 |
@@ -275,9 +275,9 @@
 | [Trifox](../titles/0100391015642000/README.md) | `0100391015642000` | 1 | 4 |
 | [Trine 2: Complete Story](../titles/010064E00A932000/README.md) | `010064E00A932000` | 1 | 7 |
 | [Trine 3: The Artifacts of Power](../titles/0100DEC00A934000/README.md) | `0100DEC00A934000` | 1 | 7 |
+| [Trine 4: The Nightmare Prince](../titles/010055E00CA68000/README.md) | `010055E00CA68000` | 1 | 3 |
 | [Trine 5: A Clockwork Conspiracy](../titles/0100E2701A888000/README.md) | `0100E2701A888000` | 1 | 6 |
 | [Trine Enchanted Edition](../titles/0100D9000A930000/README.md) | `0100D9000A930000` | 1 | 4 |
-| [Trine: Ultimate Collection](../titles/010055E00CA68000/README.md) | `010055E00CA68000` | 1 | 3 |
 | [Trinity Fusion](../titles/0100DE201C212000/README.md) | `0100DE201C212000` | 1 | 22 |
 | [Trinity Trigger](../titles/010002A01998E000/README.md) | `010002A01998E000` | 1 | 20 |
 | [Trinity Trigger](../titles/01004950197B2000/README.md) | `01004950197B2000` | 3 | 60 |

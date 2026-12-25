@@ -1,4 +1,4 @@
-# Gunvolt Chronicles Luminous Avenger iX - Retail Version
+# Gunvolt Chronicles: Luminous Avenger iX
 
 **Title ID:** `01008C800E654000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
 

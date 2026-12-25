@@ -4,8 +4,8 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `4BC4A8A814FD46A4` | 4.04b | 21 | [cheats/4BC4A8A814FD46A4.txt](cheats/4BC4A8A814FD46A4.txt) |
 | `D27FD8A515077F34` | 4.04b | 13 | [cheats/D27FD8A515077F34.txt](cheats/D27FD8A515077F34.txt) |
-| `4BC4A8A814FD46A4` | 4.04 | 21 | [cheats/4BC4A8A814FD46A4.txt](cheats/4BC4A8A814FD46A4.txt) |
 | `4FFB62F1CD9E17F8` | 3.7 | 20 | [cheats/4FFB62F1CD9E17F8.txt](cheats/4FFB62F1CD9E17F8.txt) |
 | `11F23ECBDFBA7E24` | ? | 9 | [cheats/11F23ECBDFBA7E24.txt](cheats/11F23ECBDFBA7E24.txt) |
 | `78888BC5A75E54FD` | ? | 4 | [cheats/78888BC5A75E54FD.txt](cheats/78888BC5A75E54FD.txt) |
@@ -15,27 +15,7 @@
 
 [← All games](../../README.md)
 
-## D27FD8A515077F34 (v4.04b)
-
-<details><summary>13 cheats</summary>
-
-- The Witcher 3 4.0.4 by @aldi\_lmg
-- Lock blood
-- Lock Blood (Off)
-- Infinite Stamina
-- Infinite Stamina (Off)
-- Maximum adrenaline
-- Maximum adrenaline (Off)
-- Infinite oxygen
-- Infinite oxygen (Off)
-- Kill with one strike
-- Kill with one strike (Off)
-- Infinite Horse Endurance
-- Instant Level 100
-
-</details>
-
-## 4BC4A8A814FD46A4 (v4.04)
+## 4BC4A8A814FD46A4 (v4.04b)
 
 <details><summary>21 cheats</summary>
 
@@ -60,6 +40,26 @@
 - 06\# Inf Air
 - 07\# Inf Horse Stamina
 - 08\# Inf Point
+
+</details>
+
+## D27FD8A515077F34 (v4.04b)
+
+<details><summary>13 cheats</summary>
+
+- The Witcher 3 4.0.4 by @aldi\_lmg
+- Lock blood
+- Lock Blood (Off)
+- Infinite Stamina
+- Infinite Stamina (Off)
+- Maximum adrenaline
+- Maximum adrenaline (Off)
+- Infinite oxygen
+- Infinite oxygen (Off)
+- Kill with one strike
+- Kill with one strike (Off)
+- Infinite Horse Endurance
+- Instant Level 100
 
 </details>
 

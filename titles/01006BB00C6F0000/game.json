@@ -7,7 +7,7 @@
  "builds": [
   {
    "id": "909E904AF78AC1B8",
-   "version": "1.1.0",
+   "version": "1.0.1",
    "cheats": 88,
    "credits": null,
    "names": [
@@ -103,7 +103,7 @@
   },
   {
    "id": "AE16F71E002AF8CB",
-   "version": null,
+   "version": "1.0.0",
    "cheats": 79,
    "credits": null,
    "names": [

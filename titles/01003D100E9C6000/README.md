@@ -6,10 +6,10 @@
 |---|---|---:|---|
 | `C0AD3CC6D7866578` | 4.04d | 56 | [cheats/C0AD3CC6D7866578.txt](cheats/C0AD3CC6D7866578.txt) |
 | `1FEE6F3F1D2A6A91` | 4.04c | 53 | [cheats/1FEE6F3F1D2A6A91.txt](cheats/1FEE6F3F1D2A6A91.txt) |
-| `4BC4A8A814FD46A4` | 4.04 | 13 | [cheats/4BC4A8A814FD46A4.txt](cheats/4BC4A8A814FD46A4.txt) |
+| `4BC4A8A814FD46A4` | 4.04b | 13 | [cheats/4BC4A8A814FD46A4.txt](cheats/4BC4A8A814FD46A4.txt) |
 | `4FFB62F1CD9E17F8` | 3.7 | 29 | [cheats/4FFB62F1CD9E17F8.txt](cheats/4FFB62F1CD9E17F8.txt) |
-| `11F23ECBDFBA7E24` | 1.4.0 | 26 | [cheats/11F23ECBDFBA7E24.txt](cheats/11F23ECBDFBA7E24.txt) |
-| `7D0794DC20FAF372` | 1.3.0 | 20 | [cheats/7D0794DC20FAF372.txt](cheats/7D0794DC20FAF372.txt) |
+| `11F23ECBDFBA7E24` | ? | 26 | [cheats/11F23ECBDFBA7E24.txt](cheats/11F23ECBDFBA7E24.txt) |
+| `7D0794DC20FAF372` | ? | 20 | [cheats/7D0794DC20FAF372.txt](cheats/7D0794DC20FAF372.txt) |
 | `986CE0BB97D63CE6` | ? | 4 | [cheats/986CE0BB97D63CE6.txt](cheats/986CE0BB97D63CE6.txt) |
 | `BB8D5A656FF6CCEB` | ? | 11 | [cheats/BB8D5A656FF6CCEB.txt](cheats/BB8D5A656FF6CCEB.txt) |
 
@@ -138,7 +138,7 @@
 
 </details>
 
-## 4BC4A8A814FD46A4 (v4.04)
+## 4BC4A8A814FD46A4 (v4.04b)
 
 <details><summary>13 cheats</summary>
 
@@ -194,7 +194,7 @@
 
 </details>
 
-## 11F23ECBDFBA7E24 (v1.4.0)
+## 11F23ECBDFBA7E24
 
 <details><summary>26 cheats</summary>
 
@@ -227,7 +227,7 @@
 
 </details>
 
-## 7D0794DC20FAF372 (v1.3.0)
+## 7D0794DC20FAF372
 
 <details><summary>20 cheats</summary>
 

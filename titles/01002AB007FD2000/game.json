@@ -24,18 +24,8 @@
    ]
   },
   {
-   "id": "00C2155000000000",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "hitanywhere off",
-    "hitanywhere mode"
-   ]
-  },
-  {
    "id": "6DA232F1929A838E",
-   "version": null,
+   "version": "1.0.0",
    "cheats": 18,
    "credits": null,
    "names": [
@@ -57,6 +47,16 @@
     "hitanywhere2 ZR off",
     "Lincle Crossbows rapid inf Y",
     "Infinite Specia"
+   ]
+  },
+  {
+   "id": "00C2155000000000",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hitanywhere off",
+    "hitanywhere mode"
    ]
   }
  ]

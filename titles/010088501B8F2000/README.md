@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `A51ED5E6540C4921` | 1.4.7 | 29 | [cheats/A51ED5E6540C4921.txt](cheats/A51ED5E6540C4921.txt) |
+| `754EB9D18EEDEDEC` | 1.4.3 | 14 | [cheats/754EB9D18EEDEDEC.txt](cheats/754EB9D18EEDEDEC.txt) |
 | `8407E7A232335B1A` | 1.1.0 | 29 | [cheats/8407E7A232335B1A.txt](cheats/8407E7A232335B1A.txt) |
-| `754EB9D18EEDEDEC` | ? | 14 | [cheats/754EB9D18EEDEDEC.txt](cheats/754EB9D18EEDEDEC.txt) |
 
 [← All games](../../README.md)
 
@@ -48,6 +48,29 @@ Credits: RuTracker
 
 </details>
 
+## 754EB9D18EEDEDEC (v1.4.3)
+
+Credits: Narem12
+
+<details><summary>14 cheats</summary>
+
+- Master Code
+- cat hp
+- ship hp
+- mp inf
+- bullets inf
+- power cannon cd
+- ship quick repair
+- ship auto repair
+- coins, cristal gain 1=1000
+- coins, cristal remain on use
+- cat speed x 3 note 1
+- exp x 16
+- damage x 4 note 2
+- ohk note 2
+
+</details>
+
 ## 8407E7A232335B1A (v1.1.0)
 
 Credits: Ranma99vn
@@ -83,28 +106,5 @@ Credits: Ranma99vn
 - get
 - put
 - end
-
-</details>
-
-## 754EB9D18EEDEDEC
-
-Credits: Narem12
-
-<details><summary>14 cheats</summary>
-
-- Master Code
-- cat hp
-- ship hp
-- mp inf
-- bullets inf
-- power cannon cd
-- ship quick repair
-- ship auto repair
-- coins, cristal gain 1=1000
-- coins, cristal remain on use
-- cat speed x 3 note 1
-- exp x 16
-- damage x 4 note 2
-- ohk note 2
 
 </details>

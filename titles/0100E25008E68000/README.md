@@ -4,46 +4,15 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `981A2D07E0947446` | 1.4.0 | 15 | [cheats/981A2D07E0947446.txt](cheats/981A2D07E0947446.txt) |
-| `5A8D16ACE656D54B` | 1.2.0 | 2 | [cheats/5A8D16ACE656D54B.txt](cheats/5A8D16ACE656D54B.txt) |
 | `0F91DA8517FF2C47` | 1.0.7 | 12 | [cheats/0F91DA8517FF2C47.txt](cheats/0F91DA8517FF2C47.txt) |
 | `7A11FEE67D77DF44` | 1.0.6 | 15 | [cheats/7A11FEE67D77DF44.txt](cheats/7A11FEE67D77DF44.txt) |
 | `5FC2C9CE6C79D64A` | 1.0.5 | 15 | [cheats/5FC2C9CE6C79D64A.txt](cheats/5FC2C9CE6C79D64A.txt) |
 | `DD16F4688AB7004B` | 1.0.3 | 15 | [cheats/DD16F4688AB7004B.txt](cheats/DD16F4688AB7004B.txt) |
+| `5A8D16ACE656D54B` | 1.0.2 | 2 | [cheats/5A8D16ACE656D54B.txt](cheats/5A8D16ACE656D54B.txt) |
 | `2BF861EB8A9D184A` | ? | 10 | [cheats/2BF861EB8A9D184A.txt](cheats/2BF861EB8A9D184A.txt) |
+| `981A2D07E0947446` | ? | 15 | [cheats/981A2D07E0947446.txt](cheats/981A2D07E0947446.txt) |
 
 [← All games](../../README.md)
-
-## 981A2D07E0947446 (v1.4.0)
-
-<details><summary>15 cheats</summary>
-
-- Max Inf Money on
-- Freeze SkillPoints on
-- Inf Endurance On
-- Inf Stamina On
-- Mission Reward EXP Booster on
-- Farm Upgrade cost gold only on
-- Unlock Inv.Slot for free on
-- Unlock Inv.Slot for free off
-- Farm Upgrade cost gold only off
-- Inf Stamina Off
-- Mission Reward EXP Booster off
-- Hold ZL when split Items to get 999
-- Freeze SkillPoints off
-- Max Inf Money off
-- Inf Endurance Off
-
-</details>
-
-## 5A8D16ACE656D54B (v1.2.0)
-
-<details><summary>2 cheats</summary>
-
-- Max Inf Money off
-- Max Inf Money on
-
-</details>
 
 ## 0F91DA8517FF2C47 (v1.0.7)
 
@@ -130,6 +99,15 @@
 
 </details>
 
+## 5A8D16ACE656D54B (v1.0.2)
+
+<details><summary>2 cheats</summary>
+
+- Max Inf Money off
+- Max Inf Money on
+
+</details>
+
 ## 2BF861EB8A9D184A
 
 <details><summary>10 cheats</summary>
@@ -144,5 +122,27 @@
 - 810p Overall Resolution
 - 900p Overall Resolution
 - 1080p Overall Resolution (Docked's Default)
+
+</details>
+
+## 981A2D07E0947446
+
+<details><summary>15 cheats</summary>
+
+- Max Inf Money on
+- Freeze SkillPoints on
+- Inf Endurance On
+- Inf Stamina On
+- Mission Reward EXP Booster on
+- Farm Upgrade cost gold only on
+- Unlock Inv.Slot for free on
+- Unlock Inv.Slot for free off
+- Farm Upgrade cost gold only off
+- Inf Stamina Off
+- Mission Reward EXP Booster off
+- Hold ZL when split Items to get 999
+- Freeze SkillPoints off
+- Max Inf Money off
+- Inf Endurance Off
 
 </details>

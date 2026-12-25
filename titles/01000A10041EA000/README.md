@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `0C0CAC3FCF0F0BEB` | 1.1.404.0 | 16 | [cheats/0C0CAC3FCF0F0BEB.txt](cheats/0C0CAC3FCF0F0BEB.txt) |
+| `4F7995092FAA5DC0` | 1.1.392.3925134 | 5 | [cheats/4F7995092FAA5DC0.txt](cheats/4F7995092FAA5DC0.txt) |
 | `771BDFB65F8D0AF7` | 1.1.177 | 12 | [cheats/771BDFB65F8D0AF7.txt](cheats/771BDFB65F8D0AF7.txt) |
-| `4F7995092FAA5DC0` | ? | 5 | [cheats/4F7995092FAA5DC0.txt](cheats/4F7995092FAA5DC0.txt) |
 | `B3F6E5DA5C501857` | ? | 15 | [cheats/B3F6E5DA5C501857.txt](cheats/B3F6E5DA5C501857.txt) |
 | `F924779598832227` | ? | 7 | [cheats/F924779598832227.txt](cheats/F924779598832227.txt) |
 
@@ -37,6 +37,20 @@ Credits: The Elder Scrolls V: Skyrim 1.1.404.0 TID: 01000A10041EA000 BID: 0C0CAC
 
 </details>
 
+## 4F7995092FAA5DC0 (v1.1.392.3925134)
+
+Credits: Breeze beta88
+
+<details><summary>5 cheats</summary>
+
+- 01\# Inf Health
+- 02\# Inf Stamina
+- 03\# Inf Magic
+- 04\# Max Skillpoints (L+D-Up)
+- 05\# Max Skills (L+D-Down)
+
+</details>
+
 ## 771BDFB65F8D0AF7 (v1.1.177)
 
 Credits: gbatemp
@@ -55,20 +69,6 @@ Credits: gbatemp
 - Max Health
 - Max Magicka
 - Max Stamina
-
-</details>
-
-## 4F7995092FAA5DC0
-
-Credits: Breeze beta88
-
-<details><summary>5 cheats</summary>
-
-- 01\# Inf Health
-- 02\# Inf Stamina
-- 03\# Inf Magic
-- 04\# Max Skillpoints (L+D-Up)
-- 05\# Max Skills (L+D-Down)
 
 </details>
 

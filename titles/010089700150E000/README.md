@@ -1,23 +1,23 @@
-# Dragon Marked for Death: Advanced Attackers
+# Dragon Marked for Death
 
 **Title ID:** `010089700150E000` · **Publisher:** Inti Creates · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `70A2F7FC803E2D0E` | 1.7.0 | 7 | [cheats/70A2F7FC803E2D0E.txt](cheats/70A2F7FC803E2D0E.txt) |
-| `185A67621D9B8D61` | 1.6.0 | 7 | [cheats/185A67621D9B8D61.txt](cheats/185A67621D9B8D61.txt) |
-| `E671D5F4979F0CEA` | 1.5.0 | 7 | [cheats/E671D5F4979F0CEA.txt](cheats/E671D5F4979F0CEA.txt) |
-| `E4114EB197E80CA8` | 1.4.0 | 5 | [cheats/E4114EB197E80CA8.txt](cheats/E4114EB197E80CA8.txt) |
-| `66D0494FB531F45F` | 1.2.0 | 5 | [cheats/66D0494FB531F45F.txt](cheats/66D0494FB531F45F.txt) |
+| `185A67621D9B8D61` | ? | 7 | [cheats/185A67621D9B8D61.txt](cheats/185A67621D9B8D61.txt) |
 | `4233B4516CB5B3D8` | ? | 7 | [cheats/4233B4516CB5B3D8.txt](cheats/4233B4516CB5B3D8.txt) |
+| `66D0494FB531F45F` | ? | 5 | [cheats/66D0494FB531F45F.txt](cheats/66D0494FB531F45F.txt) |
 | `6E1FCDB58DDEA086` | ? | 12 | [cheats/6E1FCDB58DDEA086.txt](cheats/6E1FCDB58DDEA086.txt) |
+| `70A2F7FC803E2D0E` | ? | 7 | [cheats/70A2F7FC803E2D0E.txt](cheats/70A2F7FC803E2D0E.txt) |
 | `9B066ABB5E29B8FE` | ? | 12 | [cheats/9B066ABB5E29B8FE.txt](cheats/9B066ABB5E29B8FE.txt) |
 | `E22EE1B82E5B8835` | ? | 12 | [cheats/E22EE1B82E5B8835.txt](cheats/E22EE1B82E5B8835.txt) |
+| `E4114EB197E80CA8` | ? | 5 | [cheats/E4114EB197E80CA8.txt](cheats/E4114EB197E80CA8.txt) |
+| `E671D5F4979F0CEA` | ? | 7 | [cheats/E671D5F4979F0CEA.txt](cheats/E671D5F4979F0CEA.txt) |
 | `E6D27D568F3EA9C8` | ? | 5 | [cheats/E6D27D568F3EA9C8.txt](cheats/E6D27D568F3EA9C8.txt) |
 
 [← All games](../../README.md)
 
-## 70A2F7FC803E2D0E (v1.7.0)
+## 185A67621D9B8D61
 
 <details><summary>7 cheats</summary>
 
@@ -27,58 +27,6 @@
 - Quest Increased Max Jump Height
 - Infinite Quest Time
 - 9999999 Quest Gold
-- Max EXP after Quest
-
-</details>
-
-## 185A67621D9B8D61 (v1.6.0)
-
-<details><summary>7 cheats</summary>
-
-- Current HP 1000
-- Infinite Special Meter
-- Quest Walk Speed 2x
-- Quest Increased Max Jump Height
-- Infinite Quest Time
-- 9999999 Quest Gold
-- Max EXP after Quest
-
-</details>
-
-## E671D5F4979F0CEA (v1.5.0)
-
-<details><summary>7 cheats</summary>
-
-- Current HP 1000
-- Infinite Special Meter
-- Quest Walk Speed 2x
-- Quest Increased Max Jump Height
-- Infinite Quest Time
-- 9999999 Quest Gold
-- Max EXP after Quest
-
-</details>
-
-## E4114EB197E80CA8 (v1.4.0)
-
-<details><summary>5 cheats</summary>
-
-- Current HP 1000
-- Infinite Special Bar
-- Infinite Time
-- 9999999 Quest Gold
-- Max EXP after Quest
-
-</details>
-
-## 66D0494FB531F45F (v1.2.0)
-
-<details><summary>5 cheats</summary>
-
-- Current HP 1000
-- Infinite Special Bar
-- Infinite Time
-- 9999999 Gold after Quest
 - Max EXP after Quest
 
 </details>
@@ -94,6 +42,18 @@
 - 05\# Infinite Quest Time
 - 06\# 9999999 Quest Gold
 - 07\# Max EXP after Quest
+
+</details>
+
+## 66D0494FB531F45F
+
+<details><summary>5 cheats</summary>
+
+- Current HP 1000
+- Infinite Special Bar
+- Infinite Time
+- 9999999 Gold after Quest
+- Max EXP after Quest
 
 </details>
 
@@ -113,6 +73,20 @@
 - x3 jump
 - x3 run speed
 - x2 run speed
+
+</details>
+
+## 70A2F7FC803E2D0E
+
+<details><summary>7 cheats</summary>
+
+- Current HP 1000
+- Infinite Special Meter
+- Quest Walk Speed 2x
+- Quest Increased Max Jump Height
+- Infinite Quest Time
+- 9999999 Quest Gold
+- Max EXP after Quest
 
 </details>
 
@@ -151,6 +125,32 @@
 - Quest Increased Max Jump Height
 - Infinite Quest Time
 - Quest Gold
+
+</details>
+
+## E4114EB197E80CA8
+
+<details><summary>5 cheats</summary>
+
+- Current HP 1000
+- Infinite Special Bar
+- Infinite Time
+- 9999999 Quest Gold
+- Max EXP after Quest
+
+</details>
+
+## E671D5F4979F0CEA
+
+<details><summary>7 cheats</summary>
+
+- Current HP 1000
+- Infinite Special Meter
+- Quest Walk Speed 2x
+- Quest Increased Max Jump Height
+- Infinite Quest Time
+- 9999999 Quest Gold
+- Max EXP after Quest
 
 </details>
 

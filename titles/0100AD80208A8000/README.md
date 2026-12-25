@@ -4,12 +4,29 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `DADF52C97D951FBC` | 1.80 | 10 | [cheats/DADF52C97D951FBC.txt](cheats/DADF52C97D951FBC.txt) |
 | `E22022FB7024085F` | 1.50 | 15 | [cheats/E22022FB7024085F.txt](cheats/E22022FB7024085F.txt) |
 | `437C43801A1C9AEE` | 1.02 | 13 | [cheats/437C43801A1C9AEE.txt](cheats/437C43801A1C9AEE.txt) |
 | `05CA2D8BFAE05719` | ? | 5 | [cheats/05CA2D8BFAE05719.txt](cheats/05CA2D8BFAE05719.txt) |
-| `DADF52C97D951FBC` | ? | 10 | [cheats/DADF52C97D951FBC.txt](cheats/DADF52C97D951FBC.txt) |
 
 [← All games](../../README.md)
+
+## DADF52C97D951FBC (v1.80)
+
+<details><summary>10 cheats</summary>
+
+- Master Code Renemu
+- Invincible God Mode
+- Unlimited Breathing Technique
+- Unlimited Battle Time
+- Kimetsu Points 777777 When Opening Menu
+- Kimetsu Points Obtain x2
+- Kimetsu Points Obtain x4
+- Kimetsu Points Obtain x8
+- Kimetsu Points Obtain x16
+- Kimetsu Points Obtain x32
+
+</details>
 
 ## E22022FB7024085F (v1.50)
 
@@ -68,22 +85,5 @@ Credits: A quien corresponda muchas gracias 🫂
 - 关闭无限生命
 - 锁定子弹免换弹
 - 锁定生命
-
-</details>
-
-## DADF52C97D951FBC
-
-<details><summary>10 cheats</summary>
-
-- Master Code Renemu
-- Invincible God Mode
-- Unlimited Breathing Technique
-- Unlimited Battle Time
-- Kimetsu Points 777777 When Opening Menu
-- Kimetsu Points Obtain x2
-- Kimetsu Points Obtain x4
-- Kimetsu Points Obtain x8
-- Kimetsu Points Obtain x16
-- Kimetsu Points Obtain x32
 
 </details>

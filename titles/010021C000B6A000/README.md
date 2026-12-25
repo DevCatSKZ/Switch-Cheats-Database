@@ -5,13 +5,13 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `B6E5BDB9DC12E1D1` | 1.7.9b | 57 | [cheats/B6E5BDB9DC12E1D1.txt](cheats/B6E5BDB9DC12E1D1.txt) |
-| `148657004CD52EAF` | 1.2.0 | 4 | [cheats/148657004CD52EAF.txt](cheats/148657004CD52EAF.txt) |
-| `9872B9E3508B9FFE` | 1.2.0 | 10 | [cheats/9872B9E3508B9FFE.txt](cheats/9872B9E3508B9FFE.txt) |
-| `D6E5754880AF8BE3` | 1.2.0 | 4 | [cheats/D6E5754880AF8BE3.txt](cheats/D6E5754880AF8BE3.txt) |
+| `148657004CD52EAF` | ? | 4 | [cheats/148657004CD52EAF.txt](cheats/148657004CD52EAF.txt) |
 | `40506B6C03196447` | ? | 39 | [cheats/40506B6C03196447.txt](cheats/40506B6C03196447.txt) |
 | `4FB46E8CDFAD75AD` | ? | 4 | [cheats/4FB46E8CDFAD75AD.txt](cheats/4FB46E8CDFAD75AD.txt) |
+| `9872B9E3508B9FFE` | ? | 10 | [cheats/9872B9E3508B9FFE.txt](cheats/9872B9E3508B9FFE.txt) |
 | `B33A680A4EEAEEDF` | ? | 739 | [cheats/B33A680A4EEAEEDF.txt](cheats/B33A680A4EEAEEDF.txt) |
 | `CD4463054576D9BE` | ? | 4 | [cheats/CD4463054576D9BE.txt](cheats/CD4463054576D9BE.txt) |
+| `D6E5754880AF8BE3` | ? | 4 | [cheats/D6E5754880AF8BE3.txt](cheats/D6E5754880AF8BE3.txt) |
 
 [← All games](../../README.md)
 
@@ -79,7 +79,7 @@
 
 </details>
 
-## 148657004CD52EAF (v1.2.0)
+## 148657004CD52EAF
 
 <details><summary>4 cheats</summary>
 
@@ -87,34 +87,6 @@
 - Bombs 99
 - Coins 99
 - Keys 99
-
-</details>
-
-## 9872B9E3508B9FFE (v1.2.0)
-
-<details><summary>10 cheats</summary>
-
-- Infinite HP
-- Bombs 99
-- Coins 99
-- Keys 99
-- Inf Energy
-- Time less than 7 Sec
-- Bombs
-- Coins
-- HP
-- Keys
-
-</details>
-
-## D6E5754880AF8BE3 (v1.2.0)
-
-<details><summary>4 cheats</summary>
-
-- Coins
-- Keys
-- HP
-- Bombs
 
 </details>
 
@@ -172,6 +144,23 @@
 - Bombs 99
 - Coins 99
 - Keys 99
+
+</details>
+
+## 9872B9E3508B9FFE
+
+<details><summary>10 cheats</summary>
+
+- Infinite HP
+- Bombs 99
+- Coins 99
+- Keys 99
+- Inf Energy
+- Time less than 7 Sec
+- Bombs
+- Coins
+- HP
+- Keys
 
 </details>
 
@@ -929,5 +918,16 @@
 - Bombs 99
 - Coins 99
 - Keys 99
+
+</details>
+
+## D6E5754880AF8BE3
+
+<details><summary>4 cheats</summary>
+
+- Coins
+- Keys
+- HP
+- Bombs
 
 </details>

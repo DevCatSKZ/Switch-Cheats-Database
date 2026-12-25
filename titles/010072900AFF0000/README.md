@@ -1,4 +1,4 @@
-# Gear.Club Unlimited 2 - Definitive Edition
+# Gear.Club Unlimited 2
 
 **Title ID:** `010072900AFF0000` · **Publisher:** Microids · **Region:** AU/EU/US
 

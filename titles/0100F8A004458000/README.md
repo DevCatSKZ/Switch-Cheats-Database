@@ -1,6 +1,6 @@
 # The Binding of Isaac: Afterbirth+ (retail only)
 
-**Title ID:** `0100F8A004458000` · **Publisher:** Nicalis · **Region:** EU
+**Title ID:** `0100F8A004458000` · **Publisher:** Nicalis · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

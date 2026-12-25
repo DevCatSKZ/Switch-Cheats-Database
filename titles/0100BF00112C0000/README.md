@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `93A79C77DA81F7F1` | 1.0.1 | 107 | [cheats/93A79C77DA81F7F1.txt](cheats/93A79C77DA81F7F1.txt) |
+| `93A79C77DA81F7F1` | 1.0.1a | 107 | [cheats/93A79C77DA81F7F1.txt](cheats/93A79C77DA81F7F1.txt) |
 
 [← All games](../../README.md)
 
-## 93A79C77DA81F7F1 (v1.0.1)
+## 93A79C77DA81F7F1 (v1.0.1a)
 
 <details><summary>107 cheats</summary>
 

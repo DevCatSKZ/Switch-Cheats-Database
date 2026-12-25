@@ -2,12 +2,12 @@
  "id": "0100CBF0115F2002",
  "name": "Slain / Valfaris Big Sugar Bundle",
  "publisher": "Silver Lining Interactive",
- "released": null,
+ "released": "20200416",
  "regions": null,
  "builds": [
   {
    "id": "C0A75CFE9B9B814A",
-   "version": "1.2.0",
+   "version": "1.0.2",
    "cheats": 6,
    "credits": null,
    "names": [

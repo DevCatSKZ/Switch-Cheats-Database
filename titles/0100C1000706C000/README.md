@@ -4,23 +4,10 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `94B20FD4BC79108E` | 1.1.0 | 6 | [cheats/94B20FD4BC79108E.txt](cheats/94B20FD4BC79108E.txt) |
 | `05F6F8467F81D8D0` | 1.0.2 | 7 | [cheats/05F6F8467F81D8D0.txt](cheats/05F6F8467F81D8D0.txt) |
+| `94B20FD4BC79108E` | 1.0.1 | 6 | [cheats/94B20FD4BC79108E.txt](cheats/94B20FD4BC79108E.txt) |
 
 [← All games](../../README.md)
-
-## 94B20FD4BC79108E (v1.1.0)
-
-<details><summary>6 cheats</summary>
-
-- 99x Mushroom
-- Inf. Max Health
-- 99x Feather
-- 99x Scroll
-- Inf. Money
-- Inf. Magic
-
-</details>
 
 ## 05F6F8467F81D8D0 (v1.0.2)
 
@@ -33,5 +20,18 @@
 - Coins No Decrease
 - Coins No Decrease Off
 - Made by jhmiller
+
+</details>
+
+## 94B20FD4BC79108E (v1.0.1)
+
+<details><summary>6 cheats</summary>
+
+- 99x Mushroom
+- Inf. Max Health
+- 99x Feather
+- 99x Scroll
+- Inf. Money
+- Inf. Magic
 
 </details>

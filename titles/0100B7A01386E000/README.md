@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `39F1BCCB912A12DF` | ? | 104 | [cheats/39F1BCCB912A12DF.txt](cheats/39F1BCCB912A12DF.txt) |
+| `39F1BCCB912A12DF` | 1.3.17957 | 104 | [cheats/39F1BCCB912A12DF.txt](cheats/39F1BCCB912A12DF.txt) |
 
 [← All games](../../README.md)
 
-## 39F1BCCB912A12DF
+## 39F1BCCB912A12DF (v1.3.17957)
 
 <details><summary>104 cheats</summary>
 

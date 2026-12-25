@@ -20,8 +20,8 @@
 | `4A3F8ED7DCCE3AD4` | 11.0.0 | 8 | [cheats/4A3F8ED7DCCE3AD4.txt](cheats/4A3F8ED7DCCE3AD4.txt) |
 | `B0CB5479F051741A` | 10.1.0 | 9 | [cheats/B0CB5479F051741A.txt](cheats/B0CB5479F051741A.txt) |
 | `2EF410F4D4D2D279` | 1.2.0 | 4 | [cheats/2EF410F4D4D2D279.txt](cheats/2EF410F4D4D2D279.txt) |
-| `4590C9BB2C530754` | 1.12.0 | 16 | [cheats/4590C9BB2C530754.txt](cheats/4590C9BB2C530754.txt) |
-| `FD471EB458C915E7` | ? | 4 | [cheats/FD471EB458C915E7.txt](cheats/FD471EB458C915E7.txt) |
+| `FD471EB458C915E7` | 1.0.0 | 4 | [cheats/FD471EB458C915E7.txt](cheats/FD471EB458C915E7.txt) |
+| `4590C9BB2C530754` | ? | 16 | [cheats/4590C9BB2C530754.txt](cheats/4590C9BB2C530754.txt) |
 
 [← All games](../../README.md)
 
@@ -321,7 +321,18 @@ Credits: xtatu
 
 </details>
 
-## 4590C9BB2C530754 (v1.12.0)
+## FD471EB458C915E7 (v1.0.0)
+
+<details><summary>4 cheats</summary>
+
+- 9.999.999 Gold
+- 9.999.999 Sp
+- 999.999.999 Spirit Points
+- 999.999.999 Gold
+
+</details>
+
+## 4590C9BB2C530754
 
 Credits: Reclaimer Shawn
 
@@ -343,16 +354,5 @@ Credits: Reclaimer Shawn
 - Player 6 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star
 - Player 7 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star
 - Player 8 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star
-
-</details>
-
-## FD471EB458C915E7
-
-<details><summary>4 cheats</summary>
-
-- 9.999.999 Gold
-- 9.999.999 Sp
-- 999.999.999 Spirit Points
-- 999.999.999 Gold
 
 </details>

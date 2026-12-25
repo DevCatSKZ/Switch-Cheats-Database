@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `390A4067482509C9` | 1.9.0 | 1 | [cheats/390A4067482509C9.txt](cheats/390A4067482509C9.txt) |
-| `C7BE7A7C6253B52D` | 1.1.0 | 1 | [cheats/C7BE7A7C6253B52D.txt](cheats/C7BE7A7C6253B52D.txt) |
+| `390A4067482509C9` | 1.05.01 | 1 | [cheats/390A4067482509C9.txt](cheats/390A4067482509C9.txt) |
+| `C7BE7A7C6253B52D` | 1.00.01 | 1 | [cheats/C7BE7A7C6253B52D.txt](cheats/C7BE7A7C6253B52D.txt) |
 
 [← All games](../../README.md)
 
-## 390A4067482509C9 (v1.9.0)
+## 390A4067482509C9 (v1.05.01)
 
 <details><summary>1 cheats</summary>
 
@@ -17,7 +17,7 @@
 
 </details>
 
-## C7BE7A7C6253B52D (v1.1.0)
+## C7BE7A7C6253B52D (v1.00.01)
 
 <details><summary>1 cheats</summary>
 

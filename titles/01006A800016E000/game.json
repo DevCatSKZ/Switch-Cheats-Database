@@ -298,8 +298,20 @@
    ]
   },
   {
+   "id": "FD471EB458C915E7",
+   "version": "1.0.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "9.999.999 Gold",
+    "9.999.999 Sp",
+    "999.999.999 Spirit Points",
+    "999.999.999 Gold"
+   ]
+  },
+  {
    "id": "4590C9BB2C530754",
-   "version": "1.12.0",
+   "version": null,
    "cheats": 16,
    "credits": "Reclaimer Shawn",
    "names": [
@@ -319,18 +331,6 @@
     "Player 6 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
     "Player 7 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star",
     "Player 8 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star"
-   ]
-  },
-  {
-   "id": "FD471EB458C915E7",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "9.999.999 Gold",
-    "9.999.999 Sp",
-    "999.999.999 Spirit Points",
-    "999.999.999 Gold"
    ]
   }
  ]

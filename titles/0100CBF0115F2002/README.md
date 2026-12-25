@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `C0A75CFE9B9B814A` | 1.2.0 | 6 | [cheats/C0A75CFE9B9B814A.txt](cheats/C0A75CFE9B9B814A.txt) |
+| `C0A75CFE9B9B814A` | 1.0.2 | 6 | [cheats/C0A75CFE9B9B814A.txt](cheats/C0A75CFE9B9B814A.txt) |
 
 [← All games](../../README.md)
 
-## C0A75CFE9B9B814A (v1.2.0)
+## C0A75CFE9B9B814A (v1.0.2)
 
 <details><summary>6 cheats</summary>
 

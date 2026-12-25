@@ -6,43 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "364DC52DEB2A5C46",
-   "version": "1.2.0",
-   "cheats": 16,
-   "credits": null,
-   "names": [
-    "Max Crafting Range (Off)",
-    "Infinite Mana (On)",
-    "Infinite Ammo (Off)",
-    "High Build Range (On)",
-    "1 Damage (Off)",
-    "No Damage",
-    "One Hit Kill (Off)",
-    "Infinite Ammo (On)",
-    "Infinite Oxygen (On)",
-    "High Build Range (Off)",
-    "1 Damage (On)",
-    "Max Crafting Range (On)",
-    "Infinite Mana (Off)",
-    "Infinite Oxygen (Off)",
-    "No Damage off",
-    "One Hit Kill (On)"
-   ]
-  },
-  {
-   "id": "1F53E00D05581144",
-   "version": "1.1.0",
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Moon Jump",
-    "Invincible",
-    "Inf Oxygen",
-    "Inf Heart",
-    "Inf Mana"
-   ]
-  },
-  {
    "id": "877A4236C64B0E4E",
    "version": "1.0.7",
    "cheats": 12,
@@ -118,6 +81,43 @@
     "13# Inf Oxygen",
     "14# Inf Heart",
     "15# Inf Mana"
+   ]
+  },
+  {
+   "id": "364DC52DEB2A5C46",
+   "version": "1.0.3",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Max Crafting Range (Off)",
+    "Infinite Mana (On)",
+    "Infinite Ammo (Off)",
+    "High Build Range (On)",
+    "1 Damage (Off)",
+    "No Damage",
+    "One Hit Kill (Off)",
+    "Infinite Ammo (On)",
+    "Infinite Oxygen (On)",
+    "High Build Range (Off)",
+    "1 Damage (On)",
+    "Max Crafting Range (On)",
+    "Infinite Mana (Off)",
+    "Infinite Oxygen (Off)",
+    "No Damage off",
+    "One Hit Kill (On)"
+   ]
+  },
+  {
+   "id": "1F53E00D05581144",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Invincible",
+    "Inf Oxygen",
+    "Inf Heart",
+    "Inf Mana"
    ]
   },
   {

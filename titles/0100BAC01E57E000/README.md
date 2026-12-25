@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C55F6B8AEFA54324` | 1.0.3 | 46 | [cheats/C55F6B8AEFA54324.txt](cheats/C55F6B8AEFA54324.txt) |
-| `E5816E16CC5D72A5` | ? | 9 | [cheats/E5816E16CC5D72A5.txt](cheats/E5816E16CC5D72A5.txt) |
+| `E5816E16CC5D72A5` | 1.0.2 | 9 | [cheats/E5816E16CC5D72A5.txt](cheats/E5816E16CC5D72A5.txt) |
 
 [← All games](../../README.md)
 
@@ -64,7 +64,7 @@ Credits: Az91
 
 </details>
 
-## E5816E16CC5D72A5
+## E5816E16CC5D72A5 (v1.0.2)
 
 Credits: https://gbatemp.net/members/kindren.527801/
 

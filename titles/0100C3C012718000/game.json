@@ -26,18 +26,8 @@
    ]
   },
   {
-   "id": "138F0C0421E3EE22",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "Default 30 FPS"
-   ]
-  },
-  {
    "id": "2CF52C8DA4468946",
-   "version": null,
+   "version": "1.0.7",
    "cheats": 24,
    "credits": null,
    "names": [
@@ -65,6 +55,16 @@
     "14# glider (Press R)",
     "15# explode nearby vehicles (Press R)",
     "Cheat functions(off)"
+   ]
+  },
+  {
+   "id": "138F0C0421E3EE22",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
    ]
   },
   {

@@ -1,4 +1,4 @@
-# Asphalt Legends – Nintendo Switch™ 2 Edition
+# Asphalt Legends
 
 **Title ID:** `01007B000C834000` · **Publisher:** Gameloft · **Region:** AU/EU/HK/JP/KR/US
 

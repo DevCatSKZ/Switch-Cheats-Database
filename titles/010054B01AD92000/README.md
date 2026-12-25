@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FCC9EDE926272493` | ? | 35 | [cheats/FCC9EDE926272493.txt](cheats/FCC9EDE926272493.txt) |
+| `FCC9EDE926272493` | 1.01 | 35 | [cheats/FCC9EDE926272493.txt](cheats/FCC9EDE926272493.txt) |
 
 [← All games](../../README.md)
 
-## FCC9EDE926272493
+## FCC9EDE926272493 (v1.01)
 
 <details><summary>35 cheats</summary>
 

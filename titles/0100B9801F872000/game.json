@@ -6,24 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "5075249AB3302B32",
-   "version": "1.0.1",
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "Off enable",
-    "view in menu to fill hp",
-    "pre battle buff hp, atk, def, speed 1000",
-    "origin points no decrease",
-    "  moon jump",
-    "qty read",
-    "exp read",
-    "exp add x4"
-   ]
-  },
-  {
    "id": "A588F7BB864AAD5F",
-   "version": null,
+   "version": "1.4.1",
    "cheats": 15,
    "credits": null,
    "names": [
@@ -42,6 +26,22 @@
     "DMG x4",
     "DMG x8",
     "OHK"
+   ]
+  },
+  {
+   "id": "5075249AB3302B32",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "view in menu to fill hp",
+    "pre battle buff hp, atk, def, speed 1000",
+    "origin points no decrease",
+    "  moon jump",
+    "qty read",
+    "exp read",
+    "exp add x4"
    ]
   }
  ]

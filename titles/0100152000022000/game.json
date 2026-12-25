@@ -50,6 +50,19 @@
    ]
   },
   {
+   "id": "2452C49BC26EC159",
+   "version": "3.0.4",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "3-4 player 60 FPS",
+    "3-4 player 30 FPS (Default)",
+    "25-100% DRS",
+    "50-100% DRS",
+    "75-100% DRS (Default)"
+   ]
+  },
+  {
    "id": "9EF5CAA2D5B933C7",
    "version": "3.0.1",
    "cheats": 28,
@@ -195,18 +208,6 @@
    ]
   },
   {
-   "id": "96DFD1769E560C27",
-   "version": "1.8.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Unlock Gold Mario",
-    "Unlock All Parts",
-    "Unlock All Parts",
-    "Unlock Gold Mario"
-   ]
-  },
-  {
    "id": "4792ABA465F04534",
    "version": "1.7.2",
    "cheats": 10,
@@ -306,8 +307,20 @@
    ]
   },
   {
+   "id": "96DFD1769E560C27",
+   "version": "1.7.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Unlock Gold Mario",
+    "Unlock All Parts",
+    "Unlock All Parts",
+    "Unlock Gold Mario"
+   ]
+  },
+  {
    "id": "1CD9216A21737FB4",
-   "version": "1.5.0",
+   "version": "1.4.0",
    "cheats": 2,
    "credits": "2 codes / Mario Kart 8 Deluxe rev002 V1.4.0",
    "names": [
@@ -324,19 +337,6 @@
     "speed mod2x",
     "speed mod3x",
     "speed mod30x"
-   ]
-  },
-  {
-   "id": "2452C49BC26EC159",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "3-4 player 60 FPS",
-    "3-4 player 30 FPS (Default)",
-    "25-100% DRS",
-    "50-100% DRS",
-    "75-100% DRS (Default)"
    ]
   },
   {

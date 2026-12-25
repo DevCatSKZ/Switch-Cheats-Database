@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `E74395F066FD8CCB` | 1.0.1 | 26 | [cheats/E74395F066FD8CCB.txt](cheats/E74395F066FD8CCB.txt) |
-| `BDD6DC7DA7A69290` | ? | 35 | [cheats/BDD6DC7DA7A69290.txt](cheats/BDD6DC7DA7A69290.txt) |
+| `BDD6DC7DA7A69290` | 1.0.0 | 35 | [cheats/BDD6DC7DA7A69290.txt](cheats/BDD6DC7DA7A69290.txt) |
 
 [← All games](../../README.md)
 
@@ -42,7 +42,7 @@
 
 </details>
 
-## BDD6DC7DA7A69290
+## BDD6DC7DA7A69290 (v1.0.0)
 
 <details><summary>35 cheats</summary>
 

@@ -130,7 +130,7 @@
 | [Disgaea 6: Defiance of Destiny](../titles/0100ABC013136000/README.md) | `0100ABC013136000` | 3 | 95 |
 | [Disgaea 7: Vows of the Virtueless](../titles/0100A7801A530000/README.md) | `0100A7801A530000` | 2 | 61 |
 | [Disjunction](../titles/01000B70122A2000/README.md) | `01000B70122A2000` | 1 | 6 |
-| [Disney Classic Games Collection](../titles/0100A2F00EEFC000/README.md) | `0100A2F00EEFC000` | 1 | 5 |
+| [Disney Classic Games: Aladdin and The Lion King](../titles/0100A2F00EEFC000/README.md) | `0100A2F00EEFC000` | 1 | 5 |
 | [Disney Dreamlight Valley](../titles/0100D39012C1A000/README.md) | `0100D39012C1A000` | 12 | 176 |
 | [Disney Epic Mickey: Rebrushed](../titles/01004D901AFDA000/README.md) | `01004D901AFDA000` | 1 | 13 |
 | [Disney Epic Mickey: Rebrushed](../titles/0100DA201EBF8000/README.md) | `0100DA201EBF8000` | 2 | 227 |
@@ -138,7 +138,7 @@
 | [Disney Magical World 2: Enchanted Edition](../titles/010029E01403A000/README.md) | `010029E01403A000` | 1 | 1 |
 | [Disney TSUM TSUM FESTIVAL](../titles/010012800EBAE000/README.md) | `010012800EBAE000` | 2 | 3 |
 | [Dispatch](../titles/01008BA02525A000/README.md) | `01008BA02525A000` | 1 | 6 |
-| [Divinity: Original Sin 2 - Nintendo Switch™ 2 Edition](../titles/010027400CDC6000/README.md) | `010027400CDC6000` | 7 | 118 |
+| [Divinity: Original Sin 2 - Definitive Edition](../titles/010027400CDC6000/README.md) | `010027400CDC6000` | 7 | 118 |
 | [DNF Duel: Who's Next](../titles/0100380017D3E000/README.md) | `0100380017D3E000` | 3 | 239 |
 | [Dog Man: Mission Impawsible](../titles/0100D90020486000/README.md) | `0100D90020486000` | 1 | 4 |
 | [Dokapon Kingdom Connect](../titles/0100E8C0199C2000/README.md) | `0100E8C0199C2000` | 2 | 10 |
@@ -187,7 +187,7 @@
 | [Dragon Is Dead](../titles/0100EB80244E8000/README.md) | `0100EB80244E8000` | 1 | 16 |
 | [Dragon Lapis](../titles/010076F012CD8000/README.md) | `010076F012CD8000` | 1 | 24 |
 | [Dragon Loop](../titles/010076202629E000/README.md) | `010076202629E000` | 1 | 6 |
-| [Dragon Marked for Death: Advanced Attackers](../titles/010089700150E000/README.md) | `010089700150E000` | 10 | 79 |
+| [Dragon Marked for Death](../titles/010089700150E000/README.md) | `010089700150E000` | 10 | 79 |
 | [Dragon Prana](../titles/01001C5019074000/README.md) | `01001C5019074000` | 1 | 11 |
 | [Dragon Quest](../titles/0100EFC00EFB2000/README.md) | `0100EFC00EFB2000` | 2 | 19 |
 | [Dragon Quest (JP)](../titles/0100A5500E488000/README.md) | `0100A5500E488000` | 1 | 11 |

@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `F5C7D98B0911DCD0` | 1.15.0 | 5 | [cheats/F5C7D98B0911DCD0.txt](cheats/F5C7D98B0911DCD0.txt) |
+| `F5C7D98B0911DCD0` | 5.3 | 5 | [cheats/F5C7D98B0911DCD0.txt](cheats/F5C7D98B0911DCD0.txt) |
 | `501924B7C22129E5` | 1.0.1 | 53 | [cheats/501924B7C22129E5.txt](cheats/501924B7C22129E5.txt) |
 
 [← All games](../../README.md)
 
-## F5C7D98B0911DCD0 (v1.15.0)
+## F5C7D98B0911DCD0 (v5.3)
 
 <details><summary>5 cheats</summary>
 

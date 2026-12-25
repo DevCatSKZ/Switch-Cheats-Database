@@ -26,6 +26,26 @@
    ]
   },
   {
+   "id": "585BAC5A827ADD87",
+   "version": "1.4.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default Re-Enable DRS 360p <-> 720p",
+    "RRS 50% (360p)",
+    "RRS 60% (432p)",
+    "RRS 66.66% (480p)",
+    "RRS 70% (504p)",
+    "RRS 75% (540p)",
+    "RRS 80% (576p)",
+    "RRS 85% (612p)",
+    "RRS 90% (648p)",
+    "RRS 95% (684p)",
+    "RRS 100% (720p)"
+   ]
+  },
+  {
    "id": "0B815AF775888406",
    "version": "1.3.0",
    "cheats": 7,
@@ -93,26 +113,6 @@
     "Slow time",
     "Time/10",
     "Moon Jump"
-   ]
-  },
-  {
-   "id": "585BAC5A827ADD87",
-   "version": null,
-   "cheats": 12,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "Default Re-Enable DRS 360p <-> 720p",
-    "RRS 50% (360p)",
-    "RRS 60% (432p)",
-    "RRS 66.66% (480p)",
-    "RRS 70% (504p)",
-    "RRS 75% (540p)",
-    "RRS 80% (576p)",
-    "RRS 85% (612p)",
-    "RRS 90% (648p)",
-    "RRS 95% (684p)",
-    "RRS 100% (720p)"
    ]
   },
   {

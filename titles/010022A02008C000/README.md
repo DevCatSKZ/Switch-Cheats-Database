@@ -6,11 +6,11 @@
 |---|---|---:|---|
 | `A91A871F86DE1A93` | 1.1.4 | 21 | [cheats/A91A871F86DE1A93.txt](cheats/A91A871F86DE1A93.txt) |
 | `F678FD2BB197125B` | 1.1.1 | 21 | [cheats/F678FD2BB197125B.txt](cheats/F678FD2BB197125B.txt) |
+| `742CA53262A767AE` | 1.1.0 | 21 | [cheats/742CA53262A767AE.txt](cheats/742CA53262A767AE.txt) |
+| `E43BBBBFACE60867` | 1.0.5 | 37 | [cheats/E43BBBBFACE60867.txt](cheats/E43BBBBFACE60867.txt) |
+| `5F96AEDEA20AE78F` | 1.0.4 | 16 | [cheats/5F96AEDEA20AE78F.txt](cheats/5F96AEDEA20AE78F.txt) |
+| `7F731AAE7DDCAF66` | 1.0.3 | 20 | [cheats/7F731AAE7DDCAF66.txt](cheats/7F731AAE7DDCAF66.txt) |
 | `90F67C8E97BAB90E` | 1.0.2 | 24 | [cheats/90F67C8E97BAB90E.txt](cheats/90F67C8E97BAB90E.txt) |
-| `5F96AEDEA20AE78F` | ? | 16 | [cheats/5F96AEDEA20AE78F.txt](cheats/5F96AEDEA20AE78F.txt) |
-| `742CA53262A767AE` | ? | 21 | [cheats/742CA53262A767AE.txt](cheats/742CA53262A767AE.txt) |
-| `7F731AAE7DDCAF66` | ? | 20 | [cheats/7F731AAE7DDCAF66.txt](cheats/7F731AAE7DDCAF66.txt) |
-| `E43BBBBFACE60867` | ? | 37 | [cheats/E43BBBBFACE60867.txt](cheats/E43BBBBFACE60867.txt) |
 
 [← All games](../../README.md)
 
@@ -70,65 +70,7 @@
 
 </details>
 
-## 90F67C8E97BAB90E (v1.0.2)
-
-Credits: LaMano from GBATemp
-
-<details><summary>24 cheats</summary>
-
-- Inf HP
-- Inf RP
-- Weapons EP 999
-- Treasure EP 999
-- General EP 999
-- Items 99
-- Items off
-- moonjump
-- hp all 1 (ohk)
-- rp fill
-- hp rp sp fill
-- qty 200
-- qty max
-- For info
-- general xp
-- drum dance xp
-- max all purpose xp
-- max all purpose xp off
-- max money
-- max money off
-- Item no decrease when used
-- Item no decrease off
-- end
-- Off enable
-
-</details>
-
-## 5F96AEDEA20AE78F
-
-Credits: Crypy45
-
-<details><summary>16 cheats</summary>
-
-- moonjump
-- hp all 1 (ohk)
-- rp fill
-- hp rp sp fill
-- qty 200
-- qty max
-- For info
-- general xp
-- drum dance xp
-- max all purpose xp
-- max all purpose xp off
-- max money
-- max money off
-- Inf HP
-- Inf RP
-- Item no decrease when used
-
-</details>
-
-## 742CA53262A767AE
+## 742CA53262A767AE (v1.1.0)
 
 <details><summary>21 cheats</summary>
 
@@ -156,34 +98,7 @@ Credits: Crypy45
 
 </details>
 
-## 7F731AAE7DDCAF66
-
-<details><summary>20 cheats</summary>
-
-- moonjump
-- hp all 1 (ohk)
-- rp fill
-- hp rp sp fill
-- qty 200
-- qty max
-- For info
-- general xp
-- drum dance xp
-- max all purpose xp
-- max all purpose xp off
-- max money
-- max money off
-- Inf HP
-- Inf RP
-- Item no decrease when used
-- Weapons EP 999
-- Treasure EP 999
-- General EP 999
-- Items 99
-
-</details>
-
-## E43BBBBFACE60867
+## E43BBBBFACE60867 (v1.0.5)
 
 Credits: Crypy45
 
@@ -226,5 +141,90 @@ Credits: Crypy45
 - Time Freeze
 - Pause Time (A+Down)
 - Restore Time (Left Stick Pressed)
+
+</details>
+
+## 5F96AEDEA20AE78F (v1.0.4)
+
+Credits: Crypy45
+
+<details><summary>16 cheats</summary>
+
+- moonjump
+- hp all 1 (ohk)
+- rp fill
+- hp rp sp fill
+- qty 200
+- qty max
+- For info
+- general xp
+- drum dance xp
+- max all purpose xp
+- max all purpose xp off
+- max money
+- max money off
+- Inf HP
+- Inf RP
+- Item no decrease when used
+
+</details>
+
+## 7F731AAE7DDCAF66 (v1.0.3)
+
+<details><summary>20 cheats</summary>
+
+- moonjump
+- hp all 1 (ohk)
+- rp fill
+- hp rp sp fill
+- qty 200
+- qty max
+- For info
+- general xp
+- drum dance xp
+- max all purpose xp
+- max all purpose xp off
+- max money
+- max money off
+- Inf HP
+- Inf RP
+- Item no decrease when used
+- Weapons EP 999
+- Treasure EP 999
+- General EP 999
+- Items 99
+
+</details>
+
+## 90F67C8E97BAB90E (v1.0.2)
+
+Credits: LaMano from GBATemp
+
+<details><summary>24 cheats</summary>
+
+- Inf HP
+- Inf RP
+- Weapons EP 999
+- Treasure EP 999
+- General EP 999
+- Items 99
+- Items off
+- moonjump
+- hp all 1 (ohk)
+- rp fill
+- hp rp sp fill
+- qty 200
+- qty max
+- For info
+- general xp
+- drum dance xp
+- max all purpose xp
+- max all purpose xp off
+- max money
+- max money off
+- Item no decrease when used
+- Item no decrease off
+- end
+- Off enable
 
 </details>

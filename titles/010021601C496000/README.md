@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `7A450848CFDEC18E` | 1.9.6 | 79 | [cheats/7A450848CFDEC18E.txt](cheats/7A450848CFDEC18E.txt) |
+| `7A450848CFDEC18E` | 1.9.6H | 79 | [cheats/7A450848CFDEC18E.txt](cheats/7A450848CFDEC18E.txt) |
 
 [← All games](../../README.md)
 
-## 7A450848CFDEC18E (v1.9.6)
+## 7A450848CFDEC18E (v1.9.6H)
 
 <details><summary>79 cheats</summary>
 

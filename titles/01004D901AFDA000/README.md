@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `1E6C0B2FD8A9356E` | ? | 13 | [cheats/1E6C0B2FD8A9356E.txt](cheats/1E6C0B2FD8A9356E.txt) |
+| `1E6C0B2FD8A9356E` | 1.0.1 | 13 | [cheats/1E6C0B2FD8A9356E.txt](cheats/1E6C0B2FD8A9356E.txt) |
 
 [← All games](../../README.md)
 
-## 1E6C0B2FD8A9356E
+## 1E6C0B2FD8A9356E (v1.0.1)
 
 <details><summary>13 cheats</summary>
 

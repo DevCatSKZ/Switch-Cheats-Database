@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `F2748846FCFA414D` | 1.1.0 | 3 | [cheats/F2748846FCFA414D.txt](cheats/F2748846FCFA414D.txt) |
+| `F2748846FCFA414D` | ? | 3 | [cheats/F2748846FCFA414D.txt](cheats/F2748846FCFA414D.txt) |
 
 [← All games](../../README.md)
 
-## F2748846FCFA414D (v1.1.0)
+## F2748846FCFA414D
 
 <details><summary>3 cheats</summary>
 

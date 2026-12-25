@@ -30,7 +30,7 @@
 | [Rainbow Skies](../titles/0100581013900000/README.md) | `0100581013900000` | 1 | 17 |
 | [Raji: An Ancient Epic](../titles/010010B00DDA2000/README.md) | `010010B00DDA2000` | 3 | 92 |
 | [Rascal Fight](../titles/0100E73010754000/README.md) | `0100E73010754000` | 1 | 5 |
-| [Ravenswatch - Legendary Edition](../titles/0100E6701DF4E000/README.md) | `0100E6701DF4E000` | 5 | 47 |
+| [Ravenswatch](../titles/0100E6701DF4E000/README.md) | `0100E6701DF4E000` | 5 | 47 |
 | [Rayman® Legends Definitive Edition](../titles/01005FF002E2A000/README.md) | `01005FF002E2A000` | 1 | 2 |
 | [Razion EX](../titles/010032B013CE4000/README.md) | `010032B013CE4000` | 1 | 3 |
 | [Realm of Ink](../titles/0100DE3026A54000/README.md) | `0100DE3026A54000` | 2 | 19 |

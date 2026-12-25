@@ -72,7 +72,7 @@
   },
   {
    "id": "148657004CD52EAF",
-   "version": "1.2.0",
+   "version": null,
    "cheats": 4,
    "credits": null,
    "names": [
@@ -80,36 +80,6 @@
     "Bombs 99",
     "Coins 99",
     "Keys 99"
-   ]
-  },
-  {
-   "id": "9872B9E3508B9FFE",
-   "version": "1.2.0",
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "Infinite HP",
-    "Bombs 99",
-    "Coins 99",
-    "Keys 99",
-    "Inf Energy",
-    "Time less than 7 Sec",
-    "Bombs",
-    "Coins",
-    "HP",
-    "Keys"
-   ]
-  },
-  {
-   "id": "D6E5754880AF8BE3",
-   "version": "1.2.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Coins",
-    "Keys",
-    "HP",
-    "Bombs"
    ]
   },
   {
@@ -169,6 +139,24 @@
     "Bombs 99",
     "Coins 99",
     "Keys 99"
+   ]
+  },
+  {
+   "id": "9872B9E3508B9FFE",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Infinite HP",
+    "Bombs 99",
+    "Coins 99",
+    "Keys 99",
+    "Inf Energy",
+    "Time less than 7 Sec",
+    "Bombs",
+    "Coins",
+    "HP",
+    "Keys"
    ]
   },
   {
@@ -928,6 +916,18 @@
     "Bombs 99",
     "Coins 99",
     "Keys 99"
+   ]
+  },
+  {
+   "id": "D6E5754880AF8BE3",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Coins",
+    "Keys",
+    "HP",
+    "Bombs"
    ]
   }
  ]

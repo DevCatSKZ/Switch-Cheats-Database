@@ -2,12 +2,12 @@
  "id": "010094D01DC7E000",
  "name": "Tales of the Shire: A The Lord of The Rings™ Game",
  "publisher": "Fictions",
- "released": "20260325",
+ "released": "20250729",
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
    "id": "80876AF5CEF98E23",
-   "version": null,
+   "version": "1.0.5",
    "cheats": 12,
    "credits": "@morarin gbatemp",
    "names": [

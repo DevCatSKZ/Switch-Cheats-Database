@@ -24,17 +24,6 @@
    ]
   },
   {
-   "id": "DC0392FB78995746",
-   "version": "1.7.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "All Cars Unlocked",
-    "UNL Nitro",
-    "UNL Fuel"
-   ]
-  },
-  {
    "id": "C4155F1414558E45",
    "version": "1.1.5",
    "cheats": 9,
@@ -129,6 +118,17 @@
     "Race Pos1 - OFF",
     "No Collision - ON",
     "No Collision - OFF"
+   ]
+  },
+  {
+   "id": "DC0392FB78995746",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "All Cars Unlocked",
+    "UNL Nitro",
+    "UNL Fuel"
    ]
   }
  ]

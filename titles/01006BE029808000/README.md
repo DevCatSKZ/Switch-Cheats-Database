@@ -1,6 +1,6 @@
 # ZENONIA
 
-**Title ID:** `01006BE029808000` · **Publisher:** Com2uS Holdings · **Region:** AU/EU/HK/JP/US
+**Title ID:** `01006BE029808000` · **Publisher:** Com2uS Holdings · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

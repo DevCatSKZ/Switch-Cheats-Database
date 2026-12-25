@@ -4,10 +4,30 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `AF42903B754D4859` | 1.5.4.135908 | 11 | [cheats/AF42903B754D4859.txt](cheats/AF42903B754D4859.txt) |
 | `637F8C946F7C512D` | 1.5.3.135819 | 59 | [cheats/637F8C946F7C512D.txt](cheats/637F8C946F7C512D.txt) |
-| `AF42903B754D4859` | ? | 11 | [cheats/AF42903B754D4859.txt](cheats/AF42903B754D4859.txt) |
 
 [← All games](../../README.md)
+
+## AF42903B754D4859 (v1.5.4.135908)
+
+Credits: 2K417
+
+<details><summary>11 cheats</summary>
+
+- HP
+- MP
+- STM
+- Rage
+-  Moon Jump
+- OHK
+- Restore Code
+- For info
+- Inventory Qty
+- All HP
+- end
+
+</details>
 
 ## 637F8C946F7C512D (v1.5.3.135819)
 
@@ -74,25 +94,5 @@ Credits: @TomSwitch/tomvita @2K417
 - Store Gold
 - inventory qty
 - End
-
-</details>
-
-## AF42903B754D4859
-
-Credits: 2K417
-
-<details><summary>11 cheats</summary>
-
-- HP
-- MP
-- STM
-- Rage
--  Moon Jump
-- OHK
-- Restore Code
-- For info
-- Inventory Qty
-- All HP
-- end
 
 </details>

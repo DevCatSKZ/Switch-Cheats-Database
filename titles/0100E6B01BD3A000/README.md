@@ -1,4 +1,4 @@
-# Card-en-Ciel Nintendo Switch 2 Edition
+# Card-en-Ciel
 
 **Title ID:** `0100E6B01BD3A000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
 

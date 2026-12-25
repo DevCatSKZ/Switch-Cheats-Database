@@ -6,15 +6,6 @@
  "regions": "US",
  "builds": [
   {
-   "id": "C7BE7A7C6253B52D",
-   "version": "1.1.0",
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Infinite Normal Tickets"
-   ]
-  },
-  {
    "id": "390A4067482509C9",
    "version": "1.05.01",
    "cheats": 9,
@@ -29,6 +20,15 @@
     "188888 Points for Blank Cards",
     "Lower CI Speed",
     "Max CI when timeout"
+   ]
+  },
+  {
+   "id": "C7BE7A7C6253B52D",
+   "version": "1.00.01",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Infinite Normal Tickets"
    ]
   },
   {

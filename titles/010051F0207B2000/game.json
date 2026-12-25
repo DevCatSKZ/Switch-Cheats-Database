@@ -19,6 +19,19 @@
    ]
   },
   {
+   "id": "6291E14453EE6309",
+   "version": "1.0.3",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code",
+    "Infinite Money",
+    "99 items on change",
+    "99 Wishes (get/Use one)",
+    "Mii Quick level up"
+   ]
+  },
+  {
    "id": "A1EFE1B6BBB0328F",
    "version": "1.0.2",
    "cheats": 13,
@@ -77,19 +90,6 @@
     "wishing fountain level 10",
     "wishes 10",
     "wishes 10"
-   ]
-  },
-  {
-   "id": "6291E14453EE6309",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Restore Code",
-    "Infinite Money",
-    "99 items on change",
-    "99 Wishes (get/Use one)",
-    "Mii Quick level up"
    ]
   }
  ]

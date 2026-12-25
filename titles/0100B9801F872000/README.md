@@ -4,27 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `A588F7BB864AAD5F` | 1.4.1 | 15 | [cheats/A588F7BB864AAD5F.txt](cheats/A588F7BB864AAD5F.txt) |
 | `5075249AB3302B32` | 1.0.1 | 8 | [cheats/5075249AB3302B32.txt](cheats/5075249AB3302B32.txt) |
-| `A588F7BB864AAD5F` | ? | 15 | [cheats/A588F7BB864AAD5F.txt](cheats/A588F7BB864AAD5F.txt) |
 
 [← All games](../../README.md)
 
-## 5075249AB3302B32 (v1.0.1)
-
-<details><summary>8 cheats</summary>
-
-- Off enable
-- view in menu to fill hp
-- pre battle buff hp, atk, def, speed 1000
-- origin points no decrease
--   moon jump
-- qty read
-- exp read
-- exp add x4
-
-</details>
-
-## A588F7BB864AAD5F
+## A588F7BB864AAD5F (v1.4.1)
 
 <details><summary>15 cheats</summary>
 
@@ -43,5 +28,20 @@
 - DMG x4
 - DMG x8
 - OHK
+
+</details>
+
+## 5075249AB3302B32 (v1.0.1)
+
+<details><summary>8 cheats</summary>
+
+- Off enable
+- view in menu to fill hp
+- pre battle buff hp, atk, def, speed 1000
+- origin points no decrease
+-   moon jump
+- qty read
+- exp read
+- exp add x4
 
 </details>

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `4CBD150A248DA39C` | ? | 100 | [cheats/4CBD150A248DA39C.txt](cheats/4CBD150A248DA39C.txt) |
+| `4CBD150A248DA39C` | 1.0.8 | 100 | [cheats/4CBD150A248DA39C.txt](cheats/4CBD150A248DA39C.txt) |
 
 [← All games](../../README.md)
 
-## 4CBD150A248DA39C
+## 4CBD150A248DA39C (v1.0.8)
 
 <details><summary>100 cheats</summary>
 

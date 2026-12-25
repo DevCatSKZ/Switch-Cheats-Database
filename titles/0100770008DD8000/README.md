@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `FB08F1D20FD1204F` | 1.4.0 | 74 | [cheats/FB08F1D20FD1204F.txt](cheats/FB08F1D20FD1204F.txt) |
-| `91A0F7E64876346E` | 1.2.0 | 25 | [cheats/91A0F7E64876346E.txt](cheats/91A0F7E64876346E.txt) |
+| `91A0F7E64876346E` | ? | 25 | [cheats/91A0F7E64876346E.txt](cheats/91A0F7E64876346E.txt) |
 | `936ABC6624FC8D8A` | ? | 23 | [cheats/936ABC6624FC8D8A.txt](cheats/936ABC6624FC8D8A.txt) |
 
 [← All games](../../README.md)
@@ -93,7 +93,7 @@ Credits: Caza Monster Hunter
 
 </details>
 
-## 91A0F7E64876346E (v1.2.0)
+## 91A0F7E64876346E
 
 <details><summary>25 cheats</summary>
 

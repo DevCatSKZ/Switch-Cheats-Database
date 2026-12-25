@@ -1,6 +1,6 @@
 # BioShock 2 Remastered
 
-**Title ID:** `01002620102C6000` · **Publisher:** 2K · **Region:** AU/EU/JP/KR/US
+**Title ID:** `01002620102C6000` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

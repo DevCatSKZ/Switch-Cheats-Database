@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `688F083106E7467D` | 1.1.0 | 11 | [cheats/688F083106E7467D.txt](cheats/688F083106E7467D.txt) |
+| `688F083106E7467D` | ? | 11 | [cheats/688F083106E7467D.txt](cheats/688F083106E7467D.txt) |
 | `D469AA790876B5F6` | ? | 24 | [cheats/D469AA790876B5F6.txt](cheats/D469AA790876B5F6.txt) |
 | `F062735CE0525729` | ? | 21 | [cheats/F062735CE0525729.txt](cheats/F062735CE0525729.txt) |
 
 [← All games](../../README.md)
 
-## 688F083106E7467D (v1.1.0)
+## 688F083106E7467D
 
 <details><summary>11 cheats</summary>
 

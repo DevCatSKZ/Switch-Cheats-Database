@@ -1,4 +1,4 @@
-# Factorio – Nintendo Switch™ 2 Edition
+# Factorio
 
 **Title ID:** `01004200189F4000` · **Publisher:** Wube Software · **Region:** AU/EU/HK/JP/KR/US
 

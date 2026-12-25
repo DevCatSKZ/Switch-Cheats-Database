@@ -4,23 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9725CCAA784BE34C` | 1.1.0 | 4 | [cheats/9725CCAA784BE34C.txt](cheats/9725CCAA784BE34C.txt) |
 | `BF4A86CC45871342` | 1.0.1 | 6 | [cheats/BF4A86CC45871342.txt](cheats/BF4A86CC45871342.txt) |
 | `84D19A943300E243` | 1.0.0 | 4 | [cheats/84D19A943300E243.txt](cheats/84D19A943300E243.txt) |
 | `204512DDC12F5247` | ? | 2 | [cheats/204512DDC12F5247.txt](cheats/204512DDC12F5247.txt) |
+| `9725CCAA784BE34C` | ? | 4 | [cheats/9725CCAA784BE34C.txt](cheats/9725CCAA784BE34C.txt) |
 
 [← All games](../../README.md)
-
-## 9725CCAA784BE34C (v1.1.0)
-
-<details><summary>4 cheats</summary>
-
-- Inf HP
-- Inf MP
-- Invincible
-- Get Valls & Skill
-
-</details>
 
 ## BF4A86CC45871342 (v1.0.1)
 
@@ -52,5 +41,16 @@
 
 - 9999999 Valis
 - 16959 Skill Points
+
+</details>
+
+## 9725CCAA784BE34C
+
+<details><summary>4 cheats</summary>
+
+- Inf HP
+- Inf MP
+- Invincible
+- Get Valls & Skill
 
 </details>

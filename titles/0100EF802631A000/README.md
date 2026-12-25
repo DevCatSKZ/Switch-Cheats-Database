@@ -1,4 +1,4 @@
-# Bluey's Quest For The Golden Pen
+# Bluey's Quest For The Gold Pen
 
 **Title ID:** `0100EF802631A000` · **Publisher:** PM Studios · **Region:** AU/EU/HK/JP/KR/US
 

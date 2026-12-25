@@ -4,6 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `F73C6504D378C38B` | 1.0.13 | 2 | [cheats/F73C6504D378C38B.txt](cheats/F73C6504D378C38B.txt) |
 | `0695B4CD67E6B5C2` | ? | 2 | [cheats/0695B4CD67E6B5C2.txt](cheats/0695B4CD67E6B5C2.txt) |
 | `134809BE77F24316` | ? | 80 | [cheats/134809BE77F24316.txt](cheats/134809BE77F24316.txt) |
 | `1602EDBCB3ABF594` | ? | 80 | [cheats/1602EDBCB3ABF594.txt](cheats/1602EDBCB3ABF594.txt) |
@@ -12,9 +13,17 @@
 | `8B628DFAC0161343` | ? | 2 | [cheats/8B628DFAC0161343.txt](cheats/8B628DFAC0161343.txt) |
 | `E469FDC9589BDDEB` | ? | 2 | [cheats/E469FDC9589BDDEB.txt](cheats/E469FDC9589BDDEB.txt) |
 | `E8EDED95565F2F99` | ? | 9 | [cheats/E8EDED95565F2F99.txt](cheats/E8EDED95565F2F99.txt) |
-| `F73C6504D378C38B` | ? | 2 | [cheats/F73C6504D378C38B.txt](cheats/F73C6504D378C38B.txt) |
 
 [← All games](../../README.md)
+
+## F73C6504D378C38B (v1.0.13)
+
+<details><summary>2 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+
+</details>
 
 ## 0695B4CD67E6B5C2
 
@@ -246,15 +255,6 @@
 - X Nitro=15
 - coins 2M
 - gears 1000
-- 60 FPS
-- Default 30 FPS
-
-</details>
-
-## F73C6504D378C38B
-
-<details><summary>2 cheats</summary>
-
 - 60 FPS
 - Default 30 FPS
 

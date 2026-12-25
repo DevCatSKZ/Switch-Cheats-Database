@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `635FE25C7CB69847` | 1.2.2 | 14 | [cheats/635FE25C7CB69847.txt](cheats/635FE25C7CB69847.txt) |
 | `891687F016A18F17` | 1.1.0 | 42 | [cheats/891687F016A18F17.txt](cheats/891687F016A18F17.txt) |
-| `9F7EFC2FB9653E5C` | ? | 127 | [cheats/9F7EFC2FB9653E5C.txt](cheats/9F7EFC2FB9653E5C.txt) |
+| `9F7EFC2FB9653E5C` | 1.0.0 | 127 | [cheats/9F7EFC2FB9653E5C.txt](cheats/9F7EFC2FB9653E5C.txt) |
 
 [← All games](../../README.md)
 
@@ -80,7 +80,7 @@
 
 </details>
 
-## 9F7EFC2FB9653E5C
+## 9F7EFC2FB9653E5C (v1.0.0)
 
 <details><summary>127 cheats</summary>
 

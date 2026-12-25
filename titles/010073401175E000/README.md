@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `E8DB38F170B0149D` | 1.2 | 183 | [cheats/E8DB38F170B0149D.txt](cheats/E8DB38F170B0149D.txt) |
+| `D3CA5602F3467451` | 1.0 | 6 | [cheats/D3CA5602F3467451.txt](cheats/D3CA5602F3467451.txt) |
 | `8778D3227D806567` | ? | 22 | [cheats/8778D3227D806567.txt](cheats/8778D3227D806567.txt) |
-| `D3CA5602F3467451` | ? | 6 | [cheats/D3CA5602F3467451.txt](cheats/D3CA5602F3467451.txt) |
 
 [← All games](../../README.md)
 
@@ -200,6 +200,19 @@
 
 </details>
 
+## D3CA5602F3467451 (v1.0)
+
+<details><summary>6 cheats</summary>
+
+- L Invincible
+- death count 0
+- 999 Apples
+- 999 Boxes
+- Inf Jump
+- 1p invicible
+
+</details>
+
 ## 8778D3227D806567
 
 <details><summary>22 cheats</summary>
@@ -226,18 +239,5 @@
 - o Moon Jump (Press B)
 - off Invincible (Press L)
 - 0 Deaths
-
-</details>
-
-## D3CA5602F3467451
-
-<details><summary>6 cheats</summary>
-
-- L Invincible
-- death count 0
-- 999 Apples
-- 999 Boxes
-- Inf Jump
-- 1p invicible
 
 </details>

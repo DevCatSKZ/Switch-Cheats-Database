@@ -2,7 +2,7 @@
  "id": "0100965017338000",
  "name": "Super Mario Party Jamboree",
  "publisher": "Nintendo",
- "released": "20250724",
+ "released": "20241017",
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
@@ -67,7 +67,7 @@
   },
   {
    "id": "5A7A58268E5F2148",
-   "version": null,
+   "version": "1.1.0",
    "cheats": 33,
    "credits": "credits to @LaMano",
    "names": [

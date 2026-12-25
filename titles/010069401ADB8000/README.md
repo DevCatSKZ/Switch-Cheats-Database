@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `E2876F945A831D78` | 1.01 | 16 | [cheats/E2876F945A831D78.txt](cheats/E2876F945A831D78.txt) |
+| `FCC9EDE926272493` | 1.01 | 69 | [cheats/FCC9EDE926272493.txt](cheats/FCC9EDE926272493.txt) |
 | `7703DF8CA1C0D6E1` | 1.00 | 6 | [cheats/7703DF8CA1C0D6E1.txt](cheats/7703DF8CA1C0D6E1.txt) |
 | `C841FFE2717FF03A` | ? | 43 | [cheats/C841FFE2717FF03A.txt](cheats/C841FFE2717FF03A.txt) |
-| `FCC9EDE926272493` | ? | 69 | [cheats/FCC9EDE926272493.txt](cheats/FCC9EDE926272493.txt) |
 
 [← All games](../../README.md)
 
@@ -34,70 +34,7 @@
 
 </details>
 
-## 7703DF8CA1C0D6E1 (v1.00)
-
-<details><summary>6 cheats</summary>
-
-- Valor 10
-- demo time full
-- money 1m
-- inventory 99
-- honor 1000
-- Off enable
-
-</details>
-
-## C841FFE2717FF03A
-
-<details><summary>43 cheats</summary>
-
-- Valor 10
-- Valor 10 OFF
-- Max Money 1M
-- Max Money 1M OFF
-- Inventory Item 50
-- Inventory Items 99
-- Inventory Items 9999
-- Inventory Items OFF Code
-- Honors 1000 after use turn off
-- Honors 9999 after use turn off
-- Honors Restore/OFF Code
-- Item Use 10 in Battle (for the hardest difficulty)
-- Item Use 10 in Battle OFF
-- Inf Renown
-- Inf Renown OFF
-- Any Super Dew Items ON
-- Any Super Dew Items OFF
-- Custom Dew +15 stats +100 hp (use Only One)
-- Custom dew +20 stats +100 crit (use Only One)
-- Hold ZL go to character list remove all buff(Dew)
-- Coliseum Coins shop no limit
-- Buy to have Max Coliseum Coins
-- Buy Inf Item Quantity ON (Press Y and buy)
-- Buy Inf Item Quantity ON (Press Y and buy) OFF
-- Infinite Colosseum Inventory
-- Rapport 1000
-- Rapport 1000 off
-- Max money on purchase ON
-- Max money on purchase OFF
-- Max honor and item ON
-- Max honor and item OFF
-- Max Renown ON
-- Max Renown OFF
-- Max Stamina ON
-- Max Stamina OFF
-- Max ammo for ballista and catapults ON
-- Max ammo for ballista and catapults OFF
-- AP 4 Full (Applies to everybody)
-- PP 4 Full (Applies to everybody)
-- AP/PP does not decrease ON
-- AP/PP does not decrease OFF
-- Inf Dig Time(mini-game) Press START when Done mining
-- Battle time not reduced
-
-</details>
-
-## FCC9EDE926272493
+## FCC9EDE926272493 (v1.01)
 
 <details><summary>69 cheats</summary>
 
@@ -170,5 +107,68 @@
 - 용기 스킬 시전 범위 2배 증가
 - 도시 부흥 시 평판 4배
 - 피해 무효화 (전투 중)
+
+</details>
+
+## 7703DF8CA1C0D6E1 (v1.00)
+
+<details><summary>6 cheats</summary>
+
+- Valor 10
+- demo time full
+- money 1m
+- inventory 99
+- honor 1000
+- Off enable
+
+</details>
+
+## C841FFE2717FF03A
+
+<details><summary>43 cheats</summary>
+
+- Valor 10
+- Valor 10 OFF
+- Max Money 1M
+- Max Money 1M OFF
+- Inventory Item 50
+- Inventory Items 99
+- Inventory Items 9999
+- Inventory Items OFF Code
+- Honors 1000 after use turn off
+- Honors 9999 after use turn off
+- Honors Restore/OFF Code
+- Item Use 10 in Battle (for the hardest difficulty)
+- Item Use 10 in Battle OFF
+- Inf Renown
+- Inf Renown OFF
+- Any Super Dew Items ON
+- Any Super Dew Items OFF
+- Custom Dew +15 stats +100 hp (use Only One)
+- Custom dew +20 stats +100 crit (use Only One)
+- Hold ZL go to character list remove all buff(Dew)
+- Coliseum Coins shop no limit
+- Buy to have Max Coliseum Coins
+- Buy Inf Item Quantity ON (Press Y and buy)
+- Buy Inf Item Quantity ON (Press Y and buy) OFF
+- Infinite Colosseum Inventory
+- Rapport 1000
+- Rapport 1000 off
+- Max money on purchase ON
+- Max money on purchase OFF
+- Max honor and item ON
+- Max honor and item OFF
+- Max Renown ON
+- Max Renown OFF
+- Max Stamina ON
+- Max Stamina OFF
+- Max ammo for ballista and catapults ON
+- Max ammo for ballista and catapults OFF
+- AP 4 Full (Applies to everybody)
+- PP 4 Full (Applies to everybody)
+- AP/PP does not decrease ON
+- AP/PP does not decrease OFF
+- Inf Dig Time(mini-game) Press START when Done mining
+- Battle time not reduced
 
 </details>

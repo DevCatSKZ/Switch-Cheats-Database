@@ -45,12 +45,12 @@
 | [Iron Meat](../titles/0100367012A7E000/README.md) | `0100367012A7E000` | 2 | 10 |
 | [Is It Wrong to Try to Pick Up Girls in a Dungeon? Familia Myth Infinite Combate](../titles/010063E0104BE000/README.md) | `010063E0104BE000` | 4 | 16 |
 | [Is It Wrong to Try to Pick Up Girls in a Dungeon? Fullland of Water and Light](../titles/0100C1D01F5C8000/README.md) | `0100C1D01F5C8000` | 1 | 16 |
-| [Isekai Rondo - Nintendo Switch 2 Edition](../titles/010004B01C3E8000/README.md) | `010004B01C3E8000` | 1 | 11 |
+| [Isekai Rondo](../titles/010004B01C3E8000/README.md) | `010004B01C3E8000` | 1 | 11 |
 | [Island Saver](../titles/0100A2600FCA0000/README.md) | `0100A2600FCA0000` | 1 | 2 |
 | [Islets](../titles/010084501672E000/README.md) | `010084501672E000` | 1 | 6 |
 | [Isolation Story](../titles/0100924013162000/README.md) | `0100924013162000` | 1 | 2 |
 | [It came from space and ate our brains](../titles/01002E501015A000/README.md) | `01002E501015A000` | 1 | 1 |
-| [It Takes Two - On Card DLC](../titles/010092A0172E4000/README.md) | `010092A0172E4000` | 1 | 12 |
+| [It Takes Two](../titles/010092A0172E4000/README.md) | `010092A0172E4000` | 1 | 12 |
 | [Itorah](../titles/01003B7018446000/README.md) | `01003B7018446000` | 2 | 10 |
 | [Ittle Dew](../titles/01005070088E0000/README.md) | `01005070088E0000` | 1 | 2 |
 | [Ittle Dew 2+](../titles/01004070022F0000/README.md) | `01004070022F0000` | 2 | 2 |

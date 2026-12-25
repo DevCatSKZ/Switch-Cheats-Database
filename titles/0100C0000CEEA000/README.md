@@ -4,19 +4,10 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `B52DFBC326B26E60` | 1.1.0 | 2 | [cheats/B52DFBC326B26E60.txt](cheats/B52DFBC326B26E60.txt) |
 | `AA45748622CF57C8` | ? | 53 | [cheats/AA45748622CF57C8.txt](cheats/AA45748622CF57C8.txt) |
+| `B52DFBC326B26E60` | ? | 2 | [cheats/B52DFBC326B26E60.txt](cheats/B52DFBC326B26E60.txt) |
 
 [← All games](../../README.md)
-
-## B52DFBC326B26E60 (v1.1.0)
-
-<details><summary>2 cheats</summary>
-
-- Speed Up
-- Jump ( hold ZL )
-
-</details>
 
 ## AA45748622CF57C8
 
@@ -75,5 +66,14 @@
 - Star Brown Sicada 99 @Matias3ds
 - Star Evening Sicada 99 @Matias3ds
 - Star Green Sicada 99 @Matias3ds
+
+</details>
+
+## B52DFBC326B26E60
+
+<details><summary>2 cheats</summary>
+
+- Speed Up
+- Jump ( hold ZL )
 
 </details>

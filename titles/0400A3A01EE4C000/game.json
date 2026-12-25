@@ -3,7 +3,7 @@
  "name": "Pokémon Pokopia",
  "publisher": "Nintendo",
  "released": "20260305",
- "regions": "AU/EU/HK/JP/US",
+ "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
    "id": "76A489F3BD3642FA",

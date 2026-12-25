@@ -6,16 +6,15 @@
 |---|---|---:|---|
 | `E123F86E654CA1EF` | 1.8.0 | 14 | [cheats/E123F86E654CA1EF.txt](cheats/E123F86E654CA1EF.txt) |
 | `5474C91B733D8621` | 1.7.2 | 14 | [cheats/5474C91B733D8621.txt](cheats/5474C91B733D8621.txt) |
-| `1BE215B198E66550` | 1.6.0 | 4 | [cheats/1BE215B198E66550.txt](cheats/1BE215B198E66550.txt) |
 | `254C9E4B338BFCD3` | 1.5.0 | 10 | [cheats/254C9E4B338BFCD3.txt](cheats/254C9E4B338BFCD3.txt) |
-| `376D8EF97FB8A97D` | 1.5.0 | 10 | [cheats/376D8EF97FB8A97D.txt](cheats/376D8EF97FB8A97D.txt) |
 | `07590851285F3479` | 1.4.0 | 5 | [cheats/07590851285F3479.txt](cheats/07590851285F3479.txt) |
 | `6E35EE0A24029143` | 1.25.0 | 11 | [cheats/6E35EE0A24029143.txt](cheats/6E35EE0A24029143.txt) |
 | `13C81A5CED4C4617` | 1.24.0 | 36 | [cheats/13C81A5CED4C4617.txt](cheats/13C81A5CED4C4617.txt) |
-| `62F7F1E54F9353F8` | 1.2.0 | 11 | [cheats/62F7F1E54F9353F8.txt](cheats/62F7F1E54F9353F8.txt) |
+| `1BE215B198E66550` | 1.2.1 | 4 | [cheats/1BE215B198E66550.txt](cheats/1BE215B198E66550.txt) |
 | `D54A4677EC796E15` | 1.11.2 | 10 | [cheats/D54A4677EC796E15.txt](cheats/D54A4677EC796E15.txt) |
 | `D8BFB3DFD14773F8` | 1.10.0 | 14 | [cheats/D8BFB3DFD14773F8.txt](cheats/D8BFB3DFD14773F8.txt) |
 | `880653D91ECE0771` | 1.1.1 | 7 | [cheats/880653D91ECE0771.txt](cheats/880653D91ECE0771.txt) |
+| `62F7F1E54F9353F8` | 1.0.2 | 11 | [cheats/62F7F1E54F9353F8.txt](cheats/62F7F1E54F9353F8.txt) |
 | `0328EBE57BE8C71B` | ? | 18 | [cheats/0328EBE57BE8C71B.txt](cheats/0328EBE57BE8C71B.txt) |
 | `0627F36D0AA2C229` | ? | 18 | [cheats/0627F36D0AA2C229.txt](cheats/0627F36D0AA2C229.txt) |
 | `073E52946BD464A0` | ? | 18 | [cheats/073E52946BD464A0.txt](cheats/073E52946BD464A0.txt) |
@@ -24,6 +23,7 @@
 | `193312261C565696` | ? | 18 | [cheats/193312261C565696.txt](cheats/193312261C565696.txt) |
 | `26B80E50EB02B0DF` | ? | 18 | [cheats/26B80E50EB02B0DF.txt](cheats/26B80E50EB02B0DF.txt) |
 | `324E785B5F3CEE68` | ? | 17 | [cheats/324E785B5F3CEE68.txt](cheats/324E785B5F3CEE68.txt) |
+| `376D8EF97FB8A97D` | ? | 10 | [cheats/376D8EF97FB8A97D.txt](cheats/376D8EF97FB8A97D.txt) |
 | `423B3DD5F30B5ABC` | ? | 18 | [cheats/423B3DD5F30B5ABC.txt](cheats/423B3DD5F30B5ABC.txt) |
 | `4E539F27FF8B38EB` | ? | 33 | [cheats/4E539F27FF8B38EB.txt](cheats/4E539F27FF8B38EB.txt) |
 | `62CD40CEE7D6E7B7` | ? | 17 | [cheats/62CD40CEE7D6E7B7.txt](cheats/62CD40CEE7D6E7B7.txt) |
@@ -87,17 +87,6 @@
 
 </details>
 
-## 1BE215B198E66550 (v1.6.0)
-
-<details><summary>4 cheats</summary>
-
-- Moon Jump
-- Invincible
-- Size Up
-- Speed Up
-
-</details>
-
 ## 254C9E4B338BFCD3 (v1.5.0)
 
 <details><summary>10 cheats</summary>
@@ -112,23 +101,6 @@
 - 40 brutality/tactics/survival
 - Infinite health
 - Cells
-
-</details>
-
-## 376D8EF97FB8A97D (v1.5.0)
-
-<details><summary>10 cheats</summary>
-
-- No CD
-- Cells 999999
-- Cells 0
-- HP 999999
-- Gold 2000000000
-- 0 Cells
-- 2000000000 Coins
-- 99999 Cells
-- 999999 HP
-- Push Left Stick DPS UP push again On Pickup
 
 </details>
 
@@ -205,21 +177,14 @@
 
 </details>
 
-## 62F7F1E54F9353F8 (v1.2.0)
+## 1BE215B198E66550 (v1.2.1)
 
-<details><summary>11 cheats</summary>
+<details><summary>4 cheats</summary>
 
-- 2000000000 Coins
-- 999999 HP
-- 99999 Cells
-- 0 Cells
-- Push Left Stick DPS UP push again On Pickup
-- 999,999 HP
-- Push Left Stick 999999 Cells
-- Push Left Stick 0 Cells
-- Push Left Stick Weapon DPS UP
-- 2,000,000,000 Coins
-- Push Left Stick All PowerUp 50
+- Moon Jump
+- Invincible
+- Size Up
+- Speed Up
 
 </details>
 
@@ -271,6 +236,24 @@
 - 999,999 HP
 - Push Left Stick 0 Cells
 - Push Left Stick 999999 Cells
+- Push Left Stick All PowerUp 50
+
+</details>
+
+## 62F7F1E54F9353F8 (v1.0.2)
+
+<details><summary>11 cheats</summary>
+
+- 2000000000 Coins
+- 999999 HP
+- 99999 Cells
+- 0 Cells
+- Push Left Stick DPS UP push again On Pickup
+- 999,999 HP
+- Push Left Stick 999999 Cells
+- Push Left Stick 0 Cells
+- Push Left Stick Weapon DPS UP
+- 2,000,000,000 Coins
 - Push Left Stick All PowerUp 50
 
 </details>
@@ -448,6 +431,23 @@
 - Inf. Potions
 - Items no Cooldown
 - Credits: crazy\_p, Patjenova, ZiT
+
+</details>
+
+## 376D8EF97FB8A97D
+
+<details><summary>10 cheats</summary>
+
+- No CD
+- Cells 999999
+- Cells 0
+- HP 999999
+- Gold 2000000000
+- 0 Cells
+- 2000000000 Coins
+- 99999 Cells
+- 999999 HP
+- Push Left Stick DPS UP push again On Pickup
 
 </details>
 

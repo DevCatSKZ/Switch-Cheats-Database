@@ -1,28 +1,13 @@
 {
  "id": "010089700150E000",
- "name": "Dragon Marked for Death: Advanced Attackers",
+ "name": "Dragon Marked for Death",
  "publisher": "Inti Creates",
  "released": "20190131",
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "70A2F7FC803E2D0E",
-   "version": "1.7.0",
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "Current HP 1000",
-    "Infinite Special Meter",
-    "Quest Walk Speed 2x",
-    "Quest Increased Max Jump Height",
-    "Infinite Quest Time",
-    "9999999 Quest Gold",
-    "Max EXP after Quest"
-   ]
-  },
-  {
    "id": "185A67621D9B8D61",
-   "version": "1.6.0",
+   "version": null,
    "cheats": 7,
    "credits": null,
    "names": [
@@ -32,47 +17,6 @@
     "Quest Increased Max Jump Height",
     "Infinite Quest Time",
     "9999999 Quest Gold",
-    "Max EXP after Quest"
-   ]
-  },
-  {
-   "id": "E671D5F4979F0CEA",
-   "version": "1.5.0",
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "Current HP 1000",
-    "Infinite Special Meter",
-    "Quest Walk Speed 2x",
-    "Quest Increased Max Jump Height",
-    "Infinite Quest Time",
-    "9999999 Quest Gold",
-    "Max EXP after Quest"
-   ]
-  },
-  {
-   "id": "E4114EB197E80CA8",
-   "version": "1.4.0",
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Current HP 1000",
-    "Infinite Special Bar",
-    "Infinite Time",
-    "9999999 Quest Gold",
-    "Max EXP after Quest"
-   ]
-  },
-  {
-   "id": "66D0494FB531F45F",
-   "version": "1.2.0",
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Current HP 1000",
-    "Infinite Special Bar",
-    "Infinite Time",
-    "9999999 Gold after Quest",
     "Max EXP after Quest"
    ]
   },
@@ -89,6 +33,19 @@
     "05# Infinite Quest Time",
     "06# 9999999 Quest Gold",
     "07# Max EXP after Quest"
+   ]
+  },
+  {
+   "id": "66D0494FB531F45F",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Current HP 1000",
+    "Infinite Special Bar",
+    "Infinite Time",
+    "9999999 Gold after Quest",
+    "Max EXP after Quest"
    ]
   },
   {
@@ -109,6 +66,21 @@
     "x3 jump",
     "x3 run speed",
     "x2 run speed"
+   ]
+  },
+  {
+   "id": "70A2F7FC803E2D0E",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Current HP 1000",
+    "Infinite Special Meter",
+    "Quest Walk Speed 2x",
+    "Quest Increased Max Jump Height",
+    "Infinite Quest Time",
+    "9999999 Quest Gold",
+    "Max EXP after Quest"
    ]
   },
   {
@@ -149,6 +121,34 @@
     "Quest Increased Max Jump Height",
     "Infinite Quest Time",
     "Quest Gold"
+   ]
+  },
+  {
+   "id": "E4114EB197E80CA8",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Current HP 1000",
+    "Infinite Special Bar",
+    "Infinite Time",
+    "9999999 Quest Gold",
+    "Max EXP after Quest"
+   ]
+  },
+  {
+   "id": "E671D5F4979F0CEA",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Current HP 1000",
+    "Infinite Special Meter",
+    "Quest Walk Speed 2x",
+    "Quest Increased Max Jump Height",
+    "Infinite Quest Time",
+    "9999999 Quest Gold",
+    "Max EXP after Quest"
    ]
   },
   {

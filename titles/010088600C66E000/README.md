@@ -1,4 +1,4 @@
-# Atelier Arland series Deluxe Pack
+# Atelier Rorona \~The Alchemist of Arland\~ DX
 
 **Title ID:** `010088600C66E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 

@@ -4,57 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `F898CCE9C3A291AF` | 1.5.0 | 111 | [cheats/F898CCE9C3A291AF.txt](cheats/F898CCE9C3A291AF.txt) |
 | `0FCB7D1E6E4D1836` | 1.3.0 | 14 | [cheats/0FCB7D1E6E4D1836.txt](cheats/0FCB7D1E6E4D1836.txt) |
 | `0FF5CF27929E07F9` | 1.12.0 | 16 | [cheats/0FF5CF27929E07F9.txt](cheats/0FF5CF27929E07F9.txt) |
-| `F898CCE9C3A291AF` | ? | 111 | [cheats/F898CCE9C3A291AF.txt](cheats/F898CCE9C3A291AF.txt) |
 
 [← All games](../../README.md)
 
-## 0FCB7D1E6E4D1836 (v1.3.0)
-
-<details><summary>14 cheats</summary>
-
-- master code
-- revive inf
-- Hp inf
-- shield inf
-- stamina inf
-- skill cd and ex use note 1
-- speed x 2
-- speed x 3
-- ohk
-- notes
-- note 1
-- got to have 1 bar of EX
-- notes end
-- master code
-
-</details>
-
-## 0FF5CF27929E07F9 (v1.12.0)
-
-<details><summary>16 cheats</summary>
-
-- Mater Code
-- Inf. Revive
-- Inf. HP
-- Inf. HP Partner
-- Inf. Shield
-- Inf. Stamina
-- EX Max
-- Skill NCD
-- Combo Time Stop
-- GP Max
-- SPD x2
-- SPD x3
-- DMG x3
-- DMG x9
-- OHK
-- Mater Code
-
-</details>
-
-## F898CCE9C3A291AF
+## F898CCE9C3A291AF (v1.5.0)
 
 <details><summary>111 cheats</summary>
 
@@ -169,5 +125,49 @@
 - Max Quality Override To Highest ON
 - Distortion Effects OFF
 - Default Distortion Effects ON
+
+</details>
+
+## 0FCB7D1E6E4D1836 (v1.3.0)
+
+<details><summary>14 cheats</summary>
+
+- master code
+- revive inf
+- Hp inf
+- shield inf
+- stamina inf
+- skill cd and ex use note 1
+- speed x 2
+- speed x 3
+- ohk
+- notes
+- note 1
+- got to have 1 bar of EX
+- notes end
+- master code
+
+</details>
+
+## 0FF5CF27929E07F9 (v1.12.0)
+
+<details><summary>16 cheats</summary>
+
+- Mater Code
+- Inf. Revive
+- Inf. HP
+- Inf. HP Partner
+- Inf. Shield
+- Inf. Stamina
+- EX Max
+- Skill NCD
+- Combo Time Stop
+- GP Max
+- SPD x2
+- SPD x3
+- DMG x3
+- DMG x9
+- OHK
+- Mater Code
 
 </details>

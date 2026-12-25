@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `1F936E043FB8C349` | 1.3.1 | 10 | [cheats/1F936E043FB8C349.txt](cheats/1F936E043FB8C349.txt) |
+| `1F936E043FB8C349` | 1.3.0 | 10 | [cheats/1F936E043FB8C349.txt](cheats/1F936E043FB8C349.txt) |
 
 [← All games](../../README.md)
 
-## 1F936E043FB8C349 (v1.3.1)
+## 1F936E043FB8C349 (v1.3.0)
 
 <details><summary>10 cheats</summary>
 

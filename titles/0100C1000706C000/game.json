@@ -6,20 +6,6 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "94B20FD4BC79108E",
-   "version": "1.1.0",
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "99x Mushroom",
-    "Inf. Max Health",
-    "99x Feather",
-    "99x Scroll",
-    "Inf. Money",
-    "Inf. Magic"
-   ]
-  },
-  {
    "id": "05F6F8467F81D8D0",
    "version": "1.0.2",
    "cheats": 7,
@@ -32,6 +18,20 @@
     "Coins No Decrease",
     "Coins No Decrease Off",
     "Made by jhmiller"
+   ]
+  },
+  {
+   "id": "94B20FD4BC79108E",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "99x Mushroom",
+    "Inf. Max Health",
+    "99x Feather",
+    "99x Scroll",
+    "Inf. Money",
+    "Inf. Magic"
    ]
   }
  ]

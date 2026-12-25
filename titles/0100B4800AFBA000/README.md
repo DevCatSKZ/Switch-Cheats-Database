@@ -1,4 +1,4 @@
-# ACA NeoGeo: Aggresors of Dark Kombat
+# ACA NEOGEO AGGRESSORS OF DARK KOMBAT
 
 **Title ID:** `0100B4800AFBA000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 

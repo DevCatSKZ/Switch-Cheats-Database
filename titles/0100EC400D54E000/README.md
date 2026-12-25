@@ -4,23 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `BE2722B00A4D6573` | 1.1.0 | 4 | [cheats/BE2722B00A4D6573.txt](cheats/BE2722B00A4D6573.txt) |
 | `03012E346B96E992` | 1.0.2 | 29 | [cheats/03012E346B96E992.txt](cheats/03012E346B96E992.txt) |
 | `0C356A98BCF20184` | 1.0.2 | 26 | [cheats/0C356A98BCF20184.txt](cheats/0C356A98BCF20184.txt) |
 | `1FE34416E3F057AD` | ? | 6 | [cheats/1FE34416E3F057AD.txt](cheats/1FE34416E3F057AD.txt) |
+| `BE2722B00A4D6573` | ? | 4 | [cheats/BE2722B00A4D6573.txt](cheats/BE2722B00A4D6573.txt) |
 
 [← All games](../../README.md)
-
-## BE2722B00A4D6573 (v1.1.0)
-
-<details><summary>4 cheats</summary>
-
-- Max Money
-- Max HP
-- Max SP
-- Max Exp
-
-</details>
 
 ## 03012E346B96E992 (v1.0.2)
 
@@ -101,5 +90,16 @@
 - exp
 - 999 Skill Points
 - 2,000,000,000 Col
+
+</details>
+
+## BE2722B00A4D6573
+
+<details><summary>4 cheats</summary>
+
+- Max Money
+- Max HP
+- Max SP
+- Max Exp
 
 </details>

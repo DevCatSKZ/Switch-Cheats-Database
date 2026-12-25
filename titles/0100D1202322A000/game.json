@@ -6,6 +6,25 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "AF42903B754D4859",
+   "version": "1.5.4.135908",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "HP",
+    "MP",
+    "STM",
+    "Rage",
+    " Moon Jump",
+    "OHK",
+    "Restore Code",
+    "For info",
+    "Inventory Qty",
+    "All HP",
+    "end"
+   ]
+  },
+  {
    "id": "637F8C946F7C512D",
    "version": "1.5.3.135819",
    "cheats": 54,
@@ -65,25 +84,6 @@
     "Weight 0",
     "Weight Not Increase",
     "Max Level"
-   ]
-  },
-  {
-   "id": "AF42903B754D4859",
-   "version": null,
-   "cheats": 11,
-   "credits": null,
-   "names": [
-    "HP",
-    "MP",
-    "STM",
-    "Rage",
-    " Moon Jump",
-    "OHK",
-    "Restore Code",
-    "For info",
-    "Inventory Qty",
-    "All HP",
-    "end"
    ]
   }
  ]

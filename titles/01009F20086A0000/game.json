@@ -6,21 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "6CB42A082864095C",
-   "version": "1.1.0",
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "Must be Chain",
-    "Inf Use Power",
-    "Instant Over Boss Battle",
-    "Invicible",
-    "Inf Retry",
-    "Inf Boss Battle Time",
-    "Get Power Max"
-   ]
-  },
-  {
    "id": "360954416F3AE3BF",
    "version": null,
    "cheats": 7,
@@ -32,6 +17,21 @@
     "Must be Chain",
     "Inf Boss Battle Time",
     "Instant Over Boss Battle",
+    "Get Power Max"
+   ]
+  },
+  {
+   "id": "6CB42A082864095C",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Must be Chain",
+    "Inf Use Power",
+    "Instant Over Boss Battle",
+    "Invicible",
+    "Inf Retry",
+    "Inf Boss Battle Time",
     "Get Power Max"
    ]
   },

@@ -39,21 +39,37 @@
    ]
   },
   {
-   "id": "0EDF3C4A511458A6",
-   "version": null,
-   "cheats": 5,
+   "id": "E1BD1040BFBDDAFF",
+   "version": "1.0.2",
+   "cheats": 21,
    "credits": null,
    "names": [
+    "Master Code",
+    "Restore Code(Use after unchecking any codes below",
+    "Always Full Moon",
+    "Always New Moon",
+    "Normal Moon",
+    "Show map",
+    "99,999 damage when attacking while holding down ZL",
+    "No damage from attacks (L+Down ON/OFF)",
+    "MP does not decrease",
+    "Always Full Magatsuhi",
+    "All Item in battle",
+    "All Item out battle(Warning gives broken items)",
+    "Movement speed 2x",
+    "Max Makka + Glory (Buy or sell)",
     "Moonjump B",
-    "Item in battle off",
-    "Item in battle off",
-    "Item out battle off",
-    "Item out battle off"
+    "Complete Book summoning possible even with special demons",
+    "Guaranteed Item Drop",
+    "100% EXP rate from all demons",
+    "Default skills can be removed",
+    "Special skills can be inherited",
+    "5x EXP gain"
    ]
   },
   {
    "id": "541F680F325BD5AC",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 50,
    "credits": "Arch9SK7, Eiffel2018, Kindren, Gamerjin",
    "names": [
@@ -110,6 +126,19 @@
    ]
   },
   {
+   "id": "0EDF3C4A511458A6",
+   "version": "1.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Moonjump B",
+    "Item in battle off",
+    "Item in battle off",
+    "Item out battle off",
+    "Item out battle off"
+   ]
+  },
+  {
    "id": "BF963CA291D09C51",
    "version": null,
    "cheats": 8,
@@ -154,35 +183,6 @@
     "写せ身全部",
     "神意全部",
     "スキルカード全部"
-   ]
-  },
-  {
-   "id": "E1BD1040BFBDDAFF",
-   "version": null,
-   "cheats": 21,
-   "credits": null,
-   "names": [
-    "Master Code",
-    "Restore Code(Use after unchecking any codes below",
-    "Always Full Moon",
-    "Always New Moon",
-    "Normal Moon",
-    "Show map",
-    "99,999 damage when attacking while holding down ZL",
-    "No damage from attacks (L+Down ON/OFF)",
-    "MP does not decrease",
-    "Always Full Magatsuhi",
-    "All Item in battle",
-    "All Item out battle(Warning gives broken items)",
-    "Movement speed 2x",
-    "Max Makka + Glory (Buy or sell)",
-    "Moonjump B",
-    "Complete Book summoning possible even with special demons",
-    "Guaranteed Item Drop",
-    "100% EXP rate from all demons",
-    "Default skills can be removed",
-    "Special skills can be inherited",
-    "5x EXP gain"
    ]
   }
  ]

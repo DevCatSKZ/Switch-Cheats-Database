@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `82349360C21DD101` | 1.2.1 | 5 | [cheats/82349360C21DD101.txt](cheats/82349360C21DD101.txt) |
-| `D088A85603A66130` | ? | 2 | [cheats/D088A85603A66130.txt](cheats/D088A85603A66130.txt) |
+| `82349360C21DD101` | 1.2.1.5 | 5 | [cheats/82349360C21DD101.txt](cheats/82349360C21DD101.txt) |
+| `D088A85603A66130` | 1.1.2.4 | 2 | [cheats/D088A85603A66130.txt](cheats/D088A85603A66130.txt) |
 | `E3BB082EF716D913` | ? | 4 | [cheats/E3BB082EF716D913.txt](cheats/E3BB082EF716D913.txt) |
 
 [← All games](../../README.md)
 
-## 82349360C21DD101 (v1.2.1)
+## 82349360C21DD101 (v1.2.1.5)
 
 <details><summary>5 cheats</summary>
 
@@ -22,7 +22,7 @@
 
 </details>
 
-## D088A85603A66130
+## D088A85603A66130 (v1.1.2.4)
 
 Credits: @zzpong & Legendoflinker
 

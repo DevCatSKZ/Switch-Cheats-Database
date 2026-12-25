@@ -50,18 +50,6 @@
    ]
   },
   {
-   "id": "1BE215B198E66550",
-   "version": "1.6.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Moon Jump",
-    "Invincible",
-    "Size Up",
-    "Speed Up"
-   ]
-  },
-  {
    "id": "254C9E4B338BFCD3",
    "version": "1.5.0",
    "cheats": 10,
@@ -77,24 +65,6 @@
     "40 brutality/tactics/survival",
     "Infinite health",
     "Cells"
-   ]
-  },
-  {
-   "id": "376D8EF97FB8A97D",
-   "version": "1.5.0",
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "No CD",
-    "Cells 999999",
-    "Cells 0",
-    "HP 999999",
-    "Gold 2000000000",
-    "0 Cells",
-    "2000000000 Coins",
-    "99999 Cells",
-    "999999 HP",
-    "Push Left Stick DPS UP push again On Pickup"
    ]
   },
   {
@@ -174,22 +144,15 @@
    ]
   },
   {
-   "id": "62F7F1E54F9353F8",
-   "version": "1.2.0",
-   "cheats": 11,
+   "id": "1BE215B198E66550",
+   "version": "1.2.1",
+   "cheats": 4,
    "credits": null,
    "names": [
-    "2000000000 Coins",
-    "999999 HP",
-    "99999 Cells",
-    "0 Cells",
-    "Push Left Stick DPS UP push again On Pickup",
-    "999,999 HP",
-    "Push Left Stick 999999 Cells",
-    "Push Left Stick 0 Cells",
-    "Push Left Stick Weapon DPS UP",
-    "2,000,000,000 Coins",
-    "Push Left Stick All PowerUp 50"
+    "Moon Jump",
+    "Invincible",
+    "Size Up",
+    "Speed Up"
    ]
   },
   {
@@ -244,6 +207,25 @@
     "999,999 HP",
     "Push Left Stick 0 Cells",
     "Push Left Stick 999999 Cells",
+    "Push Left Stick All PowerUp 50"
+   ]
+  },
+  {
+   "id": "62F7F1E54F9353F8",
+   "version": "1.0.2",
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "2000000000 Coins",
+    "999999 HP",
+    "99999 Cells",
+    "0 Cells",
+    "Push Left Stick DPS UP push again On Pickup",
+    "999,999 HP",
+    "Push Left Stick 999999 Cells",
+    "Push Left Stick 0 Cells",
+    "Push Left Stick Weapon DPS UP",
+    "2,000,000,000 Coins",
     "Push Left Stick All PowerUp 50"
    ]
   },
@@ -429,6 +411,24 @@
     "Inf. Potions",
     "Items no Cooldown",
     "Credits: crazy_p, Patjenova, ZiT"
+   ]
+  },
+  {
+   "id": "376D8EF97FB8A97D",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "No CD",
+    "Cells 999999",
+    "Cells 0",
+    "HP 999999",
+    "Gold 2000000000",
+    "0 Cells",
+    "2000000000 Coins",
+    "99999 Cells",
+    "999999 HP",
+    "Push Left Stick DPS UP push again On Pickup"
    ]
   },
   {

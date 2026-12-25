@@ -1,6 +1,6 @@
 # Harvest Moon®: Echoes of Teradea
 
-**Title ID:** `0100839022642000` · **Publisher:** Natsume Inc. · **Region:** AU/EU/HK/US
+**Title ID:** `0100839022642000` · **Publisher:** Natsume Inc. · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

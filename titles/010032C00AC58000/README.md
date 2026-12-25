@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2CDB9B9D70010E88` | 1.0.1 | 31 | [cheats/2CDB9B9D70010E88.txt](cheats/2CDB9B9D70010E88.txt) |
-| `DEB6B520BB1E0352` | ? | 30 | [cheats/DEB6B520BB1E0352.txt](cheats/DEB6B520BB1E0352.txt) |
+| `DEB6B520BB1E0352` | 1.0.0 | 30 | [cheats/DEB6B520BB1E0352.txt](cheats/DEB6B520BB1E0352.txt) |
 | `ED2C2056AF00B1C7` | ? | 8 | [cheats/ED2C2056AF00B1C7.txt](cheats/ED2C2056AF00B1C7.txt) |
 
 [← All games](../../README.md)
@@ -50,7 +50,7 @@ Credits: Xalace
 
 </details>
 
-## DEB6B520BB1E0352
+## DEB6B520BB1E0352 (v1.0.0)
 
 Credits: Danilo
 

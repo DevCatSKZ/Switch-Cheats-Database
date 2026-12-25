@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `F7C4835FD8AE9D10` | 1.05 | 8 | [cheats/F7C4835FD8AE9D10.txt](cheats/F7C4835FD8AE9D10.txt) |
-| `351694385B22760D` | ? | 44 | [cheats/351694385B22760D.txt](cheats/351694385B22760D.txt) |
+| `351694385B22760D` | 1.0.4 | 44 | [cheats/351694385B22760D.txt](cheats/351694385B22760D.txt) |
 
 [← All games](../../README.md)
 
@@ -24,7 +24,7 @@
 
 </details>
 
-## 351694385B22760D
+## 351694385B22760D (v1.0.4)
 
 <details><summary>44 cheats</summary>
 

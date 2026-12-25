@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `4B713267A882DA35` | ? | 1 | [cheats/4B713267A882DA35.txt](cheats/4B713267A882DA35.txt) |
+| `4B713267A882DA35` | 1.0.3 | 1 | [cheats/4B713267A882DA35.txt](cheats/4B713267A882DA35.txt) |
 
 [← All games](../../README.md)
 
-## 4B713267A882DA35
+## 4B713267A882DA35 (v1.0.3)
 
 Credits: Titou
 

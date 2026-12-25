@@ -6,52 +6,6 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "BD81FEF7E65A788B",
-   "version": "1.7.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "#01# Infnite Normal Coins",
-    "#02# Infinite Gold Coins",
-    "#03# Player Max Level"
-   ]
-  },
-  {
-   "id": "EBE7B75A6C67814A",
-   "version": "1.5.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Infnite Normal Coins",
-    "Infinite Gold Coins",
-    "Player Max Level 50+"
-   ]
-  },
-  {
-   "id": "A9FB2947A86384AA",
-   "version": "1.4.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Infnite Normal Coins",
-    "Infinite Gold Coins",
-    "Inf. 99.999.999 Bucks",
-    "Inf. 99.999.999 Gold Bucks"
-   ]
-  },
-  {
-   "id": "689CA7B6CE68BF90",
-   "version": "1.3.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "99.999.999 Bucks",
-    "99.999.99 Gold Bucks",
-    "99.999.999 Bucks",
-    "99.999.99 Gold Bucks"
-   ]
-  },
-  {
    "id": "C38678C1D242D6F5",
    "version": "1.2.0.0",
    "cheats": 2,
@@ -62,11 +16,57 @@
    ]
   },
   {
+   "id": "BD81FEF7E65A788B",
+   "version": "1.0.7.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "#01# Infnite Normal Coins",
+    "#02# Infinite Gold Coins",
+    "#03# Player Max Level"
+   ]
+  },
+  {
+   "id": "EBE7B75A6C67814A",
+   "version": "1.0.5.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Infnite Normal Coins",
+    "Infinite Gold Coins",
+    "Player Max Level 50+"
+   ]
+  },
+  {
    "id": "0CF694C10AF10FA8",
-   "version": "1.1.0",
+   "version": null,
    "cheats": 2,
    "credits": null,
    "names": [
+    "Inf. 99.999.999 Bucks",
+    "Inf. 99.999.999 Gold Bucks"
+   ]
+  },
+  {
+   "id": "689CA7B6CE68BF90",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "99.999.999 Bucks",
+    "99.999.99 Gold Bucks",
+    "99.999.999 Bucks",
+    "99.999.99 Gold Bucks"
+   ]
+  },
+  {
+   "id": "A9FB2947A86384AA",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Infnite Normal Coins",
+    "Infinite Gold Coins",
     "Inf. 99.999.999 Bucks",
     "Inf. 99.999.999 Gold Bucks"
    ]

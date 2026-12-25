@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `16DF2D999C7ADAD7` | ? | 106 | [cheats/16DF2D999C7ADAD7.txt](cheats/16DF2D999C7ADAD7.txt) |
+| `16DF2D999C7ADAD7` | 2.1.0 | 106 | [cheats/16DF2D999C7ADAD7.txt](cheats/16DF2D999C7ADAD7.txt) |
 
 [← All games](../../README.md)
 
-## 16DF2D999C7ADAD7
+## 16DF2D999C7ADAD7 (v2.1.0)
 
 Credits: \[credits: WiduraGoez, TomSwitch, LaMano, pillowbasher, patjenova & iSharingan\]
 

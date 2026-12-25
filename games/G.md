@@ -30,7 +30,7 @@
 | [Gates Of Hell](../titles/0100EA001069E000/README.md) | `0100EA001069E000` | 1 | 3 |
 | [Gato Roboto](../titles/010025500C098000/README.md) | `010025500C098000` | 2 | 6 |
 | [Gear.Club Unlimited](../titles/010065E003FD8000/README.md) | `010065E003FD8000` | 1 | 1 |
-| [Gear.Club Unlimited 2 - Definitive Edition](../titles/010072900AFF0000/README.md) | `010072900AFF0000` | 1 | 2 |
+| [Gear.Club Unlimited 2](../titles/010072900AFF0000/README.md) | `010072900AFF0000` | 1 | 2 |
 | [Gekido Kintaro's Revenge](../titles/010052A00942A000/README.md) | `010052A00942A000` | 1 | 4 |
 | [Genetic Disaster](../titles/010014901144C000/README.md) | `010014901144C000` | 1 | 2 |
 | [GENSEISUIKODEN PLUS](../titles/010051301BEC8000/README.md) | `010051301BEC8000` | 1 | 15 |
@@ -128,7 +128,6 @@
 | [Gryphon Knight Epic: Definitive Edition](../titles/0100A16011872000/README.md) | `0100A16011872000` | 1 | 10 |
 | [Guacamelee! 2](../titles/01007E100456C000/README.md) | `01007E100456C000` | 3 | 35 |
 | [Guacamelee! Super Turbo Championship Edition](../titles/0100BAE00B470000/README.md) | `0100BAE00B470000` | 1 | 7 |
-| [Guilty Gear -Strive- Nintendo Switch Edition](../titles/0100A6D0223CC000/README.md) | `0100A6D0223CC000` | 1 | 1 |
 | [Guilty Gear -Strive- Nintendo Switch Edition](../titles/0100AB401F136000/README.md) | `0100AB401F136000` | 6 | 234 |
 | [Gun Crazy](../titles/01009630106A6000/README.md) | `01009630106A6000` | 1 | 5 |
 | [Gun Gun Pixies](../titles/01009EB00DC76000/README.md) | `01009EB00DC76000` | 2 | 8 |
@@ -145,7 +144,7 @@
 | [Guns, Gore and Cannoli](../titles/0100934003BCC000/README.md) | `0100934003BCC000` | 1 | 14 |
 | [Guns, Gore and Cannoli 2](../titles/01006D4003BCE000/README.md) | `01006D4003BCE000` | 2 | 18 |
 | [Gunslugs](../titles/01008050130EE000/README.md) | `01008050130EE000` | 1 | 5 |
-| [Gunvolt Chronicles Luminous Avenger iX - Retail Version](../titles/01008C800E654000/README.md) | `01008C800E654000` | 3 | 20 |
+| [Gunvolt Chronicles: Luminous Avenger iX](../titles/01008C800E654000/README.md) | `01008C800E654000` | 3 | 20 |
 | [Gunvolt Chronicles: Luminous Avenger iX 2](../titles/0100763015C2E000/README.md) | `0100763015C2E000` | 1 | 5 |
 | [Gurei](../titles/010095702714A000/README.md) | `010095702714A000` | 1 | 9 |
 | [GYLT](../titles/0100AC601DCA8000/README.md) | `0100AC601DCA8000` | 2 | 121 |

@@ -4,25 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `6CB42A082864095C` | 1.1.0 | 7 | [cheats/6CB42A082864095C.txt](cheats/6CB42A082864095C.txt) |
 | `360954416F3AE3BF` | ? | 7 | [cheats/360954416F3AE3BF.txt](cheats/360954416F3AE3BF.txt) |
+| `6CB42A082864095C` | ? | 7 | [cheats/6CB42A082864095C.txt](cheats/6CB42A082864095C.txt) |
 | `76EB68F5AD693873` | ? | 24 | [cheats/76EB68F5AD693873.txt](cheats/76EB68F5AD693873.txt) |
 
 [← All games](../../README.md)
-
-## 6CB42A082864095C (v1.1.0)
-
-<details><summary>7 cheats</summary>
-
-- Must be Chain
-- Inf Use Power
-- Instant Over Boss Battle
-- Invicible
-- Inf Retry
-- Inf Boss Battle Time
-- Get Power Max
-
-</details>
 
 ## 360954416F3AE3BF
 
@@ -34,6 +20,20 @@
 - Must be Chain
 - Inf Boss Battle Time
 - Instant Over Boss Battle
+- Get Power Max
+
+</details>
+
+## 6CB42A082864095C
+
+<details><summary>7 cheats</summary>
+
+- Must be Chain
+- Inf Use Power
+- Instant Over Boss Battle
+- Invicible
+- Inf Retry
+- Inf Boss Battle Time
 - Get Power Max
 
 </details>

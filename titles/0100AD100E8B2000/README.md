@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `61D93CE7139CD44E` | 1.1.0 | 1 | [cheats/61D93CE7139CD44E.txt](cheats/61D93CE7139CD44E.txt) |
+| `61D93CE7139CD44E` | 1.0.1 | 1 | [cheats/61D93CE7139CD44E.txt](cheats/61D93CE7139CD44E.txt) |
 
 [← All games](../../README.md)
 
-## 61D93CE7139CD44E (v1.1.0)
+## 61D93CE7139CD44E (v1.0.1)
 
 <details><summary>1 cheats</summary>
 

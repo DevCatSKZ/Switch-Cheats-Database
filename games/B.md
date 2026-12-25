@@ -94,9 +94,9 @@
 | [BLADE ARCUS Rebellion from Shining](../titles/0100C4400CB7C000/README.md) | `0100C4400CB7C000` | 2 | 16 |
 | [Blade Assault](../titles/0100EA1018A2E000/README.md) | `0100EA1018A2E000` | 1 | 31 |
 | [BLADE CHIMERA](../titles/01007FC01CF4E000/README.md) | `01007FC01CF4E000` | 1 | 6 |
-| [Blade Fury](../titles/0100DF0011A6A000/README.md) | `0100DF0011A6A000` | 1 | 26 |
 | [Blade II - The Return Of Evil](../titles/01009CC00E224000/README.md) | `01009CC00E224000` | 1 | 4 |
 | [Blade Jumper](../titles/0100BBB01C7FE000/README.md) | `0100BBB01C7FE000` | 1 | 3 |
+| [Bladed Fury](../titles/0100DF0011A6A000/README.md) | `0100DF0011A6A000` | 1 | 26 |
 | [Blades & Battles](../titles/01000BC021FF2000/README.md) | `01000BC021FF2000` | 1 | 7 |
 | [Blades of Time](../titles/0100CFA00CC74000/README.md) | `0100CFA00CC74000` | 4 | 8 |
 | [Blasphemous](../titles/0100698009C6E000/README.md) | `0100698009C6E000` | 5 | 67 |
@@ -133,7 +133,7 @@
 | [BLUE REFLECTION TIE/帝](../titles/0100F7901328E000/README.md) | `0100F7901328E000` | 3 | 23 |
 | [BLUE REFLECTION: Second Light](../titles/010071C013390000/README.md) | `010071C013390000` | 2 | 14 |
 | [Blue Rider](../titles/01006A600B5E6000/README.md) | `01006A600B5E6000` | 1 | 1 |
-| [Bluey's Quest For The Golden Pen](../titles/0100EF802631A000/README.md) | `0100EF802631A000` | 1 | 5 |
+| [Bluey's Quest For The Gold Pen](../titles/0100EF802631A000/README.md) | `0100EF802631A000` | 1 | 5 |
 | [Bomb Rush Cyberfunk](../titles/0100317014B7C000/README.md) | `0100317014B7C000` | 1 | 1 |
 | [Bomber Crew](../titles/01007900080B6000/README.md) | `01007900080B6000` | 1 | 2 |
 | [Bombing Busters](../titles/0100E7E00C4CA000/README.md) | `0100E7E00C4CA000` | 1 | 1 |
@@ -148,7 +148,7 @@
 | [Borderlands: The Pre-sequel](../titles/010007400FF24000/README.md) | `010007400FF24000` | 1 | 21 |
 | [Born Of Bread](../titles/01008F6019512000/README.md) | `01008F6019512000` | 1 | 2 |
 | [Borzoi Adventure](../titles/0100E4101D892000/README.md) | `0100E4101D892000` | 1 | 3 |
-| [Boss Rush Mitologhy](../titles/0100AB9013564000/README.md) | `0100AB9013564000` | 1 | 9 |
+| [Boss Rush: Mythology](../titles/0100AB9013564000/README.md) | `0100AB9013564000` | 1 | 9 |
 | [Bot Gaiden](../titles/01003EA0181B2000/README.md) | `01003EA0181B2000` | 1 | 3 |
 | [Botworld Odyssey®](../titles/0100D1701BDAA000/README.md) | `0100D1701BDAA000` | 1 | 4 |
 | [Boulder Dash 30th Anniversary](../titles/0100DB20107BE000/README.md) | `0100DB20107BE000` | 1 | 3 |

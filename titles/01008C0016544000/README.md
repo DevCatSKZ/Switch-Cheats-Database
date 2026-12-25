@@ -7,9 +7,9 @@
 | `A98AED47B317106C` | 3.0.60151 | 16 | [cheats/A98AED47B317106C.txt](cheats/A98AED47B317106C.txt) |
 | `F8960F2517B5B1EB` | 2.0.58689 | 8 | [cheats/F8960F2517B5B1EB.txt](cheats/F8960F2517B5B1EB.txt) |
 | `39646EAC219658F4` | 1.1.53846 | 8 | [cheats/39646EAC219658F4.txt](cheats/39646EAC219658F4.txt) |
+| `05C945F119AF2769` | 1.0.47140 | 7 | [cheats/05C945F119AF2769.txt](cheats/05C945F119AF2769.txt) |
 | `D7D215C308C6B0BE` | 1.0.46047 | 51 | [cheats/D7D215C308C6B0BE.txt](cheats/D7D215C308C6B0BE.txt) |
 | `8DD453261C0DC1F4` | 1.0.45989 | 14 | [cheats/8DD453261C0DC1F4.txt](cheats/8DD453261C0DC1F4.txt) |
-| `05C945F119AF2769` | ? | 7 | [cheats/05C945F119AF2769.txt](cheats/05C945F119AF2769.txt) |
 | `93D2A3C80C572CC2` | ? | 9 | [cheats/93D2A3C80C572CC2.txt](cheats/93D2A3C80C572CC2.txt) |
 | `C5FCC1A2A19FA5EE` | ? | 8 | [cheats/C5FCC1A2A19FA5EE.txt](cheats/C5FCC1A2A19FA5EE.txt) |
 
@@ -69,6 +69,22 @@ Credits: AFox
 - Coins Max Off
 - OneHitKill
 - OneHitKill Off
+
+</details>
+
+## 05C945F119AF2769 (v1.0.47140)
+
+Credits: GBA
+
+<details><summary>7 cheats</summary>
+
+- Cheat Code Off enable
+- HP full
+- easy combo
+-  ohk
+- MP full
+- GOLD 999
+- HP full
 
 </details>
 
@@ -150,22 +166,6 @@ Credits: by-怪盜B
 - hp full
 - mp full
 - Off enable
-
-</details>
-
-## 05C945F119AF2769
-
-Credits: GBA
-
-<details><summary>7 cheats</summary>
-
-- Cheat Code Off enable
-- HP full
-- easy combo
--  ohk
-- MP full
-- GOLD 999
-- HP full
 
 </details>
 

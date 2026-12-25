@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D75DBE0C21357141` | 1.1.0 | 21 | [cheats/D75DBE0C21357141.txt](cheats/D75DBE0C21357141.txt) |
+| `D75DBE0C21357141` | 1.0.3 | 21 | [cheats/D75DBE0C21357141.txt](cheats/D75DBE0C21357141.txt) |
 
 [← All games](../../README.md)
 
-## D75DBE0C21357141 (v1.1.0)
+## D75DBE0C21357141 (v1.0.3)
 
 <details><summary>21 cheats</summary>
 

@@ -1,6 +1,6 @@
 # Moadra
 
-**Title ID:** `01004B60238B6000` · **Publisher:** Gloomsoft · **Region:** AU/EU/JP/US
+**Title ID:** `01004B60238B6000` · **Publisher:** Gloomsoft · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

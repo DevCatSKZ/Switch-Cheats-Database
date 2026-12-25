@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `7A06910A203E80B2` | 1.3.0 | 2 | [cheats/7A06910A203E80B2.txt](cheats/7A06910A203E80B2.txt) |
-| `46C8BA904C2F37CB` | 1.2.0 | 10 | [cheats/46C8BA904C2F37CB.txt](cheats/46C8BA904C2F37CB.txt) |
-| `EF3A27C7A00FB584` | 1.1.0 | 39 | [cheats/EF3A27C7A00FB584.txt](cheats/EF3A27C7A00FB584.txt) |
 | `9B710D5867004CF8` | 01.25 | 12 | [cheats/9B710D5867004CF8.txt](cheats/9B710D5867004CF8.txt) |
 | `CE094B2B58E4D0C8` | 01.19 | 10 | [cheats/CE094B2B58E4D0C8.txt](cheats/CE094B2B58E4D0C8.txt) |
 | `E6C3FE55AD27891E` | 01.17 | 2 | [cheats/E6C3FE55AD27891E.txt](cheats/E6C3FE55AD27891E.txt) |
 | `949F85FCF0608A26` | 01.15 | 10 | [cheats/949F85FCF0608A26.txt](cheats/949F85FCF0608A26.txt) |
+| `7A06910A203E80B2` | 01.14 | 2 | [cheats/7A06910A203E80B2.txt](cheats/7A06910A203E80B2.txt) |
+| `46C8BA904C2F37CB` | 01.02 | 10 | [cheats/46C8BA904C2F37CB.txt](cheats/46C8BA904C2F37CB.txt) |
+| `EF3A27C7A00FB584` | 01.01 | 39 | [cheats/EF3A27C7A00FB584.txt](cheats/EF3A27C7A00FB584.txt) |
 | `09F4184ABFB6F667` | ? | 34 | [cheats/09F4184ABFB6F667.txt](cheats/09F4184ABFB6F667.txt) |
 | `15E7EDEE9F387CB6` | ? | 94 | [cheats/15E7EDEE9F387CB6.txt](cheats/15E7EDEE9F387CB6.txt) |
 | `39ADB54619956C8E` | ? | 8 | [cheats/39ADB54619956C8E.txt](cheats/39ADB54619956C8E.txt) |
@@ -22,78 +22,6 @@
 | `E1B2D4B711D6A248` | ? | 78 | [cheats/E1B2D4B711D6A248.txt](cheats/E1B2D4B711D6A248.txt) |
 
 [← All games](../../README.md)
-
-## 7A06910A203E80B2 (v1.3.0)
-
-<details><summary>2 cheats</summary>
-
-- Change Money Max
-- Change Z Coin Max
-
-</details>
-
-## 46C8BA904C2F37CB (v1.2.0)
-
-<details><summary>10 cheats</summary>
-
-- Get EXP Lv Max
-- Inf Time
-- Inf HP
-- Change Z Coin Max
-- Inf Sparking
-- Change Money Max
-- 1P Support no CD
-- 2P no Move
-- Inf Round
-- 1P Inf Energy
-
-</details>
-
-## EF3A27C7A00FB584 (v1.1.0)
-
-<details><summary>39 cheats</summary>
-
-- Android 18 - Unlocked
-- Nappa - Unlocked
-- Captain Ginyu - Level 100
-- Vegeta (SSGSS) - Level 100
-- Majin Buu - Level 100
-- Vegeta (SSGSS) - Unlocked
-- Tien - Unlocked
-- Nappa - Level 100
-- Android 18 - Level 100
-- Android 16 - Unlocked
-- Vegeta (Super Saiyan) - Level 100
-- Yamcha - Unlocked
-- Android 21 (Good) - Unlocked
-- Tien - Level 100
-- Android 16 - Level 100
-- Frieza - Unlocked
-- 100,000,000 Zeni
-- Gohan (Adult) - Unlocked
-- Captain Ginyu - Unlocked
-- Goku (Super Saiyan) - Level 100
-- All Story Mode Characters - Unlocked
-- Gohan (Adult) - Level 100
-- Goku (SSGSS) - Level 100
-- Piccolo - Unlocked
-- Gotenks - Level 100
-- Yamcha - Level 100
-- Cell - Level 100
-- Cell - Unlocked
-- Frieza - Level 100
-- Piccolo - Level 100
-- 100,000,000 Z Coins
-- Majin Buu - Unlocked
-- Android 21 (Good) - Level 100
-- Vegeta (Super Saiyan) - Unlocked
-- All Story Mode Characters - Level 100
-- Krillin - Unlocked
-- Krillin - Level 100
-- Goku (SSGSS) - Unlocked
-- Gotenks - Unlocked
-
-</details>
 
 ## 9B710D5867004CF8 (v01.25)
 
@@ -156,6 +84,78 @@ Credits: patjenova
 - Inf Time
 - Inf Sparking
 - Get EXP Lv Max
+
+</details>
+
+## 7A06910A203E80B2 (v01.14)
+
+<details><summary>2 cheats</summary>
+
+- Change Money Max
+- Change Z Coin Max
+
+</details>
+
+## 46C8BA904C2F37CB (v01.02)
+
+<details><summary>10 cheats</summary>
+
+- Get EXP Lv Max
+- Inf Time
+- Inf HP
+- Change Z Coin Max
+- Inf Sparking
+- Change Money Max
+- 1P Support no CD
+- 2P no Move
+- Inf Round
+- 1P Inf Energy
+
+</details>
+
+## EF3A27C7A00FB584 (v01.01)
+
+<details><summary>39 cheats</summary>
+
+- Android 18 - Unlocked
+- Nappa - Unlocked
+- Captain Ginyu - Level 100
+- Vegeta (SSGSS) - Level 100
+- Majin Buu - Level 100
+- Vegeta (SSGSS) - Unlocked
+- Tien - Unlocked
+- Nappa - Level 100
+- Android 18 - Level 100
+- Android 16 - Unlocked
+- Vegeta (Super Saiyan) - Level 100
+- Yamcha - Unlocked
+- Android 21 (Good) - Unlocked
+- Tien - Level 100
+- Android 16 - Level 100
+- Frieza - Unlocked
+- 100,000,000 Zeni
+- Gohan (Adult) - Unlocked
+- Captain Ginyu - Unlocked
+- Goku (Super Saiyan) - Level 100
+- All Story Mode Characters - Unlocked
+- Gohan (Adult) - Level 100
+- Goku (SSGSS) - Level 100
+- Piccolo - Unlocked
+- Gotenks - Level 100
+- Yamcha - Level 100
+- Cell - Level 100
+- Cell - Unlocked
+- Frieza - Level 100
+- Piccolo - Level 100
+- 100,000,000 Z Coins
+- Majin Buu - Unlocked
+- Android 21 (Good) - Level 100
+- Vegeta (Super Saiyan) - Unlocked
+- All Story Mode Characters - Level 100
+- Krillin - Unlocked
+- Krillin - Level 100
+- Goku (SSGSS) - Unlocked
+- Gotenks - Unlocked
 
 </details>
 

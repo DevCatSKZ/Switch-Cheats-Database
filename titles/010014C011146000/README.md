@@ -1,4 +1,4 @@
-# Subnautica: Below Zero - Nintendo Switch™ 2 Edition
+# Subnautica: Below Zero
 
 **Title ID:** `010014C011146000` · **Publisher:** Unknown Worlds Entertainment · **Region:** AU/EU/JP/KR/US
 

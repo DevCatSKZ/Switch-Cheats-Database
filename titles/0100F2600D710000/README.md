@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `4CCD2F6D331DD104` | 1.3.0 | 17 | [cheats/4CCD2F6D331DD104.txt](cheats/4CCD2F6D331DD104.txt) |
-| `8B5602A415099D59` | 1.1.0 | 4 | [cheats/8B5602A415099D59.txt](cheats/8B5602A415099D59.txt) |
+| `8B5602A415099D59` | 1.0.1 | 4 | [cheats/8B5602A415099D59.txt](cheats/8B5602A415099D59.txt) |
 | `CC28259144A178C0` | ? | 4 | [cheats/CC28259144A178C0.txt](cheats/CC28259144A178C0.txt) |
 
 [← All games](../../README.md)
@@ -34,7 +34,7 @@
 
 </details>
 
-## 8B5602A415099D59 (v1.1.0)
+## 8B5602A415099D59 (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

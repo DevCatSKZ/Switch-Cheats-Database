@@ -78,7 +78,7 @@
 | [Megadimension Neptunia VII](../titles/010006F011220000/README.md) | `010006F011220000` | 1 | 6 |
 | [Meganoid](../titles/010028101227A000/README.md) | `010028101227A000` | 1 | 5 |
 | [MEGATON MUSASHI W: WIRED Standard Edition](../titles/01003EB01C2F0000/README.md) | `01003EB01C2F0000` | 4 | 32 |
-| [MELTY BLOOD: TYPE LUMINA - Deluxe Edition](../titles/01001E30126A0000/README.md) | `01001E30126A0000` | 3 | 16 |
+| [MELTY BLOOD: TYPE LUMINA](../titles/01001E30126A0000/README.md) | `01001E30126A0000` | 3 | 16 |
 | [Mercenaries Blaze: Dawn of the Twin Dragons](../titles/0100A790133FC000/README.md) | `0100A790133FC000` | 2 | 4 |
 | [Mercenaries Saga Chronicles](../titles/0100273008FBC000/README.md) | `0100273008FBC000` | 1 | 51 |
 | [Mercenaries Wings: The False Phoenix](../titles/010094500C216000/README.md) | `010094500C216000` | 1 | 1 |
@@ -121,7 +121,7 @@
 | [Mindcell](../titles/01005E6015A62000/README.md) | `01005E6015A62000` | 1 | 2 |
 | [MindSeize](../titles/0100B05012FB2000/README.md) | `0100B05012FB2000` | 1 | 5 |
 | [Minecraft](../titles/0100D71004694000/README.md) | `0100D71004694000` | 3 | 17 |
-| [Minecraft Dungeons Hero Edition](../titles/01006C100EC08000/README.md) | `01006C100EC08000` | 10 | 28 |
+| [Minecraft Dungeons](../titles/01006C100EC08000/README.md) | `01006C100EC08000` | 10 | 28 |
 | [Minecraft Dungeons II](../titles/0100A7C01B792000/README.md) | `0100A7C01B792000` | 2 | 18 |
 | [Minecraft Legends](../titles/01007C6012CC8000/README.md) | `01007C6012CC8000` | 1 | 11 |
 | [Minecraft: Nintendo Switch Edition](../titles/01006BD001E06000/README.md) | `01006BD001E06000` | 1 | 3 |

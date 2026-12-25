@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0DE3020411F4232B` | ? | 115 | [cheats/0DE3020411F4232B.txt](cheats/0DE3020411F4232B.txt) |
+| `0DE3020411F4232B` | 1.0.7.1 | 115 | [cheats/0DE3020411F4232B.txt](cheats/0DE3020411F4232B.txt) |
 
 [← All games](../../README.md)
 
-## 0DE3020411F4232B
+## 0DE3020411F4232B (v1.0.7.1)
 
 <details><summary>115 cheats</summary>
 

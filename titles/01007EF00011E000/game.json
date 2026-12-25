@@ -2,7 +2,7 @@
  "id": "01007EF00011E000",
  "name": "The Legend of Zelda: Breath of the Wild",
  "publisher": "Nintendo",
- "released": "20250605",
+ "released": "20170303",
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
@@ -800,7 +800,7 @@
   },
   {
    "id": "16A91992BBA71201",
-   "version": "1.11.0",
+   "version": null,
    "cheats": 22,
    "credits": null,
    "names": [

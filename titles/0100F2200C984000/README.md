@@ -4,10 +4,9 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `6EE15D1E9BC5CE90` | 1.6.0 | 9 | [cheats/6EE15D1E9BC5CE90.txt](cheats/6EE15D1E9BC5CE90.txt) |
-| `0A62BA391B96F85A` | 1.5.0 | 10 | [cheats/0A62BA391B96F85A.txt](cheats/0A62BA391B96F85A.txt) |
-| `452A442F3D18086D` | 1.4.0 | 6 | [cheats/452A442F3D18086D.txt](cheats/452A442F3D18086D.txt) |
-| `42F093AFB5ED34E2` | 1.2.0 | 8 | [cheats/42F093AFB5ED34E2.txt](cheats/42F093AFB5ED34E2.txt) |
+| `6EE15D1E9BC5CE90` | 1.0.6 | 9 | [cheats/6EE15D1E9BC5CE90.txt](cheats/6EE15D1E9BC5CE90.txt) |
+| `0A62BA391B96F85A` | 1.0.5 | 10 | [cheats/0A62BA391B96F85A.txt](cheats/0A62BA391B96F85A.txt) |
+| `452A442F3D18086D` | 1.0.4 | 6 | [cheats/452A442F3D18086D.txt](cheats/452A442F3D18086D.txt) |
 | `600436311AFC7F24` | 1.0.3 | 2 | [cheats/600436311AFC7F24.txt](cheats/600436311AFC7F24.txt) |
 | `4F7AB1A3EEFC7EB2` | 1.0.26 | 28 | [cheats/4F7AB1A3EEFC7EB2.txt](cheats/4F7AB1A3EEFC7EB2.txt) |
 | `71F12F744212CBE8` | 1.0.25 | 15 | [cheats/71F12F744212CBE8.txt](cheats/71F12F744212CBE8.txt) |
@@ -26,11 +25,12 @@
 | `DFE3C7C2880CE91D` | 1.0.12 | 7 | [cheats/DFE3C7C2880CE91D.txt](cheats/DFE3C7C2880CE91D.txt) |
 | `5CC95226DBAAAE04` | 1.0.11 | 6 | [cheats/5CC95226DBAAAE04.txt](cheats/5CC95226DBAAAE04.txt) |
 | `7DD420A59EE310DD` | 1.0.10 | 8 | [cheats/7DD420A59EE310DD.txt](cheats/7DD420A59EE310DD.txt) |
+| `42F093AFB5ED34E2` | ? | 8 | [cheats/42F093AFB5ED34E2.txt](cheats/42F093AFB5ED34E2.txt) |
 | `B87694BCC4E7C77E` | ? | 9 | [cheats/B87694BCC4E7C77E.txt](cheats/B87694BCC4E7C77E.txt) |
 
 [← All games](../../README.md)
 
-## 6EE15D1E9BC5CE90 (v1.6.0)
+## 6EE15D1E9BC5CE90 (v1.0.6)
 
 <details><summary>9 cheats</summary>
 
@@ -46,7 +46,7 @@
 
 </details>
 
-## 0A62BA391B96F85A (v1.5.0)
+## 0A62BA391B96F85A (v1.0.5)
 
 <details><summary>10 cheats</summary>
 
@@ -63,7 +63,7 @@
 
 </details>
 
-## 452A442F3D18086D (v1.4.0)
+## 452A442F3D18086D (v1.0.4)
 
 Credits: 4 codes Mortal Kombat 11 v1.0.4
 
@@ -75,23 +75,6 @@ Credits: 4 codes Mortal Kombat 11 v1.0.4
 - Infinite Fatality Time
 - Unlock Collection + Shao Kahn + Frost (Off)
 - Unlock Collection + Shao Kahn + Frost (On)
-
-</details>
-
-## 42F093AFB5ED34E2 (v1.2.0)
-
-Credits: Me
-
-<details><summary>8 cheats</summary>
-
-- Unlock Collection + Shao Kahn + Frost (On)
-- Unlock Collection + Shao Kahn + Frost (On)
-- Unlock Collection + Shao Kahn + Frost (Off)
-- Player1 Infinite Health
-- Player1 Infinite Super
-- Infinite Fatality Time
-- Player1 Anytime and Infinite Fatal Blow
-- Unlock Collection + Shao Kahn + Frost (Off)
 
 </details>
 
@@ -472,6 +455,23 @@ Credits: patjenova, Optantic, eco95, TurboSnail
 - \#06 CPU instant Kill
 - \#01 P1 In. HP
 - \#05 CPU 1-hit Kill
+
+</details>
+
+## 42F093AFB5ED34E2
+
+Credits: Me
+
+<details><summary>8 cheats</summary>
+
+- Unlock Collection + Shao Kahn + Frost (On)
+- Unlock Collection + Shao Kahn + Frost (On)
+- Unlock Collection + Shao Kahn + Frost (Off)
+- Player1 Infinite Health
+- Player1 Infinite Super
+- Infinite Fatality Time
+- Player1 Anytime and Infinite Fatal Blow
+- Unlock Collection + Shao Kahn + Frost (Off)
 
 </details>
 

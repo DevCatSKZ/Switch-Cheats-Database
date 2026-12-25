@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D3744AF2C376CDC4` | ? | 89 | [cheats/D3744AF2C376CDC4.txt](cheats/D3744AF2C376CDC4.txt) |
+| `D3744AF2C376CDC4` | 1.2.1 | 89 | [cheats/D3744AF2C376CDC4.txt](cheats/D3744AF2C376CDC4.txt) |
 
 [← All games](../../README.md)
 
-## D3744AF2C376CDC4
+## D3744AF2C376CDC4 (v1.2.1)
 
 <details><summary>89 cheats</summary>
 

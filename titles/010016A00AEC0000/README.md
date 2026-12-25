@@ -1,4 +1,4 @@
-# WARRIORS OROCHI 4 Ultimate - Retail Only
+# WARRIORS OROCHI 4
 
 **Title ID:** `010016A00AEC0000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 

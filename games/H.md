@@ -24,8 +24,8 @@
 | [Harvest Moon®: Light of Hope Special Edition](../titles/0100CF8003E70000/README.md) | `0100CF8003E70000` | 1 | 6 |
 | [Harvest Moon®: One World](../titles/010016B010FDE000/README.md) | `010016B010FDE000` | 2 | 19 |
 | [HARVESTELLA](../titles/0100521017B2A000/README.md) | `0100521017B2A000` | 2 | 327 |
-| [HARVESTELLA](../titles/0100A280187BC000/README.md) | `0100A280187BC000` | 1 | 41 |
 | [HARVESTELLA (Asia)](../titles/0100EDD018032000/README.md) | `0100EDD018032000` | 1 | 124 |
+| [HARVESTELLA DEMO](../titles/0100A280187BC000/README.md) | `0100A280187BC000` | 1 | 41 |
 | [Has-Been Heroes](../titles/0100E29001298000/README.md) | `0100E29001298000` | 1 | 14 |
 | [Hatch Tales: A Heroic Hookshot Adventure](../titles/010071501F0C4000/README.md) | `010071501F0C4000` | 1 | 4 |
 | [Hatchwell](../titles/0100F29018F9C000/README.md) | `0100F29018F9C000` | 1 | 8 |
@@ -68,7 +68,7 @@
 | [Hogwarts Legacy](../titles/0100F7E00C70E000/README.md) | `0100F7E00C70E000` | 5 | 585 |
 | [Hokko Life](../titles/010022A016250000/README.md) | `010022A016250000` | 1 | 5 |
 | [Hollow Cocoon](../titles/010083201F234000/README.md) | `010083201F234000` | 1 | 2 |
-| [Hollow Knight – Nintendo Switch 2 Edition](../titles/0100633007D48000/README.md) | `0100633007D48000` | 5 | 67 |
+| [Hollow Knight](../titles/0100633007D48000/README.md) | `0100633007D48000` | 5 | 67 |
 | [Hollow Knight: Silksong](../titles/010013C00E930000/README.md) | `010013C00E930000` | 12 | 505 |
 | [Hopping Girl Kohane EX](../titles/0100D2B018F5C000/README.md) | `0100D2B018F5C000` | 1 | 10 |
 | [Hopping girl KOHANE Jumping Kingdom: Princess of the Black Rabbit](../titles/010087800EE5A000/README.md) | `010087800EE5A000` | 1 | 10 |

@@ -6,25 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "536E86A461401F9F",
-   "version": "1.1.0",
-   "cheats": 11,
-   "credits": null,
-   "names": [
-    "P1 Infinite HP v101",
-    "P1 Infinite Super",
-    "P2 Infinite HP",
-    "P2 Infinite Super",
-    "P3 Infinite HP",
-    "P3 Infinite Super",
-    "P4 Infinite HP",
-    "P4 Infinite Super",
-    "Max Coins",
-    "99999 money",
-    "P1 Infinite HP"
-   ]
-  },
-  {
    "id": "FBE5462B68407E75",
    "version": "1.0.3",
    "cheats": 14,
@@ -62,6 +43,25 @@
     "P4 Infinite Super",
     "99999 Coins",
     "99999 money"
+   ]
+  },
+  {
+   "id": "536E86A461401F9F",
+   "version": null,
+   "cheats": 11,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP v101",
+    "P1 Infinite Super",
+    "P2 Infinite HP",
+    "P2 Infinite Super",
+    "P3 Infinite HP",
+    "P3 Infinite Super",
+    "P4 Infinite HP",
+    "P4 Infinite Super",
+    "Max Coins",
+    "99999 money",
+    "P1 Infinite HP"
    ]
   }
  ]

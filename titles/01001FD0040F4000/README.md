@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `EACA10198346B74C` | 1.4.0 | 3 | [cheats/EACA10198346B74C.txt](cheats/EACA10198346B74C.txt) |
+| `EACA10198346B74C` | 2.0.0 | 3 | [cheats/EACA10198346B74C.txt](cheats/EACA10198346B74C.txt) |
 
 [← All games](../../README.md)
 
-## EACA10198346B74C (v1.4.0)
+## EACA10198346B74C (v2.0.0)
 
 <details><summary>3 cheats</summary>
 

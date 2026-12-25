@@ -1,6 +1,6 @@
 # Viractal
 
-**Title ID:** `0100FD501F95A000` · **Publisher:** スティング · **Region:** JP
+**Title ID:** `0100FD501F95A000` · **Publisher:** スティング · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

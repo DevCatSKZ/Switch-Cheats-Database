@@ -6,8 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "04E656ECEDB75A45",
-   "version": null,
+   "id": "220AA80516734F4C",
+   "version": "1.0.3",
    "cheats": 2,
    "credits": null,
    "names": [
@@ -16,7 +16,7 @@
    ]
   },
   {
-   "id": "220AA80516734F4C",
+   "id": "04E656ECEDB75A45",
    "version": null,
    "cheats": 2,
    "credits": null,

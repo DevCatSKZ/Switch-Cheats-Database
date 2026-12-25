@@ -6,46 +6,6 @@
  "regions": "AU/EU/HK/KR/US",
  "builds": [
   {
-   "id": "9985B82CC518FFAF",
-   "version": "1.2.0",
-   "cheats": 12,
-   "credits": null,
-   "names": [
-    "Humanity",
-    "HP",
-    "Faith",
-    "SP",
-    "Vitality",
-    "Resistance",
-    "Intelligence",
-    "Strength",
-    "Soul",
-    "Dexterity",
-    "Endurance",
-    "Attonement"
-   ]
-  },
-  {
-   "id": "F4B72C9EF704CA64",
-   "version": "1.1.0",
-   "cheats": 12,
-   "credits": null,
-   "names": [
-    "HP",
-    "Strength",
-    "Soul",
-    "Resistance",
-    "Faith",
-    "SP",
-    "Vitality",
-    "Endurance",
-    "Attonement",
-    "Dexterity",
-    "Humanity",
-    "Intelligence"
-   ]
-  },
-  {
    "id": "DF3766A2BB651A3E",
    "version": "1.0.3",
    "cheats": 11,
@@ -65,6 +25,26 @@
    ]
   },
   {
+   "id": "9985B82CC518FFAF",
+   "version": "1.0.2",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Humanity",
+    "HP",
+    "Faith",
+    "SP",
+    "Vitality",
+    "Resistance",
+    "Intelligence",
+    "Strength",
+    "Soul",
+    "Dexterity",
+    "Endurance",
+    "Attonement"
+   ]
+  },
+  {
    "id": "5A797A3A5DA6C4F3",
    "version": null,
    "cheats": 9,
@@ -79,6 +59,26 @@
     "Weight 1",
     "Weapon Durable",
     "Drop Rate 100"
+   ]
+  },
+  {
+   "id": "F4B72C9EF704CA64",
+   "version": null,
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "HP",
+    "Strength",
+    "Soul",
+    "Resistance",
+    "Faith",
+    "SP",
+    "Vitality",
+    "Endurance",
+    "Attonement",
+    "Dexterity",
+    "Humanity",
+    "Intelligence"
    ]
   }
  ]

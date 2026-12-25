@@ -6,19 +6,6 @@
  "regions": "JP",
  "builds": [
   {
-   "id": "3EBF22ED97873D1F",
-   "version": "1.8.0",
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Inf Cions",
-    "Inf. tp",
-    "Inf. Item",
-    "Inf. gem",
-    "Inf. 999 Hp"
-   ]
-  },
-  {
    "id": "B54DACD6EAB84AC3",
    "version": "1.7.3",
    "cheats": 25,
@@ -74,34 +61,21 @@
    ]
   },
   {
-   "id": "F847DF7905274EF5",
-   "version": "1.7.0",
+   "id": "3EBF22ED97873D1F",
+   "version": null,
    "cheats": 5,
    "credits": null,
    "names": [
-    "Inf. 999 Hp",
     "Inf Cions",
-    "Inf. gem",
     "Inf. tp",
-    "Inf. Item"
-   ]
-  },
-  {
-   "id": "A93EF5C9C956AC1F",
-   "version": "1.6.0",
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Inf. gem",
-    "Inf Cions",
     "Inf. Item",
-    "Inf. tp",
+    "Inf. gem",
     "Inf. 999 Hp"
    ]
   },
   {
    "id": "43D3724D70A32464",
-   "version": "1.5.0",
+   "version": null,
    "cheats": 5,
    "credits": null,
    "names": [
@@ -114,7 +88,7 @@
   },
   {
    "id": "79A11FD138520490",
-   "version": "1.3.0",
+   "version": null,
    "cheats": 5,
    "credits": null,
    "names": [
@@ -126,16 +100,16 @@
    ]
   },
   {
-   "id": "D58E985F267B9ABD",
-   "version": "1.10.0",
+   "id": "A93EF5C9C956AC1F",
+   "version": null,
    "cheats": 5,
    "credits": null,
    "names": [
-    "Inf. Item",
-    "Inf. 999 Hp",
     "Inf. gem",
     "Inf Cions",
-    "Inf. tp"
+    "Inf. Item",
+    "Inf. tp",
+    "Inf. 999 Hp"
    ]
   },
   {
@@ -170,6 +144,32 @@
     "Inf. Hearts JPN",
     "Inf. Item JPN",
     "Inf. Item CHN"
+   ]
+  },
+  {
+   "id": "D58E985F267B9ABD",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. Item",
+    "Inf. 999 Hp",
+    "Inf. gem",
+    "Inf Cions",
+    "Inf. tp"
+   ]
+  },
+  {
+   "id": "F847DF7905274EF5",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf. 999 Hp",
+    "Inf Cions",
+    "Inf. gem",
+    "Inf. tp",
+    "Inf. Item"
    ]
   }
  ]

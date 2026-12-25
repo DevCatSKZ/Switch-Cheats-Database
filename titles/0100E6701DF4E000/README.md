@@ -1,4 +1,4 @@
-# Ravenswatch - Legendary Edition
+# Ravenswatch
 
 **Title ID:** `0100E6701DF4E000` · **Publisher:** Nacon · **Region:** AU/EU/HK/JP/KR/US
 

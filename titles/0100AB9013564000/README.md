@@ -1,4 +1,4 @@
-# Boss Rush Mitologhy
+# Boss Rush: Mythology
 
 **Title ID:** `0100AB9013564000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
 

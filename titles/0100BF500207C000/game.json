@@ -36,6 +36,35 @@
    ]
   },
   {
+   "id": "E380EB35262B4F9C",
+   "version": "1.50",
+   "cheats": 21,
+   "credits": "imwim",
+   "names": [
+    "MP not reduced",
+    "OFF",
+    "Money Millions Multiplier",
+    "OFF",
+    "Life Magic Limit Increased Some Basic Attributes Increased Enemy Damage Reduced",
+    "OFF",
+    "2x our damage",
+    "OFF",
+    "Enemy physical damage becomes 1",
+    "Enemy spell damage becomes 1",
+    "OFF",
+    "Lucky 29",
+    "Experience 2x",
+    "Experience 4x",
+    "Level 99 after experience gained",
+    "OFF",
+    "No reduction in the use of props and materials for trafficking",
+    "The use of props and materials to maximize rather than minimize trafficking",
+    "OFF",
+    "Classic Mode Bloodless",
+    "OFF"
+   ]
+  },
+  {
    "id": "2A4D573019380105",
    "version": "1.21",
    "cheats": 8,
@@ -320,35 +349,6 @@
     "Unlimited HP",
     "Unlimited MP",
     "Unlimited items use"
-   ]
-  },
-  {
-   "id": "E380EB35262B4F9C",
-   "version": null,
-   "cheats": 21,
-   "credits": "imwim",
-   "names": [
-    "MP not reduced",
-    "OFF",
-    "Money Millions Multiplier",
-    "OFF",
-    "Life Magic Limit Increased Some Basic Attributes Increased Enemy Damage Reduced",
-    "OFF",
-    "2x our damage",
-    "OFF",
-    "Enemy physical damage becomes 1",
-    "Enemy spell damage becomes 1",
-    "OFF",
-    "Lucky 29",
-    "Experience 2x",
-    "Experience 4x",
-    "Level 99 after experience gained",
-    "OFF",
-    "No reduction in the use of props and materials for trafficking",
-    "The use of props and materials to maximize rather than minimize trafficking",
-    "OFF",
-    "Classic Mode Bloodless",
-    "OFF"
    ]
   }
  ]

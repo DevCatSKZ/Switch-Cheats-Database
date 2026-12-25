@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FE77FFB8CBFB3A5C` | 1.0.0 | 7 | [cheats/FE77FFB8CBFB3A5C.txt](cheats/FE77FFB8CBFB3A5C.txt) |
+| `FE77FFB8CBFB3A5C` | 1.0.1 | 7 | [cheats/FE77FFB8CBFB3A5C.txt](cheats/FE77FFB8CBFB3A5C.txt) |
 
 [← All games](../../README.md)
 
-## FE77FFB8CBFB3A5C (v1.0.0)
+## FE77FFB8CBFB3A5C (v1.0.1)
 
 <details><summary>7 cheats</summary>
 

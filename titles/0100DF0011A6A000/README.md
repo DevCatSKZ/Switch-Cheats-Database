@@ -1,4 +1,4 @@
-# Blade Fury
+# Bladed Fury
 
 **Title ID:** `0100DF0011A6A000` · **Publisher:** PM Studios · **Region:** AU/EU/JP/US
 

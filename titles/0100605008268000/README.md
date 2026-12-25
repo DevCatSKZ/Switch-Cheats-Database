@@ -4,21 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `473269469145C1CF` | 1.2.0 | 3 | [cheats/473269469145C1CF.txt](cheats/473269469145C1CF.txt) |
 | `5543ADDC8E6501E2` | 1.0.5.2 | 23 | [cheats/5543ADDC8E6501E2.txt](cheats/5543ADDC8E6501E2.txt) |
+| `473269469145C1CF` | ? | 3 | [cheats/473269469145C1CF.txt](cheats/473269469145C1CF.txt) |
 | `8F39D37C86EA460A` | ? | 4 | [cheats/8F39D37C86EA460A.txt](cheats/8F39D37C86EA460A.txt) |
 
 [← All games](../../README.md)
-
-## 473269469145C1CF (v1.2.0)
-
-<details><summary>3 cheats</summary>
-
-- 99999 - Exp
-- Inf. 32 Skill Points
-- Inf. 9999 Attribute Points
-
-</details>
 
 ## 5543ADDC8E6501E2 (v1.0.5.2)
 
@@ -49,6 +39,16 @@ Credits: Arch9SK7/OblivionReign
 - Inf Attribute Points (have 1)
 - Restore after max stats to return enemy speed to normal
 - Max stats (INFINITE) Use Att Point
+
+</details>
+
+## 473269469145C1CF
+
+<details><summary>3 cheats</summary>
+
+- 99999 - Exp
+- Inf. 32 Skill Points
+- Inf. 9999 Attribute Points
 
 </details>
 

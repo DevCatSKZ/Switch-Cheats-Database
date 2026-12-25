@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `845B67A5B7DD2FCE` | ? | 2 | [cheats/845B67A5B7DD2FCE.txt](cheats/845B67A5B7DD2FCE.txt) |
+| `845B67A5B7DD2FCE` | 1.0.0 | 2 | [cheats/845B67A5B7DD2FCE.txt](cheats/845B67A5B7DD2FCE.txt) |
 | `8CE670FB4D0063D3` | ? | 10 | [cheats/8CE670FB4D0063D3.txt](cheats/8CE670FB4D0063D3.txt) |
 
 [← All games](../../README.md)
 
-## 845B67A5B7DD2FCE
+## 845B67A5B7DD2FCE (v1.0.0)
 
 <details><summary>2 cheats</summary>
 

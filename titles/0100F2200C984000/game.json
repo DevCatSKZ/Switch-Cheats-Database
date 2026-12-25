@@ -7,7 +7,7 @@
  "builds": [
   {
    "id": "6EE15D1E9BC5CE90",
-   "version": "1.6.0",
+   "version": "1.0.6",
    "cheats": 9,
    "credits": null,
    "names": [
@@ -24,7 +24,7 @@
   },
   {
    "id": "0A62BA391B96F85A",
-   "version": "1.5.0",
+   "version": "1.0.5",
    "cheats": 10,
    "credits": null,
    "names": [
@@ -42,7 +42,7 @@
   },
   {
    "id": "452A442F3D18086D",
-   "version": "1.4.0",
+   "version": "1.0.4",
    "cheats": 6,
    "credits": "4 codes Mortal Kombat 11 v1.0.4",
    "names": [
@@ -52,22 +52,6 @@
     "Infinite Fatality Time",
     "Unlock Collection + Shao Kahn + Frost (Off)",
     "Unlock Collection + Shao Kahn + Frost (On)"
-   ]
-  },
-  {
-   "id": "42F093AFB5ED34E2",
-   "version": "1.2.0",
-   "cheats": 8,
-   "credits": "Me",
-   "names": [
-    "Unlock Collection + Shao Kahn + Frost (On)",
-    "Unlock Collection + Shao Kahn + Frost (On)",
-    "Unlock Collection + Shao Kahn + Frost (Off)",
-    "Player1 Infinite Health",
-    "Player1 Infinite Super",
-    "Infinite Fatality Time",
-    "Player1 Anytime and Infinite Fatal Blow",
-    "Unlock Collection + Shao Kahn + Frost (Off)"
    ]
   },
   {
@@ -442,6 +426,22 @@
     "#06 CPU instant Kill",
     "#01 P1 In. HP",
     "#05 CPU 1-hit Kill"
+   ]
+  },
+  {
+   "id": "42F093AFB5ED34E2",
+   "version": null,
+   "cheats": 8,
+   "credits": "Me",
+   "names": [
+    "Unlock Collection + Shao Kahn + Frost (On)",
+    "Unlock Collection + Shao Kahn + Frost (On)",
+    "Unlock Collection + Shao Kahn + Frost (Off)",
+    "Player1 Infinite Health",
+    "Player1 Infinite Super",
+    "Infinite Fatality Time",
+    "Player1 Anytime and Infinite Fatal Blow",
+    "Unlock Collection + Shao Kahn + Frost (Off)"
    ]
   },
   {

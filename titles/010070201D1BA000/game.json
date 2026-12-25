@@ -2,12 +2,12 @@
  "id": "010070201D1BA000",
  "name": "Core Keeper",
  "publisher": "Fireshine Games",
- "released": "20260128",
+ "released": "20241017",
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
    "id": "82349360C21DD101",
-   "version": "1.2.1",
+   "version": "1.2.1.5",
    "cheats": 5,
    "credits": null,
    "names": [
@@ -20,7 +20,7 @@
   },
   {
    "id": "D088A85603A66130",
-   "version": null,
+   "version": "1.1.2.4",
    "cheats": 2,
    "credits": "@zzpong & Legendoflinker",
    "names": [

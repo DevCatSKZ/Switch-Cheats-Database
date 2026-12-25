@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `5E5037019143C748` | 1.1.0 | 6 | [cheats/5E5037019143C748.txt](cheats/5E5037019143C748.txt) |
+| `5E5037019143C748` | ? | 6 | [cheats/5E5037019143C748.txt](cheats/5E5037019143C748.txt) |
 
 [← All games](../../README.md)
 
-## 5E5037019143C748 (v1.1.0)
+## 5E5037019143C748
 
 <details><summary>6 cheats</summary>
 

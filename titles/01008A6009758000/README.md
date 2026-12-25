@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `EA5C70AF7F4D8A4F` | 1.1.0 | 10 | [cheats/EA5C70AF7F4D8A4F.txt](cheats/EA5C70AF7F4D8A4F.txt) |
+| `EA5C70AF7F4D8A4F` | 1.0.2 | 10 | [cheats/EA5C70AF7F4D8A4F.txt](cheats/EA5C70AF7F4D8A4F.txt) |
 
 [← All games](../../README.md)
 
-## EA5C70AF7F4D8A4F (v1.1.0)
+## EA5C70AF7F4D8A4F (v1.0.2)
 
 <details><summary>10 cheats</summary>
 

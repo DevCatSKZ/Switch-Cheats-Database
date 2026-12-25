@@ -4,49 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `364DC52DEB2A5C46` | 1.2.0 | 16 | [cheats/364DC52DEB2A5C46.txt](cheats/364DC52DEB2A5C46.txt) |
-| `1F53E00D05581144` | 1.1.0 | 5 | [cheats/1F53E00D05581144.txt](cheats/1F53E00D05581144.txt) |
 | `877A4236C64B0E4E` | 1.0.7 | 12 | [cheats/877A4236C64B0E4E.txt](cheats/877A4236C64B0E4E.txt) |
 | `0A22A4322335834D` | 1.0.6 | 15 | [cheats/0A22A4322335834D.txt](cheats/0A22A4322335834D.txt) |
 | `A85426058506934F` | 1.0.5 | 27 | [cheats/A85426058506934F.txt](cheats/A85426058506934F.txt) |
+| `364DC52DEB2A5C46` | 1.0.3 | 16 | [cheats/364DC52DEB2A5C46.txt](cheats/364DC52DEB2A5C46.txt) |
+| `1F53E00D05581144` | ? | 5 | [cheats/1F53E00D05581144.txt](cheats/1F53E00D05581144.txt) |
 | `626BB5F459D720E5` | ? | 10 | [cheats/626BB5F459D720E5.txt](cheats/626BB5F459D720E5.txt) |
 
 [← All games](../../README.md)
-
-## 364DC52DEB2A5C46 (v1.2.0)
-
-<details><summary>16 cheats</summary>
-
-- Max Crafting Range (Off)
-- Infinite Mana (On)
-- Infinite Ammo (Off)
-- High Build Range (On)
-- 1 Damage (Off)
-- No Damage
-- One Hit Kill (Off)
-- Infinite Ammo (On)
-- Infinite Oxygen (On)
-- High Build Range (Off)
-- 1 Damage (On)
-- Max Crafting Range (On)
-- Infinite Mana (Off)
-- Infinite Oxygen (Off)
-- No Damage off
-- One Hit Kill (On)
-
-</details>
-
-## 1F53E00D05581144 (v1.1.0)
-
-<details><summary>5 cheats</summary>
-
-- Moon Jump
-- Invincible
-- Inf Oxygen
-- Inf Heart
-- Inf Mana
-
-</details>
 
 ## 877A4236C64B0E4E (v1.0.7)
 
@@ -124,6 +89,41 @@ Credits: Patjenova version 1.0.5
 - 13\# Inf Oxygen
 - 14\# Inf Heart
 - 15\# Inf Mana
+
+</details>
+
+## 364DC52DEB2A5C46 (v1.0.3)
+
+<details><summary>16 cheats</summary>
+
+- Max Crafting Range (Off)
+- Infinite Mana (On)
+- Infinite Ammo (Off)
+- High Build Range (On)
+- 1 Damage (Off)
+- No Damage
+- One Hit Kill (Off)
+- Infinite Ammo (On)
+- Infinite Oxygen (On)
+- High Build Range (Off)
+- 1 Damage (On)
+- Max Crafting Range (On)
+- Infinite Mana (Off)
+- Infinite Oxygen (Off)
+- No Damage off
+- One Hit Kill (On)
+
+</details>
+
+## 1F53E00D05581144
+
+<details><summary>5 cheats</summary>
+
+- Moon Jump
+- Invincible
+- Inf Oxygen
+- Inf Heart
+- Inf Mana
 
 </details>
 

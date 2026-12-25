@@ -7,18 +7,18 @@
 | `157FA464786A74D2` | 7.10.0 | 33 | [cheats/157FA464786A74D2.txt](cheats/157FA464786A74D2.txt) |
 | `6A0B389924A77A0B` | 6.24.0 | 31 | [cheats/6A0B389924A77A0B.txt](cheats/6A0B389924A77A0B.txt) |
 | `68F13E3406FBAD29` | 6.23.0 | 19 | [cheats/68F13E3406FBAD29.txt](cheats/68F13E3406FBAD29.txt) |
+| `22D0D857A4DAEBBC` | 5.7.1 | 43 | [cheats/22D0D857A4DAEBBC.txt](cheats/22D0D857A4DAEBBC.txt) |
+| `CF94B485A949F8D1` | 5.7.01 | 39 | [cheats/CF94B485A949F8D1.txt](cheats/CF94B485A949F8D1.txt) |
 | `1FEBABDBBDE0228B` | 5.2.9 | 30 | [cheats/1FEBABDBBDE0228B.txt](cheats/1FEBABDBBDE0228B.txt) |
 | `000CBD9084CEF12D` | ? | 4 | [cheats/000CBD9084CEF12D.txt](cheats/000CBD9084CEF12D.txt) |
 | `09128A5ADC482018` | ? | 9 | [cheats/09128A5ADC482018.txt](cheats/09128A5ADC482018.txt) |
 | `1F215E055C557890` | ? | 2 | [cheats/1F215E055C557890.txt](cheats/1F215E055C557890.txt) |
-| `22D0D857A4DAEBBC` | ? | 43 | [cheats/22D0D857A4DAEBBC.txt](cheats/22D0D857A4DAEBBC.txt) |
 | `27907AB48A78BAD6` | ? | 4 | [cheats/27907AB48A78BAD6.txt](cheats/27907AB48A78BAD6.txt) |
 | `407EA5D81F0E0497` | ? | 7 | [cheats/407EA5D81F0E0497.txt](cheats/407EA5D81F0E0497.txt) |
 | `60A84A7C1DB7A265` | ? | 9 | [cheats/60A84A7C1DB7A265.txt](cheats/60A84A7C1DB7A265.txt) |
 | `8625F7D5D0760E07` | ? | 5 | [cheats/8625F7D5D0760E07.txt](cheats/8625F7D5D0760E07.txt) |
 | `9CBD6DB5778AB8E3` | ? | 27 | [cheats/9CBD6DB5778AB8E3.txt](cheats/9CBD6DB5778AB8E3.txt) |
 | `B3BE728B50B061D4` | ? | 27 | [cheats/B3BE728B50B061D4.txt](cheats/B3BE728B50B061D4.txt) |
-| `CF94B485A949F8D1` | ? | 39 | [cheats/CF94B485A949F8D1.txt](cheats/CF94B485A949F8D1.txt) |
 | `DA7D68D91AB5FA3C` | ? | 61 | [cheats/DA7D68D91AB5FA3C.txt](cheats/DA7D68D91AB5FA3C.txt) |
 | `DB1F84E09190DA58` | ? | 4 | [cheats/DB1F84E09190DA58.txt](cheats/DB1F84E09190DA58.txt) |
 | `E3406CAAFEE1E0A4` | ? | 5 | [cheats/E3406CAAFEE1E0A4.txt](cheats/E3406CAAFEE1E0A4.txt) |
@@ -133,6 +133,106 @@ Credits: pspmaster updated, credits to patjenova
 
 </details>
 
+## 22D0D857A4DAEBBC (v5.7.1)
+
+Credits: Narem12
+
+<details><summary>43 cheats</summary>
+
+- artículo máximo
+- descuento máximo del artículo
+- unidad máxima
+- unidad máxima apagada
+- Restore Code
+- Inf. Health Cores
+- Inf. Hazard Protection
+- Inf. Life Support
+- Instant Analysis Scan
+- Instant Scanner Recharge
+- Money x2
+- Money x4
+- Money x8
+- Life Support unlimited Energy
+- Multitool unlimited. Energy
+- Multitool No Overheat
+- unlimited Shields
+- unlimited. Health Cores
+- unlimited Jetpackfuel
+- Hazard Protection Inf Energy
+- Scanner Instant Charge
+- unlimited Stamina
+- 50 Items When Pickup
+- Super DMG
+- Faster Jetpack Movement Speed
+- Faster Walk/Sprint Speed
+- Items 100 When Replacing (Hold ZL)
+- unlimited Ship Shields
+- unlimited. Ship Life
+- No Ship Weapon Overheat
+- No/Minimum Crafting Requirements
+- Add 50 When Crafting
+- Inf. Items (Max All Item Stacks + Recharge All Equipment)
+- Open Locks Without Atlas Key
+- unlimited Reload
+- Units 999.999.999x
+- Nanite 99.999.999x
+- Quicksilver 99.999.999x
+- Translate All Alien Languages
+- Launch Thruster unlimited. Energy
+- Pulse Engine unlimited. Energy
+- Hyperdrive unlimited. Energy
+- unlimited. Grenades
+
+</details>
+
+## CF94B485A949F8D1 (v5.7.01)
+
+Credits: Narem12
+
+<details><summary>39 cheats</summary>
+
+- Restore Code
+- Inf. Health Cores
+- Inf. Hazard Protection
+- Inf. Life Support
+- Instant Analysis Scan
+- Instant Scanner Recharge
+- Money x2
+- Money x4
+- Money x8
+- Life Support unlimited Energy
+- Multitool unlimited. Energy
+- Multitool No Overheat
+- unlimited Shields
+- unlimited. Health Cores
+- unlimited Jetpackfuel
+- Hazard Protection Inf Energy
+- Scanner Instant Charge
+- unlimited Stamina
+- 50 Items When Pickup
+- Super DMG
+- Faster Jetpack Movement Speed
+- Faster Walk/Sprint Speed
+- Items 100 When Replacing (Hold ZL)
+- unlimited Ship Shields
+- unlimited. Ship Life
+- No Ship Weapon Overheat
+- No/Minimum Crafting Requirements
+- Add 50 When Crafting
+- Inf. Items (Max All Item Stacks + Recharge All Equipment)
+- Open Locks Without Atlas Key
+- unlimited Reload
+- Units 999.999.999x
+- Nanite 99.999.999x
+- Quicksilver 99.999.999x
+- Translate All Alien Languages
+- Launch Thruster unlimited. Energy
+- Pulse Engine unlimited. Energy
+- Hyperdrive unlimited. Energy
+- unlimited. Grenades
+
+</details>
+
 ## 1FEBABDBBDE0228B (v5.2.9)
 
 Credits: Kir9
@@ -207,58 +307,6 @@ Credits: MAS PIXEL (AnettoMan)
 
 - 60 FPS
 - 30 FPS (Default)
-
-</details>
-
-## 22D0D857A4DAEBBC
-
-Credits: Narem12
-
-<details><summary>43 cheats</summary>
-
-- artículo máximo
-- descuento máximo del artículo
-- unidad máxima
-- unidad máxima apagada
-- Restore Code
-- Inf. Health Cores
-- Inf. Hazard Protection
-- Inf. Life Support
-- Instant Analysis Scan
-- Instant Scanner Recharge
-- Money x2
-- Money x4
-- Money x8
-- Life Support unlimited Energy
-- Multitool unlimited. Energy
-- Multitool No Overheat
-- unlimited Shields
-- unlimited. Health Cores
-- unlimited Jetpackfuel
-- Hazard Protection Inf Energy
-- Scanner Instant Charge
-- unlimited Stamina
-- 50 Items When Pickup
-- Super DMG
-- Faster Jetpack Movement Speed
-- Faster Walk/Sprint Speed
-- Items 100 When Replacing (Hold ZL)
-- unlimited Ship Shields
-- unlimited. Ship Life
-- No Ship Weapon Overheat
-- No/Minimum Crafting Requirements
-- Add 50 When Crafting
-- Inf. Items (Max All Item Stacks + Recharge All Equipment)
-- Open Locks Without Atlas Key
-- unlimited Reload
-- Units 999.999.999x
-- Nanite 99.999.999x
-- Quicksilver 99.999.999x
-- Translate All Alien Languages
-- Launch Thruster unlimited. Energy
-- Pulse Engine unlimited. Energy
-- Hyperdrive unlimited. Energy
-- unlimited. Grenades
 
 </details>
 
@@ -390,54 +438,6 @@ Credits: NXCheats
 - ♯25. Faster Jetpack Movement Speed
 - ♯26. Fast and Furious Jetpack
 - ♯27. Normal Jetpack
-
-</details>
-
-## CF94B485A949F8D1
-
-Credits: Narem12
-
-<details><summary>39 cheats</summary>
-
-- Restore Code
-- Inf. Health Cores
-- Inf. Hazard Protection
-- Inf. Life Support
-- Instant Analysis Scan
-- Instant Scanner Recharge
-- Money x2
-- Money x4
-- Money x8
-- Life Support unlimited Energy
-- Multitool unlimited. Energy
-- Multitool No Overheat
-- unlimited Shields
-- unlimited. Health Cores
-- unlimited Jetpackfuel
-- Hazard Protection Inf Energy
-- Scanner Instant Charge
-- unlimited Stamina
-- 50 Items When Pickup
-- Super DMG
-- Faster Jetpack Movement Speed
-- Faster Walk/Sprint Speed
-- Items 100 When Replacing (Hold ZL)
-- unlimited Ship Shields
-- unlimited. Ship Life
-- No Ship Weapon Overheat
-- No/Minimum Crafting Requirements
-- Add 50 When Crafting
-- Inf. Items (Max All Item Stacks + Recharge All Equipment)
-- Open Locks Without Atlas Key
-- unlimited Reload
-- Units 999.999.999x
-- Nanite 99.999.999x
-- Quicksilver 99.999.999x
-- Translate All Alien Languages
-- Launch Thruster unlimited. Energy
-- Pulse Engine unlimited. Energy
-- Hyperdrive unlimited. Energy
-- unlimited. Grenades
 
 </details>
 

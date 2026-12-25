@@ -6,17 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "39A33D59F1F2B841",
-   "version": "1.2.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "inf durability",
-    "inf stamina",
-    "inf health - 1hit kill"
-   ]
-  },
-  {
    "id": "250CE7C4A4DE1940",
    "version": "1.0.4",
    "cheats": 9,
@@ -31,6 +20,17 @@
     "free shopping",
     "INF HP",
     "INF HP2 Use if first one doesn't work"
+   ]
+  },
+  {
+   "id": "39A33D59F1F2B841",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf durability",
+    "inf stamina",
+    "inf health - 1hit kill"
    ]
   },
   {

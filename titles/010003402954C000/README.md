@@ -1,6 +1,6 @@
 # GRIME II
 
-**Title ID:** `010003402954C000` · **Publisher:** Kwalee · **Region:** AU/EU/HK/JP/US
+**Title ID:** `010003402954C000` · **Publisher:** Kwalee · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -6,16 +6,6 @@
  "regions": "JP",
  "builds": [
   {
-   "id": "B52DFBC326B26E60",
-   "version": "1.1.0",
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Speed Up",
-    "Jump ( hold ZL )"
-   ]
-  },
-  {
    "id": "AA45748622CF57C8",
    "version": null,
    "cheats": 53,
@@ -74,6 +64,16 @@
     "Star Brown Sicada 99 @Matias3ds",
     "Star Evening Sicada 99 @Matias3ds",
     "Star Green Sicada 99 @Matias3ds"
+   ]
+  },
+  {
+   "id": "B52DFBC326B26E60",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Speed Up",
+    "Jump ( hold ZL )"
    ]
   }
  ]

@@ -2,9 +2,18 @@
  "id": "01006E001823C000",
  "name": "Sonic Racing CrossWorlds",
  "publisher": "SEGA",
- "released": "20251203",
+ "released": "20250925",
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
+  {
+   "id": "9788857E1FFCDF03",
+   "version": "1.20",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "RRS 100%"
+   ]
+  },
   {
    "id": "CF82524FEAE270B6",
    "version": "1.12",
@@ -14,15 +23,6 @@
     "î‚¥ îƒ„ instant drift charge",
     "î‚¥ îƒ„ instant water drift charge",
     " instant drift charge"
-   ]
-  },
-  {
-   "id": "9788857E1FFCDF03",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "RRS 100%"
    ]
   }
  ]

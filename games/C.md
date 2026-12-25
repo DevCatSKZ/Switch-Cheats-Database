@@ -6,7 +6,7 @@
 |---|---|---:|---:|
 | [C.A.R.D.S. RPG: The Misty Battlefield](../titles/010066D01D0F0000/README.md) | `010066D01D0F0000` | 1 | 11 |
 | [C.A.R.D.S. RPG: The Misty Battlefield Demo](../titles/010012401E9AA000/README.md) | `010012401E9AA000` | 1 | 4 |
-| [Cadence of Hyrule: Crypt of the NecroDancer featuring The Legend of Zelda](../titles/01000B900D8B0000/README.md) | `01000B900D8B0000` | 6 | 63 |
+| [Cadence of Hyrule: Crypt of the NecroDancer Featuring The Legend of Zelda](../titles/01000B900D8B0000/README.md) | `01000B900D8B0000` | 6 | 63 |
 | [Caladrius Blaze](../titles/01004FD00D66A000/README.md) | `01004FD00D66A000` | 1 | 6 |
 | [Call of Cthulhu](../titles/010046000EE40000/README.md) | `010046000EE40000` | 1 | 4 |
 | [Call of Juarez: Gunslinger](../titles/0100B4700BFC6000/README.md) | `0100B4700BFC6000` | 2 | 21 |
@@ -21,7 +21,7 @@
 | [CAPTAIN TSUBASA 2: WORLD FIGHTERS](../titles/01009720213B0000/README.md) | `01009720213B0000` | 1 | 13 |
 | [Captain Tsubasa: Rise of New Champions](../titles/0100EAE010560000/README.md) | `0100EAE010560000` | 5 | 88 |
 | [Caravan SandWitch](../titles/0100D5801E904000/README.md) | `0100D5801E904000` | 1 | 2 |
-| [Card-en-Ciel Nintendo Switch 2 Edition](../titles/0100E6B01BD3A000/README.md) | `0100E6B01BD3A000` | 1 | 4 |
+| [Card-en-Ciel](../titles/0100E6B01BD3A000/README.md) | `0100E6B01BD3A000` | 1 | 4 |
 | [CARRION](../titles/0100B1600E9AE000/README.md) | `0100B1600E9AE000` | 1 | 2 |
 | [Cars 3: Driven to Win](../titles/0100744001588000/README.md) | `0100744001588000` | 1 | 1 |
 | [Cars 3: Driven to Win](../titles/01008D1001512000/README.md) | `01008D1001512000` | 1 | 4 |

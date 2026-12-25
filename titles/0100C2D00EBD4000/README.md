@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `1F27449539E34189` | 1.2.0 | 24 | [cheats/1F27449539E34189.txt](cheats/1F27449539E34189.txt) |
+| `1F27449539E34189` | ? | 24 | [cheats/1F27449539E34189.txt](cheats/1F27449539E34189.txt) |
 | `3353DF7ACBA29330` | ? | 30 | [cheats/3353DF7ACBA29330.txt](cheats/3353DF7ACBA29330.txt) |
 | `74B04562D41E3C1E` | ? | 40 | [cheats/74B04562D41E3C1E.txt](cheats/74B04562D41E3C1E.txt) |
 | `865096B06FF9B91A` | ? | 7 | [cheats/865096B06FF9B91A.txt](cheats/865096B06FF9B91A.txt) |
@@ -12,7 +12,7 @@
 
 [← All games](../../README.md)
 
-## 1F27449539E34189 (v1.2.0)
+## 1F27449539E34189
 
 <details><summary>24 cheats</summary>
 

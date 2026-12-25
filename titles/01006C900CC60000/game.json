@@ -7,7 +7,7 @@
  "builds": [
   {
    "id": "3A1A0309A1A756DF",
-   "version": "1.4.0",
+   "version": null,
    "cheats": 18,
    "credits": null,
    "names": [
@@ -32,8 +32,34 @@
    ]
   },
   {
+   "id": "77ABB062069867C3",
+   "version": null,
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "20段改造",
+    "ExC效果全开//All Enabled",
+    "ExC最大",
+    "Modify the game to 99 weeks",
+    "SR点数Max",
+    "S-SP最大",
+    "TacP最大",
+    "TAC订制全开",
+    "TAC订制还原",
+    "主驾驶999 SP",
+    "修改游戏为4周目",
+    "全员击坠数300//All Total kill 300",
+    "全员经验值最大//Max EXP",
+    "全强化芯片",
+    "全技能",
+    "必须码//Requried code?",
+    "无限行动//Unlimited Move",
+    "金钱最大"
+   ]
+  },
+  {
    "id": "B49E93FB9664813B",
-   "version": "1.2.0",
+   "version": null,
    "cheats": 26,
    "credits": null,
    "names": [
@@ -63,32 +89,6 @@
     "Weapon4 Attack Range 48",
     "Weapon3 Attack Range 48",
     "All Pilots Max EXP"
-   ]
-  },
-  {
-   "id": "77ABB062069867C3",
-   "version": null,
-   "cheats": 18,
-   "credits": null,
-   "names": [
-    "20段改造",
-    "ExC效果全开//All Enabled",
-    "ExC最大",
-    "Modify the game to 99 weeks",
-    "SR点数Max",
-    "S-SP最大",
-    "TacP最大",
-    "TAC订制全开",
-    "TAC订制还原",
-    "主驾驶999 SP",
-    "修改游戏为4周目",
-    "全员击坠数300//All Total kill 300",
-    "全员经验值最大//Max EXP",
-    "全强化芯片",
-    "全技能",
-    "必须码//Requried code?",
-    "无限行动//Unlimited Move",
-    "金钱最大"
    ]
   },
   {

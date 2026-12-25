@@ -41,24 +41,26 @@
    ]
   },
   {
-   "id": "994C5FA1497445FF",
-   "version": "1.8.0",
-   "cheats": 8,
+   "id": "042A9D9EEBC14B3C",
+   "version": null,
+   "cheats": 10,
    "credits": null,
    "names": [
     "Money 9999999",
     "Gasha Point 9999",
     "Today's Gasha 99/99",
     "Food and Tools x99 (1st)",
+    "Equipped x99 (1st)",
     "The Soul of Youkai (White) x99 (1st)",
     "The Soul of Youkai (Red) x99 (1st)",
     "The Soul of Youkai (Gold) x99 (1st)",
-    "Special Souls x999 (1st)"
+    "Special Souls x999 (1st)",
+    "B button Super Dash"
    ]
   },
   {
    "id": "0D5772548B8E6D08",
-   "version": "1.3.0",
+   "version": null,
    "cheats": 14,
    "credits": null,
    "names": [
@@ -79,30 +81,8 @@
    ]
   },
   {
-   "id": "6D79FE2D5451B8C6",
-   "version": "1.2.0",
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "自动售货机购物金币Max ON",
-    "自动售货机购物金币Max OFF",
-    "胜利后按住L不放等级提升后Max",
-    "妖魂入手后Max",
-    "妖魂获取数量x 2倍",
-    "妖魂获取数量x 4倍",
-    "妖魂获取数量x 8倍",
-    "当前角色升级后技能点Max",
-    "侦探团属性加成",
-    "妖怪属性加成",
-    "战斗中HP最大维持",
-    "战斗中YP最大维持",
-    "战斗中按 ZR 能量MAX",
-    "扭蛋机次数无限"
-   ]
-  },
-  {
    "id": "20FD1A80A9C3985D",
-   "version": "1.1.0",
+   "version": null,
    "cheats": 12,
    "credits": null,
    "names": [
@@ -121,21 +101,25 @@
    ]
   },
   {
-   "id": "042A9D9EEBC14B3C",
+   "id": "6D79FE2D5451B8C6",
    "version": null,
-   "cheats": 10,
+   "cheats": 14,
    "credits": null,
    "names": [
-    "Money 9999999",
-    "Gasha Point 9999",
-    "Today's Gasha 99/99",
-    "Food and Tools x99 (1st)",
-    "Equipped x99 (1st)",
-    "The Soul of Youkai (White) x99 (1st)",
-    "The Soul of Youkai (Red) x99 (1st)",
-    "The Soul of Youkai (Gold) x99 (1st)",
-    "Special Souls x999 (1st)",
-    "B button Super Dash"
+    "自动售货机购物金币Max ON",
+    "自动售货机购物金币Max OFF",
+    "胜利后按住L不放等级提升后Max",
+    "妖魂入手后Max",
+    "妖魂获取数量x 2倍",
+    "妖魂获取数量x 4倍",
+    "妖魂获取数量x 8倍",
+    "当前角色升级后技能点Max",
+    "侦探团属性加成",
+    "妖怪属性加成",
+    "战斗中HP最大维持",
+    "战斗中YP最大维持",
+    "战斗中按 ZR 能量MAX",
+    "扭蛋机次数无限"
    ]
   },
   {
@@ -187,6 +171,22 @@
     "妖怪属性加成",
     "战斗中YP最大维持",
     "战斗中按 ZR 能量MAX"
+   ]
+  },
+  {
+   "id": "994C5FA1497445FF",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Money 9999999",
+    "Gasha Point 9999",
+    "Today's Gasha 99/99",
+    "Food and Tools x99 (1st)",
+    "The Soul of Youkai (White) x99 (1st)",
+    "The Soul of Youkai (Red) x99 (1st)",
+    "The Soul of Youkai (Gold) x99 (1st)",
+    "Special Souls x999 (1st)"
    ]
   },
   {

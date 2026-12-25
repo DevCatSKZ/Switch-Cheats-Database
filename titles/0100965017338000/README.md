@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D70CE1726C979E45` | 2.2.0 | 30 | [cheats/D70CE1726C979E45.txt](cheats/D70CE1726C979E45.txt) |
 | `1C6A3DBF8839AA70` | 2.0.0 | 14 | [cheats/1C6A3DBF8839AA70.txt](cheats/1C6A3DBF8839AA70.txt) |
-| `5A7A58268E5F2148` | ? | 33 | [cheats/5A7A58268E5F2148.txt](cheats/5A7A58268E5F2148.txt) |
+| `5A7A58268E5F2148` | 1.1.0 | 33 | [cheats/5A7A58268E5F2148.txt](cheats/5A7A58268E5F2148.txt) |
 
 [← All games](../../README.md)
 
@@ -70,7 +70,7 @@ Credits: CHINAMAN
 
 </details>
 
-## 5A7A58268E5F2148
+## 5A7A58268E5F2148 (v1.1.0)
 
 Credits: credits to @LaMano
 

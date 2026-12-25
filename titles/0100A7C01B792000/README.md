@@ -1,6 +1,6 @@
 # Minecraft Dungeons II
 
-**Title ID:** `0100A7C01B792000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/US
+**Title ID:** `0100A7C01B792000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -8,12 +8,12 @@
 | `DBDDD13845ACD2BD` | 1.3.1 | 63 | [cheats/DBDDD13845ACD2BD.txt](cheats/DBDDD13845ACD2BD.txt) |
 | `3518BF2EAD557FE6` | 1.3.0 | 412 | [cheats/3518BF2EAD557FE6.txt](cheats/3518BF2EAD557FE6.txt) |
 | `896900182175428B` | 1.2.1 | 101 | [cheats/896900182175428B.txt](cheats/896900182175428B.txt) |
+| `E38A27BC77702548` | 1.2.0 | 195 | [cheats/E38A27BC77702548.txt](cheats/E38A27BC77702548.txt) |
 | `B44ABD65A6A2FE82` | 1.1.1 | 57 | [cheats/B44ABD65A6A2FE82.txt](cheats/B44ABD65A6A2FE82.txt) |
 | `BDD027F80FAB4EF4` | 1.1.0 | 148 | [cheats/BDD027F80FAB4EF4.txt](cheats/BDD027F80FAB4EF4.txt) |
 | `B56CA071216570E8` | 1.0.0 | 147 | [cheats/B56CA071216570E8.txt](cheats/B56CA071216570E8.txt) |
 | `116A8E9D8DE993B7` | ? | 27 | [cheats/116A8E9D8DE993B7.txt](cheats/116A8E9D8DE993B7.txt) |
 | `42481AFD45D3D4F1` | ? | 101 | [cheats/42481AFD45D3D4F1.txt](cheats/42481AFD45D3D4F1.txt) |
-| `E38A27BC77702548` | ? | 195 | [cheats/E38A27BC77702548.txt](cheats/E38A27BC77702548.txt) |
 
 [← All games](../../README.md)
 
@@ -832,6 +832,208 @@
 
 </details>
 
+## E38A27BC77702548 (v1.2.0)
+
+<details><summary>195 cheats</summary>
+
+- 01\# Shiny Pokémon (Square:HOLD R Star:HOLD ZR)
+- 02\# PP is not reduced
+- PP is not reduced (off)
+- 03\# Instakill (Hold ZR)
+- 04\# Purple Den (Hold R)
+- 05\# Empty Den (Hold L)
+- 06\# Eggs Hatch Faster (on)
+- Eggs Hatch Faster (off)
+- 07\# 999 rare candy other bag
+- 08\# Catch Rate set to 100% Capture
+- Catch Rate set to 100% Capture (off)
+- 09\# 999x Item on Pickup (on)
+- 999x Item on Pickup (off)
+- 10\# Experience value 32 times (on)
+- Experience value 32 times (off)
+- 11\# 999999 money
+- 12\# 99999 Watt
+- 13\# Money 16 times (on)
+- Money 16 times (off)
+- 14\# Watt 10 times (on)
+- Watt 10 times (off)
+- 16\# Perfect IV (Hold R)
+- 17\# PokeDollars and Watts doesn't decrease
+- PokeDollars and Watts doesn't decrease (off)
+- 18\# Nursey Staff Always Have an Egg (on)
+- Nursey Staff Always Have an Egg (off)
+- 19\# Enable IV Judge (on)
+- Enable IV Judge (off)
+- 19\# Learn all TM / TR (on)
+- Learn all TM / TR (off)
+- 20\# Items are not reduced
+- Items are not reduced (off)
+- 21\# Always Encounter (M) (Hold R)
+- Always Encounter (Unobtainable): \#001 Bulbassaur
+- Always Encounter: \#004 Charmander
+- Always Encounter (Unobtainable): \#007 Squirtle
+- Always Encounter (Unobtainable): \#077 Ponyta
+- Always Encounter (Shield Exclusive): \#077 Galar-Ponyta
+- Encounter (Trade Only): \#052 Meowth
+- Always Encounter (Unobtainable): \#052 Alola-Meowth
+- Always Encounter: \#052 Galar-Meowth
+- Always Encounter (Event only): \#150 Mewtwo
+- Always Encounter (Event only): \#151 Mew
+- Always Encounter (Unobtainable): \#222 Corsola
+- Always Encounter (Shield Exclusive): \#222 Galar-Corsola
+- Always Encounter (Shield Exclusive): \#246 Larvitar
+- Always Encounter (Event only): \#251 Celebi
+- Always Encounter (Shield Exclusive): \#270 Lotad
+- Always Encounter (Shield Exclusive): \#302 Sableye
+- Always Encounter (Shield Exclusive): \#337 Lunatone
+- Always Encounter (Event only): \#385 Jirachi
+- Always Encounter (Shield Exclusive): \#453 Croagunk
+- Always Encounter (Shield Exclusive): \#577 Solosis
+- Always Encounter (Shield Exclusive): \#629 Vullaby
+- Always Encounter (Event only): \#638 Cobalion
+- Always Encounter (Event only): \#639 Terrakion
+- Always Encounter (Event only): \#640 Virizion
+- Always Encounter (Event only): \#643 Reshiram
+- Always Encounter (Event only): \#644 Zekrom
+- Always Encounter (Event only): \#646 Kyurem
+- Always Encounter (Event only): \#647 Keldeo
+- Always Encounter (Shield Exclusive): \#682 Spritzee
+- Always Encounter (Shield Exclusive): \#704 Goomy
+- Always Encounter (Unobtainable): \#722 Rowlet
+- Always Encounter (Unobtainable): \#725 Litten
+- Always Encounter (Unobtainable): \#728 Popplio
+- Always Encounter (Shield Exclusive): \#765 Oranguru
+- Always Encounter (Shield Exclusive): \#780 Drampa
+- Always Encounter (Event only): \#789 Cosmog
+- Always Encounter (Event only): \#790 Cosmoem
+- Always Encounter (Event only): \#791 Solgaleo
+- Always Encounter (Event only): \#792 Lunala
+- Always Encounter (Event only): \#800 Necrozma
+- Always Encounter (Event only): \#802 Marshadow
+- Always Encounter (Event only): \#807 Zeraora
+- Always Encounter (Event only): \#808 Meltan
+- Always Encounter (Event only): \#809 Melmetal
+- Always Encounter: \#810 Grookey
+- Always Encounter: \#813 Scorbunny
+- Always Encounter: \#816 Sobble
+- Always Encounter (Shield Exclusive): \#875 Eiscue
+- Always Encounter (Sword Exclusive): \#888 Zacian
+- Always Encounter (Shield Exclusive): \#889 Zamazenta
+- Always Encounter:Cubfu
+- Always Encounter: Urshifu
+- Always Encounter:Urshifu
+- Always Encounter:Zarude
+- Always Female Wild/Egg/Fossil Pokemon
+- Always Male Wild/Egg/Fossil Pokemon
+- Always Genderless Wild/Egg/Fossil Pokemon
+- Default Gender Wild/Egg/Fossil Pokemon
+- 22\# All Medicine x999
+- 23\# All Pokeballs x999
+- 24\# All battle items x999
+- 25\# All Berries x999
+- 26\# Other Items(1) x999
+- 27\# Other Items(2) x999
+- 28\# All tm and tr
+- 29\# All treasure Items x999
+- 30\# All Ingredients x999
+- 31\# All Key items
+- 01\# Shiny Pokemon (Square:HOLD R Star:HOLD ZR)
+- 02\# PP is not reduced
+- PP is not reduced (off)
+- 03\# Instakill (Hold ZR)
+- 04\# Purple Den (Hold R)
+- 05\# Empty Den (Hold L)
+- 06\# Eggs Hatch Faster (on)
+- Eggs Hatch Faster (off)
+- 07\# 999 rare candy other bag
+- 08\# Catch Rate set to 100% Capture
+- Catch Rate set to 100% Capture (off)
+- 09\# 999x Item on Pickup (on)
+- 999x Item on Pickup (off)
+- 10\# Experience value 32 times (on)
+- Experience value 32 times (off)
+- 11\# 999999 money
+- 12\# 99999 Watt
+- 13\# Money 16 times (on)
+- Money 16 times (off)
+- 14\# Watt 10 times (on)
+- Watt 10 times (off)
+- 16\# Perfect IV (Hold R)
+- 17\# PokeDollars and Watts doesn't decrease
+- PokeDollars and Watts doesn't decrease (off)
+- 18\# Nursey Staff Always Have an Egg (on)
+- Nursey Staff Always Have an Egg (off)
+- 19\# Enable IV Judge (on)
+- Enable IV Judge (off)
+- 19\# Learn all TM / TR (on)
+- Learn all TM / TR (off)
+- 20\# Items are not reduced
+- Items are not reduced (off)
+- 21\# Always Encounter (M) (Hold R)
+- Always Encounter (Unobtainable): \#001 Bulbassaur
+- Always Encounter: \#004 Charmander
+- Always Encounter (Unobtainable): \#007 Squirtle
+- Always Encounter (Unobtainable): \#077 Ponyta
+- Always Encounter (Shield Exclusive): \#077 Galar-Ponyta
+- Encounter (Trade Only): \#052 Meowth
+- Always Encounter (Unobtainable): \#052 Alola-Meowth
+- Always Encounter: \#052 Galar-Meowth
+- Always Encounter (Event only): \#150 Mewtwo
+- Always Encounter (Event only): \#151 Mew
+- Always Encounter (Unobtainable): \#222 Corsola
+- Always Encounter (Shield Exclusive): \#222 Galar-Corsola
+- Always Encounter (Shield Exclusive): \#246 Larvitar
+- Always Encounter (Event only): \#251 Celebi
+- Always Encounter (Shield Exclusive): \#270 Lotad
+- Always Encounter (Shield Exclusive): \#302 Sableye
+- Always Encounter (Shield Exclusive): \#337 Lunatone
+- Always Encounter (Event only): \#385 Jirachi
+- Always Encounter (Shield Exclusive): \#453 Croagunk
+- Always Encounter (Shield Exclusive): \#577 Solosis
+- Always Encounter (Shield Exclusive): \#629 Vullaby
+- Always Encounter (Event only): \#638 Cobalion
+- Always Encounter (Event only): \#639 Terrakion
+- Always Encounter (Event only): \#640 Virizion
+- Always Encounter (Event only): \#643 Reshiram
+- Always Encounter (Event only): \#644 Zekrom
+- Always Encounter (Event only): \#646 Kyurem
+- Always Encounter (Event only): \#647 Keldeo
+- Always Encounter (Shield Exclusive): \#682 Spritzee
+- Always Encounter (Shield Exclusive): \#704 Goomy
+- Always Encounter (Unobtainable): \#722 Rowlet
+- Always Encounter (Unobtainable): \#725 Litten
+- Always Encounter (Unobtainable): \#728 Popplio
+- Always Encounter (Shield Exclusive): \#765 Oranguru
+- Always Encounter (Shield Exclusive): \#780 Drampa
+- Always Encounter (Event only): \#789 Cosmog
+- Always Encounter (Event only): \#790 Cosmoem
+- Always Encounter (Event only): \#791 Solgaleo
+- Always Encounter (Event only): \#792 Lunala
+- Always Encounter (Event only): \#800 Necrozma
+- Always Encounter (Event only): \#802 Marshadow
+- Always Encounter (Event only): \#807 Zeraora
+- Always Encounter (Event only): \#808 Meltan
+- Always Encounter (Event only): \#809 Melmetal
+- Always Encounter: \#810 Grookey
+- Always Encounter: \#813 Scorbunny
+- Always Encounter: \#816 Sobble
+- Always Encounter: \#144 GALARIAN ARTICUNO
+- Always Encounter: \#145 GALARIAN ZAPDOS
+- Always Encounter: \#146 GALARIAN MOLTRES
+- Always Encounter (Shield Exclusive): \#875 Eiscue
+- Always Encounter (Sword Exclusive): \#888 Zacian
+- Always Encounter (Shield Exclusive): \#889 Zamazenta
+- Always Encounter:Cubfu
+- Always Encounter: Urshifu
+- Always Encounter:Urshifu
+- Always Encounter:Zarude
+- Always Female Wild/Egg/Fossil Pokemon
+- Always Male Wild/Egg/Fossil Pokemon
+- Always Genderless Wild/Egg/Fossil Pokemon
+- Default Gender Wild/Egg/Fossil Pokemon
+
+</details>
+
 ## B44ABD65A6A2FE82 (v1.1.1)
 
 <details><summary>57 cheats</summary>
@@ -1344,207 +1546,5 @@
 - 29\# All treasure Items x999
 - 30\# All Ingredients x999
 - 31\# All Key items
-
-</details>
-
-## E38A27BC77702548
-
-<details><summary>195 cheats</summary>
-
-- 01\# Shiny Pokémon (Square:HOLD R Star:HOLD ZR)
-- 02\# PP is not reduced
-- PP is not reduced (off)
-- 03\# Instakill (Hold ZR)
-- 04\# Purple Den (Hold R)
-- 05\# Empty Den (Hold L)
-- 06\# Eggs Hatch Faster (on)
-- Eggs Hatch Faster (off)
-- 07\# 999 rare candy other bag
-- 08\# Catch Rate set to 100% Capture
-- Catch Rate set to 100% Capture (off)
-- 09\# 999x Item on Pickup (on)
-- 999x Item on Pickup (off)
-- 10\# Experience value 32 times (on)
-- Experience value 32 times (off)
-- 11\# 999999 money
-- 12\# 99999 Watt
-- 13\# Money 16 times (on)
-- Money 16 times (off)
-- 14\# Watt 10 times (on)
-- Watt 10 times (off)
-- 16\# Perfect IV (Hold R)
-- 17\# PokeDollars and Watts doesn't decrease
-- PokeDollars and Watts doesn't decrease (off)
-- 18\# Nursey Staff Always Have an Egg (on)
-- Nursey Staff Always Have an Egg (off)
-- 19\# Enable IV Judge (on)
-- Enable IV Judge (off)
-- 19\# Learn all TM / TR (on)
-- Learn all TM / TR (off)
-- 20\# Items are not reduced
-- Items are not reduced (off)
-- 21\# Always Encounter (M) (Hold R)
-- Always Encounter (Unobtainable): \#001 Bulbassaur
-- Always Encounter: \#004 Charmander
-- Always Encounter (Unobtainable): \#007 Squirtle
-- Always Encounter (Unobtainable): \#077 Ponyta
-- Always Encounter (Shield Exclusive): \#077 Galar-Ponyta
-- Encounter (Trade Only): \#052 Meowth
-- Always Encounter (Unobtainable): \#052 Alola-Meowth
-- Always Encounter: \#052 Galar-Meowth
-- Always Encounter (Event only): \#150 Mewtwo
-- Always Encounter (Event only): \#151 Mew
-- Always Encounter (Unobtainable): \#222 Corsola
-- Always Encounter (Shield Exclusive): \#222 Galar-Corsola
-- Always Encounter (Shield Exclusive): \#246 Larvitar
-- Always Encounter (Event only): \#251 Celebi
-- Always Encounter (Shield Exclusive): \#270 Lotad
-- Always Encounter (Shield Exclusive): \#302 Sableye
-- Always Encounter (Shield Exclusive): \#337 Lunatone
-- Always Encounter (Event only): \#385 Jirachi
-- Always Encounter (Shield Exclusive): \#453 Croagunk
-- Always Encounter (Shield Exclusive): \#577 Solosis
-- Always Encounter (Shield Exclusive): \#629 Vullaby
-- Always Encounter (Event only): \#638 Cobalion
-- Always Encounter (Event only): \#639 Terrakion
-- Always Encounter (Event only): \#640 Virizion
-- Always Encounter (Event only): \#643 Reshiram
-- Always Encounter (Event only): \#644 Zekrom
-- Always Encounter (Event only): \#646 Kyurem
-- Always Encounter (Event only): \#647 Keldeo
-- Always Encounter (Shield Exclusive): \#682 Spritzee
-- Always Encounter (Shield Exclusive): \#704 Goomy
-- Always Encounter (Unobtainable): \#722 Rowlet
-- Always Encounter (Unobtainable): \#725 Litten
-- Always Encounter (Unobtainable): \#728 Popplio
-- Always Encounter (Shield Exclusive): \#765 Oranguru
-- Always Encounter (Shield Exclusive): \#780 Drampa
-- Always Encounter (Event only): \#789 Cosmog
-- Always Encounter (Event only): \#790 Cosmoem
-- Always Encounter (Event only): \#791 Solgaleo
-- Always Encounter (Event only): \#792 Lunala
-- Always Encounter (Event only): \#800 Necrozma
-- Always Encounter (Event only): \#802 Marshadow
-- Always Encounter (Event only): \#807 Zeraora
-- Always Encounter (Event only): \#808 Meltan
-- Always Encounter (Event only): \#809 Melmetal
-- Always Encounter: \#810 Grookey
-- Always Encounter: \#813 Scorbunny
-- Always Encounter: \#816 Sobble
-- Always Encounter (Shield Exclusive): \#875 Eiscue
-- Always Encounter (Sword Exclusive): \#888 Zacian
-- Always Encounter (Shield Exclusive): \#889 Zamazenta
-- Always Encounter:Cubfu
-- Always Encounter: Urshifu
-- Always Encounter:Urshifu
-- Always Encounter:Zarude
-- Always Female Wild/Egg/Fossil Pokemon
-- Always Male Wild/Egg/Fossil Pokemon
-- Always Genderless Wild/Egg/Fossil Pokemon
-- Default Gender Wild/Egg/Fossil Pokemon
-- 22\# All Medicine x999
-- 23\# All Pokeballs x999
-- 24\# All battle items x999
-- 25\# All Berries x999
-- 26\# Other Items(1) x999
-- 27\# Other Items(2) x999
-- 28\# All tm and tr
-- 29\# All treasure Items x999
-- 30\# All Ingredients x999
-- 31\# All Key items
-- 01\# Shiny Pokemon (Square:HOLD R Star:HOLD ZR)
-- 02\# PP is not reduced
-- PP is not reduced (off)
-- 03\# Instakill (Hold ZR)
-- 04\# Purple Den (Hold R)
-- 05\# Empty Den (Hold L)
-- 06\# Eggs Hatch Faster (on)
-- Eggs Hatch Faster (off)
-- 07\# 999 rare candy other bag
-- 08\# Catch Rate set to 100% Capture
-- Catch Rate set to 100% Capture (off)
-- 09\# 999x Item on Pickup (on)
-- 999x Item on Pickup (off)
-- 10\# Experience value 32 times (on)
-- Experience value 32 times (off)
-- 11\# 999999 money
-- 12\# 99999 Watt
-- 13\# Money 16 times (on)
-- Money 16 times (off)
-- 14\# Watt 10 times (on)
-- Watt 10 times (off)
-- 16\# Perfect IV (Hold R)
-- 17\# PokeDollars and Watts doesn't decrease
-- PokeDollars and Watts doesn't decrease (off)
-- 18\# Nursey Staff Always Have an Egg (on)
-- Nursey Staff Always Have an Egg (off)
-- 19\# Enable IV Judge (on)
-- Enable IV Judge (off)
-- 19\# Learn all TM / TR (on)
-- Learn all TM / TR (off)
-- 20\# Items are not reduced
-- Items are not reduced (off)
-- 21\# Always Encounter (M) (Hold R)
-- Always Encounter (Unobtainable): \#001 Bulbassaur
-- Always Encounter: \#004 Charmander
-- Always Encounter (Unobtainable): \#007 Squirtle
-- Always Encounter (Unobtainable): \#077 Ponyta
-- Always Encounter (Shield Exclusive): \#077 Galar-Ponyta
-- Encounter (Trade Only): \#052 Meowth
-- Always Encounter (Unobtainable): \#052 Alola-Meowth
-- Always Encounter: \#052 Galar-Meowth
-- Always Encounter (Event only): \#150 Mewtwo
-- Always Encounter (Event only): \#151 Mew
-- Always Encounter (Unobtainable): \#222 Corsola
-- Always Encounter (Shield Exclusive): \#222 Galar-Corsola
-- Always Encounter (Shield Exclusive): \#246 Larvitar
-- Always Encounter (Event only): \#251 Celebi
-- Always Encounter (Shield Exclusive): \#270 Lotad
-- Always Encounter (Shield Exclusive): \#302 Sableye
-- Always Encounter (Shield Exclusive): \#337 Lunatone
-- Always Encounter (Event only): \#385 Jirachi
-- Always Encounter (Shield Exclusive): \#453 Croagunk
-- Always Encounter (Shield Exclusive): \#577 Solosis
-- Always Encounter (Shield Exclusive): \#629 Vullaby
-- Always Encounter (Event only): \#638 Cobalion
-- Always Encounter (Event only): \#639 Terrakion
-- Always Encounter (Event only): \#640 Virizion
-- Always Encounter (Event only): \#643 Reshiram
-- Always Encounter (Event only): \#644 Zekrom
-- Always Encounter (Event only): \#646 Kyurem
-- Always Encounter (Event only): \#647 Keldeo
-- Always Encounter (Shield Exclusive): \#682 Spritzee
-- Always Encounter (Shield Exclusive): \#704 Goomy
-- Always Encounter (Unobtainable): \#722 Rowlet
-- Always Encounter (Unobtainable): \#725 Litten
-- Always Encounter (Unobtainable): \#728 Popplio
-- Always Encounter (Shield Exclusive): \#765 Oranguru
-- Always Encounter (Shield Exclusive): \#780 Drampa
-- Always Encounter (Event only): \#789 Cosmog
-- Always Encounter (Event only): \#790 Cosmoem
-- Always Encounter (Event only): \#791 Solgaleo
-- Always Encounter (Event only): \#792 Lunala
-- Always Encounter (Event only): \#800 Necrozma
-- Always Encounter (Event only): \#802 Marshadow
-- Always Encounter (Event only): \#807 Zeraora
-- Always Encounter (Event only): \#808 Meltan
-- Always Encounter (Event only): \#809 Melmetal
-- Always Encounter: \#810 Grookey
-- Always Encounter: \#813 Scorbunny
-- Always Encounter: \#816 Sobble
-- Always Encounter: \#144 GALARIAN ARTICUNO
-- Always Encounter: \#145 GALARIAN ZAPDOS
-- Always Encounter: \#146 GALARIAN MOLTRES
-- Always Encounter (Shield Exclusive): \#875 Eiscue
-- Always Encounter (Sword Exclusive): \#888 Zacian
-- Always Encounter (Shield Exclusive): \#889 Zamazenta
-- Always Encounter:Cubfu
-- Always Encounter: Urshifu
-- Always Encounter:Urshifu
-- Always Encounter:Zarude
-- Always Female Wild/Egg/Fossil Pokemon
-- Always Male Wild/Egg/Fossil Pokemon
-- Always Genderless Wild/Egg/Fossil Pokemon
-- Default Gender Wild/Egg/Fossil Pokemon
 
 </details>

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `907A0C5BB38C865F` | 1.1.0 | 1 | [cheats/907A0C5BB38C865F.txt](cheats/907A0C5BB38C865F.txt) |
+| `907A0C5BB38C865F` | ? | 1 | [cheats/907A0C5BB38C865F.txt](cheats/907A0C5BB38C865F.txt) |
 
 [← All games](../../README.md)
 
-## 907A0C5BB38C865F (v1.1.0)
+## 907A0C5BB38C865F
 
 <details><summary>1 cheats</summary>
 

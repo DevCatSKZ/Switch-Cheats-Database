@@ -1,6 +1,6 @@
-# Guilty Gear -Strive- Nintendo Switch Edition
+# Star Overdrive DEMO
 
-**Title ID:** `0100A6D0223CC000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/US
+**Title ID:** `0100A6D0223CC000` · **Publisher:** Plug In Digital
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

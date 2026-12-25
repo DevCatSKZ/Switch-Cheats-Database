@@ -4,14 +4,17 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `B8B5FF35383ACF57` | 3.5.0 | 4 | [cheats/B8B5FF35383ACF57.txt](cheats/B8B5FF35383ACF57.txt) |
 | `B09F83B9EF28C00D` | 3.2.0 | 97 | [cheats/B09F83B9EF28C00D.txt](cheats/B09F83B9EF28C00D.txt) |
 | `1318DD201757A788` | 3.1.0 | 148 | [cheats/1318DD201757A788.txt](cheats/1318DD201757A788.txt) |
 | `46205B7BD869E2E4` | 3.0.0 | 120 | [cheats/46205B7BD869E2E4.txt](cheats/46205B7BD869E2E4.txt) |
+| `2EEFBDB9786E1652` | 2.0.0 | 43 | [cheats/2EEFBDB9786E1652.txt](cheats/2EEFBDB9786E1652.txt) |
 | `C9A3DD7702075ECD` | 16.0.2 | 402 | [cheats/C9A3DD7702075ECD.txt](cheats/C9A3DD7702075ECD.txt) |
 | `D2FD97779381FB9A` | 16.0.2 | 106 | [cheats/D2FD97779381FB9A.txt](cheats/D2FD97779381FB9A.txt) |
 | `55D50CA1805E9C5B` | 16.0.1 | 144 | [cheats/55D50CA1805E9C5B.txt](cheats/55D50CA1805E9C5B.txt) |
 | `5F24EAE318FD8D55` | 16.0.0 | 94 | [cheats/5F24EAE318FD8D55.txt](cheats/5F24EAE318FD8D55.txt) |
 | `69B97948A0CFFC01` | 1.1.2 | 12 | [cheats/69B97948A0CFFC01.txt](cheats/69B97948A0CFFC01.txt) |
+| `6CDEC176EA1D12C5` | 1.1.1 | 72 | [cheats/6CDEC176EA1D12C5.txt](cheats/6CDEC176EA1D12C5.txt) |
 | `0100559011740000` | ? | 114 | [cheats/0100559011740000.txt](cheats/0100559011740000.txt) |
 | `06E8C0D56C46D968` | ? | 13 | [cheats/06E8C0D56C46D968.txt](cheats/06E8C0D56C46D968.txt) |
 | `11C9CE3F0676EEFD` | ? | 4 | [cheats/11C9CE3F0676EEFD.txt](cheats/11C9CE3F0676EEFD.txt) |
@@ -20,7 +23,6 @@
 | `23A75866BAA8B4D9` | ? | 23 | [cheats/23A75866BAA8B4D9.txt](cheats/23A75866BAA8B4D9.txt) |
 | `2A9587AC76FF076A` | ? | 106 | [cheats/2A9587AC76FF076A.txt](cheats/2A9587AC76FF076A.txt) |
 | `2D10BE721F63E813` | ? | 3 | [cheats/2D10BE721F63E813.txt](cheats/2D10BE721F63E813.txt) |
-| `2EEFBDB9786E1652` | ? | 43 | [cheats/2EEFBDB9786E1652.txt](cheats/2EEFBDB9786E1652.txt) |
 | `3003EF061E91DCB4` | ? | 4 | [cheats/3003EF061E91DCB4.txt](cheats/3003EF061E91DCB4.txt) |
 | `3149706DC5B33488` | ? | 4 | [cheats/3149706DC5B33488.txt](cheats/3149706DC5B33488.txt) |
 | `439FAC28A16F0BFA` | ? | 4 | [cheats/439FAC28A16F0BFA.txt](cheats/439FAC28A16F0BFA.txt) |
@@ -30,12 +32,10 @@
 | `54292A05C1FDF2E0` | ? | 97 | [cheats/54292A05C1FDF2E0.txt](cheats/54292A05C1FDF2E0.txt) |
 | `5CAC0323CCBC04BF` | ? | 18 | [cheats/5CAC0323CCBC04BF.txt](cheats/5CAC0323CCBC04BF.txt) |
 | `6CA850A07A3497DF` | ? | 4 | [cheats/6CA850A07A3497DF.txt](cheats/6CA850A07A3497DF.txt) |
-| `6CDEC176EA1D12C5` | ? | 72 | [cheats/6CDEC176EA1D12C5.txt](cheats/6CDEC176EA1D12C5.txt) |
 | `79D55D0394AC2820` | ? | 108 | [cheats/79D55D0394AC2820.txt](cheats/79D55D0394AC2820.txt) |
 | `9B50DDD970E50DD5` | ? | 80 | [cheats/9B50DDD970E50DD5.txt](cheats/9B50DDD970E50DD5.txt) |
 | `9D9DBB8329D039C4` | ? | 136 | [cheats/9D9DBB8329D039C4.txt](cheats/9D9DBB8329D039C4.txt) |
 | `B2B3E5B0115B6381` | ? | 69 | [cheats/B2B3E5B0115B6381.txt](cheats/B2B3E5B0115B6381.txt) |
-| `B8B5FF35383ACF57` | ? | 4 | [cheats/B8B5FF35383ACF57.txt](cheats/B8B5FF35383ACF57.txt) |
 | `D95BAAADDE3908EF` | ? | 16 | [cheats/D95BAAADDE3908EF.txt](cheats/D95BAAADDE3908EF.txt) |
 | `E99EAFB90EAE0C36` | ? | 4 | [cheats/E99EAFB90EAE0C36.txt](cheats/E99EAFB90EAE0C36.txt) |
 | `F7A7784E77202BE7` | ? | 1 | [cheats/F7A7784E77202BE7.txt](cheats/F7A7784E77202BE7.txt) |
@@ -43,6 +43,17 @@
 | `FB33A330870D348E` | ? | 4 | [cheats/FB33A330870D348E.txt](cheats/FB33A330870D348E.txt) |
 
 [← All games](../../README.md)
+
+## B8B5FF35383ACF57 (v3.5.0)
+
+<details><summary>4 cheats</summary>
+
+- Unlock 60 FPS Limit
+- Default 30 FPS Limit
+- (Hold L3) Game Speed x2
+- (Hold L3) Game Speed x2 (Hold L) SlowMo
+
+</details>
 
 ## B09F83B9EF28C00D (v3.2.0)
 
@@ -427,6 +438,56 @@
 - 1P RUN SPEED 1.75X
 - 1P RUN SPEED 1.5X
 - 1P RUN SPEED 1.25X
+
+</details>
+
+## 2EEFBDB9786E1652 (v2.0.0)
+
+<details><summary>43 cheats</summary>
+
+- Mini Jump MOD (Hold ZL+B)
+- Moonjump (press B)
+- Ammo 25
+- HP and Stamina
+- + Field Pouch all qty 100
+- (Hold L3) Game Speed x2
+- (Hold L3) Game Speed x2 (Hold L) SlowMo
+- Great Sword Charge Max
+- Long Sword Spirit Gauge Max (Red)
+- Dual Blades Demon Gauge Max
+- Gun Lance Shells Max
+- Switch Axe Gauge Max
+- Switch Axe Overcharge
+- Charge Blade Red Charged
+- Charge Blade Phials Max
+- Charge Blade Red Sword Never Expires
+- Charge Blade Red Shield Never Expires
+- PLUS+DOWN Refill Sharpness (White)
+- Sharpness Bar Max (White)
+- Sharpness Bar Halved
+- Sharpness Bar Min
+- HP Always Regen
+- HP Cap Max 300
+- HP Max 300
+- Max Stamina Cap 300
+- Max Stamina 300
+- MINUS+PLUS Instant Quest Clear
+- PLUS+UP Skip Quest Clear Countdown
+- 9999 Sec. Quest Clear Countdown Cap, PLUS+UP To End
+- MAX ATK (1300)
+- MAX DEF (2000)
+- 1p inf heath
+- 1p invicible
+- 1p invicible off
+- 1p hit kill
+- 1p run speed normal
+- 1p run speed 1.25x
+- 1p run speed 1.5x
+- 1p run speed 1.75x
+- dog speed normal
+- dog speed 1.25
+- dog speed 1.5
+- dog speed 1.75
 
 </details>
 
@@ -1223,6 +1284,85 @@
 
 </details>
 
+## 6CDEC176EA1D12C5 (v1.1.1)
+
+<details><summary>72 cheats</summary>
+
+- 1p inf health
+- 1p hit kill
+- 1p hit normal
+- 1p hit range
+- dog speed normal
+- dog speed 2x
+- dog speed3x
+- hit range does not affect graphic weapons
+- inf stamina
+- Ammo 25
+- HP and Stamina
+- Time
+- + Field Pouch all qty 100
+- Pouch first item barrel bomb
+- L Create items in pouch from first item
+- R Copy last slot item to first slot
+- Rstick clear pouch
+- Item box item one qty 500
+- Pouch first item qty 500
+- infinite wirebug use
+- Max HP & Stamina
+- ∞ Health
+- ∞ Stamina
+- ∞ wirebug Hook
+- ∞ Field Pouch items & Ammo x100
+- 25 Bullets in CrossBow
+- 1 Hit kill
+- 1 Hit normal
+- Dog Speed 2x
+- Dog Speed Normal
+- inf Time
+- 1st ItemBox x500
+- Restock Pouch Items
+- 1st Pouch item x500
+- Barrel Bomb \#1 in Pouch
+- hit range x1.5 does not affect graphics
+- hit range normal
+- Kamura Pts
+- Money
+- 1p run speed
+- 1p run normal
+- AirWalk ZR+B
+- Mini Jump MOD (Hold ZL)
+- Moonjump (press B)
+- enemy atk 0
+- enemy atk off
+- atk multiplier x2
+- atk multiplier x4
+- atk multiplier x8
+- atk multiplier x16
+- atk multiplier x24
+- atk multiplier x31
+- atk multiplier off
+- inf sharpness
+- inf sharpness off
+- inf item pouch
+- inf item pouch off
+- +500 if deposited in an storage box
+- +5000 if deposited in an storage box
+- deposited in an storage box off
+- MAX ATK (1300)
+- MAX DEF (2000)
+- MINUS+PLUS Instant Quest Complete
+- PLUS+UP Skip Quest Clear Time
+- Playtime 0
+- Hunted/Captured All Max
+- GuildCard/Weapon Usage All MAX
+- GuildCard/Quest All
+- GuildCard/Slain Captured
+- ItemBox All Items x500
+- 1p run speed
+- 1p run normal
+
+</details>
+
 ## 0100559011740000
 
 <details><summary>114 cheats</summary>
@@ -1578,56 +1718,6 @@
 - 1p hit kill
 - 1p inf health
 - 1p hit rangue 31x
-
-</details>
-
-## 2EEFBDB9786E1652
-
-<details><summary>43 cheats</summary>
-
-- Mini Jump MOD (Hold ZL+B)
-- Moonjump (press B)
-- Ammo 25
-- HP and Stamina
-- + Field Pouch all qty 100
-- (Hold L3) Game Speed x2
-- (Hold L3) Game Speed x2 (Hold L) SlowMo
-- Great Sword Charge Max
-- Long Sword Spirit Gauge Max (Red)
-- Dual Blades Demon Gauge Max
-- Gun Lance Shells Max
-- Switch Axe Gauge Max
-- Switch Axe Overcharge
-- Charge Blade Red Charged
-- Charge Blade Phials Max
-- Charge Blade Red Sword Never Expires
-- Charge Blade Red Shield Never Expires
-- PLUS+DOWN Refill Sharpness (White)
-- Sharpness Bar Max (White)
-- Sharpness Bar Halved
-- Sharpness Bar Min
-- HP Always Regen
-- HP Cap Max 300
-- HP Max 300
-- Max Stamina Cap 300
-- Max Stamina 300
-- MINUS+PLUS Instant Quest Clear
-- PLUS+UP Skip Quest Clear Countdown
-- 9999 Sec. Quest Clear Countdown Cap, PLUS+UP To End
-- MAX ATK (1300)
-- MAX DEF (2000)
-- 1p inf heath
-- 1p invicible
-- 1p invicible off
-- 1p hit kill
-- 1p run speed normal
-- 1p run speed 1.25x
-- 1p run speed 1.5x
-- 1p run speed 1.75x
-- dog speed normal
-- dog speed 1.25
-- dog speed 1.5
-- dog speed 1.75
 
 </details>
 
@@ -2087,85 +2177,6 @@
 
 </details>
 
-## 6CDEC176EA1D12C5
-
-<details><summary>72 cheats</summary>
-
-- 1p inf health
-- 1p hit kill
-- 1p hit normal
-- 1p hit range
-- dog speed normal
-- dog speed 2x
-- dog speed3x
-- hit range does not affect graphic weapons
-- inf stamina
-- Ammo 25
-- HP and Stamina
-- Time
-- + Field Pouch all qty 100
-- Pouch first item barrel bomb
-- L Create items in pouch from first item
-- R Copy last slot item to first slot
-- Rstick clear pouch
-- Item box item one qty 500
-- Pouch first item qty 500
-- infinite wirebug use
-- Max HP & Stamina
-- ∞ Health
-- ∞ Stamina
-- ∞ wirebug Hook
-- ∞ Field Pouch items & Ammo x100
-- 25 Bullets in CrossBow
-- 1 Hit kill
-- 1 Hit normal
-- Dog Speed 2x
-- Dog Speed Normal
-- inf Time
-- 1st ItemBox x500
-- Restock Pouch Items
-- 1st Pouch item x500
-- Barrel Bomb \#1 in Pouch
-- hit range x1.5 does not affect graphics
-- hit range normal
-- Kamura Pts
-- Money
-- 1p run speed
-- 1p run normal
-- AirWalk ZR+B
-- Mini Jump MOD (Hold ZL)
-- Moonjump (press B)
-- enemy atk 0
-- enemy atk off
-- atk multiplier x2
-- atk multiplier x4
-- atk multiplier x8
-- atk multiplier x16
-- atk multiplier x24
-- atk multiplier x31
-- atk multiplier off
-- inf sharpness
-- inf sharpness off
-- inf item pouch
-- inf item pouch off
-- +500 if deposited in an storage box
-- +5000 if deposited in an storage box
-- deposited in an storage box off
-- MAX ATK (1300)
-- MAX DEF (2000)
-- MINUS+PLUS Instant Quest Complete
-- PLUS+UP Skip Quest Clear Time
-- Playtime 0
-- Hunted/Captured All Max
-- GuildCard/Weapon Usage All MAX
-- GuildCard/Quest All
-- GuildCard/Slain Captured
-- ItemBox All Items x500
-- 1p run speed
-- 1p run normal
-
-</details>
-
 ## 79D55D0394AC2820
 
 <details><summary>108 cheats</summary>
@@ -2584,17 +2595,6 @@
 - Have Press L3+R3 Mission Complete Disable
 - Have Inf Lottery
 - Have Inf Lottery Disable
-
-</details>
-
-## B8B5FF35383ACF57
-
-<details><summary>4 cheats</summary>
-
-- Unlock 60 FPS Limit
-- Default 30 FPS Limit
-- (Hold L3) Game Speed x2
-- (Hold L3) Game Speed x2 (Hold L) SlowMo
 
 </details>
 

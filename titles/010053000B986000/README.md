@@ -4,22 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `314920E043074742` | 1.1.0 | 4 | [cheats/314920E043074742.txt](cheats/314920E043074742.txt) |
 | `90B2CBD13A1F4249` | 1.0.3 | 5 | [cheats/90B2CBD13A1F4249.txt](cheats/90B2CBD13A1F4249.txt) |
 | `2E690A37BE3BB244` | ? | 1 | [cheats/2E690A37BE3BB244.txt](cheats/2E690A37BE3BB244.txt) |
+| `314920E043074742` | ? | 4 | [cheats/314920E043074742.txt](cheats/314920E043074742.txt) |
 
 [← All games](../../README.md)
-
-## 314920E043074742 (v1.1.0)
-
-<details><summary>4 cheats</summary>
-
-- Infinite Health
-- 99999999 Money
-- 99999999 Experience
-- Infinite Nitro
-
-</details>
 
 ## 90B2CBD13A1F4249 (v1.0.3)
 
@@ -38,5 +27,16 @@
 <details><summary>1 cheats</summary>
 
 - Money
+
+</details>
+
+## 314920E043074742
+
+<details><summary>4 cheats</summary>
+
+- Infinite Health
+- 99999999 Money
+- 99999999 Experience
+- Infinite Nitro
 
 </details>

@@ -1,6 +1,6 @@
 # Professor Layton and the New World of Steam
 
-**Title ID:** `01007E301AA90000` · **Publisher:** LEVEL5 · **Region:** AU/EU/HK/JP/US
+**Title ID:** `01007E301AA90000` · **Publisher:** LEVEL5 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

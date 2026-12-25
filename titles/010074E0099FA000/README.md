@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `00A4A69C29C73B42` | 1.1.0 | 18 | [cheats/00A4A69C29C73B42.txt](cheats/00A4A69C29C73B42.txt) |
+| `00A4A69C29C73B42` | ? | 18 | [cheats/00A4A69C29C73B42.txt](cheats/00A4A69C29C73B42.txt) |
 
 [← All games](../../README.md)
 
-## 00A4A69C29C73B42 (v1.1.0)
+## 00A4A69C29C73B42
 
 <details><summary>18 cheats</summary>
 

@@ -7,7 +7,7 @@
 | `F77F1559371C0EC6` | 2.1.0 | 152 | [cheats/F77F1559371C0EC6.txt](cheats/F77F1559371C0EC6.txt) |
 | `D007651BC7C6A51E` | 2.0.2 | 174 | [cheats/D007651BC7C6A51E.txt](cheats/D007651BC7C6A51E.txt) |
 | `E3938FA78579C1CA` | 2.0.2 | 27 | [cheats/E3938FA78579C1CA.txt](cheats/E3938FA78579C1CA.txt) |
-| `6D34A75DBB68D4FB` | 1.12.0 | 1 | [cheats/6D34A75DBB68D4FB.txt](cheats/6D34A75DBB68D4FB.txt) |
+| `6D34A75DBB68D4FB` | 2.0.0 | 1 | [cheats/6D34A75DBB68D4FB.txt](cheats/6D34A75DBB68D4FB.txt) |
 | `5087AF2917D85858` | ? | 29 | [cheats/5087AF2917D85858.txt](cheats/5087AF2917D85858.txt) |
 
 [← All games](../../README.md)
@@ -386,7 +386,7 @@
 
 </details>
 
-## 6D34A75DBB68D4FB (v1.12.0)
+## 6D34A75DBB68D4FB (v2.0.0)
 
 <details><summary>1 cheats</summary>
 

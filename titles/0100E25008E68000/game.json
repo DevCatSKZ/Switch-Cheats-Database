@@ -6,39 +6,6 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "981A2D07E0947446",
-   "version": "1.4.0",
-   "cheats": 15,
-   "credits": null,
-   "names": [
-    "Max Inf Money on",
-    "Freeze SkillPoints on",
-    "Inf Endurance On",
-    "Inf Stamina On",
-    "Mission Reward EXP Booster on",
-    "Farm Upgrade cost gold only on",
-    "Unlock Inv.Slot for free on",
-    "Unlock Inv.Slot for free off",
-    "Farm Upgrade cost gold only off",
-    "Inf Stamina Off",
-    "Mission Reward EXP Booster off",
-    "Hold ZL when split Items to get 999",
-    "Freeze SkillPoints off",
-    "Max Inf Money off",
-    "Inf Endurance Off"
-   ]
-  },
-  {
-   "id": "5A8D16ACE656D54B",
-   "version": "1.2.0",
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Max Inf Money off",
-    "Max Inf Money on"
-   ]
-  },
-  {
    "id": "0F91DA8517FF2C47",
    "version": "1.0.7",
    "cheats": 12,
@@ -128,6 +95,16 @@
    ]
   },
   {
+   "id": "5A8D16ACE656D54B",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Max Inf Money off",
+    "Max Inf Money on"
+   ]
+  },
+  {
    "id": "2BF861EB8A9D184A",
    "version": null,
    "cheats": 10,
@@ -143,6 +120,29 @@
     "810p Overall Resolution",
     "900p Overall Resolution",
     "1080p Overall Resolution (Docked's Default)"
+   ]
+  },
+  {
+   "id": "981A2D07E0947446",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Max Inf Money on",
+    "Freeze SkillPoints on",
+    "Inf Endurance On",
+    "Inf Stamina On",
+    "Mission Reward EXP Booster on",
+    "Farm Upgrade cost gold only on",
+    "Unlock Inv.Slot for free on",
+    "Unlock Inv.Slot for free off",
+    "Farm Upgrade cost gold only off",
+    "Inf Stamina Off",
+    "Mission Reward EXP Booster off",
+    "Hold ZL when split Items to get 999",
+    "Freeze SkillPoints off",
+    "Max Inf Money off",
+    "Inf Endurance Off"
    ]
   }
  ]

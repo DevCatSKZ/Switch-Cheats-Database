@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0988BA5931F79147` | 1.14.0 | 2 | [cheats/0988BA5931F79147.txt](cheats/0988BA5931F79147.txt) |
+| `0988BA5931F79147` | ? | 2 | [cheats/0988BA5931F79147.txt](cheats/0988BA5931F79147.txt) |
 | `378A61255CA26C4E` | ? | 4 | [cheats/378A61255CA26C4E.txt](cheats/378A61255CA26C4E.txt) |
 
 [← All games](../../README.md)
 
-## 0988BA5931F79147 (v1.14.0)
+## 0988BA5931F79147
 
 <details><summary>2 cheats</summary>
 

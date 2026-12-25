@@ -4,12 +4,108 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `B899412D980F0B44` | 1.1.0 | 117 | [cheats/B899412D980F0B44.txt](cheats/B899412D980F0B44.txt) |
 | `7F59549F6E792936` | 1.0.1 | 89 | [cheats/7F59549F6E792936.txt](cheats/7F59549F6E792936.txt) |
+| `B899412D980F0B44` | 1.0.0 | 117 | [cheats/B899412D980F0B44.txt](cheats/B899412D980F0B44.txt) |
 
 [← All games](../../README.md)
 
-## B899412D980F0B44 (v1.1.0)
+## 7F59549F6E792936 (v1.0.1)
+
+<details><summary>89 cheats</summary>
+
+- Master Code
+- Money Max
+- HP MAX(Changed)
+- One Hit Kill(while pressing ZL)
+- ATB MAX(increase)
+- Exp Rate x2
+- Exp Rate x3
+- Exp Rate x4
+- Exp Rate x5
+- Exp Rate x10
+- Exp Rate x100
+- Exp Rate x1000
+- Exp Rate x10000
+- Not reduced by magic use
+- Not reduced by item use
+- No Encount (While Pressing ZL Immediate Encount)
+- 100% Item Drop
+- Item Drop (common)
+- Item Drop (UnCommon)
+- Item Drop (Rare)
+- Item Drop (UltraRare)
+- 100% Card Drop
+- AP 255 gained in battle
+- G.F. LV MAX (After Battle)
+- G.F. Exp x2
+- G.F. Exp x4
+- G.F. Exp x8
+- G.F. Exp x32
+- G.F. Exp x128
+- Card All 100
+- Item All(Select item while pressing L3+R3)
+- G.F. All
+- Immediate escape possible
+- Save Anywhere (Not recommended)
+- Master Code
+- master
+- Money Max
+- Money Max off
+- HP MAX(Changed)
+- HP MAX(Changed) off
+- One Hit Kill(while pressing ZL)
+- One Hit Kill(while pressing ZL) original
+- One Hit Kill(while pressing ZL) off
+- ATB MAX(increase)
+- ATB MAX(increase) off
+- Exp Rate x2
+- Exp Rate off
+- Exp Rate x3
+- Exp Rate x4
+- Exp Rate x5
+- Exp Rate x10
+- Exp Rate x100
+- Exp Rate x1000
+- Exp Rate x10000
+- Not reduced by magic use
+- Not reduced by magic use off
+- Not reduced by item use
+- Not reduced by item use off
+- No Encount (While Pressing ZL Immediate Encount)
+- No Encount (While Pressing ZL Immediate Encount) off
+- 100Item Drop
+- 100Item Drop off
+- Item Drop (common)
+- Item Drop hack off
+- Item Drop (UnCommon)
+- Item Drop (Rare)
+- Item Drop (UltraRare)
+- 100% card drop
+- 100 ard drop off
+- AP 255 gained in battle
+- AP 255 gained in battle off
+- G.F. LV MAX (After Battle)
+- G.F. LV MAX (After Battle) off
+- G.F. Exp x2
+- G.F. Exp x off
+- G.F. Exp x4
+- G.F. Exp x8
+- G.F. Exp x32
+- G.F. Exp x128
+- Card All 100
+- Card All 100 off
+- Item All(Select item while pressing L3+R3)
+- Item All(Select item while pressing L3+R3) off
+- G.F. All
+- G.F. All off
+- Immediate escape possible
+- Immediate escape possible off
+- Save Anywhere (Not recommended)
+- Save Anywhere (Not recommended) off
+
+</details>
+
+## B899412D980F0B44 (v1.0.0)
 
 <details><summary>117 cheats</summary>
 
@@ -130,101 +226,5 @@
 - x EXP x
 - x LVL UP x
 - x ITEM SLOT x
-
-</details>
-
-## 7F59549F6E792936 (v1.0.1)
-
-<details><summary>89 cheats</summary>
-
-- Master Code
-- Money Max
-- HP MAX(Changed)
-- One Hit Kill(while pressing ZL)
-- ATB MAX(increase)
-- Exp Rate x2
-- Exp Rate x3
-- Exp Rate x4
-- Exp Rate x5
-- Exp Rate x10
-- Exp Rate x100
-- Exp Rate x1000
-- Exp Rate x10000
-- Not reduced by magic use
-- Not reduced by item use
-- No Encount (While Pressing ZL Immediate Encount)
-- 100% Item Drop
-- Item Drop (common)
-- Item Drop (UnCommon)
-- Item Drop (Rare)
-- Item Drop (UltraRare)
-- 100% Card Drop
-- AP 255 gained in battle
-- G.F. LV MAX (After Battle)
-- G.F. Exp x2
-- G.F. Exp x4
-- G.F. Exp x8
-- G.F. Exp x32
-- G.F. Exp x128
-- Card All 100
-- Item All(Select item while pressing L3+R3)
-- G.F. All
-- Immediate escape possible
-- Save Anywhere (Not recommended)
-- Master Code
-- master
-- Money Max
-- Money Max off
-- HP MAX(Changed)
-- HP MAX(Changed) off
-- One Hit Kill(while pressing ZL)
-- One Hit Kill(while pressing ZL) original
-- One Hit Kill(while pressing ZL) off
-- ATB MAX(increase)
-- ATB MAX(increase) off
-- Exp Rate x2
-- Exp Rate off
-- Exp Rate x3
-- Exp Rate x4
-- Exp Rate x5
-- Exp Rate x10
-- Exp Rate x100
-- Exp Rate x1000
-- Exp Rate x10000
-- Not reduced by magic use
-- Not reduced by magic use off
-- Not reduced by item use
-- Not reduced by item use off
-- No Encount (While Pressing ZL Immediate Encount)
-- No Encount (While Pressing ZL Immediate Encount) off
-- 100Item Drop
-- 100Item Drop off
-- Item Drop (common)
-- Item Drop hack off
-- Item Drop (UnCommon)
-- Item Drop (Rare)
-- Item Drop (UltraRare)
-- 100% card drop
-- 100 ard drop off
-- AP 255 gained in battle
-- AP 255 gained in battle off
-- G.F. LV MAX (After Battle)
-- G.F. LV MAX (After Battle) off
-- G.F. Exp x2
-- G.F. Exp x off
-- G.F. Exp x4
-- G.F. Exp x8
-- G.F. Exp x32
-- G.F. Exp x128
-- Card All 100
-- Card All 100 off
-- Item All(Select item while pressing L3+R3)
-- Item All(Select item while pressing L3+R3) off
-- G.F. All
-- G.F. All off
-- Immediate escape possible
-- Immediate escape possible off
-- Save Anywhere (Not recommended)
-- Save Anywhere (Not recommended) off
 
 </details>

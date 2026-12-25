@@ -6,18 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "603713F56498A749",
-   "version": "1.1.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "No Damage on",
-    "buy/sell to get max info money on",
-    "buy/sell to get max info money off",
-    "No Damage off"
-   ]
-  },
-  {
    "id": "06A06F7F844B3048",
    "version": null,
    "cheats": 15,
@@ -51,6 +39,18 @@
     "No Death",
     "No Damage off",
     "No Damage on"
+   ]
+  },
+  {
+   "id": "603713F56498A749",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "No Damage on",
+    "buy/sell to get max info money on",
+    "buy/sell to get max info money off",
+    "No Damage off"
    ]
   }
  ]

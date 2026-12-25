@@ -1,4 +1,4 @@
-# Isekai Rondo - Nintendo Switch 2 Edition
+# Isekai Rondo
 
 **Title ID:** `010004B01C3E8000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
 

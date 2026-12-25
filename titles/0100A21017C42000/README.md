@@ -4,36 +4,26 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `E4F2410588417D4A` | 1.0.74.3 | 6 | [cheats/E4F2410588417D4A.txt](cheats/E4F2410588417D4A.txt) |
+| `01CBDFDED43B80F5` | 1.0.103.9 | 17 | [cheats/01CBDFDED43B80F5.txt](cheats/01CBDFDED43B80F5.txt) |
 | `3980F76403AE4CF2` | 1.0.101.1 | 16 | [cheats/3980F76403AE4CF2.txt](cheats/3980F76403AE4CF2.txt) |
-| `01CBDFDED43B80F5` | ? | 17 | [cheats/01CBDFDED43B80F5.txt](cheats/01CBDFDED43B80F5.txt) |
-| `E4F2410588417D4A` | ? | 6 | [cheats/E4F2410588417D4A.txt](cheats/E4F2410588417D4A.txt) |
 
 [← All games](../../README.md)
 
-## 3980F76403AE4CF2 (v1.0.101.1)
+## E4F2410588417D4A (v1.0.74.3)
 
-<details><summary>16 cheats</summary>
+<details><summary>6 cheats</summary>
 
-- ported from ZiT
--  Moon Jump
+- Moon Jump
 - Inf Heart
 - Max ATK
 - Max MSG
 - Max DEF
 - Max Heart
-- ported from ZiT end
-- +menu hacks
-- qty 1
-- coins 1000 10000
-- Off enable
-- +menu hacks end
--  shell health full when hit
-- Y fill energy
-- ZR attack dont use energy
 
 </details>
 
-## 01CBDFDED43B80F5
+## 01CBDFDED43B80F5 (v1.0.103.9)
 
 <details><summary>17 cheats</summary>
 
@@ -57,15 +47,25 @@
 
 </details>
 
-## E4F2410588417D4A
+## 3980F76403AE4CF2 (v1.0.101.1)
 
-<details><summary>6 cheats</summary>
+<details><summary>16 cheats</summary>
 
-- Moon Jump
+- ported from ZiT
+-  Moon Jump
 - Inf Heart
 - Max ATK
 - Max MSG
 - Max DEF
 - Max Heart
+- ported from ZiT end
+- +menu hacks
+- qty 1
+- coins 1000 10000
+- Off enable
+- +menu hacks end
+-  shell health full when hit
+- Y fill energy
+- ZR attack dont use energy
 
 </details>

@@ -79,53 +79,8 @@
    ]
   },
   {
-   "id": "B3F271EF130A5338",
-   "version": "1.0.1",
-   "cheats": 15,
-   "credits": "Eiffel2018",
-   "names": [
-    "Restore Code (Use after unchecking any cheats below)",
-    "№ 1. HP gauge does not decrease",
-    "№ 2. 5x Attack Damage",
-    "№ 3. When shopping, inventory remains the same",
-    "№ 4. When shopping, money is not reduced",
-    "№ 5. Infinite Acquire Skill Points",
-    "№ 6. EXP 4x",
-    "№ 7. Hidden Sword Gauge / Substitution Gauge Instant Max",
-    "№ 8. Spells casting does not consume Gem",
-    "№ 9. Affinity Gauge always Max",
-    "№10. No materials or money are required to exchange skills",
-    "№11. When exchange skills, money is not reduced",
-    "№12. Item does not decrease",
-    "№13. Ignore material requirements when strengthening sword equipment",
-    "№ 5. Infinite Acquire Skill Points"
-   ]
-  },
-  {
-   "id": "0F09DF1B3AA9E3FD",
-   "version": null,
-   "cheats": 14,
-   "credits": "Crypy45",
-   "names": [
-    "Restore Code (Use after unchecking any cheats below)",
-    "№ 1. HP gauge does not decrease",
-    "№ 2. 5x Attack Damage",
-    "№ 3. When shopping, inventory remains the same",
-    "№ 4. When shopping, money is not reduced",
-    "№ 5. Infinite Acquire Skill Points",
-    "№ 6. EXP 4x",
-    "№ 7. Hidden Sword Gauge / Substitution Gauge Instant Max",
-    "№ 8. Spells casting does not consume Gem",
-    "№ 9. Affinity Gauge always Max",
-    "№10. No materials or money are required to exchange skills",
-    "№11. When exchange skills, money is not reduced",
-    "№12. Item does not decrease",
-    "№13. Ignore material requirements when strengthening sword equipment"
-   ]
-  },
-  {
    "id": "FBF410FC5DD41876",
-   "version": null,
+   "version": "1.1.4",
    "cheats": 26,
    "credits": "Narem12",
    "names": [
@@ -155,6 +110,51 @@
     "№11. When exchange skills, money is not reduced",
     "№12. Item does not decrease",
     "№13. Ignore material requirements when strengthening sword equipment"
+   ]
+  },
+  {
+   "id": "0F09DF1B3AA9E3FD",
+   "version": "1.1.3",
+   "cheats": 14,
+   "credits": "Crypy45",
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. HP gauge does not decrease",
+    "№ 2. 5x Attack Damage",
+    "№ 3. When shopping, inventory remains the same",
+    "№ 4. When shopping, money is not reduced",
+    "№ 5. Infinite Acquire Skill Points",
+    "№ 6. EXP 4x",
+    "№ 7. Hidden Sword Gauge / Substitution Gauge Instant Max",
+    "№ 8. Spells casting does not consume Gem",
+    "№ 9. Affinity Gauge always Max",
+    "№10. No materials or money are required to exchange skills",
+    "№11. When exchange skills, money is not reduced",
+    "№12. Item does not decrease",
+    "№13. Ignore material requirements when strengthening sword equipment"
+   ]
+  },
+  {
+   "id": "B3F271EF130A5338",
+   "version": "1.0.1",
+   "cheats": 15,
+   "credits": "Eiffel2018",
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. HP gauge does not decrease",
+    "№ 2. 5x Attack Damage",
+    "№ 3. When shopping, inventory remains the same",
+    "№ 4. When shopping, money is not reduced",
+    "№ 5. Infinite Acquire Skill Points",
+    "№ 6. EXP 4x",
+    "№ 7. Hidden Sword Gauge / Substitution Gauge Instant Max",
+    "№ 8. Spells casting does not consume Gem",
+    "№ 9. Affinity Gauge always Max",
+    "№10. No materials or money are required to exchange skills",
+    "№11. When exchange skills, money is not reduced",
+    "№12. Item does not decrease",
+    "№13. Ignore material requirements when strengthening sword equipment",
+    "№ 5. Infinite Acquire Skill Points"
    ]
   }
  ]

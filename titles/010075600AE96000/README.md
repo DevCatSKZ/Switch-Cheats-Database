@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `48BCB6087DCA2090` | 1.1.0 | 1 | [cheats/48BCB6087DCA2090.txt](cheats/48BCB6087DCA2090.txt) |
+| `48BCB6087DCA2090` | 1.0 | 1 | [cheats/48BCB6087DCA2090.txt](cheats/48BCB6087DCA2090.txt) |
 
 [← All games](../../README.md)
 
-## 48BCB6087DCA2090 (v1.1.0)
+## 48BCB6087DCA2090 (v1.0)
 
 <details><summary>1 cheats</summary>
 

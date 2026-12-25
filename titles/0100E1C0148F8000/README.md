@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `77C053D779EE97F6` | ? | 95 | [cheats/77C053D779EE97F6.txt](cheats/77C053D779EE97F6.txt) |
+| `77C053D779EE97F6` | 1.0.2 | 95 | [cheats/77C053D779EE97F6.txt](cheats/77C053D779EE97F6.txt) |
 | `A1D76BDCE142B968` | ? | 4 | [cheats/A1D76BDCE142B968.txt](cheats/A1D76BDCE142B968.txt) |
 
 [← All games](../../README.md)
 
-## 77C053D779EE97F6
+## 77C053D779EE97F6 (v1.0.2)
 
 <details><summary>95 cheats</summary>
 

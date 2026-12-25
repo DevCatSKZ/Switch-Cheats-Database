@@ -4,22 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `603713F56498A749` | 1.1.0 | 4 | [cheats/603713F56498A749.txt](cheats/603713F56498A749.txt) |
 | `06A06F7F844B3048` | ? | 15 | [cheats/06A06F7F844B3048.txt](cheats/06A06F7F844B3048.txt) |
 | `39E84E8CA98F7445` | ? | 5 | [cheats/39E84E8CA98F7445.txt](cheats/39E84E8CA98F7445.txt) |
+| `603713F56498A749` | ? | 4 | [cheats/603713F56498A749.txt](cheats/603713F56498A749.txt) |
 
 [← All games](../../README.md)
-
-## 603713F56498A749 (v1.1.0)
-
-<details><summary>4 cheats</summary>
-
-- No Damage on
-- buy/sell to get max info money on
-- buy/sell to get max info money off
-- No Damage off
-
-</details>
 
 ## 06A06F7F844B3048
 
@@ -52,5 +41,16 @@
 - No Death
 - No Damage off
 - No Damage on
+
+</details>
+
+## 603713F56498A749
+
+<details><summary>4 cheats</summary>
+
+- No Damage on
+- buy/sell to get max info money on
+- buy/sell to get max info money off
+- No Damage off
 
 </details>

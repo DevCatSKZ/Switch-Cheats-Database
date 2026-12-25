@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2D05E2FC4BED8CF5` | 1.1.0 | 3 | [cheats/2D05E2FC4BED8CF5.txt](cheats/2D05E2FC4BED8CF5.txt) |
+| `2D05E2FC4BED8CF5` | ? | 3 | [cheats/2D05E2FC4BED8CF5.txt](cheats/2D05E2FC4BED8CF5.txt) |
 
 [← All games](../../README.md)
 
-## 2D05E2FC4BED8CF5 (v1.1.0)
+## 2D05E2FC4BED8CF5
 
 <details><summary>3 cheats</summary>
 

@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `8A39E660F956BB00` | 1.0.3 | 88 | [cheats/8A39E660F956BB00.txt](cheats/8A39E660F956BB00.txt) |
+| `8A39E660F956BB00` | 1.0.4 | 88 | [cheats/8A39E660F956BB00.txt](cheats/8A39E660F956BB00.txt) |
 | `FF114A09D935BE7A` | 1.0.2 | 3 | [cheats/FF114A09D935BE7A.txt](cheats/FF114A09D935BE7A.txt) |
 | `AB09E78CDFEC6E08` | ? | 1 | [cheats/AB09E78CDFEC6E08.txt](cheats/AB09E78CDFEC6E08.txt) |
 
 [← All games](../../README.md)
 
-## 8A39E660F956BB00 (v1.0.3)
+## 8A39E660F956BB00 (v1.0.4)
 
 <details><summary>88 cheats</summary>
 

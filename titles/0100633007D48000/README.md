@@ -1,4 +1,4 @@
-# Hollow Knight – Nintendo Switch 2 Edition
+# Hollow Knight
 
 **Title ID:** `0100633007D48000` · **Publisher:** Team Cherry · **Region:** AU/EU/JP/KR/US
 

@@ -1,13 +1,13 @@
 {
  "id": "01003BC0000A0000",
- "name": "Splatoon™ 2 + Nintendo Switch Online Individual Membership (12 Months)",
+ "name": "Splatoon™ 2",
  "publisher": "Nintendo",
- "released": "20190319",
+ "released": "20170721",
  "regions": "AU/HK/KR/US",
  "builds": [
   {
    "id": "1729DD426870976B",
-   "version": null,
+   "version": "5.5.0",
    "cheats": 5,
    "credits": null,
    "names": [

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `5F7A2866D8E20BBA` | ? | 101 | [cheats/5F7A2866D8E20BBA.txt](cheats/5F7A2866D8E20BBA.txt) |
+| `5F7A2866D8E20BBA` | 1.0.0 | 101 | [cheats/5F7A2866D8E20BBA.txt](cheats/5F7A2866D8E20BBA.txt) |
 
 [← All games](../../README.md)
 
-## 5F7A2866D8E20BBA
+## 5F7A2866D8E20BBA (v1.0.0)
 
 <details><summary>101 cheats</summary>
 

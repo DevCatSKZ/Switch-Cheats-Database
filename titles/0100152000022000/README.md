@@ -5,17 +5,17 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `FE941ED5BA14BE5D` | 3.0.5 | 36 | [cheats/FE941ED5BA14BE5D.txt](cheats/FE941ED5BA14BE5D.txt) |
+| `2452C49BC26EC159` | 3.0.4 | 5 | [cheats/2452C49BC26EC159.txt](cheats/2452C49BC26EC159.txt) |
 | `9EF5CAA2D5B933C7` | 3.0.1 | 28 | [cheats/9EF5CAA2D5B933C7.txt](cheats/9EF5CAA2D5B933C7.txt) |
 | `4B7A0BB5AE57E627` | 2.4.0 | 27 | [cheats/4B7A0BB5AE57E627.txt](cheats/4B7A0BB5AE57E627.txt) |
 | `13296B64DFA7A131` | 2.3.0 | 15 | [cheats/13296B64DFA7A131.txt](cheats/13296B64DFA7A131.txt) |
 | `BDA8F5E6A0F87F36` | 2.1.0 | 8 | [cheats/BDA8F5E6A0F87F36.txt](cheats/BDA8F5E6A0F87F36.txt) |
 | `937E57FF64D21ECD` | 2.0.0 | 27 | [cheats/937E57FF64D21ECD.txt](cheats/937E57FF64D21ECD.txt) |
-| `96DFD1769E560C27` | 1.8.0 | 4 | [cheats/96DFD1769E560C27.txt](cheats/96DFD1769E560C27.txt) |
 | `4792ABA465F04534` | 1.7.2 | 10 | [cheats/4792ABA465F04534.txt](cheats/4792ABA465F04534.txt) |
 | `FE1B230800D4933C` | 1.7.1 | 73 | [cheats/FE1B230800D4933C.txt](cheats/FE1B230800D4933C.txt) |
-| `1CD9216A21737FB4` | 1.5.0 | 2 | [cheats/1CD9216A21737FB4.txt](cheats/1CD9216A21737FB4.txt) |
+| `96DFD1769E560C27` | 1.7.0 | 4 | [cheats/96DFD1769E560C27.txt](cheats/96DFD1769E560C27.txt) |
+| `1CD9216A21737FB4` | 1.4.0 | 2 | [cheats/1CD9216A21737FB4.txt](cheats/1CD9216A21737FB4.txt) |
 | `068615923F4D3887` | ? | 3 | [cheats/068615923F4D3887.txt](cheats/068615923F4D3887.txt) |
-| `2452C49BC26EC159` | ? | 5 | [cheats/2452C49BC26EC159.txt](cheats/2452C49BC26EC159.txt) |
 | `2C336A9BCF79C304` | ? | 5 | [cheats/2C336A9BCF79C304.txt](cheats/2C336A9BCF79C304.txt) |
 | `381F6BF6894F3C33` | ? | 11 | [cheats/381F6BF6894F3C33.txt](cheats/381F6BF6894F3C33.txt) |
 | `60C8343AFBA2588F` | ? | 8 | [cheats/60C8343AFBA2588F.txt](cheats/60C8343AFBA2588F.txt) |
@@ -66,6 +66,18 @@ Credits: Mike35
 - Press R-STICK P1 Squished
 - Press L-STICK P1 Wing Deployement
 - Press R-STICK P1 Ghost Mode
+
+</details>
+
+## 2452C49BC26EC159 (v3.0.4)
+
+<details><summary>5 cheats</summary>
+
+- 3-4 player 60 FPS
+- 3-4 player 30 FPS (Default)
+- 25-100% DRS
+- 50-100% DRS
+- 75-100% DRS (Default)
 
 </details>
 
@@ -219,17 +231,6 @@ Credits: Marioking99 "Bubba" (Legendary MKDS hacker)
 
 </details>
 
-## 96DFD1769E560C27 (v1.8.0)
-
-<details><summary>4 cheats</summary>
-
-- Unlock Gold Mario
-- Unlock All Parts
-- Unlock All Parts
-- Unlock Gold Mario
-
-</details>
-
 ## 4792ABA465F04534 (v1.7.2)
 
 <details><summary>10 cheats</summary>
@@ -327,7 +328,18 @@ Credits: Marioking99 "Bubba" (Legendary MKDS hacker)
 
 </details>
 
-## 1CD9216A21737FB4 (v1.5.0)
+## 96DFD1769E560C27 (v1.7.0)
+
+<details><summary>4 cheats</summary>
+
+- Unlock Gold Mario
+- Unlock All Parts
+- Unlock All Parts
+- Unlock Gold Mario
+
+</details>
+
+## 1CD9216A21737FB4 (v1.4.0)
 
 Credits: 2 codes / Mario Kart 8 Deluxe rev002 V1.4.0
 
@@ -347,18 +359,6 @@ Credits: \[credits: xtatu\] \[Updated by DegenerateTrashGod for 2.3.0\]
 - speed mod2x
 - speed mod3x
 - speed mod30x
-
-</details>
-
-## 2452C49BC26EC159
-
-<details><summary>5 cheats</summary>
-
-- 3-4 player 60 FPS
-- 3-4 player 30 FPS (Default)
-- 25-100% DRS
-- 50-100% DRS
-- 75-100% DRS (Default)
 
 </details>
 

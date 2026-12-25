@@ -4,15 +4,15 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3A1A0309A1A756DF` | 1.4.0 | 18 | [cheats/3A1A0309A1A756DF.txt](cheats/3A1A0309A1A756DF.txt) |
-| `B49E93FB9664813B` | 1.2.0 | 26 | [cheats/B49E93FB9664813B.txt](cheats/B49E93FB9664813B.txt) |
+| `3A1A0309A1A756DF` | ? | 18 | [cheats/3A1A0309A1A756DF.txt](cheats/3A1A0309A1A756DF.txt) |
 | `77ABB062069867C3` | ? | 18 | [cheats/77ABB062069867C3.txt](cheats/77ABB062069867C3.txt) |
+| `B49E93FB9664813B` | ? | 26 | [cheats/B49E93FB9664813B.txt](cheats/B49E93FB9664813B.txt) |
 | `F78FBD6E48E6FCE1` | ? | 2 | [cheats/F78FBD6E48E6FCE1.txt](cheats/F78FBD6E48E6FCE1.txt) |
 | `FC92AB978EB6C815` | ? | 25 | [cheats/FC92AB978EB6C815.txt](cheats/FC92AB978EB6C815.txt) |
 
 [← All games](../../README.md)
 
-## 3A1A0309A1A756DF (v1.4.0)
+## 3A1A0309A1A756DF
 
 <details><summary>18 cheats</summary>
 
@@ -37,7 +37,32 @@
 
 </details>
 
-## B49E93FB9664813B (v1.2.0)
+## 77ABB062069867C3
+
+<details><summary>18 cheats</summary>
+
+- 20段改造
+- ExC效果全开//All Enabled
+- ExC最大
+- Modify the game to 99 weeks
+- SR点数Max
+- S-SP最大
+- TacP最大
+- TAC订制全开
+- TAC订制还原
+- 主驾驶999 SP
+- 修改游戏为4周目
+- 全员击坠数300//All Total kill 300
+- 全员经验值最大//Max EXP
+- 全强化芯片
+- 全技能
+- 必须码//Requried code?
+- 无限行动//Unlimited Move
+- 金钱最大
+
+</details>
+
+## B49E93FB9664813B
 
 <details><summary>26 cheats</summary>
 
@@ -67,31 +92,6 @@
 - Weapon4 Attack Range 48
 - Weapon3 Attack Range 48
 - All Pilots Max EXP
-
-</details>
-
-## 77ABB062069867C3
-
-<details><summary>18 cheats</summary>
-
-- 20段改造
-- ExC效果全开//All Enabled
-- ExC最大
-- Modify the game to 99 weeks
-- SR点数Max
-- S-SP最大
-- TacP最大
-- TAC订制全开
-- TAC订制还原
-- 主驾驶999 SP
-- 修改游戏为4周目
-- 全员击坠数300//All Total kill 300
-- 全员经验值最大//Max EXP
-- 全强化芯片
-- 全技能
-- 必须码//Requried code?
-- 无限行动//Unlimited Move
-- 金钱最大
 
 </details>
 

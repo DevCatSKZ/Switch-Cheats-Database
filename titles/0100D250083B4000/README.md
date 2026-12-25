@@ -4,28 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `56E611CAC30AED49` | 1.2.0 | 10 | [cheats/56E611CAC30AED49.txt](cheats/56E611CAC30AED49.txt) |
 | `ECF47ADE11877035` | 1.0.3 | 12 | [cheats/ECF47ADE11877035.txt](cheats/ECF47ADE11877035.txt) |
 | `51156CAC4DD69C27` | ? | 9 | [cheats/51156CAC4DD69C27.txt](cheats/51156CAC4DD69C27.txt) |
+| `56E611CAC30AED49` | ? | 10 | [cheats/56E611CAC30AED49.txt](cheats/56E611CAC30AED49.txt) |
 
 [← All games](../../README.md)
-
-## 56E611CAC30AED49 (v1.2.0)
-
-<details><summary>10 cheats</summary>
-
-- 专注保持最大
-- 秒杀
-- Salt Max
-- 技能宝珠使用不减
-- Gold Max
-- 消费类道具使用不减
-- 按住B键飘浮
-- 气力不减
-- 无敌
-- HP不减
-
-</details>
 
 ## ECF47ADE11877035 (v1.0.3)
 
@@ -59,5 +42,22 @@
 - Status Max
 - Salt Max
 - Gold Max
+
+</details>
+
+## 56E611CAC30AED49
+
+<details><summary>10 cheats</summary>
+
+- 专注保持最大
+- 秒杀
+- Salt Max
+- 技能宝珠使用不减
+- Gold Max
+- 消费类道具使用不减
+- 按住B键飘浮
+- 气力不减
+- 无敌
+- HP不减
 
 </details>

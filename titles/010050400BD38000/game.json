@@ -7,21 +7,11 @@
  "builds": [
   {
    "id": "18E851C890FB050F",
-   "version": "1.2.0",
+   "version": null,
    "cheats": 1,
    "credits": null,
    "names": [
     "Hearts unlimited"
-   ]
-  },
-  {
-   "id": "6834F132C82C8580",
-   "version": "1.1.0",
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Inf. Hearts",
-    "Inf. Hearts"
    ]
   },
   {
@@ -31,6 +21,16 @@
    "credits": null,
    "names": [
     "Hearts unlimited"
+   ]
+  },
+  {
+   "id": "6834F132C82C8580",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf. Hearts",
+    "Inf. Hearts"
    ]
   },
   {

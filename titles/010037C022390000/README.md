@@ -1,6 +1,6 @@
 # Hitman: Absolution
 
-**Title ID:** `010037C022390000` · **Publisher:** Feral Interactive · **Region:** AU/EU/JP/US
+**Title ID:** `010037C022390000` · **Publisher:** Feral Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

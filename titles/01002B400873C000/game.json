@@ -6,18 +6,6 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "C1FFA39D6BEDCE46",
-   "version": "1.1.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Endurance",
-    "Morale",
-    "Copper coin",
-    "Oval"
-   ]
-  },
-  {
    "id": "E33E4CD60710AC4D",
    "version": "1.0.2",
    "cheats": 4,
@@ -27,6 +15,18 @@
     "inf mp",
     "copper",
     "gold coins"
+   ]
+  },
+  {
+   "id": "C1FFA39D6BEDCE46",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Endurance",
+    "Morale",
+    "Copper coin",
+    "Oval"
    ]
   }
  ]

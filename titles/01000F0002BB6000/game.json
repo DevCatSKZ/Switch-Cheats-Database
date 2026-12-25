@@ -29,26 +29,6 @@
    ]
   },
   {
-   "id": "7DC603C454F6517E",
-   "version": "1.5.0",
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Select Unit/Building to recover Health (Disable)",
-    "Select Unit/Building to recover Health (Enable)"
-   ]
-  },
-  {
-   "id": "A32AFC17C02B0E80",
-   "version": "1.4.0",
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Select Unit/Building to recover Health (Disable)",
-    "Select Unit/Building to recover Health (Enable)"
-   ]
-  },
-  {
    "id": "64771F8D1E0D6AC4",
    "version": "1.3.0",
    "cheats": 2,
@@ -61,6 +41,26 @@
   {
    "id": "B05C886DE8291583",
    "version": "1.2.5",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Select Unit/Building to recover Health (Disable)",
+    "Select Unit/Building to recover Health (Enable)"
+   ]
+  },
+  {
+   "id": "7DC603C454F6517E",
+   "version": "1.2.4",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Select Unit/Building to recover Health (Disable)",
+    "Select Unit/Building to recover Health (Enable)"
+   ]
+  },
+  {
+   "id": "A32AFC17C02B0E80",
+   "version": "1.2.0",
    "cheats": 2,
    "credits": null,
    "names": [

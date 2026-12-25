@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `703E05C8FA44594E` | 2.0.2 | 3 | [cheats/703E05C8FA44594E.txt](cheats/703E05C8FA44594E.txt) |
-| `91A6639441289B4C` | 1.1.0 | 3 | [cheats/91A6639441289B4C.txt](cheats/91A6639441289B4C.txt) |
+| `91A6639441289B4C` | 1.0.7 | 3 | [cheats/91A6639441289B4C.txt](cheats/91A6639441289B4C.txt) |
 | `4F30069D2EDE974A` | ? | 4 | [cheats/4F30069D2EDE974A.txt](cheats/4F30069D2EDE974A.txt) |
 
 [← All games](../../README.md)
@@ -20,7 +20,7 @@
 
 </details>
 
-## 91A6639441289B4C (v1.1.0)
+## 91A6639441289B4C (v1.0.7)
 
 <details><summary>3 cheats</summary>
 

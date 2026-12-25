@@ -1,6 +1,6 @@
 # The Slormancer
 
-**Title ID:** `0100A38022D0C000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/JP/US
+**Title ID:** `0100A38022D0C000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `1CAA05A4630E7769` | 1.4.0 | 2 | [cheats/1CAA05A4630E7769.txt](cheats/1CAA05A4630E7769.txt) |
-| `B1FC6FB94ECE1DF1` | 1.3.0 | 13 | [cheats/B1FC6FB94ECE1DF1.txt](cheats/B1FC6FB94ECE1DF1.txt) |
-| `B2C87992DA9CE1E8` | 1.1.0 | 17 | [cheats/B2C87992DA9CE1E8.txt](cheats/B2C87992DA9CE1E8.txt) |
 | `C16E154E683D7EB8` | 1.0.4 | 59 | [cheats/C16E154E683D7EB8.txt](cheats/C16E154E683D7EB8.txt) |
+| `B1FC6FB94ECE1DF1` | 1.0.3 | 13 | [cheats/B1FC6FB94ECE1DF1.txt](cheats/B1FC6FB94ECE1DF1.txt) |
 | `A305A5E7B29C2B6E` | ? | 13 | [cheats/A305A5E7B29C2B6E.txt](cheats/A305A5E7B29C2B6E.txt) |
+| `B2C87992DA9CE1E8` | ? | 17 | [cheats/B2C87992DA9CE1E8.txt](cheats/B2C87992DA9CE1E8.txt) |
 
 [← All games](../../README.md)
 
@@ -18,52 +18,6 @@
 
 - 9999999 GOLD
 - 99 CP
-
-</details>
-
-## B1FC6FB94ECE1DF1 (v1.3.0)
-
-Credits: misaki4545
-
-<details><summary>13 cheats</summary>
-
-- Get Money Max
-- CINDERELLA Max
-- ALICE Max
-- Jack Blood Max
-- OYAYUBIHIME Max
-- Jack Heart 2
-- AKAZUKIN Max
-- Get EXP Max
-- GRETEL Max
-- RAPUMZEL Max
-- NEMURIHIME Max
-- SHIRAYUKIHIME Max
-- KAGUYAHIME Max
-
-</details>
-
-## B2C87992DA9CE1E8 (v1.1.0)
-
-<details><summary>17 cheats</summary>
-
-- Time Stop
-- Get EXP Max
-- Get Money Max
-- Tsuu Max
-- Ningyohime Max
-- Hameln Max
-- Gretel Max
-- Rapunzel Max
-- Kaguyahime Max
-- Oyayubihime Max
-- Shirayukihime Max
-- Nemurihime Max
-- Cinderella Max
-- Akazukin Max
-- Alice Max
-- Crystal 900
-- Jack Gauge 1%
 
 </details>
 
@@ -135,6 +89,28 @@ Credits: credits to acesussy
 
 </details>
 
+## B1FC6FB94ECE1DF1 (v1.0.3)
+
+Credits: misaki4545
+
+<details><summary>13 cheats</summary>
+
+- Get Money Max
+- CINDERELLA Max
+- ALICE Max
+- Jack Blood Max
+- OYAYUBIHIME Max
+- Jack Heart 2
+- AKAZUKIN Max
+- Get EXP Max
+- GRETEL Max
+- RAPUMZEL Max
+- NEMURIHIME Max
+- SHIRAYUKIHIME Max
+- KAGUYAHIME Max
+
+</details>
+
 ## A305A5E7B29C2B6E
 
 <details><summary>13 cheats</summary>
@@ -152,5 +128,29 @@ Credits: credits to acesussy
 - OYAYUBIHIME Max
 - RAPUMZEL Max
 - SHIRAYUKIHIME Max
+
+</details>
+
+## B2C87992DA9CE1E8
+
+<details><summary>17 cheats</summary>
+
+- Time Stop
+- Get EXP Max
+- Get Money Max
+- Tsuu Max
+- Ningyohime Max
+- Hameln Max
+- Gretel Max
+- Rapunzel Max
+- Kaguyahime Max
+- Oyayubihime Max
+- Shirayukihime Max
+- Nemurihime Max
+- Cinderella Max
+- Akazukin Max
+- Alice Max
+- Crystal 900
+- Jack Gauge 1%
 
 </details>

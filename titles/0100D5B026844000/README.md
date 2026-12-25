@@ -1,6 +1,6 @@
 # Silver Pines
 
-**Title ID:** `0100D5B026844000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/US
+**Title ID:** `0100D5B026844000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

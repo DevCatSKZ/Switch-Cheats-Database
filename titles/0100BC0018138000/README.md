@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `97F9664CFB272154` | 1.0.1 | 106 | [cheats/97F9664CFB272154.txt](cheats/97F9664CFB272154.txt) |
-| `E968832CADE2AD7C` | ? | 95 | [cheats/E968832CADE2AD7C.txt](cheats/E968832CADE2AD7C.txt) |
+| `E968832CADE2AD7C` | 1.0.0 | 95 | [cheats/E968832CADE2AD7C.txt](cheats/E968832CADE2AD7C.txt) |
 
 [← All games](../../README.md)
 
@@ -122,7 +122,7 @@
 
 </details>
 
-## E968832CADE2AD7C
+## E968832CADE2AD7C (v1.0.0)
 
 <details><summary>95 cheats</summary>
 

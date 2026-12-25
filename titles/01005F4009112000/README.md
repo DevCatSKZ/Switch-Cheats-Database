@@ -4,20 +4,10 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `BE7051CB9022834A` | 1.2.0 | 3 | [cheats/BE7051CB9022834A.txt](cheats/BE7051CB9022834A.txt) |
 | `023D9CE57D7FF64B` | ? | 3 | [cheats/023D9CE57D7FF64B.txt](cheats/023D9CE57D7FF64B.txt) |
+| `BE7051CB9022834A` | ? | 3 | [cheats/BE7051CB9022834A.txt](cheats/BE7051CB9022834A.txt) |
 
 [← All games](../../README.md)
-
-## BE7051CB9022834A (v1.2.0)
-
-<details><summary>3 cheats</summary>
-
-- Infinite HP
-- Infinite MP
-- Gems 999999
-
-</details>
 
 ## 023D9CE57D7FF64B
 
@@ -26,5 +16,15 @@
 - Infinite HP
 - Infinite MP
 - Gems 99999
+
+</details>
+
+## BE7051CB9022834A
+
+<details><summary>3 cheats</summary>
+
+- Infinite HP
+- Infinite MP
+- Gems 999999
 
 </details>

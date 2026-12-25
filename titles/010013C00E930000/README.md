@@ -11,9 +11,9 @@
 | `CCB78A34B0605A36` | 1.0.28561 | 73 | [cheats/CCB78A34B0605A36.txt](cheats/CCB78A34B0605A36.txt) |
 | `96109F9C83B26235` | 1.0.28497 | 64 | [cheats/96109F9C83B26235.txt](cheats/96109F9C83B26235.txt) |
 | `DC3E4B892043EF23` | 1.0.28324 | 82 | [cheats/DC3E4B892043EF23.txt](cheats/DC3E4B892043EF23.txt) |
+| `9049EA1C527A35D7` | 1.0.27776 | 5 | [cheats/9049EA1C527A35D7.txt](cheats/9049EA1C527A35D7.txt) |
 | `1D71738C36145136` | ? | 21 | [cheats/1D71738C36145136.txt](cheats/1D71738C36145136.txt) |
 | `66AEB74466FC324C` | ? | 67 | [cheats/66AEB74466FC324C.txt](cheats/66AEB74466FC324C.txt) |
-| `9049EA1C527A35D7` | ? | 5 | [cheats/9049EA1C527A35D7.txt](cheats/9049EA1C527A35D7.txt) |
 | `C5E0C2DB39A8D8A3` | ? | 5 | [cheats/C5E0C2DB39A8D8A3.txt](cheats/C5E0C2DB39A8D8A3.txt) |
 | `FC9EA4CCC955D579` | ? | 22 | [cheats/FC9EA4CCC955D579.txt](cheats/FC9EA4CCC955D579.txt) |
 
@@ -463,6 +463,20 @@ Credits: TomSwitch/tomvita 2K417 ranma99vn
 
 </details>
 
+## 9049EA1C527A35D7 (v1.0.27776)
+
+Credits: Az91
+
+<details><summary>5 cheats</summary>
+
+- master
+- HP
+- Moon Jump
+- Speed x2
+- master
+
+</details>
+
 ## 1D71738C36145136
 
 <details><summary>21 cheats</summary>
@@ -564,20 +578,6 @@ Credits: ranma99vn
 - time play slower x4
 - game time set to 1h
 - game time set to 10h
-
-</details>
-
-## 9049EA1C527A35D7
-
-Credits: Az91
-
-<details><summary>5 cheats</summary>
-
-- master
-- HP
-- Moon Jump
-- Speed x2
-- master
 
 </details>
 

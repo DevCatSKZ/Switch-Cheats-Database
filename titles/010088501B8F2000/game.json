@@ -43,6 +43,28 @@
    ]
   },
   {
+   "id": "754EB9D18EEDEDEC",
+   "version": "1.4.3",
+   "cheats": 14,
+   "credits": "Narem12",
+   "names": [
+    "Master Code",
+    "cat hp",
+    "ship hp",
+    "mp inf",
+    "bullets inf",
+    "power cannon cd",
+    "ship quick repair",
+    "ship auto repair",
+    "coins, cristal gain 1=1000",
+    "coins, cristal remain on use",
+    "cat speed x 3 note 1",
+    "exp x 16",
+    "damage x 4 note 2",
+    "ohk note 2"
+   ]
+  },
+  {
    "id": "8407E7A232335B1A",
    "version": "1.1.0",
    "cheats": 29,
@@ -77,28 +99,6 @@
     "get",
     "put",
     "end"
-   ]
-  },
-  {
-   "id": "754EB9D18EEDEDEC",
-   "version": null,
-   "cheats": 14,
-   "credits": "Narem12",
-   "names": [
-    "Master Code",
-    "cat hp",
-    "ship hp",
-    "mp inf",
-    "bullets inf",
-    "power cannon cd",
-    "ship quick repair",
-    "ship auto repair",
-    "coins, cristal gain 1=1000",
-    "coins, cristal remain on use",
-    "cat speed x 3 note 1",
-    "exp x 16",
-    "damage x 4 note 2",
-    "ohk note 2"
    ]
   }
  ]

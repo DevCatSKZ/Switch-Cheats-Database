@@ -6,17 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "473269469145C1CF",
-   "version": "1.2.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "99999 - Exp",
-    "Inf. 32 Skill Points",
-    "Inf. 9999 Attribute Points"
-   ]
-  },
-  {
    "id": "5543ADDC8E6501E2",
    "version": "1.0.5.2",
    "cheats": 23,
@@ -45,6 +34,17 @@
     "Inf Attribute Points (have 1)",
     "Restore after max stats to return enemy speed to normal",
     "Max stats (INFINITE) Use Att Point"
+   ]
+  },
+  {
+   "id": "473269469145C1CF",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "99999 - Exp",
+    "Inf. 32 Skill Points",
+    "Inf. 9999 Attribute Points"
    ]
   },
   {

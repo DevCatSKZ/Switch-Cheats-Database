@@ -32,6 +32,28 @@
    ]
   },
   {
+   "id": "961499295D4FF91A",
+   "version": "1.1.5",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS",
+    "Handheld RRS 50% (360p)",
+    "Handheld RRS 66.66% (480p)",
+    "Handheld RRS 75% (540p)",
+    "Handheld RRS 85% (612p)",
+    "Handheld RRS 90% (648p)",
+    "Default Handheld RRS 100% (720p)",
+    "Default Docked RRS 66.66% (720p)",
+    "Docked RRS 70% (756p)",
+    "Docked RRS 71.11% (768p)",
+    "Docked RRS 75% (810p)",
+    "Docked RRS 83.33% (900p)",
+    "Docked RRS 100% (1080p)"
+   ]
+  },
+  {
    "id": "E0E9890EC746DBD1",
    "version": "1.0.5A",
    "cheats": 17,
@@ -85,28 +107,6 @@
     "810p Overall Resolution",
     "900p Overall Resolution",
     "1080p Overall Resolution"
-   ]
-  },
-  {
-   "id": "961499295D4FF91A",
-   "version": null,
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "Default 60 FPS",
-    "30 FPS",
-    "Handheld RRS 50% (360p)",
-    "Handheld RRS 66.66% (480p)",
-    "Handheld RRS 75% (540p)",
-    "Handheld RRS 85% (612p)",
-    "Handheld RRS 90% (648p)",
-    "Default Handheld RRS 100% (720p)",
-    "Default Docked RRS 66.66% (720p)",
-    "Docked RRS 70% (756p)",
-    "Docked RRS 71.11% (768p)",
-    "Docked RRS 75% (810p)",
-    "Docked RRS 83.33% (900p)",
-    "Docked RRS 100% (1080p)"
    ]
   }
  ]

@@ -2,9 +2,41 @@
  "id": "0100B7C00933A000",
  "name": "Pikmin™ 4",
  "publisher": "Nintendo",
- "released": "20230721",
+ "released": "20261112",
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
+  {
+   "id": "68DA496F6FA84150",
+   "version": "2.0.1",
+   "cheats": 24,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "Time Manipulation",
+    "№ 1. Reverse Time",
+    "№ 2. Stop Time",
+    "Time Manipulation",
+    "Pikmin Effects",
+    "№ 3. Red Pikmin Fire Forever",
+    "№ 4. Pikmin x256",
+    "№ 5. Ultra-spicy spray Unlimited",
+    "Pikmin Effects",
+    "Shopping/Items",
+    "№ 6. Max Raw Materials",
+    "№ 7. Inf Lab Purchases",
+    "№ 8. Items x999 After Map Change",
+    "№ 9. Oatchi training points 99 after learning",
+    "Shopping/Items",
+    "Damage/Other",
+    "№10. Player & Oatchi no damage + Lumiknoll",
+    "№11. One Hit Kill",
+    "№12. Oatchi Rush CoolDown Instant",
+    "№13. Oatchi Can HighJump Hold ZL",
+    "№14. Speed Increase",
+    "№15. Dandori Battles Easy Win",
+    "Damage/Other"
+   ]
+  },
   {
    "id": "060F827BD2B38703",
    "version": "1.1.1",
@@ -286,38 +318,6 @@
     "№12. Oatchi Can HighJump Hold ZL",
     "№13. Lumiknoll no damage at Night expeditions",
     "№14. Dandori Battles Easy Win"
-   ]
-  },
-  {
-   "id": "68DA496F6FA84150",
-   "version": null,
-   "cheats": 24,
-   "credits": null,
-   "names": [
-    "Restore Code (Use after unchecking any cheats below)",
-    "Time Manipulation",
-    "№ 1. Reverse Time",
-    "№ 2. Stop Time",
-    "Time Manipulation",
-    "Pikmin Effects",
-    "№ 3. Red Pikmin Fire Forever",
-    "№ 4. Pikmin x256",
-    "№ 5. Ultra-spicy spray Unlimited",
-    "Pikmin Effects",
-    "Shopping/Items",
-    "№ 6. Max Raw Materials",
-    "№ 7. Inf Lab Purchases",
-    "№ 8. Items x999 After Map Change",
-    "№ 9. Oatchi training points 99 after learning",
-    "Shopping/Items",
-    "Damage/Other",
-    "№10. Player & Oatchi no damage + Lumiknoll",
-    "№11. One Hit Kill",
-    "№12. Oatchi Rush CoolDown Instant",
-    "№13. Oatchi Can HighJump Hold ZL",
-    "№14. Speed Increase",
-    "№15. Dandori Battles Easy Win",
-    "Damage/Other"
    ]
   }
  ]

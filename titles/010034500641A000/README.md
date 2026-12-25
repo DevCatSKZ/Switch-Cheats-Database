@@ -1,4 +1,4 @@
-# Attack on Titan 2: Final Battle (US version) - Retail Only
+# Attack on Titan 2
 
 **Title ID:** `010034500641A000` · **Publisher:** KOEI TECMO AMERICA · **Region:** US
 

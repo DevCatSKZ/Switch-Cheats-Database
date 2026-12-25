@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `F48BD40D89B529C1` | 1.0.2 | 34 | [cheats/F48BD40D89B529C1.txt](cheats/F48BD40D89B529C1.txt) |
-| `0E7A480A50A0D3DD` | ? | 11 | [cheats/0E7A480A50A0D3DD.txt](cheats/0E7A480A50A0D3DD.txt) |
+| `0E7A480A50A0D3DD` | 1.0.0 | 11 | [cheats/0E7A480A50A0D3DD.txt](cheats/0E7A480A50A0D3DD.txt) |
 
 [← All games](../../README.md)
 
@@ -50,7 +50,7 @@
 
 </details>
 
-## 0E7A480A50A0D3DD
+## 0E7A480A50A0D3DD (v1.0.0)
 
 <details><summary>11 cheats</summary>
 

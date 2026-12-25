@@ -22,7 +22,7 @@
 | [Warp Drive](../titles/0100EED010722000/README.md) | `0100EED010722000` | 1 | 2 |
 | [Warrior Cats: Clans of the Forest](../titles/01005D4028F1C000/README.md) | `01005D4028F1C000` | 1 | 34 |
 | [WarriOrb](../titles/010032700EAC4000/README.md) | `010032700EAC4000` | 1 | 4 |
-| [WARRIORS OROCHI 4 Ultimate - Retail Only](../titles/010016A00AEC0000/README.md) | `010016A00AEC0000` | 2 | 26 |
+| [WARRIORS OROCHI 4](../titles/010016A00AEC0000/README.md) | `010016A00AEC0000` | 2 | 26 |
 | [WARRIORS: Abyss](../titles/01005AE0209A8000/README.md) | `01005AE0209A8000` | 2 | 36 |
 | [Wathitdew Record™ Game Studio BATTLEFIELD](../titles/01003A9019DE2000/README.md) | `01003A9019DE2000` | 1 | 3 |
 | [Wavetale](../titles/01001FB017B36000/README.md) | `01001FB017B36000` | 1 | 9 |

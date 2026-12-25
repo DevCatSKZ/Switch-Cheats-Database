@@ -10,11 +10,11 @@
 | `965EAB9CEB8EB867` | 1.4.1 | 221 | [cheats/965EAB9CEB8EB867.txt](cheats/965EAB9CEB8EB867.txt) |
 | `6265F94D606242CE` | 1.4.0 | 85 | [cheats/6265F94D606242CE.txt](cheats/6265F94D606242CE.txt) |
 | `9B4E43650501A4D4` | 1.2.1 | 250 | [cheats/9B4E43650501A4D4.txt](cheats/9B4E43650501A4D4.txt) |
+| `6F32C68DD3BC7D77` | 1.2.0 | 85 | [cheats/6F32C68DD3BC7D77.txt](cheats/6F32C68DD3BC7D77.txt) |
 | `9A10ED9435C06733` | 1.1.2 | 97 | [cheats/9A10ED9435C06733.txt](cheats/9A10ED9435C06733.txt) |
 | `168DD518D925C7A3` | 1.1.1 | 146 | [cheats/168DD518D925C7A3.txt](cheats/168DD518D925C7A3.txt) |
 | `D5AD6AC71EF53E3E` | 1.1.0 | 269 | [cheats/D5AD6AC71EF53E3E.txt](cheats/D5AD6AC71EF53E3E.txt) |
 | `082CE09B06E33A12` | 1.0.0 | 42 | [cheats/082CE09B06E33A12.txt](cheats/082CE09B06E33A12.txt) |
-| `6F32C68DD3BC7D77` | ? | 85 | [cheats/6F32C68DD3BC7D77.txt](cheats/6F32C68DD3BC7D77.txt) |
 
 [← All games](../../README.md)
 
@@ -1027,6 +1027,100 @@ Credits: Credits - Eiffel2018
 
 </details>
 
+## 6F32C68DD3BC7D77 (v1.2.0)
+
+Credits: 源于 khuong 版本的，中文翻译
+
+<details><summary>85 cheats</summary>
+
+- Disable RRS Lock for Handheld (Re-enable DRS)
+- Disable RRS Lock for Docked (Re-enable DRS)
+- Handheld RRS 50% (360p)
+- Handheld RRS 67% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Handheld RRS 95% (684p)
+- Handheld RRS 100% (720p)
+- Docked RRS 67% (720p)
+- Docked RRS 75% (810p)
+- Docked RRS 83% (900p)
+- Docked RRS 93% (1008p)
+- Docked RRS 100% (1080p)
+- Contrast 50%
+- Contrast 75%
+- Default Contrast 99%
+- Contrast 100%
+- Contrast 125%
+- Contrast 150%
+- Contrast 175%
+- Contrast 200%
+- Saturation 50%
+- Saturation 75%
+- Saturation 100%
+- Default Saturation 117%
+- Saturation 125%
+- Saturation 150%
+- Saturation 175%
+- Saturation 200%
+- Restore Code (Use after unchecking any cheats below)
+- \#01. Invincible
+- \#02. Inf. Health
+- \#03. Inf. Stamina
+- \#04. Inf. Stamina (Use Only For Master Sword Quest)
+- \#05. Inf. Battery
+- \#06. Inf. Horse Stamina
+- \#07. Stealth Mode
+- \#08. Ignore Fall Damage & Reaction
+- \#09. Perfect Goldilocks Thermometer (No Hot or Cold)
+- \#10. Ignore Gloom Effects
+- \#11. Ignore Paralysis & Slow Effects
+- \#12. Ignore Cold & Freeze Effects
+- \#13. Ignore Fire & Flame Effects
+- \#14. Instant Companion Skills (No CDs)
+- \#15. No Stamina Cost For Weapon Charge
+- \#16. Faster Weapon Charge
+- \#17. Faster Bow Charge
+- \#18. Quickfire Bow
+- \#19a Damage Multiplier (2x)
+- \#19b Damage Multiplier (4x) ★
+- \#19c Damage Multiplier (10x)
+- \#19d Damage Multiplier (30x)
+- \#20. Spider-Man Mode (No Falling While Climbing)
+- \#21. Hold (X) Moon Jump
+- \#22a Glider Speed (1.5x)
+- \#22b Glider Speed (2x)
+- \#22c Glider Speed (3x)
+- \#23. Climbing Speed (2x)
+- \#24. Swimming Speed (3x)
+- \#25a Movement Speed (1x)
+- \#25b Movement Speed (1.5x)
+- \#25c Movement Speed (2x) ★
+- \#25d Movement Speed (3x)
+- \#26. Dive Boost
+- \#27. Jump Higher
+- \#28. Default Movement is Running
+- \#29. Default Movement is Walking
+- \#30. Inf. Equipment Durability (Fire will still break it.)
+- \#31. Inf. Arrow(s)
+- \#32. Inf. Zonai Devices
+- \#33. Inf. Zonai Device Duration (No Blink + Despawn)
+- \#34. Inf. Food Items
+- \#35. Inf. Food Buff Timer
+- \#36. Inf. Material Usage (Eat)
+- \#37a Item Pickup/Sell/Buy Multiplier (2x)
+- \#37b Item Pickup/Sell/Buy Multiplier (5x) ★
+- \#37c Item Pickup/Sell/Buy Multiplier (10x)
+- \#38a Item Pickup Multiplier (2x)
+- \#38b Item Pickup Multiplier (4x)
+- \#38c Item Pickup Multiplier (8x)
+- \#39. Inf. Amiibo Usage
+- \#40. Ignore Material Requirements for Upgrades (Horse and Armor)
+- \#41. Map - Show All Shrine Locations
+- - khuong ツ -
+
+</details>
+
 ## 9A10ED9435C06733 (v1.1.2)
 
 Credits: bad1dea from GitHub
@@ -1614,99 +1708,5 @@ Credits: Eiffel2018
 - Ammo Inf Off
 - Inf. Health (PTR)
 - Inf. Stamina (PTR)
-
-</details>
-
-## 6F32C68DD3BC7D77
-
-Credits: 源于 khuong 版本的，中文翻译
-
-<details><summary>85 cheats</summary>
-
-- Disable RRS Lock for Handheld (Re-enable DRS)
-- Disable RRS Lock for Docked (Re-enable DRS)
-- Handheld RRS 50% (360p)
-- Handheld RRS 67% (480p)
-- Handheld RRS 75% (540p)
-- Handheld RRS 85% (612p)
-- Handheld RRS 90% (648p)
-- Handheld RRS 95% (684p)
-- Handheld RRS 100% (720p)
-- Docked RRS 67% (720p)
-- Docked RRS 75% (810p)
-- Docked RRS 83% (900p)
-- Docked RRS 93% (1008p)
-- Docked RRS 100% (1080p)
-- Contrast 50%
-- Contrast 75%
-- Default Contrast 99%
-- Contrast 100%
-- Contrast 125%
-- Contrast 150%
-- Contrast 175%
-- Contrast 200%
-- Saturation 50%
-- Saturation 75%
-- Saturation 100%
-- Default Saturation 117%
-- Saturation 125%
-- Saturation 150%
-- Saturation 175%
-- Saturation 200%
-- Restore Code (Use after unchecking any cheats below)
-- \#01. Invincible
-- \#02. Inf. Health
-- \#03. Inf. Stamina
-- \#04. Inf. Stamina (Use Only For Master Sword Quest)
-- \#05. Inf. Battery
-- \#06. Inf. Horse Stamina
-- \#07. Stealth Mode
-- \#08. Ignore Fall Damage & Reaction
-- \#09. Perfect Goldilocks Thermometer (No Hot or Cold)
-- \#10. Ignore Gloom Effects
-- \#11. Ignore Paralysis & Slow Effects
-- \#12. Ignore Cold & Freeze Effects
-- \#13. Ignore Fire & Flame Effects
-- \#14. Instant Companion Skills (No CDs)
-- \#15. No Stamina Cost For Weapon Charge
-- \#16. Faster Weapon Charge
-- \#17. Faster Bow Charge
-- \#18. Quickfire Bow
-- \#19a Damage Multiplier (2x)
-- \#19b Damage Multiplier (4x) ★
-- \#19c Damage Multiplier (10x)
-- \#19d Damage Multiplier (30x)
-- \#20. Spider-Man Mode (No Falling While Climbing)
-- \#21. Hold (X) Moon Jump
-- \#22a Glider Speed (1.5x)
-- \#22b Glider Speed (2x)
-- \#22c Glider Speed (3x)
-- \#23. Climbing Speed (2x)
-- \#24. Swimming Speed (3x)
-- \#25a Movement Speed (1x)
-- \#25b Movement Speed (1.5x)
-- \#25c Movement Speed (2x) ★
-- \#25d Movement Speed (3x)
-- \#26. Dive Boost
-- \#27. Jump Higher
-- \#28. Default Movement is Running
-- \#29. Default Movement is Walking
-- \#30. Inf. Equipment Durability (Fire will still break it.)
-- \#31. Inf. Arrow(s)
-- \#32. Inf. Zonai Devices
-- \#33. Inf. Zonai Device Duration (No Blink + Despawn)
-- \#34. Inf. Food Items
-- \#35. Inf. Food Buff Timer
-- \#36. Inf. Material Usage (Eat)
-- \#37a Item Pickup/Sell/Buy Multiplier (2x)
-- \#37b Item Pickup/Sell/Buy Multiplier (5x) ★
-- \#37c Item Pickup/Sell/Buy Multiplier (10x)
-- \#38a Item Pickup Multiplier (2x)
-- \#38b Item Pickup Multiplier (4x)
-- \#38c Item Pickup Multiplier (8x)
-- \#39. Inf. Amiibo Usage
-- \#40. Ignore Material Requirements for Upgrades (Horse and Armor)
-- \#41. Map - Show All Shrine Locations
-- - khuong ツ -
 
 </details>

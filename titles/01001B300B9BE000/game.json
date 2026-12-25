@@ -130,6 +130,48 @@
    ]
   },
   {
+   "id": "9B9E182991F3F5B5",
+   "version": "2.7.6.90885",
+   "cheats": 34,
+   "credits": "Patrick PK",
+   "names": [
+    "Master Code",
+    "Reset Attribute Overflow Caused by Save Modifier",
+    "Obtain all DLC Items",
+    "Drop Seasonal Items",
+    "Quickly return to the city and Book of Kane Appraisal",
+    "100% legendary equipment drop",
+    "*Decoration props specially used for inventory display testing",
+    "*Drop any items (cattle staff, etc.)",
+    "100% Ancient Equipment Drop",
+    "Unlimited Health",
+    "Unlimited Energy",
+    "One Hit Kill",
+    "Magic Item Drop Rate x1.000.000%",
+    "Gold Drop Rate x100.000.000%",
+    "Gold, Blood Rock and Materials Increased x10",
+    "Gold, Blood Rock and Materials Locked",
+    "Blood Rock Locked x1337",
+    "Materials locked x31337",
+    "Gold Locked 1.337.420.999",
+    "Maximum After Splitting Special Materials",
+    "Quick Identification",
+    "Quick Production",
+    "Quick Enchantment",
+    "Quick Kanai’s Box",
+    "Kanai’s Box Don't Consume Materials",
+    "Legendary Gems Quick Upgrade",
+    "Legendary Gems Have Upgrade Chance 100%",
+    "Legendary Gems Upgraded to the Maximum After 1 Upgrade",
+    "Secret Realm Progress x1000",
+    "Legendary Gem Upgrades x10",
+    "Legendary Gem Upgrades no Longer Reduced",
+    "EXP Multiplier x256",
+    "Maximum Level After Upgrade",
+    "Master Code"
+   ]
+  },
+  {
    "id": "E5CD0078F196B4ED",
    "version": "2.7.1.76692",
    "cheats": 49,
@@ -317,6 +359,42 @@
    ]
   },
   {
+   "id": "2D117920406C4B15",
+   "version": "2.6.3",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Blood Fragment 500",
+    "Inf Skill Guage",
+    "Money",
+    "All Material 777",
+    "Inf HP",
+    "All Material 777",
+    "Blood Fragment 500",
+    "Inf HP",
+    "Inf Skill Guage",
+    "Money"
+   ]
+  },
+  {
+   "id": "AB8893B8563CB2FD",
+   "version": "2.6.3",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Inf Skill Guage",
+    "Money",
+    "All Material 777",
+    "Blood Fragment 500",
+    "Inf HP",
+    "All Material 777",
+    "Blood Fragment 500",
+    "Inf HP",
+    "Inf Skill Guage",
+    "Money"
+   ]
+  },
+  {
    "id": "49824031540BD731",
    "version": "2.6.10.71530",
    "cheats": 101,
@@ -423,42 +501,6 @@
     "D3 AMIIBO Whimsy shire",
     "Unlimited D3 AMIIBO Activation",
     "Unlimited AMIIBO Activation"
-   ]
-  },
-  {
-   "id": "2D117920406C4B15",
-   "version": "1.1.0",
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "Blood Fragment 500",
-    "Inf Skill Guage",
-    "Money",
-    "All Material 777",
-    "Inf HP",
-    "All Material 777",
-    "Blood Fragment 500",
-    "Inf HP",
-    "Inf Skill Guage",
-    "Money"
-   ]
-  },
-  {
-   "id": "AB8893B8563CB2FD",
-   "version": "1.1.0",
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "Inf Skill Guage",
-    "Money",
-    "All Material 777",
-    "Blood Fragment 500",
-    "Inf HP",
-    "All Material 777",
-    "Blood Fragment 500",
-    "Inf HP",
-    "Inf Skill Guage",
-    "Money"
    ]
   },
   {
@@ -931,48 +973,6 @@
     "skill no cooldown OFF",
     "skill no cooldown",
     "storage limit up max 910"
-   ]
-  },
-  {
-   "id": "9B9E182991F3F5B5",
-   "version": null,
-   "cheats": 34,
-   "credits": "Patrick PK",
-   "names": [
-    "Master Code",
-    "Reset Attribute Overflow Caused by Save Modifier",
-    "Obtain all DLC Items",
-    "Drop Seasonal Items",
-    "Quickly return to the city and Book of Kane Appraisal",
-    "100% legendary equipment drop",
-    "*Decoration props specially used for inventory display testing",
-    "*Drop any items (cattle staff, etc.)",
-    "100% Ancient Equipment Drop",
-    "Unlimited Health",
-    "Unlimited Energy",
-    "One Hit Kill",
-    "Magic Item Drop Rate x1.000.000%",
-    "Gold Drop Rate x100.000.000%",
-    "Gold, Blood Rock and Materials Increased x10",
-    "Gold, Blood Rock and Materials Locked",
-    "Blood Rock Locked x1337",
-    "Materials locked x31337",
-    "Gold Locked 1.337.420.999",
-    "Maximum After Splitting Special Materials",
-    "Quick Identification",
-    "Quick Production",
-    "Quick Enchantment",
-    "Quick Kanai’s Box",
-    "Kanai’s Box Don't Consume Materials",
-    "Legendary Gems Quick Upgrade",
-    "Legendary Gems Have Upgrade Chance 100%",
-    "Legendary Gems Upgraded to the Maximum After 1 Upgrade",
-    "Secret Realm Progress x1000",
-    "Legendary Gem Upgrades x10",
-    "Legendary Gem Upgrades no Longer Reduced",
-    "EXP Multiplier x256",
-    "Maximum Level After Upgrade",
-    "Master Code"
    ]
   },
   {

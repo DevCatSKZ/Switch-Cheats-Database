@@ -1,6 +1,6 @@
 # Crystal Project
 
-**Title ID:** `010088A01C628000` · **Publisher:** River Running Games · **Region:** AU/EU/US
+**Title ID:** `010088A01C628000` · **Publisher:** River Running Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `733604C8B4C5AD73` | ? | 34 | [cheats/733604C8B4C5AD73.txt](cheats/733604C8B4C5AD73.txt) |
+| `733604C8B4C5AD73` | 1.0.0 | 34 | [cheats/733604C8B4C5AD73.txt](cheats/733604C8B4C5AD73.txt) |
 
 [← All games](../../README.md)
 
-## 733604C8B4C5AD73
+## 733604C8B4C5AD73 (v1.0.0)
 
 Credits: WiduraGoez
 

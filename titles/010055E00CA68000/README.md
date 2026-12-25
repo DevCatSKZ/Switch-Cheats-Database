@@ -1,4 +1,4 @@
-# Trine: Ultimate Collection
+# Trine 4: The Nightmare Prince
 
 **Title ID:** `010055E00CA68000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
 

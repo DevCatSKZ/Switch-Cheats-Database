@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `03864696D3CAFDCC` | 1.345 | 16 | [cheats/03864696D3CAFDCC.txt](cheats/03864696D3CAFDCC.txt) |
-| `F4DD98453C4F0755` | 1.31 | 12 | [cheats/F4DD98453C4F0755.txt](cheats/F4DD98453C4F0755.txt) |
+| `F4DD98453C4F0755` | 1.3.1 | 12 | [cheats/F4DD98453C4F0755.txt](cheats/F4DD98453C4F0755.txt) |
 | `53AECA8D764401D4` | 1.1.8 | 29 | [cheats/53AECA8D764401D4.txt](cheats/53AECA8D764401D4.txt) |
 | `0917C85904AC7BC9` | 1.1.6 | 7 | [cheats/0917C85904AC7BC9.txt](cheats/0917C85904AC7BC9.txt) |
 | `274DA4381C51113A` | 1.1.2 | 20 | [cheats/274DA4381C51113A.txt](cheats/274DA4381C51113A.txt) |
@@ -38,7 +38,7 @@ Credits: TomSwitch/tomvita
 
 </details>
 
-## F4DD98453C4F0755 (v1.31)
+## F4DD98453C4F0755 (v1.3.1)
 
 Credits: Yuki
 

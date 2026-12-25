@@ -5,6 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `461B14E505AB9555` | 1.60 | 22 | [cheats/461B14E505AB9555.txt](cheats/461B14E505AB9555.txt) |
+| `E380EB35262B4F9C` | 1.50 | 21 | [cheats/E380EB35262B4F9C.txt](cheats/E380EB35262B4F9C.txt) |
 | `2A4D573019380105` | 1.21 | 8 | [cheats/2A4D573019380105.txt](cheats/2A4D573019380105.txt) |
 | `10B88DB440A80087` | 1.20 | 7 | [cheats/10B88DB440A80087.txt](cheats/10B88DB440A80087.txt) |
 | `BF2258D318ED0B07` | 1.17 | 27 | [cheats/BF2258D318ED0B07.txt](cheats/BF2258D318ED0B07.txt) |
@@ -15,7 +16,6 @@
 | `3AE4129599C87E87` | ? | 3 | [cheats/3AE4129599C87E87.txt](cheats/3AE4129599C87E87.txt) |
 | `86F6EB39DC3576F2` | ? | 4 | [cheats/86F6EB39DC3576F2.txt](cheats/86F6EB39DC3576F2.txt) |
 | `A736FE15B0BBAEEC` | ? | 19 | [cheats/A736FE15B0BBAEEC.txt](cheats/A736FE15B0BBAEEC.txt) |
-| `E380EB35262B4F9C` | ? | 21 | [cheats/E380EB35262B4F9C.txt](cheats/E380EB35262B4F9C.txt) |
 
 [← All games](../../README.md)
 
@@ -47,6 +47,36 @@ Credits: Zzpong
 - Classic Mode Bloodless
 - OFF
 - Enemy spell damage becomes
+
+</details>
+
+## E380EB35262B4F9C (v1.50)
+
+Credits: imwim
+
+<details><summary>21 cheats</summary>
+
+- MP not reduced
+- OFF
+- Money Millions Multiplier
+- OFF
+- Life Magic Limit Increased Some Basic Attributes Increased Enemy Damage Reduced
+- OFF
+- 2x our damage
+- OFF
+- Enemy physical damage becomes 1
+- Enemy spell damage becomes 1
+- OFF
+- Lucky 29
+- Experience 2x
+- Experience 4x
+- Level 99 after experience gained
+- OFF
+- No reduction in the use of props and materials for trafficking
+- The use of props and materials to maximize rather than minimize trafficking
+- OFF
+- Classic Mode Bloodless
+- OFF
 
 </details>
 
@@ -336,35 +366,5 @@ Credits: Djchubby
 - Unlimited HP
 - Unlimited MP
 - Unlimited items use
-
-</details>
-
-## E380EB35262B4F9C
-
-Credits: imwim
-
-<details><summary>21 cheats</summary>
-
-- MP not reduced
-- OFF
-- Money Millions Multiplier
-- OFF
-- Life Magic Limit Increased Some Basic Attributes Increased Enemy Damage Reduced
-- OFF
-- 2x our damage
-- OFF
-- Enemy physical damage becomes 1
-- Enemy spell damage becomes 1
-- OFF
-- Lucky 29
-- Experience 2x
-- Experience 4x
-- Level 99 after experience gained
-- OFF
-- No reduction in the use of props and materials for trafficking
-- The use of props and materials to maximize rather than minimize trafficking
-- OFF
-- Classic Mode Bloodless
-- OFF
 
 </details>

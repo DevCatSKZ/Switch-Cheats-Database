@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `14026324C6864D20` | ? | 10 | [cheats/14026324C6864D20.txt](cheats/14026324C6864D20.txt) |
+| `14026324C6864D20` | 1.0.2 | 10 | [cheats/14026324C6864D20.txt](cheats/14026324C6864D20.txt) |
 
 [← All games](../../README.md)
 
-## 14026324C6864D20
+## 14026324C6864D20 (v1.0.2)
 
 <details><summary>10 cheats</summary>
 

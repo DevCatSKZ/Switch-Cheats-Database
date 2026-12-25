@@ -8,7 +8,7 @@
 | `DE0B6AC4EFC1DDA7` | 1.8.2 | 205 | [cheats/DE0B6AC4EFC1DDA7.txt](cheats/DE0B6AC4EFC1DDA7.txt) |
 | `A12F75F49B36F4B8` | 1.8.1 | 47 | [cheats/A12F75F49B36F4B8.txt](cheats/A12F75F49B36F4B8.txt) |
 | `8E9978D50BDD20B4` | 1.6.0 | 359 | [cheats/8E9978D50BDD20B4.txt](cheats/8E9978D50BDD20B4.txt) |
-| `16A91992BBA71201` | 1.11.0 | 22 | [cheats/16A91992BBA71201.txt](cheats/16A91992BBA71201.txt) |
+| `16A91992BBA71201` | ? | 22 | [cheats/16A91992BBA71201.txt](cheats/16A91992BBA71201.txt) |
 | `219B2D4EB9D25961` | ? | 19 | [cheats/219B2D4EB9D25961.txt](cheats/219B2D4EB9D25961.txt) |
 | `34FB6DEF8F659B43` | ? | 10 | [cheats/34FB6DEF8F659B43.txt](cheats/34FB6DEF8F659B43.txt) |
 
@@ -811,7 +811,7 @@ Credits: SUB to legacy gaming
 
 </details>
 
-## 16A91992BBA71201 (v1.11.0)
+## 16A91992BBA71201
 
 <details><summary>22 cheats</summary>
 

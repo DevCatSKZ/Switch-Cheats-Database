@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `909E904AF78AC1B8` | 1.1.0 | 88 | [cheats/909E904AF78AC1B8.txt](cheats/909E904AF78AC1B8.txt) |
-| `AE16F71E002AF8CB` | ? | 79 | [cheats/AE16F71E002AF8CB.txt](cheats/AE16F71E002AF8CB.txt) |
+| `909E904AF78AC1B8` | 1.0.1 | 88 | [cheats/909E904AF78AC1B8.txt](cheats/909E904AF78AC1B8.txt) |
+| `AE16F71E002AF8CB` | 1.0.0 | 79 | [cheats/AE16F71E002AF8CB.txt](cheats/AE16F71E002AF8CB.txt) |
 
 [← All games](../../README.md)
 
-## 909E904AF78AC1B8 (v1.1.0)
+## 909E904AF78AC1B8 (v1.0.1)
 
 <details><summary>88 cheats</summary>
 
@@ -104,7 +104,7 @@
 
 </details>
 
-## AE16F71E002AF8CB
+## AE16F71E002AF8CB (v1.0.0)
 
 <details><summary>79 cheats</summary>
 

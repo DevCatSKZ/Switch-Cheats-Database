@@ -5,11 +5,11 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2EF3BB19EAC3B0A5` | 1.5.0 | 48 | [cheats/2EF3BB19EAC3B0A5.txt](cheats/2EF3BB19EAC3B0A5.txt) |
+| `2D532E9C1B773907` | 1.2.0 | 52 | [cheats/2D532E9C1B773907.txt](cheats/2D532E9C1B773907.txt) |
 | `BA5C311BACCD1480` | 1.0.4 | 20 | [cheats/BA5C311BACCD1480.txt](cheats/BA5C311BACCD1480.txt) |
 | `FE3816FA8946E340` | 1.0.3 | 37 | [cheats/FE3816FA8946E340.txt](cheats/FE3816FA8946E340.txt) |
 | `06655D5993305594` | ? | 29 | [cheats/06655D5993305594.txt](cheats/06655D5993305594.txt) |
 | `1920A1B914B34F39` | ? | 16 | [cheats/1920A1B914B34F39.txt](cheats/1920A1B914B34F39.txt) |
-| `2D532E9C1B773907` | ? | 52 | [cheats/2D532E9C1B773907.txt](cheats/2D532E9C1B773907.txt) |
 | `A1B50A4CE91A2C90` | ? | 12 | [cheats/A1B50A4CE91A2C90.txt](cheats/A1B50A4CE91A2C90.txt) |
 | `A1DB14453EE84E08` | ? | 42 | [cheats/A1DB14453EE84E08.txt](cheats/A1DB14453EE84E08.txt) |
 
@@ -67,6 +67,65 @@
 - Time Quarter Speed x0.25
 - Time x2 Speed
 - Time Normal Speed
+
+</details>
+
+## 2D532E9C1B773907 (v1.2.0)
+
+<details><summary>52 cheats</summary>
+
+- Created by pkk2023
+- Must Keep Enabled A
+- Must Keep Enabled B
+- GUTS max
+- Watering Can MAX
+- Sprint
+- Items Do Not Decrease
+- Freshness Does Not Decrease
+- Money Does Not Decrease - Shopping
+- Item Gain x4
+- Eating Does Not Consume Food - Food must be \>1
+- Bazaar Fund Does Not Decrease - Shopping
+- Resident Request Quick Complete
+- Bingo Task Quick Complete
+- ZR+A Restore Time
+- ZR+Y Pause Time
+- Press ↓ + A open Bag/Warehouse - Quality 7 Stars + Freshness MAX
+- Y Button - Hold after Glide Jump to Ascend (High)
+- Bazaar Fund Gain x2
+- Bazaar Fund Gain x4
+- Bazaar Fund Gain x8
+- Fast Fishing
+- Fishing Stamina Does Not Decrease
+- Fishing Bait Does Not Decrease
+- Cheer Gauge Fills Quickly
+- Cheer Gauge Full State
+- Freedom Affection x2
+- Freedom Affection x4
+- Freedom Affection x8
+- Freedom Affection x16
+- Freedom Affection x32
+- Horse Racing Stamina Does Not Decrease
+- Horse Affection MAX
+- Horse Training MAX
+- Horse Training x32
+- Horse Training x64
+- Horse Training x128
+- Pet Training Max After One Session
+- Pet Training Gain x4
+- Pet Training Gain x8
+- Pet Training Gain x16
+- Pet Training Gain x32
+- Pet Training Gain x64
+- Affection Immediately MAX - May affect quests/story
+- Affection x4
+- Affection x8
+- Affection x16
+- Affection x32
+- Animal Health Max after Brushing/Feeding/Petting - No need to enable
+- Press ↓ + X open Bag then clear items (Press + to sort) - Use with caution
+- Get Titles - No need to complete tasks
+- Win Useless Surprise Prize
 
 </details>
 
@@ -197,65 +256,6 @@
 - Horse Race Mult
 - Animals. Max
 - Villagers Max Heart
-
-</details>
-
-## 2D532E9C1B773907
-
-<details><summary>52 cheats</summary>
-
-- Created by pkk2023
-- Must Keep Enabled A
-- Must Keep Enabled B
-- GUTS max
-- Watering Can MAX
-- Sprint
-- Items Do Not Decrease
-- Freshness Does Not Decrease
-- Money Does Not Decrease - Shopping
-- Item Gain x4
-- Eating Does Not Consume Food - Food must be \>1
-- Bazaar Fund Does Not Decrease - Shopping
-- Resident Request Quick Complete
-- Bingo Task Quick Complete
-- ZR+A Restore Time
-- ZR+Y Pause Time
-- Press ↓ + A open Bag/Warehouse - Quality 7 Stars + Freshness MAX
-- Y Button - Hold after Glide Jump to Ascend (High)
-- Bazaar Fund Gain x2
-- Bazaar Fund Gain x4
-- Bazaar Fund Gain x8
-- Fast Fishing
-- Fishing Stamina Does Not Decrease
-- Fishing Bait Does Not Decrease
-- Cheer Gauge Fills Quickly
-- Cheer Gauge Full State
-- Freedom Affection x2
-- Freedom Affection x4
-- Freedom Affection x8
-- Freedom Affection x16
-- Freedom Affection x32
-- Horse Racing Stamina Does Not Decrease
-- Horse Affection MAX
-- Horse Training MAX
-- Horse Training x32
-- Horse Training x64
-- Horse Training x128
-- Pet Training Max After One Session
-- Pet Training Gain x4
-- Pet Training Gain x8
-- Pet Training Gain x16
-- Pet Training Gain x32
-- Pet Training Gain x64
-- Affection Immediately MAX - May affect quests/story
-- Affection x4
-- Affection x8
-- Affection x16
-- Affection x32
-- Animal Health Max after Brushing/Feeding/Petting - No need to enable
-- Press ↓ + X open Bag then clear items (Press + to sort) - Use with caution
-- Get Titles - No need to complete tasks
-- Win Useless Surprise Prize
 
 </details>
 

@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `220AA80516734F4C` | 1.0.3 | 2 | [cheats/220AA80516734F4C.txt](cheats/220AA80516734F4C.txt) |
 | `04E656ECEDB75A45` | ? | 2 | [cheats/04E656ECEDB75A45.txt](cheats/04E656ECEDB75A45.txt) |
-| `220AA80516734F4C` | ? | 2 | [cheats/220AA80516734F4C.txt](cheats/220AA80516734F4C.txt) |
 | `2B7C360D075F7544` | ? | 19 | [cheats/2B7C360D075F7544.txt](cheats/2B7C360D075F7544.txt) |
 
 [← All games](../../README.md)
 
-## 04E656ECEDB75A45
+## 220AA80516734F4C (v1.0.3)
 
 <details><summary>2 cheats</summary>
 
@@ -19,7 +19,7 @@
 
 </details>
 
-## 220AA80516734F4C
+## 04E656ECEDB75A45
 
 <details><summary>2 cheats</summary>
 

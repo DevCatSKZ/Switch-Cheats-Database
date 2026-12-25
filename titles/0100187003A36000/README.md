@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5831EC64D6B696FD` | 1.0.2 | 31 | [cheats/5831EC64D6B696FD.txt](cheats/5831EC64D6B696FD.txt) |
 | `DCD187E409188AB1` | 1.0.1 | 32 | [cheats/DCD187E409188AB1.txt](cheats/DCD187E409188AB1.txt) |
-| `0A3F0D21E67DAD80` | ? | 19 | [cheats/0A3F0D21E67DAD80.txt](cheats/0A3F0D21E67DAD80.txt) |
+| `0A3F0D21E67DAD80` | 1.0.0 | 19 | [cheats/0A3F0D21E67DAD80.txt](cheats/0A3F0D21E67DAD80.txt) |
 
 [← All games](../../README.md)
 
@@ -87,7 +87,7 @@
 
 </details>
 
-## 0A3F0D21E67DAD80
+## 0A3F0D21E67DAD80 (v1.0.0)
 
 <details><summary>19 cheats</summary>
 

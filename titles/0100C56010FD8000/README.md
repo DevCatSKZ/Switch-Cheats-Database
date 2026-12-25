@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `82051A9C802D0A4C` | ? | 11 | [cheats/82051A9C802D0A4C.txt](cheats/82051A9C802D0A4C.txt) |
+| `82051A9C802D0A4C` | 1.0.3 | 11 | [cheats/82051A9C802D0A4C.txt](cheats/82051A9C802D0A4C.txt) |
 | `C8CE497181FBD794` | ? | 5 | [cheats/C8CE497181FBD794.txt](cheats/C8CE497181FBD794.txt) |
 
 [← All games](../../README.md)
 
-## 82051A9C802D0A4C
+## 82051A9C802D0A4C (v1.0.3)
 
 Credits: TheZero
 

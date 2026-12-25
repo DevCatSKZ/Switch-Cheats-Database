@@ -4,14 +4,45 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `68DA496F6FA84150` | 2.0.1 | 24 | [cheats/68DA496F6FA84150.txt](cheats/68DA496F6FA84150.txt) |
 | `060F827BD2B38703` | 1.1.1 | 16 | [cheats/060F827BD2B38703.txt](cheats/060F827BD2B38703.txt) |
 | `999AAC4CC07E36BC` | 1.1.0 | 16 | [cheats/999AAC4CC07E36BC.txt](cheats/999AAC4CC07E36BC.txt) |
 | `BB89070F5B0028FF` | 1.0.2 | 19 | [cheats/BB89070F5B0028FF.txt](cheats/BB89070F5B0028FF.txt) |
 | `3C8B5AEAA796F844` | 1.0.1 | 177 | [cheats/3C8B5AEAA796F844.txt](cheats/3C8B5AEAA796F844.txt) |
 | `396C9D7D8EB611A3` | ? | 15 | [cheats/396C9D7D8EB611A3.txt](cheats/396C9D7D8EB611A3.txt) |
-| `68DA496F6FA84150` | ? | 24 | [cheats/68DA496F6FA84150.txt](cheats/68DA496F6FA84150.txt) |
 
 [← All games](../../README.md)
+
+## 68DA496F6FA84150 (v2.0.1)
+
+<details><summary>24 cheats</summary>
+
+- Restore Code (Use after unchecking any cheats below)
+- Time Manipulation
+- № 1. Reverse Time
+- № 2. Stop Time
+- Time Manipulation
+- Pikmin Effects
+- № 3. Red Pikmin Fire Forever
+- № 4. Pikmin x256
+- № 5. Ultra-spicy spray Unlimited
+- Pikmin Effects
+- Shopping/Items
+- № 6. Max Raw Materials
+- № 7. Inf Lab Purchases
+- № 8. Items x999 After Map Change
+- № 9. Oatchi training points 99 after learning
+- Shopping/Items
+- Damage/Other
+- №10. Player & Oatchi no damage + Lumiknoll
+- №11. One Hit Kill
+- №12. Oatchi Rush CoolDown Instant
+- №13. Oatchi Can HighJump Hold ZL
+- №14. Speed Increase
+- №15. Dandori Battles Easy Win
+- Damage/Other
+
+</details>
 
 ## 060F827BD2B38703 (v1.1.1)
 
@@ -288,36 +319,5 @@
 - №12. Oatchi Can HighJump Hold ZL
 - №13. Lumiknoll no damage at Night expeditions
 - №14. Dandori Battles Easy Win
-
-</details>
-
-## 68DA496F6FA84150
-
-<details><summary>24 cheats</summary>
-
-- Restore Code (Use after unchecking any cheats below)
-- Time Manipulation
-- № 1. Reverse Time
-- № 2. Stop Time
-- Time Manipulation
-- Pikmin Effects
-- № 3. Red Pikmin Fire Forever
-- № 4. Pikmin x256
-- № 5. Ultra-spicy spray Unlimited
-- Pikmin Effects
-- Shopping/Items
-- № 6. Max Raw Materials
-- № 7. Inf Lab Purchases
-- № 8. Items x999 After Map Change
-- № 9. Oatchi training points 99 after learning
-- Shopping/Items
-- Damage/Other
-- №10. Player & Oatchi no damage + Lumiknoll
-- №11. One Hit Kill
-- №12. Oatchi Rush CoolDown Instant
-- №13. Oatchi Can HighJump Hold ZL
-- №14. Speed Increase
-- №15. Dandori Battles Easy Win
-- Damage/Other
 
 </details>

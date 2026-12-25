@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `5441AF3C89F97E1D` | 1.0.1 | 117 | [cheats/5441AF3C89F97E1D.txt](cheats/5441AF3C89F97E1D.txt) |
-| `D824D4B1BBD45D03` | ? | 78 | [cheats/D824D4B1BBD45D03.txt](cheats/D824D4B1BBD45D03.txt) |
+| `D824D4B1BBD45D03` | 1.0.0 | 78 | [cheats/D824D4B1BBD45D03.txt](cheats/D824D4B1BBD45D03.txt) |
 
 [← All games](../../README.md)
 
@@ -133,7 +133,7 @@
 
 </details>
 
-## D824D4B1BBD45D03
+## D824D4B1BBD45D03 (v1.0.0)
 
 <details><summary>78 cheats</summary>
 

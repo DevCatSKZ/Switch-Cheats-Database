@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D76D38B9E285E4CC` | 1.1.0 | 3 | [cheats/D76D38B9E285E4CC.txt](cheats/D76D38B9E285E4CC.txt) |
+| `D76D38B9E285E4CC` | ? | 3 | [cheats/D76D38B9E285E4CC.txt](cheats/D76D38B9E285E4CC.txt) |
 
 [← All games](../../README.md)
 
-## D76D38B9E285E4CC (v1.1.0)
+## D76D38B9E285E4CC
 
 <details><summary>3 cheats</summary>
 

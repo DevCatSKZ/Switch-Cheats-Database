@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `32FC35DF1C50E1F1` | 1.14.0 | 7 | [cheats/32FC35DF1C50E1F1.txt](cheats/32FC35DF1C50E1F1.txt) |
+| `32FC35DF1C50E1F1` | 1.0.0 | 7 | [cheats/32FC35DF1C50E1F1.txt](cheats/32FC35DF1C50E1F1.txt) |
 
 [← All games](../../README.md)
 
-## 32FC35DF1C50E1F1 (v1.14.0)
+## 32FC35DF1C50E1F1 (v1.0.0)
 
 <details><summary>7 cheats</summary>
 

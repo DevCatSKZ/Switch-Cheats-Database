@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `7C37B073B19F3CCF` | ? | 15 | [cheats/7C37B073B19F3CCF.txt](cheats/7C37B073B19F3CCF.txt) |
+| `7C37B073B19F3CCF` | 1.0.4 | 15 | [cheats/7C37B073B19F3CCF.txt](cheats/7C37B073B19F3CCF.txt) |
 
 [← All games](../../README.md)
 
-## 7C37B073B19F3CCF
+## 7C37B073B19F3CCF (v1.0.4)
 
 Credits:  sword of the necromancer resurrection from 1.0.4 to 1.0.5
 

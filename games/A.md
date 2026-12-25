@@ -20,6 +20,7 @@
 | [ACA NEOGEO 3 COUNT BOUT](../titles/0100FC000AFC6000/README.md) | `0100FC000AFC6000` | 1 | 8 |
 | [ACA NEOGEO AERO FIGHTERS 2](../titles/0100AC40038F4000/README.md) | `0100AC40038F4000` | 1 | 8 |
 | [ACA NEOGEO AERO FIGHTERS 3](../titles/0100B91008780000/README.md) | `0100B91008780000` | 1 | 8 |
+| [ACA NEOGEO AGGRESSORS OF DARK KOMBAT](../titles/0100B4800AFBA000/README.md) | `0100B4800AFBA000` | 1 | 4 |
 | [ACA NEOGEO ART OF FIGHTING](../titles/01006A80038FC000/README.md) | `01006A80038FC000` | 1 | 5 |
 | [ACA NEOGEO ART OF FIGHTING 2](../titles/010066600877E000/README.md) | `010066600877E000` | 2 | 9 |
 | [ACA NEOGEO CROSSED SWORDS](../titles/0100D2400AFB0000/README.md) | `0100D2400AFB0000` | 2 | 24 |
@@ -46,9 +47,9 @@
 | [ACA NEOGEO STRIKERS 1945 PLUS](../titles/010061600BF7E000/README.md) | `010061600BF7E000` | 1 | 6 |
 | [ACA NEOGEO THE KING OF FIGHTERS '94](../titles/0100EB2001DCC000/README.md) | `0100EB2001DCC000` | 2 | 19 |
 | [ACA NEOGEO THE KING OF FIGHTERS '95](../titles/01009DC001DB6000/README.md) | `01009DC001DB6000` | 1 | 13 |
+| [ACA NEOGEO TWINKLE STAR SPRITES](../titles/0100B8300AFD8000/README.md) | `0100B8300AFD8000` | 1 | 10 |
 | [ACA NEOGEO WAKU WAKU 7](../titles/0100CEF001DC0000/README.md) | `0100CEF001DC0000` | 2 | 9 |
 | [ACA NEOGEO WORLD HEROES PERFECT](../titles/01009D4001DC4000/README.md) | `01009D4001DC4000` | 1 | 4 |
-| [ACA NeoGeo: Aggresors of Dark Kombat](../titles/0100B4800AFBA000/README.md) | `0100B4800AFBA000` | 1 | 4 |
 | [ACA NeoGeo: Alpha Mission II](../titles/0100A76002B46000/README.md) | `0100A76002B46000` | 1 | 4 |
 | [ACA NeoGeo: Art of Fighting 3](../titles/01004AC002B40000/README.md) | `01004AC002B40000` | 1 | 5 |
 | [ACA NeoGeo: Blazing Star](../titles/0100DFC003398000/README.md) | `0100DFC003398000` | 1 | 4 |
@@ -85,7 +86,6 @@
 | [ACA NeoGeo: The Last Blade 2](../titles/0100699008792000/README.md) | `0100699008792000` | 1 | 6 |
 | [ACA NeoGeo: The Super Spy](../titles/0100F7F00AFA2000/README.md) | `0100F7F00AFA2000` | 1 | 8 |
 | [ACA NeoGeo: Top Hunter Roddy & Cathy](../titles/0100A0D004FB0000/README.md) | `0100A0D004FB0000` | 1 | 7 |
-| [ACA NeoGeo: Twinke Star Sprits](../titles/0100B8300AFD8000/README.md) | `0100B8300AFD8000` | 1 | 10 |
 | [ACA NeoGeo: World Heroes 2](../titles/01001BD00915A000/README.md) | `01001BD00915A000` | 1 | 8 |
 | [ACA NeoGeo: World Heroes 2 Jet](../titles/01006C3004FAE000/README.md) | `01006C3004FAE000` | 1 | 4 |
 | [ACA NeoGeo: Zed Blade](../titles/01005AF004DBC000/README.md) | `01005AF004DBC000` | 1 | 20 |
@@ -294,7 +294,7 @@
 | [Asdivine Saga](../titles/0100B7F015BF2000/README.md) | `0100B7F015BF2000` | 1 | 29 |
 | [Ashen](../titles/010027B00E40E000/README.md) | `010027B00E40E000` | 1 | 85 |
 | [Ashwalkers](../titles/01002AE014006000/README.md) | `01002AE014006000` | 1 | 7 |
-| [Asphalt Legends – Nintendo Switch™ 2 Edition](../titles/01007B000C834000/README.md) | `01007B000C834000` | 1 | 12 |
+| [Asphalt Legends](../titles/01007B000C834000/README.md) | `01007B000C834000` | 1 | 12 |
 | [Assassin's Creed Brotherhood](../titles/0100670014483001/README.md) | `0100670014483001` | 1 | 8 |
 | [Assassin's Creed II - Audio Package (French, Spanish, German, Italian, Russian, Japanese)](../titles/0100670014483003/README.md) | `0100670014483003` | 1 | 8 |
 | [Assassin's Creed Revelations](../titles/0100670014483002/README.md) | `0100670014483002` | 1 | 8 |
@@ -324,7 +324,6 @@
 | [ASTRONEER (JP)](../titles/010080E016282000/README.md) | `010080E016282000` | 1 | 11 |
 | [Astronite](../titles/0100FD6018690000/README.md) | `0100FD6018690000` | 1 | 5 |
 | [AstroWings: Space War](../titles/0100DF401249C000/README.md) | `0100DF401249C000` | 1 | 6 |
-| [Atelier Arland series Deluxe Pack](../titles/010088600C66E000/README.md) | `010088600C66E000` | 1 | 6 |
 | [Atelier Ayesha: The Alchemist of Dusk DX](../titles/0100D9D00EE8C000/README.md) | `0100D9D00EE8C000` | 1 | 19 |
 | [Atelier Escha & Logy: Alchemists of the Dusk Sky DX](../titles/0100E5600EE8E000/README.md) | `0100E5600EE8E000` | 1 | 126 |
 | [Atelier Firis: The Alchemist and the Mysterious Journey DX](../titles/010023201421E000/README.md) | `010023201421E000` | 1 | 25 |
@@ -335,6 +334,7 @@
 | [Atelier Meruru \~The Apprentice of Arland\~ DX](../titles/0100ADD00C6FA000/README.md) | `0100ADD00C6FA000` | 1 | 10 |
 | [Atelier Resleriana: The Red Alchemist & the White Guardian](../titles/01000F9020CD4000/README.md) | `01000F9020CD4000` | 4 | 56 |
 | [Atelier Resleriana: The Red Alchemist & the White Guardian](../titles/0100B4E020CE2000/README.md) | `0100B4E020CE2000` | 1 | 9 |
+| [Atelier Rorona \~The Alchemist of Arland\~ DX](../titles/010088600C66E000/README.md) | `010088600C66E000` | 1 | 6 |
 | [Atelier Ryza 2: Lost Legends & the Secret Fairy](../titles/01009A9012022000/README.md) | `01009A9012022000` | 6 | 63 |
 | [Atelier Ryza 2: Lost Legends & the Secret Fairy DX](../titles/01004D5023B32000/README.md) | `01004D5023B32000` | 1 | 34 |
 | [Atelier Ryza 3: Alchemist of the End & the Secret Key](../titles/010095E018944000/README.md) | `010095E018944000` | 5 | 266 |
@@ -351,7 +351,7 @@
 | [Atomic Owl](../titles/01004F3025324000/README.md) | `01004F3025324000` | 1 | 7 |
 | [Atomicrops](../titles/0100AD30095A4000/README.md) | `0100AD30095A4000` | 2 | 8 |
 | [Attack of the Karens](../titles/01008AF01E2C6000/README.md) | `01008AF01E2C6000` | 1 | 6 |
-| [Attack on Titan 2: Final Battle (US version) - Retail Only](../titles/010034500641A000/README.md) | `010034500641A000` | 2 | 19 |
+| [Attack on Titan 2](../titles/010034500641A000/README.md) | `010034500641A000` | 2 | 19 |
 | [Aura of Worlds](../titles/0100DEC01FD24000/README.md) | `0100DEC01FD24000` | 1 | 6 |
 | [Avatar Legends: The Fighting Game](../titles/0100CBB027BA4000/README.md) | `0100CBB027BA4000` | 1 | 4 |
 | [Avatar The Last Airbender: Quest for Balance](../titles/0100BDF015760000/README.md) | `0100BDF015760000` | 1 | 29 |

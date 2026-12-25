@@ -6,8 +6,23 @@
  "regions": "AU/EU/HK/KR/US",
  "builds": [
   {
+   "id": "67DACC049CEEE858",
+   "version": "1.0.5",
+   "cheats": 7,
+   "credits": "James45",
+   "names": [
+    "01# Max Boost in battle",
+    "02# 9999999 GP",
+    "03# 99999 Job point",
+    "04# 9999 HP in battle",
+    "05# 999 MP in battle",
+    "07# Final action of all equipment",
+    "08# Max XP"
+   ]
+  },
+  {
    "id": "B88A8D8E5516DDE9",
-   "version": "1.4.0",
+   "version": "1.0.4",
    "cheats": 116,
    "credits": "patjenova",
    "names": [
@@ -131,27 +146,12 @@
   },
   {
    "id": "07A71ACE45B7D6AE",
-   "version": "1.3.0",
+   "version": "1.0.3",
    "cheats": 2,
    "credits": null,
    "names": [
     "Speed Up (Hold ZL)",
     "ONEPATH TRAVELER (Hold ZR)"
-   ]
-  },
-  {
-   "id": "67DACC049CEEE858",
-   "version": "1.0.5",
-   "cheats": 7,
-   "credits": "James45",
-   "names": [
-    "01# Max Boost in battle",
-    "02# 9999999 GP",
-    "03# 99999 Job point",
-    "04# 9999 HP in battle",
-    "05# 999 MP in battle",
-    "07# Final action of all equipment",
-    "08# Max XP"
    ]
   },
   {
@@ -197,7 +197,7 @@
   },
   {
    "id": "0D8A6A8804A6654C",
-   "version": null,
+   "version": "1.0.0",
    "cheats": 22,
    "credits": "James45 ",
    "names": [

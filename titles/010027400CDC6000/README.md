@@ -1,10 +1,10 @@
-# Divinity: Original Sin 2 - Nintendo Switch™ 2 Edition
+# Divinity: Original Sin 2 - Definitive Edition
 
 **Title ID:** `010027400CDC6000` · **Publisher:** Larian Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `4979B200D53BB282` | 1.0.10 | 29 | [cheats/4979B200D53BB282.txt](cheats/4979B200D53BB282.txt) |
+| `4979B200D53BB282` | 1.0.12 | 29 | [cheats/4979B200D53BB282.txt](cheats/4979B200D53BB282.txt) |
 | `1DD992E93E645A52` | ? | 5 | [cheats/1DD992E93E645A52.txt](cheats/1DD992E93E645A52.txt) |
 | `3C4E2B234CB55B78` | ? | 18 | [cheats/3C4E2B234CB55B78.txt](cheats/3C4E2B234CB55B78.txt) |
 | `7D3432C23010C1BD` | ? | 18 | [cheats/7D3432C23010C1BD.txt](cheats/7D3432C23010C1BD.txt) |
@@ -14,7 +14,7 @@
 
 [← All games](../../README.md)
 
-## 4979B200D53BB282 (v1.0.10)
+## 4979B200D53BB282 (v1.0.12)
 
 <details><summary>29 cheats</summary>
 

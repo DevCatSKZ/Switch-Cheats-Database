@@ -18,16 +18,6 @@
    ]
   },
   {
-   "id": "EE35389BEB0FF248",
-   "version": "1.1.0",
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Hold L on Buy to get Max Money",
-    "Inf Stamina"
-   ]
-  },
-  {
    "id": "59624BD909DFDD4B",
    "version": "1.0.2",
    "cheats": 8,
@@ -45,6 +35,16 @@
   },
   {
    "id": "1BBC6341E973E943",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Hold L on Buy to get Max Money",
+    "Inf Stamina"
+   ]
+  },
+  {
+   "id": "EE35389BEB0FF248",
    "version": null,
    "cheats": 2,
    "credits": null,

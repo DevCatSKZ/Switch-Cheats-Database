@@ -6,9 +6,9 @@
 |---|---|---:|---|
 | `C2979457A5785216` | 1.0.7 | 8 | [cheats/C2979457A5785216.txt](cheats/C2979457A5785216.txt) |
 | `DD026564E85D710B` | 1.0.2 | 9 | [cheats/DD026564E85D710B.txt](cheats/DD026564E85D710B.txt) |
+| `9C69B88F4FCB6C27` | 1.0.0 | 12 | [cheats/9C69B88F4FCB6C27.txt](cheats/9C69B88F4FCB6C27.txt) |
 | `77FC645D80C16999` | ? | 2 | [cheats/77FC645D80C16999.txt](cheats/77FC645D80C16999.txt) |
 | `793A31892F3AD547` | ? | 22 | [cheats/793A31892F3AD547.txt](cheats/793A31892F3AD547.txt) |
-| `9C69B88F4FCB6C27` | ? | 12 | [cheats/9C69B88F4FCB6C27.txt](cheats/9C69B88F4FCB6C27.txt) |
 | `D539FA1D45BE2D76` | ? | 10 | [cheats/D539FA1D45BE2D76.txt](cheats/D539FA1D45BE2D76.txt) |
 
 [← All games](../../README.md)
@@ -41,6 +41,25 @@
 - All Container Items Quality 999
 - Walk Through Walls (Hold L)
 - Moon Jump
+
+</details>
+
+## 9C69B88F4FCB6C27 (v1.0.0)
+
+<details><summary>12 cheats</summary>
+
+- Walk Through Walls (Hold L)
+- have the highest quality item
+- Have Multiple Money
+- Skill Tree Free to Unlock
+- Break Defense to enemy
+- Have Ap point Max
+- Moon Jump
+- Items increment off
+- The characteristic effect is maximum
+- Have Gems not reduced
+- Have Multi Experience
+- Items increment on
 
 </details>
 
@@ -79,25 +98,6 @@
 - Post-war materials stored in the material box
 - Prop increment is closed when blending/copying
 - Ker 8 times
-
-</details>
-
-## 9C69B88F4FCB6C27
-
-<details><summary>12 cheats</summary>
-
-- Walk Through Walls (Hold L)
-- have the highest quality item
-- Have Multiple Money
-- Skill Tree Free to Unlock
-- Break Defense to enemy
-- Have Ap point Max
-- Moon Jump
-- Items increment off
-- The characteristic effect is maximum
-- Have Gems not reduced
-- Have Multi Experience
-- Items increment on
 
 </details>
 

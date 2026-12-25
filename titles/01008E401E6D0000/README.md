@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `C124FFD193F533B4` | ? | 4 | [cheats/C124FFD193F533B4.txt](cheats/C124FFD193F533B4.txt) |
+| `C124FFD193F533B4` | 1.0.1 | 4 | [cheats/C124FFD193F533B4.txt](cheats/C124FFD193F533B4.txt) |
 
 [← All games](../../README.md)
 
-## C124FFD193F533B4
+## C124FFD193F533B4 (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

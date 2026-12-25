@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `1A58C1F5EA3D52CC` | 1.2.0 | 2 | [cheats/1A58C1F5EA3D52CC.txt](cheats/1A58C1F5EA3D52CC.txt) |
+| `1A58C1F5EA3D52CC` | ? | 2 | [cheats/1A58C1F5EA3D52CC.txt](cheats/1A58C1F5EA3D52CC.txt) |
 
 [← All games](../../README.md)
 
-## 1A58C1F5EA3D52CC (v1.2.0)
+## 1A58C1F5EA3D52CC
 
 <details><summary>2 cheats</summary>
 

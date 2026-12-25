@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `69A45110D07F0442` | ? | 18 | [cheats/69A45110D07F0442.txt](cheats/69A45110D07F0442.txt) |
+| `69A45110D07F0442` | 1.0.7 | 18 | [cheats/69A45110D07F0442.txt](cheats/69A45110D07F0442.txt) |
 | `9237D917928AEB4A` | ? | 10 | [cheats/9237D917928AEB4A.txt](cheats/9237D917928AEB4A.txt) |
 
 [← All games](../../README.md)
 
-## 69A45110D07F0442
+## 69A45110D07F0442 (v1.0.7)
 
 <details><summary>18 cheats</summary>
 

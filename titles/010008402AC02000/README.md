@@ -1,6 +1,6 @@
 # STEEL VANGUARD:Project ARES
 
-**Title ID:** `010008402AC02000` · **Publisher:** GZOE · **Region:** AU/EU/JP/US
+**Title ID:** `010008402AC02000` · **Publisher:** GZOE · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

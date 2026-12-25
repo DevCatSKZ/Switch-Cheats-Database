@@ -4,10 +4,18 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `9788857E1FFCDF03` | 1.20 | 1 | [cheats/9788857E1FFCDF03.txt](cheats/9788857E1FFCDF03.txt) |
 | `CF82524FEAE270B6` | 1.12 | 3 | [cheats/CF82524FEAE270B6.txt](cheats/CF82524FEAE270B6.txt) |
-| `9788857E1FFCDF03` | ? | 1 | [cheats/9788857E1FFCDF03.txt](cheats/9788857E1FFCDF03.txt) |
 
 [← All games](../../README.md)
+
+## 9788857E1FFCDF03 (v1.20)
+
+<details><summary>1 cheats</summary>
+
+- RRS 100%
+
+</details>
 
 ## CF82524FEAE270B6 (v1.12)
 
@@ -18,13 +26,5 @@ Credits: Breeze beta99o
 - î‚¥ îƒ„ instant drift charge
 - î‚¥ îƒ„ instant water drift charge
 -  instant drift charge
-
-</details>
-
-## 9788857E1FFCDF03
-
-<details><summary>1 cheats</summary>
-
-- RRS 100%
 
 </details>

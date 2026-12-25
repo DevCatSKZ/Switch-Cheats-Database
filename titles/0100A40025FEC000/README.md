@@ -1,4 +1,4 @@
-# Kingdom's Return: Time-Eating Fruit and the Ancient Monster Nintendo Switch 2 Edition
+# Kingdom's Return: Time-Eating Fruit and the Ancient Monster
 
 **Title ID:** `0100A40025FEC000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
 

@@ -2,7 +2,7 @@
  "id": "0100E65002BB8000",
  "name": "Stardew Valley",
  "publisher": "ConcernedApe",
- "released": "20251225",
+ "released": "20171005",
  "regions": "AU/EU/JP/KR/US",
  "builds": [
   {
@@ -122,7 +122,7 @@
   },
   {
    "id": "44BA37318C492264",
-   "version": "1.2.0",
+   "version": null,
    "cheats": 11,
    "credits": null,
    "names": [

@@ -47,8 +47,20 @@
    ]
   },
   {
+   "id": "9FDA2C32E8DE3EBF",
+   "version": "2.3.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "#01# Player Infinite Super",
+    "#02# CPU No Super",
+    "Infinite Super",
+    "CPU No Super"
+   ]
+  },
+  {
    "id": "A9B238505A969318",
-   "version": "1.9.0",
+   "version": "2.2.0",
    "cheats": 4,
    "credits": null,
    "names": [
@@ -60,7 +72,7 @@
   },
   {
    "id": "F5942324C223CD16",
-   "version": "1.8.0",
+   "version": "2.1.1",
    "cheats": 2,
    "credits": null,
    "names": [
@@ -70,7 +82,7 @@
   },
   {
    "id": "88EF9ECB522D12DB",
-   "version": "1.7.0",
+   "version": "2.1.0",
    "cheats": 6,
    "credits": null,
    "names": [
@@ -84,24 +96,12 @@
   },
   {
    "id": "4B9A64DED26C6E46",
-   "version": "1.6.0",
+   "version": "2.0.1",
    "cheats": 2,
    "credits": null,
    "names": [
     "#01# Player Infinite Super",
     "Infinite Super"
-   ]
-  },
-  {
-   "id": "9FDA2C32E8DE3EBF",
-   "version": "1.10.0",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "#01# Player Infinite Super",
-    "#02# CPU No Super",
-    "Infinite Super",
-    "CPU No Super"
    ]
   },
   {

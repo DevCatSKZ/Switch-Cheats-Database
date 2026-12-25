@@ -1,6 +1,6 @@
 # Deep Rock Galactic: Survivor
 
-**Title ID:** `01003EC027CC8000` · **Publisher:** Ghost Ship Publishing · **Region:** AU/EU/JP/US
+**Title ID:** `01003EC027CC8000` · **Publisher:** Ghost Ship Publishing · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `3F8FFAD9352A760A` | 1.0.1 | 10 | [cheats/3F8FFAD9352A760A.txt](cheats/3F8FFAD9352A760A.txt) |
+| `6DA232F1929A838E` | 1.0.0 | 18 | [cheats/6DA232F1929A838E.txt](cheats/6DA232F1929A838E.txt) |
 | `00C2155000000000` | ? | 2 | [cheats/00C2155000000000.txt](cheats/00C2155000000000.txt) |
-| `6DA232F1929A838E` | ? | 18 | [cheats/6DA232F1929A838E.txt](cheats/6DA232F1929A838E.txt) |
 
 [← All games](../../README.md)
 
@@ -27,16 +27,7 @@
 
 </details>
 
-## 00C2155000000000
-
-<details><summary>2 cheats</summary>
-
-- hitanywhere off
-- hitanywhere mode
-
-</details>
-
-## 6DA232F1929A838E
+## 6DA232F1929A838E (v1.0.0)
 
 <details><summary>18 cheats</summary>
 
@@ -58,5 +49,14 @@
 - hitanywhere2 ZR off
 - Lincle Crossbows rapid inf Y
 - Infinite Specia
+
+</details>
+
+## 00C2155000000000
+
+<details><summary>2 cheats</summary>
+
+- hitanywhere off
+- hitanywhere mode
 
 </details>

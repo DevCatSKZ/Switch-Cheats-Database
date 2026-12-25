@@ -1,4 +1,4 @@
-# Subnautica - Nintendo Switch™ 2 Edition
+# Subnautica
 
 **Title ID:** `0100429011144000` · **Publisher:** Unknown Worlds Entertainment · **Region:** AU/EU/JP/KR/US
 

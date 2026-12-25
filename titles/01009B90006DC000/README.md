@@ -1,4 +1,4 @@
-# Super Mario Maker™ 2 + Nintendo Switch Online Bundle
+# Super Mario Maker™ 2
 
 **Title ID:** `01009B90006DC000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 

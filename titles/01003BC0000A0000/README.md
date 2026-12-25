@@ -1,14 +1,14 @@
-# Splatoon™ 2 + Nintendo Switch Online Individual Membership (12 Months)
+# Splatoon™ 2
 
 **Title ID:** `01003BC0000A0000` · **Publisher:** Nintendo · **Region:** AU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `1729DD426870976B` | ? | 5 | [cheats/1729DD426870976B.txt](cheats/1729DD426870976B.txt) |
+| `1729DD426870976B` | 5.5.0 | 5 | [cheats/1729DD426870976B.txt](cheats/1729DD426870976B.txt) |
 
 [← All games](../../README.md)
 
-## 1729DD426870976B
+## 1729DD426870976B (v5.5.0)
 
 <details><summary>5 cheats</summary>
 

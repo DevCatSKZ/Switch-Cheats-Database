@@ -6,19 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "5814A3099A30B54A",
-   "version": "1.1.0",
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Lives unlimited",
-    "Time Freeze ON",
-    "Time Freeze OFF",
-    "Sonic Enable",
-    "Baby Robo Enable"
-   ]
-  },
-  {
    "id": "CD6B72795A650749",
    "version": "1.0.3",
    "cheats": 7,
@@ -35,6 +22,19 @@
   },
   {
    "id": "0DA43DE40287B24A",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Time Freeze ON",
+    "Time Freeze OFF",
+    "Sonic Enable",
+    "Baby Robo Enable"
+   ]
+  },
+  {
+   "id": "5814A3099A30B54A",
    "version": null,
    "cheats": 5,
    "credits": null,

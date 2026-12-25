@@ -1,6 +1,6 @@
 # Pokémon Pokopia
 
-**Title ID:** `0400A3A01EE4C000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/US
+**Title ID:** `0400A3A01EE4C000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

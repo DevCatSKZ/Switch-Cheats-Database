@@ -2,7 +2,7 @@
  "id": "01007820196A6000",
  "name": "Red Dead Redemption",
  "publisher": "ROCKSTAR GAMES",
- "released": "20251202",
+ "released": "20230817",
  "regions": "AU/EU/HK/KR/US",
  "builds": [
   {
@@ -37,58 +37,8 @@
    ]
   },
   {
-   "id": "F68A7D87ABAC6AAC",
-   "version": "1.0.2",
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "FXAA ON (default)",
-    "FXAA OFF",
-    "Invincible on",
-    "Invincible Off",
-    "infinite Bullets",
-    "Items not reduced",
-    "no reloading required",
-    "Horse speed 2x",
-    "Horse Speed 3x",
-    "Horse Speed 4x",
-    "Horse speed 5x",
-    "Horse stamina unlimited",
-    "running speed 1.5x",
-    "Dead Eye infinite use"
-   ]
-  },
-  {
-   "id": "90D38D285A365D9E",
-   "version": null,
-   "cheats": 20,
-   "credits": "DRKM43 / 怪盗B",
-   "names": [
-    "by-怪盗B",
-    "God",
-    "Inf.Ammo",
-    "No Reload",
-    "Horse Speed 2X",
-    "Horse Speed 3X",
-    "Horse Speed 4X",
-    "Horse Speed 5X",
-    "Horse Inf.Stamina",
-    "Inf. Dead Eye",
-    "FXAA ON (default)",
-    "FXAA OFF",
-    "by-怪盗B",
-    "by-怪盗B} - MUST BE ON",
-    "50.000$ - WIP/NOT WORKING",
-    "Horse Speed 2X - CANT BE DISABLED",
-    "Horse Speed 3X - CANT BE DISABLED",
-    "Horse Speed 4X - CANT BE DISABLED",
-    "Horse Speed 5X - CANT BE DISABLED",
-    "Inf. Dead Eye - WIP/NOT WORKING"
-   ]
-  },
-  {
    "id": "B97EF033026D1E6F",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 34,
    "credits": "by-怪盗B",
    "names": [
@@ -126,6 +76,56 @@
     "Turn on drunk mode (effective after closing the + menu)",
     "Unlock glamorous clothes (valid after closing the + menu)",
     "Unlock gang trends (valid after closing +menu)"
+   ]
+  },
+  {
+   "id": "F68A7D87ABAC6AAC",
+   "version": "1.0.2",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "FXAA ON (default)",
+    "FXAA OFF",
+    "Invincible on",
+    "Invincible Off",
+    "infinite Bullets",
+    "Items not reduced",
+    "no reloading required",
+    "Horse speed 2x",
+    "Horse Speed 3x",
+    "Horse Speed 4x",
+    "Horse speed 5x",
+    "Horse stamina unlimited",
+    "running speed 1.5x",
+    "Dead Eye infinite use"
+   ]
+  },
+  {
+   "id": "90D38D285A365D9E",
+   "version": "1.0.1",
+   "cheats": 20,
+   "credits": "DRKM43 / 怪盗B",
+   "names": [
+    "by-怪盗B",
+    "God",
+    "Inf.Ammo",
+    "No Reload",
+    "Horse Speed 2X",
+    "Horse Speed 3X",
+    "Horse Speed 4X",
+    "Horse Speed 5X",
+    "Horse Inf.Stamina",
+    "Inf. Dead Eye",
+    "FXAA ON (default)",
+    "FXAA OFF",
+    "by-怪盗B",
+    "by-怪盗B} - MUST BE ON",
+    "50.000$ - WIP/NOT WORKING",
+    "Horse Speed 2X - CANT BE DISABLED",
+    "Horse Speed 3X - CANT BE DISABLED",
+    "Horse Speed 4X - CANT BE DISABLED",
+    "Horse Speed 5X - CANT BE DISABLED",
+    "Inf. Dead Eye - WIP/NOT WORKING"
    ]
   }
  ]

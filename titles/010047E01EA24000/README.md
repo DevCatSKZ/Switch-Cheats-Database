@@ -4,10 +4,125 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `728D92CB9E54CE7A` | 1.0.8 | 108 | [cheats/728D92CB9E54CE7A.txt](cheats/728D92CB9E54CE7A.txt) |
 | `C0D9B410A09A4ADD` | 1.0.5 | 112 | [cheats/C0D9B410A09A4ADD.txt](cheats/C0D9B410A09A4ADD.txt) |
-| `728D92CB9E54CE7A` | ? | 108 | [cheats/728D92CB9E54CE7A.txt](cheats/728D92CB9E54CE7A.txt) |
 
 [← All games](../../README.md)
+
+## 728D92CB9E54CE7A (v1.0.8)
+
+<details><summary>108 cheats</summary>
+
+- 60 FPS
+- 45 FPS
+- Default 30 FPS
+- Enable DRS (Handheld 180p\<=\>720p) (Docked 270p\<=\>1080p)
+- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
+- Default Enable DRS (Handheld 576p\<=\>720p) (Docked 864p\<=\>1080p)
+- Disable Dynamic Resolution Scaling
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Handheld RRS 80% (576p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 90% (648p)
+- Default Handheld RRS 100% (720p)
+- Handheld RRS 150% (1080p)
+- Handheld RRS 200% (1440p)
+- Docked RRS 66.66% (720p)
+- Docked RRS 70% (756p)
+- Docked RRS 71.11% (768p)
+- Docked RRS 75% (812p)
+- Docked RRS 83.33% (900p)
+- Default Docked RRS 100% (1080p)
+- Docked RRS 133.33% (1440p)
+- Docked RRS 200% (2160p)
+- Image Sharpening OFF
+- Default Custom Image Sharpening?
+- Image Sharpening ON x0.5
+- Image Sharpening ON x1.0
+- Image Sharpening ON x1.5
+- Image Sharpening ON x2.0
+- Don't Use TAAU
+- Default Use TAAU Stock (For Use With TAA or TAA + TSR)
+- Use TAAU Plus (For Use With TAA or TAA + TSR)
+- AA OFF (Crash If TAAU ON, Breaks Pause Menus)
+- AA mode = FXAA (TAA & TSR OFF & Crash If TAAU ON)
+- AA mode = TAA (FXAA & TSR OFF & OK With TAAU ON)
+- Default AA mode = FXAA + TSR (TAA OFF & Crash If TAAU ON)
+- AA mode = TAA + TSR (FXAA OFF & OK With TAAU ON)
+- Filtering Type-0 (Nearest)
+- Filtering Type-1 (Simple Bilinear)
+- Filtering Type-2 (Directional Blur)
+- Default Filtering Type-3 (Lanczos 2)
+- Filtering Type-4 (Lanczos 3)
+- Filtering Type-5 (Gaussian-Filtered)
+- Rough Refractions (BG Blurring) OFF
+- Default Rough Refractions (BG Blurring) ON
+- Vignette OFF
+- Default Vignette ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Motion Blur OFF
+- Default Motion Blur ON (Auto?)
+- Motion Blur ON x0.2
+- Motion Blur ON x0.5
+- Motion Blur ON x1.0
+- CHROM AB OFF
+- Default CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Default DOF OFF
+- DOF ON
+- View Distance Scale x0.5
+- View Distance Scale x0.8
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Default Shadow Distance x0.3
+- Shadow Distance x0.5
+- Shadow Distance x0.75
+- Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- Default SSA0 x0.5
+- SSA0 x1
+- SSA0 x1.5
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- Detail Mode Low
+- Default Detail Mode Medium
+- Detail Mode High
+- Adaptive Exposure OFF
+- Default Adaptive Exposure ON
+- Foliage OFF (Experimental)
+- Default Foliage ON
+- Default Disable Fully Load Textures ASAP
+- Enable Fully Load Textures ASAP (Experimental, May Crash The Game)
+- Default Max Quality Override To Highest OFF
+- Max Quality Override To Highest ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+
+</details>
 
 ## C0D9B410A09A4ADD (v1.0.5)
 
@@ -125,120 +240,5 @@
 - Default Distortion Effects ON
 - Shield Health Max
 -  moonjump - fly
-
-</details>
-
-## 728D92CB9E54CE7A
-
-<details><summary>108 cheats</summary>
-
-- 60 FPS
-- 45 FPS
-- Default 30 FPS
-- Enable DRS (Handheld 180p\<=\>720p) (Docked 270p\<=\>1080p)
-- Enable DRS (Handheld 360p\<=\>720p) (Docked 540p\<=\>1080p)
-- Default Enable DRS (Handheld 576p\<=\>720p) (Docked 864p\<=\>1080p)
-- Disable Dynamic Resolution Scaling
-- Handheld RRS 50% (360p)
-- Handheld RRS 66.66% (480p)
-- Handheld RRS 75% (540p)
-- Handheld RRS 80% (576p)
-- Handheld RRS 85% (612p)
-- Handheld RRS 90% (648p)
-- Default Handheld RRS 100% (720p)
-- Handheld RRS 150% (1080p)
-- Handheld RRS 200% (1440p)
-- Docked RRS 66.66% (720p)
-- Docked RRS 70% (756p)
-- Docked RRS 71.11% (768p)
-- Docked RRS 75% (812p)
-- Docked RRS 83.33% (900p)
-- Default Docked RRS 100% (1080p)
-- Docked RRS 133.33% (1440p)
-- Docked RRS 200% (2160p)
-- Image Sharpening OFF
-- Default Custom Image Sharpening?
-- Image Sharpening ON x0.5
-- Image Sharpening ON x1.0
-- Image Sharpening ON x1.5
-- Image Sharpening ON x2.0
-- Don't Use TAAU
-- Default Use TAAU Stock (For Use With TAA or TAA + TSR)
-- Use TAAU Plus (For Use With TAA or TAA + TSR)
-- AA OFF (Crash If TAAU ON, Breaks Pause Menus)
-- AA mode = FXAA (TAA & TSR OFF & Crash If TAAU ON)
-- AA mode = TAA (FXAA & TSR OFF & OK With TAAU ON)
-- Default AA mode = FXAA + TSR (TAA OFF & Crash If TAAU ON)
-- AA mode = TAA + TSR (FXAA OFF & OK With TAAU ON)
-- Filtering Type-0 (Nearest)
-- Filtering Type-1 (Simple Bilinear)
-- Filtering Type-2 (Directional Blur)
-- Default Filtering Type-3 (Lanczos 2)
-- Filtering Type-4 (Lanczos 3)
-- Filtering Type-5 (Gaussian-Filtered)
-- Rough Refractions (BG Blurring) OFF
-- Default Rough Refractions (BG Blurring) ON
-- Vignette OFF
-- Default Vignette ON
-- Foggy Scene OFF
-- Default Foggy Scene ON
-- Motion Blur OFF
-- Default Motion Blur ON (Auto?)
-- Motion Blur ON x0.2
-- Motion Blur ON x0.5
-- Motion Blur ON x1.0
-- CHROM AB OFF
-- Default CHROM AB ON
-- Default Lens Flare OFF
-- Lens Flare ON
-- Sky Lighting Quality OFF
-- Default Sky Lighting Quality ON
-- Default DOF OFF
-- DOF ON
-- View Distance Scale x0.5
-- View Distance Scale x0.8
-- Default View Distance Scale x1
-- View Distance Scale x1.5
-- View Distance Scale x2
-- Default Anisotropic Filtering x1
-- Anisotropic Filtering x2
-- Anisotropic Filtering x4
-- Anisotropic Filtering x8
-- Anisotropic Filtering x16
-- Shadow Low (Unfiltered)
-- Shadow Low
-- Default Shadow Medium
-- Shadow High
-- Shadow Max
-- Default Shadow Distance x0.3
-- Shadow Distance x0.5
-- Shadow Distance x0.75
-- Shadow Distance x1
-- Shadow Distance x1.5
-- Shadow Distance x2
-- SSA0 OFF
-- Default SSA0 x0.5
-- SSA0 x1
-- SSA0 x1.5
-- SSA0 x2
-- Bloom OFF
-- Bloom Very Low
-- Default Bloom Low
-- Bloom Medium
-- Bloom High
-- Bloom Very High
-- Detail Mode Low
-- Default Detail Mode Medium
-- Detail Mode High
-- Adaptive Exposure OFF
-- Default Adaptive Exposure ON
-- Foliage OFF (Experimental)
-- Default Foliage ON
-- Default Disable Fully Load Textures ASAP
-- Enable Fully Load Textures ASAP (Experimental, May Crash The Game)
-- Default Max Quality Override To Highest OFF
-- Max Quality Override To Highest ON
-- Distortion Effects OFF
-- Default Distortion Effects ON
 
 </details>

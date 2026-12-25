@@ -6,27 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "8A49C2D4180B9477",
-   "version": "1.1.0",
-   "cheats": 13,
-   "credits": null,
-   "names": [
-    "XP Max",
-    "Bullet is not reduced",
-    "Focus time lock-bpm does not move",
-    "Single-person survival mode unlimited hp",
-    "Set the first item to unlimited items",
-    "No need to change magazines",
-    "Battle mode unlimited hp",
-    "单人生存模式无限hp",
-    "子弹不减",
-    "无需装换弹夹",
-    "聚焦时间锁定-bpm不动",
-    "战役模式无限hp",
-    "设置物品第一项为无限物品"
-   ]
-  },
-  {
    "id": "6888027D61CF603D",
    "version": "1.0.1",
    "cheats": 10,
@@ -57,6 +36,27 @@
     "Set the first item to unlimited items",
     "Single-person survival mode unlimited hp",
     "XP Max"
+   ]
+  },
+  {
+   "id": "8A49C2D4180B9477",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "XP Max",
+    "Bullet is not reduced",
+    "Focus time lock-bpm does not move",
+    "Single-person survival mode unlimited hp",
+    "Set the first item to unlimited items",
+    "No need to change magazines",
+    "Battle mode unlimited hp",
+    "单人生存模式无限hp",
+    "子弹不减",
+    "无需装换弹夹",
+    "聚焦时间锁定-bpm不动",
+    "战役模式无限hp",
+    "设置物品第一项为无限物品"
    ]
   }
  ]

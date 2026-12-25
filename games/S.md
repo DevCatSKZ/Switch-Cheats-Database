@@ -260,8 +260,8 @@
 | [Spiritfarer](../titles/0100BD400DC52000/README.md) | `0100BD400DC52000` | 7 | 48 |
 | [Spirittea](../titles/0100AF9017F8E000/README.md) | `0100AF9017F8E000` | 1 | 5 |
 | [Splasher](../titles/0100FF9003F10000/README.md) | `0100FF9003F10000` | 2 | 5 |
-| [Splatoon™ 2 + Nintendo Switch Online Individual Membership (12 months - 365 days)](../titles/0100F8F0000A2000/README.md) | `0100F8F0000A2000` | 2 | 6 |
-| [Splatoon™ 2 + Nintendo Switch Online Individual Membership (12 Months)](../titles/01003BC0000A0000/README.md) | `01003BC0000A0000` | 1 | 5 |
+| [Splatoon™ 2](../titles/01003BC0000A0000/README.md) | `01003BC0000A0000` | 1 | 5 |
+| [Splatoon™ 2](../titles/0100F8F0000A2000/README.md) | `0100F8F0000A2000` | 2 | 6 |
 | [Splatoon™ 3](../titles/0100C2500FC20000/README.md) | `0100C2500FC20000` | 7 | 39 |
 | [SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated](../titles/010062800D39C000/README.md) | `010062800D39C000` | 2 | 93 |
 | [SpongeBob SquarePants: The Cosmic Shake](../titles/01009FB0172F4000/README.md) | `01009FB0172F4000` | 5 | 268 |
@@ -280,6 +280,7 @@
 | [STAR OCEAN THE SECOND STORY R](../titles/010065301A2E0000/README.md) | `010065301A2E0000` | 5 | 303 |
 | [Star of Providence](../titles/010077001CCE8000/README.md) | `010077001CCE8000` | 1 | 13 |
 | [Star Overdrive](../titles/010047E01EA24000/README.md) | `010047E01EA24000` | 2 | 220 |
+| [Star Overdrive DEMO](../titles/0100A6D0223CC000/README.md) | `0100A6D0223CC000` | 1 | 1 |
 | [Star Story: The Horizon](../titles/0100D7000AE6A000/README.md) | `0100D7000AE6A000` | 1 | 3 |
 | [Star Trek: Legends](../titles/01003CC020BA6000/README.md) | `01003CC020BA6000` | 1 | 5 |
 | [STAR WARS™ Episode I Racer](../titles/0100BD100FFBE000/README.md) | `0100BD100FFBE000` | 5 | 67 |
@@ -333,8 +334,8 @@
 | [STRIKERS1945 Ⅱ for Nintendo Switch](../titles/0100720008ED2000/README.md) | `0100720008ED2000` | 6 | 37 |
 | [SturmFront - The Mutant War: Übel Edition](../titles/010029701420A000/README.md) | `010029701420A000` | 1 | 13 |
 | [STURMWIND EX](../titles/0100C5500E7AE000/README.md) | `0100C5500E7AE000` | 1 | 1 |
-| [Subnautica - Nintendo Switch™ 2 Edition](../titles/0100429011144000/README.md) | `0100429011144000` | 3 | 47 |
-| [Subnautica: Below Zero - Nintendo Switch™ 2 Edition](../titles/010014C011146000/README.md) | `010014C011146000` | 5 | 28 |
+| [Subnautica](../titles/0100429011144000/README.md) | `0100429011144000` | 3 | 47 |
+| [Subnautica: Below Zero](../titles/010014C011146000/README.md) | `010014C011146000` | 5 | 28 |
 | [Sugardew Island](../titles/0100D9501FE7A000/README.md) | `0100D9501FE7A000` | 1 | 5 |
 | [Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars](../titles/01004BD017080000/README.md) | `01004BD017080000` | 2 | 100 |
 | [Summer in Mara](../titles/0100A130109B2000/README.md) | `0100A130109B2000` | 2 | 28 |
@@ -359,7 +360,7 @@
 | [Super Mario Bros. Wonder](../titles/010015100B514000/README.md) | `010015100B514000` | 4 | 115 |
 | [Super Mario Galaxy](../titles/010099C022B96000/README.md) | `010099C022B96000` | 1 | 19 |
 | [Super Mario Galaxy™ 2](../titles/0100FD8022DAA000/README.md) | `0100FD8022DAA000` | 3 | 32 |
-| [Super Mario Maker™ 2 + Nintendo Switch Online Bundle](../titles/01009B90006DC000/README.md) | `01009B90006DC000` | 5 | 165 |
+| [Super Mario Maker™ 2](../titles/01009B90006DC000/README.md) | `01009B90006DC000` | 5 | 165 |
 | [Super Mario Odyssey](../titles/0100000000010000/README.md) | `0100000000010000` | 3 | 73 |
 | [Super Mario Party Jamboree](../titles/0100965017338000/README.md) | `0100965017338000` | 3 | 77 |
 | [Super Mario Party™](../titles/010036B0034E4000/README.md) | `010036B0034E4000` | 2 | 173 |

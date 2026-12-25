@@ -6,32 +6,22 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "3980F76403AE4CF2",
-   "version": "1.0.101.1",
-   "cheats": 16,
+   "id": "E4F2410588417D4A",
+   "version": "1.0.74.3",
+   "cheats": 6,
    "credits": null,
    "names": [
-    "ported from ZiT",
-    " Moon Jump",
+    "Moon Jump",
     "Inf Heart",
     "Max ATK",
     "Max MSG",
     "Max DEF",
-    "Max Heart",
-    "ported from ZiT end",
-    "+menu hacks",
-    "qty 1",
-    "coins 1000 10000",
-    "Off enable",
-    "+menu hacks end",
-    " shell health full when hit",
-    "Y fill energy",
-    "ZR attack dont use energy"
+    "Max Heart"
    ]
   },
   {
    "id": "01CBDFDED43B80F5",
-   "version": null,
+   "version": "1.0.103.9",
    "cheats": 17,
    "credits": null,
    "names": [
@@ -55,17 +45,27 @@
    ]
   },
   {
-   "id": "E4F2410588417D4A",
-   "version": null,
-   "cheats": 6,
+   "id": "3980F76403AE4CF2",
+   "version": "1.0.101.1",
+   "cheats": 16,
    "credits": null,
    "names": [
-    "Moon Jump",
+    "ported from ZiT",
+    " Moon Jump",
     "Inf Heart",
     "Max ATK",
     "Max MSG",
     "Max DEF",
-    "Max Heart"
+    "Max Heart",
+    "ported from ZiT end",
+    "+menu hacks",
+    "qty 1",
+    "coins 1000 10000",
+    "Off enable",
+    "+menu hacks end",
+    " shell health full when hit",
+    "Y fill energy",
+    "ZR attack dont use energy"
    ]
   }
  ]

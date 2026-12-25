@@ -4,10 +4,6 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `BE5EE5A46FCDE180` | 1.4.0 | 1 | [cheats/BE5EE5A46FCDE180.txt](cheats/BE5EE5A46FCDE180.txt) |
-| `67813B3F85782991` | 1.3.0 | 7 | [cheats/67813B3F85782991.txt](cheats/67813B3F85782991.txt) |
-| `EC79BF385ED287E8` | 1.2.0 | 7 | [cheats/EC79BF385ED287E8.txt](cheats/EC79BF385ED287E8.txt) |
-| `C25BB998C6D3C629` | 1.1.0 | 8 | [cheats/C25BB998C6D3C629.txt](cheats/C25BB998C6D3C629.txt) |
 | `D614A20DDE59E4D7` | 1.0.9 | 8 | [cheats/D614A20DDE59E4D7.txt](cheats/D614A20DDE59E4D7.txt) |
 | `9A5CF70301FBEB93` | 1.0.8 | 8 | [cheats/9A5CF70301FBEB93.txt](cheats/9A5CF70301FBEB93.txt) |
 | `22DF179B89611807` | 1.0.7 | 9 | [cheats/22DF179B89611807.txt](cheats/22DF179B89611807.txt) |
@@ -17,64 +13,15 @@
 | `64736428D344E78E` | 1.0.12 | 8 | [cheats/64736428D344E78E.txt](cheats/64736428D344E78E.txt) |
 | `6D693314DAC7B040` | 1.0.11 | 8 | [cheats/6D693314DAC7B040.txt](cheats/6D693314DAC7B040.txt) |
 | `20E862BD6C39D8AE` | 1.0.10 | 8 | [cheats/20E862BD6C39D8AE.txt](cheats/20E862BD6C39D8AE.txt) |
-| `04D1CFEB1E0B9349` | ? | 3 | [cheats/04D1CFEB1E0B9349.txt](cheats/04D1CFEB1E0B9349.txt) |
+| `04D1CFEB1E0B9349` | 1.0.0 | 3 | [cheats/04D1CFEB1E0B9349.txt](cheats/04D1CFEB1E0B9349.txt) |
+| `67813B3F85782991` | ? | 7 | [cheats/67813B3F85782991.txt](cheats/67813B3F85782991.txt) |
 | `6C34F9D999E908E8` | ? | 7 | [cheats/6C34F9D999E908E8.txt](cheats/6C34F9D999E908E8.txt) |
+| `BE5EE5A46FCDE180` | ? | 1 | [cheats/BE5EE5A46FCDE180.txt](cheats/BE5EE5A46FCDE180.txt) |
+| `C25BB998C6D3C629` | ? | 8 | [cheats/C25BB998C6D3C629.txt](cheats/C25BB998C6D3C629.txt) |
+| `EC79BF385ED287E8` | ? | 7 | [cheats/EC79BF385ED287E8.txt](cheats/EC79BF385ED287E8.txt) |
 | `ED5D2D9DF7A61C7D` | ? | 7 | [cheats/ED5D2D9DF7A61C7D.txt](cheats/ED5D2D9DF7A61C7D.txt) |
 
 [← All games](../../README.md)
-
-## BE5EE5A46FCDE180 (v1.4.0)
-
-<details><summary>1 cheats</summary>
-
-- Unlock All Pit Stop / Grand Prix Items
-
-</details>
-
-## 67813B3F85782991 (v1.3.0)
-
-Credits: gbatemp.net - DaBlackDeath
-
-<details><summary>7 cheats</summary>
-
-- Unlock All Pit Stop Items
-- Unlock All Ordinary Items
-- Unlock N.Tropy
-- Unlock Penta Pinguin
-- Beat All Oxide Times - Digital NTropy Skin
-- Unlock All Skins
-- RelicRace Crate add 30sec to freeze timer
-
-</details>
-
-## EC79BF385ED287E8 (v1.2.0)
-
-<details><summary>7 cheats</summary>
-
-- Unlock All Skins
-- RelicRace Crate add 30sec to freeze timer
-- Beat All Oxide Times - Digital NTropy Skin
-- Unlock All Pit Stop Items
-- Unlock Penta Pinguin
-- Unlock All Ordinary Items
-- Unlock N.Tropy
-
-</details>
-
-## C25BB998C6D3C629 (v1.1.0)
-
-<details><summary>8 cheats</summary>
-
-- Unlock All Ordinary Items
-- Unlock N.Tropy
-- Unlock All Pit Stop Items
-- Unlock All Skins
-- Beat All Oxide Times - Digital NTropy Skin
-- RelicRace Crate add 900sec to freeze timer
-- Unlock Penta Pinguin
-- RelicRace Crate add 30sec to freeze timer
-
-</details>
 
 ## D614A20DDE59E4D7 (v1.0.9)
 
@@ -233,7 +180,7 @@ Credits: ctr
 
 </details>
 
-## 04D1CFEB1E0B9349
+## 04D1CFEB1E0B9349 (v1.0.0)
 
 Credits:  xtatu
 
@@ -242,6 +189,22 @@ Credits:  xtatu
 - cpu no move
 - car speed mod 1.75x
 - jump size mod1.75x
+
+</details>
+
+## 67813B3F85782991
+
+Credits: gbatemp.net - DaBlackDeath
+
+<details><summary>7 cheats</summary>
+
+- Unlock All Pit Stop Items
+- Unlock All Ordinary Items
+- Unlock N.Tropy
+- Unlock Penta Pinguin
+- Beat All Oxide Times - Digital NTropy Skin
+- Unlock All Skins
+- RelicRace Crate add 30sec to freeze timer
 
 </details>
 
@@ -258,6 +221,43 @@ Credits: DaBlackDeath, GBATemp
 - Unlock All Skins
 - Unlock N.Tropy
 - Unlock Penta Pinguin
+
+</details>
+
+## BE5EE5A46FCDE180
+
+<details><summary>1 cheats</summary>
+
+- Unlock All Pit Stop / Grand Prix Items
+
+</details>
+
+## C25BB998C6D3C629
+
+<details><summary>8 cheats</summary>
+
+- Unlock All Ordinary Items
+- Unlock N.Tropy
+- Unlock All Pit Stop Items
+- Unlock All Skins
+- Beat All Oxide Times - Digital NTropy Skin
+- RelicRace Crate add 900sec to freeze timer
+- Unlock Penta Pinguin
+- RelicRace Crate add 30sec to freeze timer
+
+</details>
+
+## EC79BF385ED287E8
+
+<details><summary>7 cheats</summary>
+
+- Unlock All Skins
+- RelicRace Crate add 30sec to freeze timer
+- Beat All Oxide Times - Digital NTropy Skin
+- Unlock All Pit Stop Items
+- Unlock Penta Pinguin
+- Unlock All Ordinary Items
+- Unlock N.Tropy
 
 </details>
 

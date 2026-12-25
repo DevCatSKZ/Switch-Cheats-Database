@@ -6,6 +6,30 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
+   "id": "0CE8C34C8208A872",
+   "version": "1.0.34.0",
+   "cheats": 6,
+   "credits": "Narem12",
+   "names": [
+    "5 million gold",
+    "Fix offline",
+    "No loss of life",
+    "No reduction in mana",
+    "No reduction in stamina",
+    "One Hit Kill"
+   ]
+  },
+  {
+   "id": "32153D9896AE0C7C",
+   "version": "1.0.34.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
    "id": "DB0507F36B84200A",
    "version": "1.0.34.0",
    "cheats": 16,
@@ -30,6 +54,39 @@
    ]
   },
   {
+   "id": "2C7F979610E99119",
+   "version": "1.0.31.0",
+   "cheats": 6,
+   "credits": "CANDYBELL",
+   "names": [
+    "5 million gold",
+    "Fix offline",
+    "No loss of life",
+    "No reduction in mana",
+    "No reduction in stamina",
+    "One Hit Kill"
+   ]
+  },
+  {
+   "id": "C5E0C2DB39A8D8A3",
+   "version": "1.0.28.0",
+   "cheats": 11,
+   "credits": "Mike35",
+   "names": [
+    "Fix Offline修復離線",
+    "Inf. HP不減生命",
+    "Inf. Mana不減法力",
+    "Inf. Stamina不減耐力",
+    "OHK 一擊必殺",
+    "5 million gold",
+    "Fix offline",
+    "No loss of life",
+    "No reduction in mana",
+    "No reduction in stamina",
+    "One Hit Kill"
+   ]
+  },
+  {
    "id": "D5AEB8A5826C2F71",
    "version": "1.0.27.0",
    "cheats": 9,
@@ -39,20 +96,6 @@
     "5 million gold",
     "10 million gold",
     "2.5 million gold",
-    "Fix offline",
-    "No loss of life",
-    "No reduction in mana",
-    "No reduction in stamina",
-    "One Hit Kill"
-   ]
-  },
-  {
-   "id": "0CE8C34C8208A872",
-   "version": null,
-   "cheats": 6,
-   "credits": "Narem12",
-   "names": [
-    "5 million gold",
     "Fix offline",
     "No loss of life",
     "No reduction in mana",
@@ -104,30 +147,6 @@
     "exp",
     "60 FPS",
     "30 FPS (Default)"
-   ]
-  },
-  {
-   "id": "2C7F979610E99119",
-   "version": null,
-   "cheats": 6,
-   "credits": "CANDYBELL",
-   "names": [
-    "5 million gold",
-    "Fix offline",
-    "No loss of life",
-    "No reduction in mana",
-    "No reduction in stamina",
-    "One Hit Kill"
-   ]
-  },
-  {
-   "id": "32153D9896AE0C7C",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "Default 30 FPS"
    ]
   },
   {
@@ -253,25 +272,6 @@
    "names": [
     "60 FPS",
     "Default 30 FPS"
-   ]
-  },
-  {
-   "id": "C5E0C2DB39A8D8A3",
-   "version": null,
-   "cheats": 11,
-   "credits": "Mike35",
-   "names": [
-    "Fix Offline修復離線",
-    "Inf. HP不減生命",
-    "Inf. Mana不減法力",
-    "Inf. Stamina不減耐力",
-    "OHK 一擊必殺",
-    "5 million gold",
-    "Fix offline",
-    "No loss of life",
-    "No reduction in mana",
-    "No reduction in stamina",
-    "One Hit Kill"
    ]
   },
   {

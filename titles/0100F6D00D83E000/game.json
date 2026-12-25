@@ -6,6 +6,16 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "D1E6EA9384C3674B",
+   "version": "4.5.2.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "money 999999",
+    "10 card points,only working in the battele ,press R+L"
+   ]
+  },
+  {
    "id": "A3179FEF84570923",
    "version": "4.3.1.2",
    "cheats": 2,
@@ -13,16 +23,6 @@
    "names": [
     "999999 Infinite Coins",
     "Armily 9999 Hp"
-   ]
-  },
-  {
-   "id": "D1E6EA9384C3674B",
-   "version": "1.2.0",
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "money 999999",
-    "10 card points,only working in the battele ,press R+L"
    ]
   }
  ]

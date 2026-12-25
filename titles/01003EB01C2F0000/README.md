@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `D152798E91A87AE7` | 3.2.3 | 15 | [cheats/D152798E91A87AE7.txt](cheats/D152798E91A87AE7.txt) |
+| `FF46A0C56BAD0A32` | 3.1.3 | 2 | [cheats/FF46A0C56BAD0A32.txt](cheats/FF46A0C56BAD0A32.txt) |
+| `0D28F064B3A5D030` | 3.0.3 | 6 | [cheats/0D28F064B3A5D030.txt](cheats/0D28F064B3A5D030.txt) |
 | `B64B9654A7CA59DA` | 3.0.0a | 9 | [cheats/B64B9654A7CA59DA.txt](cheats/B64B9654A7CA59DA.txt) |
-| `0D28F064B3A5D030` | ? | 6 | [cheats/0D28F064B3A5D030.txt](cheats/0D28F064B3A5D030.txt) |
-| `FF46A0C56BAD0A32` | ? | 2 | [cheats/FF46A0C56BAD0A32.txt](cheats/FF46A0C56BAD0A32.txt) |
 
 [← All games](../../README.md)
 
@@ -33,6 +33,28 @@
 
 </details>
 
+## FF46A0C56BAD0A32 (v3.1.3)
+
+<details><summary>2 cheats</summary>
+
+- RSS 100% (720p HH, 1080p D)
+- Default RSS 83.3% (600p HH, 900p D)
+
+</details>
+
+## 0D28F064B3A5D030 (v3.0.3)
+
+<details><summary>6 cheats</summary>
+
+- Disable DR - RRS 720p
+- Disable DR - RRS 1080p
+- Enable DR
+- RRS 720p
+- RRS 1080p
+- Default RRS (600p HH, 900p D)
+
+</details>
+
 ## B64B9654A7CA59DA (v3.0.0a)
 
 <details><summary>9 cheats</summary>
@@ -46,27 +68,5 @@
 - hp always full
 - ohk
 - Off enable
-
-</details>
-
-## 0D28F064B3A5D030
-
-<details><summary>6 cheats</summary>
-
-- Disable DR - RRS 720p
-- Disable DR - RRS 1080p
-- Enable DR
-- RRS 720p
-- RRS 1080p
-- Default RRS (600p HH, 900p D)
-
-</details>
-
-## FF46A0C56BAD0A32
-
-<details><summary>2 cheats</summary>
-
-- RSS 100% (720p HH, 1080p D)
-- Default RSS 83.3% (600p HH, 900p D)
 
 </details>

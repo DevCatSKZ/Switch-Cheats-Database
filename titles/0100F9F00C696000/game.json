@@ -6,61 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "BE5EE5A46FCDE180",
-   "version": "1.4.0",
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Unlock All Pit Stop / Grand Prix Items"
-   ]
-  },
-  {
-   "id": "67813B3F85782991",
-   "version": "1.3.0",
-   "cheats": 7,
-   "credits": "gbatemp.net - DaBlackDeath",
-   "names": [
-    "Unlock All Pit Stop Items",
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy",
-    "Unlock Penta Pinguin",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "Unlock All Skins",
-    "RelicRace Crate add 30sec to freeze timer"
-   ]
-  },
-  {
-   "id": "EC79BF385ED287E8",
-   "version": "1.2.0",
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "Unlock All Skins",
-    "RelicRace Crate add 30sec to freeze timer",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "Unlock All Pit Stop Items",
-    "Unlock Penta Pinguin",
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy"
-   ]
-  },
-  {
-   "id": "C25BB998C6D3C629",
-   "version": "1.1.0",
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy",
-    "Unlock All Pit Stop Items",
-    "Unlock All Skins",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "RelicRace Crate add 900sec to freeze timer",
-    "Unlock Penta Pinguin",
-    "RelicRace Crate add 30sec to freeze timer"
-   ]
-  },
-  {
    "id": "D614A20DDE59E4D7",
    "version": "1.0.9",
    "cheats": 8,
@@ -212,13 +157,28 @@
   },
   {
    "id": "04D1CFEB1E0B9349",
-   "version": null,
+   "version": "1.0.0",
    "cheats": 3,
    "credits": " xtatu",
    "names": [
     "cpu no move",
     "car speed mod 1.75x",
     "jump size mod1.75x"
+   ]
+  },
+  {
+   "id": "67813B3F85782991",
+   "version": null,
+   "cheats": 7,
+   "credits": "gbatemp.net - DaBlackDeath",
+   "names": [
+    "Unlock All Pit Stop Items",
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy",
+    "Unlock Penta Pinguin",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "Unlock All Skins",
+    "RelicRace Crate add 30sec to freeze timer"
    ]
   },
   {
@@ -234,6 +194,46 @@
     "Unlock All Skins",
     "Unlock N.Tropy",
     "Unlock Penta Pinguin"
+   ]
+  },
+  {
+   "id": "BE5EE5A46FCDE180",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Unlock All Pit Stop / Grand Prix Items"
+   ]
+  },
+  {
+   "id": "C25BB998C6D3C629",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy",
+    "Unlock All Pit Stop Items",
+    "Unlock All Skins",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "RelicRace Crate add 900sec to freeze timer",
+    "Unlock Penta Pinguin",
+    "RelicRace Crate add 30sec to freeze timer"
+   ]
+  },
+  {
+   "id": "EC79BF385ED287E8",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Unlock All Skins",
+    "RelicRace Crate add 30sec to freeze timer",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "Unlock All Pit Stop Items",
+    "Unlock Penta Pinguin",
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy"
    ]
   },
   {

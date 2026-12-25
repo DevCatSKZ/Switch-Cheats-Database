@@ -1,6 +1,6 @@
 # BioShock Infinite: Legacy Edition
 
-**Title ID:** `0100D560102C8000` · **Publisher:** 2K · **Region:** AU/EU/JP/KR/US
+**Title ID:** `0100D560102C8000` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

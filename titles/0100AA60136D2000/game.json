@@ -6,6 +6,16 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "F73C6504D378C38B",
+   "version": "1.0.13",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
    "id": "0695B4CD67E6B5C2",
    "version": null,
    "cheats": 2,
@@ -244,16 +254,6 @@
     "X Nitro=15",
     "coins 2M",
     "gears 1000",
-    "60 FPS",
-    "Default 30 FPS"
-   ]
-  },
-  {
-   "id": "F73C6504D378C38B",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
     "60 FPS",
     "Default 30 FPS"
    ]

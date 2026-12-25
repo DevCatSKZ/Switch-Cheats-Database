@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3DEF0E36AA8C6592` | 1.0.1 | 22 | [cheats/3DEF0E36AA8C6592.txt](cheats/3DEF0E36AA8C6592.txt) |
+| `3DEF0E36AA8C6592` | 1.0.0 | 22 | [cheats/3DEF0E36AA8C6592.txt](cheats/3DEF0E36AA8C6592.txt) |
 
 [← All games](../../README.md)
 
-## 3DEF0E36AA8C6592 (v1.0.1)
+## 3DEF0E36AA8C6592 (v1.0.0)
 
 Credits: patjenova version 1.0.1 fix test
 

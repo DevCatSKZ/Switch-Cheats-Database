@@ -1,4 +1,4 @@
-# Power Rangers: Battle for the Grid - Retail Version
+# Power Rangers: Battle for the Grid
 
 **Title ID:** `0100E1E00CF1A000` · **Publisher:** nWay · **Region:** AU/EU/US
 

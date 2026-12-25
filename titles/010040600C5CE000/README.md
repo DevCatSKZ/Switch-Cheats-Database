@@ -1,4 +1,4 @@
-# Tetris 99 Retail Bundle
+# Tetris® 99
 
 **Title ID:** `010040600C5CE000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 

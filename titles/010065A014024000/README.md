@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `B898981D361D0201` | 1.0.8 | 272 | [cheats/B898981D361D0201.txt](cheats/B898981D361D0201.txt) |
+| `6FB56071CCB321B6` | 1.0.7 | 35 | [cheats/6FB56071CCB321B6.txt](cheats/6FB56071CCB321B6.txt) |
 | `44CCC8F4615309D3` | ? | 2 | [cheats/44CCC8F4615309D3.txt](cheats/44CCC8F4615309D3.txt) |
 | `44CCC8F4651309D3` | ? | 29 | [cheats/44CCC8F4651309D3.txt](cheats/44CCC8F4651309D3.txt) |
-| `6FB56071CCB321B6` | ? | 35 | [cheats/6FB56071CCB321B6.txt](cheats/6FB56071CCB321B6.txt) |
 | `7061706EF4D97B84` | ? | 36 | [cheats/7061706EF4D97B84.txt](cheats/7061706EF4D97B84.txt) |
 
 [← All games](../../README.md)
@@ -291,6 +291,48 @@
 
 </details>
 
+## 6FB56071CCB321B6 (v1.0.7)
+
+<details><summary>35 cheats</summary>
+
+- 01\# Inf Health And Armor
+- Inf Health And Armor (off)
+- 02\# money X16
+- money X16 (off)
+- 03\# Inf Ammo And Grenades
+- Inf Ammo And Grenades (off)
+- 04\# Inf Car Health
+- Inf Car Health (off)
+- 05\# Keep Weapons After Death
+- Keep Weapons After Death (off)
+- 06\# Wanted Level 0
+- 06\# Wanted Level 6
+- Wanted Level (off)
+- 07\# weapon 1 (Press R)
+- 08\# weapon 2 (Press R)
+- 09\# weapon 3 (Press R)
+- 10\# jetpack (Press R)
+- 11\# tank (Press R)
+- 12\# sports car (Press R)
+- 13\# kart (Press R)
+- 14\# ATV (Press R)
+- 15\# harvester (Press R)
+- 16\# FBI hidden car (Press R)
+- 17\# military helicopter (Press R)
+- 18\# sea and air helicopter (Press R)
+- 19\# military fighters (Press R)
+- 20\# ship (Press R)
+- 21\# police boat (Press R)
+- 22\# hovercraft (Press R)
+- 23\# mountain bike (Press R)
+- 24\# motorcycle (Press R)
+- 25\# explode nearby vehicles (Press R)
+- Cheat functions (R off)
+- 26\# Inf Task time
+- Inf Task time (off)
+
+</details>
+
 ## 44CCC8F4615309D3
 
 <details><summary>2 cheats</summary>
@@ -333,48 +375,6 @@
 - Press R key to generate hovercraft
 - Press R key to generate mountain bike
 - Press R to generate the fastest motorcycle
-
-</details>
-
-## 6FB56071CCB321B6
-
-<details><summary>35 cheats</summary>
-
-- 01\# Inf Health And Armor
-- Inf Health And Armor (off)
-- 02\# money X16
-- money X16 (off)
-- 03\# Inf Ammo And Grenades
-- Inf Ammo And Grenades (off)
-- 04\# Inf Car Health
-- Inf Car Health (off)
-- 05\# Keep Weapons After Death
-- Keep Weapons After Death (off)
-- 06\# Wanted Level 0
-- 06\# Wanted Level 6
-- Wanted Level (off)
-- 07\# weapon 1 (Press R)
-- 08\# weapon 2 (Press R)
-- 09\# weapon 3 (Press R)
-- 10\# jetpack (Press R)
-- 11\# tank (Press R)
-- 12\# sports car (Press R)
-- 13\# kart (Press R)
-- 14\# ATV (Press R)
-- 15\# harvester (Press R)
-- 16\# FBI hidden car (Press R)
-- 17\# military helicopter (Press R)
-- 18\# sea and air helicopter (Press R)
-- 19\# military fighters (Press R)
-- 20\# ship (Press R)
-- 21\# police boat (Press R)
-- 22\# hovercraft (Press R)
-- 23\# mountain bike (Press R)
-- 24\# motorcycle (Press R)
-- 25\# explode nearby vehicles (Press R)
-- Cheat functions (R off)
-- 26\# Inf Task time
-- Inf Task time (off)
 
 </details>
 

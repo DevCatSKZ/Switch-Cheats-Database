@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A6BE42F22D2788F8` | ? | 31 | [cheats/A6BE42F22D2788F8.txt](cheats/A6BE42F22D2788F8.txt) |
+| `A6BE42F22D2788F8` | 1.0.0 | 31 | [cheats/A6BE42F22D2788F8.txt](cheats/A6BE42F22D2788F8.txt) |
 
 [← All games](../../README.md)
 
-## A6BE42F22D2788F8
+## A6BE42F22D2788F8 (v1.0.0)
 
 Credits: WiduraGoez
 

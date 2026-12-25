@@ -7,9 +7,9 @@
 | `8F75C9B8B7FF69D9` | 1.3.0 | 20 | [cheats/8F75C9B8B7FF69D9.txt](cheats/8F75C9B8B7FF69D9.txt) |
 | `464A579132BB5A4C` | 1.2.0 | 3 | [cheats/464A579132BB5A4C.txt](cheats/464A579132BB5A4C.txt) |
 | `72710A5310A06266` | 1.1.0 | 3 | [cheats/72710A5310A06266.txt](cheats/72710A5310A06266.txt) |
+| `F87603933ACAA161` | 1.0.0 | 2 | [cheats/F87603933ACAA161.txt](cheats/F87603933ACAA161.txt) |
 | `41EAE379C103E9A5` | ? | 13 | [cheats/41EAE379C103E9A5.txt](cheats/41EAE379C103E9A5.txt) |
 | `F829A27213D46F9F` | ? | 33 | [cheats/F829A27213D46F9F.txt](cheats/F829A27213D46F9F.txt) |
-| `F87603933ACAA161` | ? | 2 | [cheats/F87603933ACAA161.txt](cheats/F87603933ACAA161.txt) |
 
 [← All games](../../README.md)
 
@@ -57,6 +57,15 @@
 - New code
 - Get Coin Max in Stage
 - Inf Item Time
+
+</details>
+
+## F87603933ACAA161 (v1.0.0)
+
+<details><summary>2 cheats</summary>
+
+- 9999 and Infinity Money
+- 99 and Infinity Lives
 
 </details>
 
@@ -117,14 +126,5 @@
 - 28\# Itemslot 12 x50
 - All Fossils 1(press down)
 - All Fossils 2(press down)
-
-</details>
-
-## F87603933ACAA161
-
-<details><summary>2 cheats</summary>
-
-- 9999 and Infinity Money
-- 99 and Infinity Lives
 
 </details>

@@ -56,6 +56,16 @@
    ]
   },
   {
+   "id": "F87603933ACAA161",
+   "version": "1.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9999 and Infinity Money",
+    "99 and Infinity Lives"
+   ]
+  },
+  {
    "id": "41EAE379C103E9A5",
    "version": null,
    "cheats": 13,
@@ -115,16 +125,6 @@
     "28# Itemslot 12 x50",
     "All Fossils 1(press down)",
     "All Fossils 2(press down)"
-   ]
-  },
-  {
-   "id": "F87603933ACAA161",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "9999 and Infinity Money",
-    "99 and Infinity Lives"
    ]
   }
  ]

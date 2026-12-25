@@ -4,148 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9E812D3826D6E7AC` | 1.1.0 | 130 | [cheats/9E812D3826D6E7AC.txt](cheats/9E812D3826D6E7AC.txt) |
 | `F244B656B1CAFE52` | 1.0.2 | 168 | [cheats/F244B656B1CAFE52.txt](cheats/F244B656B1CAFE52.txt) |
+| `9E812D3826D6E7AC` | 1.0.1 | 130 | [cheats/9E812D3826D6E7AC.txt](cheats/9E812D3826D6E7AC.txt) |
 | `E16A71D239010576` | ? | 3 | [cheats/E16A71D239010576.txt](cheats/E16A71D239010576.txt) |
 
 [← All games](../../README.md)
-
-## 9E812D3826D6E7AC (v1.1.0)
-
-<details><summary>130 cheats</summary>
-
-- Rita Current MP
-- 全武器軽量弓
-- Patty EXP
-- estellise Max status
-- Raven EXP
-- 全武器剣
-- Judith Current HP
-- 统计记录最大输出伤害0
-- 全貴重品(慎用)
-- All Members OVERLIMITS LV4
-- 全副武器手袋
-- Raven Max status
-- Judith Current MP
-- Judith Max status
-- estellise Current MP
-- 全隐藏DLC礼包
-- 全防具体犬用防具
-- 全副武器靴
-- 全副武器短剣
-- Karol Max SP
-- 全武器棍
-- Karol Max status
-- 全装飾品指輪
-- Rapede Max status
-- Flynn EXP
-- 全副武器銃
-- 全防具頭兜
-- 全副武器鞄
-- Estelle Max SP
-- Flynn Max SP
-- 全副武器首輪
-- 全武器帯
-- Rita Max status
-- 全合成素材
-- yuri Max status
-- Patty Current HP
-- 全防具頭リボン
-- Karol Current HP
-- 全消耗道具
-- 全武器杖
-- 全食材
-- 全武器斧
-- 全武器短剣
-- Karol Current MP
-- Combo Max
-- 统计记录合计受到伤害0
-- 统计记录合计输出伤害0
-- estellise EXP
-- 全武器ナイフ
-- 全武器ハンマー
-- 全武器重量弓
-- 全装飾品お守り
-- Patty Max status
-- Rita Current HP
-- 统计记录逃跑次数0
-- Rapede EXP
-- yuri EXP
-- Rapede Current HP
-- 全副武器本
-- All Items x9999
-- Karol EXP
-- 全装飾品ブーツ
-- Yuri Max SP
-- 统计记录最大金币0
-- Rapede Current MP
-- Judith EXP
-- 全装飾品その他
-- 全防具体鎧
-- 全装飾品宝石
-- Rita Max SP
-- 全武器鎖
-- yuri Current MP
-- 统计记录ガルド合计值
-- Flynn Current HP
-- 全副武器盾
-- Raven Current HP
-- Flynn Current MP
-- 统计记录合成次数0
-- 全防具体軽鎧
-- 全防具体クローク
-- Patty Max SP
-- 统计记录存档次数0
-- Rita EXP
-- Max Money
-- 全武器槍
-- Play Time 0
-- Patty Current MP
-- Rapede Max SP
-- 统计记录打到敌人数0
-- Flynn Max status
-- estellise Current HP
-- Save Zoon Can Save Anywhere
-- 统计记录敌人遭遇数0
-- 全装飾品紋章
-- 全防具頭髪飾り
-- yuri Current HP
-- 全防具頭帽子
-- Raven Max SP
-- Judith Max SP
-- 全装飾品マント
-- Raven Current MP
-- 全防具体コート
-- / Carol after the battle full level (affecting the game experience with caution)
-- / Carol HP & PT is not reduced
-- / Patty full level after the battle (affecting the game experience with caution)
-- / Patty HP & PT not reduced
-- / Rita HP & PT is not reduced
-- / Yuli battle full level (affecting the game experience with caution)
-- Full level after combat (affecting the game experience with caution)
-- HP&PT does not decrease
-- / Ravin HP & PT is not reduced
-- / Rita full level after the battle (affecting the game experience with caution)
-- /Fullian full level after the battle (affecting the game experience with caution)
-- All staff HP is not reduced
-- All staff PT is not reduced
-- All staff SP upper limit 999 (use with caution)
-- All staff SP999
-- Estelle HP & PT not reduced
-- Full level after the whole battle (affecting the game experience with caution)
-- hP&PT not decreasing
-- HP&PT not reduced
-- Money 10W
-- Overrides level lock 1 (please choose one)
-- Overrides level lock 2 (please choose one)
-- s full level after the battle (affecting the game experience with caution)
-- stil full level after the battle (affecting the game experience with caution)
-- The limit of OVERLIMITS is not reduced
-- Unlimited breakthrough (OVERLIMITS) level lock 3 (please choose one)
-- Unlimited breakthrough (OVERLIMITS) level lock 4 (please choose one)
-- Yuri / Yuri HP & PT Reckless
-
-</details>
 
 ## F244B656B1CAFE52 (v1.0.2)
 
@@ -319,6 +182,143 @@
 - Repede max. EXP
 - Rita max. EXP
 - Yuri max. EXP
+
+</details>
+
+## 9E812D3826D6E7AC (v1.0.1)
+
+<details><summary>130 cheats</summary>
+
+- Rita Current MP
+- 全武器軽量弓
+- Patty EXP
+- estellise Max status
+- Raven EXP
+- 全武器剣
+- Judith Current HP
+- 统计记录最大输出伤害0
+- 全貴重品(慎用)
+- All Members OVERLIMITS LV4
+- 全副武器手袋
+- Raven Max status
+- Judith Current MP
+- Judith Max status
+- estellise Current MP
+- 全隐藏DLC礼包
+- 全防具体犬用防具
+- 全副武器靴
+- 全副武器短剣
+- Karol Max SP
+- 全武器棍
+- Karol Max status
+- 全装飾品指輪
+- Rapede Max status
+- Flynn EXP
+- 全副武器銃
+- 全防具頭兜
+- 全副武器鞄
+- Estelle Max SP
+- Flynn Max SP
+- 全副武器首輪
+- 全武器帯
+- Rita Max status
+- 全合成素材
+- yuri Max status
+- Patty Current HP
+- 全防具頭リボン
+- Karol Current HP
+- 全消耗道具
+- 全武器杖
+- 全食材
+- 全武器斧
+- 全武器短剣
+- Karol Current MP
+- Combo Max
+- 统计记录合计受到伤害0
+- 统计记录合计输出伤害0
+- estellise EXP
+- 全武器ナイフ
+- 全武器ハンマー
+- 全武器重量弓
+- 全装飾品お守り
+- Patty Max status
+- Rita Current HP
+- 统计记录逃跑次数0
+- Rapede EXP
+- yuri EXP
+- Rapede Current HP
+- 全副武器本
+- All Items x9999
+- Karol EXP
+- 全装飾品ブーツ
+- Yuri Max SP
+- 统计记录最大金币0
+- Rapede Current MP
+- Judith EXP
+- 全装飾品その他
+- 全防具体鎧
+- 全装飾品宝石
+- Rita Max SP
+- 全武器鎖
+- yuri Current MP
+- 统计记录ガルド合计值
+- Flynn Current HP
+- 全副武器盾
+- Raven Current HP
+- Flynn Current MP
+- 统计记录合成次数0
+- 全防具体軽鎧
+- 全防具体クローク
+- Patty Max SP
+- 统计记录存档次数0
+- Rita EXP
+- Max Money
+- 全武器槍
+- Play Time 0
+- Patty Current MP
+- Rapede Max SP
+- 统计记录打到敌人数0
+- Flynn Max status
+- estellise Current HP
+- Save Zoon Can Save Anywhere
+- 统计记录敌人遭遇数0
+- 全装飾品紋章
+- 全防具頭髪飾り
+- yuri Current HP
+- 全防具頭帽子
+- Raven Max SP
+- Judith Max SP
+- 全装飾品マント
+- Raven Current MP
+- 全防具体コート
+- / Carol after the battle full level (affecting the game experience with caution)
+- / Carol HP & PT is not reduced
+- / Patty full level after the battle (affecting the game experience with caution)
+- / Patty HP & PT not reduced
+- / Rita HP & PT is not reduced
+- / Yuli battle full level (affecting the game experience with caution)
+- Full level after combat (affecting the game experience with caution)
+- HP&PT does not decrease
+- / Ravin HP & PT is not reduced
+- / Rita full level after the battle (affecting the game experience with caution)
+- /Fullian full level after the battle (affecting the game experience with caution)
+- All staff HP is not reduced
+- All staff PT is not reduced
+- All staff SP upper limit 999 (use with caution)
+- All staff SP999
+- Estelle HP & PT not reduced
+- Full level after the whole battle (affecting the game experience with caution)
+- hP&PT not decreasing
+- HP&PT not reduced
+- Money 10W
+- Overrides level lock 1 (please choose one)
+- Overrides level lock 2 (please choose one)
+- s full level after the battle (affecting the game experience with caution)
+- stil full level after the battle (affecting the game experience with caution)
+- The limit of OVERLIMITS is not reduced
+- Unlimited breakthrough (OVERLIMITS) level lock 3 (please choose one)
+- Unlimited breakthrough (OVERLIMITS) level lock 4 (please choose one)
+- Yuri / Yuri HP & PT Reckless
 
 </details>
 

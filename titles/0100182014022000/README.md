@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `9151E53EE514B03A` | 1.0.8 | 21 | [cheats/9151E53EE514B03A.txt](cheats/9151E53EE514B03A.txt) |
+| `56EEFA704373BDB3` | 1.0.7 | 26 | [cheats/56EEFA704373BDB3.txt](cheats/56EEFA704373BDB3.txt) |
 | `3EC230850491826D` | ? | 53 | [cheats/3EC230850491826D.txt](cheats/3EC230850491826D.txt) |
-| `56EEFA704373BDB3` | ? | 26 | [cheats/56EEFA704373BDB3.txt](cheats/56EEFA704373BDB3.txt) |
 | `A60E8CA86C6FD704` | ? | 45 | [cheats/A60E8CA86C6FD704.txt](cheats/A60E8CA86C6FD704.txt) |
 | `B8445417486F1D89` | ? | 2 | [cheats/B8445417486F1D89.txt](cheats/B8445417486F1D89.txt) |
 
@@ -37,6 +37,39 @@
 - 16\# Motorcycle (Press R)
 - 17\# Boat (Press R)
 - Press R to turn off CHEAT function
+
+</details>
+
+## 56EEFA704373BDB3 (v1.0.7)
+
+<details><summary>26 cheats</summary>
+
+- 01\# Inf Health And Armor
+- Inf Health And Armor (off)
+- 02\# Wanted Level 0
+- 02\# Wanted Level 6
+- Wanted Level (off)
+- 03\# Inf Task time
+- Inf Task Time (off)
+- 04\# money X16
+- money X16 (off)
+- 05\# Inf Ammo And Grenades
+- Inf Ammo And Grenades (off)
+- 06\# Inf Car Health
+- Inf Car Health (off)
+- 07\# Keep Weapons After Death
+- Keep Weapons After Death (off)
+- 08\# weapon 1 (Press R)
+- 09\# weapon 2 (Press R)
+- 10\# weapon 3 (Press R)
+- 11\# explode nearby vehicles (Press R)
+- 12\# tank (Press R)
+- 13\# gunship (Press R)
+- 14\# sea helicopter (Press R)
+- 15\# sports car (Press R)
+- 16\# motorcycle (Press R)
+- 17\# ship (Press R)
+- Press R key function\_off
 
 </details>
 
@@ -97,39 +130,6 @@
 - No Wanted Level
 - superman Off
 - Superman On
-
-</details>
-
-## 56EEFA704373BDB3
-
-<details><summary>26 cheats</summary>
-
-- 01\# Inf Health And Armor
-- Inf Health And Armor (off)
-- 02\# Wanted Level 0
-- 02\# Wanted Level 6
-- Wanted Level (off)
-- 03\# Inf Task time
-- Inf Task Time (off)
-- 04\# money X16
-- money X16 (off)
-- 05\# Inf Ammo And Grenades
-- Inf Ammo And Grenades (off)
-- 06\# Inf Car Health
-- Inf Car Health (off)
-- 07\# Keep Weapons After Death
-- Keep Weapons After Death (off)
-- 08\# weapon 1 (Press R)
-- 09\# weapon 2 (Press R)
-- 10\# weapon 3 (Press R)
-- 11\# explode nearby vehicles (Press R)
-- 12\# tank (Press R)
-- 13\# gunship (Press R)
-- 14\# sea helicopter (Press R)
-- 15\# sports car (Press R)
-- 16\# motorcycle (Press R)
-- 17\# ship (Press R)
-- Press R key function\_off
 
 </details>
 

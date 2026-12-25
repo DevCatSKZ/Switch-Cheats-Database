@@ -28,8 +28,22 @@
    ]
   },
   {
+   "id": "7EF14F11EA37D414",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "P1 Infinite Health",
+    "P2 Infinite Health",
+    "Infinite Stars",
+    "Infinite Lasers",
+    "Infinite Mega Bombs",
+    "Infinite Shields"
+   ]
+  },
+  {
    "id": "98ABC1AFA513404A",
-   "version": "1.1.0",
+   "version": null,
    "cheats": 10,
    "credits": null,
    "names": [
@@ -43,20 +57,6 @@
     "Start with full Laser",
     "Start with full Mega Bombs",
     "Start with full Shield"
-   ]
-  },
-  {
-   "id": "7EF14F11EA37D414",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "P1 Infinite Health",
-    "P2 Infinite Health",
-    "Infinite Stars",
-    "Infinite Lasers",
-    "Infinite Mega Bombs",
-    "Infinite Shields"
    ]
   }
  ]

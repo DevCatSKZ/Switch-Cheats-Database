@@ -6,17 +6,6 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "2E4D252AA9547F98",
-   "version": "1.1.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Cancel Bolt Subtraction",
-    "Soul Chip 255",
-    "Bolts 255"
-   ]
-  },
-  {
    "id": "77B806340F2AF13B",
    "version": "1.1.0",
    "cheats": 3,
@@ -25,6 +14,17 @@
     "Moon Jump (Hold ZR)",
     "Inf HP",
     "Inf SP"
+   ]
+  },
+  {
+   "id": "2E4D252AA9547F98",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Cancel Bolt Subtraction",
+    "Soul Chip 255",
+    "Bolts 255"
    ]
   },
   {

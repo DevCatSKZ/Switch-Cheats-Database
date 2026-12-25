@@ -1,4 +1,4 @@
-# FINAL FANTASY I-VI Bundle
+# FINAL FANTASY VI
 
 **Title ID:** `0100AA001415E000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 

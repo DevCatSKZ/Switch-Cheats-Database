@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3458B838BD55F8C4` | ? | 45 | [cheats/3458B838BD55F8C4.txt](cheats/3458B838BD55F8C4.txt) |
+| `3458B838BD55F8C4` | 1.0.0 | 45 | [cheats/3458B838BD55F8C4.txt](cheats/3458B838BD55F8C4.txt) |
 
 [← All games](../../README.md)
 
-## 3458B838BD55F8C4
+## 3458B838BD55F8C4 (v1.0.0)
 
 Credits: WiduraGoez
 

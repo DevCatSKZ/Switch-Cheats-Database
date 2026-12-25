@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `ADE27C9817227FDD` | ? | 17 | [cheats/ADE27C9817227FDD.txt](cheats/ADE27C9817227FDD.txt) |
+| `ADE27C9817227FDD` | 1.0.1 | 17 | [cheats/ADE27C9817227FDD.txt](cheats/ADE27C9817227FDD.txt) |
 
 [← All games](../../README.md)
 
-## ADE27C9817227FDD
+## ADE27C9817227FDD (v1.0.1)
 
 <details><summary>17 cheats</summary>
 

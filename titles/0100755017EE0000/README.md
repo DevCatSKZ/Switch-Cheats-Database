@@ -6,13 +6,13 @@
 |---|---|---:|---|
 | `26CE9F3CC0393826` | 2.1.2 | 106 | [cheats/26CE9F3CC0393826.txt](cheats/26CE9F3CC0393826.txt) |
 | `56AA31E3C9DFB585` | 2.0.4 | 79 | [cheats/56AA31E3C9DFB585.txt](cheats/56AA31E3C9DFB585.txt) |
+| `C561C6BED2F0B348` | 2.0.0 | 60 | [cheats/C561C6BED2F0B348.txt](cheats/C561C6BED2F0B348.txt) |
+| `74BCAC96835DB9AE` | 1.5.0 | 123 | [cheats/74BCAC96835DB9AE.txt](cheats/74BCAC96835DB9AE.txt) |
+| `061A7341077C0974` | 1.4.0 | 61 | [cheats/061A7341077C0974.txt](cheats/061A7341077C0974.txt) |
+| `546820C12D88850D` | 1.3.3 | 59 | [cheats/546820C12D88850D.txt](cheats/546820C12D88850D.txt) |
+| `9DBA6AA32721CAB9` | 1.3.0 | 86 | [cheats/9DBA6AA32721CAB9.txt](cheats/9DBA6AA32721CAB9.txt) |
 | `66BC954F5323014C` | 1.2.1 | 129 | [cheats/66BC954F5323014C.txt](cheats/66BC954F5323014C.txt) |
-| `061A7341077C0974` | ? | 61 | [cheats/061A7341077C0974.txt](cheats/061A7341077C0974.txt) |
-| `546820C12D88850D` | ? | 59 | [cheats/546820C12D88850D.txt](cheats/546820C12D88850D.txt) |
-| `74BCAC96835DB9AE` | ? | 123 | [cheats/74BCAC96835DB9AE.txt](cheats/74BCAC96835DB9AE.txt) |
-| `9DBA6AA32721CAB9` | ? | 86 | [cheats/9DBA6AA32721CAB9.txt](cheats/9DBA6AA32721CAB9.txt) |
-| `A697413E1DA7851A` | ? | 187 | [cheats/A697413E1DA7851A.txt](cheats/A697413E1DA7851A.txt) |
-| `C561C6BED2F0B348` | ? | 60 | [cheats/C561C6BED2F0B348.txt](cheats/C561C6BED2F0B348.txt) |
+| `A697413E1DA7851A` | 1.1.0 | 187 | [cheats/A697413E1DA7851A.txt](cheats/A697413E1DA7851A.txt) |
 
 [← All games](../../README.md)
 
@@ -219,6 +219,440 @@ Credits: WiduraGoez, LaMano, pillowbasher, TomSwitch & patjenova
 
 </details>
 
+## C561C6BED2F0B348 (v2.0.0)
+
+Credits: Narem12
+
+<details><summary>60 cheats</summary>
+
+- MASTER OFF/RESTORE CODE (Use After Unchecking The Code)
+- № 1a Inf HP + One Hit Kill
+- № 1b HP Not Decrease
+- № 2 SP Not Decrease
+- № 3a Exp x2
+- № 3b Exp x8
+- № 4 Inf Special Skill Gauge (L+X)
+- № 5a 99 Skillpoints
+- № 5b Skill Point Gain x2
+- № 5c Skill Point Gain x4
+- № 5d Skill Point Gain x8
+- № 5e Skill Point Gain x16
+- № 1 Moonjump (Hold B)
+- № 2 Speed x2 (Hold ZR)
+- № 3 Max Affinity
+- № 4 Max Level UP Buddies
+- № 5 Quest completion: (Hold ZL+A) Before Viewing Quest
+- № 6a Area Points Big Eye Tower Exp x4
+- № 6b Area Points Big Eye Tower Exp x8
+- № 6c Area Points Big Eye Tower Exp x16
+- № 6d Area Points Big Eye Tower Exp x128
+- № 6e Area Points Big Eye Tower Exp x512
+- № 6f Area Points Big Eye Tower Exp x1024
+- № 6g Get 150k Area points Big Eye Tower
+- № 7 Max Power-ups Strangelings (Update Stats,Save and Reload)
+- № 1a Item Use Not Decrease (All Item include key Item)
+- № 1b Item Use add 99 Qty (All Item include key Item)
+- № 1c Item Use add x2 (All Item include key Item)
+- № 1d Item Use add x4 (All Item include key Item)
+- № 1e Item Use add x8 (All Item include key Item)
+- № 1f Item Use add x16 (All Item include key Item)
+- № 2a Obtain Items x2
+- № 2b Obtain Items x4
+- № 2c Obtain Items x8
+- № 2d Obtain Items add 100
+- № 3a Max Dosh Obtain/Buy/sell 9999999
+- № 3b Dosh Obtain/Buy/sell x2 (affect shop Price)
+- № 3c Dosh Obtain/Buy/sell x4 (affect shop Price)
+- № 3d Dosh Obtain/Buy/sell x8 (affect shop Price)
+- № 4a Max Celestia’s Gift Obtain/Buy/Sell 9999999
+- № 4b Obtain Celestia’s Gift add 100
+- № 4c Obtain Celestia’s Gift x4 (affect shop Price)
+- № 4d Obtain Celestia’s Gift x8 (affect shop Price)
+- № 5a Max Cashnuts Obtain/Buy/Sell 9999999
+- № 5b Cashnuts X4 (affect shop Price)
+- № 6 Max Goddess fruit obtain/buy 999 (Must Have 1 Qty)
+- № 7a Golden flower Pick Up +50
+- № 7b Have 50 golden flower
+- № 8a View Consumable Item = 80
+- № 8b View Consumable Item = 1
+- № 9a View Material = 500
+- № 9b View Material = 1
+- № 10a View Object = 50 (Include strangeling)
+- № 10b Lihat Objek = 1 (Termasuk hal-hal aneh)
+- № 11 Lihat Berharga = 1
+- № 1 Mengumpulkan Satu Pukulan
+- № 2 Minigame Waktu Inf
+- № 3 Inf Gunakan Keterampilan Khusus-Kerajinan (Tekan X)
+- № 4 Abaikan Persyaratan Kerajinan
+- № 10b Lihat Objek = 1 (Termasuk hal-hal aneh)
+
+</details>
+
+## 74BCAC96835DB9AE (v1.5.0)
+
+Credits: Crypy45
+
+<details><summary>123 cheats</summary>
+
+- MASTER OFF/RESTORE CODE (Use After Unchecking The Code)
+- № 1a Inf HP + One Hit Kill
+- № 1b HP Not Decrease
+- № 2 SP Not Decrease
+- № 3a Exp x2
+- № 3b Exp x8
+- № 4 Inf Special Skill Gauge (L+X)
+- № 5a 99 Skillpoints
+- № 5b Skill Point Gain x2
+- № 5c Skill Point Gain x4
+- № 5d Skill Point Gain x8
+- № 5e Skill Point Gain x16
+- № 1 Moonjump (Hold B)
+- № 2 Speed x2 (Hold ZR)
+- № 3 Max Affinity
+- № 4 Max Level UP Buddies
+- № 5 Quest completion: (Hold ZL+A) Before Viewing Quest
+- № 6a Area Points Big Eye Tower Exp x4
+- № 6b Area Points Big Eye Tower Exp x8
+- № 6c Area Points Big Eye Tower Exp x16
+- № 6d Area Points Big Eye Tower Exp x128
+- № 6e Area Points Big Eye Tower Exp x512
+- № 6f Area Points Big Eye Tower Exp x1024
+- № 6g Get 150k Area points Big Eye Tower
+- № 7 Max Power-ups Strangelings (Update Stats,Save and Reload)
+- № 1a Item Use Not Decrease (All Item include key Item)
+- № 1b Item Use add 99 Qty (All Item include key Item)
+- № 1c Item Use add x2 (All Item include key Item)
+- № 1d Item Use add x4 (All Item include key Item)
+- № 1e Item Use add x8 (All Item include key Item)
+- № 1f Item Use add x16 (All Item include key Item)
+- № 2a Obtain Items x2
+- № 2b Obtain Items x4
+- № 2c Obtain Items x8
+- № 2d Obtain Items add 100
+- № 3a Max Dosh Obtain/Buy/sell 9999999
+- № 3b Dosh Obtain/Buy/sell x2 (affect shop Price)
+- № 3c Dosh Obtain/Buy/sell x4 (affect shop Price)
+- № 3d Dosh Obtain/Buy/sell x8 (affect shop Price)
+- № 4a Max Celestia’s Gift Obtain/Buy/Sell 9999999
+- № 4b Obtain Celestia’s Gift add 100
+- № 4c Obtain Celestia’s Gift x4 (affect shop Price)
+- № 4d Obtain Celestia’s Gift x8 (affect shop Price)
+- № 5a Max Cashnuts Obtain/Buy/Sell 9999999
+- № 5b Cashnuts X4 (affect shop Price)
+- № 6 Max Goddess fruit obtain/buy 999 (Must Have 1 Qty)
+- № 7a Golden flower Pick Up +50
+- № 7b Have 50 golden flower
+- № 8a View Consumable Item = 80
+- № 8b View Consumable Item = 1
+- № 9a View Material = 500
+- № 9b View Material = 1
+- № 10a View Object = 50 (Include strangeling)
+- № 10b Lihat Objek = 1 (Termasuk hal-hal aneh)
+- № 11 Lihat Berharga = 1
+- № 1 Mengumpulkan Satu Pukulan
+- № 2 Minigame Waktu Inf
+- № 3 Inf Gunakan Keterampilan Khusus-Kerajinan (Tekan X)
+- № 4 Abaikan Persyaratan Kerajinan
+- № 10b Lihat Objek = 1 (Termasuk hal-hal aneh)
+- Master Switch/Restore Codes
+- Infinite HP + One-Hit Kill
+- HP Does Not Decrease
+- SP Does Not Decrease
+- 2x EXP
+- 8x EXP
+- 99 Skill Points
+- 2x Skill Points Gain
+- 4x Skill Points Gain
+- 8x Skill Points Gain
+- 16x Skill Points Gain
+- 32x Skill Points Gain
+- 64x Skill Points Gain
+- 128x Skill Points Gain
+- 256x Skill Points Gain
+- Infinite Special Skill Gauge (L+X Trigger)
+- 1.5x Movement Speed (Hold ZR)
+- 2x Movement Speed (Hold ZR)
+- 4x Area Points/Perception EXP
+- 8x Area Points/Perception EXP
+- 16x Area Points/Perception EXP
+- 128x Area Points/Perception EXP
+- 512x Area Points/Perception EXP
+- 1024x Area Points/Perception EXP
+- Gain 150,000 Area Points
+- Max Money 99,999,999 (Gain/Buy/Sell)
+- 2x Money Gain/Buy/Sell (Affects Purchase Price)
+- 4x Money Gain/Buy/Sell (Affects Purchase Price)
+- 8x Money Gain/Buy/Sell (Affects Purchase Price)
+- 16x Money Gain/Buy/Sell (Affects Purchase Price)
+- 32x Money Gain/Buy/Sell (Affects Purchase Price)
+- 64x Money Gain/Buy/Sell (Affects Purchase Price)
+- 128x Money Gain/Buy/Sell (Affects Purchase Price)
+- 256x Money Gain/Buy/Sell (Affects Purchase Price)
+- View Material Quantity: 500
+- View Material Quantity: 1
+- View Consumable Quantity: 20
+- View Consumable Quantity: 1
+- Item Quantity +1 After Use
+- Item Quantity +2 After Use
+- Item Quantity +4 After Use
+- Item Quantity +8 After Use
+- Item Quantity +16 After Use
+- Item Quantity +32 After Use
+- Item Quantity +64 After Use
+- Item Quantity +128 After Use
+- Item Quantity +256 After Use
+- 2x Item Gain
+- 4x Item Gain
+- 8x Item Gain
+- 16x Item Gain
+- 32x Item Gain
+- 64x Item Gain
+- 128x Item Gain
+- 256x Item Gain
+- 2x Divine Gift Gain (Affects Consumption)
+- 4x Divine Gift Gain (Affects Consumption)
+- 8x Divine Gift Gain (Affects Consumption)
+- 4x Cash Fruit (Affects Purchase Price)
+- Max Cash Fruit 999,999,999 (Gain/Buy/Sell)
+- Mining/Woodcutting/Fishing: One-Hit Complete
+- Special Skill Instantly Full During Crafting
+- Crafting Time Does Not Decrease
+
+</details>
+
+## 061A7341077C0974 (v1.4.0)
+
+Credits: WiduraGoez
+
+<details><summary>61 cheats</summary>
+
+- MASTER OFF/RESTORE CODE (Use After Unchecking The Code)
+- 60 FPS
+- № 1a Inf HP + One Hit Kill
+- № 1b HP Not Decrease
+- № 2 SP Not Decrease
+- № 3a Exp x2
+- № 3b Exp x8
+- № 4 Inf Special Skill Gauge (L+X)
+- № 5a 99 Skillpoints
+- № 5b Skill Point Gain x2
+- № 5c Skill Point Gain x4
+- № 5d Skill Point Gain x8
+- № 5e Skill Point Gain x16
+- № 1 Moonjump v2 (Hold B)
+- № 2 Speed x2 (Hold ZR)
+- № 3 Max Affinity
+- № 4 Max Level UP Buddies
+- № 5 Quest completion: (Hold ZL+A) Before Viewing Quest
+- № 6a Area Points Big Eye Tower Exp x4
+- № 6b Area Points Big Eye Tower Exp x8
+- № 6c Area Points Big Eye Tower Exp x16
+- № 6d Area Points Big Eye Tower Exp x128
+- № 6e Area Points Big Eye Tower Exp x512
+- № 6f Area Points Big Eye Tower Exp x1024
+- № 6g Get 150k Area points Big Eye Tower
+- № 7 Max Power-ups Strangelings (Update Stats,Save and Reload)
+- № 1a View Consumable Item Qty=80
+- № 1b View Consumable Item Qty=1
+- № 2a View Material Qty=500
+- № 2b View Material Qty=1
+- № 3a view Object Qty=80
+- № 3b view Object Qty=1
+- № 4View Valuable Item Qty=1
+- № 5a Item Use Not Decrease (All Item include key Item)
+- № 5b Item Use add 99 Qty (All Item include key Item)
+- № 5c Item Use add x2 (All Item include key Item)
+- № 5d Item Use add x4 (All Item include key Item)
+- № 5e Item Use add x8 (All Item include key Item)
+- № 5f Item Use add x16 (All Item include key Item)
+- № 6a Obtain Items x2
+- № 6b Obtain Items x4
+- № 6c Obtain Items x8
+- № 6d Obtain Items add 100
+- № 7a Max Dosh Obtain/Buy/sell 9999999
+- № 7b Dosh Obtain/Buy/sell x2 (affect shop Price)
+- № 7c Dosh Obtain/Buy/sell x4 (affect shop Price)
+- № 7d Dosh Obtain/Buy/sell x8 (affect shop Price)
+- № 8a Max Celestia’s Gift Obtain/Buy/Sell 9999999
+- № 8b Obtain Celestia’s Gift add 100
+- № 8c Obtain Celestia’s Gift x4 (affect shop Price)
+- № 8d Obtain Celestia’s Gift x8 (affect shop Price)
+- № 9a Max Cashnuts Obtain/Buy/Sell 9999999
+- № 9b Cashnuts X4 (affect shop Price)
+- № 10 Max Goddess fruit obtain/buy 999 (Must Have 1 Qty)
+- Golden flower Pick Up +50
+- Have 50 golden flower
+- № 1 Gathering One Hit
+- № 2 Inf Time minigame
+- № 3 Inf Use Special Skill-Crafting (Press X)
+- № 4 Ignore Crafting Requirements
+- № 3b view Object Qty=1
+
+</details>
+
+## 546820C12D88850D (v1.3.3)
+
+Credits: WiduraGoez
+
+<details><summary>59 cheats</summary>
+
+- MASTER OFF/RESTORE CODE (Use After Unchecking The Code)
+- 60 FPS
+- № 1a Inf HP + One Hit Kill
+- № 1b HP Not Decrease
+- № 2 SP Not Decrease
+- № 3a Exp x2
+- № 3b Exp x8
+- № 4 Inf Special Skill Gauge (L+X)
+- № 5a 99 Skillpoints
+- № 5b Skill Point Gain x2
+- № 5c Skill Point Gain x4
+- № 5d Skill Point Gain x8
+- № 5e Skill Point Gain x16
+- № 1 Moonjump v2 (Hold B)
+- № 2 Speed x2 (Hold ZR)
+- № 3 Max Affinity
+- № 4 Max Level UP Buddies
+- № 5 Quest completion: (Hold ZL+A) Before Viewing Quest
+- № 6a Area Points Big Eye Tower Exp x4
+- № 6b Area Points Big Eye Tower Exp x8
+- № 6c Area Points Big Eye Tower Exp x16
+- № 6d Area Points Big Eye Tower Exp x128
+- № 6e Area Points Big Eye Tower Exp x512
+- № 6f Area Points Big Eye Tower Exp x1024
+- № 6g Get 150k Area points Big Eye Tower
+- № 7 Max Power-ups Strangelings (Update Stats,Save and Reload Game)
+- № 1a View Consumable Item Qty=80
+- № 1b View Consumable Item Qty=1
+- № 2a View Material Qty=500
+- № 2b View Material Qty=1
+- № 3a view Object Qty=80
+- № 3b view Object Qty=1
+- № 4View Valuable Item Qty=1
+- № 5a Item Use Not Decrease (All Item include key Item)
+- № 5b Item Use add 99 Qty (All Item include key Item)
+- № 5c Item Use add x2 (All Item include key Item)
+- № 5d Item Use add x4 (All Item include key Item)
+- № 5e Item Use add x8 (All Item include key Item)
+- № 5f Item Use add x16 (All Item include key Item)
+- № 6a Obtain Items x2
+- № 6b Obtain Items x4
+- № 6c Obtain Items x8
+- № 6d Obtain Items add 100
+- № 7a Max Dosh Obtain/Buy/sell 9999999
+- № 7b Dosh Obtain/Buy/sell x2 (affect shop Price)
+- № 7c Dosh Obtain/Buy/sell x4 (affect shop Price)
+- № 7d Dosh Obtain/Buy/sell x8 (affect shop Price)
+- № 8a Max Celestia’s Gift Obtain/Buy/Sell 9999999
+- № 8b Obtain Celestia’s Gift add 100
+- № 8c Obtain Celestia’s Gift x4 (affect shop Price)
+- № 8d Obtain Celestia’s Gift x8 (affect shop Price)
+- № 9a Max Cashnuts Obtain/Buy/Sell 9999999
+- № 9b Cashnuts X4 (affect shop Price)
+- № 10 Max Goddess fruit obtain/buy 999 (Must Have 1 Qty)
+- № 1 Gathering One Hit
+- № 2 Inf Time minigame
+- № 3 Inf Use Special Skill-Crafting (Press X)
+- № 4 Ignore Crafting Requirements
+- № 3b view Object Qty=1
+
+</details>
+
+## 9DBA6AA32721CAB9 (v1.3.0)
+
+Credits: Crypy45
+
+<details><summary>86 cheats</summary>
+
+- Master Switch/Restore Codes
+- Infinite HP + One-Hit Kill
+- HP Does Not Decrease
+- SP Does Not Decrease
+- 2x EXP
+- 8x EXP
+- 99 Skill Points
+- 2x Skill Points Gain
+- 4x Skill Points Gain
+- 8x Skill Points Gain
+- 16x Skill Points Gain
+- 32x Skill Points Gain
+- 64x Skill Points Gain
+- 128x Skill Points Gain
+- 256x Skill Points Gain
+- Infinite Special Skill Gauge (L+X Trigger)
+- 1.5x Movement Speed (Hold ZR)
+- 2x Movement Speed (Hold ZR)
+- 4x Area Points/Perception EXP
+- 8x Area Points/Perception EXP
+- 16x Area Points/Perception EXP
+- 128x Area Points/Perception EXP
+- 512x Area Points/Perception EXP
+- 1024x Area Points/Perception EXP
+- Gain 150,000 Area Points
+- Max Money 99,999,999 (Gain/Buy/Sell)
+- 2x Money Gain/Buy/Sell (Affects Purchase Price)
+- 4x Money Gain/Buy/Sell (Affects Purchase Price)
+- 8x Money Gain/Buy/Sell (Affects Purchase Price)
+- 16x Money Gain/Buy/Sell (Affects Purchase Price)
+- 32x Money Gain/Buy/Sell (Affects Purchase Price)
+- 64x Money Gain/Buy/Sell (Affects Purchase Price)
+- 128x Money Gain/Buy/Sell (Affects Purchase Price)
+- 256x Money Gain/Buy/Sell (Affects Purchase Price)
+- View Material Quantity: 500
+- View Material Quantity: 1
+- View Consumable Quantity: 20
+- View Consumable Quantity: 1
+- Item Quantity +1 After Use
+- Item Quantity +2 After Use
+- Item Quantity +4 After Use
+- Item Quantity +8 After Use
+- Item Quantity +16 After Use
+- Item Quantity +32 After Use
+- Item Quantity +64 After Use
+- Item Quantity +128 After Use
+- Item Quantity +256 After Use
+- 2x Item Gain
+- 4x Item Gain
+- 8x Item Gain
+- 16x Item Gain
+- 32x Item Gain
+- 64x Item Gain
+- 128x Item Gain
+- 256x Item Gain
+- 2x Divine Gift Gain (Affects Consumption)
+- 4x Divine Gift Gain (Affects Consumption)
+- 8x Divine Gift Gain (Affects Consumption)
+- 4x Cash Fruit (Affects Purchase Price)
+- Max Cash Fruit 999,999,999 (Gain/Buy/Sell)
+- Mining/Woodcutting/Fishing: One-Hit Complete
+- Special Skill Instantly Full During Crafting
+- Crafting Time Does Not Decrease
+- Master Off/Restore Code
+- Inf HP 9999
+- Inf MP/Power
+- Max Coin Money Gain 1000000
+- Coin Money Multi x2
+- Coin Money Multi x4
+- Coin Money Multi x8
+- Coin Money Multi x16
+- Coin Money Multi x32
+- Coin Money Multi x64
+- Coin Money Multi x128
+- Coin Money Multi x256
+- Consumable Item Use Qty 80
+- Consumable Item Use add x2
+- Consumable Item Use add x4
+- Consumable Item Use add x8
+- Consumable Item Use add x16
+- Consumable Item Use add x32
+- Consumable Item Use add x64
+- Consumable Item Use add x128
+- Consumable Item Use add x256
+- Material Get Max Qty 800
+- 60 FPS
+
+</details>
+
 ## 66BC954F5323014C (v1.2.1)
 
 Credits: CHINAMAN
@@ -357,372 +791,7 @@ Credits: CHINAMAN
 
 </details>
 
-## 061A7341077C0974
-
-Credits: WiduraGoez
-
-<details><summary>61 cheats</summary>
-
-- MASTER OFF/RESTORE CODE (Use After Unchecking The Code)
-- 60 FPS
-- № 1a Inf HP + One Hit Kill
-- № 1b HP Not Decrease
-- № 2 SP Not Decrease
-- № 3a Exp x2
-- № 3b Exp x8
-- № 4 Inf Special Skill Gauge (L+X)
-- № 5a 99 Skillpoints
-- № 5b Skill Point Gain x2
-- № 5c Skill Point Gain x4
-- № 5d Skill Point Gain x8
-- № 5e Skill Point Gain x16
-- № 1 Moonjump v2 (Hold B)
-- № 2 Speed x2 (Hold ZR)
-- № 3 Max Affinity
-- № 4 Max Level UP Buddies
-- № 5 Quest completion: (Hold ZL+A) Before Viewing Quest
-- № 6a Area Points Big Eye Tower Exp x4
-- № 6b Area Points Big Eye Tower Exp x8
-- № 6c Area Points Big Eye Tower Exp x16
-- № 6d Area Points Big Eye Tower Exp x128
-- № 6e Area Points Big Eye Tower Exp x512
-- № 6f Area Points Big Eye Tower Exp x1024
-- № 6g Get 150k Area points Big Eye Tower
-- № 7 Max Power-ups Strangelings (Update Stats,Save and Reload)
-- № 1a View Consumable Item Qty=80
-- № 1b View Consumable Item Qty=1
-- № 2a View Material Qty=500
-- № 2b View Material Qty=1
-- № 3a view Object Qty=80
-- № 3b view Object Qty=1
-- № 4View Valuable Item Qty=1
-- № 5a Item Use Not Decrease (All Item include key Item)
-- № 5b Item Use add 99 Qty (All Item include key Item)
-- № 5c Item Use add x2 (All Item include key Item)
-- № 5d Item Use add x4 (All Item include key Item)
-- № 5e Item Use add x8 (All Item include key Item)
-- № 5f Item Use add x16 (All Item include key Item)
-- № 6a Obtain Items x2
-- № 6b Obtain Items x4
-- № 6c Obtain Items x8
-- № 6d Obtain Items add 100
-- № 7a Max Dosh Obtain/Buy/sell 9999999
-- № 7b Dosh Obtain/Buy/sell x2 (affect shop Price)
-- № 7c Dosh Obtain/Buy/sell x4 (affect shop Price)
-- № 7d Dosh Obtain/Buy/sell x8 (affect shop Price)
-- № 8a Max Celestia’s Gift Obtain/Buy/Sell 9999999
-- № 8b Obtain Celestia’s Gift add 100
-- № 8c Obtain Celestia’s Gift x4 (affect shop Price)
-- № 8d Obtain Celestia’s Gift x8 (affect shop Price)
-- № 9a Max Cashnuts Obtain/Buy/Sell 9999999
-- № 9b Cashnuts X4 (affect shop Price)
-- № 10 Max Goddess fruit obtain/buy 999 (Must Have 1 Qty)
-- Golden flower Pick Up +50
-- Have 50 golden flower
-- № 1 Gathering One Hit
-- № 2 Inf Time minigame
-- № 3 Inf Use Special Skill-Crafting (Press X)
-- № 4 Ignore Crafting Requirements
-- № 3b view Object Qty=1
-
-</details>
-
-## 546820C12D88850D
-
-Credits: WiduraGoez
-
-<details><summary>59 cheats</summary>
-
-- MASTER OFF/RESTORE CODE (Use After Unchecking The Code)
-- 60 FPS
-- № 1a Inf HP + One Hit Kill
-- № 1b HP Not Decrease
-- № 2 SP Not Decrease
-- № 3a Exp x2
-- № 3b Exp x8
-- № 4 Inf Special Skill Gauge (L+X)
-- № 5a 99 Skillpoints
-- № 5b Skill Point Gain x2
-- № 5c Skill Point Gain x4
-- № 5d Skill Point Gain x8
-- № 5e Skill Point Gain x16
-- № 1 Moonjump v2 (Hold B)
-- № 2 Speed x2 (Hold ZR)
-- № 3 Max Affinity
-- № 4 Max Level UP Buddies
-- № 5 Quest completion: (Hold ZL+A) Before Viewing Quest
-- № 6a Area Points Big Eye Tower Exp x4
-- № 6b Area Points Big Eye Tower Exp x8
-- № 6c Area Points Big Eye Tower Exp x16
-- № 6d Area Points Big Eye Tower Exp x128
-- № 6e Area Points Big Eye Tower Exp x512
-- № 6f Area Points Big Eye Tower Exp x1024
-- № 6g Get 150k Area points Big Eye Tower
-- № 7 Max Power-ups Strangelings (Update Stats,Save and Reload Game)
-- № 1a View Consumable Item Qty=80
-- № 1b View Consumable Item Qty=1
-- № 2a View Material Qty=500
-- № 2b View Material Qty=1
-- № 3a view Object Qty=80
-- № 3b view Object Qty=1
-- № 4View Valuable Item Qty=1
-- № 5a Item Use Not Decrease (All Item include key Item)
-- № 5b Item Use add 99 Qty (All Item include key Item)
-- № 5c Item Use add x2 (All Item include key Item)
-- № 5d Item Use add x4 (All Item include key Item)
-- № 5e Item Use add x8 (All Item include key Item)
-- № 5f Item Use add x16 (All Item include key Item)
-- № 6a Obtain Items x2
-- № 6b Obtain Items x4
-- № 6c Obtain Items x8
-- № 6d Obtain Items add 100
-- № 7a Max Dosh Obtain/Buy/sell 9999999
-- № 7b Dosh Obtain/Buy/sell x2 (affect shop Price)
-- № 7c Dosh Obtain/Buy/sell x4 (affect shop Price)
-- № 7d Dosh Obtain/Buy/sell x8 (affect shop Price)
-- № 8a Max Celestia’s Gift Obtain/Buy/Sell 9999999
-- № 8b Obtain Celestia’s Gift add 100
-- № 8c Obtain Celestia’s Gift x4 (affect shop Price)
-- № 8d Obtain Celestia’s Gift x8 (affect shop Price)
-- № 9a Max Cashnuts Obtain/Buy/Sell 9999999
-- № 9b Cashnuts X4 (affect shop Price)
-- № 10 Max Goddess fruit obtain/buy 999 (Must Have 1 Qty)
-- № 1 Gathering One Hit
-- № 2 Inf Time minigame
-- № 3 Inf Use Special Skill-Crafting (Press X)
-- № 4 Ignore Crafting Requirements
-- № 3b view Object Qty=1
-
-</details>
-
-## 74BCAC96835DB9AE
-
-Credits: Crypy45
-
-<details><summary>123 cheats</summary>
-
-- MASTER OFF/RESTORE CODE (Use After Unchecking The Code)
-- № 1a Inf HP + One Hit Kill
-- № 1b HP Not Decrease
-- № 2 SP Not Decrease
-- № 3a Exp x2
-- № 3b Exp x8
-- № 4 Inf Special Skill Gauge (L+X)
-- № 5a 99 Skillpoints
-- № 5b Skill Point Gain x2
-- № 5c Skill Point Gain x4
-- № 5d Skill Point Gain x8
-- № 5e Skill Point Gain x16
-- № 1 Moonjump (Hold B)
-- № 2 Speed x2 (Hold ZR)
-- № 3 Max Affinity
-- № 4 Max Level UP Buddies
-- № 5 Quest completion: (Hold ZL+A) Before Viewing Quest
-- № 6a Area Points Big Eye Tower Exp x4
-- № 6b Area Points Big Eye Tower Exp x8
-- № 6c Area Points Big Eye Tower Exp x16
-- № 6d Area Points Big Eye Tower Exp x128
-- № 6e Area Points Big Eye Tower Exp x512
-- № 6f Area Points Big Eye Tower Exp x1024
-- № 6g Get 150k Area points Big Eye Tower
-- № 7 Max Power-ups Strangelings (Update Stats,Save and Reload)
-- № 1a Item Use Not Decrease (All Item include key Item)
-- № 1b Item Use add 99 Qty (All Item include key Item)
-- № 1c Item Use add x2 (All Item include key Item)
-- № 1d Item Use add x4 (All Item include key Item)
-- № 1e Item Use add x8 (All Item include key Item)
-- № 1f Item Use add x16 (All Item include key Item)
-- № 2a Obtain Items x2
-- № 2b Obtain Items x4
-- № 2c Obtain Items x8
-- № 2d Obtain Items add 100
-- № 3a Max Dosh Obtain/Buy/sell 9999999
-- № 3b Dosh Obtain/Buy/sell x2 (affect shop Price)
-- № 3c Dosh Obtain/Buy/sell x4 (affect shop Price)
-- № 3d Dosh Obtain/Buy/sell x8 (affect shop Price)
-- № 4a Max Celestia’s Gift Obtain/Buy/Sell 9999999
-- № 4b Obtain Celestia’s Gift add 100
-- № 4c Obtain Celestia’s Gift x4 (affect shop Price)
-- № 4d Obtain Celestia’s Gift x8 (affect shop Price)
-- № 5a Max Cashnuts Obtain/Buy/Sell 9999999
-- № 5b Cashnuts X4 (affect shop Price)
-- № 6 Max Goddess fruit obtain/buy 999 (Must Have 1 Qty)
-- № 7a Golden flower Pick Up +50
-- № 7b Have 50 golden flower
-- № 8a View Consumable Item = 80
-- № 8b View Consumable Item = 1
-- № 9a View Material = 500
-- № 9b View Material = 1
-- № 10a View Object = 50 (Include strangeling)
-- № 10b Lihat Objek = 1 (Termasuk hal-hal aneh)
-- № 11 Lihat Berharga = 1
-- № 1 Mengumpulkan Satu Pukulan
-- № 2 Minigame Waktu Inf
-- № 3 Inf Gunakan Keterampilan Khusus-Kerajinan (Tekan X)
-- № 4 Abaikan Persyaratan Kerajinan
-- № 10b Lihat Objek = 1 (Termasuk hal-hal aneh)
-- Master Switch/Restore Codes
-- Infinite HP + One-Hit Kill
-- HP Does Not Decrease
-- SP Does Not Decrease
-- 2x EXP
-- 8x EXP
-- 99 Skill Points
-- 2x Skill Points Gain
-- 4x Skill Points Gain
-- 8x Skill Points Gain
-- 16x Skill Points Gain
-- 32x Skill Points Gain
-- 64x Skill Points Gain
-- 128x Skill Points Gain
-- 256x Skill Points Gain
-- Infinite Special Skill Gauge (L+X Trigger)
-- 1.5x Movement Speed (Hold ZR)
-- 2x Movement Speed (Hold ZR)
-- 4x Area Points/Perception EXP
-- 8x Area Points/Perception EXP
-- 16x Area Points/Perception EXP
-- 128x Area Points/Perception EXP
-- 512x Area Points/Perception EXP
-- 1024x Area Points/Perception EXP
-- Gain 150,000 Area Points
-- Max Money 99,999,999 (Gain/Buy/Sell)
-- 2x Money Gain/Buy/Sell (Affects Purchase Price)
-- 4x Money Gain/Buy/Sell (Affects Purchase Price)
-- 8x Money Gain/Buy/Sell (Affects Purchase Price)
-- 16x Money Gain/Buy/Sell (Affects Purchase Price)
-- 32x Money Gain/Buy/Sell (Affects Purchase Price)
-- 64x Money Gain/Buy/Sell (Affects Purchase Price)
-- 128x Money Gain/Buy/Sell (Affects Purchase Price)
-- 256x Money Gain/Buy/Sell (Affects Purchase Price)
-- View Material Quantity: 500
-- View Material Quantity: 1
-- View Consumable Quantity: 20
-- View Consumable Quantity: 1
-- Item Quantity +1 After Use
-- Item Quantity +2 After Use
-- Item Quantity +4 After Use
-- Item Quantity +8 After Use
-- Item Quantity +16 After Use
-- Item Quantity +32 After Use
-- Item Quantity +64 After Use
-- Item Quantity +128 After Use
-- Item Quantity +256 After Use
-- 2x Item Gain
-- 4x Item Gain
-- 8x Item Gain
-- 16x Item Gain
-- 32x Item Gain
-- 64x Item Gain
-- 128x Item Gain
-- 256x Item Gain
-- 2x Divine Gift Gain (Affects Consumption)
-- 4x Divine Gift Gain (Affects Consumption)
-- 8x Divine Gift Gain (Affects Consumption)
-- 4x Cash Fruit (Affects Purchase Price)
-- Max Cash Fruit 999,999,999 (Gain/Buy/Sell)
-- Mining/Woodcutting/Fishing: One-Hit Complete
-- Special Skill Instantly Full During Crafting
-- Crafting Time Does Not Decrease
-
-</details>
-
-## 9DBA6AA32721CAB9
-
-Credits: Crypy45
-
-<details><summary>86 cheats</summary>
-
-- Master Switch/Restore Codes
-- Infinite HP + One-Hit Kill
-- HP Does Not Decrease
-- SP Does Not Decrease
-- 2x EXP
-- 8x EXP
-- 99 Skill Points
-- 2x Skill Points Gain
-- 4x Skill Points Gain
-- 8x Skill Points Gain
-- 16x Skill Points Gain
-- 32x Skill Points Gain
-- 64x Skill Points Gain
-- 128x Skill Points Gain
-- 256x Skill Points Gain
-- Infinite Special Skill Gauge (L+X Trigger)
-- 1.5x Movement Speed (Hold ZR)
-- 2x Movement Speed (Hold ZR)
-- 4x Area Points/Perception EXP
-- 8x Area Points/Perception EXP
-- 16x Area Points/Perception EXP
-- 128x Area Points/Perception EXP
-- 512x Area Points/Perception EXP
-- 1024x Area Points/Perception EXP
-- Gain 150,000 Area Points
-- Max Money 99,999,999 (Gain/Buy/Sell)
-- 2x Money Gain/Buy/Sell (Affects Purchase Price)
-- 4x Money Gain/Buy/Sell (Affects Purchase Price)
-- 8x Money Gain/Buy/Sell (Affects Purchase Price)
-- 16x Money Gain/Buy/Sell (Affects Purchase Price)
-- 32x Money Gain/Buy/Sell (Affects Purchase Price)
-- 64x Money Gain/Buy/Sell (Affects Purchase Price)
-- 128x Money Gain/Buy/Sell (Affects Purchase Price)
-- 256x Money Gain/Buy/Sell (Affects Purchase Price)
-- View Material Quantity: 500
-- View Material Quantity: 1
-- View Consumable Quantity: 20
-- View Consumable Quantity: 1
-- Item Quantity +1 After Use
-- Item Quantity +2 After Use
-- Item Quantity +4 After Use
-- Item Quantity +8 After Use
-- Item Quantity +16 After Use
-- Item Quantity +32 After Use
-- Item Quantity +64 After Use
-- Item Quantity +128 After Use
-- Item Quantity +256 After Use
-- 2x Item Gain
-- 4x Item Gain
-- 8x Item Gain
-- 16x Item Gain
-- 32x Item Gain
-- 64x Item Gain
-- 128x Item Gain
-- 256x Item Gain
-- 2x Divine Gift Gain (Affects Consumption)
-- 4x Divine Gift Gain (Affects Consumption)
-- 8x Divine Gift Gain (Affects Consumption)
-- 4x Cash Fruit (Affects Purchase Price)
-- Max Cash Fruit 999,999,999 (Gain/Buy/Sell)
-- Mining/Woodcutting/Fishing: One-Hit Complete
-- Special Skill Instantly Full During Crafting
-- Crafting Time Does Not Decrease
-- Master Off/Restore Code
-- Inf HP 9999
-- Inf MP/Power
-- Max Coin Money Gain 1000000
-- Coin Money Multi x2
-- Coin Money Multi x4
-- Coin Money Multi x8
-- Coin Money Multi x16
-- Coin Money Multi x32
-- Coin Money Multi x64
-- Coin Money Multi x128
-- Coin Money Multi x256
-- Consumable Item Use Qty 80
-- Consumable Item Use add x2
-- Consumable Item Use add x4
-- Consumable Item Use add x8
-- Consumable Item Use add x16
-- Consumable Item Use add x32
-- Consumable Item Use add x64
-- Consumable Item Use add x128
-- Consumable Item Use add x256
-- Material Get Max Qty 800
-- 60 FPS
-
-</details>
-
-## A697413E1DA7851A
+## A697413E1DA7851A (v1.1.0)
 
 Credits: Breeze
 
@@ -915,74 +984,5 @@ Credits: Breeze
 - Dosh Money Obtain/Buy/sell x256 (Effect Buy Price)
 - Material Qty 500 (View Bag)
 - Item Consumable Qty 20 (View Bag)
-
-</details>
-
-## C561C6BED2F0B348
-
-Credits: Narem12
-
-<details><summary>60 cheats</summary>
-
-- MASTER OFF/RESTORE CODE (Use After Unchecking The Code)
-- № 1a Inf HP + One Hit Kill
-- № 1b HP Not Decrease
-- № 2 SP Not Decrease
-- № 3a Exp x2
-- № 3b Exp x8
-- № 4 Inf Special Skill Gauge (L+X)
-- № 5a 99 Skillpoints
-- № 5b Skill Point Gain x2
-- № 5c Skill Point Gain x4
-- № 5d Skill Point Gain x8
-- № 5e Skill Point Gain x16
-- № 1 Moonjump (Hold B)
-- № 2 Speed x2 (Hold ZR)
-- № 3 Max Affinity
-- № 4 Max Level UP Buddies
-- № 5 Quest completion: (Hold ZL+A) Before Viewing Quest
-- № 6a Area Points Big Eye Tower Exp x4
-- № 6b Area Points Big Eye Tower Exp x8
-- № 6c Area Points Big Eye Tower Exp x16
-- № 6d Area Points Big Eye Tower Exp x128
-- № 6e Area Points Big Eye Tower Exp x512
-- № 6f Area Points Big Eye Tower Exp x1024
-- № 6g Get 150k Area points Big Eye Tower
-- № 7 Max Power-ups Strangelings (Update Stats,Save and Reload)
-- № 1a Item Use Not Decrease (All Item include key Item)
-- № 1b Item Use add 99 Qty (All Item include key Item)
-- № 1c Item Use add x2 (All Item include key Item)
-- № 1d Item Use add x4 (All Item include key Item)
-- № 1e Item Use add x8 (All Item include key Item)
-- № 1f Item Use add x16 (All Item include key Item)
-- № 2a Obtain Items x2
-- № 2b Obtain Items x4
-- № 2c Obtain Items x8
-- № 2d Obtain Items add 100
-- № 3a Max Dosh Obtain/Buy/sell 9999999
-- № 3b Dosh Obtain/Buy/sell x2 (affect shop Price)
-- № 3c Dosh Obtain/Buy/sell x4 (affect shop Price)
-- № 3d Dosh Obtain/Buy/sell x8 (affect shop Price)
-- № 4a Max Celestia’s Gift Obtain/Buy/Sell 9999999
-- № 4b Obtain Celestia’s Gift add 100
-- № 4c Obtain Celestia’s Gift x4 (affect shop Price)
-- № 4d Obtain Celestia’s Gift x8 (affect shop Price)
-- № 5a Max Cashnuts Obtain/Buy/Sell 9999999
-- № 5b Cashnuts X4 (affect shop Price)
-- № 6 Max Goddess fruit obtain/buy 999 (Must Have 1 Qty)
-- № 7a Golden flower Pick Up +50
-- № 7b Have 50 golden flower
-- № 8a View Consumable Item = 80
-- № 8b View Consumable Item = 1
-- № 9a View Material = 500
-- № 9b View Material = 1
-- № 10a View Object = 50 (Include strangeling)
-- № 10b Lihat Objek = 1 (Termasuk hal-hal aneh)
-- № 11 Lihat Berharga = 1
-- № 1 Mengumpulkan Satu Pukulan
-- № 2 Minigame Waktu Inf
-- № 3 Inf Gunakan Keterampilan Khusus-Kerajinan (Tekan X)
-- № 4 Abaikan Persyaratan Kerajinan
-- № 10b Lihat Objek = 1 (Termasuk hal-hal aneh)
 
 </details>

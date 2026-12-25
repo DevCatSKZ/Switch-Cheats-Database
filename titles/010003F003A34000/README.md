@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C208DB6A4EF4361F` | 1.0.2 | 31 | [cheats/C208DB6A4EF4361F.txt](cheats/C208DB6A4EF4361F.txt) |
 | `D5D5567049FA0D15` | 1.0.1 | 31 | [cheats/D5D5567049FA0D15.txt](cheats/D5D5567049FA0D15.txt) |
-| `1C375692DE4F4B87` | ? | 21 | [cheats/1C375692DE4F4B87.txt](cheats/1C375692DE4F4B87.txt) |
+| `1C375692DE4F4B87` | 1.0.0 | 21 | [cheats/1C375692DE4F4B87.txt](cheats/1C375692DE4F4B87.txt) |
 
 [← All games](../../README.md)
 
@@ -86,7 +86,7 @@
 
 </details>
 
-## 1C375692DE4F4B87
+## 1C375692DE4F4B87 (v1.0.0)
 
 <details><summary>21 cheats</summary>
 

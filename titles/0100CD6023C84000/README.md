@@ -1,6 +1,6 @@
 # Achilles: Survivor
 
-**Title ID:** `0100CD6023C84000` · **Publisher:** Dark Point Games · **Region:** AU/EU/JP/KR/US
+**Title ID:** `0100CD6023C84000` · **Publisher:** Dark Point Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
