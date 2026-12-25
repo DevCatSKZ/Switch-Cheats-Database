@@ -10,7 +10,7 @@
 | `020CD61089824F24` | ? | 10 | [cheats/020CD61089824F24.txt](cheats/020CD61089824F24.txt) |
 | `98D9833DBEDF6C63` | ? | 10 | [cheats/98D9833DBEDF6C63.txt](cheats/98D9833DBEDF6C63.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F3C5A9EAA1F61CD1 (v1.9.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ED461DD4749922FF` | ? | 2 | [cheats/ED461DD4749922FF.txt](cheats/ED461DD4749922FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ED461DD4749922FF
 

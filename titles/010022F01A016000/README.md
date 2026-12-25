@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C27DE8222584F64F` | 1.0.6b4 | 16 | [cheats/C27DE8222584F64F.txt](cheats/C27DE8222584F64F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C27DE8222584F64F (v1.0.6b4)
 

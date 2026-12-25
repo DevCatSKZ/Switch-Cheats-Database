@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7EE4A3B6A4A07BB1` | 1.0.0 | 19 | [cheats/7EE4A3B6A4A07BB1.txt](cheats/7EE4A3B6A4A07BB1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7EE4A3B6A4A07BB1 (v1.0.0)
 

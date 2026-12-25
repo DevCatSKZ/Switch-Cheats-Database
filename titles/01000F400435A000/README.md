@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DB367E57EDA9E84F` | 1.3.5 | 6 | [cheats/DB367E57EDA9E84F.txt](cheats/DB367E57EDA9E84F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DB367E57EDA9E84F (v1.3.5)
 

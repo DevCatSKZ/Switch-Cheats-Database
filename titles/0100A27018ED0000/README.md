@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B63BF929B5163D7` | ? | 1 | [cheats/3B63BF929B5163D7.txt](cheats/3B63BF929B5163D7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B63BF929B5163D7
 

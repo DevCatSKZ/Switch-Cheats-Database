@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `44F1B4597BF9050E` | 1.0.0 | 10 | [cheats/44F1B4597BF9050E.txt](cheats/44F1B4597BF9050E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 44F1B4597BF9050E (v1.0.0)
 

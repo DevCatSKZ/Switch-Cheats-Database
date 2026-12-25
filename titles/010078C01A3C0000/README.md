@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FB971E69C5ED730B` | ? | 8 | [cheats/FB971E69C5ED730B.txt](cheats/FB971E69C5ED730B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB971E69C5ED730B
 

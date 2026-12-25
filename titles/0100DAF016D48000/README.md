@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ADE27C9817227FDD` | ? | 17 | [cheats/ADE27C9817227FDD.txt](cheats/ADE27C9817227FDD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ADE27C9817227FDD
 

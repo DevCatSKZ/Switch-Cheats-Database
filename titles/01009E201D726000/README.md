@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `84A7ED653AE2A5A2` | 1.0 | 2 | [cheats/84A7ED653AE2A5A2.txt](cheats/84A7ED653AE2A5A2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84A7ED653AE2A5A2 (v1.0)
 

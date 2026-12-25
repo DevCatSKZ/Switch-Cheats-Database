@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C60C39AD9799263C` | 1.0.0 | 3 | [cheats/C60C39AD9799263C.txt](cheats/C60C39AD9799263C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C60C39AD9799263C (v1.0.0)
 

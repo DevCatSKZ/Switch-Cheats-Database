@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D7E8F09623A6E544` | ? | 2 | [cheats/D7E8F09623A6E544.txt](cheats/D7E8F09623A6E544.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D7E8F09623A6E544
 

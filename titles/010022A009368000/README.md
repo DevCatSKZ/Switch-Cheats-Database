@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C022F11A85E1AA4E` | ? | 6 | [cheats/C022F11A85E1AA4E.txt](cheats/C022F11A85E1AA4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C022F11A85E1AA4E
 

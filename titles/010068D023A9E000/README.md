@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `74D88D884732A2E3` | 1.0.3 | 6 | [cheats/74D88D884732A2E3.txt](cheats/74D88D884732A2E3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 74D88D884732A2E3 (v1.0.3)
 

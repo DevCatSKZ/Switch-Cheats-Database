@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8325C5D0E84D60FC` | 1.0.0 | 6 | [cheats/8325C5D0E84D60FC.txt](cheats/8325C5D0E84D60FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8325C5D0E84D60FC (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8A49C2D4180B9477` | ? | 6 | [cheats/8A49C2D4180B9477.txt](cheats/8A49C2D4180B9477.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8A49C2D4180B9477
 

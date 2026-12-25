@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3A3C781930CB8201` | 1.0.0 | 74 | [cheats/3A3C781930CB8201.txt](cheats/3A3C781930CB8201.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A3C781930CB8201 (v1.0.0)
 

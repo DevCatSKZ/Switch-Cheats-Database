@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1B419EFEDE09E88B` | ? | 2 | [cheats/1B419EFEDE09E88B.txt](cheats/1B419EFEDE09E88B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1B419EFEDE09E88B
 

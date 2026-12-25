@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FF60DA3DFE5EF446` | ? | 10 | [cheats/FF60DA3DFE5EF446.txt](cheats/FF60DA3DFE5EF446.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FF60DA3DFE5EF446
 

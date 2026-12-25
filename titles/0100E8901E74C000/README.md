@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `41050FC21706A282` | 1.0.0 | 7 | [cheats/41050FC21706A282.txt](cheats/41050FC21706A282.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 41050FC21706A282 (v1.0.0)
 

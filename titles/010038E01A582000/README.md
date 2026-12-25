@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F3634475DBAD773A` | ? | 7 | [cheats/F3634475DBAD773A.txt](cheats/F3634475DBAD773A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F3634475DBAD773A
 

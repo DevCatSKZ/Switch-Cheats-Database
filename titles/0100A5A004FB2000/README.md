@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E8E0E68054BBD6BB` | 1.0.0 | 6 | [cheats/E8E0E68054BBD6BB.txt](cheats/E8E0E68054BBD6BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8E0E68054BBD6BB (v1.0.0)
 

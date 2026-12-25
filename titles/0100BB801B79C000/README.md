@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `96C6B9C2240EBD4D` | 1.0.0 | 6 | [cheats/96C6B9C2240EBD4D.txt](cheats/96C6B9C2240EBD4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 96C6B9C2240EBD4D (v1.0.0)
 

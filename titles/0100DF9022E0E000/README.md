@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F7A9E93C88BE92B3` | 1.0.0 | 11 | [cheats/F7A9E93C88BE92B3.txt](cheats/F7A9E93C88BE92B3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F7A9E93C88BE92B3 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `14F0C4AB904A3F47` | ? | 5 | [cheats/14F0C4AB904A3F47.txt](cheats/14F0C4AB904A3F47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14F0C4AB904A3F47
 

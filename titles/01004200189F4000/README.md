@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0F97D8856CEA9876` | ? | 17 | [cheats/0F97D8856CEA9876.txt](cheats/0F97D8856CEA9876.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F97D8856CEA9876
 

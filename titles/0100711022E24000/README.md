@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BCEB97447A39F9FE` | 1.2.0 | 12 | [cheats/BCEB97447A39F9FE.txt](cheats/BCEB97447A39F9FE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BCEB97447A39F9FE (v1.2.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4FD4BFE66C5353D4` | 1.0.1 | 12 | [cheats/4FD4BFE66C5353D4.txt](cheats/4FD4BFE66C5353D4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4FD4BFE66C5353D4 (v1.0.1)
 

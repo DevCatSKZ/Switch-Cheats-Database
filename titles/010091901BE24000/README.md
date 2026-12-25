@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3D519BA1C186269B` | 1.2.6 | 4 | [cheats/3D519BA1C186269B.txt](cheats/3D519BA1C186269B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D519BA1C186269B (v1.2.6)
 

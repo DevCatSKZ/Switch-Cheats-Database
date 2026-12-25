@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ACF3FF125C2A3E68` | 1.0.7 | 90 | [cheats/ACF3FF125C2A3E68.txt](cheats/ACF3FF125C2A3E68.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ACF3FF125C2A3E68 (v1.0.7)
 

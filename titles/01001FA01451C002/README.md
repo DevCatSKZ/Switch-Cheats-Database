@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CA075EB0DB8BBF91` | ? | 5 | [cheats/CA075EB0DB8BBF91.txt](cheats/CA075EB0DB8BBF91.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA075EB0DB8BBF91
 

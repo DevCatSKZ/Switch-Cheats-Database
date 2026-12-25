@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `91999509BD032341` | ? | 8 | [cheats/91999509BD032341.txt](cheats/91999509BD032341.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 91999509BD032341
 

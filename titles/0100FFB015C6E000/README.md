@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `93EB061008CD762B` | 1.0.0 | 3 | [cheats/93EB061008CD762B.txt](cheats/93EB061008CD762B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93EB061008CD762B (v1.0.0)
 

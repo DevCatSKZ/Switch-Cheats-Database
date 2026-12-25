@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0F3BA570C1244902` | 1.0.2 | 5 | [cheats/0F3BA570C1244902.txt](cheats/0F3BA570C1244902.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F3BA570C1244902 (v1.0.2)
 

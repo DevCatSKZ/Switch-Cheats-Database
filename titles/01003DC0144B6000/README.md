@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CD9AF768102ED946` | 1.1.15.1027 | 8 | [cheats/CD9AF768102ED946.txt](cheats/CD9AF768102ED946.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD9AF768102ED946 (v1.1.15.1027)
 

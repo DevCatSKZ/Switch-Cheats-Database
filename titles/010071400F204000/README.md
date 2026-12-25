@@ -7,7 +7,7 @@
 | `29ACA13A1DCBECBB` | ? | 10 | [cheats/29ACA13A1DCBECBB.txt](cheats/29ACA13A1DCBECBB.txt) |
 | `D3CCE4E8B8AA4A39` | ? | 7 | [cheats/D3CCE4E8B8AA4A39.txt](cheats/D3CCE4E8B8AA4A39.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 29ACA13A1DCBECBB
 

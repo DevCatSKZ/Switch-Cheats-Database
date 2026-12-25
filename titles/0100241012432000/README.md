@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8729A8DF5ADF0646` | 1.0.0 | 4 | [cheats/8729A8DF5ADF0646.txt](cheats/8729A8DF5ADF0646.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8729A8DF5ADF0646 (v1.0.0)
 

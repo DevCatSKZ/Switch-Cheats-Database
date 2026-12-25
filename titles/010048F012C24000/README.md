@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FDAA28BE827D1B9C` | 1.0.0 | 2 | [cheats/FDAA28BE827D1B9C.txt](cheats/FDAA28BE827D1B9C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FDAA28BE827D1B9C (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BE7FB58267BB4D4E` | 1.0.0 | 14 | [cheats/BE7FB58267BB4D4E.txt](cheats/BE7FB58267BB4D4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BE7FB58267BB4D4E (v1.0.0)
 

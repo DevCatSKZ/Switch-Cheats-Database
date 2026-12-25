@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DFB5E9BED275BC83` | ? | 1 | [cheats/DFB5E9BED275BC83.txt](cheats/DFB5E9BED275BC83.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DFB5E9BED275BC83
 

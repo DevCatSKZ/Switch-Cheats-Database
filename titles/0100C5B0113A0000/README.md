@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3EE273CEB6829739` | ? | 4 | [cheats/3EE273CEB6829739.txt](cheats/3EE273CEB6829739.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3EE273CEB6829739
 

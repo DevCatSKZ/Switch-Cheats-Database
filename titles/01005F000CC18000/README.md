@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `528F3262A75E4EA8` | ? | 3 | [cheats/528F3262A75E4EA8.txt](cheats/528F3262A75E4EA8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 528F3262A75E4EA8
 

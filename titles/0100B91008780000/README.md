@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `80FB5C02F0E4292A` | 1.0.0 | 8 | [cheats/80FB5C02F0E4292A.txt](cheats/80FB5C02F0E4292A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 80FB5C02F0E4292A (v1.0.0)
 

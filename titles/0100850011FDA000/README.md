@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DA2839FCE6E16A4E` | 1.0.0 | 1 | [cheats/DA2839FCE6E16A4E.txt](cheats/DA2839FCE6E16A4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DA2839FCE6E16A4E (v1.0.0)
 

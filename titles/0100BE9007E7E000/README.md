@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `684A8D1AEBEB7845` | 1.0.5 | 4 | [cheats/684A8D1AEBEB7845.txt](cheats/684A8D1AEBEB7845.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 684A8D1AEBEB7845 (v1.0.5)
 

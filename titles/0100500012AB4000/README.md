@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `118AA7B71E824B3B` | 1.0.4 | 76 | [cheats/118AA7B71E824B3B.txt](cheats/118AA7B71E824B3B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 118AA7B71E824B3B (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0B76EC521212FD1C` | ? | 7 | [cheats/0B76EC521212FD1C.txt](cheats/0B76EC521212FD1C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B76EC521212FD1C
 

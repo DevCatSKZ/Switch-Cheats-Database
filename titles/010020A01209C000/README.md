@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9139C20DD37E1944` | ? | 4 | [cheats/9139C20DD37E1944.txt](cheats/9139C20DD37E1944.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9139C20DD37E1944
 

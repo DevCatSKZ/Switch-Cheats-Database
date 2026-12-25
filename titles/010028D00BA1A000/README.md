@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `85E49C169A8B988A` | 1.2.0 | 170 | [cheats/85E49C169A8B988A.txt](cheats/85E49C169A8B988A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 85E49C169A8B988A (v1.2.0)
 

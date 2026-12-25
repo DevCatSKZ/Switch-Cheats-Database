@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EACA10198346B74C` | 1.4.0 | 3 | [cheats/EACA10198346B74C.txt](cheats/EACA10198346B74C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EACA10198346B74C (v1.4.0)
 

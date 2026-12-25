@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF2AF618C7CF574D` | ? | 4 | [cheats/AF2AF618C7CF574D.txt](cheats/AF2AF618C7CF574D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF2AF618C7CF574D
 

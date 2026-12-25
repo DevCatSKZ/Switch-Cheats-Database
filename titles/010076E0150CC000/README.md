@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `98B20F02EF446776` | 1.0.8 | 11 | [cheats/98B20F02EF446776.txt](cheats/98B20F02EF446776.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 98B20F02EF446776 (v1.0.8)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AE18C786751A04DF` | 1.0.3 | 23 | [cheats/AE18C786751A04DF.txt](cheats/AE18C786751A04DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE18C786751A04DF (v1.0.3)
 

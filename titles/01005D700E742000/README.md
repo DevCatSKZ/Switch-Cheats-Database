@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F45F195FB7468C5` | 1.0.2 | 8 | [cheats/1F45F195FB7468C5.txt](cheats/1F45F195FB7468C5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F45F195FB7468C5 (v1.0.2)
 

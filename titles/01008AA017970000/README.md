@@ -7,7 +7,7 @@
 | `735DD6F91756FC48` | 1.1.2 | 20 | [cheats/735DD6F91756FC48.txt](cheats/735DD6F91756FC48.txt) |
 | `50F3222202328D4D` | ? | 9 | [cheats/50F3222202328D4D.txt](cheats/50F3222202328D4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 735DD6F91756FC48 (v1.1.2)
 

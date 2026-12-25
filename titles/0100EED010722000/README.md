@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `613A885E8F37A1C7` | 2.3.0 | 2 | [cheats/613A885E8F37A1C7.txt](cheats/613A885E8F37A1C7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 613A885E8F37A1C7 (v2.3.0)
 

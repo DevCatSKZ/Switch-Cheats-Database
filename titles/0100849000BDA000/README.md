@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0BBA2167AED893BE` | 1.1.0 | 11 | [cheats/0BBA2167AED893BE.txt](cheats/0BBA2167AED893BE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0BBA2167AED893BE (v1.1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0A90F4970ABF3EDE` | ? | 4 | [cheats/0A90F4970ABF3EDE.txt](cheats/0A90F4970ABF3EDE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A90F4970ABF3EDE
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1A8EE1AF3EDCAFAE` | ? | 4 | [cheats/1A8EE1AF3EDCAFAE.txt](cheats/1A8EE1AF3EDCAFAE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1A8EE1AF3EDCAFAE
 

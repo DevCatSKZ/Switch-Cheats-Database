@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B62E692FDCEAC909` | 1.0.1 | 7 | [cheats/B62E692FDCEAC909.txt](cheats/B62E692FDCEAC909.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B62E692FDCEAC909 (v1.0.1)
 

@@ -8,7 +8,7 @@
 | `66B2B6D53549A636` | 1.0.1 | 61 | [cheats/66B2B6D53549A636.txt](cheats/66B2B6D53549A636.txt) |
 | `C433D980688380A6` | ? | 31 | [cheats/C433D980688380A6.txt](cheats/C433D980688380A6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B64B9654A7CA59DA (v3.0.0a)
 

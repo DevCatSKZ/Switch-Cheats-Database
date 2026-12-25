@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E2962AF45DE03F8C` | ? | 1 | [cheats/E2962AF45DE03F8C.txt](cheats/E2962AF45DE03F8C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E2962AF45DE03F8C
 

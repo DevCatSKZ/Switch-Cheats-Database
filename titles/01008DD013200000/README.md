@@ -8,7 +8,7 @@
 | `4CC9824A6383CF51` | ? | 3 | [cheats/4CC9824A6383CF51.txt](cheats/4CC9824A6383CF51.txt) |
 | `5FE46B8CE469468E` | ? | 10 | [cheats/5FE46B8CE469468E.txt](cheats/5FE46B8CE469468E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 11C33C7C2DBD3C54 (v1.2.0)
 

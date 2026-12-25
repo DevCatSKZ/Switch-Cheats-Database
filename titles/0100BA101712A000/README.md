@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B379E2545C068B65` | ? | 31 | [cheats/B379E2545C068B65.txt](cheats/B379E2545C068B65.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B379E2545C068B65
 

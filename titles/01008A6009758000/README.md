@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EA5C70AF7F4D8A4F` | 1.1.0 | 10 | [cheats/EA5C70AF7F4D8A4F.txt](cheats/EA5C70AF7F4D8A4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EA5C70AF7F4D8A4F (v1.1.0)
 

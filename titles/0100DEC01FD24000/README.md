@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89AB3E24978F2543` | 0.132.22 | 6 | [cheats/89AB3E24978F2543.txt](cheats/89AB3E24978F2543.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89AB3E24978F2543 (v0.132.22)
 

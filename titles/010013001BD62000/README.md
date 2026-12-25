@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16BF0562795FA80B` | 1.0.1 | 2 | [cheats/16BF0562795FA80B.txt](cheats/16BF0562795FA80B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16BF0562795FA80B (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B77A64E9FB22347` | ? | 2 | [cheats/4B77A64E9FB22347.txt](cheats/4B77A64E9FB22347.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B77A64E9FB22347
 

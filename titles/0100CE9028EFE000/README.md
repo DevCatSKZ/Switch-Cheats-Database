@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CEC02F5688243D4C` | ? | 27 | [cheats/CEC02F5688243D4C.txt](cheats/CEC02F5688243D4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CEC02F5688243D4C
 

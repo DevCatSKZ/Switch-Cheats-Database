@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BEBDF967DAEEFC6A` | ? | 3 | [cheats/BEBDF967DAEEFC6A.txt](cheats/BEBDF967DAEEFC6A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BEBDF967DAEEFC6A
 

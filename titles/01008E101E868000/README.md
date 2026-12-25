@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7DA00BF2776CA5E4` | 1.0.0 | 8 | [cheats/7DA00BF2776CA5E4.txt](cheats/7DA00BF2776CA5E4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7DA00BF2776CA5E4 (v1.0.0)
 

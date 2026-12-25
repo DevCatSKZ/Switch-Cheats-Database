@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8DAB605F40487847` | ? | 1 | [cheats/8DAB605F40487847.txt](cheats/8DAB605F40487847.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8DAB605F40487847
 

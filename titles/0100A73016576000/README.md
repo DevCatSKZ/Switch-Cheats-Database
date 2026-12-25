@@ -7,7 +7,7 @@
 | `4E2AA28721AFF2C1` | 1.1.1 | 10 | [cheats/4E2AA28721AFF2C1.txt](cheats/4E2AA28721AFF2C1.txt) |
 | `ED8EC53AA035B196` | ? | 2 | [cheats/ED8EC53AA035B196.txt](cheats/ED8EC53AA035B196.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E2AA28721AFF2C1 (v1.1.1)
 

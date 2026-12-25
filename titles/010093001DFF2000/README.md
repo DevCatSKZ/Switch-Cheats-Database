@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A4F99C840943D31` | 1.0.4 | 11 | [cheats/4A4F99C840943D31.txt](cheats/4A4F99C840943D31.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A4F99C840943D31 (v1.0.4)
 

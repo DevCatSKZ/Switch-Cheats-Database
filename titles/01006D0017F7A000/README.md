@@ -7,7 +7,7 @@
 | `BF0607AC795B593A` | 1.0.1 | 61 | [cheats/BF0607AC795B593A.txt](cheats/BF0607AC795B593A.txt) |
 | `59874C9B530095AC` | 1.0.0 | 182 | [cheats/59874C9B530095AC.txt](cheats/59874C9B530095AC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF0607AC795B593A (v1.0.1)
 

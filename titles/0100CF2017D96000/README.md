@@ -7,7 +7,7 @@
 | `4922DDA955241209` | ? | 3 | [cheats/4922DDA955241209.txt](cheats/4922DDA955241209.txt) |
 | `863B5FDF46072A46` | ? | 3 | [cheats/863B5FDF46072A46.txt](cheats/863B5FDF46072A46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4922DDA955241209
 

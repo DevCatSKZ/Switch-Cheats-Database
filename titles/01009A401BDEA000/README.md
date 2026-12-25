@@ -7,7 +7,7 @@
 | `F57F70A8D9D0CD00` | 1.0.17 | 14 | [cheats/F57F70A8D9D0CD00.txt](cheats/F57F70A8D9D0CD00.txt) |
 | `C0F2851FFCCDC0B0` | 1.0.12 | 5 | [cheats/C0F2851FFCCDC0B0.txt](cheats/C0F2851FFCCDC0B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F57F70A8D9D0CD00 (v1.0.17)
 

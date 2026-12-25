@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A0F1E0EAE07D8446` | ? | 6 | [cheats/A0F1E0EAE07D8446.txt](cheats/A0F1E0EAE07D8446.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A0F1E0EAE07D8446
 

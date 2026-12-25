@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E055F38D30BE4F42` | ? | 2 | [cheats/E055F38D30BE4F42.txt](cheats/E055F38D30BE4F42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E055F38D30BE4F42
 

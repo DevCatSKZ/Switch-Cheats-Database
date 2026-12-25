@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DEAB38CED1AC0D22` | ? | 14 | [cheats/DEAB38CED1AC0D22.txt](cheats/DEAB38CED1AC0D22.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DEAB38CED1AC0D22
 

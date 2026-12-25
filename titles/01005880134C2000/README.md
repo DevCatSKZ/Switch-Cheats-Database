@@ -8,7 +8,7 @@
 | `1F936E043FB8C349` | 1.3.0 | 1 | [cheats/1F936E043FB8C349.txt](cheats/1F936E043FB8C349.txt) |
 | `01003B90136DA000` | ? | 10 | [cheats/01003B90136DA000.txt](cheats/01003B90136DA000.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C8A3A29B0BBEAE47 (v1.3.1)
 

@@ -7,7 +7,7 @@
 | `21C5FE92E5EB5DC8` | 1.0.2 | 4 | [cheats/21C5FE92E5EB5DC8.txt](cheats/21C5FE92E5EB5DC8.txt) |
 | `E2E09CDC451D0AA6` | 1.0.1 | 3 | [cheats/E2E09CDC451D0AA6.txt](cheats/E2E09CDC451D0AA6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 21C5FE92E5EB5DC8 (v1.0.2)
 

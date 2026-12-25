@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C97DC98AA4A91C9F` | ? | 6 | [cheats/C97DC98AA4A91C9F.txt](cheats/C97DC98AA4A91C9F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C97DC98AA4A91C9F
 

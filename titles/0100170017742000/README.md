@@ -7,7 +7,7 @@
 | `BA64349A59CF60E2` | 1.1.2 | 4 | [cheats/BA64349A59CF60E2.txt](cheats/BA64349A59CF60E2.txt) |
 | `A86F85B534650EC0` | 1.0.0 | 3 | [cheats/A86F85B534650EC0.txt](cheats/A86F85B534650EC0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BA64349A59CF60E2 (v1.1.2)
 

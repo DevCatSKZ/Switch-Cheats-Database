@@ -7,7 +7,7 @@
 | `C3E3F12D5C46367D` | 1.2.0 | 9 | [cheats/C3E3F12D5C46367D.txt](cheats/C3E3F12D5C46367D.txt) |
 | `47F6FE52BFF556A3` | 1.0.1 | 53 | [cheats/47F6FE52BFF556A3.txt](cheats/47F6FE52BFF556A3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C3E3F12D5C46367D (v1.2.0)
 

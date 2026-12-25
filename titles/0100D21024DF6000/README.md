@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7EB3607F2CDA1906` | 1.0.2 | 5 | [cheats/7EB3607F2CDA1906.txt](cheats/7EB3607F2CDA1906.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7EB3607F2CDA1906 (v1.0.2)
 

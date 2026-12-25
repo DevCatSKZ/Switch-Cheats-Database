@@ -9,7 +9,7 @@
 | `1D2022D0D6EDCD29` | ? | 11 | [cheats/1D2022D0D6EDCD29.txt](cheats/1D2022D0D6EDCD29.txt) |
 | `CBB843DE5DB3E533` | ? | 10 | [cheats/CBB843DE5DB3E533.txt](cheats/CBB843DE5DB3E533.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3967105033ACC08 (v1.3.0)
 

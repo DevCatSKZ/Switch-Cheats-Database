@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `769F21BB2405DB89` | 2.2.6 | 8 | [cheats/769F21BB2405DB89.txt](cheats/769F21BB2405DB89.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 769F21BB2405DB89 (v2.2.6)
 

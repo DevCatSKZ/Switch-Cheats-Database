@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F84540A3289FAF62` | 1.0.0 | 2 | [cheats/F84540A3289FAF62.txt](cheats/F84540A3289FAF62.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F84540A3289FAF62 (v1.0.0)
 

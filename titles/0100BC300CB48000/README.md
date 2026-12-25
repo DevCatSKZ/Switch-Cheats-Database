@@ -7,7 +7,7 @@
 | `1CE9F39DDB8A1A93` | 1.0.0 | 12 | [cheats/1CE9F39DDB8A1A93.txt](cheats/1CE9F39DDB8A1A93.txt) |
 | `1EC9F39DDDB8A1A9` | ? | 7 | [cheats/1EC9F39DDDB8A1A9.txt](cheats/1EC9F39DDDB8A1A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1CE9F39DDB8A1A93 (v1.0.0)
 

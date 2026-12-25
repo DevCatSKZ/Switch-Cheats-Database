@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F8EA898027152437` | 1.0.0 | 128 | [cheats/F8EA898027152437.txt](cheats/F8EA898027152437.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F8EA898027152437 (v1.0.0)
 

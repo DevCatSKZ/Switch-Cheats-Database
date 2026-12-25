@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5E5037019143C748` | 1.1.0 | 6 | [cheats/5E5037019143C748.txt](cheats/5E5037019143C748.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5E5037019143C748 (v1.1.0)
 

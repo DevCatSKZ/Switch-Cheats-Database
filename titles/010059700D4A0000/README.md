@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `274D62F691FA5A40` | 1.0.0 | 21 | [cheats/274D62F691FA5A40.txt](cheats/274D62F691FA5A40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 274D62F691FA5A40 (v1.0.0)
 

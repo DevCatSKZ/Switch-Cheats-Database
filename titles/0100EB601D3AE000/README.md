@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EFAF16A01F494234` | 1.0.5 | 7 | [cheats/EFAF16A01F494234.txt](cheats/EFAF16A01F494234.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EFAF16A01F494234 (v1.0.5)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `393323C7FBCBD72D` | 1.0.4 | 4 | [cheats/393323C7FBCBD72D.txt](cheats/393323C7FBCBD72D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 393323C7FBCBD72D (v1.0.4)
 

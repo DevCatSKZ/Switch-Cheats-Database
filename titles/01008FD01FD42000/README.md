@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `69AA5FF1AF0A41B4` | 1.0.1 | 91 | [cheats/69AA5FF1AF0A41B4.txt](cheats/69AA5FF1AF0A41B4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 69AA5FF1AF0A41B4 (v1.0.1)
 

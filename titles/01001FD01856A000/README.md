@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `532BE034445E2020` | 1.0.0 | 12 | [cheats/532BE034445E2020.txt](cheats/532BE034445E2020.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 532BE034445E2020 (v1.0.0)
 

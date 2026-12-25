@@ -8,7 +8,7 @@
 | `D69BCA484713BAA1` | ? | 16 | [cheats/D69BCA484713BAA1.txt](cheats/D69BCA484713BAA1.txt) |
 | `E816F895B35900A0` | ? | 3 | [cheats/E816F895B35900A0.txt](cheats/E816F895B35900A0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AEF8885AE0603C44
 

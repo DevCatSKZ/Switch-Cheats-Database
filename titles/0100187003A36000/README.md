@@ -8,7 +8,7 @@
 | `0A3F0D21E67DAD80` | ? | 19 | [cheats/0A3F0D21E67DAD80.txt](cheats/0A3F0D21E67DAD80.txt) |
 | `DCD187E409188AB1` | ? | 32 | [cheats/DCD187E409188AB1.txt](cheats/DCD187E409188AB1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5831EC64D6B696FD (v1.0.2)
 

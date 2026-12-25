@@ -8,7 +8,7 @@
 | `5684331512E5C6EF` | 1.0.2 | 8 | [cheats/5684331512E5C6EF.txt](cheats/5684331512E5C6EF.txt) |
 | `B66099E2EFD1AD06` | 1.0.1 | 8 | [cheats/B66099E2EFD1AD06.txt](cheats/B66099E2EFD1AD06.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54268CB72A5FFCE3 (v1.0.7)
 

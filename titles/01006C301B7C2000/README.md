@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E40E3190323908B9` | 1.0.0 | 2 | [cheats/E40E3190323908B9.txt](cheats/E40E3190323908B9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E40E3190323908B9 (v1.0.0)
 

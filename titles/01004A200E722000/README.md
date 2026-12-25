@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F3961008C458B42` | ? | 4 | [cheats/1F3961008C458B42.txt](cheats/1F3961008C458B42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F3961008C458B42
 

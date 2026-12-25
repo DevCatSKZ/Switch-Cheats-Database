@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B3F271EF130A5338` | 1.0.1 | 15 | [cheats/B3F271EF130A5338.txt](cheats/B3F271EF130A5338.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3F271EF130A5338 (v1.0.1)
 

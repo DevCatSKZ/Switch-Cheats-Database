@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F7E7E1809347FB5` | ? | 26 | [cheats/4F7E7E1809347FB5.txt](cheats/4F7E7E1809347FB5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F7E7E1809347FB5
 

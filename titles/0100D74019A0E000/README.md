@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7FC49585F7145146` | ? | 7 | [cheats/7FC49585F7145146.txt](cheats/7FC49585F7145146.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7FC49585F7145146
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF59A5D4241B924E` | ? | 5 | [cheats/BF59A5D4241B924E.txt](cheats/BF59A5D4241B924E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF59A5D4241B924E
 

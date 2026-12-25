@@ -7,7 +7,7 @@
 | `199E91FC40CB4F7D` | ? | 1 | [cheats/199E91FC40CB4F7D.txt](cheats/199E91FC40CB4F7D.txt) |
 | `5013AC2A1842D3B3` | ? | 19 | [cheats/5013AC2A1842D3B3.txt](cheats/5013AC2A1842D3B3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 199E91FC40CB4F7D
 

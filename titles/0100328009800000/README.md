@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8A1BDE094FFFB53C` | 1.0.0 | 5 | [cheats/8A1BDE094FFFB53C.txt](cheats/8A1BDE094FFFB53C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8A1BDE094FFFB53C (v1.0.0)
 

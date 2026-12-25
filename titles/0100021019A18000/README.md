@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF27B8C6E997C22D` | 1.0.30195.0 | 32 | [cheats/BF27B8C6E997C22D.txt](cheats/BF27B8C6E997C22D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF27B8C6E997C22D (v1.0.30195.0)
 

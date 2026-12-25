@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `70E6912BEBF57A0A` | 1.0.0 | 12 | [cheats/70E6912BEBF57A0A.txt](cheats/70E6912BEBF57A0A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 70E6912BEBF57A0A (v1.0.0)
 

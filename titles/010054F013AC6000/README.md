@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `35B29FA10B5AFD40` | ? | 33 | [cheats/35B29FA10B5AFD40.txt](cheats/35B29FA10B5AFD40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 35B29FA10B5AFD40
 

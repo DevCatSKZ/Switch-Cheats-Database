@@ -7,7 +7,7 @@
 | `48FEAF16AFB29340` | ? | 16 | [cheats/48FEAF16AFB29340.txt](cheats/48FEAF16AFB29340.txt) |
 | `A78D968009A9374C` | ? | 6 | [cheats/A78D968009A9374C.txt](cheats/A78D968009A9374C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48FEAF16AFB29340
 

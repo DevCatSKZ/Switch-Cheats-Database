@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `312A6760655AC64A` | 1.0.2 | 3 | [cheats/312A6760655AC64A.txt](cheats/312A6760655AC64A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 312A6760655AC64A (v1.0.2)
 

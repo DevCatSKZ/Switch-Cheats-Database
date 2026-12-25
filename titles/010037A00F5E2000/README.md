@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D5E27670148BA14A` | 1.0.0 | 9 | [cheats/D5E27670148BA14A.txt](cheats/D5E27670148BA14A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D5E27670148BA14A (v1.0.0)
 

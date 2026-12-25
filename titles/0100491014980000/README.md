@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EB736D27F0BBF7CF` | ? | 1 | [cheats/EB736D27F0BBF7CF.txt](cheats/EB736D27F0BBF7CF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EB736D27F0BBF7CF
 

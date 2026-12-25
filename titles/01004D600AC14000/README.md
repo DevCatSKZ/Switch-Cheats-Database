@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `14DBC890B79F8E4F` | 1.03 | 28 | [cheats/14DBC890B79F8E4F.txt](cheats/14DBC890B79F8E4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14DBC890B79F8E4F (v1.03)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF4242AD7EED9B43` | ? | 12 | [cheats/BF4242AD7EED9B43.txt](cheats/BF4242AD7EED9B43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF4242AD7EED9B43
 

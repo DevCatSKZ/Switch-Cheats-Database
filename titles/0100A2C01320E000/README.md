@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3575AF17FABCB399` | ? | 1 | [cheats/3575AF17FABCB399.txt](cheats/3575AF17FABCB399.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3575AF17FABCB399
 

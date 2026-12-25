@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F20FDC280AF01CBE` | 1.0.1 | 19 | [cheats/F20FDC280AF01CBE.txt](cheats/F20FDC280AF01CBE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F20FDC280AF01CBE (v1.0.1)
 

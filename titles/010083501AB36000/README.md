@@ -7,7 +7,7 @@
 | `0959D87753F9FED4` | 1.06.0 | 17 | [cheats/0959D87753F9FED4.txt](cheats/0959D87753F9FED4.txt) |
 | `787FF5DAADBD445E` | 1.0.5 | 4 | [cheats/787FF5DAADBD445E.txt](cheats/787FF5DAADBD445E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0959D87753F9FED4 (v1.06.0)
 

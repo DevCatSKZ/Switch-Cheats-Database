@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C32B8A1FDD88DCBE` | ? | 6 | [cheats/C32B8A1FDD88DCBE.txt](cheats/C32B8A1FDD88DCBE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C32B8A1FDD88DCBE
 

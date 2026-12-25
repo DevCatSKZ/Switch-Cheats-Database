@@ -7,7 +7,7 @@
 | `F20687CC1EACD0E2` | 1.0.4 | 2 | [cheats/F20687CC1EACD0E2.txt](cheats/F20687CC1EACD0E2.txt) |
 | `DD1D3E2EEB0EA969` | ? | 19 | [cheats/DD1D3E2EEB0EA969.txt](cheats/DD1D3E2EEB0EA969.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F20687CC1EACD0E2 (v1.0.4)
 

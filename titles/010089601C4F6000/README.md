@@ -7,7 +7,7 @@
 | `0100D0B01C4F4002` | 1.4.1 | 23 | [cheats/0100D0B01C4F4002.txt](cheats/0100D0B01C4F4002.txt) |
 | `3F3713A6149C24FA` | 1.4.1 | 107 | [cheats/3F3713A6149C24FA.txt](cheats/3F3713A6149C24FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0100D0B01C4F4002 (v1.4.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F492EF27B5FCFE22` | 1.1.0 | 5 | [cheats/F492EF27B5FCFE22.txt](cheats/F492EF27B5FCFE22.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F492EF27B5FCFE22 (v1.1.0)
 

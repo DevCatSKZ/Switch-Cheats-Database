@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `19A8A4E8372DEF43` | 1.0.0 | 7 | [cheats/19A8A4E8372DEF43.txt](cheats/19A8A4E8372DEF43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 19A8A4E8372DEF43 (v1.0.0)
 

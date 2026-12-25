@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F6144B1E66BFC00` | 1.2 | 11 | [cheats/4F6144B1E66BFC00.txt](cheats/4F6144B1E66BFC00.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F6144B1E66BFC00 (v1.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A9AF6300AADEF1D1` | 1.0.2 | 17 | [cheats/A9AF6300AADEF1D1.txt](cheats/A9AF6300AADEF1D1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A9AF6300AADEF1D1 (v1.0.2)
 

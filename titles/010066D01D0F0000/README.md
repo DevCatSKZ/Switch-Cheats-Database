@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46501937D8F49F98` | 1.0.0 | 11 | [cheats/46501937D8F49F98.txt](cheats/46501937D8F49F98.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46501937D8F49F98 (v1.0.0)
 

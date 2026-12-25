@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `81CD4E0887E05420` | ? | 6 | [cheats/81CD4E0887E05420.txt](cheats/81CD4E0887E05420.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 81CD4E0887E05420
 

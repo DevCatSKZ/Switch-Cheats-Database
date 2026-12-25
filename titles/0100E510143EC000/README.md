@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E69EDD44C3CD35DF` | ? | 2 | [cheats/E69EDD44C3CD35DF.txt](cheats/E69EDD44C3CD35DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E69EDD44C3CD35DF
 

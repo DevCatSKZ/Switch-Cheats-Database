@@ -7,7 +7,7 @@
 | `569E54D9BC7638D0` | 1.0.3 | 6 | [cheats/569E54D9BC7638D0.txt](cheats/569E54D9BC7638D0.txt) |
 | `D3D6C45A044DA864` | ? | 2 | [cheats/D3D6C45A044DA864.txt](cheats/D3D6C45A044DA864.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 569E54D9BC7638D0 (v1.0.3)
 

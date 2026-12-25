@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A40DA7C8DE72FA41` | ? | 2 | [cheats/A40DA7C8DE72FA41.txt](cheats/A40DA7C8DE72FA41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A40DA7C8DE72FA41
 

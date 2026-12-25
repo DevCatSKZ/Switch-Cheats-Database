@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `50D84C959A7A6F42` | ? | 27 | [cheats/50D84C959A7A6F42.txt](cheats/50D84C959A7A6F42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 50D84C959A7A6F42
 

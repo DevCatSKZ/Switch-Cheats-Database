@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FDE0220429908914` | 1.0.6 | 7 | [cheats/FDE0220429908914.txt](cheats/FDE0220429908914.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FDE0220429908914 (v1.0.6)
 

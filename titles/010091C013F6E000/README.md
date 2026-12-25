@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `87A8E5BB5C72FE72` | 1.0.0 | 2 | [cheats/87A8E5BB5C72FE72.txt](cheats/87A8E5BB5C72FE72.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 87A8E5BB5C72FE72 (v1.0.0)
 

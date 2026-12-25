@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E527AD413FD4F6F1` | 1.0.5 | 24 | [cheats/E527AD413FD4F6F1.txt](cheats/E527AD413FD4F6F1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E527AD413FD4F6F1 (v1.0.5)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `61720B748B534906` | 1.0.0.0 | 5 | [cheats/61720B748B534906.txt](cheats/61720B748B534906.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 61720B748B534906 (v1.0.0.0)
 

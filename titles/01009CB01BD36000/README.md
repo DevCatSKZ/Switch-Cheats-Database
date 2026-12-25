@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1588D6D7EAB8396A` | ? | 13 | [cheats/1588D6D7EAB8396A.txt](cheats/1588D6D7EAB8396A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1588D6D7EAB8396A
 

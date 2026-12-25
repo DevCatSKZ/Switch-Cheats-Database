@@ -7,7 +7,7 @@
 | `BDDDCFEE651109FE` | 1.0.3 | 13 | [cheats/BDDDCFEE651109FE.txt](cheats/BDDDCFEE651109FE.txt) |
 | `B6717A389742E30A` | 1.0.0 | 10 | [cheats/B6717A389742E30A.txt](cheats/B6717A389742E30A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BDDDCFEE651109FE (v1.0.3)
 

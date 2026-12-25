@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E14F03D9792789C` | 1.0.0 | 9 | [cheats/8E14F03D9792789C.txt](cheats/8E14F03D9792789C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E14F03D9792789C (v1.0.0)
 

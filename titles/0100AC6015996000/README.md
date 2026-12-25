@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9C444C4EAC73544E` | ? | 3 | [cheats/9C444C4EAC73544E.txt](cheats/9C444C4EAC73544E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C444C4EAC73544E
 

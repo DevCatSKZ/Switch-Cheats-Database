@@ -8,7 +8,7 @@
 | `068605923F4D3887` | ? | 11 | [cheats/068605923F4D3887.txt](cheats/068605923F4D3887.txt) |
 | `794FC4C41EA51891` | ? | 11 | [cheats/794FC4C41EA51891.txt](cheats/794FC4C41EA51891.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 33DAFA23579CD575 (v1.0.0.9)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F6DDDBD1D51F4B78` | 1.0.0 | 8 | [cheats/F6DDDBD1D51F4B78.txt](cheats/F6DDDBD1D51F4B78.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6DDDBD1D51F4B78 (v1.0.0)
 

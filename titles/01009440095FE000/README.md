@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1022C3CEA1E0F546` | ? | 2 | [cheats/1022C3CEA1E0F546.txt](cheats/1022C3CEA1E0F546.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1022C3CEA1E0F546
 

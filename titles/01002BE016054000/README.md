@@ -10,7 +10,7 @@
 | `924D9E39BFB1F396` | ? | 4 | [cheats/924D9E39BFB1F396.txt](cheats/924D9E39BFB1F396.txt) |
 | `BDEF50429D90EC6E` | ? | 81 | [cheats/BDEF50429D90EC6E.txt](cheats/BDEF50429D90EC6E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 751420FADE402804 (v1.4.0)
 

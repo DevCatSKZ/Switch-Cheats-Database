@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DE26B43C3D21B3A3` | 1.81 | 6 | [cheats/DE26B43C3D21B3A3.txt](cheats/DE26B43C3D21B3A3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE26B43C3D21B3A3 (v1.81)
 

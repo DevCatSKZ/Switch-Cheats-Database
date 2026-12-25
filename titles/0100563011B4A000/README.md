@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B05589F793720454` | ? | 2 | [cheats/B05589F793720454.txt](cheats/B05589F793720454.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B05589F793720454
 

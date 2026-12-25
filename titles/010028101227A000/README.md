@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `10318952DAD3D9E1` | ? | 5 | [cheats/10318952DAD3D9E1.txt](cheats/10318952DAD3D9E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 10318952DAD3D9E1
 

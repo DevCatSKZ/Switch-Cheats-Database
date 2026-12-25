@@ -7,7 +7,7 @@
 | `C7E754AB93795877` | 1.0.23209 | 3 | [cheats/C7E754AB93795877.txt](cheats/C7E754AB93795877.txt) |
 | `2608B20A0CF0128C` | 1.0.22668 | 26 | [cheats/2608B20A0CF0128C.txt](cheats/2608B20A0CF0128C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C7E754AB93795877 (v1.0.23209)
 

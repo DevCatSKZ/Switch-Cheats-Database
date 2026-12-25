@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `762CBD02AE267C66` | 2.0.0 | 1 | [cheats/762CBD02AE267C66.txt](cheats/762CBD02AE267C66.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 762CBD02AE267C66 (v2.0.0)
 

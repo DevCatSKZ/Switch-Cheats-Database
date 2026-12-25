@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E7C9870159C6877F` | ? | 10 | [cheats/E7C9870159C6877F.txt](cheats/E7C9870159C6877F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E7C9870159C6877F
 

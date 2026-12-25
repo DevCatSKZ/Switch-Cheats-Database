@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1C8401914B014139` | ? | 6 | [cheats/1C8401914B014139.txt](cheats/1C8401914B014139.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C8401914B014139
 

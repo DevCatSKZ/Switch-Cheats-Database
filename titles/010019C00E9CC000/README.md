@@ -7,7 +7,7 @@
 | `7D0794DC20FAF372` | 1.3.0 | 4 | [cheats/7D0794DC20FAF372.txt](cheats/7D0794DC20FAF372.txt) |
 | `986CE0BB97D63CE6` | ? | 4 | [cheats/986CE0BB97D63CE6.txt](cheats/986CE0BB97D63CE6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7D0794DC20FAF372 (v1.3.0)
 

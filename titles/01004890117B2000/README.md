@@ -7,7 +7,7 @@
 | `871A5F971B929D4E` | ? | 2 | [cheats/871A5F971B929D4E.txt](cheats/871A5F971B929D4E.txt) |
 | `9BEE2F79A2BA9347` | ? | 3 | [cheats/9BEE2F79A2BA9347.txt](cheats/9BEE2F79A2BA9347.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 871A5F971B929D4E
 

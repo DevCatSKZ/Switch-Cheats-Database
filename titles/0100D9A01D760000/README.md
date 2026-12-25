@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EF47E67424E4691E` | 1.0.1 | 4 | [cheats/EF47E67424E4691E.txt](cheats/EF47E67424E4691E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF47E67424E4691E (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B807BDB67DCA9648` | ? | 4 | [cheats/B807BDB67DCA9648.txt](cheats/B807BDB67DCA9648.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B807BDB67DCA9648
 

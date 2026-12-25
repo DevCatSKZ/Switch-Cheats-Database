@@ -7,7 +7,7 @@
 | `FBB317949968AC41` | 1.0.2 | 1 | [cheats/FBB317949968AC41.txt](cheats/FBB317949968AC41.txt) |
 | `B375F9C4583E074B` | ? | 1 | [cheats/B375F9C4583E074B.txt](cheats/B375F9C4583E074B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FBB317949968AC41 (v1.0.2)
 

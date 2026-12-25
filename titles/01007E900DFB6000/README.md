@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4C1D271B7B598D41` | 1.0.0 | 12 | [cheats/4C1D271B7B598D41.txt](cheats/4C1D271B7B598D41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C1D271B7B598D41 (v1.0.0)
 

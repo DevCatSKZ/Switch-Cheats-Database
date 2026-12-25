@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `587AEDE0433E5D41` | ? | 1 | [cheats/587AEDE0433E5D41.txt](cheats/587AEDE0433E5D41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 587AEDE0433E5D41
 

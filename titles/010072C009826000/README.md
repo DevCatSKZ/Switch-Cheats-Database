@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E18B0A894AA54BB` | 1.0.1 | 9 | [cheats/3E18B0A894AA54BB.txt](cheats/3E18B0A894AA54BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E18B0A894AA54BB (v1.0.1)
 

@@ -8,7 +8,7 @@
 | `4F41309B39EEBE5E` | 1.1.0 | 13 | [cheats/4F41309B39EEBE5E.txt](cheats/4F41309B39EEBE5E.txt) |
 | `6F49452BD0B343B1` | 1.0.1 | 84 | [cheats/6F49452BD0B343B1.txt](cheats/6F49452BD0B343B1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A6BD61CFB142E663 (v1.1.2)
 

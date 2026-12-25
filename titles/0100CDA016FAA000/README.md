@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `298D25F9E6102A4B` | 1.0.0 | 5 | [cheats/298D25F9E6102A4B.txt](cheats/298D25F9E6102A4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 298D25F9E6102A4B (v1.0.0)
 

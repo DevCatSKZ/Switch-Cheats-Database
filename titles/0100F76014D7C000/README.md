@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `92980BD0EEE9A849` | 1.0.2 | 8 | [cheats/92980BD0EEE9A849.txt](cheats/92980BD0EEE9A849.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 92980BD0EEE9A849 (v1.0.2)
 

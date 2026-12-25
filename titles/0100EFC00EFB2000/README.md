@@ -7,7 +7,7 @@
 | `4C1E8F555E6B88DA` | 1.0.0 | 8 | [cheats/4C1E8F555E6B88DA.txt](cheats/4C1E8F555E6B88DA.txt) |
 | `F3845D78427CB893` | 1.0.0 | 11 | [cheats/F3845D78427CB893.txt](cheats/F3845D78427CB893.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C1E8F555E6B88DA (v1.0.0)
 

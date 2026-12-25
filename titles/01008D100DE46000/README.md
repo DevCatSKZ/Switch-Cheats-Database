@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7AB40E8A9691C2C3` | ? | 17 | [cheats/7AB40E8A9691C2C3.txt](cheats/7AB40E8A9691C2C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7AB40E8A9691C2C3
 

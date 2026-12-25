@@ -7,7 +7,7 @@
 | `742C48981DBC4F2C` | 1.2.0 | 21 | [cheats/742C48981DBC4F2C.txt](cheats/742C48981DBC4F2C.txt) |
 | `4C75F07FD20DF357` | 1.1.0 | 19 | [cheats/4C75F07FD20DF357.txt](cheats/4C75F07FD20DF357.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 742C48981DBC4F2C (v1.2.0)
 

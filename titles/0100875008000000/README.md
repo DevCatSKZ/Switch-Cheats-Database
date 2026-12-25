@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F3CD58B9B43F164F` | 1.0.1 | 7 | [cheats/F3CD58B9B43F164F.txt](cheats/F3CD58B9B43F164F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F3CD58B9B43F164F (v1.0.1)
 

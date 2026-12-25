@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F6322FBE2DBAEA3E` | 1.0.1 | 4 | [cheats/F6322FBE2DBAEA3E.txt](cheats/F6322FBE2DBAEA3E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6322FBE2DBAEA3E (v1.0.1)
 

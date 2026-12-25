@@ -7,7 +7,7 @@
 | `883F60906915D348` | 1.0.1 | 18 | [cheats/883F60906915D348.txt](cheats/883F60906915D348.txt) |
 | `5AF4DDBEC5670D4A` | ? | 6 | [cheats/5AF4DDBEC5670D4A.txt](cheats/5AF4DDBEC5670D4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 883F60906915D348 (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `150F46F0966D1544` | 1.0.15 | 11 | [cheats/150F46F0966D1544.txt](cheats/150F46F0966D1544.txt) |
 | `C305E9A71984424E` | ? | 10 | [cheats/C305E9A71984424E.txt](cheats/C305E9A71984424E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 150F46F0966D1544 (v1.0.15)
 

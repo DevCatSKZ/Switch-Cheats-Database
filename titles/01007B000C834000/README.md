@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B1C2D8F36CD4725B` | ? | 12 | [cheats/B1C2D8F36CD4725B.txt](cheats/B1C2D8F36CD4725B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1C2D8F36CD4725B
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3F0EF535A585FF64` | 1.0.0 | 109 | [cheats/3F0EF535A585FF64.txt](cheats/3F0EF535A585FF64.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3F0EF535A585FF64 (v1.0.0)
 

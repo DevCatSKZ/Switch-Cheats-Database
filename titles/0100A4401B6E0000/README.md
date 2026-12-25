@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4D60633B989D2E34` | 1.0.0 | 7 | [cheats/4D60633B989D2E34.txt](cheats/4D60633B989D2E34.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4D60633B989D2E34 (v1.0.0)
 

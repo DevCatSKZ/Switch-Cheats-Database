@@ -7,7 +7,7 @@
 | `D467F5AD367BBEE8` | 1.1.1 | 20 | [cheats/D467F5AD367BBEE8.txt](cheats/D467F5AD367BBEE8.txt) |
 | `CD23D5CFB75D7E94` | ? | 73 | [cheats/CD23D5CFB75D7E94.txt](cheats/CD23D5CFB75D7E94.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D467F5AD367BBEE8 (v1.1.1)
 

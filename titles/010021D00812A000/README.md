@@ -7,7 +7,7 @@
 | `35244CBEA8258FCD` | 1.0.2 | 7 | [cheats/35244CBEA8258FCD.txt](cheats/35244CBEA8258FCD.txt) |
 | `82FFF40B9CEA383D` | ? | 5 | [cheats/82FFF40B9CEA383D.txt](cheats/82FFF40B9CEA383D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 35244CBEA8258FCD (v1.0.2)
 

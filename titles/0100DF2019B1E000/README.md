@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B254644E837395B7` | 3.0.0.2 | 4 | [cheats/B254644E837395B7.txt](cheats/B254644E837395B7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B254644E837395B7 (v3.0.0.2)
 

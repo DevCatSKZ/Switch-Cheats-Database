@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `173E2EDEA9E5D940` | 1.0.0 | 11 | [cheats/173E2EDEA9E5D940.txt](cheats/173E2EDEA9E5D940.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 173E2EDEA9E5D940 (v1.0.0)
 

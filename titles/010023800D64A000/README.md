@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E450A5DD753D257F` | ? | 8 | [cheats/E450A5DD753D257F.txt](cheats/E450A5DD753D257F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E450A5DD753D257F
 

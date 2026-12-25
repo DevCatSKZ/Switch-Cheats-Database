@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7725C643B39658F4` | 1.0.2 | 1 | [cheats/7725C643B39658F4.txt](cheats/7725C643B39658F4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7725C643B39658F4 (v1.0.2)
 

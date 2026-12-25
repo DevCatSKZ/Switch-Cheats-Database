@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EE2977B0ADC57B44` | 1.0.0 | 5 | [cheats/EE2977B0ADC57B44.txt](cheats/EE2977B0ADC57B44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE2977B0ADC57B44 (v1.0.0)
 

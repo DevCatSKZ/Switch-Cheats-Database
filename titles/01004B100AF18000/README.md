@@ -8,7 +8,7 @@
 | `81F7AB934AD9A6DC` | ? | 23 | [cheats/81F7AB934AD9A6DC.txt](cheats/81F7AB934AD9A6DC.txt) |
 | `BF963CA291D09C51` | ? | 8 | [cheats/BF963CA291D09C51.txt](cheats/BF963CA291D09C51.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18B01C2123631637
 

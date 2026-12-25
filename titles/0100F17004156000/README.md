@@ -7,7 +7,7 @@
 | `F954B6268CB0C31D` | 2.0.0 | 12 | [cheats/F954B6268CB0C31D.txt](cheats/F954B6268CB0C31D.txt) |
 | `34C173B15A2A9D09` | ? | 2 | [cheats/34C173B15A2A9D09.txt](cheats/34C173B15A2A9D09.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F954B6268CB0C31D (v2.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EAADEBF18FB06C4C` | ? | 5 | [cheats/EAADEBF18FB06C4C.txt](cheats/EAADEBF18FB06C4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EAADEBF18FB06C4C
 

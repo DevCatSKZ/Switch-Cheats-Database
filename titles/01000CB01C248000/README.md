@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `02F5547E2603338F` | 1.0.2.2 | 6 | [cheats/02F5547E2603338F.txt](cheats/02F5547E2603338F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 02F5547E2603338F (v1.0.2.2)
 

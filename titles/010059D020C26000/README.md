@@ -10,7 +10,7 @@
 | `477B20D002D199EF` | 1.0.1 | 6 | [cheats/477B20D002D199EF.txt](cheats/477B20D002D199EF.txt) |
 | `7473B4335A2E83F3` | ? | 9 | [cheats/7473B4335A2E83F3.txt](cheats/7473B4335A2E83F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7B827B4BA182E5DC (v1.0.5)
 

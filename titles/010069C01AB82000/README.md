@@ -11,7 +11,7 @@
 | `DEF7D50343261C61` | ? | 23 | [cheats/DEF7D50343261C61.txt](cheats/DEF7D50343261C61.txt) |
 | `E1BD1040BFBDDAFF` | ? | 21 | [cheats/E1BD1040BFBDDAFF.txt](cheats/E1BD1040BFBDDAFF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A4F14A5C12F470A (v1.0.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9D4C86E6EF74504A` | 1.5.1 | 5 | [cheats/9D4C86E6EF74504A.txt](cheats/9D4C86E6EF74504A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9D4C86E6EF74504A (v1.5.1)
 

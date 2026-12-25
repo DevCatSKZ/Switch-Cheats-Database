@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DCACF33E9B107665` | 2.0.0 | 4 | [cheats/DCACF33E9B107665.txt](cheats/DCACF33E9B107665.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DCACF33E9B107665 (v2.0.0)
 

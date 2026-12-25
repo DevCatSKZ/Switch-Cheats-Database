@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EE81FDF68D947BDE` | ? | 10 | [cheats/EE81FDF68D947BDE.txt](cheats/EE81FDF68D947BDE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE81FDF68D947BDE
 

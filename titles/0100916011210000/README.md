@@ -7,7 +7,7 @@
 | `336DEF62E89EC043` | ? | 1 | [cheats/336DEF62E89EC043.txt](cheats/336DEF62E89EC043.txt) |
 | `AD212FE48BD0EE4F` | ? | 1 | [cheats/AD212FE48BD0EE4F.txt](cheats/AD212FE48BD0EE4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 336DEF62E89EC043
 

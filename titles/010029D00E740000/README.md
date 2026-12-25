@@ -7,7 +7,7 @@
 | `28B88C3BDF442EBB` | ? | 18 | [cheats/28B88C3BDF442EBB.txt](cheats/28B88C3BDF442EBB.txt) |
 | `9408AAA62605D822` | ? | 4 | [cheats/9408AAA62605D822.txt](cheats/9408AAA62605D822.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28B88C3BDF442EBB
 

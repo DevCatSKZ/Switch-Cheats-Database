@@ -7,7 +7,7 @@
 | `C32B29CB5FBA96D9` | 1.0.2 | 29 | [cheats/C32B29CB5FBA96D9.txt](cheats/C32B29CB5FBA96D9.txt) |
 | `45F10C499223A9E4` | ? | 12 | [cheats/45F10C499223A9E4.txt](cheats/45F10C499223A9E4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C32B29CB5FBA96D9 (v1.0.2)
 

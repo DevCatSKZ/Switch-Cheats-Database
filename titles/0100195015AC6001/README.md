@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `98F71CDD354E7A63` | ? | 3 | [cheats/98F71CDD354E7A63.txt](cheats/98F71CDD354E7A63.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 98F71CDD354E7A63
 

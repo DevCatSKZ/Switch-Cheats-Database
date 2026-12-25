@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DDDF84085A5A59AF` | ? | 1 | [cheats/DDDF84085A5A59AF.txt](cheats/DDDF84085A5A59AF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DDDF84085A5A59AF
 

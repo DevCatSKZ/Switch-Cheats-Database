@@ -22,7 +22,7 @@
 | `6A85262F21B90364` | ? | 27 | [cheats/6A85262F21B90364.txt](cheats/6A85262F21B90364.txt) |
 | `94FB3AFECA39D600` | ? | 20 | [cheats/94FB3AFECA39D600.txt](cheats/94FB3AFECA39D600.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FE941ED5BA14BE5D (v3.0.5)
 

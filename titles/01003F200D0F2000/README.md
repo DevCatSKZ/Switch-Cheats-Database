@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D9417A4323518E47` | ? | 3 | [cheats/D9417A4323518E47.txt](cheats/D9417A4323518E47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D9417A4323518E47
 

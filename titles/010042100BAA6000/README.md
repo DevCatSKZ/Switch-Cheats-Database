@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `27214FD55A2C6C4B` | ? | 6 | [cheats/27214FD55A2C6C4B.txt](cheats/27214FD55A2C6C4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 27214FD55A2C6C4B
 

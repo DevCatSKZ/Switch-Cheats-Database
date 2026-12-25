@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A165770A4B1ACB7D` | 1.0.1 | 16 | [cheats/A165770A4B1ACB7D.txt](cheats/A165770A4B1ACB7D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A165770A4B1ACB7D (v1.0.1)
 

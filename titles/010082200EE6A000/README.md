@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `204512DDC12F5247` | ? | 14 | [cheats/204512DDC12F5247.txt](cheats/204512DDC12F5247.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 204512DDC12F5247
 

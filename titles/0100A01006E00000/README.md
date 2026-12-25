@@ -7,7 +7,7 @@
 | `2103782A9AE5384E` | 1.0.2 | 2 | [cheats/2103782A9AE5384E.txt](cheats/2103782A9AE5384E.txt) |
 | `414D247F3FD8084E` | 1.0.2 | 2 | [cheats/414D247F3FD8084E.txt](cheats/414D247F3FD8084E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2103782A9AE5384E (v1.0.2)
 

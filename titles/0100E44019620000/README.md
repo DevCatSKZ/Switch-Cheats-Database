@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `794F6058F954AB49` | 1.0.0 | 3 | [cheats/794F6058F954AB49.txt](cheats/794F6058F954AB49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 794F6058F954AB49 (v1.0.0)
 

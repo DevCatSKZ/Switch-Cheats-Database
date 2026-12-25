@@ -7,7 +7,7 @@
 | `BE2D1A84420113EC` | 1.0.1 | 96 | [cheats/BE2D1A84420113EC.txt](cheats/BE2D1A84420113EC.txt) |
 | `3B441C98064C672F` | ? | 93 | [cheats/3B441C98064C672F.txt](cheats/3B441C98064C672F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BE2D1A84420113EC (v1.0.1)
 

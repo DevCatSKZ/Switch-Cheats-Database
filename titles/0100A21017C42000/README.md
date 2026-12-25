@@ -8,7 +8,7 @@
 | `01CBDFDED43B80F5` | ? | 17 | [cheats/01CBDFDED43B80F5.txt](cheats/01CBDFDED43B80F5.txt) |
 | `E4F2410588417D4A` | ? | 6 | [cheats/E4F2410588417D4A.txt](cheats/E4F2410588417D4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3980F76403AE4CF2 (v1.0.101.1)
 

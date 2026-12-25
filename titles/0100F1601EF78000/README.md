@@ -7,7 +7,7 @@
 | `848AF40012A27078` | 1.2 | 11 | [cheats/848AF40012A27078.txt](cheats/848AF40012A27078.txt) |
 | `DA191FE408D39038` | 1.1 | 17 | [cheats/DA191FE408D39038.txt](cheats/DA191FE408D39038.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 848AF40012A27078 (v1.2)
 

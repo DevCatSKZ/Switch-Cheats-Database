@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F15FE9411D0BDC09` | 1.0.1 | 10 | [cheats/F15FE9411D0BDC09.txt](cheats/F15FE9411D0BDC09.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F15FE9411D0BDC09 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `22D6A5907689C990` | ? | 13 | [cheats/22D6A5907689C990.txt](cheats/22D6A5907689C990.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 22D6A5907689C990
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7BB496830FBAEFB5` | 1.0.0 | 4 | [cheats/7BB496830FBAEFB5.txt](cheats/7BB496830FBAEFB5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7BB496830FBAEFB5 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B5201EB3D57D5931` | 1.0.0 | 15 | [cheats/B5201EB3D57D5931.txt](cheats/B5201EB3D57D5931.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B5201EB3D57D5931 (v1.0.0)
 

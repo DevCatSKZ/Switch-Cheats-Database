@@ -8,7 +8,7 @@
 | `10BE30FEAD5AD443` | ? | 9 | [cheats/10BE30FEAD5AD443.txt](cheats/10BE30FEAD5AD443.txt) |
 | `35577FD32A942E48` | ? | 11 | [cheats/35577FD32A942E48.txt](cheats/35577FD32A942E48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9356531EDD2EC448 (v1.0.0.4633)
 

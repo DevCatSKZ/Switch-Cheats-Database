@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `654ABCB47971B3B5` | ? | 20 | [cheats/654ABCB47971B3B5.txt](cheats/654ABCB47971B3B5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 654ABCB47971B3B5
 

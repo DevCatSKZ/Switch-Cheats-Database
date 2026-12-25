@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D55608916FA56C18` | 4.0.0 | 19 | [cheats/D55608916FA56C18.txt](cheats/D55608916FA56C18.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D55608916FA56C18 (v4.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FD2E38E8DCAADC46` | 1.0.0 | 12 | [cheats/FD2E38E8DCAADC46.txt](cheats/FD2E38E8DCAADC46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FD2E38E8DCAADC46 (v1.0.0)
 

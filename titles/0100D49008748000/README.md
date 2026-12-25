@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `838E2D7BB425994D` | ? | 5 | [cheats/838E2D7BB425994D.txt](cheats/838E2D7BB425994D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 838E2D7BB425994D
 

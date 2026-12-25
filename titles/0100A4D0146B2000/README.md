@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C0246BAD6DD7B05A` | ? | 3 | [cheats/C0246BAD6DD7B05A.txt](cheats/C0246BAD6DD7B05A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C0246BAD6DD7B05A
 

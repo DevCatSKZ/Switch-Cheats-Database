@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6ADCA0D07D5CA458` | 1.1.0 | 10 | [cheats/6ADCA0D07D5CA458.txt](cheats/6ADCA0D07D5CA458.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6ADCA0D07D5CA458 (v1.1.0)
 

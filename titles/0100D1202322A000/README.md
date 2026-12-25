@@ -7,7 +7,7 @@
 | `637F8C946F7C512D` | 1.5.3.135819 | 54 | [cheats/637F8C946F7C512D.txt](cheats/637F8C946F7C512D.txt) |
 | `AF42903B754D4859` | ? | 11 | [cheats/AF42903B754D4859.txt](cheats/AF42903B754D4859.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 637F8C946F7C512D (v1.5.3.135819)
 

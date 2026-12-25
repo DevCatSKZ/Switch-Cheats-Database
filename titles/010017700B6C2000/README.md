@@ -8,7 +8,7 @@
 | `9ACB46936749F543` | ? | 9 | [cheats/9ACB46936749F543.txt](cheats/9ACB46936749F543.txt) |
 | `9BA7F3602D21694F` | ? | 2 | [cheats/9BA7F3602D21694F.txt](cheats/9BA7F3602D21694F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14872049185C584C (v1.5.9)
 

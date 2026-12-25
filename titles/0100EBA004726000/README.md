@@ -7,7 +7,7 @@
 | `0E4CD9323816D642` | ? | 15 | [cheats/0E4CD9323816D642.txt](cheats/0E4CD9323816D642.txt) |
 | `20BE97BE1162E647` | ? | 14 | [cheats/20BE97BE1162E647.txt](cheats/20BE97BE1162E647.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0E4CD9323816D642
 

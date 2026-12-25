@@ -7,7 +7,7 @@
 | `762D8675772A20B7` | 1.1.1 | 73 | [cheats/762D8675772A20B7.txt](cheats/762D8675772A20B7.txt) |
 | `71141FC926DB65A7` | 1.1.0 | 73 | [cheats/71141FC926DB65A7.txt](cheats/71141FC926DB65A7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 762D8675772A20B7 (v1.1.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2AC7CA483ED0B341` | ? | 4 | [cheats/2AC7CA483ED0B341.txt](cheats/2AC7CA483ED0B341.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AC7CA483ED0B341
 

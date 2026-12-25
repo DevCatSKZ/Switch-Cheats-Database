@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BDE75D1F4547014C` | 1.0.0 | 6 | [cheats/BDE75D1F4547014C.txt](cheats/BDE75D1F4547014C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BDE75D1F4547014C (v1.0.0)
 

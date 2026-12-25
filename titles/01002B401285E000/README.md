@@ -7,7 +7,7 @@
 | `BCC166A5D45BE1A0` | 1.0.2 | 2 | [cheats/BCC166A5D45BE1A0.txt](cheats/BCC166A5D45BE1A0.txt) |
 | `D136486BD8BA89E2` | ? | 10 | [cheats/D136486BD8BA89E2.txt](cheats/D136486BD8BA89E2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BCC166A5D45BE1A0 (v1.0.2)
 

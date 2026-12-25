@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0D63B368B4161CAC` | 1.0.0 | 4 | [cheats/0D63B368B4161CAC.txt](cheats/0D63B368B4161CAC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0D63B368B4161CAC (v1.0.0)
 

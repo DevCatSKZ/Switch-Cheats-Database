@@ -7,7 +7,7 @@
 | `3F826B289EB82AB7` | ? | 10 | [cheats/3F826B289EB82AB7.txt](cheats/3F826B289EB82AB7.txt) |
 | `BFE039B92033E7BE` | ? | 10 | [cheats/BFE039B92033E7BE.txt](cheats/BFE039B92033E7BE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3F826B289EB82AB7
 

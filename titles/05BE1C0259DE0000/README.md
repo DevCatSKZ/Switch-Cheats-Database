@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `56E7B8F33024D194` | ? | 1 | [cheats/56E7B8F33024D194.txt](cheats/56E7B8F33024D194.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56E7B8F33024D194
 

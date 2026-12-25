@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0CE01FA921230619` | 1.0.0 | 2 | [cheats/0CE01FA921230619.txt](cheats/0CE01FA921230619.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0CE01FA921230619 (v1.0.0)
 

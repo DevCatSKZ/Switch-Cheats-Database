@@ -9,7 +9,7 @@
 | `AAAA1ED3B0A458D6` | 1.2.0 | 126 | [cheats/AAAA1ED3B0A458D6.txt](cheats/AAAA1ED3B0A458D6.txt) |
 | `F90AC33A22C85DA5` | 1.0.1 | 7 | [cheats/F90AC33A22C85DA5.txt](cheats/F90AC33A22C85DA5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ACE351A145C07A51 (v1.5.1)
 

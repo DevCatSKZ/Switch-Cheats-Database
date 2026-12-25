@@ -7,7 +7,7 @@
 | `48A7577F4E740FED` | 1.0.4 | 9 | [cheats/48A7577F4E740FED.txt](cheats/48A7577F4E740FED.txt) |
 | `2A38895C5E732182` | ? | 97 | [cheats/2A38895C5E732182.txt](cheats/2A38895C5E732182.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48A7577F4E740FED (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F7148B7A4E88974A` | ? | 1 | [cheats/F7148B7A4E88974A.txt](cheats/F7148B7A4E88974A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F7148B7A4E88974A
 

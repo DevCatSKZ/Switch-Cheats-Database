@@ -7,7 +7,7 @@
 | `AE90FD64E7B2FE1E` | 1.01 | 29 | [cheats/AE90FD64E7B2FE1E.txt](cheats/AE90FD64E7B2FE1E.txt) |
 | `53F407A2CFBF5202` | 1.00 | 25 | [cheats/53F407A2CFBF5202.txt](cheats/53F407A2CFBF5202.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE90FD64E7B2FE1E (v1.01)
 

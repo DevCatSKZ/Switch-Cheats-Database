@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C689AFB3DECB9E45` | 1.0.0 | 6 | [cheats/C689AFB3DECB9E45.txt](cheats/C689AFB3DECB9E45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C689AFB3DECB9E45 (v1.0.0)
 

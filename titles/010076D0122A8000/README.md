@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CEF69569FEFE245E` | ? | 4 | [cheats/CEF69569FEFE245E.txt](cheats/CEF69569FEFE245E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CEF69569FEFE245E
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F5DD6A75968AF2F1` | 1.3.10220 | 22 | [cheats/F5DD6A75968AF2F1.txt](cheats/F5DD6A75968AF2F1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F5DD6A75968AF2F1 (v1.3.10220)
 

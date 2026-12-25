@@ -7,7 +7,7 @@
 | `2D32512D25F74760` | ? | 65 | [cheats/2D32512D25F74760.txt](cheats/2D32512D25F74760.txt) |
 | `2DF3FBBCB5B00404` | ? | 65 | [cheats/2DF3FBBCB5B00404.txt](cheats/2DF3FBBCB5B00404.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D32512D25F74760
 

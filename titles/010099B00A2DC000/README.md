@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9EC9964FFD6E3F73` | ? | 6 | [cheats/9EC9964FFD6E3F73.txt](cheats/9EC9964FFD6E3F73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9EC9964FFD6E3F73
 

@@ -7,7 +7,7 @@
 | `095CD52B36682374` | 1.0.1 | 8 | [cheats/095CD52B36682374.txt](cheats/095CD52B36682374.txt) |
 | `686E0D13F5AB0635` | 1.0.0 | 36 | [cheats/686E0D13F5AB0635.txt](cheats/686E0D13F5AB0635.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 095CD52B36682374 (v1.0.1)
 

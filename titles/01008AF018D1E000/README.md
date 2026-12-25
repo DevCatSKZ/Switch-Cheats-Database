@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0FFEA6169E6929FD` | ? | 33 | [cheats/0FFEA6169E6929FD.txt](cheats/0FFEA6169E6929FD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0FFEA6169E6929FD
 

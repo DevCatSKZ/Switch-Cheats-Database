@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `39DC785D9073C22B` | 1.02 | 22 | [cheats/39DC785D9073C22B.txt](cheats/39DC785D9073C22B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 39DC785D9073C22B (v1.02)
 

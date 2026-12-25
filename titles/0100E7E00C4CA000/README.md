@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ADEE8EDEC4FCAF4D` | ? | 1 | [cheats/ADEE8EDEC4FCAF4D.txt](cheats/ADEE8EDEC4FCAF4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ADEE8EDEC4FCAF4D
 

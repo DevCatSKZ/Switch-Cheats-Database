@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B60E2E7E6D1F348` | 1.0.0 | 17 | [cheats/3B60E2E7E6D1F348.txt](cheats/3B60E2E7E6D1F348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B60E2E7E6D1F348 (v1.0.0)
 

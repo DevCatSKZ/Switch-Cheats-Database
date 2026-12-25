@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D2065AEBF94F9AE` | 1.1 | 7 | [cheats/2D2065AEBF94F9AE.txt](cheats/2D2065AEBF94F9AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D2065AEBF94F9AE (v1.1)
 

@@ -8,7 +8,7 @@
 | `CB788AA9E4E02D49` | ? | 1 | [cheats/CB788AA9E4E02D49.txt](cheats/CB788AA9E4E02D49.txt) |
 | `EA84F555E2D0BC41` | ? | 4 | [cheats/EA84F555E2D0BC41.txt](cheats/EA84F555E2D0BC41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8432CEC51F882448 (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `64B19FA91081374F` | 1.0.0 | 1 | [cheats/64B19FA91081374F.txt](cheats/64B19FA91081374F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 64B19FA91081374F (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8280E0827135CCD1` | ? | 6 | [cheats/8280E0827135CCD1.txt](cheats/8280E0827135CCD1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8280E0827135CCD1
 

@@ -7,7 +7,7 @@
 | `7B41D9CC72C2124D` | 1.0.2 | 10 | [cheats/7B41D9CC72C2124D.txt](cheats/7B41D9CC72C2124D.txt) |
 | `D97252379F16B746` | ? | 12 | [cheats/D97252379F16B746.txt](cheats/D97252379F16B746.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7B41D9CC72C2124D (v1.0.2)
 

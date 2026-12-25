@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E289B89376302CB6` | 1.0.2 | 10 | [cheats/E289B89376302CB6.txt](cheats/E289B89376302CB6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E289B89376302CB6 (v1.0.2)
 

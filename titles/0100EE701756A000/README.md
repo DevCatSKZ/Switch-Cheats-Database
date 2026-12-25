@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `42BC34DF7031634B` | ? | 37 | [cheats/42BC34DF7031634B.txt](cheats/42BC34DF7031634B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 42BC34DF7031634B
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5C2E3855D3AF728A` | 1.0 | 3 | [cheats/5C2E3855D3AF728A.txt](cheats/5C2E3855D3AF728A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5C2E3855D3AF728A (v1.0)
 

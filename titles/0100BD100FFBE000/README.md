@@ -10,7 +10,7 @@
 | `C695BB70759D44C6` | ? | 13 | [cheats/C695BB70759D44C6.txt](cheats/C695BB70759D44C6.txt) |
 | `D52E6079456D9E2A` | ? | 13 | [cheats/D52E6079456D9E2A.txt](cheats/D52E6079456D9E2A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 425007690F14DCB7
 

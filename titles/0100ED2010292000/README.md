@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `73F509EBF8307343` | ? | 7 | [cheats/73F509EBF8307343.txt](cheats/73F509EBF8307343.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 73F509EBF8307343
 

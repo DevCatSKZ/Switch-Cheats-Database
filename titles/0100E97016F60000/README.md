@@ -8,7 +8,7 @@
 | `33354B91FEB5E676` | ? | 2 | [cheats/33354B91FEB5E676.txt](cheats/33354B91FEB5E676.txt) |
 | `903E2A4A54072264` | ? | 2 | [cheats/903E2A4A54072264.txt](cheats/903E2A4A54072264.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4FB83BAB154A2B56 (v1.0.3)
 

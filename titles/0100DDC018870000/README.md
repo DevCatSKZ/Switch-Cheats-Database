@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `97E5BE4FDDBB6E2C` | 1.0.0 | 6 | [cheats/97E5BE4FDDBB6E2C.txt](cheats/97E5BE4FDDBB6E2C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 97E5BE4FDDBB6E2C (v1.0.0)
 

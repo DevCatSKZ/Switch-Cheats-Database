@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9080CB391B13A842` | ? | 24 | [cheats/9080CB391B13A842.txt](cheats/9080CB391B13A842.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9080CB391B13A842
 

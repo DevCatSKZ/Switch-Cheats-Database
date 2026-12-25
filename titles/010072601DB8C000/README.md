@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FC9D43EAC31B67C2` | ? | 10 | [cheats/FC9D43EAC31B67C2.txt](cheats/FC9D43EAC31B67C2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FC9D43EAC31B67C2
 

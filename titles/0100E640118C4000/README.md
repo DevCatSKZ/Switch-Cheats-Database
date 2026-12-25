@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B2D93106CB1DF4A` | ? | 7 | [cheats/9B2D93106CB1DF4A.txt](cheats/9B2D93106CB1DF4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B2D93106CB1DF4A
 

@@ -7,7 +7,7 @@
 | `6B0BD4F481C41149` | 1.2.0 | 7 | [cheats/6B0BD4F481C41149.txt](cheats/6B0BD4F481C41149.txt) |
 | `0E49CA34926973BA` | 1.0.1 | 44 | [cheats/0E49CA34926973BA.txt](cheats/0E49CA34926973BA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B0BD4F481C41149 (v1.2.0)
 

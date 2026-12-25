@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8021F22E7A401A3E` | 1.0 | 115 | [cheats/8021F22E7A401A3E.txt](cheats/8021F22E7A401A3E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8021F22E7A401A3E (v1.0)
 

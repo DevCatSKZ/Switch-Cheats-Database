@@ -7,7 +7,7 @@
 | `1F4A4708615F76F7` | ? | 13 | [cheats/1F4A4708615F76F7.txt](cheats/1F4A4708615F76F7.txt) |
 | `7AE22DDABCE854F5` | ? | 23 | [cheats/7AE22DDABCE854F5.txt](cheats/7AE22DDABCE854F5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F4A4708615F76F7
 

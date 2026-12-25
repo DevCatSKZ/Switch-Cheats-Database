@@ -8,7 +8,7 @@
 | `116A8E9D8DE993B7` | ? | 5 | [cheats/116A8E9D8DE993B7.txt](cheats/116A8E9D8DE993B7.txt) |
 | `F2DA1E131CD72241` | ? | 5 | [cheats/F2DA1E131CD72241.txt](cheats/F2DA1E131CD72241.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 25EBB33C64652D39 (v2.4.3)
 

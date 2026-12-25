@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `63A005992E8EF735` | 1.0.2a | 10 | [cheats/63A005992E8EF735.txt](cheats/63A005992E8EF735.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 63A005992E8EF735 (v1.0.2a)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B68217924B314714` | 1.0.3 | 1 | [cheats/B68217924B314714.txt](cheats/B68217924B314714.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B68217924B314714 (v1.0.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F4DEC1D076552E4B` | ? | 5 | [cheats/F4DEC1D076552E4B.txt](cheats/F4DEC1D076552E4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F4DEC1D076552E4B
 

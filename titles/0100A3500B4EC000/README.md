@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DD522C070476294A` | ? | 3 | [cheats/DD522C070476294A.txt](cheats/DD522C070476294A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD522C070476294A
 

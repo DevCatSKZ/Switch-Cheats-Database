@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8505A0A7D6727449` | ? | 1 | [cheats/8505A0A7D6727449.txt](cheats/8505A0A7D6727449.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8505A0A7D6727449
 

@@ -7,7 +7,7 @@
 | `68EA5BFA8DAA9371` | 1.2.0 | 12 | [cheats/68EA5BFA8DAA9371.txt](cheats/68EA5BFA8DAA9371.txt) |
 | `49A4A5CFF8450314` | ? | 4 | [cheats/49A4A5CFF8450314.txt](cheats/49A4A5CFF8450314.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 68EA5BFA8DAA9371 (v1.2.0)
 

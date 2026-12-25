@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E6B68D2C81F73E85` | ? | 1 | [cheats/E6B68D2C81F73E85.txt](cheats/E6B68D2C81F73E85.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E6B68D2C81F73E85
 

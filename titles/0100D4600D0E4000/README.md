@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DA3378ADC2ECB844` | ? | 1 | [cheats/DA3378ADC2ECB844.txt](cheats/DA3378ADC2ECB844.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DA3378ADC2ECB844
 

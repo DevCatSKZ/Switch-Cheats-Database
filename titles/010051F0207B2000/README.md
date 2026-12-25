@@ -10,7 +10,7 @@
 | `56BF85BD53541346` | 1.0.0 | 15 | [cheats/56BF85BD53541346.txt](cheats/56BF85BD53541346.txt) |
 | `6291E14453EE6309` | ? | 5 | [cheats/6291E14453EE6309.txt](cheats/6291E14453EE6309.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B39FEF373FB12154 (v1.0.4)
 

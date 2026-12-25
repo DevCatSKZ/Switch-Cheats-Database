@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6743A37FCE1E9BE4` | 1.0.0 | 5 | [cheats/6743A37FCE1E9BE4.txt](cheats/6743A37FCE1E9BE4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6743A37FCE1E9BE4 (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `1FA6EDE0487EDAFD` | ? | 3 | [cheats/1FA6EDE0487EDAFD.txt](cheats/1FA6EDE0487EDAFD.txt) |
 | `D9C5D440EA56B37B` | ? | 2 | [cheats/D9C5D440EA56B37B.txt](cheats/D9C5D440EA56B37B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1FA6EDE0487EDAFD
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F952953E3A5DF209` | 1.0.0 | 7 | [cheats/F952953E3A5DF209.txt](cheats/F952953E3A5DF209.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F952953E3A5DF209 (v1.0.0)
 

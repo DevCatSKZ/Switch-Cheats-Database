@@ -8,7 +8,7 @@
 | `3326B42F3E1EF4B6` | 1.0.2 | 13 | [cheats/3326B42F3E1EF4B6.txt](cheats/3326B42F3E1EF4B6.txt) |
 | `1B58EFA6DA3FBC96` | 1.0.1 | 13 | [cheats/1B58EFA6DA3FBC96.txt](cheats/1B58EFA6DA3FBC96.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A9E936EBE6B3D783 (v1.1.1)
 

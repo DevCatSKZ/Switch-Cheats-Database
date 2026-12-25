@@ -10,7 +10,7 @@
 | `AA9C314357506BA5` | 1.1.0 | 18 | [cheats/AA9C314357506BA5.txt](cheats/AA9C314357506BA5.txt) |
 | `8750FDF251607F0F` | 1.0.0 | 18 | [cheats/8750FDF251607F0F.txt](cheats/8750FDF251607F0F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 044367B7FB3E5E29 (v3.2.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E1AF419E99B26042` | ? | 3 | [cheats/E1AF419E99B26042.txt](cheats/E1AF419E99B26042.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E1AF419E99B26042
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7F112D4C048E9EEE` | 1.0.0 | 1 | [cheats/7F112D4C048E9EEE.txt](cheats/7F112D4C048E9EEE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7F112D4C048E9EEE (v1.0.0)
 

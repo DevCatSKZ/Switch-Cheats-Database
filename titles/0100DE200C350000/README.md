@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A2358A849B896320` | ? | 21 | [cheats/A2358A849B896320.txt](cheats/A2358A849B896320.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A2358A849B896320
 

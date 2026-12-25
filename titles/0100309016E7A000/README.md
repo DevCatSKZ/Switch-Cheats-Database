@@ -15,7 +15,7 @@
 | `E994C553ED22376C` | ? | 5 | [cheats/E994C553ED22376C.txt](cheats/E994C553ED22376C.txt) |
 | `EAA8856A22607065` | ? | 5 | [cheats/EAA8856A22607065.txt](cheats/EAA8856A22607065.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14C878ECCA9D7CB5 (v1.5.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F762FD203C54E34F` | 1.0 | 3 | [cheats/F762FD203C54E34F.txt](cheats/F762FD203C54E34F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F762FD203C54E34F (v1.0)
 

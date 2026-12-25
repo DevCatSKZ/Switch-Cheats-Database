@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F9E6937C6BE4BEEB` | 1.0.0 | 3 | [cheats/F9E6937C6BE4BEEB.txt](cheats/F9E6937C6BE4BEEB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F9E6937C6BE4BEEB (v1.0.0)
 

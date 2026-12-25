@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BEA2CB7D4B453556` | ? | 1 | [cheats/BEA2CB7D4B453556.txt](cheats/BEA2CB7D4B453556.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BEA2CB7D4B453556
 

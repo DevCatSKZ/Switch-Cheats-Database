@@ -7,7 +7,7 @@
 | `6100FC7C12FD8E47` | ? | 31 | [cheats/6100FC7C12FD8E47.txt](cheats/6100FC7C12FD8E47.txt) |
 | `B0A374EC18548849` | ? | 2 | [cheats/B0A374EC18548849.txt](cheats/B0A374EC18548849.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6100FC7C12FD8E47
 

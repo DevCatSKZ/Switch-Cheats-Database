@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `713E445C7E80134B` | ? | 1 | [cheats/713E445C7E80134B.txt](cheats/713E445C7E80134B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 713E445C7E80134B
 

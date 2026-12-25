@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F58DA3C8169D3593` | ? | 11 | [cheats/F58DA3C8169D3593.txt](cheats/F58DA3C8169D3593.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F58DA3C8169D3593
 

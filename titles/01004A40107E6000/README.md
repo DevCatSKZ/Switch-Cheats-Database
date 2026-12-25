@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A450B7B798A5340` | ? | 2 | [cheats/6A450B7B798A5340.txt](cheats/6A450B7B798A5340.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A450B7B798A5340
 

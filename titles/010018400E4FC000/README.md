@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `51661056E0E8B01C` | ? | 1 | [cheats/51661056E0E8B01C.txt](cheats/51661056E0E8B01C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 51661056E0E8B01C
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `72BBC4CA4A543699` | ? | 4 | [cheats/72BBC4CA4A543699.txt](cheats/72BBC4CA4A543699.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 72BBC4CA4A543699
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `88D57EB2ED5323E1` | 1.0.1 | 3 | [cheats/88D57EB2ED5323E1.txt](cheats/88D57EB2ED5323E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 88D57EB2ED5323E1 (v1.0.1)
 

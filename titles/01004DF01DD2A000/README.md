@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B3007D93106FBBDF` | 1.01 | 25 | [cheats/B3007D93106FBBDF.txt](cheats/B3007D93106FBBDF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3007D93106FBBDF (v1.01)
 

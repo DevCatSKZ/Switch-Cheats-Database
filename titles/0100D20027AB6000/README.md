@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `45BFC9E681BE8A02` | 1.0.3 | 8 | [cheats/45BFC9E681BE8A02.txt](cheats/45BFC9E681BE8A02.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 45BFC9E681BE8A02 (v1.0.3)
 

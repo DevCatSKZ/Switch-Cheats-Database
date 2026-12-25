@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `470020F9248C6527` | 1.0.0 | 2 | [cheats/470020F9248C6527.txt](cheats/470020F9248C6527.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 470020F9248C6527 (v1.0.0)
 

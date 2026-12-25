@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0D1C3B432523B045` | ? | 1 | [cheats/0D1C3B432523B045.txt](cheats/0D1C3B432523B045.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0D1C3B432523B045
 

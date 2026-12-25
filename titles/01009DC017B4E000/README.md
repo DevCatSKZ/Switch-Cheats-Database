@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B9DD8163A6C0455D` | 1.0.10s | 4 | [cheats/B9DD8163A6C0455D.txt](cheats/B9DD8163A6C0455D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9DD8163A6C0455D (v1.0.10s)
 

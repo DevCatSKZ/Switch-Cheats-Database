@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2058227F80E9B40C` | 1.3.0 | 69 | [cheats/2058227F80E9B40C.txt](cheats/2058227F80E9B40C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2058227F80E9B40C (v1.3.0)
 

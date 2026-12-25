@@ -9,7 +9,7 @@
 | `C841FFE2717FF03A` | ? | 43 | [cheats/C841FFE2717FF03A.txt](cheats/C841FFE2717FF03A.txt) |
 | `FCC9EDE926272493` | ? | 69 | [cheats/FCC9EDE926272493.txt](cheats/FCC9EDE926272493.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E2876F945A831D78 (v1.01)
 

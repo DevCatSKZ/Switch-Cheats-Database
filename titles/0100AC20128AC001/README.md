@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ECB9198A78888080` | ? | 116 | [cheats/ECB9198A78888080.txt](cheats/ECB9198A78888080.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ECB9198A78888080
 

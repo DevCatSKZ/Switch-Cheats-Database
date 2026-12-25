@@ -15,7 +15,7 @@
 | `B44ABD65A6A2FE82` | ? | 57 | [cheats/B44ABD65A6A2FE82.txt](cheats/B44ABD65A6A2FE82.txt) |
 | `E38A27BC77702548` | ? | 195 | [cheats/E38A27BC77702548.txt](cheats/E38A27BC77702548.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A16802625E7826BF (v1.3.2)
 

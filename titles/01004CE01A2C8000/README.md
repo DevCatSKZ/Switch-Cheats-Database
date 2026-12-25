@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B93BA62FDE50A845` | ? | 33 | [cheats/B93BA62FDE50A845.txt](cheats/B93BA62FDE50A845.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B93BA62FDE50A845
 

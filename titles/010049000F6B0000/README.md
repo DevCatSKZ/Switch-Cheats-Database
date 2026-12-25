@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DBE0AB47C73D874A` | 1.0.0 | 14 | [cheats/DBE0AB47C73D874A.txt](cheats/DBE0AB47C73D874A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DBE0AB47C73D874A (v1.0.0)
 

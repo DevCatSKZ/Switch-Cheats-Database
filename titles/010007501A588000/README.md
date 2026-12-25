@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0DA3F0F5C3C04A6C` | 1.0.1 | 1 | [cheats/0DA3F0F5C3C04A6C.txt](cheats/0DA3F0F5C3C04A6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0DA3F0F5C3C04A6C (v1.0.1)
 

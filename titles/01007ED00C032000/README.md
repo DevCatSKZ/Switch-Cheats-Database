@@ -7,7 +7,7 @@
 | `D0E79C23F66C2C42` | 1.6.12 | 4 | [cheats/D0E79C23F66C2C42.txt](cheats/D0E79C23F66C2C42.txt) |
 | `BFAFBB54899F1441` | ? | 3 | [cheats/BFAFBB54899F1441.txt](cheats/BFAFBB54899F1441.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D0E79C23F66C2C42 (v1.6.12)
 

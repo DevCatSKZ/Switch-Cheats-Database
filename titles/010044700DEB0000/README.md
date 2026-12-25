@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `85F5D5AB6187F602` | 1.0.0 | 12 | [cheats/85F5D5AB6187F602.txt](cheats/85F5D5AB6187F602.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 85F5D5AB6187F602 (v1.0.0)
 

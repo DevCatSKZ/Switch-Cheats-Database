@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4BBB3B3455D306C6` | 1.0.0 | 126 | [cheats/4BBB3B3455D306C6.txt](cheats/4BBB3B3455D306C6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4BBB3B3455D306C6 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `62C8976E3DEE9740` | 1.0.0 | 3 | [cheats/62C8976E3DEE9740.txt](cheats/62C8976E3DEE9740.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 62C8976E3DEE9740 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6867B68D25D91F55` | ? | 7 | [cheats/6867B68D25D91F55.txt](cheats/6867B68D25D91F55.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6867B68D25D91F55
 

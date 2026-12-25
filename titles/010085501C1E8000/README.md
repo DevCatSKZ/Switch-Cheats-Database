@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5196468225ED9401` | 1.0.2 | 4 | [cheats/5196468225ED9401.txt](cheats/5196468225ED9401.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5196468225ED9401 (v1.0.2)
 

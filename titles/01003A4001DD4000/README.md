@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `854C8AAAA42727F8` | ? | 4 | [cheats/854C8AAAA42727F8.txt](cheats/854C8AAAA42727F8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 854C8AAAA42727F8
 

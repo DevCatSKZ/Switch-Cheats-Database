@@ -7,7 +7,7 @@
 | `84E182F72EE1DA4F` | 1.0.1 | 335 | [cheats/84E182F72EE1DA4F.txt](cheats/84E182F72EE1DA4F.txt) |
 | `DD0DC94DA6F6E6D7` | 1.0.0 | 11 | [cheats/DD0DC94DA6F6E6D7.txt](cheats/DD0DC94DA6F6E6D7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84E182F72EE1DA4F (v1.0.1)
 

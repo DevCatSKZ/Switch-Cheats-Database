@@ -7,7 +7,7 @@
 | `CF5A2ADD49121042` | 1.0.1 | 9 | [cheats/CF5A2ADD49121042.txt](cheats/CF5A2ADD49121042.txt) |
 | `91A3518371696ED0` | ? | 3 | [cheats/91A3518371696ED0.txt](cheats/91A3518371696ED0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CF5A2ADD49121042 (v1.0.1)
 

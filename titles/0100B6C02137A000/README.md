@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F860659518AA56A7` | 1.0.0 | 5 | [cheats/F860659518AA56A7.txt](cheats/F860659518AA56A7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F860659518AA56A7 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `92733FBF49AEAE41` | ? | 3 | [cheats/92733FBF49AEAE41.txt](cheats/92733FBF49AEAE41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 92733FBF49AEAE41
 

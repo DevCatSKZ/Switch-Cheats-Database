@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CDC0C89463AFB1A5` | 1.0.0 | 1 | [cheats/CDC0C89463AFB1A5.txt](cheats/CDC0C89463AFB1A5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CDC0C89463AFB1A5 (v1.0.0)
 

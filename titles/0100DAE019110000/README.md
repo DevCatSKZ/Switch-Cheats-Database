@@ -9,7 +9,7 @@
 | `A113BFF8D52F6CE9` | 1.0.0 | 36 | [cheats/A113BFF8D52F6CE9.txt](cheats/A113BFF8D52F6CE9.txt) |
 | `11F71B210C237F47` | ? | 35 | [cheats/11F71B210C237F47.txt](cheats/11F71B210C237F47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0248DC99035AD28A (v1.0.3)
 

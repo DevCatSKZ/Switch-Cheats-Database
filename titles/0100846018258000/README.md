@@ -8,7 +8,7 @@
 | `4AB357090740A54F` | ? | 19 | [cheats/4AB357090740A54F.txt](cheats/4AB357090740A54F.txt) |
 | `60990251C36F1E4C` | ? | 19 | [cheats/60990251C36F1E4C.txt](cheats/60990251C36F1E4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C62556988DC9342 (v1.05.07)
 

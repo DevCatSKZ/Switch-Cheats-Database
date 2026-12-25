@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `51CDBC2DF99AC20E` | 1.0.0 | 14 | [cheats/51CDBC2DF99AC20E.txt](cheats/51CDBC2DF99AC20E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 51CDBC2DF99AC20E (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `06655D5993305594` | ? | 29 | [cheats/06655D5993305594.txt](cheats/06655D5993305594.txt) |
 | `1920A1B914B34F39` | ? | 23 | [cheats/1920A1B914B34F39.txt](cheats/1920A1B914B34F39.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 06655D5993305594
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9C150C477F6F7344` | ? | 1 | [cheats/9C150C477F6F7344.txt](cheats/9C150C477F6F7344.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C150C477F6F7344
 

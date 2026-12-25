@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5DDDF2EC1683C444` | ? | 5 | [cheats/5DDDF2EC1683C444.txt](cheats/5DDDF2EC1683C444.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5DDDF2EC1683C444
 

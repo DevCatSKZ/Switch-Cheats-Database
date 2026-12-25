@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `42ACB272359AA24E` | ? | 8 | [cheats/42ACB272359AA24E.txt](cheats/42ACB272359AA24E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 42ACB272359AA24E
 

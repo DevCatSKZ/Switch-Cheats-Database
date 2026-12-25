@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `63D62C0424D49543` | ? | 1 | [cheats/63D62C0424D49543.txt](cheats/63D62C0424D49543.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 63D62C0424D49543
 

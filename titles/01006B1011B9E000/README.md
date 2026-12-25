@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EC51DFFB9B35A24F` | ? | 4 | [cheats/EC51DFFB9B35A24F.txt](cheats/EC51DFFB9B35A24F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EC51DFFB9B35A24F
 

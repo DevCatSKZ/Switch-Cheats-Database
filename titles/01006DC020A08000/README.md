@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A62FA1DBA6B47448` | 1.0.1 | 3 | [cheats/A62FA1DBA6B47448.txt](cheats/A62FA1DBA6B47448.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A62FA1DBA6B47448 (v1.0.1)
 

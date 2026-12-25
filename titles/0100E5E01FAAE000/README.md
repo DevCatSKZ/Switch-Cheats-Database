@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `39A04D77B9EA7F17` | 1.0.0 | 13 | [cheats/39A04D77B9EA7F17.txt](cheats/39A04D77B9EA7F17.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 39A04D77B9EA7F17 (v1.0.0)
 

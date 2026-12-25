@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `26BD88CB9E9CD5D3` | 1.0.0 | 4 | [cheats/26BD88CB9E9CD5D3.txt](cheats/26BD88CB9E9CD5D3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 26BD88CB9E9CD5D3 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E247758EE52BB9D` | 1.0.0 | 16 | [cheats/8E247758EE52BB9D.txt](cheats/8E247758EE52BB9D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E247758EE52BB9D (v1.0.0)
 

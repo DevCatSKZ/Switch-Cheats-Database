@@ -8,7 +8,7 @@
 | `3F1E5C8189629F4F` | ? | 7 | [cheats/3F1E5C8189629F4F.txt](cheats/3F1E5C8189629F4F.txt) |
 | `7A1598FA5877F246` | ? | 7 | [cheats/7A1598FA5877F246.txt](cheats/7A1598FA5877F246.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2F1789637369AB41 (v2.5.3)
 

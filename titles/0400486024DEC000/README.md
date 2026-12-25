@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E0F3CCFAF50065AE` | ? | 47 | [cheats/E0F3CCFAF50065AE.txt](cheats/E0F3CCFAF50065AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0F3CCFAF50065AE
 

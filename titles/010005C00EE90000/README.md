@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AAB0450A965202EC` | 1.0.0 | 42 | [cheats/AAB0450A965202EC.txt](cheats/AAB0450A965202EC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AAB0450A965202EC (v1.0.0)
 

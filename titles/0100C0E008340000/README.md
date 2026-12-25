@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `498F36F55A42E1BF` | ? | 4 | [cheats/498F36F55A42E1BF.txt](cheats/498F36F55A42E1BF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 498F36F55A42E1BF
 

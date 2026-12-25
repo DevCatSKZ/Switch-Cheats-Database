@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5187063DC7CB7C43` | ? | 1 | [cheats/5187063DC7CB7C43.txt](cheats/5187063DC7CB7C43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5187063DC7CB7C43
 

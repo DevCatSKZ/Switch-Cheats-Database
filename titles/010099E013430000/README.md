@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6D59180E4C70F068` | ? | 1 | [cheats/6D59180E4C70F068.txt](cheats/6D59180E4C70F068.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6D59180E4C70F068
 

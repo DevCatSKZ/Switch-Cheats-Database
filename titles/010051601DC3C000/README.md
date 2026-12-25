@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `464B55D5B4F1CFA7` | 1.18 | 3 | [cheats/464B55D5B4F1CFA7.txt](cheats/464B55D5B4F1CFA7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 464B55D5B4F1CFA7 (v1.18)
 

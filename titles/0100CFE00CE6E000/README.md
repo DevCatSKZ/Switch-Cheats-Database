@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `920C5E25051824EC` | 1.0.11 | 2 | [cheats/920C5E25051824EC.txt](cheats/920C5E25051824EC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 920C5E25051824EC (v1.0.11)
 

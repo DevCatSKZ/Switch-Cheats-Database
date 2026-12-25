@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `149284506F1BCC48` | 1.0.0 | 6 | [cheats/149284506F1BCC48.txt](cheats/149284506F1BCC48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 149284506F1BCC48 (v1.0.0)
 

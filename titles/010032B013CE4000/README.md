@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `96CD3B41506ED18C` | 1.0.3 | 3 | [cheats/96CD3B41506ED18C.txt](cheats/96CD3B41506ED18C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 96CD3B41506ED18C (v1.0.3)
 

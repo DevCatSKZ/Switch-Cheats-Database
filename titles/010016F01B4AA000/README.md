@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `18A8B5ADE3BE458F` | 1.0.0 | 25 | [cheats/18A8B5ADE3BE458F.txt](cheats/18A8B5ADE3BE458F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18A8B5ADE3BE458F (v1.0.0)
 

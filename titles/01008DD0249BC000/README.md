@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6B21A39BB43DA66B` | 1.0.2 | 2 | [cheats/6B21A39BB43DA66B.txt](cheats/6B21A39BB43DA66B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B21A39BB43DA66B (v1.0.2)
 

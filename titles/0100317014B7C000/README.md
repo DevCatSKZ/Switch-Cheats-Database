@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F3A19BB05A452F4` | 1.0.19615 | 1 | [cheats/4F3A19BB05A452F4.txt](cheats/4F3A19BB05A452F4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F3A19BB05A452F4 (v1.0.19615)
 

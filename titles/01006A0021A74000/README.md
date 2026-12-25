@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D7A845A9230AC97E` | 1.0.1 | 5 | [cheats/D7A845A9230AC97E.txt](cheats/D7A845A9230AC97E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D7A845A9230AC97E (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `96B7F9BD973D298E` | 1.2 | 6 | [cheats/96B7F9BD973D298E.txt](cheats/96B7F9BD973D298E.txt) |
 | `B4E146E7D1541F15` | ? | 20 | [cheats/B4E146E7D1541F15.txt](cheats/B4E146E7D1541F15.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 96B7F9BD973D298E (v1.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4BFE25116536EC43` | ? | 1 | [cheats/4BFE25116536EC43.txt](cheats/4BFE25116536EC43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4BFE25116536EC43
 

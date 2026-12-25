@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `635B84AD7D37C9B4` | ? | 10 | [cheats/635B84AD7D37C9B4.txt](cheats/635B84AD7D37C9B4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 635B84AD7D37C9B4
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5DA6B65518ADD7E4` | 1.0.0 | 2 | [cheats/5DA6B65518ADD7E4.txt](cheats/5DA6B65518ADD7E4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5DA6B65518ADD7E4 (v1.0.0)
 

@@ -25,7 +25,7 @@
 | `F89026442C938F06` | ? | 45 | [cheats/F89026442C938F06.txt](cheats/F89026442C938F06.txt) |
 | `FFD194436F8D3D2D` | ? | 11 | [cheats/FFD194436F8D3D2D.txt](cheats/FFD194436F8D3D2D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 81E15238E2B6AABD (v1.25.01)
 

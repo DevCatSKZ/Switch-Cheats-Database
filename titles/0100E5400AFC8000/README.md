@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9499AB26583322D6` | ? | 2 | [cheats/9499AB26583322D6.txt](cheats/9499AB26583322D6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9499AB26583322D6
 

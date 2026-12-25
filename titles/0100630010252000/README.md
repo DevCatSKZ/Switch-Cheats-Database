@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `583C5DAA080F9F49` | ? | 8 | [cheats/583C5DAA080F9F49.txt](cheats/583C5DAA080F9F49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 583C5DAA080F9F49
 

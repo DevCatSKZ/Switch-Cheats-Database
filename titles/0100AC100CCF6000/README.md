@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2AD1DB30685B030E` | ? | 1 | [cheats/2AD1DB30685B030E.txt](cheats/2AD1DB30685B030E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AD1DB30685B030E
 

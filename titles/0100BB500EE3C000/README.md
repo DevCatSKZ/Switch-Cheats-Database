@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7FD2ABDD308A998E` | ? | 3 | [cheats/7FD2ABDD308A998E.txt](cheats/7FD2ABDD308A998E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7FD2ABDD308A998E
 

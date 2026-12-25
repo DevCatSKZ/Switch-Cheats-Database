@@ -7,7 +7,7 @@
 | `CC032009EE91C306` | 1.0.1 | 9 | [cheats/CC032009EE91C306.txt](cheats/CC032009EE91C306.txt) |
 | `1DD34F507BF9B61D` | ? | 3 | [cheats/1DD34F507BF9B61D.txt](cheats/1DD34F507BF9B61D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC032009EE91C306 (v1.0.1)
 

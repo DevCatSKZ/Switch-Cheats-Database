@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `44F516FB5C3D0125` | 4.66.1 | 20 | [cheats/44F516FB5C3D0125.txt](cheats/44F516FB5C3D0125.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 44F516FB5C3D0125 (v4.66.1)
 

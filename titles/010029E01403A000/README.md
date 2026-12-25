@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B0E32628D38949A6` | ? | 1 | [cheats/B0E32628D38949A6.txt](cheats/B0E32628D38949A6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0E32628D38949A6
 

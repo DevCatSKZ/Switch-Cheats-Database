@@ -8,7 +8,7 @@
 | `3C28899EB6F53C4D` | ? | 10 | [cheats/3C28899EB6F53C4D.txt](cheats/3C28899EB6F53C4D.txt) |
 | `7FC7ADC9FA067A4B` | ? | 10 | [cheats/7FC7ADC9FA067A4B.txt](cheats/7FC7ADC9FA067A4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2854968F71A67B45
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D1C811B5392342C` | 1.0.0 | 5 | [cheats/5D1C811B5392342C.txt](cheats/5D1C811B5392342C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D1C811B5392342C (v1.0.0)
 

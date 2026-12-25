@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF963CA291D09C51` | ? | 8 | [cheats/BF963CA291D09C51.txt](cheats/BF963CA291D09C51.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF963CA291D09C51
 

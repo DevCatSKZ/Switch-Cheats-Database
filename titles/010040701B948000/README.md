@@ -8,7 +8,7 @@
 | `46D6F600D4EC745D` | 1.0.2 | 19 | [cheats/46D6F600D4EC745D.txt](cheats/46D6F600D4EC745D.txt) |
 | `23F1325C96EA4C9C` | 1.0.1 | 17 | [cheats/23F1325C96EA4C9C.txt](cheats/23F1325C96EA4C9C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B4AA53D6B0D7B359 (v1.0.4)
 

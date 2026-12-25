@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B9F02B03CE485DCA` | 1.0.0 | 3 | [cheats/B9F02B03CE485DCA.txt](cheats/B9F02B03CE485DCA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9F02B03CE485DCA (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `C69A2E1AAEB25E1F` | ? | 98 | [cheats/C69A2E1AAEB25E1F.txt](cheats/C69A2E1AAEB25E1F.txt) |
 | `F1A8055CBD4AAEDE` | ? | 2 | [cheats/F1A8055CBD4AAEDE.txt](cheats/F1A8055CBD4AAEDE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C69A2E1AAEB25E1F
 

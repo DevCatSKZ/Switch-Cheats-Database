@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3565E26E8827C846` | 1.0.0 | 4 | [cheats/3565E26E8827C846.txt](cheats/3565E26E8827C846.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3565E26E8827C846 (v1.0.0)
 

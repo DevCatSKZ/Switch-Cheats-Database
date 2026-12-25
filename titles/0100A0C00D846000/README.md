@@ -7,7 +7,7 @@
 | `45A6F5FC8BBC954F` | 1.6.0 | 11 | [cheats/45A6F5FC8BBC954F.txt](cheats/45A6F5FC8BBC954F.txt) |
 | `5512012037076941` | ? | 11 | [cheats/5512012037076941.txt](cheats/5512012037076941.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 45A6F5FC8BBC954F (v1.6.0)
 

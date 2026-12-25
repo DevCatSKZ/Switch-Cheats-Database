@@ -7,7 +7,7 @@
 | `6B1446944D519842` | ? | 9 | [cheats/6B1446944D519842.txt](cheats/6B1446944D519842.txt) |
 | `BB52A5B81F24E249` | ? | 4 | [cheats/BB52A5B81F24E249.txt](cheats/BB52A5B81F24E249.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B1446944D519842
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9889BEA1EAA23C42` | ? | 3 | [cheats/9889BEA1EAA23C42.txt](cheats/9889BEA1EAA23C42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9889BEA1EAA23C42
 

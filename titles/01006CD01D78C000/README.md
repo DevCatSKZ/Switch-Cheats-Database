@@ -7,7 +7,7 @@
 | `0C409A26815166D7` | 1.0.1 | 4 | [cheats/0C409A26815166D7.txt](cheats/0C409A26815166D7.txt) |
 | `6D9F4C113DC59DF3` | ? | 6 | [cheats/6D9F4C113DC59DF3.txt](cheats/6D9F4C113DC59DF3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C409A26815166D7 (v1.0.1)
 

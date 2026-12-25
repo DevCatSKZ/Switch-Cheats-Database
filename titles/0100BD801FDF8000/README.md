@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `78D000E719B86266` | 1.3.1 | 7 | [cheats/78D000E719B86266.txt](cheats/78D000E719B86266.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 78D000E719B86266 (v1.3.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2FDA10318A75886A` | 1.0.0 | 11 | [cheats/2FDA10318A75886A.txt](cheats/2FDA10318A75886A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2FDA10318A75886A (v1.0.0)
 

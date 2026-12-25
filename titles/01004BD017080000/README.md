@@ -7,7 +7,7 @@
 | `A481E5E6A88FDFB7` | 1.0.3 | 36 | [cheats/A481E5E6A88FDFB7.txt](cheats/A481E5E6A88FDFB7.txt) |
 | `2FD26CC78F474F6C` | 1.0.2 | 64 | [cheats/2FD26CC78F474F6C.txt](cheats/2FD26CC78F474F6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A481E5E6A88FDFB7 (v1.0.3)
 

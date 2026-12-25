@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D8443A6BCA4A0143` | ? | 1 | [cheats/D8443A6BCA4A0143.txt](cheats/D8443A6BCA4A0143.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D8443A6BCA4A0143
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5F3B7618CFA088FF` | ? | 1 | [cheats/5F3B7618CFA088FF.txt](cheats/5F3B7618CFA088FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F3B7618CFA088FF
 

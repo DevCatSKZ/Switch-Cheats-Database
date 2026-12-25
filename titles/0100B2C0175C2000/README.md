@@ -7,7 +7,7 @@
 | `58A71A8A87A2CA11` | 1.0.2 | 6 | [cheats/58A71A8A87A2CA11.txt](cheats/58A71A8A87A2CA11.txt) |
 | `4B4A72D51461E41A` | 1.0.1 | 3 | [cheats/4B4A72D51461E41A.txt](cheats/4B4A72D51461E41A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 58A71A8A87A2CA11 (v1.0.2)
 

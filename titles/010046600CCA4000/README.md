@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1AC1DD4498520448` | ? | 4 | [cheats/1AC1DD4498520448.txt](cheats/1AC1DD4498520448.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1AC1DD4498520448
 

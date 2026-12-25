@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F8C08AD2CDA26A46` | 1.0.0 | 4 | [cheats/F8C08AD2CDA26A46.txt](cheats/F8C08AD2CDA26A46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F8C08AD2CDA26A46 (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `950FB0C3D58D6A7B` | 1.0.5 | 121 | [cheats/950FB0C3D58D6A7B.txt](cheats/950FB0C3D58D6A7B.txt) |
 | `87114BB817412454` | 1.0.2 | 127 | [cheats/87114BB817412454.txt](cheats/87114BB817412454.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 950FB0C3D58D6A7B (v1.0.5)
 

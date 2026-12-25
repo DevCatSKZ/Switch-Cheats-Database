@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `803F74B0BC347D44` | 1.0.0 | 3 | [cheats/803F74B0BC347D44.txt](cheats/803F74B0BC347D44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 803F74B0BC347D44 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8003A997EAAD2A11` | 1.0.0 | 4 | [cheats/8003A997EAAD2A11.txt](cheats/8003A997EAAD2A11.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8003A997EAAD2A11 (v1.0.0)
 

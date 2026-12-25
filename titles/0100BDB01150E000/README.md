@@ -8,7 +8,7 @@
 | `A826AD7B5CB6C048` | ? | 9 | [cheats/A826AD7B5CB6C048.txt](cheats/A826AD7B5CB6C048.txt) |
 | `C5821D9CE5C36E4F` | ? | 6 | [cheats/C5821D9CE5C36E4F.txt](cheats/C5821D9CE5C36E4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D597DE8544D8ED4F (v1.0.3)
 

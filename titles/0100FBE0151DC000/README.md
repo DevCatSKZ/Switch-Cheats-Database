@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A354BE6DD8D06F46` | ? | 7 | [cheats/A354BE6DD8D06F46.txt](cheats/A354BE6DD8D06F46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A354BE6DD8D06F46
 

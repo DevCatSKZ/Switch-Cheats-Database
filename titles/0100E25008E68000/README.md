@@ -12,7 +12,7 @@
 | `7A11FEE67D77DF44` | ? | 15 | [cheats/7A11FEE67D77DF44.txt](cheats/7A11FEE67D77DF44.txt) |
 | `DD16F4688AB7004B` | ? | 15 | [cheats/DD16F4688AB7004B.txt](cheats/DD16F4688AB7004B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 981A2D07E0947446 (v1.4.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `719BE27194D137DF` | ? | 1 | [cheats/719BE27194D137DF.txt](cheats/719BE27194D137DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 719BE27194D137DF
 

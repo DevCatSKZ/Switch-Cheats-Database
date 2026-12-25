@@ -9,7 +9,7 @@
 | `26AD351BEE046495` | ? | 99 | [cheats/26AD351BEE046495.txt](cheats/26AD351BEE046495.txt) |
 | `919A5D41DCD21F9E` | ? | 100 | [cheats/919A5D41DCD21F9E.txt](cheats/919A5D41DCD21F9E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B743181AB8A26F9 (v1.0.4)
 

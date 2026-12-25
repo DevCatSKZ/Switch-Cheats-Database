@@ -7,7 +7,7 @@
 | `1D9B0B8D64487D43` | ? | 5 | [cheats/1D9B0B8D64487D43.txt](cheats/1D9B0B8D64487D43.txt) |
 | `70852B805BBF7B4A` | ? | 2 | [cheats/70852B805BBF7B4A.txt](cheats/70852B805BBF7B4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1D9B0B8D64487D43
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F9B44E435C2B446` | 1.0.0 | 7 | [cheats/1F9B44E435C2B446.txt](cheats/1F9B44E435C2B446.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F9B44E435C2B446 (v1.0.0)
 

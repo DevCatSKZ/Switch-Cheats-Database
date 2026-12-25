@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B898AC3FD964E624` | ? | 3 | [cheats/B898AC3FD964E624.txt](cheats/B898AC3FD964E624.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B898AC3FD964E624
 

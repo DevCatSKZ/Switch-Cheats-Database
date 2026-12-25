@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1AA82ED09C36CE28` | 1.0.84 | 7 | [cheats/1AA82ED09C36CE28.txt](cheats/1AA82ED09C36CE28.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1AA82ED09C36CE28 (v1.0.84)
 

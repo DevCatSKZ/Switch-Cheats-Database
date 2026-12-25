@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C22C6B213D9F9C40` | ? | 6 | [cheats/C22C6B213D9F9C40.txt](cheats/C22C6B213D9F9C40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C22C6B213D9F9C40
 

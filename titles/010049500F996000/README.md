@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ED2C2056AF00B1C7` | ? | 7 | [cheats/ED2C2056AF00B1C7.txt](cheats/ED2C2056AF00B1C7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ED2C2056AF00B1C7
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BB89AA14A85C742D` | ? | 12 | [cheats/BB89AA14A85C742D.txt](cheats/BB89AA14A85C742D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BB89AA14A85C742D
 

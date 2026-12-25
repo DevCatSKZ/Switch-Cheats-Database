@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1E6EE43811536D1E` | ? | 3 | [cheats/1E6EE43811536D1E.txt](cheats/1E6EE43811536D1E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1E6EE43811536D1E
 

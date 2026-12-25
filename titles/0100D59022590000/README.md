@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E8DC5C9E4F0810E7` | 1.0.0.13755 | 3 | [cheats/E8DC5C9E4F0810E7.txt](cheats/E8DC5C9E4F0810E7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8DC5C9E4F0810E7 (v1.0.0.13755)
 

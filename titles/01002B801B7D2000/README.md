@@ -7,7 +7,7 @@
 | `5A80CE400F068B12` | 0.01.40 | 4 | [cheats/5A80CE400F068B12.txt](cheats/5A80CE400F068B12.txt) |
 | `1EEBD6497A39DAFB` | ? | 11 | [cheats/1EEBD6497A39DAFB.txt](cheats/1EEBD6497A39DAFB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A80CE400F068B12 (v0.01.40)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3865DE04C2F35FEB` | ? | 16 | [cheats/3865DE04C2F35FEB.txt](cheats/3865DE04C2F35FEB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3865DE04C2F35FEB
 

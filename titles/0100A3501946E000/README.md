@@ -9,7 +9,7 @@
 | `BB891294DA55675E` | 1.0.2 | 213 | [cheats/BB891294DA55675E.txt](cheats/BB891294DA55675E.txt) |
 | `FDFA9A52DFA8D915` | 1.0.0 | 21 | [cheats/FDFA9A52DFA8D915.txt](cheats/FDFA9A52DFA8D915.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0D9649011312F62E (v1.1.1)
 

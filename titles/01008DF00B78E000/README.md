@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D956D4949715A4E` | ? | 5 | [cheats/5D956D4949715A4E.txt](cheats/5D956D4949715A4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D956D4949715A4E
 

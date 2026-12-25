@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `76EC789B99A25BA5` | 1.0.0 | 15 | [cheats/76EC789B99A25BA5.txt](cheats/76EC789B99A25BA5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 76EC789B99A25BA5 (v1.0.0)
 

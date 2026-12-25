@@ -7,7 +7,7 @@
 | `266C41C9585E9A14` | ? | 8 | [cheats/266C41C9585E9A14.txt](cheats/266C41C9585E9A14.txt) |
 | `ABAC5A08624F0306` | ? | 8 | [cheats/ABAC5A08624F0306.txt](cheats/ABAC5A08624F0306.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 266C41C9585E9A14
 

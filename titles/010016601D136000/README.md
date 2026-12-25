@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16AE183B4953CC06` | 1.0.0 | 5 | [cheats/16AE183B4953CC06.txt](cheats/16AE183B4953CC06.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16AE183B4953CC06 (v1.0.0)
 

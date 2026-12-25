@@ -7,7 +7,7 @@
 | `1E1CC71638EAF1EA` | ? | 1 | [cheats/1E1CC71638EAF1EA.txt](cheats/1E1CC71638EAF1EA.txt) |
 | `6EB42BFE473FFECB` | ? | 1 | [cheats/6EB42BFE473FFECB.txt](cheats/6EB42BFE473FFECB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1E1CC71638EAF1EA
 

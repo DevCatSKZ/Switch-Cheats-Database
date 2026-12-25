@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DB4CEE9F874DD0E0` | 1.0.0 | 5 | [cheats/DB4CEE9F874DD0E0.txt](cheats/DB4CEE9F874DD0E0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DB4CEE9F874DD0E0 (v1.0.0)
 

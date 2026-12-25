@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FE3208652ABD824D` | 1.0.0 | 18 | [cheats/FE3208652ABD824D.txt](cheats/FE3208652ABD824D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FE3208652ABD824D (v1.0.0)
 

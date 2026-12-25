@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A811C097210060DB` | 1.0.1 | 9 | [cheats/A811C097210060DB.txt](cheats/A811C097210060DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A811C097210060DB (v1.0.1)
 

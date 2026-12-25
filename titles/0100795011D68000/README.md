@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2BDBDEED272BB826` | 1.0.31 | 4 | [cheats/2BDBDEED272BB826.txt](cheats/2BDBDEED272BB826.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2BDBDEED272BB826 (v1.0.31)
 

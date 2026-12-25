@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BC714E2D7D32AB41` | 1.0.1 | 1 | [cheats/BC714E2D7D32AB41.txt](cheats/BC714E2D7D32AB41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BC714E2D7D32AB41 (v1.0.1)
 

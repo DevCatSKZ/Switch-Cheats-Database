@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4FE377F89A528A42` | ? | 3 | [cheats/4FE377F89A528A42.txt](cheats/4FE377F89A528A42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4FE377F89A528A42
 

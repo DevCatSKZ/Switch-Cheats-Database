@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `935ABD9796226E9A` | 1.2 | 29 | [cheats/935ABD9796226E9A.txt](cheats/935ABD9796226E9A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 935ABD9796226E9A (v1.2)
 

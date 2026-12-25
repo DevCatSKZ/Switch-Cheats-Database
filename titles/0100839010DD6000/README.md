@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `197659F4AD54EA4B` | ? | 2 | [cheats/197659F4AD54EA4B.txt](cheats/197659F4AD54EA4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 197659F4AD54EA4B
 

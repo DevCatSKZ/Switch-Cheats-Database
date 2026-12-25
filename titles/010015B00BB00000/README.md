@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2ACB02A77B0DC448` | ? | 1 | [cheats/2ACB02A77B0DC448.txt](cheats/2ACB02A77B0DC448.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2ACB02A77B0DC448
 

@@ -7,7 +7,7 @@
 | `C26B326ECEE0ACA1` | 1.0.1 | 4 | [cheats/C26B326ECEE0ACA1.txt](cheats/C26B326ECEE0ACA1.txt) |
 | `29C3DA45A9A9B062` | ? | 4 | [cheats/29C3DA45A9A9B062.txt](cheats/29C3DA45A9A9B062.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C26B326ECEE0ACA1 (v1.0.1)
 

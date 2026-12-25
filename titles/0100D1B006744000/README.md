@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `29E1A37D84227147` | 1.0.0 | 14 | [cheats/29E1A37D84227147.txt](cheats/29E1A37D84227147.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 29E1A37D84227147 (v1.0.0)
 

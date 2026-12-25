@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF57B4D7BA5EF145` | ? | 5 | [cheats/BF57B4D7BA5EF145.txt](cheats/BF57B4D7BA5EF145.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF57B4D7BA5EF145
 

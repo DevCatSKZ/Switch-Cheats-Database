@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `443720D367E15543` | ? | 2 | [cheats/443720D367E15543.txt](cheats/443720D367E15543.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 443720D367E15543
 

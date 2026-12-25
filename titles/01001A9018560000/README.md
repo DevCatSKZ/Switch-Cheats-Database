@@ -9,7 +9,7 @@
 | `949EC7CBEDCF0969` | ? | 84 | [cheats/949EC7CBEDCF0969.txt](cheats/949EC7CBEDCF0969.txt) |
 | `B385D32B5ED2F0E1` | ? | 87 | [cheats/B385D32B5ED2F0E1.txt](cheats/B385D32B5ED2F0E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD425ECC07C305DF (v1.3)
 

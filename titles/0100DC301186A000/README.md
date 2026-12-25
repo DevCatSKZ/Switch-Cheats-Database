@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EE295EAAEA7D31E4` | 1.0.1 | 82 | [cheats/EE295EAAEA7D31E4.txt](cheats/EE295EAAEA7D31E4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE295EAAEA7D31E4 (v1.0.1)
 

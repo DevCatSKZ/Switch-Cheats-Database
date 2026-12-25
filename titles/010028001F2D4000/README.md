@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0544972F4F5ECBEE` | 1.0.0 | 3 | [cheats/0544972F4F5ECBEE.txt](cheats/0544972F4F5ECBEE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0544972F4F5ECBEE (v1.0.0)
 

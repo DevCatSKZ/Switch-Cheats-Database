@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9EA96E90474DEA51` | ? | 8 | [cheats/9EA96E90474DEA51.txt](cheats/9EA96E90474DEA51.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9EA96E90474DEA51
 

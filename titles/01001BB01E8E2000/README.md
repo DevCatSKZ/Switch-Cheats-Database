@@ -7,7 +7,7 @@
 | `5F32560BDBF4F4A9` | 1.0.2 | 18 | [cheats/5F32560BDBF4F4A9.txt](cheats/5F32560BDBF4F4A9.txt) |
 | `7F7F24FFAAC0693B` | 1.0.0 | 30 | [cheats/7F7F24FFAAC0693B.txt](cheats/7F7F24FFAAC0693B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F32560BDBF4F4A9 (v1.0.2)
 

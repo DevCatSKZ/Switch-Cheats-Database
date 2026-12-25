@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `45B257C493EEB045` | 1.0.0 | 6 | [cheats/45B257C493EEB045.txt](cheats/45B257C493EEB045.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 45B257C493EEB045 (v1.0.0)
 

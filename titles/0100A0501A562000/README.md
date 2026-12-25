@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5B598A17FF42F3A9` | ? | 3 | [cheats/5B598A17FF42F3A9.txt](cheats/5B598A17FF42F3A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5B598A17FF42F3A9
 

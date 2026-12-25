@@ -7,7 +7,7 @@
 | `EF7D3141FAAEDD80` | 1.2.1 | 53 | [cheats/EF7D3141FAAEDD80.txt](cheats/EF7D3141FAAEDD80.txt) |
 | `DE7A5604492F3044` | ? | 92 | [cheats/DE7A5604492F3044.txt](cheats/DE7A5604492F3044.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF7D3141FAAEDD80 (v1.2.1)
 

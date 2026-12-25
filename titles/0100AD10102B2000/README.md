@@ -7,7 +7,7 @@
 | `D89FFAA2062E373D` | 1.0.2 | 16 | [cheats/D89FFAA2062E373D.txt](cheats/D89FFAA2062E373D.txt) |
 | `D89FFAA2062E3733` | ? | 1 | [cheats/D89FFAA2062E3733.txt](cheats/D89FFAA2062E3733.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D89FFAA2062E373D (v1.0.2)
 

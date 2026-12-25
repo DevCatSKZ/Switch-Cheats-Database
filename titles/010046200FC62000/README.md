@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B1C0E2F9DBF2ADFB` | 3.2.23 | 13 | [cheats/B1C0E2F9DBF2ADFB.txt](cheats/B1C0E2F9DBF2ADFB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1C0E2F9DBF2ADFB (v3.2.23)
 

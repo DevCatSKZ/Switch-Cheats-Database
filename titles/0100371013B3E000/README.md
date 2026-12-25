@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32567E52F6FA7CE6` | 1.3.0 | 6 | [cheats/32567E52F6FA7CE6.txt](cheats/32567E52F6FA7CE6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32567E52F6FA7CE6 (v1.3.0)
 

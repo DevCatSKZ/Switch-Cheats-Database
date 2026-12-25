@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AE324830FE37FC72` | 1.0.2 | 10 | [cheats/AE324830FE37FC72.txt](cheats/AE324830FE37FC72.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE324830FE37FC72 (v1.0.2)
 

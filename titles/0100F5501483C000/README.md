@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `05E742A660D46B42` | 1.0.0 | 11 | [cheats/05E742A660D46B42.txt](cheats/05E742A660D46B42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 05E742A660D46B42 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `37FED4C8C9C10151` | 0.9.23 | 18 | [cheats/37FED4C8C9C10151.txt](cheats/37FED4C8C9C10151.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 37FED4C8C9C10151 (v0.9.23)
 

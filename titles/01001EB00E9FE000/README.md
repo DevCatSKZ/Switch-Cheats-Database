@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1DD68BEFB8B47446` | 1.1.0 | 5 | [cheats/1DD68BEFB8B47446.txt](cheats/1DD68BEFB8B47446.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1DD68BEFB8B47446 (v1.1.0)
 

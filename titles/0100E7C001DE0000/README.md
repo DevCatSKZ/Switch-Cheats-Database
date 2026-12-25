@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF0DD1DB8E3F7DAE` | 1.0.0 | 9 | [cheats/AF0DD1DB8E3F7DAE.txt](cheats/AF0DD1DB8E3F7DAE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF0DD1DB8E3F7DAE (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `1265F75EC9D5C2F9` | 1.0.2 | 5 | [cheats/1265F75EC9D5C2F9.txt](cheats/1265F75EC9D5C2F9.txt) |
 | `CF28F8B7F5472223` | ? | 4 | [cheats/CF28F8B7F5472223.txt](cheats/CF28F8B7F5472223.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1265F75EC9D5C2F9 (v1.0.2)
 

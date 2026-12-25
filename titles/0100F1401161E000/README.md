@@ -7,7 +7,7 @@
 | `16CEFEA33FE6E24F` | 1.0.4.3 | 2 | [cheats/16CEFEA33FE6E24F.txt](cheats/16CEFEA33FE6E24F.txt) |
 | `749BE2421442084D` | ? | 3 | [cheats/749BE2421442084D.txt](cheats/749BE2421442084D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16CEFEA33FE6E24F (v1.0.4.3)
 

@@ -7,7 +7,7 @@
 | `54DB023D61D80C4E` | ? | 9 | [cheats/54DB023D61D80C4E.txt](cheats/54DB023D61D80C4E.txt) |
 | `5E4BC2F68FD39749` | ? | 7 | [cheats/5E4BC2F68FD39749.txt](cheats/5E4BC2F68FD39749.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54DB023D61D80C4E
 

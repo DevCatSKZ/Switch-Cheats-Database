@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `821623D5241AB14B` | 1.0.4 | 2 | [cheats/821623D5241AB14B.txt](cheats/821623D5241AB14B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 821623D5241AB14B (v1.0.4)
 

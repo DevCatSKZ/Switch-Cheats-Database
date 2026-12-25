@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5AB9630ECF782342` | ? | 4 | [cheats/5AB9630ECF782342.txt](cheats/5AB9630ECF782342.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5AB9630ECF782342
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A1CC011D984F2167` | 2.3.2 | 5 | [cheats/A1CC011D984F2167.txt](cheats/A1CC011D984F2167.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A1CC011D984F2167 (v2.3.2)
 

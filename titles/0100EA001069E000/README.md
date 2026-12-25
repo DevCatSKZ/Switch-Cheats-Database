@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B662A47BDEA4DC4C` | ? | 3 | [cheats/B662A47BDEA4DC4C.txt](cheats/B662A47BDEA4DC4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B662A47BDEA4DC4C
 

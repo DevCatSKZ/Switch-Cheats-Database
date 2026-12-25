@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95947700181F5C61` | 1.0.1 | 8 | [cheats/95947700181F5C61.txt](cheats/95947700181F5C61.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95947700181F5C61 (v1.0.1)
 

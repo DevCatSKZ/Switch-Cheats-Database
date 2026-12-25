@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `521F7F893D0DC33F` | 1.0.0 | 8 | [cheats/521F7F893D0DC33F.txt](cheats/521F7F893D0DC33F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 521F7F893D0DC33F (v1.0.0)
 

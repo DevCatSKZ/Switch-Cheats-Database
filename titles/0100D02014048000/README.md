@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7A4C24DD63B1D96F` | ? | 2 | [cheats/7A4C24DD63B1D96F.txt](cheats/7A4C24DD63B1D96F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A4C24DD63B1D96F
 

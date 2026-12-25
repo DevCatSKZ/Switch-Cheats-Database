@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `054066FBE591B7A0` | 1.0.0 | 11 | [cheats/054066FBE591B7A0.txt](cheats/054066FBE591B7A0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 054066FBE591B7A0 (v1.0.0)
 

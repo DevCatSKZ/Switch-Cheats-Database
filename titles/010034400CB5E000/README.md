@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `55AA8D007FAEC044` | 1.0.1 | 1 | [cheats/55AA8D007FAEC044.txt](cheats/55AA8D007FAEC044.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 55AA8D007FAEC044 (v1.0.1)
 

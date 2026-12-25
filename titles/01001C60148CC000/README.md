@@ -7,7 +7,7 @@
 | `5FE3DA408D621385` | 1.0.1 | 10 | [cheats/5FE3DA408D621385.txt](cheats/5FE3DA408D621385.txt) |
 | `E26A54F785A76EE7` | 1.0.1 | 10 | [cheats/E26A54F785A76EE7.txt](cheats/E26A54F785A76EE7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5FE3DA408D621385 (v1.0.1)
 

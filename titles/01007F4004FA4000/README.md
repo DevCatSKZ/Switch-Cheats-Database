@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C60224B14ECF7879` | 1.0.0 | 4 | [cheats/C60224B14ECF7879.txt](cheats/C60224B14ECF7879.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C60224B14ECF7879 (v1.0.0)
 

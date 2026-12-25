@@ -11,7 +11,7 @@
 | `F381D8EDE77AE347` | ? | 18 | [cheats/F381D8EDE77AE347.txt](cheats/F381D8EDE77AE347.txt) |
 | `FFE6641915CD2F4C` | ? | 6 | [cheats/FFE6641915CD2F4C.txt](cheats/FFE6641915CD2F4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D02CD50295124A48 (v1.3.4)
 

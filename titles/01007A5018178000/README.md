@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8072ABFF51FA1156` | 1.1.0 | 12 | [cheats/8072ABFF51FA1156.txt](cheats/8072ABFF51FA1156.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8072ABFF51FA1156 (v1.1.0)
 

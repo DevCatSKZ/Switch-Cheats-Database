@@ -10,7 +10,7 @@
 | `BEC9C11A24000CF9` | ? | 13 | [cheats/BEC9C11A24000CF9.txt](cheats/BEC9C11A24000CF9.txt) |
 | `F693613CD5A6B53E` | ? | 2 | [cheats/F693613CD5A6B53E.txt](cheats/F693613CD5A6B53E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48F1CB706C222889
 

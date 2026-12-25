@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `01744DBED078494C` | ? | 12 | [cheats/01744DBED078494C.txt](cheats/01744DBED078494C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 01744DBED078494C
 

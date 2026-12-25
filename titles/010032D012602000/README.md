@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EE18A97637D15740` | 1.0.0 | 3 | [cheats/EE18A97637D15740.txt](cheats/EE18A97637D15740.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE18A97637D15740 (v1.0.0)
 

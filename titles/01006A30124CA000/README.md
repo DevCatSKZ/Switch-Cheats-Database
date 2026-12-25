@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6C8C4B4B699FAD29` | ? | 39 | [cheats/6C8C4B4B699FAD29.txt](cheats/6C8C4B4B699FAD29.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6C8C4B4B699FAD29
 

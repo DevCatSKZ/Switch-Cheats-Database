@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `641A9243BA35C638` | 1.3.1 | 41 | [cheats/641A9243BA35C638.txt](cheats/641A9243BA35C638.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 641A9243BA35C638 (v1.3.1)
 

@@ -8,7 +8,7 @@
 | `89B1333EAC986EDA` | ? | 11 | [cheats/89B1333EAC986EDA.txt](cheats/89B1333EAC986EDA.txt) |
 | `CADE195FE9F14B2A` | ? | 12 | [cheats/CADE195FE9F14B2A.txt](cheats/CADE195FE9F14B2A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 305A12DD6B139A0A
 

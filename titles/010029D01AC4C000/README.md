@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E963A7FB5CB18C40` | 0.4.37 | 9 | [cheats/E963A7FB5CB18C40.txt](cheats/E963A7FB5CB18C40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E963A7FB5CB18C40 (v0.4.37)
 

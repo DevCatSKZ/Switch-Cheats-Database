@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `69AA157D881DE641` | ? | 2 | [cheats/69AA157D881DE641.txt](cheats/69AA157D881DE641.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 69AA157D881DE641
 

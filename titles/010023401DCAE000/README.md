@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C99C37FE8F7091DA` | 1.0.0 | 10 | [cheats/C99C37FE8F7091DA.txt](cheats/C99C37FE8F7091DA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C99C37FE8F7091DA (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `78F2B272157BFE89` | 1.0.0 | 4 | [cheats/78F2B272157BFE89.txt](cheats/78F2B272157BFE89.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 78F2B272157BFE89 (v1.0.0)
 

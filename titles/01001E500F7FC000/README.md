@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2495E008EAB0C34B` | ? | 4 | [cheats/2495E008EAB0C34B.txt](cheats/2495E008EAB0C34B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2495E008EAB0C34B
 

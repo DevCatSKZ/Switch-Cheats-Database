@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `416914C121775277` | 1.0.1 | 14 | [cheats/416914C121775277.txt](cheats/416914C121775277.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 416914C121775277 (v1.0.1)
 

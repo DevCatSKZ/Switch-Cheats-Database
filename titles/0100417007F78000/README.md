@@ -7,7 +7,7 @@
 | `35177D3968ACA808` | 1.1.2 | 3 | [cheats/35177D3968ACA808.txt](cheats/35177D3968ACA808.txt) |
 | `CF4207220D0ADA5B` | ? | 4 | [cheats/CF4207220D0ADA5B.txt](cheats/CF4207220D0ADA5B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 35177D3968ACA808 (v1.1.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CA98347015BEAA59` | ? | 1 | [cheats/CA98347015BEAA59.txt](cheats/CA98347015BEAA59.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA98347015BEAA59
 

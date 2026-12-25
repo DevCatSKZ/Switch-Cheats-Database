@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46C9CA097A81A799` | 1.0.1 | 11 | [cheats/46C9CA097A81A799.txt](cheats/46C9CA097A81A799.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46C9CA097A81A799 (v1.0.1)
 

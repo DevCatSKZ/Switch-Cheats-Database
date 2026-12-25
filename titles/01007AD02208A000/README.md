@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4FA50D71D41AC77D` | 1.0.2 | 4 | [cheats/4FA50D71D41AC77D.txt](cheats/4FA50D71D41AC77D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4FA50D71D41AC77D (v1.0.2)
 

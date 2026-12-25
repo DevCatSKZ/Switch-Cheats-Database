@@ -8,7 +8,7 @@
 | `64E05DC7E63FE962` | 1.0.4 | 26 | [cheats/64E05DC7E63FE962.txt](cheats/64E05DC7E63FE962.txt) |
 | `1829206E90D1C317` | ? | 25 | [cheats/1829206E90D1C317.txt](cheats/1829206E90D1C317.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B74DFD27FC9DA1B4 (v1.4.2.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `524AD3A220A14A47` | ? | 2 | [cheats/524AD3A220A14A47.txt](cheats/524AD3A220A14A47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 524AD3A220A14A47
 

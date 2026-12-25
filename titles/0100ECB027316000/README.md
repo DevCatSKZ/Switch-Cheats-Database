@@ -9,7 +9,7 @@
 | `86966D4DCB125FE0` | 1.1.0 | 14 | [cheats/86966D4DCB125FE0.txt](cheats/86966D4DCB125FE0.txt) |
 | `6FEFBE929CD94406` | 1.0.2 | 10 | [cheats/6FEFBE929CD94406.txt](cheats/6FEFBE929CD94406.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46EA33662E6ED4D0 (v1.2.0)
 

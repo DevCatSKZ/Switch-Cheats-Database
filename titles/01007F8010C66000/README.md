@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C57568440DB209CC` | ? | 3 | [cheats/C57568440DB209CC.txt](cheats/C57568440DB209CC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C57568440DB209CC
 

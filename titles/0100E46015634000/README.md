@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `098B9DB864FF2F1B` | ? | 4 | [cheats/098B9DB864FF2F1B.txt](cheats/098B9DB864FF2F1B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 098B9DB864FF2F1B
 

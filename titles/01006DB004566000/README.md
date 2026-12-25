@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AA14F75E7C738844` | 2.0.0 | 6 | [cheats/AA14F75E7C738844.txt](cheats/AA14F75E7C738844.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AA14F75E7C738844 (v2.0.0)
 

@@ -8,7 +8,7 @@
 | `4D266D1AD3E90E74` | ? | 1 | [cheats/4D266D1AD3E90E74.txt](cheats/4D266D1AD3E90E74.txt) |
 | `BDDCDA1760494F35` | ? | 1 | [cheats/BDDCDA1760494F35.txt](cheats/BDDCDA1760494F35.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32EB581C7D9BE094 (v1.0.3)
 

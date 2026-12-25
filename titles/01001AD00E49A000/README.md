@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C4994905D081354C` | ? | 4 | [cheats/C4994905D081354C.txt](cheats/C4994905D081354C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C4994905D081354C
 

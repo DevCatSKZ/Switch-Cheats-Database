@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `80A6528448378AAB` | ? | 13 | [cheats/80A6528448378AAB.txt](cheats/80A6528448378AAB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 80A6528448378AAB
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EB0019A05E18403D` | 1.0.0 | 10 | [cheats/EB0019A05E18403D.txt](cheats/EB0019A05E18403D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EB0019A05E18403D (v1.0.0)
 

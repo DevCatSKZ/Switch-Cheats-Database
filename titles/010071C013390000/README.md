@@ -7,7 +7,7 @@
 | `D8278814BC44E5D3` | 1.0.7 | 6 | [cheats/D8278814BC44E5D3.txt](cheats/D8278814BC44E5D3.txt) |
 | `0A0D955453215B3F` | 1.0.1 | 8 | [cheats/0A0D955453215B3F.txt](cheats/0A0D955453215B3F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D8278814BC44E5D3 (v1.0.7)
 

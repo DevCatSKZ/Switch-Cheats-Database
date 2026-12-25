@@ -7,7 +7,7 @@
 | `923A91015F81B947` | ? | 5 | [cheats/923A91015F81B947.txt](cheats/923A91015F81B947.txt) |
 | `E339C1E93E63C242` | ? | 3 | [cheats/E339C1E93E63C242.txt](cheats/E339C1E93E63C242.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 923A91015F81B947
 

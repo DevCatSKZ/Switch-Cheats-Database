@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `09B846AEBE22FE44` | 1.0.0 | 6 | [cheats/09B846AEBE22FE44.txt](cheats/09B846AEBE22FE44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 09B846AEBE22FE44 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9808E5E4055A16A5` | 1.0.1 | 7 | [cheats/9808E5E4055A16A5.txt](cheats/9808E5E4055A16A5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9808E5E4055A16A5 (v1.0.1)
 

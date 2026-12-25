@@ -7,7 +7,7 @@
 | `F35372F6362E4E05` | 2.0.5 | 5 | [cheats/F35372F6362E4E05.txt](cheats/F35372F6362E4E05.txt) |
 | `75B6F3935221AF6D` | ? | 5 | [cheats/75B6F3935221AF6D.txt](cheats/75B6F3935221AF6D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F35372F6362E4E05 (v2.0.5)
 

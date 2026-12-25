@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A44E17749BAC250B` | 1.0.1 | 2 | [cheats/A44E17749BAC250B.txt](cheats/A44E17749BAC250B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A44E17749BAC250B (v1.0.1)
 

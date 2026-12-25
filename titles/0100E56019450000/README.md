@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C1E41218F156B191` | 1.0.0 | 3 | [cheats/C1E41218F156B191.txt](cheats/C1E41218F156B191.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C1E41218F156B191 (v1.0.0)
 

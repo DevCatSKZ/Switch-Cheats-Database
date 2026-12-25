@@ -10,7 +10,7 @@
 | `70C806F458D36843` | ? | 10 | [cheats/70C806F458D36843.txt](cheats/70C806F458D36843.txt) |
 | `8A4D312D4F3D8A47` | ? | 4 | [cheats/8A4D312D4F3D8A47.txt](cheats/8A4D312D4F3D8A47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AB67AF56A9D98348 (v1.0.8)
 

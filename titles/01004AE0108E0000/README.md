@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `180C3B0F6B98F4F6` | ? | 7 | [cheats/180C3B0F6B98F4F6.txt](cheats/180C3B0F6B98F4F6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 180C3B0F6B98F4F6
 

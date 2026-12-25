@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1C43F399ECA70B44` | 0.1 | 18 | [cheats/1C43F399ECA70B44.txt](cheats/1C43F399ECA70B44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C43F399ECA70B44 (v0.1)
 

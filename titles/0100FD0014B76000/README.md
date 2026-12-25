@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `93988FC715DDFC04` | 1.0.1 | 4 | [cheats/93988FC715DDFC04.txt](cheats/93988FC715DDFC04.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93988FC715DDFC04 (v1.0.1)
 

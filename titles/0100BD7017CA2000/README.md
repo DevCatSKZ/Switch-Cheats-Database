@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `881DD706B76CAEF1` | 1.0.0 | 36 | [cheats/881DD706B76CAEF1.txt](cheats/881DD706B76CAEF1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 881DD706B76CAEF1 (v1.0.0)
 

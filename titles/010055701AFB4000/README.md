@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D1903CD7D401866` | 1.0.0 | 2 | [cheats/5D1903CD7D401866.txt](cheats/5D1903CD7D401866.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D1903CD7D401866 (v1.0.0)
 

@@ -10,7 +10,7 @@
 | `A0A74652BC501318` | ? | 4 | [cheats/A0A74652BC501318.txt](cheats/A0A74652BC501318.txt) |
 | `ED45613F75A24671` | ? | 60 | [cheats/ED45613F75A24671.txt](cheats/ED45613F75A24671.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A293E83E67C490D6 (v1.3.4.1)
 

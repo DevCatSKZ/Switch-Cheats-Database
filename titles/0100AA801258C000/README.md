@@ -7,7 +7,7 @@
 | `7CCD2A88314A4448` | 1.2.0 | 11 | [cheats/7CCD2A88314A4448.txt](cheats/7CCD2A88314A4448.txt) |
 | `6F9B62567AD2ED44` | 1.0.1 | 13 | [cheats/6F9B62567AD2ED44.txt](cheats/6F9B62567AD2ED44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7CCD2A88314A4448 (v1.2.0)
 

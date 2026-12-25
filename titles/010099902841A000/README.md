@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A1C3134464886A6F` | 1.0.0 | 2 | [cheats/A1C3134464886A6F.txt](cheats/A1C3134464886A6F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A1C3134464886A6F (v1.0.0)
 

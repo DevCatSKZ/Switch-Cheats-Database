@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `51AA4BBCEE874768` | ? | 6 | [cheats/51AA4BBCEE874768.txt](cheats/51AA4BBCEE874768.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 51AA4BBCEE874768
 

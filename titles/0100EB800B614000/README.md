@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6FE8E047D88BE449` | ? | 4 | [cheats/6FE8E047D88BE449.txt](cheats/6FE8E047D88BE449.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6FE8E047D88BE449
 

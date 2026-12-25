@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7C37B073B19F3CCF` | ? | 15 | [cheats/7C37B073B19F3CCF.txt](cheats/7C37B073B19F3CCF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C37B073B19F3CCF
 

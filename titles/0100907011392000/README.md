@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B9843922AFFEFB4C` | ? | 4 | [cheats/B9843922AFFEFB4C.txt](cheats/B9843922AFFEFB4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9843922AFFEFB4C
 

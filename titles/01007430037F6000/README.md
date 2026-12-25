@@ -7,7 +7,7 @@
 | `78440BAC00D01742` | 1.0.5 | 8 | [cheats/78440BAC00D01742.txt](cheats/78440BAC00D01742.txt) |
 | `B3EFC64152BE0D27` | ? | 2 | [cheats/B3EFC64152BE0D27.txt](cheats/B3EFC64152BE0D27.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 78440BAC00D01742 (v1.0.5)
 

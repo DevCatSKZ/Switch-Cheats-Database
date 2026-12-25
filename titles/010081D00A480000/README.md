@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EF1E15AF5EF000E1` | ? | 3 | [cheats/EF1E15AF5EF000E1.txt](cheats/EF1E15AF5EF000E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF1E15AF5EF000E1
 

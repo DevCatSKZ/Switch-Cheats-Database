@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `286C120485E9294E` | ? | 29 | [cheats/286C120485E9294E.txt](cheats/286C120485E9294E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 286C120485E9294E
 

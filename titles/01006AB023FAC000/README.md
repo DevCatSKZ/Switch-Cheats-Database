@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `65149CC61F57C982` | 1.0 | 1 | [cheats/65149CC61F57C982.txt](cheats/65149CC61F57C982.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 65149CC61F57C982 (v1.0)
 

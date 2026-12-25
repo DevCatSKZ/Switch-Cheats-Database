@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `500BE42BCD41604F` | 1.0.0 | 2 | [cheats/500BE42BCD41604F.txt](cheats/500BE42BCD41604F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 500BE42BCD41604F (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `E0A5FE451D2BF459` | 1.0.2 | 18 | [cheats/E0A5FE451D2BF459.txt](cheats/E0A5FE451D2BF459.txt) |
 | `C8BA76F05CDCBA2B` | 1.0 | 4 | [cheats/C8BA76F05CDCBA2B.txt](cheats/C8BA76F05CDCBA2B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0A5FE451D2BF459 (v1.0.2)
 

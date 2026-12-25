@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BA6922F2E506D442` | ? | 4 | [cheats/BA6922F2E506D442.txt](cheats/BA6922F2E506D442.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BA6922F2E506D442
 

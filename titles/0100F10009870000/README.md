@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A4FDDC7FD35B30CB` | 1.0.0 | 6 | [cheats/A4FDDC7FD35B30CB.txt](cheats/A4FDDC7FD35B30CB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A4FDDC7FD35B30CB (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BB1817C904CD13FE` | 1.0.2C | 4 | [cheats/BB1817C904CD13FE.txt](cheats/BB1817C904CD13FE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BB1817C904CD13FE (v1.0.2C)
 

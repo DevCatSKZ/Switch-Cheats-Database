@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B7455AAA75E1B27` | ? | 4 | [cheats/3B7455AAA75E1B27.txt](cheats/3B7455AAA75E1B27.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B7455AAA75E1B27
 

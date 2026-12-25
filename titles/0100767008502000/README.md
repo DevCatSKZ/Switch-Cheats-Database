@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `48625E6D08B74557` | ? | 7 | [cheats/48625E6D08B74557.txt](cheats/48625E6D08B74557.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48625E6D08B74557
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32E6F055DB55AAA7` | ? | 5 | [cheats/32E6F055DB55AAA7.txt](cheats/32E6F055DB55AAA7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32E6F055DB55AAA7
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D1BC3E14C488C47` | 1.0.0 | 12 | [cheats/5D1BC3E14C488C47.txt](cheats/5D1BC3E14C488C47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D1BC3E14C488C47 (v1.0.0)
 

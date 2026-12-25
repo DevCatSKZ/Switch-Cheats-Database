@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FA0405385B531FCF` | ? | 3 | [cheats/FA0405385B531FCF.txt](cheats/FA0405385B531FCF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA0405385B531FCF
 

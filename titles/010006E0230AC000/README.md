@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54B55157030F6A82` | 2.0.0 | 47 | [cheats/54B55157030F6A82.txt](cheats/54B55157030F6A82.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54B55157030F6A82 (v2.0.0)
 

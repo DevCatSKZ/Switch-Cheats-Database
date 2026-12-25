@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FFD5E4043B659545` | 1.0.0 | 1 | [cheats/FFD5E4043B659545.txt](cheats/FFD5E4043B659545.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FFD5E4043B659545 (v1.0.0)
 

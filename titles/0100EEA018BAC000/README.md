@@ -7,7 +7,7 @@
 | `37592C90377408DB` | ? | 8 | [cheats/37592C90377408DB.txt](cheats/37592C90377408DB.txt) |
 | `E3969DF69EE5DA5A` | ? | 8 | [cheats/E3969DF69EE5DA5A.txt](cheats/E3969DF69EE5DA5A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 37592C90377408DB
 

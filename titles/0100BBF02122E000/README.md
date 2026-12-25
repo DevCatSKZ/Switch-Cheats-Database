@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8DDCA4433EEFF756` | 1.0.3 | 3 | [cheats/8DDCA4433EEFF756.txt](cheats/8DDCA4433EEFF756.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8DDCA4433EEFF756 (v1.0.3)
 

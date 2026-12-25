@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `669F6E70C268F748` | 1.0.2 | 4 | [cheats/669F6E70C268F748.txt](cheats/669F6E70C268F748.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 669F6E70C268F748 (v1.0.2)
 

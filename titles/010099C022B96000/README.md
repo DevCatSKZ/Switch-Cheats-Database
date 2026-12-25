@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0B4724E22D51A00B` | 1.2.0 | 19 | [cheats/0B4724E22D51A00B.txt](cheats/0B4724E22D51A00B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B4724E22D51A00B (v1.2.0)
 

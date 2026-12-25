@@ -12,7 +12,7 @@
 | `585BAC5A827ADD87` | ? | 12 | [cheats/585BAC5A827ADD87.txt](cheats/585BAC5A827ADD87.txt) |
 | `AE548A35FD9DF5DA` | ? | 12 | [cheats/AE548A35FD9DF5DA.txt](cheats/AE548A35FD9DF5DA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D7A05D106FF46FC0 (v1.4.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `49690BA2EFDCD7A7` | 1.3.3 | 13 | [cheats/49690BA2EFDCD7A7.txt](cheats/49690BA2EFDCD7A7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 49690BA2EFDCD7A7 (v1.3.3)
 

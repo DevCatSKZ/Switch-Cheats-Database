@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E19678E5F9E6D466` | ? | 5 | [cheats/E19678E5F9E6D466.txt](cheats/E19678E5F9E6D466.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E19678E5F9E6D466
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `867076902772414C` | 1.0.0 | 6 | [cheats/867076902772414C.txt](cheats/867076902772414C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 867076902772414C (v1.0.0)
 

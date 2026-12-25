@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6559C96F6A92504D` | 1.0.1 | 8 | [cheats/6559C96F6A92504D.txt](cheats/6559C96F6A92504D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6559C96F6A92504D (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2C8FC0457727CC4E` | ? | 14 | [cheats/2C8FC0457727CC4E.txt](cheats/2C8FC0457727CC4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C8FC0457727CC4E
 

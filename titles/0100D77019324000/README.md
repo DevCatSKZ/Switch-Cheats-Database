@@ -7,7 +7,7 @@
 | `A52C9938956331C9` | 0.4 | 6 | [cheats/A52C9938956331C9.txt](cheats/A52C9938956331C9.txt) |
 | `F93FE010A1FC10BD` | 0.2 | 100 | [cheats/F93FE010A1FC10BD.txt](cheats/F93FE010A1FC10BD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A52C9938956331C9 (v0.4)
 

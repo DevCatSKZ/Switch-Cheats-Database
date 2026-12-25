@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FCE85B0D85650CA6` | 1.0.1 | 15 | [cheats/FCE85B0D85650CA6.txt](cheats/FCE85B0D85650CA6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FCE85B0D85650CA6 (v1.0.1)
 

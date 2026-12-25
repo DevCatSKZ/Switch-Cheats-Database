@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `43D0D0D68A22E370` | 1.0.1 | 50 | [cheats/43D0D0D68A22E370.txt](cheats/43D0D0D68A22E370.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43D0D0D68A22E370 (v1.0.1)
 

@@ -13,7 +13,7 @@
 | `986CE0BB97D63CE6` | ? | 4 | [cheats/986CE0BB97D63CE6.txt](cheats/986CE0BB97D63CE6.txt) |
 | `BB8D5A656FF6CCEB` | ? | 11 | [cheats/BB8D5A656FF6CCEB.txt](cheats/BB8D5A656FF6CCEB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C0AD3CC6D7866578 (v4.04d)
 

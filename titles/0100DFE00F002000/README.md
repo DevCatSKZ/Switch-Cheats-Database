@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `52B45AB71E411B4D` | ? | 3 | [cheats/52B45AB71E411B4D.txt](cheats/52B45AB71E411B4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 52B45AB71E411B4D
 

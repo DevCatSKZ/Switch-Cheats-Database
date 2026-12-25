@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D941BD608240C448` | ? | 2 | [cheats/D941BD608240C448.txt](cheats/D941BD608240C448.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D941BD608240C448
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D072C126CE0DBA1` | 1.0.1 | 20 | [cheats/5D072C126CE0DBA1.txt](cheats/5D072C126CE0DBA1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D072C126CE0DBA1 (v1.0.1)
 

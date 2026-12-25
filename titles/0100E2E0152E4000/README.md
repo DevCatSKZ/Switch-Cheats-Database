@@ -7,7 +7,7 @@
 | `13F322A6161F787C` | 2.0.1 | 45 | [cheats/13F322A6161F787C.txt](cheats/13F322A6161F787C.txt) |
 | `5AE4D13F04CA6AB3` | 1.0.1 | 44 | [cheats/5AE4D13F04CA6AB3.txt](cheats/5AE4D13F04CA6AB3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13F322A6161F787C (v2.0.1)
 

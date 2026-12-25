@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `65F589A1331296CE` | 1.1.1 | 4 | [cheats/65F589A1331296CE.txt](cheats/65F589A1331296CE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 65F589A1331296CE (v1.1.1)
 

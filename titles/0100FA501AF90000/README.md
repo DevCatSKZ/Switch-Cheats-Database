@@ -8,7 +8,7 @@
 | `F51EC9896C1F3FB2` | 1.1.0 | 62 | [cheats/F51EC9896C1F3FB2.txt](cheats/F51EC9896C1F3FB2.txt) |
 | `5F53CA7A7BF87491` | 1.0.0 | 38 | [cheats/5F53CA7A7BF87491.txt](cheats/5F53CA7A7BF87491.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 10789680E8793E3E (v1.3.0)
 

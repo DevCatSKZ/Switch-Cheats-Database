@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `99EC18AEA1CB664B` | ? | 2 | [cheats/99EC18AEA1CB664B.txt](cheats/99EC18AEA1CB664B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 99EC18AEA1CB664B
 

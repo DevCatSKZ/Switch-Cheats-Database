@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7546A496EBC6DCBC` | ? | 10 | [cheats/7546A496EBC6DCBC.txt](cheats/7546A496EBC6DCBC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7546A496EBC6DCBC
 

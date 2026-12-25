@@ -7,7 +7,7 @@
 | `F7C4835FD8AE9D10` | 1.05 | 8 | [cheats/F7C4835FD8AE9D10.txt](cheats/F7C4835FD8AE9D10.txt) |
 | `351694385B22760D` | ? | 44 | [cheats/351694385B22760D.txt](cheats/351694385B22760D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F7C4835FD8AE9D10 (v1.05)
 

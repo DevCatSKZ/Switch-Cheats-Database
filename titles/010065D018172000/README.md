@@ -7,7 +7,7 @@
 | `9B24D80EADD244A0` | 1.2.999 | 5 | [cheats/9B24D80EADD244A0.txt](cheats/9B24D80EADD244A0.txt) |
 | `ABE660DAD08E32AA` | 1.2.999 | 2 | [cheats/ABE660DAD08E32AA.txt](cheats/ABE660DAD08E32AA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B24D80EADD244A0 (v1.2.999)
 

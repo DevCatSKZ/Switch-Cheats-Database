@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `26D8482BAD9998B2` | 1.6.0 | 3 | [cheats/26D8482BAD9998B2.txt](cheats/26D8482BAD9998B2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 26D8482BAD9998B2 (v1.6.0)
 

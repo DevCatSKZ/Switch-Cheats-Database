@@ -9,7 +9,7 @@
 | `3C9B3ECFAD8A9542` | ? | 13 | [cheats/3C9B3ECFAD8A9542.txt](cheats/3C9B3ECFAD8A9542.txt) |
 | `47855F311DB97849` | ? | 5 | [cheats/47855F311DB97849.txt](cheats/47855F311DB97849.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 06B98C7A18749045
 

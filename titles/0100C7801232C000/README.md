@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B2884F107B9A441` | ? | 24 | [cheats/4B2884F107B9A441.txt](cheats/4B2884F107B9A441.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B2884F107B9A441
 

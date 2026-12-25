@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A7720F3FC4254385` | ? | 35 | [cheats/A7720F3FC4254385.txt](cheats/A7720F3FC4254385.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A7720F3FC4254385
 

@@ -8,7 +8,7 @@
 | `5E7E352FD2D75646` | ? | 10 | [cheats/5E7E352FD2D75646.txt](cheats/5E7E352FD2D75646.txt) |
 | `8056D212374F4D43` | ? | 2 | [cheats/8056D212374F4D43.txt](cheats/8056D212374F4D43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5C459E80B2D8E348
 

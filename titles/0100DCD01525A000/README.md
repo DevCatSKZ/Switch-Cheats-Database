@@ -7,7 +7,7 @@
 | `4725D4306CFADAF3` | 1.0.1 | 76 | [cheats/4725D4306CFADAF3.txt](cheats/4725D4306CFADAF3.txt) |
 | `663052C2C7E8C357` | 1.0.0 | 17 | [cheats/663052C2C7E8C357.txt](cheats/663052C2C7E8C357.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4725D4306CFADAF3 (v1.0.1)
 

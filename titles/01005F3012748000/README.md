@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `42D357104945EE4A` | ? | 9 | [cheats/42D357104945EE4A.txt](cheats/42D357104945EE4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 42D357104945EE4A
 

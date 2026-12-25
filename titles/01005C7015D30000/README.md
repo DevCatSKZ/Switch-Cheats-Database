@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0CCE09C23816FA6A` | 1.0.2 | 9 | [cheats/0CCE09C23816FA6A.txt](cheats/0CCE09C23816FA6A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0CCE09C23816FA6A (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `777320C58883BD91` | ? | 7 | [cheats/777320C58883BD91.txt](cheats/777320C58883BD91.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 777320C58883BD91
 

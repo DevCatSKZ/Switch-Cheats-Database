@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `01A402F1F5E95AE1` | 1.0.0 | 8 | [cheats/01A402F1F5E95AE1.txt](cheats/01A402F1F5E95AE1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 01A402F1F5E95AE1 (v1.0.0)
 

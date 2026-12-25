@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E894AD3E66C02A7D` | 1.0.1 | 3 | [cheats/E894AD3E66C02A7D.txt](cheats/E894AD3E66C02A7D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E894AD3E66C02A7D (v1.0.1)
 

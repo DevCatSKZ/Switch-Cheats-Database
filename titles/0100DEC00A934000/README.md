@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `86D9EA9CA4680295` | 1.0.0 | 7 | [cheats/86D9EA9CA4680295.txt](cheats/86D9EA9CA4680295.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 86D9EA9CA4680295 (v1.0.0)
 

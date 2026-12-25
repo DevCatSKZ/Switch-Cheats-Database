@@ -8,7 +8,7 @@
 | `64ACA16FA4D2CD3C` | 0.27.52 | 27 | [cheats/64ACA16FA4D2CD3C.txt](cheats/64ACA16FA4D2CD3C.txt) |
 | `021A878873F9C14A` | ? | 25 | [cheats/021A878873F9C14A.txt](cheats/021A878873F9C14A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5893893B926A4F4B (v1.0.18)
 

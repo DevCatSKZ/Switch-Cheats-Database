@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BDCAC16E3D2977B2` | ? | 2 | [cheats/BDCAC16E3D2977B2.txt](cheats/BDCAC16E3D2977B2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BDCAC16E3D2977B2
 

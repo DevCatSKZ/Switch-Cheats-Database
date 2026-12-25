@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CBF01F0658EADE4E` | ? | 4 | [cheats/CBF01F0658EADE4E.txt](cheats/CBF01F0658EADE4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CBF01F0658EADE4E
 

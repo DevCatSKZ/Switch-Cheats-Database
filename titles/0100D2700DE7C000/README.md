@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8865505EBB80A0AC` | ? | 4 | [cheats/8865505EBB80A0AC.txt](cheats/8865505EBB80A0AC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8865505EBB80A0AC
 

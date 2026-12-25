@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E8D73CF2E8D25B66` | ? | 11 | [cheats/E8D73CF2E8D25B66.txt](cheats/E8D73CF2E8D25B66.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8D73CF2E8D25B66
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `07A71ACE45B7D6AE` | ? | 2 | [cheats/07A71ACE45B7D6AE.txt](cheats/07A71ACE45B7D6AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 07A71ACE45B7D6AE
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A907254EAE4594D` | 1.1.1 | 11 | [cheats/6A907254EAE4594D.txt](cheats/6A907254EAE4594D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A907254EAE4594D (v1.1.1)
 

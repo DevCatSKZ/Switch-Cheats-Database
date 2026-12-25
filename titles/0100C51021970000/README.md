@@ -8,7 +8,7 @@
 | `77ADC7937359BEAD` | 1.4.0 | 7 | [cheats/77ADC7937359BEAD.txt](cheats/77ADC7937359BEAD.txt) |
 | `E544B84DDAA7CAEC` | ? | 4 | [cheats/E544B84DDAA7CAEC.txt](cheats/E544B84DDAA7CAEC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 668145EA9D1C92A2 (v1.4.0)
 

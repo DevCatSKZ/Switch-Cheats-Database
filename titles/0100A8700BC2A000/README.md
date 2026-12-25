@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9862926EE995657A` | 1.0.4 | 9 | [cheats/9862926EE995657A.txt](cheats/9862926EE995657A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9862926EE995657A (v1.0.4)
 

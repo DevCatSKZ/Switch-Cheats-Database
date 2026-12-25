@@ -39,7 +39,7 @@
 | `F829A27213D46F9F` | ? | 292 | [cheats/F829A27213D46F9F.txt](cheats/F829A27213D46F9F.txt) |
 | `FDC1632048FACFBD` | ? | 116 | [cheats/FDC1632048FACFBD.txt](cheats/FDC1632048FACFBD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FF1D1C05670DB602 (v3.0.3)
 

@@ -8,7 +8,7 @@
 | `6888027D61CF603D` | 1.0.1 | 10 | [cheats/6888027D61CF603D.txt](cheats/6888027D61CF603D.txt) |
 | `2E4798C3B2A4A9B0` | ? | 7 | [cheats/2E4798C3B2A4A9B0.txt](cheats/2E4798C3B2A4A9B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8A49C2D4180B9477 (v1.1.0)
 

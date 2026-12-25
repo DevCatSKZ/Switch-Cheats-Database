@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6F28905F7D70A1AE` | ? | 13 | [cheats/6F28905F7D70A1AE.txt](cheats/6F28905F7D70A1AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6F28905F7D70A1AE
 

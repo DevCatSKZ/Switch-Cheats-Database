@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4D514C14E9FA804A` | ? | 3 | [cheats/4D514C14E9FA804A.txt](cheats/4D514C14E9FA804A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4D514C14E9FA804A
 

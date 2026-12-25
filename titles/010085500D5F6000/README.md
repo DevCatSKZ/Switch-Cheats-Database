@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `526E5262CFF9ABA4` | ? | 10 | [cheats/526E5262CFF9ABA4.txt](cheats/526E5262CFF9ABA4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 526E5262CFF9ABA4
 

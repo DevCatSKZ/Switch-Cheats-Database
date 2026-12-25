@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3F6CA7B86B217FA0` | 1.0.0 | 6 | [cheats/3F6CA7B86B217FA0.txt](cheats/3F6CA7B86B217FA0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3F6CA7B86B217FA0 (v1.0.0)
 

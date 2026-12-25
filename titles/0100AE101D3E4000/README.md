@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `381EC011EC77CF29` | 1.0 | 7 | [cheats/381EC011EC77CF29.txt](cheats/381EC011EC77CF29.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 381EC011EC77CF29 (v1.0)
 

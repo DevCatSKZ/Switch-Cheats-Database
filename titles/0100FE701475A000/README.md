@@ -14,7 +14,7 @@
 | `CED3A84E211F4B33` | ? | 14 | [cheats/CED3A84E211F4B33.txt](cheats/CED3A84E211F4B33.txt) |
 | `F3280D919E4A625B` | ? | 14 | [cheats/F3280D919E4A625B.txt](cheats/F3280D919E4A625B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2AB36BA76DAA33F (v1.0.8)
 

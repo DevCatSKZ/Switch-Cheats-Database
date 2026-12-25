@@ -8,7 +8,7 @@
 | `4AEA702B9DE72FD5` | ? | 3 | [cheats/4AEA702B9DE72FD5.txt](cheats/4AEA702B9DE72FD5.txt) |
 | `95C56FF872C4F6D8` | ? | 109 | [cheats/95C56FF872C4F6D8.txt](cheats/95C56FF872C4F6D8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 02E64F62153C1F00
 

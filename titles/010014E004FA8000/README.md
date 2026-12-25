@@ -9,7 +9,7 @@
 | `95D53D2920515450` | ? | 6 | [cheats/95D53D2920515450.txt](cheats/95D53D2920515450.txt) |
 | `E19317EE3DAF4FEA` | ? | 6 | [cheats/E19317EE3DAF4FEA.txt](cheats/E19317EE3DAF4FEA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28B02EF98363E329 (v1.1.0)
 

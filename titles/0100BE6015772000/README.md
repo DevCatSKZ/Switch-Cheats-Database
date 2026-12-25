@@ -7,7 +7,7 @@
 | `86ECA4BAADA4506F` | ? | 3 | [cheats/86ECA4BAADA4506F.txt](cheats/86ECA4BAADA4506F.txt) |
 | `F29B3D754E378898` | ? | 3 | [cheats/F29B3D754E378898.txt](cheats/F29B3D754E378898.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 86ECA4BAADA4506F
 

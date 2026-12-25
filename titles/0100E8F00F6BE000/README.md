@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B6F1F3441FDDBF47` | ? | 4 | [cheats/B6F1F3441FDDBF47.txt](cheats/B6F1F3441FDDBF47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6F1F3441FDDBF47
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8BB29E319CCE6357` | 1.0.4 | 25 | [cheats/8BB29E319CCE6357.txt](cheats/8BB29E319CCE6357.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8BB29E319CCE6357 (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CA0B35AE1742404B` | 1.0.1 | 1 | [cheats/CA0B35AE1742404B.txt](cheats/CA0B35AE1742404B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA0B35AE1742404B (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `092CEB0FF59DE523` | ? | 3 | [cheats/092CEB0FF59DE523.txt](cheats/092CEB0FF59DE523.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 092CEB0FF59DE523
 

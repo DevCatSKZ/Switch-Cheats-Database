@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BADF2FAF580B7124` | 1.0.0 | 14 | [cheats/BADF2FAF580B7124.txt](cheats/BADF2FAF580B7124.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BADF2FAF580B7124 (v1.0.0)
 

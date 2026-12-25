@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `98FFC4D49752C04A` | 1.0.1 | 5 | [cheats/98FFC4D49752C04A.txt](cheats/98FFC4D49752C04A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 98FFC4D49752C04A (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `23E85FEDEC96439C` | 1.4.1 | 8 | [cheats/23E85FEDEC96439C.txt](cheats/23E85FEDEC96439C.txt) |
 | `5D63D46226DB106F` | 1.4.1 | 13 | [cheats/5D63D46226DB106F.txt](cheats/5D63D46226DB106F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 23E85FEDEC96439C (v1.4.1)
 

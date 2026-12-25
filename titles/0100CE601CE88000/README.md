@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0588F26188CFFE0F` | 1.0.0 | 4 | [cheats/0588F26188CFFE0F.txt](cheats/0588F26188CFFE0F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0588F26188CFFE0F (v1.0.0)
 

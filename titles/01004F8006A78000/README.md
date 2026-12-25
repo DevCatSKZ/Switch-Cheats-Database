@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `18BAFDE1B12B11BE` | ? | 2 | [cheats/18BAFDE1B12B11BE.txt](cheats/18BAFDE1B12B11BE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18BAFDE1B12B11BE
 

@@ -9,7 +9,7 @@
 | `71FA52F03FDAA22B` | ? | 17 | [cheats/71FA52F03FDAA22B.txt](cheats/71FA52F03FDAA22B.txt) |
 | `DFDCFD6D06890589` | ? | 17 | [cheats/DFDCFD6D06890589.txt](cheats/DFDCFD6D06890589.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6DEBBD9328F78814 (v1.1.1)
 

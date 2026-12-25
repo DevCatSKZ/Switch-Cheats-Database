@@ -10,7 +10,7 @@
 | `D326058041B7F4DC` | ? | 10 | [cheats/D326058041B7F4DC.txt](cheats/D326058041B7F4DC.txt) |
 | `DEF702CDAC4994EF` | ? | 12 | [cheats/DEF702CDAC4994EF.txt](cheats/DEF702CDAC4994EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A7114C9560237CB
 

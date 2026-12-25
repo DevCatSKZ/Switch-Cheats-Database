@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3040B326C1E01843` | ? | 2 | [cheats/3040B326C1E01843.txt](cheats/3040B326C1E01843.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3040B326C1E01843
 

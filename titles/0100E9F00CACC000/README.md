@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BD0D4DCCB628B245` | 1.0.0 | 9 | [cheats/BD0D4DCCB628B245.txt](cheats/BD0D4DCCB628B245.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BD0D4DCCB628B245 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9D0E5974DB5793BE` | 1.0.0 | 8 | [cheats/9D0E5974DB5793BE.txt](cheats/9D0E5974DB5793BE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9D0E5974DB5793BE (v1.0.0)
 

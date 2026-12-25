@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8ABD1E656B931A9F` | ? | 2 | [cheats/8ABD1E656B931A9F.txt](cheats/8ABD1E656B931A9F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8ABD1E656B931A9F
 

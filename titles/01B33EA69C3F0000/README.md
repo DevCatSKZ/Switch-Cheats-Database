@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `43A8B344FDB2C8B3` | 0.1.0 | 4 | [cheats/43A8B344FDB2C8B3.txt](cheats/43A8B344FDB2C8B3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43A8B344FDB2C8B3 (v0.1.0)
 

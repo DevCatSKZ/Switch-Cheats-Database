@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D3F53669DDC6AB45` | 1.0.1 | 2 | [cheats/D3F53669DDC6AB45.txt](cheats/D3F53669DDC6AB45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3F53669DDC6AB45 (v1.0.1)
 

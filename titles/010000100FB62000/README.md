@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `55EE1A69145DE04E` | ? | 6 | [cheats/55EE1A69145DE04E.txt](cheats/55EE1A69145DE04E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 55EE1A69145DE04E
 

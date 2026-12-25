@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FF72D70018425549` | 1.1.0 | 6 | [cheats/FF72D70018425549.txt](cheats/FF72D70018425549.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FF72D70018425549 (v1.1.0)
 

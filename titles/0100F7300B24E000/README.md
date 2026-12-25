@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `60B7597943D57B4B` | 1.0.2 | 9 | [cheats/60B7597943D57B4B.txt](cheats/60B7597943D57B4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 60B7597943D57B4B (v1.0.2)
 

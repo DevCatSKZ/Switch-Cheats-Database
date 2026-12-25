@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95761555A341B190` | ? | 3 | [cheats/95761555A341B190.txt](cheats/95761555A341B190.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95761555A341B190
 

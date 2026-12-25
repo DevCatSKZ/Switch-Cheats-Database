@@ -8,7 +8,7 @@
 | `90F67C8E97BAB90E` | 1.0.2 | 30 | [cheats/90F67C8E97BAB90E.txt](cheats/90F67C8E97BAB90E.txt) |
 | `742CA53262A767AE` | ? | 21 | [cheats/742CA53262A767AE.txt](cheats/742CA53262A767AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F678FD2BB197125B (v1.1.1)
 

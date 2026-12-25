@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4C32B4F0CDC19592` | 1.0.0 | 5 | [cheats/4C32B4F0CDC19592.txt](cheats/4C32B4F0CDC19592.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C32B4F0CDC19592 (v1.0.0)
 

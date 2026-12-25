@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `93B7C508252981BA` | 1.2.0 | 4 | [cheats/93B7C508252981BA.txt](cheats/93B7C508252981BA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93B7C508252981BA (v1.2.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4291F2AE3B78C2DE` | 1.0.0 | 2 | [cheats/4291F2AE3B78C2DE.txt](cheats/4291F2AE3B78C2DE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4291F2AE3B78C2DE (v1.0.0)
 

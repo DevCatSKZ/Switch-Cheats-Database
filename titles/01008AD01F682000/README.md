@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `73BB388D5750E7FA` | ? | 7 | [cheats/73BB388D5750E7FA.txt](cheats/73BB388D5750E7FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 73BB388D5750E7FA
 

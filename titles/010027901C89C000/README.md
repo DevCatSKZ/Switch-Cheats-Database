@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16B2539026E94030` | 1.10.1 | 5 | [cheats/16B2539026E94030.txt](cheats/16B2539026E94030.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16B2539026E94030 (v1.10.1)
 

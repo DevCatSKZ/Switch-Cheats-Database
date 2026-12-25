@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E1FADE9CAD24F023` | 1.0.1 | 8 | [cheats/E1FADE9CAD24F023.txt](cheats/E1FADE9CAD24F023.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E1FADE9CAD24F023 (v1.0.1)
 

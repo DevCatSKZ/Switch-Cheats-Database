@@ -7,7 +7,7 @@
 | `B1B728101DD359DA` | 4.0.23280 | 24 | [cheats/B1B728101DD359DA.txt](cheats/B1B728101DD359DA.txt) |
 | `EB33B25F08668B19` | ? | 23 | [cheats/EB33B25F08668B19.txt](cheats/EB33B25F08668B19.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1B728101DD359DA (v4.0.23280)
 

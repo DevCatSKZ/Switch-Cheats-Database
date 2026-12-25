@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CB90194ECED68B43` | ? | 3 | [cheats/CB90194ECED68B43.txt](cheats/CB90194ECED68B43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CB90194ECED68B43
 

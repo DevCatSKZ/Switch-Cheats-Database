@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4BD702EB47F810B2` | 1.0.0 | 12 | [cheats/4BD702EB47F810B2.txt](cheats/4BD702EB47F810B2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4BD702EB47F810B2 (v1.0.0)
 

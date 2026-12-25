@@ -7,7 +7,7 @@
 | `5C813C18C1D7744A` | 1.0.2 | 3 | [cheats/5C813C18C1D7744A.txt](cheats/5C813C18C1D7744A.txt) |
 | `363883E3B5306749` | ? | 3 | [cheats/363883E3B5306749.txt](cheats/363883E3B5306749.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5C813C18C1D7744A (v1.0.2)
 

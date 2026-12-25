@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E10A809EC3FDB44D` | ? | 2 | [cheats/E10A809EC3FDB44D.txt](cheats/E10A809EC3FDB44D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E10A809EC3FDB44D
 

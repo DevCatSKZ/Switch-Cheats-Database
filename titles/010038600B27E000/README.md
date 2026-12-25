@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `26A2D0CCAEE5F39E` | 1.0.0 | 8 | [cheats/26A2D0CCAEE5F39E.txt](cheats/26A2D0CCAEE5F39E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 26A2D0CCAEE5F39E (v1.0.0)
 

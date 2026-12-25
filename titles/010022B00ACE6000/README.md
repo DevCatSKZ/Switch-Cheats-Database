@@ -7,7 +7,7 @@
 | `59D3AEC4B3C1F9C6` | ? | 4 | [cheats/59D3AEC4B3C1F9C6.txt](cheats/59D3AEC4B3C1F9C6.txt) |
 | `8512CE4F95DFD443` | ? | 4 | [cheats/8512CE4F95DFD443.txt](cheats/8512CE4F95DFD443.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 59D3AEC4B3C1F9C6
 

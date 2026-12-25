@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2BFF5F7711EE6C9F` | 1.0.0 | 63 | [cheats/2BFF5F7711EE6C9F.txt](cheats/2BFF5F7711EE6C9F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2BFF5F7711EE6C9F (v1.0.0)
 

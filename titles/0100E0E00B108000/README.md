@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F7F2F0F27C154C49` | 1.0.0 | 12 | [cheats/F7F2F0F27C154C49.txt](cheats/F7F2F0F27C154C49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F7F2F0F27C154C49 (v1.0.0)
 

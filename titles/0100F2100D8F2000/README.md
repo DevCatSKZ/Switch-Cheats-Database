@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F6452D5B121008A8` | ? | 6 | [cheats/F6452D5B121008A8.txt](cheats/F6452D5B121008A8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6452D5B121008A8
 

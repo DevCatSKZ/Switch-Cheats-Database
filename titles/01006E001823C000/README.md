@@ -7,7 +7,7 @@
 | `CF82524FEAE270B6` | 1.12 | 3 | [cheats/CF82524FEAE270B6.txt](cheats/CF82524FEAE270B6.txt) |
 | `9788857E1FFCDF03` | ? | 1 | [cheats/9788857E1FFCDF03.txt](cheats/9788857E1FFCDF03.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CF82524FEAE270B6 (v1.12)
 

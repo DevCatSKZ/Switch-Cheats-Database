@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `19B3877DD7FF4AD4` | 1.0.1 | 10 | [cheats/19B3877DD7FF4AD4.txt](cheats/19B3877DD7FF4AD4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 19B3877DD7FF4AD4 (v1.0.1)
 

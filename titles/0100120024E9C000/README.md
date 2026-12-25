@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F542ADA3F8FCBAAA` | 1.0.0 | 2 | [cheats/F542ADA3F8FCBAAA.txt](cheats/F542ADA3F8FCBAAA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F542ADA3F8FCBAAA (v1.0.0)
 

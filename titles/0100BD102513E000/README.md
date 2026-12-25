@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D9A3DF366BF0AEA9` | 1.0.1 | 3 | [cheats/D9A3DF366BF0AEA9.txt](cheats/D9A3DF366BF0AEA9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D9A3DF366BF0AEA9 (v1.0.1)
 

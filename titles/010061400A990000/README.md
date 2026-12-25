@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `414E5441F75B234F` | ? | 2 | [cheats/414E5441F75B234F.txt](cheats/414E5441F75B234F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 414E5441F75B234F
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AB06020960EDD828` | 1.1.0 | 28 | [cheats/AB06020960EDD828.txt](cheats/AB06020960EDD828.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AB06020960EDD828 (v1.1.0)
 

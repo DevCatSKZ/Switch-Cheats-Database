@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `01CE9FF4CCED024F` | 1.0.2a | 10 | [cheats/01CE9FF4CCED024F.txt](cheats/01CE9FF4CCED024F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 01CE9FF4CCED024F (v1.0.2a)
 

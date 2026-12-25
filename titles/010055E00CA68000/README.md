@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B70F06EAC87FA2AF` | 1.0.3 | 3 | [cheats/B70F06EAC87FA2AF.txt](cheats/B70F06EAC87FA2AF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B70F06EAC87FA2AF (v1.0.3)
 

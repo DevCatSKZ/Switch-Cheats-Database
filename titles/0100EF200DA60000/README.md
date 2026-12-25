@@ -7,7 +7,7 @@
 | `69A45110D07F0442` | ? | 18 | [cheats/69A45110D07F0442.txt](cheats/69A45110D07F0442.txt) |
 | `9237D917928AEB4A` | ? | 10 | [cheats/9237D917928AEB4A.txt](cheats/9237D917928AEB4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 69A45110D07F0442
 

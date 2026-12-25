@@ -7,7 +7,7 @@
 | `314E0BD3BC855594` | ? | 6 | [cheats/314E0BD3BC855594.txt](cheats/314E0BD3BC855594.txt) |
 | `56E7B8F33024D194` | ? | 5 | [cheats/56E7B8F33024D194.txt](cheats/56E7B8F33024D194.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 314E0BD3BC855594
 

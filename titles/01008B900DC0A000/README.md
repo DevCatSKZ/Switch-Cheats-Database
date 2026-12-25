@@ -7,7 +7,7 @@
 | `B899412D980F0B44` | 1.1.0 | 117 | [cheats/B899412D980F0B44.txt](cheats/B899412D980F0B44.txt) |
 | `7F59549F6E792936` | 1.0.1 | 89 | [cheats/7F59549F6E792936.txt](cheats/7F59549F6E792936.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B899412D980F0B44 (v1.1.0)
 

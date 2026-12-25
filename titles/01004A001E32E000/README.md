@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0214CA2211DE8313` | 1.0.0 | 6 | [cheats/0214CA2211DE8313.txt](cheats/0214CA2211DE8313.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0214CA2211DE8313 (v1.0.0)
 

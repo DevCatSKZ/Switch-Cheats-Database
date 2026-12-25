@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0FDE23AED2BEA344` | 1.0.2 | 10 | [cheats/0FDE23AED2BEA344.txt](cheats/0FDE23AED2BEA344.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0FDE23AED2BEA344 (v1.0.2)
 

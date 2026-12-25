@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6CBEE0573826FF73` | 1.0.2 | 2 | [cheats/6CBEE0573826FF73.txt](cheats/6CBEE0573826FF73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6CBEE0573826FF73 (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CADFCD07E6596093` | ? | 2 | [cheats/CADFCD07E6596093.txt](cheats/CADFCD07E6596093.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CADFCD07E6596093
 

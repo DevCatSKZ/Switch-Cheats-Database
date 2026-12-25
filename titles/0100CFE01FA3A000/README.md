@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `19CCA984F5273C85` | 1.0.1 | 7 | [cheats/19CCA984F5273C85.txt](cheats/19CCA984F5273C85.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 19CCA984F5273C85 (v1.0.1)
 

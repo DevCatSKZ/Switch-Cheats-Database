@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2E324D8DEC2E8CAA` | 1.1.0 | 11 | [cheats/2E324D8DEC2E8CAA.txt](cheats/2E324D8DEC2E8CAA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E324D8DEC2E8CAA (v1.1.0)
 

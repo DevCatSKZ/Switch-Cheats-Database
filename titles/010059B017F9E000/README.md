@@ -7,7 +7,7 @@
 | `6EEC0733E9FA61A3` | 1.0.3 | 32 | [cheats/6EEC0733E9FA61A3.txt](cheats/6EEC0733E9FA61A3.txt) |
 | `6B964066B1082A2E` | ? | 3 | [cheats/6B964066B1082A2E.txt](cheats/6B964066B1082A2E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6EEC0733E9FA61A3 (v1.0.3)
 

@@ -7,7 +7,7 @@
 | `8C4EC67060489192` | 1.0.4 | 4 | [cheats/8C4EC67060489192.txt](cheats/8C4EC67060489192.txt) |
 | `7AB40E8A9691C2C3` | ? | 13 | [cheats/7AB40E8A9691C2C3.txt](cheats/7AB40E8A9691C2C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8C4EC67060489192 (v1.0.4)
 

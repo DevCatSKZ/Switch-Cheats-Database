@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D39F0B6D71F277DF` | 1.0.0 | 12 | [cheats/D39F0B6D71F277DF.txt](cheats/D39F0B6D71F277DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D39F0B6D71F277DF (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `86ACA42E44CCB7CA` | 1.2.3 | 4 | [cheats/86ACA42E44CCB7CA.txt](cheats/86ACA42E44CCB7CA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 86ACA42E44CCB7CA (v1.2.3)
 

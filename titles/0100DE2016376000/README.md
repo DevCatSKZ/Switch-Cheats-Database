@@ -8,7 +8,7 @@
 | `D60AE1680E254177` | 1.0.1 | 9 | [cheats/D60AE1680E254177.txt](cheats/D60AE1680E254177.txt) |
 | `799FAB8A21F21818` | 1.0.0 | 9 | [cheats/799FAB8A21F21818.txt](cheats/799FAB8A21F21818.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 973EE422E0F9525B (v1.0.4)
 

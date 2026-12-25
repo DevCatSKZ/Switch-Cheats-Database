@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `184CD27602CEF34D` | 1.0.0 | 8 | [cheats/184CD27602CEF34D.txt](cheats/184CD27602CEF34D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 184CD27602CEF34D (v1.0.0)
 

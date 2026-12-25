@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `64EA30BE65B2F511` | 1.0.0 | 7 | [cheats/64EA30BE65B2F511.txt](cheats/64EA30BE65B2F511.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 64EA30BE65B2F511 (v1.0.0)
 

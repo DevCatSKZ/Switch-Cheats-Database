@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `81DA4F9E1E961CA6` | 1.0.1 | 8 | [cheats/81DA4F9E1E961CA6.txt](cheats/81DA4F9E1E961CA6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 81DA4F9E1E961CA6 (v1.0.1)
 

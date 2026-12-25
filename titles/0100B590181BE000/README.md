@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0CC2F97F43DCAF48` | 1.03 | 6 | [cheats/0CC2F97F43DCAF48.txt](cheats/0CC2F97F43DCAF48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0CC2F97F43DCAF48 (v1.03)
 

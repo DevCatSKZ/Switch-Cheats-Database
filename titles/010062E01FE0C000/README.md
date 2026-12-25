@@ -8,7 +8,7 @@
 | `8567DF0B7DC16822` | 1.2.1 | 106 | [cheats/8567DF0B7DC16822.txt](cheats/8567DF0B7DC16822.txt) |
 | `7E0AFD1097E8DADD` | 1.0.0 | 7 | [cheats/7E0AFD1097E8DADD.txt](cheats/7E0AFD1097E8DADD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 135C83CDEA06AEC2 (v1.2.2)
 

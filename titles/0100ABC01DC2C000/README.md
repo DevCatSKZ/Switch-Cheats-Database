@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7703DF8CA1C0D6E1` | 1.00 | 6 | [cheats/7703DF8CA1C0D6E1.txt](cheats/7703DF8CA1C0D6E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7703DF8CA1C0D6E1 (v1.00)
 

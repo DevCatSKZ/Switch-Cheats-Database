@@ -7,7 +7,7 @@
 | `47337C1651487388` | 1.0.2 | 6 | [cheats/47337C1651487388.txt](cheats/47337C1651487388.txt) |
 | `C91E9D09FADCAED6` | 1.0.0 | 3 | [cheats/C91E9D09FADCAED6.txt](cheats/C91E9D09FADCAED6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 47337C1651487388 (v1.0.2)
 

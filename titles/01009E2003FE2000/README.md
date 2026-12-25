@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `34441E3E5ED09859` | 1.0.0 | 5 | [cheats/34441E3E5ED09859.txt](cheats/34441E3E5ED09859.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 34441E3E5ED09859 (v1.0.0)
 

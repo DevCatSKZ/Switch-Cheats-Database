@@ -8,7 +8,7 @@
 | `270BBAAA0CC10A49` | ? | 7 | [cheats/270BBAAA0CC10A49.txt](cheats/270BBAAA0CC10A49.txt) |
 | `6D45A44E37D5BB4C` | ? | 3 | [cheats/6D45A44E37D5BB4C.txt](cheats/6D45A44E37D5BB4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 49FD30A3B6B16544 (v1.3.3)
 

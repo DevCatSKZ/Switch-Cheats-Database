@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `900C13947DEE53FF` | ? | 8 | [cheats/900C13947DEE53FF.txt](cheats/900C13947DEE53FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 900C13947DEE53FF
 

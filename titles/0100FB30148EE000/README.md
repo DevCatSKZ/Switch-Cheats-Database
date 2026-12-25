@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8D380BC25F935C2E` | ? | 2 | [cheats/8D380BC25F935C2E.txt](cheats/8D380BC25F935C2E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8D380BC25F935C2E
 

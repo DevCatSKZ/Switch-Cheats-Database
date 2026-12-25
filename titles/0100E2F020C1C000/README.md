@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1CBE2AE85BEB1460` | 1.00 | 10 | [cheats/1CBE2AE85BEB1460.txt](cheats/1CBE2AE85BEB1460.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1CBE2AE85BEB1460 (v1.00)
 

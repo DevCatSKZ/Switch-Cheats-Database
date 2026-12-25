@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `02A312797DEB284E` | 1.0.1 | 6 | [cheats/02A312797DEB284E.txt](cheats/02A312797DEB284E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 02A312797DEB284E (v1.0.1)
 

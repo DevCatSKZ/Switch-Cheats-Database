@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5166D09C4FD1825D` | 1.0.0 | 8 | [cheats/5166D09C4FD1825D.txt](cheats/5166D09C4FD1825D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5166D09C4FD1825D (v1.0.0)
 

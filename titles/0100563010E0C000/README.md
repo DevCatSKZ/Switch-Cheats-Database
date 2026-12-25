@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E6784F640B1CDFF9` | ? | 5 | [cheats/E6784F640B1CDFF9.txt](cheats/E6784F640B1CDFF9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E6784F640B1CDFF9
 

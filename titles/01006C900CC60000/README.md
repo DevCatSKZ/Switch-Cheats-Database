@@ -10,7 +10,7 @@
 | `F78FBD6E48E6FCE1` | ? | 2 | [cheats/F78FBD6E48E6FCE1.txt](cheats/F78FBD6E48E6FCE1.txt) |
 | `FC92AB978EB6C815` | ? | 25 | [cheats/FC92AB978EB6C815.txt](cheats/FC92AB978EB6C815.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A1A0309A1A756DF (v1.4.0)
 

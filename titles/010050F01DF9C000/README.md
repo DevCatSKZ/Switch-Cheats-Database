@@ -10,7 +10,7 @@
 | `456F89F80D657095` | ? | 23 | [cheats/456F89F80D657095.txt](cheats/456F89F80D657095.txt) |
 | `7C8FE1FD610E1F1F` | ? | 33 | [cheats/7C8FE1FD610E1F1F.txt](cheats/7C8FE1FD610E1F1F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E36DB445673C9437 (v1.0.3)
 

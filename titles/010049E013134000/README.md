@@ -7,7 +7,7 @@
 | `5B6EAEADB201D745` | ? | 16 | [cheats/5B6EAEADB201D745.txt](cheats/5B6EAEADB201D745.txt) |
 | `B702DCC77036F141` | ? | 8 | [cheats/B702DCC77036F141.txt](cheats/B702DCC77036F141.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5B6EAEADB201D745
 

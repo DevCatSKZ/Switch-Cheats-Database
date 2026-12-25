@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5B759E7A3A3D6040` | ? | 5 | [cheats/5B759E7A3A3D6040.txt](cheats/5B759E7A3A3D6040.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5B759E7A3A3D6040
 

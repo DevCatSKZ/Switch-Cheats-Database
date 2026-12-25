@@ -7,7 +7,7 @@
 | `6C2E85A41EB3FB4A` | 1.0.1 | 16 | [cheats/6C2E85A41EB3FB4A.txt](cheats/6C2E85A41EB3FB4A.txt) |
 | `5DA7219E9C868B40` | ? | 2 | [cheats/5DA7219E9C868B40.txt](cheats/5DA7219E9C868B40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6C2E85A41EB3FB4A (v1.0.1)
 

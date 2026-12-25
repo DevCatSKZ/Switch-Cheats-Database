@@ -7,7 +7,7 @@
 | `4B6290532926A449` | ? | 10 | [cheats/4B6290532926A449.txt](cheats/4B6290532926A449.txt) |
 | `FBDE31DCF37BB445` | ? | 9 | [cheats/FBDE31DCF37BB445.txt](cheats/FBDE31DCF37BB445.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B6290532926A449
 

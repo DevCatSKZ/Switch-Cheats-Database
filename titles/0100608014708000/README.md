@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F19956A6CDACA48` | ? | 5 | [cheats/4F19956A6CDACA48.txt](cheats/4F19956A6CDACA48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F19956A6CDACA48
 

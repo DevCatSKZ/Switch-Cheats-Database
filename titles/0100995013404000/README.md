@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4FCDB74DFD8BA740` | 1.0.0 | 3 | [cheats/4FCDB74DFD8BA740.txt](cheats/4FCDB74DFD8BA740.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4FCDB74DFD8BA740 (v1.0.0)
 

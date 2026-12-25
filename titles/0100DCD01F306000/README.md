@@ -7,7 +7,7 @@
 | `2BC484524F0C86BC` | 1.0.5 | 12 | [cheats/2BC484524F0C86BC.txt](cheats/2BC484524F0C86BC.txt) |
 | `AB45D02C9F0EF652` | ? | 1 | [cheats/AB45D02C9F0EF652.txt](cheats/AB45D02C9F0EF652.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2BC484524F0C86BC (v1.0.5)
 

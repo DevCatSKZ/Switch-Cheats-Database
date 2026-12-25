@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF0088C59D7E97C0` | 1.1.0 | 22 | [cheats/BF0088C59D7E97C0.txt](cheats/BF0088C59D7E97C0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF0088C59D7E97C0 (v1.1.0)
 

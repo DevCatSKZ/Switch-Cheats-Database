@@ -12,7 +12,7 @@
 | `462EFD38041F9ABA` | ? | 10 | [cheats/462EFD38041F9ABA.txt](cheats/462EFD38041F9ABA.txt) |
 | `5CD4D359AFE5A266` | ? | 9 | [cheats/5CD4D359AFE5A266.txt](cheats/5CD4D359AFE5A266.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7EB6AA5DE87C0562 (v1.0.2)
 

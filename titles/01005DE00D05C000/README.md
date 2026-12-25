@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F2D740184944D73C` | ? | 1 | [cheats/F2D740184944D73C.txt](cheats/F2D740184944D73C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F2D740184944D73C
 

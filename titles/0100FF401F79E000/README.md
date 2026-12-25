@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BB3E8067E9C50204` | 1.0 | 5 | [cheats/BB3E8067E9C50204.txt](cheats/BB3E8067E9C50204.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BB3E8067E9C50204 (v1.0)
 

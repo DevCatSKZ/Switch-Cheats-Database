@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `902C6F8BFCB2E06F` | 1.0.0 | 4 | [cheats/902C6F8BFCB2E06F.txt](cheats/902C6F8BFCB2E06F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 902C6F8BFCB2E06F (v1.0.0)
 

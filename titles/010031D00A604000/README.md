@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6D863B684DB5BD73` | 1.0.0 | 4 | [cheats/6D863B684DB5BD73.txt](cheats/6D863B684DB5BD73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6D863B684DB5BD73 (v1.0.0)
 

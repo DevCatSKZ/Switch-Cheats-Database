@@ -8,7 +8,7 @@
 | `00C2155000000000` | ? | 2 | [cheats/00C2155000000000.txt](cheats/00C2155000000000.txt) |
 | `6DA232F1929A838E` | ? | 18 | [cheats/6DA232F1929A838E.txt](cheats/6DA232F1929A838E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3F8FFAD9352A760A (v1.0.1)
 

@@ -26,7 +26,7 @@
 | `CDD2F630425B3918` | ? | 9 | [cheats/CDD2F630425B3918.txt](cheats/CDD2F630425B3918.txt) |
 | `DCEDBABB85CB4237` | ? | 2 | [cheats/DCEDBABB85CB4237.txt](cheats/DCEDBABB85CB4237.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DB0507F36B84200A (v1.0.34.0)
 

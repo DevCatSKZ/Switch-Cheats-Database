@@ -11,7 +11,7 @@
 | `9ED444678B20813A` | ? | 17 | [cheats/9ED444678B20813A.txt](cheats/9ED444678B20813A.txt) |
 | `F43BDC91FC97E529` | ? | 1 | [cheats/F43BDC91FC97E529.txt](cheats/F43BDC91FC97E529.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C0F144F5139F542E (v2.5.1)
 

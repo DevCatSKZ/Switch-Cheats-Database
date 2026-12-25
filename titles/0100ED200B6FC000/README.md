@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `41E7D227F248534E` | 1.0.1 | 5 | [cheats/41E7D227F248534E.txt](cheats/41E7D227F248534E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 41E7D227F248534E (v1.0.1)
 

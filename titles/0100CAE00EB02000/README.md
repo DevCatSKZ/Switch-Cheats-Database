@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3AA24709AD26C14E` | ? | 10 | [cheats/3AA24709AD26C14E.txt](cheats/3AA24709AD26C14E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AA24709AD26C14E
 

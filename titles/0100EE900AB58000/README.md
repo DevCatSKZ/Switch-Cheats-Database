@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1C1F052D10A63EEF` | ? | 7 | [cheats/1C1F052D10A63EEF.txt](cheats/1C1F052D10A63EEF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C1F052D10A63EEF
 

@@ -7,7 +7,7 @@
 | `DA4F9AB45CFF5D11` | 1.0.2 | 13 | [cheats/DA4F9AB45CFF5D11.txt](cheats/DA4F9AB45CFF5D11.txt) |
 | `30BA6F1A40C48257` | 1.0.1 | 5 | [cheats/30BA6F1A40C48257.txt](cheats/30BA6F1A40C48257.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DA4F9AB45CFF5D11 (v1.0.2)
 

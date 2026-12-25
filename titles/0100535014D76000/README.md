@@ -12,7 +12,7 @@
 | `AABFB90CDD74AF98` | ? | 2 | [cheats/AABFB90CDD74AF98.txt](cheats/AABFB90CDD74AF98.txt) |
 | `DCEFEA8B64315476` | ? | 2 | [cheats/DCEFEA8B64315476.txt](cheats/DCEFEA8B64315476.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 289F756D51EA8A9E
 

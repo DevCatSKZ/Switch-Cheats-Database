@@ -10,7 +10,7 @@
 | `865096B06FF9B91A` | ? | 7 | [cheats/865096B06FF9B91A.txt](cheats/865096B06FF9B91A.txt) |
 | `C07A331864E7B339` | ? | 30 | [cheats/C07A331864E7B339.txt](cheats/C07A331864E7B339.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F27449539E34189 (v1.2.0)
 

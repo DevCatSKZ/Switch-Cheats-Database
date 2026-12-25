@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A28F4BDEF46544C1` | 1.0.1 | 9 | [cheats/A28F4BDEF46544C1.txt](cheats/A28F4BDEF46544C1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A28F4BDEF46544C1 (v1.0.1)
 

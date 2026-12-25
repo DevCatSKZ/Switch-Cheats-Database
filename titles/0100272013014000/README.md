@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D1D421137AAE1A5E` | 1.0 | 9 | [cheats/D1D421137AAE1A5E.txt](cheats/D1D421137AAE1A5E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D1D421137AAE1A5E (v1.0)
 

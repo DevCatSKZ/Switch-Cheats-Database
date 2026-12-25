@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `82092DF70410F821` | ? | 5 | [cheats/82092DF70410F821.txt](cheats/82092DF70410F821.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82092DF70410F821
 

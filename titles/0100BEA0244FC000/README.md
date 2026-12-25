@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9FD75204E7C17463` | 1.1.1 | 6 | [cheats/9FD75204E7C17463.txt](cheats/9FD75204E7C17463.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9FD75204E7C17463 (v1.1.1)
 

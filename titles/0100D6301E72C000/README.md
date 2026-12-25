@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DF44132D52D5011F` | 1.8.8 | 11 | [cheats/DF44132D52D5011F.txt](cheats/DF44132D52D5011F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DF44132D52D5011F (v1.8.8)
 

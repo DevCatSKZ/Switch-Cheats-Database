@@ -8,7 +8,7 @@
 | `B3F4E7FF2A7F38B2` | 1.2 | 13 | [cheats/B3F4E7FF2A7F38B2.txt](cheats/B3F4E7FF2A7F38B2.txt) |
 | `BCFDC7A6A7181E9F` | 1.1 | 10 | [cheats/BCFDC7A6A7181E9F.txt](cheats/BCFDC7A6A7181E9F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 42673F5DE16DC698 (v1.3.1)
 

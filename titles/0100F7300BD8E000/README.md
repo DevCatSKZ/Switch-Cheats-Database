@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7EF6091D867F8047` | ? | 3 | [cheats/7EF6091D867F8047.txt](cheats/7EF6091D867F8047.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7EF6091D867F8047
 

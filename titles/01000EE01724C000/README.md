@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8A68A20CC7CE59A4` | ? | 4 | [cheats/8A68A20CC7CE59A4.txt](cheats/8A68A20CC7CE59A4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8A68A20CC7CE59A4
 

@@ -43,7 +43,7 @@
 | `E1C82193CB1F076D` | ? | 18 | [cheats/E1C82193CB1F076D.txt](cheats/E1C82193CB1F076D.txt) |
 | `EFE3ACA35E248BB6` | ? | 10 | [cheats/EFE3ACA35E248BB6.txt](cheats/EFE3ACA35E248BB6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1BE215B198E66550 (v1.6.0)
 

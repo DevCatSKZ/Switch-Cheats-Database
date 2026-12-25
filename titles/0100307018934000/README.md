@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3A533EC563D74BE2` | ? | 4 | [cheats/3A533EC563D74BE2.txt](cheats/3A533EC563D74BE2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A533EC563D74BE2
 

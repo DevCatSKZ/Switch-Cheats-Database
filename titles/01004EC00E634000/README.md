@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5052C4B099581AE2` | 1.0.0 | 10 | [cheats/5052C4B099581AE2.txt](cheats/5052C4B099581AE2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5052C4B099581AE2 (v1.0.0)
 

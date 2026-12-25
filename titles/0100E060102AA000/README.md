@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7C02CA59F9D3F54A` | ? | 9 | [cheats/7C02CA59F9D3F54A.txt](cheats/7C02CA59F9D3F54A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C02CA59F9D3F54A
 

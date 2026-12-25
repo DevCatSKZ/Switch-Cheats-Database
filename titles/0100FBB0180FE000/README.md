@@ -7,7 +7,7 @@
 | `D4A88C43051B6978` | 22.07.13 | 14 | [cheats/D4A88C43051B6978.txt](cheats/D4A88C43051B6978.txt) |
 | `09CDDE0C4F884143` | ? | 5 | [cheats/09CDDE0C4F884143.txt](cheats/09CDDE0C4F884143.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4A88C43051B6978 (v22.07.13)
 

@@ -8,7 +8,7 @@
 | `746F0D697EEEE2DD` | 1.0.4 | 6 | [cheats/746F0D697EEEE2DD.txt](cheats/746F0D697EEEE2DD.txt) |
 | `522CB29FDF77322B` | ? | 6 | [cheats/522CB29FDF77322B.txt](cheats/522CB29FDF77322B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0BB68E9935102056 (v1.1.0)
 

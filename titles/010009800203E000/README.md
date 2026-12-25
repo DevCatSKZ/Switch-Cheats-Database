@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DEEE18D307C81634` | 1.04 | 28 | [cheats/DEEE18D307C81634.txt](cheats/DEEE18D307C81634.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DEEE18D307C81634 (v1.04)
 

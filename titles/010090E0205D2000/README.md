@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `646F9A2692143DE7` | 2.0.20220713a | 19 | [cheats/646F9A2692143DE7.txt](cheats/646F9A2692143DE7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 646F9A2692143DE7 (v2.0.20220713a)
 

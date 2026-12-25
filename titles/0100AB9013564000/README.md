@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D4EAB46AACE1242` | 1.0.0 | 9 | [cheats/5D4EAB46AACE1242.txt](cheats/5D4EAB46AACE1242.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D4EAB46AACE1242 (v1.0.0)
 

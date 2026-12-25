@@ -21,7 +21,7 @@
 | `E1B2D4B711D6A248` | ? | 78 | [cheats/E1B2D4B711D6A248.txt](cheats/E1B2D4B711D6A248.txt) |
 | `E6C3FE55AD27891E` | ? | 2 | [cheats/E6C3FE55AD27891E.txt](cheats/E6C3FE55AD27891E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A06910A203E80B2 (v1.3.0)
 

@@ -7,7 +7,7 @@
 | `51B72BBA4010216E` | 1.0.2 | 7 | [cheats/51B72BBA4010216E.txt](cheats/51B72BBA4010216E.txt) |
 | `C8E562FA3FFF01A3` | ? | 2 | [cheats/C8E562FA3FFF01A3.txt](cheats/C8E562FA3FFF01A3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 51B72BBA4010216E (v1.0.2)
 

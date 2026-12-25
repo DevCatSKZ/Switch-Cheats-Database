@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9F608961B7C657C2` | ? | 8 | [cheats/9F608961B7C657C2.txt](cheats/9F608961B7C657C2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9F608961B7C657C2
 

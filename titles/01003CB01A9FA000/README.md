@@ -7,7 +7,7 @@
 | `22302493F3653B3A` | 1.0.2 | 3 | [cheats/22302493F3653B3A.txt](cheats/22302493F3653B3A.txt) |
 | `945062E74D3FD764` | ? | 20 | [cheats/945062E74D3FD764.txt](cheats/945062E74D3FD764.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 22302493F3653B3A (v1.0.2)
 

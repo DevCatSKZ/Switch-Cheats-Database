@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B5F6DE166AD55D7E` | 1.0.5 | 2 | [cheats/B5F6DE166AD55D7E.txt](cheats/B5F6DE166AD55D7E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B5F6DE166AD55D7E (v1.0.5)
 

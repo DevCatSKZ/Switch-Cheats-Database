@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E02DA432763C4C3` | 1.0.4 | 8 | [cheats/4E02DA432763C4C3.txt](cheats/4E02DA432763C4C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E02DA432763C4C3 (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `48EEB0FF320D50A7` | 1.0.4 | 10 | [cheats/48EEB0FF320D50A7.txt](cheats/48EEB0FF320D50A7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48EEB0FF320D50A7 (v1.0.4)
 

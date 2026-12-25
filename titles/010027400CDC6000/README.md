@@ -12,7 +12,7 @@
 | `EEE583FDD942F6AA` | ? | 15 | [cheats/EEE583FDD942F6AA.txt](cheats/EEE583FDD942F6AA.txt) |
 | `F821DC8CC9A45414` | ? | 18 | [cheats/F821DC8CC9A45414.txt](cheats/F821DC8CC9A45414.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4979B200D53BB282 (v1.0.10)
 

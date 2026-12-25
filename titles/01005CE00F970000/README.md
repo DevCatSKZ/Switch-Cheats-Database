@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EDAD5C13E9F926F3` | 1.0.0 | 2 | [cheats/EDAD5C13E9F926F3.txt](cheats/EDAD5C13E9F926F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EDAD5C13E9F926F3 (v1.0.0)
 

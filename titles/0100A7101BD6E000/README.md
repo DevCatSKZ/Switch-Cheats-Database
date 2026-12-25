@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `38D6FF36D476CFCF` | 1.1.0 | 5 | [cheats/38D6FF36D476CFCF.txt](cheats/38D6FF36D476CFCF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38D6FF36D476CFCF (v1.1.0)
 

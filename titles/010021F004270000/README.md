@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `65457968DAE86A45` | 1.1.0 | 8 | [cheats/65457968DAE86A45.txt](cheats/65457968DAE86A45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 65457968DAE86A45 (v1.1.0)
 

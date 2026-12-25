@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `82B6B69C71EB8040` | 1.0.1 | 3 | [cheats/82B6B69C71EB8040.txt](cheats/82B6B69C71EB8040.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82B6B69C71EB8040 (v1.0.1)
 

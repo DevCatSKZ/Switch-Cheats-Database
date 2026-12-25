@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `980FB826274C0947` | 1.0.0 | 4 | [cheats/980FB826274C0947.txt](cheats/980FB826274C0947.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 980FB826274C0947 (v1.0.0)
 

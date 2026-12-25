@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `27762205FF419C14` | ? | 3 | [cheats/27762205FF419C14.txt](cheats/27762205FF419C14.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 27762205FF419C14
 

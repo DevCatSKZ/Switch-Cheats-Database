@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `94E79E909CD7D64B` | 1.0.0 | 4 | [cheats/94E79E909CD7D64B.txt](cheats/94E79E909CD7D64B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 94E79E909CD7D64B (v1.0.0)
 

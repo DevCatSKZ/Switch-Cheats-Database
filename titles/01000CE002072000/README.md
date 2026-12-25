@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2AA90ECC2A24DA46` | ? | 3 | [cheats/2AA90ECC2A24DA46.txt](cheats/2AA90ECC2A24DA46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AA90ECC2A24DA46
 

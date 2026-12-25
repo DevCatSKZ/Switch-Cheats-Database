@@ -7,7 +7,7 @@
 | `69EE5F71F187EAA9` | 1.0.4 | 102 | [cheats/69EE5F71F187EAA9.txt](cheats/69EE5F71F187EAA9.txt) |
 | `2BA022399C02FE4A` | 1.0.2 | 92 | [cheats/2BA022399C02FE4A.txt](cheats/2BA022399C02FE4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 69EE5F71F187EAA9 (v1.0.4)
 

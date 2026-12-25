@@ -7,7 +7,7 @@
 | `10423BBC86D3BFDE` | 1.0.0 | 51 | [cheats/10423BBC86D3BFDE.txt](cheats/10423BBC86D3BFDE.txt) |
 | `D84098833BF007C6` | 1.0.0 | 33 | [cheats/D84098833BF007C6.txt](cheats/D84098833BF007C6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 10423BBC86D3BFDE (v1.0.0)
 

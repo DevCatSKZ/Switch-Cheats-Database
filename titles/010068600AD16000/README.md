@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BC9CE552D047A306` | ? | 1 | [cheats/BC9CE552D047A306.txt](cheats/BC9CE552D047A306.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BC9CE552D047A306
 

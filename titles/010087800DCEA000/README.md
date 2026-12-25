@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `64EFD5D6AD8EA937` | ? | 1 | [cheats/64EFD5D6AD8EA937.txt](cheats/64EFD5D6AD8EA937.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 64EFD5D6AD8EA937
 

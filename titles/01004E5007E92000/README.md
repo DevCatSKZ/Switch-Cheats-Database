@@ -7,7 +7,7 @@
 | `799D52EEAAF76B47` | 1.0.1 | 2 | [cheats/799D52EEAAF76B47.txt](cheats/799D52EEAAF76B47.txt) |
 | `3295D9B0DA169A4F` | ? | 4 | [cheats/3295D9B0DA169A4F.txt](cheats/3295D9B0DA169A4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 799D52EEAAF76B47 (v1.0.1)
 

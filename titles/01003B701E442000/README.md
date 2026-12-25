@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CD71E05C7D9350BB` | ? | 2 | [cheats/CD71E05C7D9350BB.txt](cheats/CD71E05C7D9350BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD71E05C7D9350BB
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EF84AAA96B690D2A` | 1.00 | 6 | [cheats/EF84AAA96B690D2A.txt](cheats/EF84AAA96B690D2A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF84AAA96B690D2A (v1.00)
 

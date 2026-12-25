@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6217CC99805A4701` | 2.3.549 | 12 | [cheats/6217CC99805A4701.txt](cheats/6217CC99805A4701.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6217CC99805A4701 (v2.3.549)
 

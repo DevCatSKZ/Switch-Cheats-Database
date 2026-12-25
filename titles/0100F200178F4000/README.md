@@ -10,7 +10,7 @@
 | `9E69E288EA4BA066` | ? | 7 | [cheats/9E69E288EA4BA066.txt](cheats/9E69E288EA4BA066.txt) |
 | `F704DED60006ECBA` | ? | 10 | [cheats/F704DED60006ECBA.txt](cheats/F704DED60006ECBA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A844899CE171F1CA (v2.0.0)
 

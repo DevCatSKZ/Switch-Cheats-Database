@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9DA80CF7E4903EC4` | 1.0.0 | 3 | [cheats/9DA80CF7E4903EC4.txt](cheats/9DA80CF7E4903EC4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9DA80CF7E4903EC4 (v1.0.0)
 

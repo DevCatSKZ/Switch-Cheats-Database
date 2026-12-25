@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E1C15D1CF76064A6` | ? | 35 | [cheats/E1C15D1CF76064A6.txt](cheats/E1C15D1CF76064A6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E1C15D1CF76064A6
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A680BCFCCDAB360D` | ? | 2 | [cheats/A680BCFCCDAB360D.txt](cheats/A680BCFCCDAB360D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A680BCFCCDAB360D
 

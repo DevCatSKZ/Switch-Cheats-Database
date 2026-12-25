@@ -7,7 +7,7 @@
 | `FFAE59D5CDC76F8F` | 1.0.3 | 10 | [cheats/FFAE59D5CDC76F8F.txt](cheats/FFAE59D5CDC76F8F.txt) |
 | `03A4D6D3CBAED278` | ? | 10 | [cheats/03A4D6D3CBAED278.txt](cheats/03A4D6D3CBAED278.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FFAE59D5CDC76F8F (v1.0.3)
 

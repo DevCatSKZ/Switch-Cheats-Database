@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `51FCAB1F4B802366` | 1.0 | 7 | [cheats/51FCAB1F4B802366.txt](cheats/51FCAB1F4B802366.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 51FCAB1F4B802366 (v1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0A4D71A302961148` | ? | 5 | [cheats/0A4D71A302961148.txt](cheats/0A4D71A302961148.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A4D71A302961148
 

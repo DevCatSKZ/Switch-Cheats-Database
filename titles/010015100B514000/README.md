@@ -9,7 +9,7 @@
 | `B37398A1B68747B7` | ? | 33 | [cheats/B37398A1B68747B7.txt](cheats/B37398A1B68747B7.txt) |
 | `F91868B88F60D3D5` | ? | 35 | [cheats/F91868B88F60D3D5.txt](cheats/F91868B88F60D3D5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FF773E90972D544E (v1.2.0)
 

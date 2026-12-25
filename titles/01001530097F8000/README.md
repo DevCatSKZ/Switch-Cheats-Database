@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EFA7C305C7475BE2` | 1.0.1 | 9 | [cheats/EFA7C305C7475BE2.txt](cheats/EFA7C305C7475BE2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EFA7C305C7475BE2 (v1.0.1)
 

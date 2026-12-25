@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E81CF49793D37844` | 1.0.0 | 7 | [cheats/E81CF49793D37844.txt](cheats/E81CF49793D37844.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E81CF49793D37844 (v1.0.0)
 

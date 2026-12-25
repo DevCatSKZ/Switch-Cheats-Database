@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0B39FAA162493779` | 1.94 | 3 | [cheats/0B39FAA162493779.txt](cheats/0B39FAA162493779.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B39FAA162493779 (v1.94)
 

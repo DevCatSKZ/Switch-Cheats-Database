@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7DE43CB3E460EB46` | 1.0.0 | 26 | [cheats/7DE43CB3E460EB46.txt](cheats/7DE43CB3E460EB46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7DE43CB3E460EB46 (v1.0.0)
 

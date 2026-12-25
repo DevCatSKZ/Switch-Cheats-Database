@@ -7,7 +7,7 @@
 | `EDB7D47483CD6F10` | 1.0.1 | 7 | [cheats/EDB7D47483CD6F10.txt](cheats/EDB7D47483CD6F10.txt) |
 | `99E862C3E5C8B6C6` | 1.0.0 | 6 | [cheats/99E862C3E5C8B6C6.txt](cheats/99E862C3E5C8B6C6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EDB7D47483CD6F10 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B5245DC1DFBAAEAB` | 1000.0 | 5 | [cheats/B5245DC1DFBAAEAB.txt](cheats/B5245DC1DFBAAEAB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B5245DC1DFBAAEAB (v1000.0)
 

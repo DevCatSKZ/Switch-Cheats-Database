@@ -8,7 +8,7 @@
 | `92E26D68DC4D1D40` | ? | 21 | [cheats/92E26D68DC4D1D40.txt](cheats/92E26D68DC4D1D40.txt) |
 | `B288C9ECB6BF4C4A` | ? | 11 | [cheats/B288C9ECB6BF4C4A.txt](cheats/B288C9ECB6BF4C4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B141C61C6036E247 (v1.0.4)
 

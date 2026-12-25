@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `020C7008B8751C4D` | ? | 6 | [cheats/020C7008B8751C4D.txt](cheats/020C7008B8751C4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 020C7008B8751C4D
 

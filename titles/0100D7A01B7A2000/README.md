@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `04A6430CEA81941B` | 1.0.1 | 4 | [cheats/04A6430CEA81941B.txt](cheats/04A6430CEA81941B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 04A6430CEA81941B (v1.0.1)
 

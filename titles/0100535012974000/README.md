@@ -11,7 +11,7 @@
 | `A9C78517999A1B5A` | ? | 7 | [cheats/A9C78517999A1B5A.txt](cheats/A9C78517999A1B5A.txt) |
 | `FBBAE054D5D0DC1E` | ? | 9 | [cheats/FBBAE054D5D0DC1E.txt](cheats/FBBAE054D5D0DC1E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D41357A3DA356B09 (v1.0.38233)
 

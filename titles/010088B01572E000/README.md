@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C68D1EE5D912AD8F` | 1.00.044 | 9 | [cheats/C68D1EE5D912AD8F.txt](cheats/C68D1EE5D912AD8F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C68D1EE5D912AD8F (v1.00.044)
 

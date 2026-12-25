@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `02315F0F5380F048` | 1.0.2 | 14 | [cheats/02315F0F5380F048.txt](cheats/02315F0F5380F048.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 02315F0F5380F048 (v1.0.2)
 

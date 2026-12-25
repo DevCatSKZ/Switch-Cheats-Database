@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0DBA20EEDD60D347` | ? | 8 | [cheats/0DBA20EEDD60D347.txt](cheats/0DBA20EEDD60D347.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0DBA20EEDD60D347
 

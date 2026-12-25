@@ -7,7 +7,7 @@
 | `D2775FAFCF4835CB` | 1.01 | 178 | [cheats/D2775FAFCF4835CB.txt](cheats/D2775FAFCF4835CB.txt) |
 | `068615923F4D3887` | ? | 1 | [cheats/068615923F4D3887.txt](cheats/068615923F4D3887.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D2775FAFCF4835CB (v1.01)
 

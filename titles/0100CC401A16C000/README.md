@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `14026324C6864D20` | ? | 10 | [cheats/14026324C6864D20.txt](cheats/14026324C6864D20.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14026324C6864D20
 

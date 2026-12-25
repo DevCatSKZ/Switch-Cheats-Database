@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `82621F7EA403DE49` | ? | 5 | [cheats/82621F7EA403DE49.txt](cheats/82621F7EA403DE49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82621F7EA403DE49
 

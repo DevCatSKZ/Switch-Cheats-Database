@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8BC5417851FDC311` | 1.0.5.2 | 18 | [cheats/8BC5417851FDC311.txt](cheats/8BC5417851FDC311.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8BC5417851FDC311 (v1.0.5.2)
 

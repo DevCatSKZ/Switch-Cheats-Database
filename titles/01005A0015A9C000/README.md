@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `80CC35A1C9DA4FB5` | ? | 18 | [cheats/80CC35A1C9DA4FB5.txt](cheats/80CC35A1C9DA4FB5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 80CC35A1C9DA4FB5
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5F7A2866D8E20BBA` | ? | 101 | [cheats/5F7A2866D8E20BBA.txt](cheats/5F7A2866D8E20BBA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F7A2866D8E20BBA
 

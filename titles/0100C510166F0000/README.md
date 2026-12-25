@@ -11,7 +11,7 @@
 | `143439C462629F4D` | 1.1.1 | 9 | [cheats/143439C462629F4D.txt](cheats/143439C462629F4D.txt) |
 | `274DA4381C51113A` | ? | 20 | [cheats/274DA4381C51113A.txt](cheats/274DA4381C51113A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03864696D3CAFDCC (v1.345)
 

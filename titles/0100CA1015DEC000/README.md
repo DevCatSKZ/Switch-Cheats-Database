@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A047746E210A76D9` | 2.1.24 | 4 | [cheats/A047746E210A76D9.txt](cheats/A047746E210A76D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A047746E210A76D9 (v2.1.24)
 

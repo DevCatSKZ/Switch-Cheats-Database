@@ -7,7 +7,7 @@
 | `153AAF3E3E45B9B0` | 1.0.0 | 42 | [cheats/153AAF3E3E45B9B0.txt](cheats/153AAF3E3E45B9B0.txt) |
 | `E24C4E03918D3A6C` | ? | 19 | [cheats/E24C4E03918D3A6C.txt](cheats/E24C4E03918D3A6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 153AAF3E3E45B9B0 (v1.0.0)
 

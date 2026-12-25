@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `018F3A9582C69140` | 1.0.0 | 152 | [cheats/018F3A9582C69140.txt](cheats/018F3A9582C69140.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 018F3A9582C69140 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C22B26791E9066A9` | ? | 9 | [cheats/C22B26791E9066A9.txt](cheats/C22B26791E9066A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C22B26791E9066A9
 

@@ -13,7 +13,7 @@
 | `BB096A6989EC034C` | ? | 10 | [cheats/BB096A6989EC034C.txt](cheats/BB096A6989EC034C.txt) |
 | `C39C99E807D11843` | ? | 2 | [cheats/C39C99E807D11843.txt](cheats/C39C99E807D11843.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20A081AF923C764C
 

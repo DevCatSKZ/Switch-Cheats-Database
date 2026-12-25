@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `52B74C9F694CC45F` | ? | 4 | [cheats/52B74C9F694CC45F.txt](cheats/52B74C9F694CC45F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 52B74C9F694CC45F
 

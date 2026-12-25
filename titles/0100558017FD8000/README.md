@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FBD60E9240C3F26D` | 1.0.0 | 9 | [cheats/FBD60E9240C3F26D.txt](cheats/FBD60E9240C3F26D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FBD60E9240C3F26D (v1.0.0)
 

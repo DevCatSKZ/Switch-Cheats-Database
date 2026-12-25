@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FFEF7F144855B42E` | 1.0.0 | 4 | [cheats/FFEF7F144855B42E.txt](cheats/FFEF7F144855B42E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FFEF7F144855B42E (v1.0.0)
 

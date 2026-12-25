@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F3845D78427CB893` | 1.0.0 | 11 | [cheats/F3845D78427CB893.txt](cheats/F3845D78427CB893.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F3845D78427CB893 (v1.0.0)
 

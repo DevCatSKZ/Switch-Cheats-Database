@@ -8,7 +8,7 @@
 | `BE5FAEAF26B2BD48` | ? | 13 | [cheats/BE5FAEAF26B2BD48.txt](cheats/BE5FAEAF26B2BD48.txt) |
 | `EAC0AC0033CE59E1` | ? | 20 | [cheats/EAC0AC0033CE59E1.txt](cheats/EAC0AC0033CE59E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 736EB95ACA241014 (v1.0.2)
 

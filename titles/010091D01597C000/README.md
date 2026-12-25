@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0023AAEA7F1446F9` | 1.1.14 | 2 | [cheats/0023AAEA7F1446F9.txt](cheats/0023AAEA7F1446F9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0023AAEA7F1446F9 (v1.1.14)
 

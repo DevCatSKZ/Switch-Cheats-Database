@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4DB3BD944F42F843` | 1.0.0 | 12 | [cheats/4DB3BD944F42F843.txt](cheats/4DB3BD944F42F843.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4DB3BD944F42F843 (v1.0.0)
 

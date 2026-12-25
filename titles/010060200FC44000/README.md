@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D3E9FBC256313540` | ? | 2 | [cheats/D3E9FBC256313540.txt](cheats/D3E9FBC256313540.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3E9FBC256313540
 

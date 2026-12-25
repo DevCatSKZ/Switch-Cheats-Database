@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F57E40EB203A1C91` | 1.0.1 | 4 | [cheats/F57E40EB203A1C91.txt](cheats/F57E40EB203A1C91.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F57E40EB203A1C91 (v1.0.1)
 

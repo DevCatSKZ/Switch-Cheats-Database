@@ -10,7 +10,7 @@
 | `C16E154E683D7EB8` | 1.0.4 | 59 | [cheats/C16E154E683D7EB8.txt](cheats/C16E154E683D7EB8.txt) |
 | `A305A5E7B29C2B6E` | ? | 13 | [cheats/A305A5E7B29C2B6E.txt](cheats/A305A5E7B29C2B6E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1CAA05A4630E7769 (v1.4.0)
 

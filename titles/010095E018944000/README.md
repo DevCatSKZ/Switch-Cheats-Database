@@ -10,7 +10,7 @@
 | `DFC29A07512E727D` | ? | 31 | [cheats/DFC29A07512E727D.txt](cheats/DFC29A07512E727D.txt) |
 | `F459E3F8B833718B` | ? | 18 | [cheats/F459E3F8B833718B.txt](cheats/F459E3F8B833718B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AC81CFEFED83D01D (v1.2.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3758602AA47ADD37` | 1.0.0 | 21 | [cheats/3758602AA47ADD37.txt](cheats/3758602AA47ADD37.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3758602AA47ADD37 (v1.0.0)
 

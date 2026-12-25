@@ -10,7 +10,7 @@
 | `6050E1FB69FF6473` | 1.0.2 | 29 | [cheats/6050E1FB69FF6473.txt](cheats/6050E1FB69FF6473.txt) |
 | `7E9AB955B93C18AC` | ? | 45 | [cheats/7E9AB955B93C18AC.txt](cheats/7E9AB955B93C18AC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 80783B69AA4A8EA1 (v1.1.2)
 

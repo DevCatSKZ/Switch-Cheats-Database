@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B0B841D5EE605760` | 1.3.0 | 9 | [cheats/B0B841D5EE605760.txt](cheats/B0B841D5EE605760.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0B841D5EE605760 (v1.3.0)
 

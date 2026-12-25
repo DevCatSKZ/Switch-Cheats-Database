@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `42B32013CB5A664D` | ? | 11 | [cheats/42B32013CB5A664D.txt](cheats/42B32013CB5A664D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 42B32013CB5A664D
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `94F8F5DB3D8E0A47` | ? | 3 | [cheats/94F8F5DB3D8E0A47.txt](cheats/94F8F5DB3D8E0A47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 94F8F5DB3D8E0A47
 

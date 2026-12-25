@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `577ACAADDD8D907B` | 1.0.0 | 5 | [cheats/577ACAADDD8D907B.txt](cheats/577ACAADDD8D907B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 577ACAADDD8D907B (v1.0.0)
 

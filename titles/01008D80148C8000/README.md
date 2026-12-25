@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2C9AA9A24C5E389C` | ? | 13 | [cheats/2C9AA9A24C5E389C.txt](cheats/2C9AA9A24C5E389C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C9AA9A24C5E389C
 

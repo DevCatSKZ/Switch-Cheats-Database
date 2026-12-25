@@ -7,7 +7,7 @@
 | `CE57BA781874EB76` | 1.40 | 98 | [cheats/CE57BA781874EB76.txt](cheats/CE57BA781874EB76.txt) |
 | `C652EC8D0928BAC0` | ? | 20 | [cheats/C652EC8D0928BAC0.txt](cheats/C652EC8D0928BAC0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE57BA781874EB76 (v1.40)
 

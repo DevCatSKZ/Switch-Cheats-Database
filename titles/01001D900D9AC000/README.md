@@ -8,7 +8,7 @@
 | `74B04562D41E3C1E` | ? | 10 | [cheats/74B04562D41E3C1E.txt](cheats/74B04562D41E3C1E.txt) |
 | `C6D7A20591972336` | ? | 29 | [cheats/C6D7A20591972336.txt](cheats/C6D7A20591972336.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6DBB212901B120D1
 

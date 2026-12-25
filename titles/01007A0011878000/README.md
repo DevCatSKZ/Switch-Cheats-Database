@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E2611F3937023235` | ? | 7 | [cheats/E2611F3937023235.txt](cheats/E2611F3937023235.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E2611F3937023235
 

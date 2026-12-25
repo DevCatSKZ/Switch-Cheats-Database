@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E03782D850353F40` | 1.0.0 | 1 | [cheats/E03782D850353F40.txt](cheats/E03782D850353F40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E03782D850353F40 (v1.0.0)
 

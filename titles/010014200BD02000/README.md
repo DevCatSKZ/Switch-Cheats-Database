@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `266CEB07B8A88F4B` | 1.0.0 | 2 | [cheats/266CEB07B8A88F4B.txt](cheats/266CEB07B8A88F4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 266CEB07B8A88F4B (v1.0.0)
 

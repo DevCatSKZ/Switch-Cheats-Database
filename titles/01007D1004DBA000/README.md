@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FE6ADBF2941B2D54` | 1.0.0 | 3 | [cheats/FE6ADBF2941B2D54.txt](cheats/FE6ADBF2941B2D54.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FE6ADBF2941B2D54 (v1.0.0)
 

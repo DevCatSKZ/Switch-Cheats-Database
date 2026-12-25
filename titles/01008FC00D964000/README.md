@@ -9,7 +9,7 @@
 | `AD27E9B20590843A` | ? | 1 | [cheats/AD27E9B20590843A.txt](cheats/AD27E9B20590843A.txt) |
 | `EC6D3FE35366BFEE` | ? | 1 | [cheats/EC6D3FE35366BFEE.txt](cheats/EC6D3FE35366BFEE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0670FFE5088A2139
 

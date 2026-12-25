@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `79649021424C00FC` | 1.0.0 | 2 | [cheats/79649021424C00FC.txt](cheats/79649021424C00FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 79649021424C00FC (v1.0.0)
 

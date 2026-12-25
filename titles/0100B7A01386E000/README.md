@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `39F1BCCB912A12DF` | ? | 104 | [cheats/39F1BCCB912A12DF.txt](cheats/39F1BCCB912A12DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 39F1BCCB912A12DF
 

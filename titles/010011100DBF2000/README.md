@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7CC9CC284127A24F` | ? | 4 | [cheats/7CC9CC284127A24F.txt](cheats/7CC9CC284127A24F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7CC9CC284127A24F
 

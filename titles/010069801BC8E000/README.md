@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9338C61E58873CE7` | ? | 15 | [cheats/9338C61E58873CE7.txt](cheats/9338C61E58873CE7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9338C61E58873CE7
 

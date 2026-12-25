@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AAAE665AFCC8794E` | ? | 2 | [cheats/AAAE665AFCC8794E.txt](cheats/AAAE665AFCC8794E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AAAE665AFCC8794E
 

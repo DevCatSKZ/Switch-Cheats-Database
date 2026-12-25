@@ -7,7 +7,7 @@
 | `25E4DE94C55DC7A3` | 1.27.0 | 1 | [cheats/25E4DE94C55DC7A3.txt](cheats/25E4DE94C55DC7A3.txt) |
 | `8A7F4570B0D5D94C` | ? | 5 | [cheats/8A7F4570B0D5D94C.txt](cheats/8A7F4570B0D5D94C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 25E4DE94C55DC7A3 (v1.27.0)
 

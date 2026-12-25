@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4C531136514B74B1` | 1.0.1 | 13 | [cheats/4C531136514B74B1.txt](cheats/4C531136514B74B1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C531136514B74B1 (v1.0.1)
 

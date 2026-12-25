@@ -9,7 +9,7 @@
 | `985EA0225C2D2AE3` | ? | 6 | [cheats/985EA0225C2D2AE3.txt](cheats/985EA0225C2D2AE3.txt) |
 | `BAE5C2E836DF8E72` | ? | 34 | [cheats/BAE5C2E836DF8E72.txt](cheats/BAE5C2E836DF8E72.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D8261850CF552890 (v1.0.3)
 

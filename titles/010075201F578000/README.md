@@ -7,7 +7,7 @@
 | `03AF225D1FE74673` | 1.9.0 | 10 | [cheats/03AF225D1FE74673.txt](cheats/03AF225D1FE74673.txt) |
 | `C092D88729FE6194` | 1.2.0 | 58 | [cheats/C092D88729FE6194.txt](cheats/C092D88729FE6194.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03AF225D1FE74673 (v1.9.0)
 

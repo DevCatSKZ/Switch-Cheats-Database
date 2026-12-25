@@ -7,7 +7,7 @@
 | `77FA306CC9CC4EBC` | 1.3.3 | 3 | [cheats/77FA306CC9CC4EBC.txt](cheats/77FA306CC9CC4EBC.txt) |
 | `27762205FF419C14` | ? | 3 | [cheats/27762205FF419C14.txt](cheats/27762205FF419C14.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 77FA306CC9CC4EBC (v1.3.3)
 

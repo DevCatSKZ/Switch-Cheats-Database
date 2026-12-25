@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `813DA9998F02DA75` | 1.3.2 | 3 | [cheats/813DA9998F02DA75.txt](cheats/813DA9998F02DA75.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 813DA9998F02DA75 (v1.3.2)
 

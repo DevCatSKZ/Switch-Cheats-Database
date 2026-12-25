@@ -9,7 +9,7 @@
 | `730E0602A06BDA77` | ? | 90 | [cheats/730E0602A06BDA77.txt](cheats/730E0602A06BDA77.txt) |
 | `FBBC0547B10349D6` | ? | 105 | [cheats/FBBC0547B10349D6.txt](cheats/FBBC0547B10349D6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4710B51EB3A3C05C (v1.0.4)
 

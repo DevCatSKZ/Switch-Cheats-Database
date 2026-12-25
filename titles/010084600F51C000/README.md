@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `92D5EAC4CFD36242` | ? | 3 | [cheats/92D5EAC4CFD36242.txt](cheats/92D5EAC4CFD36242.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 92D5EAC4CFD36242
 

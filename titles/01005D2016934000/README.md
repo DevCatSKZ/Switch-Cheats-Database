@@ -7,7 +7,7 @@
 | `0515F2089A2FC744` | ? | 100 | [cheats/0515F2089A2FC744.txt](cheats/0515F2089A2FC744.txt) |
 | `CC5BE0AAB0AEFDFD` | ? | 94 | [cheats/CC5BE0AAB0AEFDFD.txt](cheats/CC5BE0AAB0AEFDFD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0515F2089A2FC744
 

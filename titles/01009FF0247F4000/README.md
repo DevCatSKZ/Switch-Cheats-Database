@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A2290019C33BD2B` | 1.0.2 | 6 | [cheats/5A2290019C33BD2B.txt](cheats/5A2290019C33BD2B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A2290019C33BD2B (v1.0.2)
 

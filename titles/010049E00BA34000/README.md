@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A130EDF8DB0DA94` | ? | 5 | [cheats/5A130EDF8DB0DA94.txt](cheats/5A130EDF8DB0DA94.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A130EDF8DB0DA94
 

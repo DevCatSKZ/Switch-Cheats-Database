@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `49CF469A110921E7` | ? | 6 | [cheats/49CF469A110921E7.txt](cheats/49CF469A110921E7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 49CF469A110921E7
 

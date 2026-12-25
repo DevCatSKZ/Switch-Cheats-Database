@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ED10B923E1DEC7AF` | 1.0.0 | 13 | [cheats/ED10B923E1DEC7AF.txt](cheats/ED10B923E1DEC7AF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ED10B923E1DEC7AF (v1.0.0)
 

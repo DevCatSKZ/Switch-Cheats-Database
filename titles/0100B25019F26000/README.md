@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `60718C394601501B` | 1.0.0 | 18 | [cheats/60718C394601501B.txt](cheats/60718C394601501B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 60718C394601501B (v1.0.0)
 

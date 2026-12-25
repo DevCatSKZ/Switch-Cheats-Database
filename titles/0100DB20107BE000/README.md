@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3AC8A3DB96D5D843` | ? | 3 | [cheats/3AC8A3DB96D5D843.txt](cheats/3AC8A3DB96D5D843.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AC8A3DB96D5D843
 

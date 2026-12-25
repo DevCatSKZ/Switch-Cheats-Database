@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C9DC591BB42760A2` | 1.0.5 | 6 | [cheats/C9DC591BB42760A2.txt](cheats/C9DC591BB42760A2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C9DC591BB42760A2 (v1.0.5)
 

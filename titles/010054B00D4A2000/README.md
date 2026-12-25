@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C3CDF1E64243454E` | ? | 35 | [cheats/C3CDF1E64243454E.txt](cheats/C3CDF1E64243454E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C3CDF1E64243454E
 

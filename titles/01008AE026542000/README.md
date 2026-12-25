@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1B6CDEA6A5E3A322` | 1.0 | 23 | [cheats/1B6CDEA6A5E3A322.txt](cheats/1B6CDEA6A5E3A322.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1B6CDEA6A5E3A322 (v1.0)
 

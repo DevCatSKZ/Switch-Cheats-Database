@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4ECBCE12E16D3048` | ? | 1 | [cheats/4ECBCE12E16D3048.txt](cheats/4ECBCE12E16D3048.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4ECBCE12E16D3048
 

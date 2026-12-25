@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EC14FEBF0E9A8BFB` | 1.0.0 | 5 | [cheats/EC14FEBF0E9A8BFB.txt](cheats/EC14FEBF0E9A8BFB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EC14FEBF0E9A8BFB (v1.0.0)
 

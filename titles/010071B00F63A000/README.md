@@ -7,7 +7,7 @@
 | `A65C0F0BF402782F` | 1.1.5 | 13 | [cheats/A65C0F0BF402782F.txt](cheats/A65C0F0BF402782F.txt) |
 | `A15314AC18EEF7C5` | ? | 5 | [cheats/A15314AC18EEF7C5.txt](cheats/A15314AC18EEF7C5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A65C0F0BF402782F (v1.1.5)
 

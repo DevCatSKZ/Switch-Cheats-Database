@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9A7AD92F9A3E38E2` | ? | 8 | [cheats/9A7AD92F9A3E38E2.txt](cheats/9A7AD92F9A3E38E2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9A7AD92F9A3E38E2
 

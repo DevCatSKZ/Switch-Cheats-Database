@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A5E2069AC7F0CFFB` | ? | 9 | [cheats/A5E2069AC7F0CFFB.txt](cheats/A5E2069AC7F0CFFB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A5E2069AC7F0CFFB
 

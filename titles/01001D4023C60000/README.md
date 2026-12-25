@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8B9D9D061FD6E65B` | 1.1 | 8 | [cheats/8B9D9D061FD6E65B.txt](cheats/8B9D9D061FD6E65B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8B9D9D061FD6E65B (v1.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `14C56E4966FDAF41` | ? | 10 | [cheats/14C56E4966FDAF41.txt](cheats/14C56E4966FDAF41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14C56E4966FDAF41
 

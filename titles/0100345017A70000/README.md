@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `389C432391CB7AE9` | ? | 10 | [cheats/389C432391CB7AE9.txt](cheats/389C432391CB7AE9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 389C432391CB7AE9
 

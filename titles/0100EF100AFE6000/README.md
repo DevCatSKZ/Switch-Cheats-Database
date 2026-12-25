@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B5398489C48CA2DC` | 1.0.0 | 7 | [cheats/B5398489C48CA2DC.txt](cheats/B5398489C48CA2DC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B5398489C48CA2DC (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D51712A8CEDE1542` | ? | 1 | [cheats/D51712A8CEDE1542.txt](cheats/D51712A8CEDE1542.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D51712A8CEDE1542
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CD98CC2621A30F51` | ? | 6 | [cheats/CD98CC2621A30F51.txt](cheats/CD98CC2621A30F51.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD98CC2621A30F51
 

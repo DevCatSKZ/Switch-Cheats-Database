@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `813B4FAA88A4A839` | 1.0.0 | 10 | [cheats/813B4FAA88A4A839.txt](cheats/813B4FAA88A4A839.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 813B4FAA88A4A839 (v1.0.0)
 

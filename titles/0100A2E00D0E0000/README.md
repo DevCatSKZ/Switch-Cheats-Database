@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CA1A5E968E4E9345` | ? | 3 | [cheats/CA1A5E968E4E9345.txt](cheats/CA1A5E968E4E9345.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA1A5E968E4E9345
 

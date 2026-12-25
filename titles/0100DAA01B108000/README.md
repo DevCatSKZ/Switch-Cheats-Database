@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D292CFAE2F8B7F37` | 1.1.3 | 8 | [cheats/D292CFAE2F8B7F37.txt](cheats/D292CFAE2F8B7F37.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D292CFAE2F8B7F37 (v1.1.3)
 

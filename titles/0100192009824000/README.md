@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A5EE4D39384478CF` | ? | 1 | [cheats/A5EE4D39384478CF.txt](cheats/A5EE4D39384478CF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A5EE4D39384478CF
 

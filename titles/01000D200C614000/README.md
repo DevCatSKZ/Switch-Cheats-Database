@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FCC0665401EDE611` | 1.0.0 | 11 | [cheats/FCC0665401EDE611.txt](cheats/FCC0665401EDE611.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FCC0665401EDE611 (v1.0.0)
 

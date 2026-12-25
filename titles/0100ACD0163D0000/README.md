@@ -8,7 +8,7 @@
 | `7E82B6E57F467EC4` | 1.0.2 | 22 | [cheats/7E82B6E57F467EC4.txt](cheats/7E82B6E57F467EC4.txt) |
 | `7DC6FDFAD9368F08` | ? | 15 | [cheats/7DC6FDFAD9368F08.txt](cheats/7DC6FDFAD9368F08.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FEAE83DC9E9FB34C (v1.0.5)
 

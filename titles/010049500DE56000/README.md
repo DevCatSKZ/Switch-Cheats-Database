@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CDE4219ECFFE184C` | 1.2.0.2 | 3 | [cheats/CDE4219ECFFE184C.txt](cheats/CDE4219ECFFE184C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CDE4219ECFFE184C (v1.2.0.2)
 

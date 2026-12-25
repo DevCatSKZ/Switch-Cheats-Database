@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CD285F66D73ED5D4` | 1.0.0 | 11 | [cheats/CD285F66D73ED5D4.txt](cheats/CD285F66D73ED5D4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD285F66D73ED5D4 (v1.0.0)
 

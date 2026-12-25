@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D8AE31761C6F8B4B` | 1.0.7 | 4 | [cheats/D8AE31761C6F8B4B.txt](cheats/D8AE31761C6F8B4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D8AE31761C6F8B4B (v1.0.7)
 

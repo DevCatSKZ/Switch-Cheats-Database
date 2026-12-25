@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F1546B842FCF9D6C` | 1.0.0 | 28 | [cheats/F1546B842FCF9D6C.txt](cheats/F1546B842FCF9D6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F1546B842FCF9D6C (v1.0.0)
 

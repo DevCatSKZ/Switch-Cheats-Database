@@ -7,7 +7,7 @@
 | `5D37985FFD683D9A` | 1.0.3 | 12 | [cheats/5D37985FFD683D9A.txt](cheats/5D37985FFD683D9A.txt) |
 | `AA9F5136791936A7` | ? | 6 | [cheats/AA9F5136791936A7.txt](cheats/AA9F5136791936A7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D37985FFD683D9A (v1.0.3)
 

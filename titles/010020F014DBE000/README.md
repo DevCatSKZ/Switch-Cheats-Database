@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2B37ED2A971948F3` | 1.0.0 | 10 | [cheats/2B37ED2A971948F3.txt](cheats/2B37ED2A971948F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2B37ED2A971948F3 (v1.0.0)
 

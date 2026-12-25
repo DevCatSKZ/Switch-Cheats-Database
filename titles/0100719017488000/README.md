@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `010027A017744000` | ? | 1 | [cheats/010027A017744000.txt](cheats/010027A017744000.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 010027A017744000
 

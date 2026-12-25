@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A6471636B3AED24F` | 1.0.0 | 13 | [cheats/A6471636B3AED24F.txt](cheats/A6471636B3AED24F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A6471636B3AED24F (v1.0.0)
 

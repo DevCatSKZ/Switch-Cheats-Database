@@ -7,7 +7,7 @@
 | `9F8181C64CD3D2D1` | 1.0.4 | 5 | [cheats/9F8181C64CD3D2D1.txt](cheats/9F8181C64CD3D2D1.txt) |
 | `AD12F941702FF70A` | 1.0.1 | 11 | [cheats/AD12F941702FF70A.txt](cheats/AD12F941702FF70A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9F8181C64CD3D2D1 (v1.0.4)
 

@@ -7,7 +7,7 @@
 | `820F132913929855` | 1.2.0 | 7 | [cheats/820F132913929855.txt](cheats/820F132913929855.txt) |
 | `627B2080FAF2D5F3` | 1.0.2 | 15 | [cheats/627B2080FAF2D5F3.txt](cheats/627B2080FAF2D5F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 820F132913929855 (v1.2.0)
 

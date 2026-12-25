@@ -7,7 +7,7 @@
 | `F06D8090C0E5E688` | 1.02 | 34 | [cheats/F06D8090C0E5E688.txt](cheats/F06D8090C0E5E688.txt) |
 | `0F265D4E6059C1EA` | 1.01 | 5 | [cheats/0F265D4E6059C1EA.txt](cheats/0F265D4E6059C1EA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F06D8090C0E5E688 (v1.02)
 

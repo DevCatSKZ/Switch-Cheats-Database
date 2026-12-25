@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `68485FB688541B47` | ? | 28 | [cheats/68485FB688541B47.txt](cheats/68485FB688541B47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 68485FB688541B47
 

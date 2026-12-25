@@ -17,7 +17,7 @@
 | `D914895AADB714B9` | ? | 21 | [cheats/D914895AADB714B9.txt](cheats/D914895AADB714B9.txt) |
 | `FDAF664BD6059F73` | ? | 21 | [cheats/FDAF664BD6059F73.txt](cheats/FDAF664BD6059F73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C1B5B88D07D8B61 (v1.3.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EFF067E363CA9431` | 1.0.0 | 5 | [cheats/EFF067E363CA9431.txt](cheats/EFF067E363CA9431.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EFF067E363CA9431 (v1.0.0)
 

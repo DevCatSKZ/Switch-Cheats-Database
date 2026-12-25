@@ -7,7 +7,7 @@
 | `398E519CEA82A9BD` | 1.2.0 | 22 | [cheats/398E519CEA82A9BD.txt](cheats/398E519CEA82A9BD.txt) |
 | `80E1E19A2C1E958E` | 1.0.3 | 46 | [cheats/80E1E19A2C1E958E.txt](cheats/80E1E19A2C1E958E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 398E519CEA82A9BD (v1.2.0)
 

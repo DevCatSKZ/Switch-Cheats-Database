@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5E127D37C8317A47` | ? | 3 | [cheats/5E127D37C8317A47.txt](cheats/5E127D37C8317A47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5E127D37C8317A47
 

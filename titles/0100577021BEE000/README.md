@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E966F391535B4144` | 1.0 | 1 | [cheats/E966F391535B4144.txt](cheats/E966F391535B4144.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E966F391535B4144 (v1.0)
 

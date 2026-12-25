@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A1841AB45E4000EB` | 1.2 | 8 | [cheats/A1841AB45E4000EB.txt](cheats/A1841AB45E4000EB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A1841AB45E4000EB (v1.2)
 

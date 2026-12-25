@@ -11,7 +11,7 @@
 | `CECF500CEA4C214C` | ? | 189 | [cheats/CECF500CEA4C214C.txt](cheats/CECF500CEA4C214C.txt) |
 | `F0142D706FD2323B` | ? | 27 | [cheats/F0142D706FD2323B.txt](cheats/F0142D706FD2323B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89048449BA238C8C (v1.2.0)
 

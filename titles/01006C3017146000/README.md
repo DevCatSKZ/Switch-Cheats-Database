@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DDD922368815845E` | 1.0.4.1 | 6 | [cheats/DDD922368815845E.txt](cheats/DDD922368815845E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DDD922368815845E (v1.0.4.1)
 

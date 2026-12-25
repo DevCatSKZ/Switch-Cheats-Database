@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `599334AD9E47C19D` | 1.0.1 | 52 | [cheats/599334AD9E47C19D.txt](cheats/599334AD9E47C19D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 599334AD9E47C19D (v1.0.1)
 

@@ -12,7 +12,7 @@
 | `E43BBBBFACE60867` | ? | 37 | [cheats/E43BBBBFACE60867.txt](cheats/E43BBBBFACE60867.txt) |
 | `F678FD2BB197125B` | ? | 21 | [cheats/F678FD2BB197125B.txt](cheats/F678FD2BB197125B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A91A871F86DE1A93 (v1.1.4)
 

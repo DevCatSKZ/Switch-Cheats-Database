@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `71CEAD463A463746` | ? | 2 | [cheats/71CEAD463A463746.txt](cheats/71CEAD463A463746.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 71CEAD463A463746
 

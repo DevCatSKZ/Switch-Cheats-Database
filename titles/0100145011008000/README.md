@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F65C6060142FC64F` | ? | 4 | [cheats/F65C6060142FC64F.txt](cheats/F65C6060142FC64F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F65C6060142FC64F
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `940C0091FFCD09C2` | ? | 40 | [cheats/940C0091FFCD09C2.txt](cheats/940C0091FFCD09C2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 940C0091FFCD09C2
 

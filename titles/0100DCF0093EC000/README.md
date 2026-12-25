@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `71873FEB4648FA39` | 1.0.5 | 5 | [cheats/71873FEB4648FA39.txt](cheats/71873FEB4648FA39.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 71873FEB4648FA39 (v1.0.5)
 

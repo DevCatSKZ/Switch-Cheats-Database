@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8C918DDFD8DC2D21` | 1.0.0 | 7 | [cheats/8C918DDFD8DC2D21.txt](cheats/8C918DDFD8DC2D21.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8C918DDFD8DC2D21 (v1.0.0)
 

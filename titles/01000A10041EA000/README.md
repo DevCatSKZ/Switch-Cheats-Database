@@ -10,7 +10,7 @@
 | `B3F6E5DA5C501857` | ? | 15 | [cheats/B3F6E5DA5C501857.txt](cheats/B3F6E5DA5C501857.txt) |
 | `F924779598832227` | ? | 7 | [cheats/F924779598832227.txt](cheats/F924779598832227.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C0CAC3FCF0F0BEB (v1.1.404.0)
 

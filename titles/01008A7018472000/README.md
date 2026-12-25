@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `763CFE0F0F29B813` | ? | 9 | [cheats/763CFE0F0F29B813.txt](cheats/763CFE0F0F29B813.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 763CFE0F0F29B813
 

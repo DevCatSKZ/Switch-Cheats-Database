@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0ADB6989E3B08EC7` | ? | 457 | [cheats/0ADB6989E3B08EC7.txt](cheats/0ADB6989E3B08EC7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0ADB6989E3B08EC7
 

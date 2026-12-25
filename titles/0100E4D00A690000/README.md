@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B171B8F549B7948` | 1.5.0 | 2 | [cheats/4B171B8F549B7948.txt](cheats/4B171B8F549B7948.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B171B8F549B7948 (v1.5.0)
 

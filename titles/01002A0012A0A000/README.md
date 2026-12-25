@@ -7,7 +7,7 @@
 | `53938BCEA352EC42` | ? | 3 | [cheats/53938BCEA352EC42.txt](cheats/53938BCEA352EC42.txt) |
 | `A0B9997A5D7CA848` | ? | 3 | [cheats/A0B9997A5D7CA848.txt](cheats/A0B9997A5D7CA848.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53938BCEA352EC42
 

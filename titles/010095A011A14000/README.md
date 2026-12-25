@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `18591DD841CC6A44` | ? | 3 | [cheats/18591DD841CC6A44.txt](cheats/18591DD841CC6A44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18591DD841CC6A44
 

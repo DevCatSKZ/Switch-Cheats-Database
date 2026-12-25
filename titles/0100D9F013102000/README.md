@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `45E7B3D332786B45` | ? | 5 | [cheats/45E7B3D332786B45.txt](cheats/45E7B3D332786B45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 45E7B3D332786B45
 

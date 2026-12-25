@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54E692ACAA5F84E6` | 1.0.0 | 5 | [cheats/54E692ACAA5F84E6.txt](cheats/54E692ACAA5F84E6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54E692ACAA5F84E6 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2B59D6C677258A2A` | 1.3 | 12 | [cheats/2B59D6C677258A2A.txt](cheats/2B59D6C677258A2A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2B59D6C677258A2A (v1.3)
 

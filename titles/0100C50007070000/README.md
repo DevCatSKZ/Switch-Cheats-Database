@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `59024102424AC443` | ? | 1 | [cheats/59024102424AC443.txt](cheats/59024102424AC443.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 59024102424AC443
 

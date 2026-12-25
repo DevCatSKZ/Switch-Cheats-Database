@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1780F95F2107A40C` | ? | 3 | [cheats/1780F95F2107A40C.txt](cheats/1780F95F2107A40C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1780F95F2107A40C
 

@@ -7,7 +7,7 @@
 | `8915848314513CBD` | ? | 10 | [cheats/8915848314513CBD.txt](cheats/8915848314513CBD.txt) |
 | `C5BED5B81BA01CAD` | ? | 10 | [cheats/C5BED5B81BA01CAD.txt](cheats/C5BED5B81BA01CAD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8915848314513CBD
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7C8571B3F244B6DC` | 1.0.2 | 2 | [cheats/7C8571B3F244B6DC.txt](cheats/7C8571B3F244B6DC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C8571B3F244B6DC (v1.0.2)
 

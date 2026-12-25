@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B0D911BC4C9A3760` | 1.0.1 | 4 | [cheats/B0D911BC4C9A3760.txt](cheats/B0D911BC4C9A3760.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0D911BC4C9A3760 (v1.0.1)
 

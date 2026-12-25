@@ -7,7 +7,7 @@
 | `5767FD44C331B44B` | 1.0.1 | 47 | [cheats/5767FD44C331B44B.txt](cheats/5767FD44C331B44B.txt) |
 | `AC72A1252AB09EC0` | ? | 10 | [cheats/AC72A1252AB09EC0.txt](cheats/AC72A1252AB09EC0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5767FD44C331B44B (v1.0.1)
 

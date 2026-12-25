@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13B314A955C5CAC4` | 1.0.0 | 6 | [cheats/13B314A955C5CAC4.txt](cheats/13B314A955C5CAC4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13B314A955C5CAC4 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `659CB288B5C5B2B4` | ? | 7 | [cheats/659CB288B5C5B2B4.txt](cheats/659CB288B5C5B2B4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 659CB288B5C5B2B4
 

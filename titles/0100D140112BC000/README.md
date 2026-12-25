@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8AC511F87D786B46` | ? | 4 | [cheats/8AC511F87D786B46.txt](cheats/8AC511F87D786B46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8AC511F87D786B46
 

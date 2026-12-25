@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FE90C97A7C2A35CD` | 1.0.0 | 19 | [cheats/FE90C97A7C2A35CD.txt](cheats/FE90C97A7C2A35CD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FE90C97A7C2A35CD (v1.0.0)
 

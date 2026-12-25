@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `03FF4A3BEC96BDE3` | 1.0.0 | 8 | [cheats/03FF4A3BEC96BDE3.txt](cheats/03FF4A3BEC96BDE3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03FF4A3BEC96BDE3 (v1.0.0)
 

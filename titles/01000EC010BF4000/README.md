@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `34A500AA3FAFFF47` | ? | 1 | [cheats/34A500AA3FAFFF47.txt](cheats/34A500AA3FAFFF47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 34A500AA3FAFFF47
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54E6066BD8697D47` | 1.0.0 | 7 | [cheats/54E6066BD8697D47.txt](cheats/54E6066BD8697D47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54E6066BD8697D47 (v1.0.0)
 

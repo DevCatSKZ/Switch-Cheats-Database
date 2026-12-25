@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `52E9B20C87354246` | ? | 13 | [cheats/52E9B20C87354246.txt](cheats/52E9B20C87354246.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 52E9B20C87354246
 

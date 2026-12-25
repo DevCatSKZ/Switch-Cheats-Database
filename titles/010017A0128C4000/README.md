@@ -7,7 +7,7 @@
 | `3D4E3A9252AA6C63` | 2.3.3 | 2 | [cheats/3D4E3A9252AA6C63.txt](cheats/3D4E3A9252AA6C63.txt) |
 | `C7EDB92F7610C690` | 1.1.1 | 3 | [cheats/C7EDB92F7610C690.txt](cheats/C7EDB92F7610C690.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D4E3A9252AA6C63 (v2.3.3)
 

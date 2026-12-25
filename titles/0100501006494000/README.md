@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1FB8F9E571155F4E` | ? | 1 | [cheats/1FB8F9E571155F4E.txt](cheats/1FB8F9E571155F4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1FB8F9E571155F4E
 

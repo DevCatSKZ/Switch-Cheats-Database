@@ -7,7 +7,7 @@
 | `DDB900FF04A912ED` | 2.0.1 | 4 | [cheats/DDB900FF04A912ED.txt](cheats/DDB900FF04A912ED.txt) |
 | `B8301424493B656B` | ? | 1 | [cheats/B8301424493B656B.txt](cheats/B8301424493B656B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DDB900FF04A912ED (v2.0.1)
 

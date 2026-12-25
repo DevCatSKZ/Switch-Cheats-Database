@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `320BCB5AE7A26F17` | ? | 3 | [cheats/320BCB5AE7A26F17.txt](cheats/320BCB5AE7A26F17.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 320BCB5AE7A26F17
 

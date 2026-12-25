@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `013DC955B6C145CD` | ? | 4 | [cheats/013DC955B6C145CD.txt](cheats/013DC955B6C145CD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 013DC955B6C145CD
 

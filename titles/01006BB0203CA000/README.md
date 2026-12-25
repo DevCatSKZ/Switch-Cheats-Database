@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F8FA82D6A1BFE328` | 1.1.0b | 7 | [cheats/F8FA82D6A1BFE328.txt](cheats/F8FA82D6A1BFE328.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F8FA82D6A1BFE328 (v1.1.0b)
 

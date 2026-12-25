@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `36EC4F5191787C51` | 1.0.2a | 17 | [cheats/36EC4F5191787C51.txt](cheats/36EC4F5191787C51.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 36EC4F5191787C51 (v1.0.2a)
 

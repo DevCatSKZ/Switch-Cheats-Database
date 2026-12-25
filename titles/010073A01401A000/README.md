@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5BA3D9721E853DD4` | 1.0.1 | 5 | [cheats/5BA3D9721E853DD4.txt](cheats/5BA3D9721E853DD4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5BA3D9721E853DD4 (v1.0.1)
 

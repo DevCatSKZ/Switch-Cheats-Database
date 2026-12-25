@@ -7,7 +7,7 @@
 | `8539FD58EDF22AD0` | 1.0.3 | 17 | [cheats/8539FD58EDF22AD0.txt](cheats/8539FD58EDF22AD0.txt) |
 | `99F7E836E6FF665E` | 1.0.2 | 68 | [cheats/99F7E836E6FF665E.txt](cheats/99F7E836E6FF665E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8539FD58EDF22AD0 (v1.0.3)
 

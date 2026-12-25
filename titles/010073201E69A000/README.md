@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `660507E23DC27AB7` | 1.0.0 | 3 | [cheats/660507E23DC27AB7.txt](cheats/660507E23DC27AB7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 660507E23DC27AB7 (v1.0.0)
 

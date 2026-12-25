@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7C724F497564C027` | 1.4.0 | 3 | [cheats/7C724F497564C027.txt](cheats/7C724F497564C027.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C724F497564C027 (v1.4.0)
 

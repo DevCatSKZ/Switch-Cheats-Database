@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7A0D43680365424E` | 1.0.0 | 2 | [cheats/7A0D43680365424E.txt](cheats/7A0D43680365424E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A0D43680365424E (v1.0.0)
 

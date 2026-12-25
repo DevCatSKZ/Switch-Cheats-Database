@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F36B8B8F6CD8DFC` | 1.0.0 | 7 | [cheats/1F36B8B8F6CD8DFC.txt](cheats/1F36B8B8F6CD8DFC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F36B8B8F6CD8DFC (v1.0.0)
 

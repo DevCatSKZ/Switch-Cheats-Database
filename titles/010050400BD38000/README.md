@@ -10,7 +10,7 @@
 | `98569F4E50AF13EC` | ? | 1 | [cheats/98569F4E50AF13EC.txt](cheats/98569F4E50AF13EC.txt) |
 | `C7D8C40CE277EE1D` | ? | 1 | [cheats/C7D8C40CE277EE1D.txt](cheats/C7D8C40CE277EE1D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18E851C890FB050F (v1.2.0)
 

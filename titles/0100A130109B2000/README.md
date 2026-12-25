@@ -7,7 +7,7 @@
 | `01ECF7C70A87804C` | ? | 18 | [cheats/01ECF7C70A87804C.txt](cheats/01ECF7C70A87804C.txt) |
 | `497BF9528E83E64B` | ? | 10 | [cheats/497BF9528E83E64B.txt](cheats/497BF9528E83E64B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 01ECF7C70A87804C
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B111095FDA1567E` | 1.5 | 2 | [cheats/3B111095FDA1567E.txt](cheats/3B111095FDA1567E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B111095FDA1567E (v1.5)
 

@@ -14,7 +14,7 @@
 | `A697413E1DA7851A` | ? | 187 | [cheats/A697413E1DA7851A.txt](cheats/A697413E1DA7851A.txt) |
 | `C561C6BED2F0B348` | ? | 60 | [cheats/C561C6BED2F0B348.txt](cheats/C561C6BED2F0B348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 26CE9F3CC0393826 (v2.1.2)
 

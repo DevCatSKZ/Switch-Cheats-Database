@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `683C5D2E0C0A3BCB` | ? | 3 | [cheats/683C5D2E0C0A3BCB.txt](cheats/683C5D2E0C0A3BCB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 683C5D2E0C0A3BCB
 

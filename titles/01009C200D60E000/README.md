@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EBB3AB15544F5DF7` | ? | 4 | [cheats/EBB3AB15544F5DF7.txt](cheats/EBB3AB15544F5DF7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EBB3AB15544F5DF7
 

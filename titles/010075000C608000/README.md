@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F1D71307616AB7E4` | 1.0.0 | 9 | [cheats/F1D71307616AB7E4.txt](cheats/F1D71307616AB7E4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F1D71307616AB7E4 (v1.0.0)
 

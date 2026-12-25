@@ -8,7 +8,7 @@
 | `1C375692DE4F4B87` | ? | 21 | [cheats/1C375692DE4F4B87.txt](cheats/1C375692DE4F4B87.txt) |
 | `D5D5567049FA0D15` | ? | 31 | [cheats/D5D5567049FA0D15.txt](cheats/D5D5567049FA0D15.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C208DB6A4EF4361F (v1.0.2)
 

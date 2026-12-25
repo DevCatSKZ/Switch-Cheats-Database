@@ -23,7 +23,7 @@
 | `DB1F84E09190DA58` | ? | 4 | [cheats/DB1F84E09190DA58.txt](cheats/DB1F84E09190DA58.txt) |
 | `E3406CAAFEE1E0A4` | ? | 5 | [cheats/E3406CAAFEE1E0A4.txt](cheats/E3406CAAFEE1E0A4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 157FA464786A74D2 (v7.10.0)
 

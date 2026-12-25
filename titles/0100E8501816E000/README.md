@@ -7,7 +7,7 @@
 | `9409E95F15D9F06A` | ? | 10 | [cheats/9409E95F15D9F06A.txt](cheats/9409E95F15D9F06A.txt) |
 | `FFB321C2F27C8984` | ? | 15 | [cheats/FFB321C2F27C8984.txt](cheats/FFB321C2F27C8984.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9409E95F15D9F06A
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `777978C76ACCA348` | ? | 3 | [cheats/777978C76ACCA348.txt](cheats/777978C76ACCA348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 777978C76ACCA348
 

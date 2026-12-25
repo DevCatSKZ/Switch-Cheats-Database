@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `81C4853778D98840` | 1.0.1813 | 2 | [cheats/81C4853778D98840.txt](cheats/81C4853778D98840.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 81C4853778D98840 (v1.0.1813)
 

@@ -7,7 +7,7 @@
 | `11428E3E3BEC214E` | 1.3.0 | 6 | [cheats/11428E3E3BEC214E.txt](cheats/11428E3E3BEC214E.txt) |
 | `CC7797E4EF90C248` | 1.1.0 | 1 | [cheats/CC7797E4EF90C248.txt](cheats/CC7797E4EF90C248.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 11428E3E3BEC214E (v1.3.0)
 

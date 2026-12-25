@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `45D613AEBD45AF46` | ? | 4 | [cheats/45D613AEBD45AF46.txt](cheats/45D613AEBD45AF46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 45D613AEBD45AF46
 

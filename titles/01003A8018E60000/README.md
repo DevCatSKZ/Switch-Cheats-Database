@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8091B025BE103491` | 1.0.1 | 16 | [cheats/8091B025BE103491.txt](cheats/8091B025BE103491.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8091B025BE103491 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `095B0D3F9B1FBD3E` | 1.0.0 | 20 | [cheats/095B0D3F9B1FBD3E.txt](cheats/095B0D3F9B1FBD3E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 095B0D3F9B1FBD3E (v1.0.0)
 

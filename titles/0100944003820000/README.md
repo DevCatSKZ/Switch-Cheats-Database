@@ -7,7 +7,7 @@
 | `9000CC23F2376946` | ? | 4 | [cheats/9000CC23F2376946.txt](cheats/9000CC23F2376946.txt) |
 | `E226101567D1BE44` | ? | 5 | [cheats/E226101567D1BE44.txt](cheats/E226101567D1BE44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9000CC23F2376946
 

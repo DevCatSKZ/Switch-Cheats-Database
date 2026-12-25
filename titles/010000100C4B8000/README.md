@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46CB824811FFF864` | 1.0.3 | 9 | [cheats/46CB824811FFF864.txt](cheats/46CB824811FFF864.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46CB824811FFF864 (v1.0.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FEEA420683820CD5` | 0.7 | 110 | [cheats/FEEA420683820CD5.txt](cheats/FEEA420683820CD5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FEEA420683820CD5 (v0.7)
 

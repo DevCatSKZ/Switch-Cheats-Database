@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5176E298CDD82227` | ? | 3 | [cheats/5176E298CDD82227.txt](cheats/5176E298CDD82227.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5176E298CDD82227
 

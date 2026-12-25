@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2EADC7A14888CDCA` | 1.0.0 | 8 | [cheats/2EADC7A14888CDCA.txt](cheats/2EADC7A14888CDCA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2EADC7A14888CDCA (v1.0.0)
 

@@ -8,7 +8,7 @@
 | `4DB570F0F4413149` | ? | 2 | [cheats/4DB570F0F4413149.txt](cheats/4DB570F0F4413149.txt) |
 | `9387FA27FBA58D4F` | ? | 2 | [cheats/9387FA27FBA58D4F.txt](cheats/9387FA27FBA58D4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1D83D7E2E2956747
 

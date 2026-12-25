@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EA5B8650249A0638` | 1.0.3 | 5 | [cheats/EA5B8650249A0638.txt](cheats/EA5B8650249A0638.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EA5B8650249A0638 (v1.0.3)
 

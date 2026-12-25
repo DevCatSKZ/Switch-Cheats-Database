@@ -8,7 +8,7 @@
 | `9382989AF9636A1E` | ? | 4 | [cheats/9382989AF9636A1E.txt](cheats/9382989AF9636A1E.txt) |
 | `B1FB371FB03A6E6A` | ? | 5 | [cheats/B1FB371FB03A6E6A.txt](cheats/B1FB371FB03A6E6A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5EAE657929360479
 

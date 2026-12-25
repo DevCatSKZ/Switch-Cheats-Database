@@ -9,7 +9,7 @@
 | `5B2E5BD36B0A27BA` | ? | 1 | [cheats/5B2E5BD36B0A27BA.txt](cheats/5B2E5BD36B0A27BA.txt) |
 | `79161808C248FCE6` | ? | 2 | [cheats/79161808C248FCE6.txt](cheats/79161808C248FCE6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 859B8A3313FB2057 (v1.0.2)
 

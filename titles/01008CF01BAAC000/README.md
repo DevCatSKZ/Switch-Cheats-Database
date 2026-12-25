@@ -9,7 +9,7 @@
 | `09A15C8259828A41` | 1.0.1 | 50 | [cheats/09A15C8259828A41.txt](cheats/09A15C8259828A41.txt) |
 | `A581406BC9858651` | ? | 23 | [cheats/A581406BC9858651.txt](cheats/A581406BC9858651.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9F221E1AFA65BA54 (v1.1.0)
 

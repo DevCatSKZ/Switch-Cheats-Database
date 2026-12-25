@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C7209AEDA44B0447` | 1.0.1 | 5 | [cheats/C7209AEDA44B0447.txt](cheats/C7209AEDA44B0447.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C7209AEDA44B0447 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `834B06427856BF44` | ? | 4 | [cheats/834B06427856BF44.txt](cheats/834B06427856BF44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 834B06427856BF44
 

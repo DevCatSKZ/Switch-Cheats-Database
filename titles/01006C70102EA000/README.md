@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5540DB46DBE1C7A6` | 1.0.0 | 4 | [cheats/5540DB46DBE1C7A6.txt](cheats/5540DB46DBE1C7A6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5540DB46DBE1C7A6 (v1.0.0)
 

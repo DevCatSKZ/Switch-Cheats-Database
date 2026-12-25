@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D9A0DAA12C2B4B2D` | ? | 5 | [cheats/D9A0DAA12C2B4B2D.txt](cheats/D9A0DAA12C2B4B2D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D9A0DAA12C2B4B2D
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E1F47E7060F7C80` | ? | 2 | [cheats/8E1F47E7060F7C80.txt](cheats/8E1F47E7060F7C80.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E1F47E7060F7C80
 

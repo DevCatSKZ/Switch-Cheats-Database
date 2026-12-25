@@ -7,7 +7,7 @@
 | `57019F9781022D15` | 1.2.0 | 99 | [cheats/57019F9781022D15.txt](cheats/57019F9781022D15.txt) |
 | `B81D423B84AE5347` | 1.1.0 | 22 | [cheats/B81D423B84AE5347.txt](cheats/B81D423B84AE5347.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 57019F9781022D15 (v1.2.0)
 

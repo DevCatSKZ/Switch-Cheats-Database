@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `949F9CDC8746F98D` | ? | 15 | [cheats/949F9CDC8746F98D.txt](cheats/949F9CDC8746F98D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 949F9CDC8746F98D
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3A63DC1CE2605EC8` | 1.0.1 | 10 | [cheats/3A63DC1CE2605EC8.txt](cheats/3A63DC1CE2605EC8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A63DC1CE2605EC8 (v1.0.1)
 

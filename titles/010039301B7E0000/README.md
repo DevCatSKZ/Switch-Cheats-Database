@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D7CC7A3E3804A8A8` | 1.0.0 | 10 | [cheats/D7CC7A3E3804A8A8.txt](cheats/D7CC7A3E3804A8A8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D7CC7A3E3804A8A8 (v1.0.0)
 

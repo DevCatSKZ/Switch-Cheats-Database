@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `81D1A2E2C2BB7BF8` | 1.01 | 7 | [cheats/81D1A2E2C2BB7BF8.txt](cheats/81D1A2E2C2BB7BF8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 81D1A2E2C2BB7BF8 (v1.01)
 

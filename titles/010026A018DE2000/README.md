@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `192508361C1481E6` | 2.0.27545 | 12 | [cheats/192508361C1481E6.txt](cheats/192508361C1481E6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 192508361C1481E6 (v2.0.27545)
 

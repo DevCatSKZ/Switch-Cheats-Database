@@ -10,7 +10,7 @@
 | `E33E6767E0D727FA` | ? | 25 | [cheats/E33E6767E0D727FA.txt](cheats/E33E6767E0D727FA.txt) |
 | `F5AE4F045DDA9E45` | ? | 48 | [cheats/F5AE4F045DDA9E45.txt](cheats/F5AE4F045DDA9E45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1667568420912C73 (v1.08)
 

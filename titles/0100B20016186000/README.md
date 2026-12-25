@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D4004DF272789F6C` | 1.0.1 | 3 | [cheats/D4004DF272789F6C.txt](cheats/D4004DF272789F6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4004DF272789F6C (v1.0.1)
 

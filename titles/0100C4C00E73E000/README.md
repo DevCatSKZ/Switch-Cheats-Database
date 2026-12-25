@@ -7,7 +7,7 @@
 | `CB3172ED0C3BC646` | 1.0.6 | 2 | [cheats/CB3172ED0C3BC646.txt](cheats/CB3172ED0C3BC646.txt) |
 | `D613DC6C33CCAA41` | ? | 3 | [cheats/D613DC6C33CCAA41.txt](cheats/D613DC6C33CCAA41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CB3172ED0C3BC646 (v1.0.6)
 

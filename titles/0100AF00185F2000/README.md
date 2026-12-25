@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `96217F63BE208AE3` | ? | 5 | [cheats/96217F63BE208AE3.txt](cheats/96217F63BE208AE3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 96217F63BE208AE3
 

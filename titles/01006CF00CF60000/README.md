@@ -7,7 +7,7 @@
 | `D3016FC0C0402DFB` | 1.1.0 | 6 | [cheats/D3016FC0C0402DFB.txt](cheats/D3016FC0C0402DFB.txt) |
 | `FC2D8E44186E60C3` | ? | 8 | [cheats/FC2D8E44186E60C3.txt](cheats/FC2D8E44186E60C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3016FC0C0402DFB (v1.1.0)
 

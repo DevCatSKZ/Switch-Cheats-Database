@@ -8,7 +8,7 @@
 | `85F9A8A560428AEA` | ? | 4 | [cheats/85F9A8A560428AEA.txt](cheats/85F9A8A560428AEA.txt) |
 | `F0CFD7525A606642` | ? | 10 | [cheats/F0CFD7525A606642.txt](cheats/F0CFD7525A606642.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5997FEF7E3BBB649
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D3EDFD79E805A50` | 1.2.0 | 3 | [cheats/5D3EDFD79E805A50.txt](cheats/5D3EDFD79E805A50.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D3EDFD79E805A50 (v1.2.0)
 

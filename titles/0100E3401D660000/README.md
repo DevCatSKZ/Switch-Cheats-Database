@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FDBEE885A65A2B92` | 1.0.0 | 90 | [cheats/FDBEE885A65A2B92.txt](cheats/FDBEE885A65A2B92.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FDBEE885A65A2B92 (v1.0.0)
 

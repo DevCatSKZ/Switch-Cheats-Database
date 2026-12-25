@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `71B007206E740458` | 1.0.2 | 7 | [cheats/71B007206E740458.txt](cheats/71B007206E740458.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 71B007206E740458 (v1.0.2)
 

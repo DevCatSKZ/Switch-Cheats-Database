@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `21BB89DE67757849` | ? | 7 | [cheats/21BB89DE67757849.txt](cheats/21BB89DE67757849.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 21BB89DE67757849
 

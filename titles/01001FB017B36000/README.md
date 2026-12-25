@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B2AA768E3A7B894D` | 1.0.2.0 | 9 | [cheats/B2AA768E3A7B894D.txt](cheats/B2AA768E3A7B894D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B2AA768E3A7B894D (v1.0.2.0)
 

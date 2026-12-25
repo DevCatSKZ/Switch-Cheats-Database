@@ -7,7 +7,7 @@
 | `20D6A4241790F0B8` | ? | 4 | [cheats/20D6A4241790F0B8.txt](cheats/20D6A4241790F0B8.txt) |
 | `9B2EEF81CE8723E7` | ? | 2 | [cheats/9B2EEF81CE8723E7.txt](cheats/9B2EEF81CE8723E7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20D6A4241790F0B8
 

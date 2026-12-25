@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16E367C68FA27E7D` | 2.0.22 | 27 | [cheats/16E367C68FA27E7D.txt](cheats/16E367C68FA27E7D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16E367C68FA27E7D (v2.0.22)
 

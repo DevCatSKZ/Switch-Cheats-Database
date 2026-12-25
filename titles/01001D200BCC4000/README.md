@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B3F0E741DBE41BF5` | 4.1.3 | 7 | [cheats/B3F0E741DBE41BF5.txt](cheats/B3F0E741DBE41BF5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3F0E741DBE41BF5 (v4.1.3)
 

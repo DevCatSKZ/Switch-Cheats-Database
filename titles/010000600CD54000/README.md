@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `78885A1CA987C04C` | 1.2.0 | 7 | [cheats/78885A1CA987C04C.txt](cheats/78885A1CA987C04C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 78885A1CA987C04C (v1.2.0)
 

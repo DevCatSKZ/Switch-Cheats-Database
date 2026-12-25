@@ -9,7 +9,7 @@
 | `A38595D6DD8F6F4F` | ? | 8 | [cheats/A38595D6DD8F6F4F.txt](cheats/A38595D6DD8F6F4F.txt) |
 | `ACA5799B4A322E4C` | ? | 12 | [cheats/ACA5799B4A322E4C.txt](cheats/ACA5799B4A322E4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 324EB3403DD14441
 

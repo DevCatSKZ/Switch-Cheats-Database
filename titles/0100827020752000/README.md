@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `73CDF3F819F95FA5` | 1.0.1 | 6 | [cheats/73CDF3F819F95FA5.txt](cheats/73CDF3F819F95FA5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 73CDF3F819F95FA5 (v1.0.1)
 

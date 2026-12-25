@@ -7,7 +7,7 @@
 | `5783A91C341B29E4` | ? | 6 | [cheats/5783A91C341B29E4.txt](cheats/5783A91C341B29E4.txt) |
 | `C6A4443809D9FA0A` | ? | 6 | [cheats/C6A4443809D9FA0A.txt](cheats/C6A4443809D9FA0A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5783A91C341B29E4
 

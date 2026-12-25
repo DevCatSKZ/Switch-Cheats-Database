@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13FD81A199D01431` | 1.0.3 | 4 | [cheats/13FD81A199D01431.txt](cheats/13FD81A199D01431.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13FD81A199D01431 (v1.0.3)
 

@@ -7,7 +7,7 @@
 | `3378B75A3DD2ADA9` | 1.0.3 | 19 | [cheats/3378B75A3DD2ADA9.txt](cheats/3378B75A3DD2ADA9.txt) |
 | `38A937BB6D6C8F3D` | ? | 3 | [cheats/38A937BB6D6C8F3D.txt](cheats/38A937BB6D6C8F3D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3378B75A3DD2ADA9 (v1.0.3)
 

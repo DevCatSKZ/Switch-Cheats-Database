@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `511C939D3EA8A74A` | 1.0.0 | 4 | [cheats/511C939D3EA8A74A.txt](cheats/511C939D3EA8A74A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 511C939D3EA8A74A (v1.0.0)
 

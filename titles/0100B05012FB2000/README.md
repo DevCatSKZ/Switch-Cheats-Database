@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `53EE95838A26CC41` | ? | 5 | [cheats/53EE95838A26CC41.txt](cheats/53EE95838A26CC41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53EE95838A26CC41
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DB92FB1A713C6B45` | 1.0.2 | 6 | [cheats/DB92FB1A713C6B45.txt](cheats/DB92FB1A713C6B45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DB92FB1A713C6B45 (v1.0.2)
 

@@ -12,7 +12,7 @@
 | `DFBC95E3F21EE632` | ? | 34 | [cheats/DFBC95E3F21EE632.txt](cheats/DFBC95E3F21EE632.txt) |
 | `E13BC924C62BD348` | ? | 36 | [cheats/E13BC924C62BD348.txt](cheats/E13BC924C62BD348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E90F0815B1F92A1 (v1.3.2)
 

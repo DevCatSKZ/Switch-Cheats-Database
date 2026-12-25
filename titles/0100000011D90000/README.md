@@ -13,7 +13,7 @@
 | `BC259F7EE8E79A49` | ? | 95 | [cheats/BC259F7EE8E79A49.txt](cheats/BC259F7EE8E79A49.txt) |
 | `D9E96FB92878E345` | ? | 590 | [cheats/D9E96FB92878E345.txt](cheats/D9E96FB92878E345.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A16802625E7826BF (v1.3.2)
 

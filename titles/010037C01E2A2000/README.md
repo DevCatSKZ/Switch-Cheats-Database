@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32E79F7A83531FFC` | 1.0.1 | 7 | [cheats/32E79F7A83531FFC.txt](cheats/32E79F7A83531FFC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32E79F7A83531FFC (v1.0.1)
 

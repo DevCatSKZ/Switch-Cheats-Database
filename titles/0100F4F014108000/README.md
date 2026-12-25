@@ -7,7 +7,7 @@
 | `2284DFB25F387719` | 1.0.1 | 101 | [cheats/2284DFB25F387719.txt](cheats/2284DFB25F387719.txt) |
 | `1C5E44622BA30D28` | ? | 2 | [cheats/1C5E44622BA30D28.txt](cheats/1C5E44622BA30D28.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2284DFB25F387719 (v1.0.1)
 

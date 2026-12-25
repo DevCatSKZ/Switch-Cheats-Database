@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `114F5A2D5FE04446` | 1.1.0 | 5 | [cheats/114F5A2D5FE04446.txt](cheats/114F5A2D5FE04446.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 114F5A2D5FE04446 (v1.1.0)
 

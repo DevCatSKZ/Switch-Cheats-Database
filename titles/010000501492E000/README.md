@@ -7,7 +7,7 @@
 | `C8A261F5EF9CCB88` | 1.1 | 1 | [cheats/C8A261F5EF9CCB88.txt](cheats/C8A261F5EF9CCB88.txt) |
 | `D43CC23791BFF3E4` | ? | 9 | [cheats/D43CC23791BFF3E4.txt](cheats/D43CC23791BFF3E4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C8A261F5EF9CCB88 (v1.1)
 

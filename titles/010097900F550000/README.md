@@ -7,7 +7,7 @@
 | `E43952D95F17FA48` | 1.0.3 | 15 | [cheats/E43952D95F17FA48.txt](cheats/E43952D95F17FA48.txt) |
 | `C9648B716EE09245` | ? | 2 | [cheats/C9648B716EE09245.txt](cheats/C9648B716EE09245.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E43952D95F17FA48 (v1.0.3)
 

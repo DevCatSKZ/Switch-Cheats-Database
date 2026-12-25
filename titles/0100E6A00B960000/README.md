@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1D20C4A989B37608` | 1.0.0 | 22 | [cheats/1D20C4A989B37608.txt](cheats/1D20C4A989B37608.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1D20C4A989B37608 (v1.0.0)
 

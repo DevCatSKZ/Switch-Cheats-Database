@@ -10,7 +10,7 @@
 | `6B314355D87E5A94` | ? | 27 | [cheats/6B314355D87E5A94.txt](cheats/6B314355D87E5A94.txt) |
 | `CB070811F435B5C0` | ? | 27 | [cheats/CB070811F435B5C0.txt](cheats/CB070811F435B5C0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 12794DC83616C76B
 

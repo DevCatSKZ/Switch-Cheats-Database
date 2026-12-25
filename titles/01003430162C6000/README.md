@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B469F8A055CC727` | 1.0.2 | 4 | [cheats/9B469F8A055CC727.txt](cheats/9B469F8A055CC727.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B469F8A055CC727 (v1.0.2)
 

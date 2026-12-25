@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6738915A3B98814F` | ? | 8 | [cheats/6738915A3B98814F.txt](cheats/6738915A3B98814F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6738915A3B98814F
 

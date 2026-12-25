@@ -7,7 +7,7 @@
 | `00828465529FEE46` | ? | 4 | [cheats/00828465529FEE46.txt](cheats/00828465529FEE46.txt) |
 | `8704D866D10EB543` | ? | 2 | [cheats/8704D866D10EB543.txt](cheats/8704D866D10EB543.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 00828465529FEE46
 

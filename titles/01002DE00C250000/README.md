@@ -11,7 +11,7 @@
 | `D76CDB57CA4E8A4C` | ? | 17 | [cheats/D76CDB57CA4E8A4C.txt](cheats/D76CDB57CA4E8A4C.txt) |
 | `FE06D69D28F8E34C` | ? | 10 | [cheats/FE06D69D28F8E34C.txt](cheats/FE06D69D28F8E34C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 31D92C875B1CCA41
 

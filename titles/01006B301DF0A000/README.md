@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2245AC8614E42C82` | ? | 6 | [cheats/2245AC8614E42C82.txt](cheats/2245AC8614E42C82.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2245AC8614E42C82
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `034886422B6F840B` | ? | 21 | [cheats/034886422B6F840B.txt](cheats/034886422B6F840B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 034886422B6F840B
 

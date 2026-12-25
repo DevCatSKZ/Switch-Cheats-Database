@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FE9DDB64D10BF747` | ? | 7 | [cheats/FE9DDB64D10BF747.txt](cheats/FE9DDB64D10BF747.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FE9DDB64D10BF747
 

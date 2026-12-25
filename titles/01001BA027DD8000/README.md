@@ -7,7 +7,7 @@
 | `368BB4DE662E07B5` | 1.3.0 | 9 | [cheats/368BB4DE662E07B5.txt](cheats/368BB4DE662E07B5.txt) |
 | `42C41D8402C49086` | 1.0.2 | 7 | [cheats/42C41D8402C49086.txt](cheats/42C41D8402C49086.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 368BB4DE662E07B5 (v1.3.0)
 

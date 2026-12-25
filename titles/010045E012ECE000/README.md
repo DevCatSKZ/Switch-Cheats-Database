@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BE65AF4DFE4A9941` | ? | 18 | [cheats/BE65AF4DFE4A9941.txt](cheats/BE65AF4DFE4A9941.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BE65AF4DFE4A9941
 

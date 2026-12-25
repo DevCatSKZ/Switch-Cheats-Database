@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1E5A8ACF2BC55652` | 1.0.14 | 9 | [cheats/1E5A8ACF2BC55652.txt](cheats/1E5A8ACF2BC55652.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1E5A8ACF2BC55652 (v1.0.14)
 

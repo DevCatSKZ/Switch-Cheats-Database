@@ -8,7 +8,7 @@
 | `1FF44387A22D39F8` | 1.0.6 | 19 | [cheats/1FF44387A22D39F8.txt](cheats/1FF44387A22D39F8.txt) |
 | `C7BD9BFC5F202073` | 1.0.3 | 23 | [cheats/C7BD9BFC5F202073.txt](cheats/C7BD9BFC5F202073.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5CBAF9E303664284 (v1.0.7)
 

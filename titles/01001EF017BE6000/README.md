@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D446B00CFA1EED5B` | 1.0.1 | 35 | [cheats/D446B00CFA1EED5B.txt](cheats/D446B00CFA1EED5B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D446B00CFA1EED5B (v1.0.1)
 

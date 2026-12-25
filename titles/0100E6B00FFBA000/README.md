@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EA5BA579F77A014A` | ? | 4 | [cheats/EA5BA579F77A014A.txt](cheats/EA5BA579F77A014A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EA5BA579F77A014A
 

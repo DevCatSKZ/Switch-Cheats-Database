@@ -8,7 +8,7 @@
 | `90B2CBD13A1F4249` | 1.0.3 | 5 | [cheats/90B2CBD13A1F4249.txt](cheats/90B2CBD13A1F4249.txt) |
 | `2E690A37BE3BB244` | ? | 1 | [cheats/2E690A37BE3BB244.txt](cheats/2E690A37BE3BB244.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 314920E043074742 (v1.1.0)
 

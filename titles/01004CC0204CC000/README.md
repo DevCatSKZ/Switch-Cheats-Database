@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `18830DFD5F6F23BA` | 1.0.0 | 13 | [cheats/18830DFD5F6F23BA.txt](cheats/18830DFD5F6F23BA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18830DFD5F6F23BA (v1.0.0)
 

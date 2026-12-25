@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E10CEB2C751F5183` | 1.0.0 | 2 | [cheats/E10CEB2C751F5183.txt](cheats/E10CEB2C751F5183.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E10CEB2C751F5183 (v1.0.0)
 

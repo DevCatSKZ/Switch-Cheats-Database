@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F936E043FB8C349` | 1.3.1 | 10 | [cheats/1F936E043FB8C349.txt](cheats/1F936E043FB8C349.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F936E043FB8C349 (v1.3.1)
 

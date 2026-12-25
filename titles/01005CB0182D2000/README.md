@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `43F6688604013F39` | ? | 10 | [cheats/43F6688604013F39.txt](cheats/43F6688604013F39.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43F6688604013F39
 

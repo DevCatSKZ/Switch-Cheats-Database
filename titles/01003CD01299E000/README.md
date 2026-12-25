@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `74C54F3670579C7A` | ? | 9 | [cheats/74C54F3670579C7A.txt](cheats/74C54F3670579C7A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 74C54F3670579C7A
 

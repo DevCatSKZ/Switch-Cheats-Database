@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `45396FCB2433872F` | ? | 5 | [cheats/45396FCB2433872F.txt](cheats/45396FCB2433872F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 45396FCB2433872F
 

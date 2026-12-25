@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `59F61F463D800891` | 2.4.762 | 1 | [cheats/59F61F463D800891.txt](cheats/59F61F463D800891.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 59F61F463D800891 (v2.4.762)
 

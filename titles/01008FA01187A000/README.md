@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D638F8CAD17CCA99` | ? | 7 | [cheats/D638F8CAD17CCA99.txt](cheats/D638F8CAD17CCA99.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D638F8CAD17CCA99
 

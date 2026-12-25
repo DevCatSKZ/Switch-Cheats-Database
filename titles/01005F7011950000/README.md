@@ -8,7 +8,7 @@
 | `BF34BBC69AB7C936` | ? | 6 | [cheats/BF34BBC69AB7C936.txt](cheats/BF34BBC69AB7C936.txt) |
 | `EDEF023BA60C527F` | ? | 5 | [cheats/EDEF023BA60C527F.txt](cheats/EDEF023BA60C527F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A5E278A9102D445
 

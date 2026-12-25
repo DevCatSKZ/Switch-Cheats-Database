@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C344D05E28A9063C` | 4.2.0n | 4 | [cheats/C344D05E28A9063C.txt](cheats/C344D05E28A9063C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C344D05E28A9063C (v4.2.0n)
 

@@ -7,7 +7,7 @@
 | `4B159F0F7A360669` | 1.0.1 | 54 | [cheats/4B159F0F7A360669.txt](cheats/4B159F0F7A360669.txt) |
 | `ED2026B20685971F` | ? | 5 | [cheats/ED2026B20685971F.txt](cheats/ED2026B20685971F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B159F0F7A360669 (v1.0.1)
 

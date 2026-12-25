@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FEFE79A36161F553` | ? | 6 | [cheats/FEFE79A36161F553.txt](cheats/FEFE79A36161F553.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FEFE79A36161F553
 

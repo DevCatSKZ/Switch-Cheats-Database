@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F07A9720693BE506` | 1.0.2 | 6 | [cheats/F07A9720693BE506.txt](cheats/F07A9720693BE506.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F07A9720693BE506 (v1.0.2)
 

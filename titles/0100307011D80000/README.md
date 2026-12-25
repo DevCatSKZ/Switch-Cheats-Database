@@ -7,7 +7,7 @@
 | `0061513A543E48DB` | ? | 16 | [cheats/0061513A543E48DB.txt](cheats/0061513A543E48DB.txt) |
 | `B766E8AD3284AB9C` | ? | 16 | [cheats/B766E8AD3284AB9C.txt](cheats/B766E8AD3284AB9C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0061513A543E48DB
 

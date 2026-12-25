@@ -14,7 +14,7 @@
 | `B6BE4A6B83D4F237` | ? | 317 | [cheats/B6BE4A6B83D4F237.txt](cheats/B6BE4A6B83D4F237.txt) |
 | `B76CD24AF02ACEA2` | ? | 157 | [cheats/B76CD24AF02ACEA2.txt](cheats/B76CD24AF02ACEA2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82D187FE9EF9BE92 (v2.2.1)
 

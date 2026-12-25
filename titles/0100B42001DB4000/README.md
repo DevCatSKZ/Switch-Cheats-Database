@@ -7,7 +7,7 @@
 | `A45E6532566B6592` | 1.0.2 | 12 | [cheats/A45E6532566B6592.txt](cheats/A45E6532566B6592.txt) |
 | `1E7696EE3BF2324E` | ? | 4 | [cheats/1E7696EE3BF2324E.txt](cheats/1E7696EE3BF2324E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A45E6532566B6592 (v1.0.2)
 

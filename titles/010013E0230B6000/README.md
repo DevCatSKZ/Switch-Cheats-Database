@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DFC52F5BD9E4FF8F` | 1.1.1 | 5 | [cheats/DFC52F5BD9E4FF8F.txt](cheats/DFC52F5BD9E4FF8F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DFC52F5BD9E4FF8F (v1.1.1)
 

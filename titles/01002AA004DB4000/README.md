@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BDEE92E5EC9697C6` | 1.0.0 | 8 | [cheats/BDEE92E5EC9697C6.txt](cheats/BDEE92E5EC9697C6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BDEE92E5EC9697C6 (v1.0.0)
 

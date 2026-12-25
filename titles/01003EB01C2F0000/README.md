@@ -9,7 +9,7 @@
 | `0D28F064B3A5D030` | ? | 6 | [cheats/0D28F064B3A5D030.txt](cheats/0D28F064B3A5D030.txt) |
 | `FF46A0C56BAD0A32` | ? | 2 | [cheats/FF46A0C56BAD0A32.txt](cheats/FF46A0C56BAD0A32.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D152798E91A87AE7 (v3.2.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `36E284A99A85EF9F` | 2.00 | 11 | [cheats/36E284A99A85EF9F.txt](cheats/36E284A99A85EF9F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 36E284A99A85EF9F (v2.00)
 

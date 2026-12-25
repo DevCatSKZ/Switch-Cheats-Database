@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `500019A77D76C142` | ? | 3 | [cheats/500019A77D76C142.txt](cheats/500019A77D76C142.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 500019A77D76C142
 

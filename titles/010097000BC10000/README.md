@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FB4239AA962B429B` | 1.0.0 | 142 | [cheats/FB4239AA962B429B.txt](cheats/FB4239AA962B429B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB4239AA962B429B (v1.0.0)
 

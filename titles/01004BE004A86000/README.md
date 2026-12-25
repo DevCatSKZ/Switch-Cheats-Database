@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DC7EBF2D74AE270D` | ? | 6 | [cheats/DC7EBF2D74AE270D.txt](cheats/DC7EBF2D74AE270D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC7EBF2D74AE270D
 

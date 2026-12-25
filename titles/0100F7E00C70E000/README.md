@@ -10,7 +10,7 @@
 | `550F2E8B387B4520` | ? | 242 | [cheats/550F2E8B387B4520.txt](cheats/550F2E8B387B4520.txt) |
 | `F1AE192C465BD920` | ? | 141 | [cheats/F1AE192C465BD920.txt](cheats/F1AE192C465BD920.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C00FC37B0610FBD (v1.0.5)
 

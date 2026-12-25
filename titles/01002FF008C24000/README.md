@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B0A94A27A8EA158C` | 1.2.0 | 2 | [cheats/B0A94A27A8EA158C.txt](cheats/B0A94A27A8EA158C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0A94A27A8EA158C (v1.2.0)
 

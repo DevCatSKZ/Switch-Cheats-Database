@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E8E018BF25229EE3` | 1.0.0 | 4 | [cheats/E8E018BF25229EE3.txt](cheats/E8E018BF25229EE3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8E018BF25229EE3 (v1.0.0)
 

@@ -8,7 +8,7 @@
 | `842053A9E717FDC2` | ? | 1 | [cheats/842053A9E717FDC2.txt](cheats/842053A9E717FDC2.txt) |
 | `BB5609F056926AC3` | ? | 5 | [cheats/BB5609F056926AC3.txt](cheats/BB5609F056926AC3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 719BE27194D137DF
 

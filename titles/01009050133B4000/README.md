@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `432BCA17C1EEF64E` | ? | 8 | [cheats/432BCA17C1EEF64E.txt](cheats/432BCA17C1EEF64E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 432BCA17C1EEF64E
 

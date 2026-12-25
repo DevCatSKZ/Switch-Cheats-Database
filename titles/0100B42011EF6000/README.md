@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CC7695A3D8342841` | ? | 7 | [cheats/CC7695A3D8342841.txt](cheats/CC7695A3D8342841.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC7695A3D8342841
 

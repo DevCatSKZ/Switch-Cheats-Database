@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0E563A7FF32784EC` | 1.0.3 | 1 | [cheats/0E563A7FF32784EC.txt](cheats/0E563A7FF32784EC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0E563A7FF32784EC (v1.0.3)
 

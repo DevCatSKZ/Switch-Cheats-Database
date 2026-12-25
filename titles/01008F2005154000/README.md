@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DF15EDAAF603E00C` | 1.05 | 19 | [cheats/DF15EDAAF603E00C.txt](cheats/DF15EDAAF603E00C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DF15EDAAF603E00C (v1.05)
 

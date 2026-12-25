@@ -7,7 +7,7 @@
 | `CEEC669E42948B98` | 1.46 | 14 | [cheats/CEEC669E42948B98.txt](cheats/CEEC669E42948B98.txt) |
 | `BEC9C11A24000CF9` | ? | 17 | [cheats/BEC9C11A24000CF9.txt](cheats/BEC9C11A24000CF9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CEEC669E42948B98 (v1.46)
 

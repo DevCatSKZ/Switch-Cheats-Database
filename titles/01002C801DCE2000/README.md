@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `55872648A0FFCF71` | 1.0.0 | 3 | [cheats/55872648A0FFCF71.txt](cheats/55872648A0FFCF71.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 55872648A0FFCF71 (v1.0.0)
 

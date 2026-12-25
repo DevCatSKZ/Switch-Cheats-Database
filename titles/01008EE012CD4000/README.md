@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6426EB51F081AA45` | ? | 5 | [cheats/6426EB51F081AA45.txt](cheats/6426EB51F081AA45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6426EB51F081AA45
 

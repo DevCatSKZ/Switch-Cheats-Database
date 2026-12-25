@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DE9F681AED612147` | ? | 4 | [cheats/DE9F681AED612147.txt](cheats/DE9F681AED612147.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE9F681AED612147
 

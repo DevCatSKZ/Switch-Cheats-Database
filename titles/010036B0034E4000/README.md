@@ -7,7 +7,7 @@
 | `49A50A8BCFA6B036` | ? | 78 | [cheats/49A50A8BCFA6B036.txt](cheats/49A50A8BCFA6B036.txt) |
 | `9F13B69757666412` | ? | 95 | [cheats/9F13B69757666412.txt](cheats/9F13B69757666412.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 49A50A8BCFA6B036
 

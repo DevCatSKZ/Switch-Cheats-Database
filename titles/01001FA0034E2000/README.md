@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9F751801449B6D7A` | 1.0.1 | 4 | [cheats/9F751801449B6D7A.txt](cheats/9F751801449B6D7A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9F751801449B6D7A (v1.0.1)
 

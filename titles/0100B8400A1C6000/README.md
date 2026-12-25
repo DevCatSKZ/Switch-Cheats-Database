@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A514B9687031515D` | 3.8.1 | 7 | [cheats/A514B9687031515D.txt](cheats/A514B9687031515D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A514B9687031515D (v3.8.1)
 

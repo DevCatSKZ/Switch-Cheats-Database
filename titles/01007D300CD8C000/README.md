@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4289643DF297D948` | ? | 28 | [cheats/4289643DF297D948.txt](cheats/4289643DF297D948.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4289643DF297D948
 

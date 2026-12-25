@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EAD94E2DCFCC990C` | ? | 1 | [cheats/EAD94E2DCFCC990C.txt](cheats/EAD94E2DCFCC990C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EAD94E2DCFCC990C
 

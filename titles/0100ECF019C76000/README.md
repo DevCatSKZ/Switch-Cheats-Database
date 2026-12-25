@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EAC912BD53550A3B` | 1.1 | 12 | [cheats/EAC912BD53550A3B.txt](cheats/EAC912BD53550A3B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EAC912BD53550A3B (v1.1)
 

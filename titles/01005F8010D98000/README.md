@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E1F19426D584D567` | ? | 6 | [cheats/E1F19426D584D567.txt](cheats/E1F19426D584D567.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E1F19426D584D567
 

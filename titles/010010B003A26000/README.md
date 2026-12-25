@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B43C9C3C416D344E` | 1.0.0 | 4 | [cheats/B43C9C3C416D344E.txt](cheats/B43C9C3C416D344E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B43C9C3C416D344E (v1.0.0)
 

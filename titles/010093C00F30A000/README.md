@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2F726D926695A220` | ? | 4 | [cheats/2F726D926695A220.txt](cheats/2F726D926695A220.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2F726D926695A220
 

@@ -7,7 +7,7 @@
 | `A49A739C07989244` | 1.0.1 | 28 | [cheats/A49A739C07989244.txt](cheats/A49A739C07989244.txt) |
 | `EADA9F7AD4D3BA41` | ? | 6 | [cheats/EADA9F7AD4D3BA41.txt](cheats/EADA9F7AD4D3BA41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A49A739C07989244 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CB29E9113A190FCE` | 1.0.1 | 56 | [cheats/CB29E9113A190FCE.txt](cheats/CB29E9113A190FCE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CB29E9113A190FCE (v1.0.1)
 

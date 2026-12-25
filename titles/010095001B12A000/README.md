@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B0C59204C5752FF6` | 1.0.25692 | 2 | [cheats/B0C59204C5752FF6.txt](cheats/B0C59204C5752FF6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0C59204C5752FF6 (v1.0.25692)
 

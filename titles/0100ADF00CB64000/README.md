@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `24620F1B3F64D649` | 1.0.0 | 4 | [cheats/24620F1B3F64D649.txt](cheats/24620F1B3F64D649.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 24620F1B3F64D649 (v1.0.0)
 

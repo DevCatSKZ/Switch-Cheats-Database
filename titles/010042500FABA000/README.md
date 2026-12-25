@@ -7,7 +7,7 @@
 | `3DE5D42478B9E64A` | ? | 2 | [cheats/3DE5D42478B9E64A.txt](cheats/3DE5D42478B9E64A.txt) |
 | `B2536FD5D496664F` | ? | 2 | [cheats/B2536FD5D496664F.txt](cheats/B2536FD5D496664F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3DE5D42478B9E64A
 

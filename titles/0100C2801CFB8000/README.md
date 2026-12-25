@@ -9,7 +9,7 @@
 | `B70D6561B718C8E0` | 1.0.3 | 19 | [cheats/B70D6561B718C8E0.txt](cheats/B70D6561B718C8E0.txt) |
 | `0C2E6A2CCC933EBF` | 1.0.2 | 18 | [cheats/0C2E6A2CCC933EBF.txt](cheats/0C2E6A2CCC933EBF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93E694F49029548F (v1.0.5)
 

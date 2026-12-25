@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CC45E98BFBEC91A8` | ? | 8 | [cheats/CC45E98BFBEC91A8.txt](cheats/CC45E98BFBEC91A8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC45E98BFBEC91A8
 

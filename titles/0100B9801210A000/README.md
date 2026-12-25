@@ -7,7 +7,7 @@
 | `126B87E1504877AE` | ? | 1 | [cheats/126B87E1504877AE.txt](cheats/126B87E1504877AE.txt) |
 | `CD9597EC83D0E348` | ? | 3 | [cheats/CD9597EC83D0E348.txt](cheats/CD9597EC83D0E348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 126B87E1504877AE
 

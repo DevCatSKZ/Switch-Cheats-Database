@@ -8,7 +8,7 @@
 | `2B18130BD191CAC5` | 1.0.6 | 48 | [cheats/2B18130BD191CAC5.txt](cheats/2B18130BD191CAC5.txt) |
 | `2AD8CC7892EBF9FA` | 1.0.4 | 63 | [cheats/2AD8CC7892EBF9FA.txt](cheats/2AD8CC7892EBF9FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8963A531FA7F27A5 (v1.0.7)
 

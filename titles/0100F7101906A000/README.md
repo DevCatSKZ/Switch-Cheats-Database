@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A7564F18B6824B5` | 1.0.0.6o | 3 | [cheats/4A7564F18B6824B5.txt](cheats/4A7564F18B6824B5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A7564F18B6824B5 (v1.0.0.6o)
 

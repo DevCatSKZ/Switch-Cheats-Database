@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A18D105404DA2C47` | ? | 1 | [cheats/A18D105404DA2C47.txt](cheats/A18D105404DA2C47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A18D105404DA2C47
 

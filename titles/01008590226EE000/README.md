@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AAE089E0E5B3B3EE` | 1.2.20 | 3 | [cheats/AAE089E0E5B3B3EE.txt](cheats/AAE089E0E5B3B3EE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AAE089E0E5B3B3EE (v1.2.20)
 

@@ -7,7 +7,7 @@
 | `D5C4846605153085` | 1.0.1 | 3 | [cheats/D5C4846605153085.txt](cheats/D5C4846605153085.txt) |
 | `7F9B15DB06C9B875` | ? | 9 | [cheats/7F9B15DB06C9B875.txt](cheats/7F9B15DB06C9B875.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D5C4846605153085 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `91E6239ACA62174F` | ? | 1 | [cheats/91E6239ACA62174F.txt](cheats/91E6239ACA62174F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 91E6239ACA62174F
 

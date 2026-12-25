@@ -7,7 +7,7 @@
 | `6000AF1CAD24F24B` | ? | 8 | [cheats/6000AF1CAD24F24B.txt](cheats/6000AF1CAD24F24B.txt) |
 | `A67D7D431B0ABA41` | ? | 13 | [cheats/A67D7D431B0ABA41.txt](cheats/A67D7D431B0ABA41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6000AF1CAD24F24B
 

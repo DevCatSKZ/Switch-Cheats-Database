@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DCAD50AEF4E03C48` | 1.0.0 | 31 | [cheats/DCAD50AEF4E03C48.txt](cheats/DCAD50AEF4E03C48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DCAD50AEF4E03C48 (v1.0.0)
 

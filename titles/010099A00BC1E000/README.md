@@ -7,7 +7,7 @@
 | `82C2A04A21D3E0B8` | 1.0.2 | 123 | [cheats/82C2A04A21D3E0B8.txt](cheats/82C2A04A21D3E0B8.txt) |
 | `8CEAF0D2AE48A935` | ? | 127 | [cheats/8CEAF0D2AE48A935.txt](cheats/8CEAF0D2AE48A935.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82C2A04A21D3E0B8 (v1.0.2)
 

@@ -8,7 +8,7 @@
 | `C8F7A25E31377144` | ? | 28 | [cheats/C8F7A25E31377144.txt](cheats/C8F7A25E31377144.txt) |
 | `DA78949BB4161F40` | ? | 14 | [cheats/DA78949BB4161F40.txt](cheats/DA78949BB4161F40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C949E2576F532C43 (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `00828465529FEE46` | ? | 5 | [cheats/00828465529FEE46.txt](cheats/00828465529FEE46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 00828465529FEE46
 

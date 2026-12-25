@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `93A84D948C179001` | 1.0.0 | 34 | [cheats/93A84D948C179001.txt](cheats/93A84D948C179001.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93A84D948C179001 (v1.0.0)
 

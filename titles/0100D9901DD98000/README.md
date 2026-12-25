@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3329DC0B822F3C48` | 1.0 | 10 | [cheats/3329DC0B822F3C48.txt](cheats/3329DC0B822F3C48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3329DC0B822F3C48 (v1.0)
 

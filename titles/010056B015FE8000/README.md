@@ -8,7 +8,7 @@
 | `98397A1041989465` | 1.0.3 | 23 | [cheats/98397A1041989465.txt](cheats/98397A1041989465.txt) |
 | `E43525F22282A477` | 1.0.2 | 32 | [cheats/E43525F22282A477.txt](cheats/E43525F22282A477.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3C10EC35C5EF4C36 (v1.0.3)
 

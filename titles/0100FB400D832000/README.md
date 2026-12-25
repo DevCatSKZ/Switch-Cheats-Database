@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1131B24A070766C3` | ? | 2 | [cheats/1131B24A070766C3.txt](cheats/1131B24A070766C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1131B24A070766C3
 

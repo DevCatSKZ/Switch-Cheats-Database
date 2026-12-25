@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4620F3BB04D55348` | ? | 5 | [cheats/4620F3BB04D55348.txt](cheats/4620F3BB04D55348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4620F3BB04D55348
 

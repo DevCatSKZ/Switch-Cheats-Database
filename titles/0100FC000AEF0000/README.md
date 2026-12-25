@@ -7,7 +7,7 @@
 | `62F7F1E54F9353F8` | 1.2.0 | 5 | [cheats/62F7F1E54F9353F8.txt](cheats/62F7F1E54F9353F8.txt) |
 | `0EC417630F5C7A35` | ? | 5 | [cheats/0EC417630F5C7A35.txt](cheats/0EC417630F5C7A35.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 62F7F1E54F9353F8 (v1.2.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A757CC723F059240` | ? | 13 | [cheats/A757CC723F059240.txt](cheats/A757CC723F059240.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A757CC723F059240
 

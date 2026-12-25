@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `75207F46BBD4DD88` | 1.0.0 | 10 | [cheats/75207F46BBD4DD88.txt](cheats/75207F46BBD4DD88.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 75207F46BBD4DD88 (v1.0.0)
 

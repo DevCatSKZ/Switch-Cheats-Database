@@ -7,7 +7,7 @@
 | `2AE8719F2962C94E` | 2.0.24.267 | 14 | [cheats/2AE8719F2962C94E.txt](cheats/2AE8719F2962C94E.txt) |
 | `27901A8FE21DFF42` | ? | 6 | [cheats/27901A8FE21DFF42.txt](cheats/27901A8FE21DFF42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AE8719F2962C94E (v2.0.24.267)
 

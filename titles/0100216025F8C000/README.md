@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0A48F84C66806A05` | 1.0.1 | 17 | [cheats/0A48F84C66806A05.txt](cheats/0A48F84C66806A05.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A48F84C66806A05 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AFE32BEDBD98F691` | ? | 2 | [cheats/AFE32BEDBD98F691.txt](cheats/AFE32BEDBD98F691.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AFE32BEDBD98F691
 

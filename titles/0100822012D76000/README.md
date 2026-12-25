@@ -7,7 +7,7 @@
 | `E0C62608B361B344` | 1.4.0 | 5 | [cheats/E0C62608B361B344.txt](cheats/E0C62608B361B344.txt) |
 | `758C4FC2ED63CD43` | 1.0.1 | 12 | [cheats/758C4FC2ED63CD43.txt](cheats/758C4FC2ED63CD43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0C62608B361B344 (v1.4.0)
 

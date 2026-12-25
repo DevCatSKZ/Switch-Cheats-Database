@@ -7,7 +7,7 @@
 | `258D8BA560CFA34C` | 1.0.1 | 10 | [cheats/258D8BA560CFA34C.txt](cheats/258D8BA560CFA34C.txt) |
 | `010BCEE657EAFEDF` | ? | 35 | [cheats/010BCEE657EAFEDF.txt](cheats/010BCEE657EAFEDF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 258D8BA560CFA34C (v1.0.1)
 

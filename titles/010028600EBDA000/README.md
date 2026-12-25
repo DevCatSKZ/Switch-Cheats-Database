@@ -8,7 +8,7 @@
 | `891687F016A18F17` | 1.1.0 | 42 | [cheats/891687F016A18F17.txt](cheats/891687F016A18F17.txt) |
 | `9F7EFC2FB9653E5C` | ? | 127 | [cheats/9F7EFC2FB9653E5C.txt](cheats/9F7EFC2FB9653E5C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 635FE25C7CB69847 (v1.2.2)
 

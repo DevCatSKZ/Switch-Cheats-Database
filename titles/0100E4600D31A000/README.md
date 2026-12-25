@@ -7,7 +7,7 @@
 | `07EBE02BA4050BFC` | 1.0.4 | 6 | [cheats/07EBE02BA4050BFC.txt](cheats/07EBE02BA4050BFC.txt) |
 | `59D3AEC4B3C1F9C6` | ? | 4 | [cheats/59D3AEC4B3C1F9C6.txt](cheats/59D3AEC4B3C1F9C6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 07EBE02BA4050BFC (v1.0.4)
 

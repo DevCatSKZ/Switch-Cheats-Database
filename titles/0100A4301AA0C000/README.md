@@ -7,7 +7,7 @@
 | `3F60F1F5C6195FF4` | ? | 2 | [cheats/3F60F1F5C6195FF4.txt](cheats/3F60F1F5C6195FF4.txt) |
 | `9E762F59BA61292A` | ? | 2 | [cheats/9E762F59BA61292A.txt](cheats/9E762F59BA61292A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3F60F1F5C6195FF4
 

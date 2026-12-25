@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DE4B774C87860847` | 1.0.3 | 7 | [cheats/DE4B774C87860847.txt](cheats/DE4B774C87860847.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE4B774C87860847 (v1.0.3)
 

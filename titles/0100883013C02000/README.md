@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4EBE7F075346A64E` | ? | 12 | [cheats/4EBE7F075346A64E.txt](cheats/4EBE7F075346A64E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4EBE7F075346A64E
 

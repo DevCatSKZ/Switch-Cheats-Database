@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A71EC0B9FF4F54CB` | 1.0.0 | 16 | [cheats/A71EC0B9FF4F54CB.txt](cheats/A71EC0B9FF4F54CB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A71EC0B9FF4F54CB (v1.0.0)
 

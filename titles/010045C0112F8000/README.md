@@ -7,7 +7,7 @@
 | `5E8316D212D6D7BD` | 1.0.1 | 2 | [cheats/5E8316D212D6D7BD.txt](cheats/5E8316D212D6D7BD.txt) |
 | `CDE75C3CF8E3E50D` | ? | 2 | [cheats/CDE75C3CF8E3E50D.txt](cheats/CDE75C3CF8E3E50D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5E8316D212D6D7BD (v1.0.1)
 

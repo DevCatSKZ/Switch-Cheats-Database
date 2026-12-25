@@ -7,7 +7,7 @@
 | `13FA46E424B80EA3` | 1.0.2 | 8 | [cheats/13FA46E424B80EA3.txt](cheats/13FA46E424B80EA3.txt) |
 | `CBB1A5CCEB75C544` | ? | 15 | [cheats/CBB1A5CCEB75C544.txt](cheats/CBB1A5CCEB75C544.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13FA46E424B80EA3 (v1.0.2)
 

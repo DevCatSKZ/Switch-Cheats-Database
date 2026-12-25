@@ -8,7 +8,7 @@
 | `5D82D7F60D6DED46` | ? | 6 | [cheats/5D82D7F60D6DED46.txt](cheats/5D82D7F60D6DED46.txt) |
 | `CB946F6AE634F5F9` | ? | 2 | [cheats/CB946F6AE634F5F9.txt](cheats/CB946F6AE634F5F9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5CB8F3E19852F4C1
 

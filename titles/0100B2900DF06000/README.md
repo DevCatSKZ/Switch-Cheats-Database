@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46E1B5C89A40D85E` | ? | 3 | [cheats/46E1B5C89A40D85E.txt](cheats/46E1B5C89A40D85E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46E1B5C89A40D85E
 

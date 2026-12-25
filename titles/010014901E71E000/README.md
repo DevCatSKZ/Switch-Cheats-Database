@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D186FC8C3759FBDE` | 1.0.1 | 4 | [cheats/D186FC8C3759FBDE.txt](cheats/D186FC8C3759FBDE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D186FC8C3759FBDE (v1.0.1)
 

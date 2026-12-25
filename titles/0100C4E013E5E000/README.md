@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5B67EF657677FD66` | 1.1.0 | 5 | [cheats/5B67EF657677FD66.txt](cheats/5B67EF657677FD66.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5B67EF657677FD66 (v1.1.0)
 

@@ -8,7 +8,7 @@
 | `BCF9E2E74E23F1A0` | ? | 18 | [cheats/BCF9E2E74E23F1A0.txt](cheats/BCF9E2E74E23F1A0.txt) |
 | `DB2FC96B02533E45` | ? | 14 | [cheats/DB2FC96B02533E45.txt](cheats/DB2FC96B02533E45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 05F4E2661B7618B9 (v1.0.3)
 

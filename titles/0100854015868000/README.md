@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5E0C4D84FC20AA7E` | ? | 4 | [cheats/5E0C4D84FC20AA7E.txt](cheats/5E0C4D84FC20AA7E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5E0C4D84FC20AA7E
 

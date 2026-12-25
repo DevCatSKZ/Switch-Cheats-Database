@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E21EAE8CB8581043` | ? | 1 | [cheats/E21EAE8CB8581043.txt](cheats/E21EAE8CB8581043.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E21EAE8CB8581043
 

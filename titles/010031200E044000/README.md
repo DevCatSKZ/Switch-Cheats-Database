@@ -12,7 +12,7 @@
 | `C3C6A6DC345FE046` | ? | 40 | [cheats/C3C6A6DC345FE046.txt](cheats/C3C6A6DC345FE046.txt) |
 | `DB0700010FEE8447` | ? | 2 | [cheats/DB0700010FEE8447.txt](cheats/DB0700010FEE8447.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E9E54A353A61742 (v1.0.14)
 

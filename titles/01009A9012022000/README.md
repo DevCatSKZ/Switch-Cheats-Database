@@ -11,7 +11,7 @@
 | `D539FA1D45BE2D76` | ? | 10 | [cheats/D539FA1D45BE2D76.txt](cheats/D539FA1D45BE2D76.txt) |
 | `DD026564E85D710B` | ? | 9 | [cheats/DD026564E85D710B.txt](cheats/DD026564E85D710B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2979457A5785216 (v1.0.7)
 

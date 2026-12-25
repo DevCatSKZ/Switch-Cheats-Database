@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E66D62EF6A31E46` | ? | 11 | [cheats/8E66D62EF6A31E46.txt](cheats/8E66D62EF6A31E46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E66D62EF6A31E46
 

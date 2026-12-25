@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E196B85FACC2B662` | 1.2.29036 | 9 | [cheats/E196B85FACC2B662.txt](cheats/E196B85FACC2B662.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E196B85FACC2B662 (v1.2.29036)
 

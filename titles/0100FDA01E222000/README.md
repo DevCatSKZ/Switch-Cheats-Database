@@ -8,7 +8,7 @@
 | `EC51E066C8494338` | 1.0.1 | 24 | [cheats/EC51E066C8494338.txt](cheats/EC51E066C8494338.txt) |
 | `5CC0559D7D4B6C62` | ? | 24 | [cheats/5CC0559D7D4B6C62.txt](cheats/5CC0559D7D4B6C62.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 12F5C6CE3C66DB3E (v1.0.1)
 

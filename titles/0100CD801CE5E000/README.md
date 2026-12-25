@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A00BBCCABA55555E` | ? | 1 | [cheats/A00BBCCABA55555E.txt](cheats/A00BBCCABA55555E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A00BBCCABA55555E
 

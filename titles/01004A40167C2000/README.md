@@ -7,7 +7,7 @@
 | `9BED1358D3166D88` | 1.0.1 | 8 | [cheats/9BED1358D3166D88.txt](cheats/9BED1358D3166D88.txt) |
 | `905749621EAF1B75` | ? | 14 | [cheats/905749621EAF1B75.txt](cheats/905749621EAF1B75.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9BED1358D3166D88 (v1.0.1)
 

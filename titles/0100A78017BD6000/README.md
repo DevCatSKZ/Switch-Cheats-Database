@@ -10,7 +10,7 @@
 | `EEBAFA68C0986BE8` | ? | 15 | [cheats/EEBAFA68C0986BE8.txt](cheats/EEBAFA68C0986BE8.txt) |
 | `FD516BAA1C4B0B6C` | ? | 19 | [cheats/FD516BAA1C4B0B6C.txt](cheats/FD516BAA1C4B0B6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 64D6B65890532FA4
 

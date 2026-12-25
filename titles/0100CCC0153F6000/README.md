@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `995105D3E4E6C234` | ? | 16 | [cheats/995105D3E4E6C234.txt](cheats/995105D3E4E6C234.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 995105D3E4E6C234
 

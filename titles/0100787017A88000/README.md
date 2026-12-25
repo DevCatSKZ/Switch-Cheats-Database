@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FB6491DF0EB9CC80` | ? | 18 | [cheats/FB6491DF0EB9CC80.txt](cheats/FB6491DF0EB9CC80.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB6491DF0EB9CC80
 

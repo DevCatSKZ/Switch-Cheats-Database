@@ -7,7 +7,7 @@
 | `7A7C634CDAFE7D42` | 1.0.7 | 2 | [cheats/7A7C634CDAFE7D42.txt](cheats/7A7C634CDAFE7D42.txt) |
 | `B07176CEB2483F4C` | ? | 9 | [cheats/B07176CEB2483F4C.txt](cheats/B07176CEB2483F4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A7C634CDAFE7D42 (v1.0.7)
 

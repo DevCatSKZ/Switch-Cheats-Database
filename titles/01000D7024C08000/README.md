@@ -7,7 +7,7 @@
 | `A593D9067CF9724F` | 1.0.5 | 29 | [cheats/A593D9067CF9724F.txt](cheats/A593D9067CF9724F.txt) |
 | `DD5FDF9DF06016E1` | 1.0.3 | 28 | [cheats/DD5FDF9DF06016E1.txt](cheats/DD5FDF9DF06016E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A593D9067CF9724F (v1.0.5)
 

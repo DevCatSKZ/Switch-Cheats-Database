@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D87978EDACBCE01D` | ? | 10 | [cheats/D87978EDACBCE01D.txt](cheats/D87978EDACBCE01D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D87978EDACBCE01D
 

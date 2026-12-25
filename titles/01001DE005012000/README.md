@@ -7,7 +7,7 @@
 | `B01D8EA969DC1CCC` | 1.0.2 | 13 | [cheats/B01D8EA969DC1CCC.txt](cheats/B01D8EA969DC1CCC.txt) |
 | `4AB92853F8551341` | ? | 13 | [cheats/4AB92853F8551341.txt](cheats/4AB92853F8551341.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B01D8EA969DC1CCC (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `662AEB56A9F4794C` | 1.0.0 | 5 | [cheats/662AEB56A9F4794C.txt](cheats/662AEB56A9F4794C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 662AEB56A9F4794C (v1.0.0)
 

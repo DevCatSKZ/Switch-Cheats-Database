@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0D5D07181F8BE84C` | 1.0.0 | 31 | [cheats/0D5D07181F8BE84C.txt](cheats/0D5D07181F8BE84C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0D5D07181F8BE84C (v1.0.0)
 

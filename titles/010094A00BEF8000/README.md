@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `18D0D1ABA92C624D` | ? | 3 | [cheats/18D0D1ABA92C624D.txt](cheats/18D0D1ABA92C624D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18D0D1ABA92C624D
 

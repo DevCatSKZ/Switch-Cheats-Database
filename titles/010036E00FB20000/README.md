@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1DA748FC9499882F` | 1.0.0 | 5 | [cheats/1DA748FC9499882F.txt](cheats/1DA748FC9499882F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1DA748FC9499882F (v1.0.0)
 

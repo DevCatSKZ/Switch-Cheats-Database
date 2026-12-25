@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `511BC60C29430DF6` | 1.0.1 | 9 | [cheats/511BC60C29430DF6.txt](cheats/511BC60C29430DF6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 511BC60C29430DF6 (v1.0.1)
 

@@ -9,7 +9,7 @@
 | `73C6EAE859FA7E4E` | ? | 39 | [cheats/73C6EAE859FA7E4E.txt](cheats/73C6EAE859FA7E4E.txt) |
 | `FADAEE1D7EE0EA4D` | ? | 36 | [cheats/FADAEE1D7EE0EA4D.txt](cheats/FADAEE1D7EE0EA4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 336F358E7FC6374E (v9.0.0)
 

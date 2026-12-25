@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `55EE3667931F2A4E` | ? | 8 | [cheats/55EE3667931F2A4E.txt](cheats/55EE3667931F2A4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 55EE3667931F2A4E
 

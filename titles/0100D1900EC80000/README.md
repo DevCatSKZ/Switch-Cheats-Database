@@ -14,7 +14,7 @@
 | `C903ABD00F428B59` | ? | 18 | [cheats/C903ABD00F428B59.txt](cheats/C903ABD00F428B59.txt) |
 | `EAE04EDB51679145` | ? | 30 | [cheats/EAE04EDB51679145.txt](cheats/EAE04EDB51679145.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6BAE122EA063FFEB (v1.0.8)
 

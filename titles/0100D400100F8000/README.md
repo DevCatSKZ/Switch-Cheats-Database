@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3567E82C6981424D` | 1.0.0 | 3 | [cheats/3567E82C6981424D.txt](cheats/3567E82C6981424D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3567E82C6981424D (v1.0.0)
 

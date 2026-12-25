@@ -8,7 +8,7 @@
 | `38D626C5EEA3DD09` | ? | 6 | [cheats/38D626C5EEA3DD09.txt](cheats/38D626C5EEA3DD09.txt) |
 | `630070D6DE4EC72F` | ? | 4 | [cheats/630070D6DE4EC72F.txt](cheats/630070D6DE4EC72F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 853D0E5ED2EEBA7D (v1.0.4)
 

@@ -7,7 +7,7 @@
 | `1F7D8734CEB66148` | ? | 2 | [cheats/1F7D8734CEB66148.txt](cheats/1F7D8734CEB66148.txt) |
 | `62DC4BF18520B348` | ? | 1 | [cheats/62DC4BF18520B348.txt](cheats/62DC4BF18520B348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F7D8734CEB66148
 

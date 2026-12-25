@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F4DB705AA11D45F3` | 1.0.2 | 30 | [cheats/F4DB705AA11D45F3.txt](cheats/F4DB705AA11D45F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F4DB705AA11D45F3 (v1.0.2)
 

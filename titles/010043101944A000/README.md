@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0E43129DC9CCB9E0` | 1.0.0 | 29 | [cheats/0E43129DC9CCB9E0.txt](cheats/0E43129DC9CCB9E0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0E43129DC9CCB9E0 (v1.0.0)
 

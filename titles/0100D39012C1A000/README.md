@@ -17,7 +17,7 @@
 | `B0EB849CFE10CEFC` | ? | 10 | [cheats/B0EB849CFE10CEFC.txt](cheats/B0EB849CFE10CEFC.txt) |
 | `D8CA15C9D1688E1E` | ? | 2 | [cheats/D8CA15C9D1688E1E.txt](cheats/D8CA15C9D1688E1E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 34A7473ABF0EFCCC (v1.9.0)
 

@@ -8,7 +8,7 @@
 | `1719AABFA5EAE42B` | 1.0.4 | 222 | [cheats/1719AABFA5EAE42B.txt](cheats/1719AABFA5EAE42B.txt) |
 | `0237ABE1EE27DA42` | ? | 106 | [cheats/0237ABE1EE27DA42.txt](cheats/0237ABE1EE27DA42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 191270F5ED4DB907 (v1.1.0)
 

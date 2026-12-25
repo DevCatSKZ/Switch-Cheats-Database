@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95548FABBCA7A4F7` | ? | 32 | [cheats/95548FABBCA7A4F7.txt](cheats/95548FABBCA7A4F7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95548FABBCA7A4F7
 

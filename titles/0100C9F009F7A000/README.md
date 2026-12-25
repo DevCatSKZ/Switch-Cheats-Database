@@ -7,7 +7,7 @@
 | `56246A89466A791B` | 1.0.2 | 34 | [cheats/56246A89466A791B.txt](cheats/56246A89466A791B.txt) |
 | `72419A1325AE47DE` | ? | 6 | [cheats/72419A1325AE47DE.txt](cheats/72419A1325AE47DE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56246A89466A791B (v1.0.2)
 

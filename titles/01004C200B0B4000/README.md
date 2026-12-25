@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `772B6432411F3E4A` | ? | 2 | [cheats/772B6432411F3E4A.txt](cheats/772B6432411F3E4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 772B6432411F3E4A
 

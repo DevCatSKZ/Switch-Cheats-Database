@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5B2E5BD36B0A27BA` | 1.0.0 | 13 | [cheats/5B2E5BD36B0A27BA.txt](cheats/5B2E5BD36B0A27BA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5B2E5BD36B0A27BA (v1.0.0)
 

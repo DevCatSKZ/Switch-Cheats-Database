@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CBB6127B4F896EC5` | ? | 10 | [cheats/CBB6127B4F896EC5.txt](cheats/CBB6127B4F896EC5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CBB6127B4F896EC5
 

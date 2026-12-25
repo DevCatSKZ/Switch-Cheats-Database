@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `84F8723C0B2EDD8B` | 1.0.0 | 4 | [cheats/84F8723C0B2EDD8B.txt](cheats/84F8723C0B2EDD8B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84F8723C0B2EDD8B (v1.0.0)
 

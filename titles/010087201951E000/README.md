@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `53CCB179193DC7C3` | 1.1 | 1 | [cheats/53CCB179193DC7C3.txt](cheats/53CCB179193DC7C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53CCB179193DC7C3 (v1.1)
 

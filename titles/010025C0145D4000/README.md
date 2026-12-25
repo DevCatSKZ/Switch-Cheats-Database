@@ -8,7 +8,7 @@
 | `0FF5CF27929E07F9` | 1.12.0 | 16 | [cheats/0FF5CF27929E07F9.txt](cheats/0FF5CF27929E07F9.txt) |
 | `F898CCE9C3A291AF` | ? | 111 | [cheats/F898CCE9C3A291AF.txt](cheats/F898CCE9C3A291AF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0FCB7D1E6E4D1836 (v1.3.0)
 

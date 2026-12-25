@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `23F96033817361EA` | ? | 5 | [cheats/23F96033817361EA.txt](cheats/23F96033817361EA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 23F96033817361EA
 

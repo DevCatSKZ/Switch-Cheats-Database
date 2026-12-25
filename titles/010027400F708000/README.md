@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F83D8ADBBF69D48` | ? | 2 | [cheats/4F83D8ADBBF69D48.txt](cheats/4F83D8ADBBF69D48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F83D8ADBBF69D48
 

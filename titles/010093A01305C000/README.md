@@ -7,7 +7,7 @@
 | `2D10BE721F63E813` | ? | 3 | [cheats/2D10BE721F63E813.txt](cheats/2D10BE721F63E813.txt) |
 | `D95BAAADDE3908EF` | ? | 36 | [cheats/D95BAAADDE3908EF.txt](cheats/D95BAAADDE3908EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D10BE721F63E813
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5454F6FD2D27BD48` | 1.0.10.12 | 6 | [cheats/5454F6FD2D27BD48.txt](cheats/5454F6FD2D27BD48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5454F6FD2D27BD48 (v1.0.10.12)
 

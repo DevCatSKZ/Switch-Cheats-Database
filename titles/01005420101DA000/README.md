@@ -7,7 +7,7 @@
 | `134EC3D8BE75126F` | 1.0.1 | 33 | [cheats/134EC3D8BE75126F.txt](cheats/134EC3D8BE75126F.txt) |
 | `3FB33205C25D3436` | 1.0.0 | 17 | [cheats/3FB33205C25D3436.txt](cheats/3FB33205C25D3436.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 134EC3D8BE75126F (v1.0.1)
 

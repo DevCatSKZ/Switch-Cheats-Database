@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3C16607B927ECAE3` | 1.0.2 | 28 | [cheats/3C16607B927ECAE3.txt](cheats/3C16607B927ECAE3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3C16607B927ECAE3 (v1.0.2)
 

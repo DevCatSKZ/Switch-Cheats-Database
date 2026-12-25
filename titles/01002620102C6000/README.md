@@ -7,7 +7,7 @@
 | `7D1714279435589C` | 1.0.2 | 12 | [cheats/7D1714279435589C.txt](cheats/7D1714279435589C.txt) |
 | `3953274EF966B6B2` | ? | 2 | [cheats/3953274EF966B6B2.txt](cheats/3953274EF966B6B2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7D1714279435589C (v1.0.2)
 

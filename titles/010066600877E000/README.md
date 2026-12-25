@@ -7,7 +7,7 @@
 | `921CA58103B00781` | ? | 8 | [cheats/921CA58103B00781.txt](cheats/921CA58103B00781.txt) |
 | `C08EC938F6AEAA3D` | ? | 1 | [cheats/C08EC938F6AEAA3D.txt](cheats/C08EC938F6AEAA3D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 921CA58103B00781
 

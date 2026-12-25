@@ -7,7 +7,7 @@
 | `7735C8DD89D145F2` | 1.0.4 | 11 | [cheats/7735C8DD89D145F2.txt](cheats/7735C8DD89D145F2.txt) |
 | `A3E80F5FE073639D` | 1.0.2 | 30 | [cheats/A3E80F5FE073639D.txt](cheats/A3E80F5FE073639D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7735C8DD89D145F2 (v1.0.4)
 

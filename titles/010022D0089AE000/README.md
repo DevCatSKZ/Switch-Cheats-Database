@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5FC92359462FAD47` | 1.3.0 | 7 | [cheats/5FC92359462FAD47.txt](cheats/5FC92359462FAD47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5FC92359462FAD47 (v1.3.0)
 

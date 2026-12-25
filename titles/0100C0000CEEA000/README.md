@@ -7,7 +7,7 @@
 | `B52DFBC326B26E60` | 1.1.0 | 2 | [cheats/B52DFBC326B26E60.txt](cheats/B52DFBC326B26E60.txt) |
 | `AA45748622CF57C8` | ? | 53 | [cheats/AA45748622CF57C8.txt](cheats/AA45748622CF57C8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B52DFBC326B26E60 (v1.1.0)
 

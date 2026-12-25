@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `80A3291BD375A396` | 1.0.00 | 7 | [cheats/80A3291BD375A396.txt](cheats/80A3291BD375A396.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 80A3291BD375A396 (v1.0.00)
 

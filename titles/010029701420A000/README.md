@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C7CAE59F4A307241` | 1.4c | 13 | [cheats/C7CAE59F4A307241.txt](cheats/C7CAE59F4A307241.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C7CAE59F4A307241 (v1.4c)
 

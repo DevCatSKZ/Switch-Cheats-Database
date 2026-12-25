@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E72872287906F568` | ? | 3 | [cheats/E72872287906F568.txt](cheats/E72872287906F568.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E72872287906F568
 

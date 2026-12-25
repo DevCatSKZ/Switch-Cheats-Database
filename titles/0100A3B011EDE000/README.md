@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A6737F9CF9EEF0B` | ? | 16 | [cheats/6A6737F9CF9EEF0B.txt](cheats/6A6737F9CF9EEF0B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A6737F9CF9EEF0B
 

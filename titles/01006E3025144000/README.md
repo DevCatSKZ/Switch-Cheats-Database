@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `69115DF98357F107` | 1.6.0 | 9 | [cheats/69115DF98357F107.txt](cheats/69115DF98357F107.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 69115DF98357F107 (v1.6.0)
 

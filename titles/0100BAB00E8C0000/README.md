@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `06B9D4461DC8A442` | ? | 15 | [cheats/06B9D4461DC8A442.txt](cheats/06B9D4461DC8A442.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 06B9D4461DC8A442
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2206455C8DEBC1FD` | ? | 4 | [cheats/2206455C8DEBC1FD.txt](cheats/2206455C8DEBC1FD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2206455C8DEBC1FD
 

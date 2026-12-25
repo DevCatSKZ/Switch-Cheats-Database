@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `921240AC4565CA44` | ? | 12 | [cheats/921240AC4565CA44.txt](cheats/921240AC4565CA44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 921240AC4565CA44
 

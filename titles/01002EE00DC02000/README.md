@@ -8,7 +8,7 @@
 | `25F8FB4F9D1FAC9D` | ? | 1 | [cheats/25F8FB4F9D1FAC9D.txt](cheats/25F8FB4F9D1FAC9D.txt) |
 | `C501187900EBF465` | ? | 1 | [cheats/C501187900EBF465.txt](cheats/C501187900EBF465.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 126D0DE908B959FE
 

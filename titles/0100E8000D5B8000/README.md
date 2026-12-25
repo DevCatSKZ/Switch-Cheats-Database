@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `883F54C67475ABAE` | ? | 17 | [cheats/883F54C67475ABAE.txt](cheats/883F54C67475ABAE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 883F54C67475ABAE
 

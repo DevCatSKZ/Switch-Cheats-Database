@@ -10,7 +10,7 @@
 | `CDB9F2FC58064064` | ? | 16 | [cheats/CDB9F2FC58064064.txt](cheats/CDB9F2FC58064064.txt) |
 | `F8783CB2CB3BF79F` | ? | 7 | [cheats/F8783CB2CB3BF79F.txt](cheats/F8783CB2CB3BF79F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 45CE2B6625A35771 (v1.8.0)
 

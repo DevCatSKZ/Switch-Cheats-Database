@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `49B81BB7A4A30917` | 1.0.0 | 5 | [cheats/49B81BB7A4A30917.txt](cheats/49B81BB7A4A30917.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 49B81BB7A4A30917 (v1.0.0)
 

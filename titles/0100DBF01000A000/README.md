@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `74570FA2709ED714` | 1.0.0 | 7 | [cheats/74570FA2709ED714.txt](cheats/74570FA2709ED714.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 74570FA2709ED714 (v1.0.0)
 

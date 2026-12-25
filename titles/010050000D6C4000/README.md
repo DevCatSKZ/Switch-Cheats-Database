@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DD08D44D738CCA61` | ? | 1 | [cheats/DD08D44D738CCA61.txt](cheats/DD08D44D738CCA61.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD08D44D738CCA61
 

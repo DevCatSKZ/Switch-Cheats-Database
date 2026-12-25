@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9810773F69369BAD` | 1.0.2 | 6 | [cheats/9810773F69369BAD.txt](cheats/9810773F69369BAD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9810773F69369BAD (v1.0.2)
 

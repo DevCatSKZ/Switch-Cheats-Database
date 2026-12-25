@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DC11145D254619D2` | 1.0.1 | 12 | [cheats/DC11145D254619D2.txt](cheats/DC11145D254619D2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC11145D254619D2 (v1.0.1)
 

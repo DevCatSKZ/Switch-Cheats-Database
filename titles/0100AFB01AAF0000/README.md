@@ -7,7 +7,7 @@
 | `49F913818D086058` | 1.0.2 | 15 | [cheats/49F913818D086058.txt](cheats/49F913818D086058.txt) |
 | `15EC89022E517D43` | ? | 15 | [cheats/15EC89022E517D43.txt](cheats/15EC89022E517D43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 49F913818D086058 (v1.0.2)
 

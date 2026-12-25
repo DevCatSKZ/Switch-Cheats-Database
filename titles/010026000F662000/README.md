@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5160D10088BB2289` | ? | 6 | [cheats/5160D10088BB2289.txt](cheats/5160D10088BB2289.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5160D10088BB2289
 

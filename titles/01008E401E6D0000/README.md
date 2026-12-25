@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C124FFD193F533B4` | ? | 4 | [cheats/C124FFD193F533B4.txt](cheats/C124FFD193F533B4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C124FFD193F533B4
 

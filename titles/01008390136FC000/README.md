@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `81C77252A08B20AA` | ? | 1 | [cheats/81C77252A08B20AA.txt](cheats/81C77252A08B20AA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 81C77252A08B20AA
 

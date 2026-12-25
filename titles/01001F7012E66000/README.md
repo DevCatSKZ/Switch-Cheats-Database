@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16C46473EEAB2746` | 1.0.0 | 22 | [cheats/16C46473EEAB2746.txt](cheats/16C46473EEAB2746.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16C46473EEAB2746 (v1.0.0)
 

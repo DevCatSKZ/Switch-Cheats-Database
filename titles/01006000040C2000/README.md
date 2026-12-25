@@ -7,7 +7,7 @@
 | `44AE9FD12897C702` | 1.0.1 | 78 | [cheats/44AE9FD12897C702.txt](cheats/44AE9FD12897C702.txt) |
 | `7253A3BBE715D092` | ? | 4 | [cheats/7253A3BBE715D092.txt](cheats/7253A3BBE715D092.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 44AE9FD12897C702 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7C97F05AF9517DBC` | ? | 1 | [cheats/7C97F05AF9517DBC.txt](cheats/7C97F05AF9517DBC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C97F05AF9517DBC
 

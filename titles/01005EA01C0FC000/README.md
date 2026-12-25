@@ -10,7 +10,7 @@
 | `D91C67509C6AED8D` | 1.01 | 6 | [cheats/D91C67509C6AED8D.txt](cheats/D91C67509C6AED8D.txt) |
 | `29245E5BFA9BC355` | 1.00 | 11 | [cheats/29245E5BFA9BC355.txt](cheats/29245E5BFA9BC355.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C8CDBFD621A6B29B (v1.1.0)
 

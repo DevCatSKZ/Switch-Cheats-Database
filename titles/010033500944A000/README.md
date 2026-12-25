@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CD0578FFC3B7C72E` | ? | 5 | [cheats/CD0578FFC3B7C72E.txt](cheats/CD0578FFC3B7C72E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD0578FFC3B7C72E
 

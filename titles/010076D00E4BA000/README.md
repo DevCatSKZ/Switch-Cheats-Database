@@ -8,7 +8,7 @@
 | `A252FBF87059FD4E` | ? | 2 | [cheats/A252FBF87059FD4E.txt](cheats/A252FBF87059FD4E.txt) |
 | `EEFE1F0F04F5C348` | ? | 13 | [cheats/EEFE1F0F04F5C348.txt](cheats/EEFE1F0F04F5C348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E6A93D88F05CA346 (v1.1.0)
 

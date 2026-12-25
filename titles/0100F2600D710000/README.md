@@ -8,7 +8,7 @@
 | `8B5602A415099D59` | 1.1.0 | 4 | [cheats/8B5602A415099D59.txt](cheats/8B5602A415099D59.txt) |
 | `CC28259144A178C0` | ? | 4 | [cheats/CC28259144A178C0.txt](cheats/CC28259144A178C0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4CCD2F6D331DD104 (v1.3.0)
 

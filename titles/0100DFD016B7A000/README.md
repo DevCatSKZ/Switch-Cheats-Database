@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `872316DADD2D4D9D` | 1.0.2 | 37 | [cheats/872316DADD2D4D9D.txt](cheats/872316DADD2D4D9D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 872316DADD2D4D9D (v1.0.2)
 

@@ -7,7 +7,7 @@
 | `99AFEE8180CE93D8` | 1.18 | 77 | [cheats/99AFEE8180CE93D8.txt](cheats/99AFEE8180CE93D8.txt) |
 | `4405227E1C0B6483` | ? | 78 | [cheats/4405227E1C0B6483.txt](cheats/4405227E1C0B6483.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 99AFEE8180CE93D8 (v1.18)
 

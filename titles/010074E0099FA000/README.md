@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `00A4A69C29C73B42` | 1.1.0 | 18 | [cheats/00A4A69C29C73B42.txt](cheats/00A4A69C29C73B42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 00A4A69C29C73B42 (v1.1.0)
 

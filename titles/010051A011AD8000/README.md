@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A260850758DF224C` | ? | 2 | [cheats/A260850758DF224C.txt](cheats/A260850758DF224C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A260850758DF224C
 

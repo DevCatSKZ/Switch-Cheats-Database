@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EBDE239CB7780F58` | 1.0.0 | 2 | [cheats/EBDE239CB7780F58.txt](cheats/EBDE239CB7780F58.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EBDE239CB7780F58 (v1.0.0)
 

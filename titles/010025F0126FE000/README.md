@@ -9,7 +9,7 @@
 | `C569DC63AEBEDC86` | ? | 41 | [cheats/C569DC63AEBEDC86.txt](cheats/C569DC63AEBEDC86.txt) |
 | `CBCA93D536E0C141` | ? | 6 | [cheats/CBCA93D536E0C141.txt](cheats/CBCA93D536E0C141.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D0D456EE7DCF0FEE (v1.0.7)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FD65A23315EDEE86` | 1.0.0 | 8 | [cheats/FD65A23315EDEE86.txt](cheats/FD65A23315EDEE86.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FD65A23315EDEE86 (v1.0.0)
 

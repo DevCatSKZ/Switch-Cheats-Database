@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `34352D53E217BF88` | 1.0.1 | 6 | [cheats/34352D53E217BF88.txt](cheats/34352D53E217BF88.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 34352D53E217BF88 (v1.0.1)
 

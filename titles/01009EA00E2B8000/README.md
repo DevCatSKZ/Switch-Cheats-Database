@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13EF97853A0CAA46` | ? | 1 | [cheats/13EF97853A0CAA46.txt](cheats/13EF97853A0CAA46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13EF97853A0CAA46
 

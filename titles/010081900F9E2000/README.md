@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `122EBF9E18E9DB4B` | 1.0.0 | 21 | [cheats/122EBF9E18E9DB4B.txt](cheats/122EBF9E18E9DB4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 122EBF9E18E9DB4B (v1.0.0)
 

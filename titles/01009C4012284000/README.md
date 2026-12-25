@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4D330E2011155A4A` | ? | 3 | [cheats/4D330E2011155A4A.txt](cheats/4D330E2011155A4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4D330E2011155A4A
 

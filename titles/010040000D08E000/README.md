@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3AF9A4C3A016AFEB` | ? | 1 | [cheats/3AF9A4C3A016AFEB.txt](cheats/3AF9A4C3A016AFEB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AF9A4C3A016AFEB
 

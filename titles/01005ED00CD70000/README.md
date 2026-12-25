@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1D3380EE5CC8DC3A` | 1.2.8 | 7 | [cheats/1D3380EE5CC8DC3A.txt](cheats/1D3380EE5CC8DC3A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1D3380EE5CC8DC3A (v1.2.8)
 

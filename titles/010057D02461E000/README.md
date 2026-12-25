@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F3F5CF6D1B7BC106` | 7.2.1.0 | 55 | [cheats/F3F5CF6D1B7BC106.txt](cheats/F3F5CF6D1B7BC106.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F3F5CF6D1B7BC106 (v7.2.1.0)
 

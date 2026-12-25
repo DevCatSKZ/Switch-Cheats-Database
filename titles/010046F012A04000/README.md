@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A0B9997A5D7CA848` | ? | 3 | [cheats/A0B9997A5D7CA848.txt](cheats/A0B9997A5D7CA848.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A0B9997A5D7CA848
 

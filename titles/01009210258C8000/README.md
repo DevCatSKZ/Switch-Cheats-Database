@@ -8,7 +8,7 @@
 | `95455962847FD76F` | ? | 20 | [cheats/95455962847FD76F.txt](cheats/95455962847FD76F.txt) |
 | `F237D26CB977DCFA` | ? | 34 | [cheats/F237D26CB977DCFA.txt](cheats/F237D26CB977DCFA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8ED0EFE0D1534B12
 

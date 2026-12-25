@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `43FAFB81721A0943` | ? | 2 | [cheats/43FAFB81721A0943.txt](cheats/43FAFB81721A0943.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43FAFB81721A0943
 

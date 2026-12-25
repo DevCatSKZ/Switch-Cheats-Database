@@ -9,7 +9,7 @@
 | `1CB3C3D728EC4BC0` | ? | 5 | [cheats/1CB3C3D728EC4BC0.txt](cheats/1CB3C3D728EC4BC0.txt) |
 | `9E9B03D1FA193EDA` | ? | 3 | [cheats/9E9B03D1FA193EDA.txt](cheats/9E9B03D1FA193EDA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 957E1E19958A93F9 (v1.0.9)
 

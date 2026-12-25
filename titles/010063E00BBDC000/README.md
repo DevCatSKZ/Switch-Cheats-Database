@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C5B3B1882A5F3E47` | ? | 1 | [cheats/C5B3B1882A5F3E47.txt](cheats/C5B3B1882A5F3E47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C5B3B1882A5F3E47
 

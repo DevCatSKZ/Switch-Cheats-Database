@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `073A619A4A4C528D` | ? | 4 | [cheats/073A619A4A4C528D.txt](cheats/073A619A4A4C528D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 073A619A4A4C528D
 

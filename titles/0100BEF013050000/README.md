@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DEDE62934D90ED75` | ? | 6 | [cheats/DEDE62934D90ED75.txt](cheats/DEDE62934D90ED75.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DEDE62934D90ED75
 

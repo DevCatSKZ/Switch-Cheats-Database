@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5F8B4522E29FDB31` | 0.10.55 | 5 | [cheats/5F8B4522E29FDB31.txt](cheats/5F8B4522E29FDB31.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F8B4522E29FDB31 (v0.10.55)
 

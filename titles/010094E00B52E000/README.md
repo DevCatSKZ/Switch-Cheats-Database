@@ -7,7 +7,7 @@
 | `FDE56D0D80CF091D` | 1.0.1 | 6 | [cheats/FDE56D0D80CF091D.txt](cheats/FDE56D0D80CF091D.txt) |
 | `DEAB38CED1AC0D22` | ? | 2 | [cheats/DEAB38CED1AC0D22.txt](cheats/DEAB38CED1AC0D22.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FDE56D0D80CF091D (v1.0.1)
 

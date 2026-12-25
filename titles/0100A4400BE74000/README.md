@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BAC1309DDF75B14D` | 1.0.3 | 2 | [cheats/BAC1309DDF75B14D.txt](cheats/BAC1309DDF75B14D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BAC1309DDF75B14D (v1.0.3)
 

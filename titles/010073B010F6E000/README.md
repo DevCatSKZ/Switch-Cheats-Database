@@ -7,7 +7,7 @@
 | `0DADAD91306AD865` | ? | 7 | [cheats/0DADAD91306AD865.txt](cheats/0DADAD91306AD865.txt) |
 | `B4294CC08D3D1358` | ? | 5 | [cheats/B4294CC08D3D1358.txt](cheats/B4294CC08D3D1358.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0DADAD91306AD865
 

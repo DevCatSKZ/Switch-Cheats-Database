@@ -8,7 +8,7 @@
 | `9FB0716FC9AA2989` | 1.0.4.0 | 5 | [cheats/9FB0716FC9AA2989.txt](cheats/9FB0716FC9AA2989.txt) |
 | `B2C260297417212B` | 1.0.0.0 | 7 | [cheats/B2C260297417212B.txt](cheats/B2C260297417212B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD7A92B561FE1641 (v1.0.6.0)
 

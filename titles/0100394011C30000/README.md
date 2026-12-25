@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `064F1988133C54DB` | ? | 18 | [cheats/064F1988133C54DB.txt](cheats/064F1988133C54DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 064F1988133C54DB
 

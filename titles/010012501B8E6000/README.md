@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF78CEDD24B7CF8B` | 1.0.0 | 15 | [cheats/AF78CEDD24B7CF8B.txt](cheats/AF78CEDD24B7CF8B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF78CEDD24B7CF8B (v1.0.0)
 

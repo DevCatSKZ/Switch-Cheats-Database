@@ -11,7 +11,7 @@
 | `C6901CE5426C704A` | ? | 4 | [cheats/C6901CE5426C704A.txt](cheats/C6901CE5426C704A.txt) |
 | `FD65326219EC426C` | ? | 19 | [cheats/FD65326219EC426C.txt](cheats/FD65326219EC426C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EC593A5F9552100A (v1.10.0)
 

@@ -7,7 +7,7 @@
 | `BAD8504B110A21AE` | 2.20.8 | 10 | [cheats/BAD8504B110A21AE.txt](cheats/BAD8504B110A21AE.txt) |
 | `201D4B8DD0B8CF2D` | ? | 2 | [cheats/201D4B8DD0B8CF2D.txt](cheats/201D4B8DD0B8CF2D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BAD8504B110A21AE (v2.20.8)
 

@@ -8,7 +8,7 @@
 | `09B0D1846CC99974` | ? | 10 | [cheats/09B0D1846CC99974.txt](cheats/09B0D1846CC99974.txt) |
 | `FBE5462B68407E75` | ? | 14 | [cheats/FBE5462B68407E75.txt](cheats/FBE5462B68407E75.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 536E86A461401F9F (v1.1.0)
 

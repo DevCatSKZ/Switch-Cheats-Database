@@ -10,7 +10,7 @@
 | `14DA85FF27635C4C` | ? | 15 | [cheats/14DA85FF27635C4C.txt](cheats/14DA85FF27635C4C.txt) |
 | `7485DE7F25CB7CE7` | ? | 11 | [cheats/7485DE7F25CB7CE7.txt](cheats/7485DE7F25CB7CE7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5658CA0402D38EB7 (v1.43)
 

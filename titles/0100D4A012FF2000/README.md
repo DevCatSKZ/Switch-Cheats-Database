@@ -8,7 +8,7 @@
 | `54C0F3201802493B` | 1.3.110023 | 48 | [cheats/54C0F3201802493B.txt](cheats/54C0F3201802493B.txt) |
 | `10CC7B7F5A073094` | 1.2.107728 | 36 | [cheats/10CC7B7F5A073094.txt](cheats/10CC7B7F5A073094.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 55D0E71047A80B5B (v8.2.133665)
 

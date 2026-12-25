@@ -10,7 +10,7 @@
 | `5E42071600D2BF1D` | 1.0.1 | 83 | [cheats/5E42071600D2BF1D.txt](cheats/5E42071600D2BF1D.txt) |
 | `7FCAD279539DE183` | 1.0.0 | 140 | [cheats/7FCAD279539DE183.txt](cheats/7FCAD279539DE183.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AEE8F150DDA1B5A8 (v1.1.1)
 

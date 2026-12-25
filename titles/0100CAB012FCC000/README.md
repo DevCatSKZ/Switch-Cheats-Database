@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `73E570746ED6AA41` | ? | 13 | [cheats/73E570746ED6AA41.txt](cheats/73E570746ED6AA41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 73E570746ED6AA41
 

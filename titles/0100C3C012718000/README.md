@@ -9,7 +9,7 @@
 | `2CF52C8DA4468946` | ? | 24 | [cheats/2CF52C8DA4468946.txt](cheats/2CF52C8DA4468946.txt) |
 | `7263A54A1E58DD45` | ? | 20 | [cheats/7263A54A1E58DD45.txt](cheats/7263A54A1E58DD45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BB2DDA80E83D0B2F (v1.0.8)
 

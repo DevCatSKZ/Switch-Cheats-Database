@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A49A06662341B3F8` | 1.0.1 | 8 | [cheats/A49A06662341B3F8.txt](cheats/A49A06662341B3F8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A49A06662341B3F8 (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `8AFCBE6A930CD42E` | 1.0.3 | 109 | [cheats/8AFCBE6A930CD42E.txt](cheats/8AFCBE6A930CD42E.txt) |
 | `93A4BFB86BCA2C3D` | ? | 13 | [cheats/93A4BFB86BCA2C3D.txt](cheats/93A4BFB86BCA2C3D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8AFCBE6A930CD42E (v1.0.3)
 

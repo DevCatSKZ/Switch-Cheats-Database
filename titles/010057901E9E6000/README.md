@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0285EDA5021DECA1` | 1.0.0.356 | 15 | [cheats/0285EDA5021DECA1.txt](cheats/0285EDA5021DECA1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0285EDA5021DECA1 (v1.0.0.356)
 

@@ -7,7 +7,7 @@
 | `7A54FB69872AA45A` | 1.0.3 | 422 | [cheats/7A54FB69872AA45A.txt](cheats/7A54FB69872AA45A.txt) |
 | `ECB9198A78888080` | ? | 17 | [cheats/ECB9198A78888080.txt](cheats/ECB9198A78888080.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A54FB69872AA45A (v1.0.3)
 

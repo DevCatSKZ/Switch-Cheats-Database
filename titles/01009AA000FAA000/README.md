@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `03FD1524E17A841C` | 1.04 | 20 | [cheats/03FD1524E17A841C.txt](cheats/03FD1524E17A841C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03FD1524E17A841C (v1.04)
 

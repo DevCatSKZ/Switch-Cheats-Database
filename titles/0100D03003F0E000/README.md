@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F7893E37FC10C803` | 1.1.1 | 14 | [cheats/F7893E37FC10C803.txt](cheats/F7893E37FC10C803.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F7893E37FC10C803 (v1.1.1)
 

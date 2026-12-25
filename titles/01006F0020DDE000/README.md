@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CFF5119703DDD83F` | 1.0 | 7 | [cheats/CFF5119703DDD83F.txt](cheats/CFF5119703DDD83F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CFF5119703DDD83F (v1.0)
 

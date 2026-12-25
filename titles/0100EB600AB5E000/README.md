@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `42407EC9B931E646` | ? | 1 | [cheats/42407EC9B931E646.txt](cheats/42407EC9B931E646.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 42407EC9B931E646
 

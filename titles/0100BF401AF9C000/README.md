@@ -7,7 +7,7 @@
 | `4E8FC28D9BD4D10C` | 1.1.0 | 9 | [cheats/4E8FC28D9BD4D10C.txt](cheats/4E8FC28D9BD4D10C.txt) |
 | `08FBE5643C971B51` | 1.0.0 | 9 | [cheats/08FBE5643C971B51.txt](cheats/08FBE5643C971B51.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E8FC28D9BD4D10C (v1.1.0)
 

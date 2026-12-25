@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `613DA8DDCD6C1242` | 1.1.1 | 1 | [cheats/613DA8DDCD6C1242.txt](cheats/613DA8DDCD6C1242.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 613DA8DDCD6C1242 (v1.1.1)
 

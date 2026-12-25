@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0DF84BFE1556A443` | 1.0.1 | 31 | [cheats/0DF84BFE1556A443.txt](cheats/0DF84BFE1556A443.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0DF84BFE1556A443 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89B3007E82AE104A` | ? | 5 | [cheats/89B3007E82AE104A.txt](cheats/89B3007E82AE104A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89B3007E82AE104A
 

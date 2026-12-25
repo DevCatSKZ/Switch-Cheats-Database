@@ -7,7 +7,7 @@
 | `CE5A908F1736CB49` | ? | 2 | [cheats/CE5A908F1736CB49.txt](cheats/CE5A908F1736CB49.txt) |
 | `CFD9AB668979EA45` | ? | 6 | [cheats/CFD9AB668979EA45.txt](cheats/CFD9AB668979EA45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE5A908F1736CB49
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E4EDD119A02D5B79` | 1.2.1.2 | 5 | [cheats/E4EDD119A02D5B79.txt](cheats/E4EDD119A02D5B79.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E4EDD119A02D5B79 (v1.2.1.2)
 

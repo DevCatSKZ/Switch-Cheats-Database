@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7AA664ADA81CC54B` | 1.0.0 | 6 | [cheats/7AA664ADA81CC54B.txt](cheats/7AA664ADA81CC54B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7AA664ADA81CC54B (v1.0.0)
 

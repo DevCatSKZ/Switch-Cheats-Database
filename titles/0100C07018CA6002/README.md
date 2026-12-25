@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C6EF13A94E39D810` | 1.0.0 | 5 | [cheats/C6EF13A94E39D810.txt](cheats/C6EF13A94E39D810.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C6EF13A94E39D810 (v1.0.0)
 

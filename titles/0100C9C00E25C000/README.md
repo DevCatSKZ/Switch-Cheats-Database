@@ -8,7 +8,7 @@
 | `70617E8DAC74382A` | ? | 1 | [cheats/70617E8DAC74382A.txt](cheats/70617E8DAC74382A.txt) |
 | `A7F339F38EE6B26C` | ? | 13 | [cheats/A7F339F38EE6B26C.txt](cheats/A7F339F38EE6B26C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C83882F4352BC4D9 (v4.0.0)
 

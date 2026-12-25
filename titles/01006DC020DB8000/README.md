@@ -7,7 +7,7 @@
 | `41B31229F406CA14` | 1.0.6 | 20 | [cheats/41B31229F406CA14.txt](cheats/41B31229F406CA14.txt) |
 | `73FEC0AC3BC1DCD6` | 1.0.4 | 28 | [cheats/73FEC0AC3BC1DCD6.txt](cheats/73FEC0AC3BC1DCD6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 41B31229F406CA14 (v1.0.6)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `53384CC3D2B4CA9F` | 1.0.1 | 19 | [cheats/53384CC3D2B4CA9F.txt](cheats/53384CC3D2B4CA9F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53384CC3D2B4CA9F (v1.0.1)
 

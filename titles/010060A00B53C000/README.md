@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6AF6A293E37CDD4F` | 1.0.903 | 4 | [cheats/6AF6A293E37CDD4F.txt](cheats/6AF6A293E37CDD4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6AF6A293E37CDD4F (v1.0.903)
 

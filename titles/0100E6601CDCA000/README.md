@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D24BB3A860F16CD9` | 1.0.0 | 29 | [cheats/D24BB3A860F16CD9.txt](cheats/D24BB3A860F16CD9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D24BB3A860F16CD9 (v1.0.0)
 

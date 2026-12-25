@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `61C31E80B144B220` | 2.0.3 | 4 | [cheats/61C31E80B144B220.txt](cheats/61C31E80B144B220.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 61C31E80B144B220 (v2.0.3)
 

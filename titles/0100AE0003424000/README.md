@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E0551154AB7AB947` | ? | 3 | [cheats/E0551154AB7AB947.txt](cheats/E0551154AB7AB947.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0551154AB7AB947
 

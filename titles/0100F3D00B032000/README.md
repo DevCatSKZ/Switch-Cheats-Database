@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3A0835D09F6D1544` | 1.1.0 | 8 | [cheats/3A0835D09F6D1544.txt](cheats/3A0835D09F6D1544.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A0835D09F6D1544 (v1.1.0)
 

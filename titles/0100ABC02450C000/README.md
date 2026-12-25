@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D0C2411A80E45FEF` | 1.1.0 | 27 | [cheats/D0C2411A80E45FEF.txt](cheats/D0C2411A80E45FEF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D0C2411A80E45FEF (v1.1.0)
 

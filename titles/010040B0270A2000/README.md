@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `724C36A143F3F225` | 1.0.1 | 7 | [cheats/724C36A143F3F225.txt](cheats/724C36A143F3F225.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 724C36A143F3F225 (v1.0.1)
 

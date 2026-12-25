@@ -8,7 +8,7 @@
 | `B2FEB9ABA72D9B40` | ? | 16 | [cheats/B2FEB9ABA72D9B40.txt](cheats/B2FEB9ABA72D9B40.txt) |
 | `E3B2230140FAAD45` | ? | 19 | [cheats/E3B2230140FAAD45.txt](cheats/E3B2230140FAAD45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4785B3800D07FB41
 

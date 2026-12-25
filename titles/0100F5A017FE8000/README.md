@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `315BA17FD941C553` | 1.0.1 | 7 | [cheats/315BA17FD941C553.txt](cheats/315BA17FD941C553.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 315BA17FD941C553 (v1.0.1)
 

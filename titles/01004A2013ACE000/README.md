@@ -7,7 +7,7 @@
 | `288BF9BA0877DC40` | 1.1.0 | 9 | [cheats/288BF9BA0877DC40.txt](cheats/288BF9BA0877DC40.txt) |
 | `09EB22EB60E85649` | ? | 4 | [cheats/09EB22EB60E85649.txt](cheats/09EB22EB60E85649.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 288BF9BA0877DC40 (v1.1.0)
 

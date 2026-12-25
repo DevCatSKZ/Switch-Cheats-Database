@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0F82A87C62E47F6E` | ? | 4 | [cheats/0F82A87C62E47F6E.txt](cheats/0F82A87C62E47F6E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F82A87C62E47F6E
 

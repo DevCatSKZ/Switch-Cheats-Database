@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `163585C5E3885A04` | 1.0 | 10 | [cheats/163585C5E3885A04.txt](cheats/163585C5E3885A04.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 163585C5E3885A04 (v1.0)
 

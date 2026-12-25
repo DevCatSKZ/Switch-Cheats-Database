@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A40B29138017EE8` | ? | 7 | [cheats/4A40B29138017EE8.txt](cheats/4A40B29138017EE8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A40B29138017EE8
 

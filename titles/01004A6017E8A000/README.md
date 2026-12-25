@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `07A2419DE0A62D94` | 1.0.1 | 8 | [cheats/07A2419DE0A62D94.txt](cheats/07A2419DE0A62D94.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 07A2419DE0A62D94 (v1.0.1)
 

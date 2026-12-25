@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EAD37D36ABD7C4C8` | 1.0.0 | 73 | [cheats/EAD37D36ABD7C4C8.txt](cheats/EAD37D36ABD7C4C8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EAD37D36ABD7C4C8 (v1.0.0)
 

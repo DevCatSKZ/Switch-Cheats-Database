@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B6560D22AABE3EC4` | 1.0.0 | 6 | [cheats/B6560D22AABE3EC4.txt](cheats/B6560D22AABE3EC4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6560D22AABE3EC4 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DF6C59D3874991DB` | 1.1.0 | 7 | [cheats/DF6C59D3874991DB.txt](cheats/DF6C59D3874991DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DF6C59D3874991DB (v1.1.0)
 

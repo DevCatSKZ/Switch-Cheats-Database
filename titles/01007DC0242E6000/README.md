@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4764FB2A6E428E2B` | ? | 5 | [cheats/4764FB2A6E428E2B.txt](cheats/4764FB2A6E428E2B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4764FB2A6E428E2B
 

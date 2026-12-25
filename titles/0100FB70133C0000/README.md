@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `019FBFE7738EA314` | 1.0.2 | 87 | [cheats/019FBFE7738EA314.txt](cheats/019FBFE7738EA314.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 019FBFE7738EA314 (v1.0.2)
 

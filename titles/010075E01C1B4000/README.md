@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C2E2C93EC7AF1C08` | ? | 10 | [cheats/C2E2C93EC7AF1C08.txt](cheats/C2E2C93EC7AF1C08.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2E2C93EC7AF1C08
 

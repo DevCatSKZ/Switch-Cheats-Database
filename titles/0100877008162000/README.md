@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `351694385B22760D` | 1.4.0 | 36 | [cheats/351694385B22760D.txt](cheats/351694385B22760D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 351694385B22760D (v1.4.0)
 

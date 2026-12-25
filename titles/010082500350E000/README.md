@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A0BD46B324ABDB68` | ? | 1 | [cheats/A0BD46B324ABDB68.txt](cheats/A0BD46B324ABDB68.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A0BD46B324ABDB68
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F34F281FADF48532` | 1.0.156 | 4 | [cheats/F34F281FADF48532.txt](cheats/F34F281FADF48532.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F34F281FADF48532 (v1.0.156)
 

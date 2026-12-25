@@ -7,7 +7,7 @@
 | `28CB1224495DDC4E` | 1.0.0 | 4 | [cheats/28CB1224495DDC4E.txt](cheats/28CB1224495DDC4E.txt) |
 | `92733FBF49AEAE41` | ? | 3 | [cheats/92733FBF49AEAE41.txt](cheats/92733FBF49AEAE41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28CB1224495DDC4E (v1.0.0)
 

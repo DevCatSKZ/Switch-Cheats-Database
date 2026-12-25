@@ -7,7 +7,7 @@
 | `78E9E4048E352F33` | ? | 1 | [cheats/78E9E4048E352F33.txt](cheats/78E9E4048E352F33.txt) |
 | `D0EB970063C33E25` | ? | 1 | [cheats/D0EB970063C33E25.txt](cheats/D0EB970063C33E25.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 78E9E4048E352F33
 

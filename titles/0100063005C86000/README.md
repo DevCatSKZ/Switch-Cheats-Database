@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9E37B240FAB20AB0` | ? | 5 | [cheats/9E37B240FAB20AB0.txt](cheats/9E37B240FAB20AB0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9E37B240FAB20AB0
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `22ECADB47F6E0D1F` | ? | 8 | [cheats/22ECADB47F6E0D1F.txt](cheats/22ECADB47F6E0D1F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 22ECADB47F6E0D1F
 

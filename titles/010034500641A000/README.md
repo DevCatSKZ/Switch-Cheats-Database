@@ -7,7 +7,7 @@
 | `586EA519C1CDFAE7` | 1.0.14 | 15 | [cheats/586EA519C1CDFAE7.txt](cheats/586EA519C1CDFAE7.txt) |
 | `81CDD5AA269F3505` | ? | 4 | [cheats/81CDD5AA269F3505.txt](cheats/81CDD5AA269F3505.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 586EA519C1CDFAE7 (v1.0.14)
 

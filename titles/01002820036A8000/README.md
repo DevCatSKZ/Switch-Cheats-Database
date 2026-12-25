@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A30FF4807FACDD60` | 1.0.1 | 6 | [cheats/A30FF4807FACDD60.txt](cheats/A30FF4807FACDD60.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A30FF4807FACDD60 (v1.0.1)
 

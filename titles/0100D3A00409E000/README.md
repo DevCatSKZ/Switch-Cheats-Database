@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `20CD49F2BA64744D` | ? | 4 | [cheats/20CD49F2BA64744D.txt](cheats/20CD49F2BA64744D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20CD49F2BA64744D
 

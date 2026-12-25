@@ -7,7 +7,7 @@
 | `AD3B998ED6253A43` | 1.0.1 | 34 | [cheats/AD3B998ED6253A43.txt](cheats/AD3B998ED6253A43.txt) |
 | `20C4515F374FD10D` | 1.0.0 | 25 | [cheats/20C4515F374FD10D.txt](cheats/20C4515F374FD10D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AD3B998ED6253A43 (v1.0.1)
 

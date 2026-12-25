@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `022403A800E4434B` | 1.2.9196 | 6 | [cheats/022403A800E4434B.txt](cheats/022403A800E4434B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 022403A800E4434B (v1.2.9196)
 

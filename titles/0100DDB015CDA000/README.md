@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DE8DAE262124A8B8` | ? | 4 | [cheats/DE8DAE262124A8B8.txt](cheats/DE8DAE262124A8B8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE8DAE262124A8B8
 

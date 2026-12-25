@@ -9,7 +9,7 @@
 | `1CC75C05B5C0CB40` | ? | 3 | [cheats/1CC75C05B5C0CB40.txt](cheats/1CC75C05B5C0CB40.txt) |
 | `207231A04B2F3744` | ? | 3 | [cheats/207231A04B2F3744.txt](cheats/207231A04B2F3744.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 39A33D59F1F2B841 (v1.2.0)
 

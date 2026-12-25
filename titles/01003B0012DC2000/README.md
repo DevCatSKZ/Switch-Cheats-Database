@@ -9,7 +9,7 @@
 | `69323306E9F5447F` | ? | 42 | [cheats/69323306E9F5447F.txt](cheats/69323306E9F5447F.txt) |
 | `EBD3EFB2950F5140` | ? | 9 | [cheats/EBD3EFB2950F5140.txt](cheats/EBD3EFB2950F5140.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F8098979DBC7F34E (v1.0.3)
 

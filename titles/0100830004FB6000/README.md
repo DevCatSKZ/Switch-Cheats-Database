@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `40F973CE3B5EC8D7` | 1.2.0 | 190 | [cheats/40F973CE3B5EC8D7.txt](cheats/40F973CE3B5EC8D7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 40F973CE3B5EC8D7 (v1.2.0)
 

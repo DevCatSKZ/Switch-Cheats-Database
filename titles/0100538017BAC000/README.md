@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A2DDF741D0E37D15` | 1.0.1 | 9 | [cheats/A2DDF741D0E37D15.txt](cheats/A2DDF741D0E37D15.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A2DDF741D0E37D15 (v1.0.1)
 

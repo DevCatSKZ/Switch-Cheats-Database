@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DACD97A329B3C1AD` | ? | 24 | [cheats/DACD97A329B3C1AD.txt](cheats/DACD97A329B3C1AD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DACD97A329B3C1AD
 

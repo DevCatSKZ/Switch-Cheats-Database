@@ -10,7 +10,7 @@
 | `262444E011E629AB` | 1.0.2011220 | 3 | [cheats/262444E011E629AB.txt](cheats/262444E011E629AB.txt) |
 | `E0D6E12107F2C660` | ? | 5 | [cheats/E0D6E12107F2C660.txt](cheats/E0D6E12107F2C660.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5B76A43B231E0640 (v1.6.2225577)
 

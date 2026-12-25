@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `85EB6295023DD394` | 1.0.1 | 26 | [cheats/85EB6295023DD394.txt](cheats/85EB6295023DD394.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 85EB6295023DD394 (v1.0.1)
 

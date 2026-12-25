@@ -9,7 +9,7 @@
 | `A6A06F3BAEFE4D75` | 1.0.1 | 19 | [cheats/A6A06F3BAEFE4D75.txt](cheats/A6A06F3BAEFE4D75.txt) |
 | `4828BBB9E91E8024` | ? | 6 | [cheats/4828BBB9E91E8024.txt](cheats/4828BBB9E91E8024.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 019FBFE7738EA314 (v1.0.2)
 

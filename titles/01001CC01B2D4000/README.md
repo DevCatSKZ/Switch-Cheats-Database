@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0DE3020411F4232B` | ? | 115 | [cheats/0DE3020411F4232B.txt](cheats/0DE3020411F4232B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0DE3020411F4232B
 

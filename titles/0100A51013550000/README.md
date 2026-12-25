@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B4889E2FACBA7E5C` | ? | 6 | [cheats/B4889E2FACBA7E5C.txt](cheats/B4889E2FACBA7E5C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B4889E2FACBA7E5C
 

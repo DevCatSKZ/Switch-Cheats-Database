@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E23BCB7A015C8437` | 1.0.6 | 2 | [cheats/E23BCB7A015C8437.txt](cheats/E23BCB7A015C8437.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E23BCB7A015C8437 (v1.0.6)
 

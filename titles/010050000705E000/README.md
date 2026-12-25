@@ -15,7 +15,7 @@
 | `ABB2AC36C4D38805` | ? | 6 | [cheats/ABB2AC36C4D38805.txt](cheats/ABB2AC36C4D38805.txt) |
 | `D29DC85061688483` | ? | 12 | [cheats/D29DC85061688483.txt](cheats/D29DC85061688483.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3EBF22ED97873D1F (v1.8.0)
 

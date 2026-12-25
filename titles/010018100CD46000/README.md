@@ -8,7 +8,7 @@
 | `4E46401BF2FE53A4` | 1.0.3 | 100 | [cheats/4E46401BF2FE53A4.txt](cheats/4E46401BF2FE53A4.txt) |
 | `EBFFDB223149A725` | ? | 8 | [cheats/EBFFDB223149A725.txt](cheats/EBFFDB223149A725.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C517ECBB79DE9733 (v1.1.0)
 

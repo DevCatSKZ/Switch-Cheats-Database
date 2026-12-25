@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F65F17EA16C29146` | ? | 6 | [cheats/F65F17EA16C29146.txt](cheats/F65F17EA16C29146.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F65F17EA16C29146
 

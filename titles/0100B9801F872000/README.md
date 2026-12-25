@@ -7,7 +7,7 @@
 | `5075249AB3302B32` | 1.0.1 | 8 | [cheats/5075249AB3302B32.txt](cheats/5075249AB3302B32.txt) |
 | `A588F7BB864AAD5F` | ? | 15 | [cheats/A588F7BB864AAD5F.txt](cheats/A588F7BB864AAD5F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5075249AB3302B32 (v1.0.1)
 

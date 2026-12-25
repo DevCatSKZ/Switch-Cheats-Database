@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D4194F5E7394E499` | 1.0 | 15 | [cheats/D4194F5E7394E499.txt](cheats/D4194F5E7394E499.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4194F5E7394E499 (v1.0)
 

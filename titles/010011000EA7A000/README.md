@@ -7,7 +7,7 @@
 | `F5A2730610E29849` | 1.0.2 | 44 | [cheats/F5A2730610E29849.txt](cheats/F5A2730610E29849.txt) |
 | `9D1578CD83E33247` | ? | 37 | [cheats/9D1578CD83E33247.txt](cheats/9D1578CD83E33247.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F5A2730610E29849 (v1.0.2)
 

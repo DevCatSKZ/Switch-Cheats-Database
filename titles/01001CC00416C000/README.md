@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E14BA06266B126AA` | 1.0.1 | 8 | [cheats/E14BA06266B126AA.txt](cheats/E14BA06266B126AA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E14BA06266B126AA (v1.0.1)
 

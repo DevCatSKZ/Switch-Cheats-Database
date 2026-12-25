@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `092719A3E0957AEE` | 1.0.0.20250403 | 6 | [cheats/092719A3E0957AEE.txt](cheats/092719A3E0957AEE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 092719A3E0957AEE (v1.0.0.20250403)
 

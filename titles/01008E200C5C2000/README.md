@@ -9,7 +9,7 @@
 | `61A564531B665643` | ? | 1 | [cheats/61A564531B665643.txt](cheats/61A564531B665643.txt) |
 | `EE67E4ACE805674C` | ? | 4 | [cheats/EE67E4ACE805674C.txt](cheats/EE67E4ACE805674C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F0A41E3FA690C049 (v3.0.0)
 

@@ -7,7 +7,7 @@
 | `3953274EF966B6B2` | ? | 1 | [cheats/3953274EF966B6B2.txt](cheats/3953274EF966B6B2.txt) |
 | `E674D6FDAEAE5844` | ? | 1 | [cheats/E674D6FDAEAE5844.txt](cheats/E674D6FDAEAE5844.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3953274EF966B6B2
 

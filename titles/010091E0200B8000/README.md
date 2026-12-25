@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FD81E4C2DA36CC5E` | ? | 11 | [cheats/FD81E4C2DA36CC5E.txt](cheats/FD81E4C2DA36CC5E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FD81E4C2DA36CC5E
 

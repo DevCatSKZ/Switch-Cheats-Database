@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F199FFD7D83F399E` | 1.3 | 3 | [cheats/F199FFD7D83F399E.txt](cheats/F199FFD7D83F399E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F199FFD7D83F399E (v1.3)
 

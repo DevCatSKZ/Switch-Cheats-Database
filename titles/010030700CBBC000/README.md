@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3749BFEA64DC98DF` | 1.0.3 | 3 | [cheats/3749BFEA64DC98DF.txt](cheats/3749BFEA64DC98DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3749BFEA64DC98DF (v1.0.3)
 

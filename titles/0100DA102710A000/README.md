@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `31999B98884A9FA6` | 1.0 | 11 | [cheats/31999B98884A9FA6.txt](cheats/31999B98884A9FA6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 31999B98884A9FA6 (v1.0)
 

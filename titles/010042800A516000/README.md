@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `742F9D7917F6BB4C` | ? | 24 | [cheats/742F9D7917F6BB4C.txt](cheats/742F9D7917F6BB4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 742F9D7917F6BB4C
 

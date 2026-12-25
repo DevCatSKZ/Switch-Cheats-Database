@@ -12,7 +12,7 @@
 | `D1E6883BD8F9EB22` | ? | 18 | [cheats/D1E6883BD8F9EB22.txt](cheats/D1E6883BD8F9EB22.txt) |
 | `E8804F0F8037354A` | ? | 46 | [cheats/E8804F0F8037354A.txt](cheats/E8804F0F8037354A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 99C5DEFFA2A401BA (v1.0.6)
 

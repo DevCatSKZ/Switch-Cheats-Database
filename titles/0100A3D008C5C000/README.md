@@ -17,7 +17,7 @@
 | `068615923F4D3887` | ? | 417 | [cheats/068615923F4D3887.txt](cheats/068615923F4D3887.txt) |
 | `CA44E7DD62E61A2A` | ? | 89 | [cheats/CA44E7DD62E61A2A.txt](cheats/CA44E7DD62E61A2A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 421C5411B487EB4D (v3.0.1/4.0.0)
 

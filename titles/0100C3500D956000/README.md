@@ -7,7 +7,7 @@
 | `B1FC6FB94ECE1DF1` | 1.0.3 | 13 | [cheats/B1FC6FB94ECE1DF1.txt](cheats/B1FC6FB94ECE1DF1.txt) |
 | `B2C87992DA9CE1E8` | ? | 27 | [cheats/B2C87992DA9CE1E8.txt](cheats/B2C87992DA9CE1E8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1FC6FB94ECE1DF1 (v1.0.3)
 

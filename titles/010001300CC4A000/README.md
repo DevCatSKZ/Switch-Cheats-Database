@@ -7,7 +7,7 @@
 | `3B0A3DFCB5BE6D4F` | ? | 11 | [cheats/3B0A3DFCB5BE6D4F.txt](cheats/3B0A3DFCB5BE6D4F.txt) |
 | `FD5C98D408ECCD4C` | ? | 11 | [cheats/FD5C98D408ECCD4C.txt](cheats/FD5C98D408ECCD4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B0A3DFCB5BE6D4F
 

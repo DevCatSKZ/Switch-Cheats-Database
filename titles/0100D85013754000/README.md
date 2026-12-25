@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `428980F461AB5B44` | ? | 6 | [cheats/428980F461AB5B44.txt](cheats/428980F461AB5B44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 428980F461AB5B44
 

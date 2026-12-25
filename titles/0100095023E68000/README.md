@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D91CFC777B9A6E94` | 1.01 | 13 | [cheats/D91CFC777B9A6E94.txt](cheats/D91CFC777B9A6E94.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D91CFC777B9A6E94 (v1.01)
 

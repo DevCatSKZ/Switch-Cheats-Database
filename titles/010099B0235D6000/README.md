@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A09CC5A1609701B1` | 1.0.1 | 24 | [cheats/A09CC5A1609701B1.txt](cheats/A09CC5A1609701B1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A09CC5A1609701B1 (v1.0.1)
 

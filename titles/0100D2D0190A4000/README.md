@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D9C42D45D9850C58` | 1.0.1 | 4 | [cheats/D9C42D45D9850C58.txt](cheats/D9C42D45D9850C58.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D9C42D45D9850C58 (v1.0.1)
 

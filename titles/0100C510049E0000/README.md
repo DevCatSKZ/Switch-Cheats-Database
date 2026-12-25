@@ -7,7 +7,7 @@
 | `84D19A943300E243` | 1.0.0 | 6 | [cheats/84D19A943300E243.txt](cheats/84D19A943300E243.txt) |
 | `534FBDB4492325C2` | ? | 6 | [cheats/534FBDB4492325C2.txt](cheats/534FBDB4492325C2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84D19A943300E243 (v1.0.0)
 

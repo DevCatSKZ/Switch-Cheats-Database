@@ -7,7 +7,7 @@
 | `4873AA2E8514685F` | 1.0.1 | 22 | [cheats/4873AA2E8514685F.txt](cheats/4873AA2E8514685F.txt) |
 | `CEFBF4F864B51F37` | ? | 16 | [cheats/CEFBF4F864B51F37.txt](cheats/CEFBF4F864B51F37.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4873AA2E8514685F (v1.0.1)
 

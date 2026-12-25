@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A819AD63D809D95` | 1.0.0 | 3 | [cheats/6A819AD63D809D95.txt](cheats/6A819AD63D809D95.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A819AD63D809D95 (v1.0.0)
 

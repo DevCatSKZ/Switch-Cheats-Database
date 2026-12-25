@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A984212B70C962D8` | ? | 1 | [cheats/A984212B70C962D8.txt](cheats/A984212B70C962D8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A984212B70C962D8
 

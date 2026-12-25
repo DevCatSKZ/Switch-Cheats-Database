@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1C3DC922890CBC22` | 1.0.5 | 9 | [cheats/1C3DC922890CBC22.txt](cheats/1C3DC922890CBC22.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C3DC922890CBC22 (v1.0.5)
 

@@ -8,7 +8,7 @@
 | `4D630AF93AC272DC` | ? | 3 | [cheats/4D630AF93AC272DC.txt](cheats/4D630AF93AC272DC.txt) |
 | `99B42A70EC0234B5` | ? | 62 | [cheats/99B42A70EC0234B5.txt](cheats/99B42A70EC0234B5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA4ED0693797F529 (v1.0.2\_5)
 

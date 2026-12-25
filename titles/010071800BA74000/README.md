@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F3315F8027A9B24A` | 1.0.1 | 24 | [cheats/F3315F8027A9B24A.txt](cheats/F3315F8027A9B24A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F3315F8027A9B24A (v1.0.1)
 

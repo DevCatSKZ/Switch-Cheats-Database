@@ -7,7 +7,7 @@
 | `ADC7C1F4EEEE104A` | ? | 5 | [cheats/ADC7C1F4EEEE104A.txt](cheats/ADC7C1F4EEEE104A.txt) |
 | `F626906B9861154C` | ? | 3 | [cheats/F626906B9861154C.txt](cheats/F626906B9861154C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ADC7C1F4EEEE104A
 

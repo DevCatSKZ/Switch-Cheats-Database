@@ -7,7 +7,7 @@
 | `744AFDD55CA8B4E0` | 1.0.3 | 11 | [cheats/744AFDD55CA8B4E0.txt](cheats/744AFDD55CA8B4E0.txt) |
 | `F0B678CDDA601D3C` | 1.0.2 | 8 | [cheats/F0B678CDDA601D3C.txt](cheats/F0B678CDDA601D3C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 744AFDD55CA8B4E0 (v1.0.3)
 

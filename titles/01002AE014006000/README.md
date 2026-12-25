@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `19DA9CDFDD52EA4A` | 1.0.0.6 | 7 | [cheats/19DA9CDFDD52EA4A.txt](cheats/19DA9CDFDD52EA4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 19DA9CDFDD52EA4A (v1.0.0.6)
 

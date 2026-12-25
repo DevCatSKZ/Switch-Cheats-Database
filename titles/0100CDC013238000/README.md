@@ -9,7 +9,7 @@
 | `BFD5BD430097654C` | ? | 38 | [cheats/BFD5BD430097654C.txt](cheats/BFD5BD430097654C.txt) |
 | `D5E60CEDFEECDC41` | ? | 7 | [cheats/D5E60CEDFEECDC41.txt](cheats/D5E60CEDFEECDC41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54DE72AFB1AFCC43 (v1.0.2)
 

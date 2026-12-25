@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `91E862F907339F76` | 1.0.2 | 4 | [cheats/91E862F907339F76.txt](cheats/91E862F907339F76.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 91E862F907339F76 (v1.0.2)
 

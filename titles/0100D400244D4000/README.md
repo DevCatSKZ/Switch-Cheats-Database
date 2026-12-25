@@ -7,7 +7,7 @@
 | `20957077B626C55C` | 1.0.1 | 20 | [cheats/20957077B626C55C.txt](cheats/20957077B626C55C.txt) |
 | `479484B06E00DA12` | 1.0.0 | 20 | [cheats/479484B06E00DA12.txt](cheats/479484B06E00DA12.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20957077B626C55C (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `233EF0208ADFEF4F` | ? | 1 | [cheats/233EF0208ADFEF4F.txt](cheats/233EF0208ADFEF4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 233EF0208ADFEF4F
 

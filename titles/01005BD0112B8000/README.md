@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2010FABDB517F74E` | ? | 2 | [cheats/2010FABDB517F74E.txt](cheats/2010FABDB517F74E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2010FABDB517F74E
 

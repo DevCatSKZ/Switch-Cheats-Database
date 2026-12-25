@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `408FDE3F0287AC43` | 1.0.0 | 14 | [cheats/408FDE3F0287AC43.txt](cheats/408FDE3F0287AC43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 408FDE3F0287AC43 (v1.0.0)
 

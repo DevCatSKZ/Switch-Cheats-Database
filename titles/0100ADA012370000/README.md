@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F139EC48132E8B34` | 1.0.0 | 4 | [cheats/F139EC48132E8B34.txt](cheats/F139EC48132E8B34.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F139EC48132E8B34 (v1.0.0)
 

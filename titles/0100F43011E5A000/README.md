@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `505340019CA26040` | ? | 3 | [cheats/505340019CA26040.txt](cheats/505340019CA26040.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 505340019CA26040
 

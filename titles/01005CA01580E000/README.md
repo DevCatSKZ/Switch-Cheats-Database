@@ -7,7 +7,7 @@
 | `D4B150B29A931CD3` | 1.0.2 | 115 | [cheats/D4B150B29A931CD3.txt](cheats/D4B150B29A931CD3.txt) |
 | `708BCACA873EA32B` | 1.0.0 | 29 | [cheats/708BCACA873EA32B.txt](cheats/708BCACA873EA32B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4B150B29A931CD3 (v1.0.2)
 

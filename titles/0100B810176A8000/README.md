@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `48BAB9E35370BC24` | 1.0.2a | 10 | [cheats/48BAB9E35370BC24.txt](cheats/48BAB9E35370BC24.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48BAB9E35370BC24 (v1.0.2a)
 

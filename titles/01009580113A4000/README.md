@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `12BE223E21FF518F` | ? | 6 | [cheats/12BE223E21FF518F.txt](cheats/12BE223E21FF518F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 12BE223E21FF518F
 

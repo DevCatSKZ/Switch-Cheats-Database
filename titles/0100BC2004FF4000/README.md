@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `24487B6E21E48EEC` | ? | 4 | [cheats/24487B6E21E48EEC.txt](cheats/24487B6E21E48EEC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 24487B6E21E48EEC
 

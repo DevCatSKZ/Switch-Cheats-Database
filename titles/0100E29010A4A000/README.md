@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BC8DF755D071CB48` | ? | 5 | [cheats/BC8DF755D071CB48.txt](cheats/BC8DF755D071CB48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BC8DF755D071CB48
 

@@ -7,7 +7,7 @@
 | `DCDFA5A4AD9A175D` | 1.0.1 | 13 | [cheats/DCDFA5A4AD9A175D.txt](cheats/DCDFA5A4AD9A175D.txt) |
 | `C9649E053BD7BE27` | ? | 2 | [cheats/C9649E053BD7BE27.txt](cheats/C9649E053BD7BE27.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DCDFA5A4AD9A175D (v1.0.1)
 

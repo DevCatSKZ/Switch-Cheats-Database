@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1D673CA33CE5D10B` | ? | 2 | [cheats/1D673CA33CE5D10B.txt](cheats/1D673CA33CE5D10B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1D673CA33CE5D10B
 

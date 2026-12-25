@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F19ADA2857DA795E` | 1.0.0 | 16 | [cheats/F19ADA2857DA795E.txt](cheats/F19ADA2857DA795E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F19ADA2857DA795E (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D4771553F2B4412D` | 1.0.0 | 9 | [cheats/D4771553F2B4412D.txt](cheats/D4771553F2B4412D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4771553F2B4412D (v1.0.0)
 

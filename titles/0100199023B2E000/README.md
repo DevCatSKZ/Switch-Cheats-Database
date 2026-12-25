@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A6BE42F22D2788F8` | ? | 31 | [cheats/A6BE42F22D2788F8.txt](cheats/A6BE42F22D2788F8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A6BE42F22D2788F8
 

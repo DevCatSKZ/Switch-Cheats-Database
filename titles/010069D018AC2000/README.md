@@ -7,7 +7,7 @@
 | `41399FA171152A12` | ? | 5 | [cheats/41399FA171152A12.txt](cheats/41399FA171152A12.txt) |
 | `B173C53415F10114` | ? | 26 | [cheats/B173C53415F10114.txt](cheats/B173C53415F10114.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 41399FA171152A12
 

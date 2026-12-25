@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EEEC059C5078A5BD` | 1.0.1 | 4 | [cheats/EEEC059C5078A5BD.txt](cheats/EEEC059C5078A5BD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EEEC059C5078A5BD (v1.0.1)
 

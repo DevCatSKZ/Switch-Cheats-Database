@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7E8EC9604BEB5C1D` | 1.0.1 | 5 | [cheats/7E8EC9604BEB5C1D.txt](cheats/7E8EC9604BEB5C1D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7E8EC9604BEB5C1D (v1.0.1)
 

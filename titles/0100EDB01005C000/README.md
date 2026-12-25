@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CA634037FF84AD42` | ? | 3 | [cheats/CA634037FF84AD42.txt](cheats/CA634037FF84AD42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA634037FF84AD42
 

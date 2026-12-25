@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FCB101343C2E1845` | ? | 2 | [cheats/FCB101343C2E1845.txt](cheats/FCB101343C2E1845.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FCB101343C2E1845
 

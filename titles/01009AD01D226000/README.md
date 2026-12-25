@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8D76136B77706EA1` | 1.0.1 | 5 | [cheats/8D76136B77706EA1.txt](cheats/8D76136B77706EA1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8D76136B77706EA1 (v1.0.1)
 

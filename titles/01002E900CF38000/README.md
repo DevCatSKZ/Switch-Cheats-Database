@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D7EF1AE60AADA34A` | ? | 1 | [cheats/D7EF1AE60AADA34A.txt](cheats/D7EF1AE60AADA34A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D7EF1AE60AADA34A
 

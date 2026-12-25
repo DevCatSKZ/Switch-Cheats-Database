@@ -7,7 +7,7 @@
 | `139ABE52F6FA0748` | ? | 5 | [cheats/139ABE52F6FA0748.txt](cheats/139ABE52F6FA0748.txt) |
 | `FDEA726242B49448` | ? | 8 | [cheats/FDEA726242B49448.txt](cheats/FDEA726242B49448.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 139ABE52F6FA0748
 

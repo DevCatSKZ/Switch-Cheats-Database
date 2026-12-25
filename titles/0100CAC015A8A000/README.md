@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C0CFAEA6A0BD3942` | ? | 2 | [cheats/C0CFAEA6A0BD3942.txt](cheats/C0CFAEA6A0BD3942.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C0CFAEA6A0BD3942
 

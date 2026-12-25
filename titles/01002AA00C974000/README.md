@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B1662BB6D8542F4A` | ? | 9 | [cheats/B1662BB6D8542F4A.txt](cheats/B1662BB6D8542F4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1662BB6D8542F4A
 

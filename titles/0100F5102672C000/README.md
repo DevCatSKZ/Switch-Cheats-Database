@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2418047EB2F58DB9` | 0.11.07 | 5 | [cheats/2418047EB2F58DB9.txt](cheats/2418047EB2F58DB9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2418047EB2F58DB9 (v0.11.07)
 

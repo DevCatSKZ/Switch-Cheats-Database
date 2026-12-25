@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `768520E5EB082918` | 1.0.0 | 6 | [cheats/768520E5EB082918.txt](cheats/768520E5EB082918.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 768520E5EB082918 (v1.0.0)
 

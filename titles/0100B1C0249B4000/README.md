@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E258A7371ECD2A27` | 1.0.1 | 72 | [cheats/E258A7371ECD2A27.txt](cheats/E258A7371ECD2A27.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E258A7371ECD2A27 (v1.0.1)
 

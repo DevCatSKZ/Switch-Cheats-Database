@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `807CEB51CB6B972F` | 1.1.0 | 18 | [cheats/807CEB51CB6B972F.txt](cheats/807CEB51CB6B972F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 807CEB51CB6B972F (v1.1.0)
 

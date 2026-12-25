@@ -10,7 +10,7 @@
 | `E74294B43F76EF2A` | ? | 22 | [cheats/E74294B43F76EF2A.txt](cheats/E74294B43F76EF2A.txt) |
 | `EDB8FEEDE2BFA3FF` | ? | 49 | [cheats/EDB8FEEDE2BFA3FF.txt](cheats/EDB8FEEDE2BFA3FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3EBB1EB2FFFB029A
 

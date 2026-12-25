@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AFEEA14FF3229A77` | 1.0.0 | 4 | [cheats/AFEEA14FF3229A77.txt](cheats/AFEEA14FF3229A77.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AFEEA14FF3229A77 (v1.0.0)
 

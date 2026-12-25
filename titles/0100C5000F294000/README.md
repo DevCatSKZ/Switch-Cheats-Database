@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `51B44A165A981DA6` | ? | 2 | [cheats/51B44A165A981DA6.txt](cheats/51B44A165A981DA6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 51B44A165A981DA6
 

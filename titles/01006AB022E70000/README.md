@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8DBE64429BB6A44E` | 1.1.1.8s | 14 | [cheats/8DBE64429BB6A44E.txt](cheats/8DBE64429BB6A44E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8DBE64429BB6A44E (v1.1.1.8s)
 

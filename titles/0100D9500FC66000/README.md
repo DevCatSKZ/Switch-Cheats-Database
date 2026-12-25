@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `699FACA6F9EC8DE9` | ? | 1 | [cheats/699FACA6F9EC8DE9.txt](cheats/699FACA6F9EC8DE9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 699FACA6F9EC8DE9
 

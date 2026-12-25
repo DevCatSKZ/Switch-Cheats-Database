@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `84C85544EA2071E8` | ? | 5 | [cheats/84C85544EA2071E8.txt](cheats/84C85544EA2071E8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84C85544EA2071E8
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B3946E23D25C5B4C` | ? | 1 | [cheats/B3946E23D25C5B4C.txt](cheats/B3946E23D25C5B4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3946E23D25C5B4C
 

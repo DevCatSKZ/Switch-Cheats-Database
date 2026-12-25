@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `552FC82B89F7FC98` | 1.0.0 | 8 | [cheats/552FC82B89F7FC98.txt](cheats/552FC82B89F7FC98.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 552FC82B89F7FC98 (v1.0.0)
 

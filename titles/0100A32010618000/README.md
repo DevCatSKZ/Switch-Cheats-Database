@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B2C913ACDC2D24C` | ? | 1 | [cheats/3B2C913ACDC2D24C.txt](cheats/3B2C913ACDC2D24C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B2C913ACDC2D24C
 

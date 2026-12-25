@@ -12,7 +12,7 @@
 | `C24D50430A608A4F` | ? | 4 | [cheats/C24D50430A608A4F.txt](cheats/C24D50430A608A4F.txt) |
 | `DA72F711ABF45649` | ? | 4 | [cheats/DA72F711ABF45649.txt](cheats/DA72F711ABF45649.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 00CD19B40C36B34B
 

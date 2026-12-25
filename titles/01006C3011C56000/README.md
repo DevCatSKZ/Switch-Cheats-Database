@@ -7,7 +7,7 @@
 | `1C7C2B75926D0947` | ? | 1 | [cheats/1C7C2B75926D0947.txt](cheats/1C7C2B75926D0947.txt) |
 | `3EE273CEB6829739` | ? | 4 | [cheats/3EE273CEB6829739.txt](cheats/3EE273CEB6829739.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C7C2B75926D0947
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0854BA405CD1554F` | ? | 10 | [cheats/0854BA405CD1554F.txt](cheats/0854BA405CD1554F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0854BA405CD1554F
 

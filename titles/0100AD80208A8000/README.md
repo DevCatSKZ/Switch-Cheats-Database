@@ -9,7 +9,7 @@
 | `05CA2D8BFAE05719` | ? | 5 | [cheats/05CA2D8BFAE05719.txt](cheats/05CA2D8BFAE05719.txt) |
 | `DADF52C97D951FBC` | ? | 10 | [cheats/DADF52C97D951FBC.txt](cheats/DADF52C97D951FBC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E22022FB7024085F (v1.50)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E130BB2D9909BC63` | 1.1.0 | 11 | [cheats/E130BB2D9909BC63.txt](cheats/E130BB2D9909BC63.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E130BB2D9909BC63 (v1.1.0)
 

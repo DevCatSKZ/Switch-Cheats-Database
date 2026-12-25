@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5F7DD081547C56CB` | ? | 8 | [cheats/5F7DD081547C56CB.txt](cheats/5F7DD081547C56CB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F7DD081547C56CB
 

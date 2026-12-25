@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A5B168E1D2C6647` | 0.002 | 2 | [cheats/6A5B168E1D2C6647.txt](cheats/6A5B168E1D2C6647.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A5B168E1D2C6647 (v0.002)
 

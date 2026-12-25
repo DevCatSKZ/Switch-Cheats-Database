@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D3FFD17D086EDC2B` | 25.35.a | 12 | [cheats/D3FFD17D086EDC2B.txt](cheats/D3FFD17D086EDC2B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3FFD17D086EDC2B (v25.35.a)
 

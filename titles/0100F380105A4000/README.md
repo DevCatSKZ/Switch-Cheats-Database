@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C1524D35C1D101EE` | 1.0.0 | 5 | [cheats/C1524D35C1D101EE.txt](cheats/C1524D35C1D101EE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C1524D35C1D101EE (v1.0.0)
 

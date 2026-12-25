@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B08B1EE28040E95A` | ? | 3 | [cheats/B08B1EE28040E95A.txt](cheats/B08B1EE28040E95A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B08B1EE28040E95A
 

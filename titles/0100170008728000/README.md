@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6FE5CE6A41339CF1` | 1.0.0 | 7 | [cheats/6FE5CE6A41339CF1.txt](cheats/6FE5CE6A41339CF1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6FE5CE6A41339CF1 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5C5282206EBC804E` | ? | 4 | [cheats/5C5282206EBC804E.txt](cheats/5C5282206EBC804E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5C5282206EBC804E
 

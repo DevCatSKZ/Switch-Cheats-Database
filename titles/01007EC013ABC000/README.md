@@ -8,7 +8,7 @@
 | `B2310BC94B6012BD` | ? | 5 | [cheats/B2310BC94B6012BD.txt](cheats/B2310BC94B6012BD.txt) |
 | `BBB29F6D5B5A7C05` | ? | 5 | [cheats/BBB29F6D5B5A7C05.txt](cheats/BBB29F6D5B5A7C05.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A5A0BEA13AD893FE
 

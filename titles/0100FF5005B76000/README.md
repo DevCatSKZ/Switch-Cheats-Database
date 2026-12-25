@@ -8,7 +8,7 @@
 | `349E43D4F0E71AAA` | ? | 6 | [cheats/349E43D4F0E71AAA.txt](cheats/349E43D4F0E71AAA.txt) |
 | `FE906F0365D9DCFE` | ? | 6 | [cheats/FE906F0365D9DCFE.txt](cheats/FE906F0365D9DCFE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13A66415DFD9FC45 (v1.0.5)
 

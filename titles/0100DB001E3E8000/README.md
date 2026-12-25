@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `388D66B72729AAC0` | 1.0.2 | 10 | [cheats/388D66B72729AAC0.txt](cheats/388D66B72729AAC0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 388D66B72729AAC0 (v1.0.2)
 

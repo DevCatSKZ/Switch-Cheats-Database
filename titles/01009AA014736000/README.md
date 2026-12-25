@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9DFCEF719FC2C633` | ? | 3 | [cheats/9DFCEF719FC2C633.txt](cheats/9DFCEF719FC2C633.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9DFCEF719FC2C633
 

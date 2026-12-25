@@ -8,7 +8,7 @@
 | `5D678E584423275C` | ? | 4 | [cheats/5D678E584423275C.txt](cheats/5D678E584423275C.txt) |
 | `C013B93E5320CF27` | ? | 11 | [cheats/C013B93E5320CF27.txt](cheats/C013B93E5320CF27.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46FBE5279DB0511B
 

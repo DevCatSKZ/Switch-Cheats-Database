@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8728EFBC0732AA2F` | 1.1.0 | 3 | [cheats/8728EFBC0732AA2F.txt](cheats/8728EFBC0732AA2F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8728EFBC0732AA2F (v1.1.0)
 

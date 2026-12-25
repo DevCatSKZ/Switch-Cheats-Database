@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AA0816B6DFAF79D9` | 1.0.0 | 14 | [cheats/AA0816B6DFAF79D9.txt](cheats/AA0816B6DFAF79D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AA0816B6DFAF79D9 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `094BD2CDF388A1DB` | 1.0.0 | 6 | [cheats/094BD2CDF388A1DB.txt](cheats/094BD2CDF388A1DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 094BD2CDF388A1DB (v1.0.0)
 

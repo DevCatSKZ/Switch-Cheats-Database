@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3458B838BD55F8C4` | ? | 45 | [cheats/3458B838BD55F8C4.txt](cheats/3458B838BD55F8C4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3458B838BD55F8C4
 

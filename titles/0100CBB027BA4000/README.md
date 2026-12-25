@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `795258FB23B48DA5` | 1.0.1 | 4 | [cheats/795258FB23B48DA5.txt](cheats/795258FB23B48DA5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 795258FB23B48DA5 (v1.0.1)
 

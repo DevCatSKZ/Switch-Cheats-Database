@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9894331947EACC47` | ? | 11 | [cheats/9894331947EACC47.txt](cheats/9894331947EACC47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9894331947EACC47
 

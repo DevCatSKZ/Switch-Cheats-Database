@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7E2745F9A427A583` | ? | 8 | [cheats/7E2745F9A427A583.txt](cheats/7E2745F9A427A583.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7E2745F9A427A583
 

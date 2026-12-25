@@ -8,7 +8,7 @@
 | `83E1094D9F4CE147` | ? | 10 | [cheats/83E1094D9F4CE147.txt](cheats/83E1094D9F4CE147.txt) |
 | `B913FF9F5961F043` | ? | 14 | [cheats/B913FF9F5961F043.txt](cheats/B913FF9F5961F043.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 220C1F10A8BB9C40
 

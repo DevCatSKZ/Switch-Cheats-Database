@@ -10,7 +10,7 @@
 | `43CB326549DBFB11` | ? | 3 | [cheats/43CB326549DBFB11.txt](cheats/43CB326549DBFB11.txt) |
 | `74C70AEF08ABC9B3` | ? | 15 | [cheats/74C70AEF08ABC9B3.txt](cheats/74C70AEF08ABC9B3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 040AD650120B583A (v1.0.8)
 

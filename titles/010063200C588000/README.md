@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `76584D2EAA42C27F` | ? | 7 | [cheats/76584D2EAA42C27F.txt](cheats/76584D2EAA42C27F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 76584D2EAA42C27F
 

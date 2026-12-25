@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `097127CA5C4F37EC` | 1.0.0.1 | 7 | [cheats/097127CA5C4F37EC.txt](cheats/097127CA5C4F37EC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 097127CA5C4F37EC (v1.0.0.1)
 

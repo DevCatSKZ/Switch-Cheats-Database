@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6E6053566CFBC210` | 2.0.0 | 3 | [cheats/6E6053566CFBC210.txt](cheats/6E6053566CFBC210.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6E6053566CFBC210 (v2.0.0)
 

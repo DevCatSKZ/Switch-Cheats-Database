@@ -8,7 +8,7 @@
 | `360954416F3AE3BF` | ? | 7 | [cheats/360954416F3AE3BF.txt](cheats/360954416F3AE3BF.txt) |
 | `76EB68F5AD693873` | ? | 24 | [cheats/76EB68F5AD693873.txt](cheats/76EB68F5AD693873.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6CB42A082864095C (v1.1.0)
 

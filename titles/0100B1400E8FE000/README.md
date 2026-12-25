@@ -9,7 +9,7 @@
 | `9F2D068C76250857` | ? | 2 | [cheats/9F2D068C76250857.txt](cheats/9F2D068C76250857.txt) |
 | `FC24C93AB8FC630B` | ? | 34 | [cheats/FC24C93AB8FC630B.txt](cheats/FC24C93AB8FC630B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A4F17AB0C365545B (v1.0.9)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `675D27811CB8F841` | ? | 2 | [cheats/675D27811CB8F841.txt](cheats/675D27811CB8F841.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 675D27811CB8F841
 

@@ -8,7 +8,7 @@
 | `BBF3F7535ED52140` | ? | 2 | [cheats/BBF3F7535ED52140.txt](cheats/BBF3F7535ED52140.txt) |
 | `CD63653C77E52D44` | ? | 7 | [cheats/CD63653C77E52D44.txt](cheats/CD63653C77E52D44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 962CAFE79900AF46
 

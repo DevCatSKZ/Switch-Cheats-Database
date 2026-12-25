@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5392C476ED03CF20` | 1.0.0 | 11 | [cheats/5392C476ED03CF20.txt](cheats/5392C476ED03CF20.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5392C476ED03CF20 (v1.0.0)
 

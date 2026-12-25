@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF1C53E6A85198F7` | ? | 2 | [cheats/AF1C53E6A85198F7.txt](cheats/AF1C53E6A85198F7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF1C53E6A85198F7
 

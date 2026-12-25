@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C5E18AD101C1B6DE` | 1.0.0s | 10 | [cheats/C5E18AD101C1B6DE.txt](cheats/C5E18AD101C1B6DE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C5E18AD101C1B6DE (v1.0.0s)
 

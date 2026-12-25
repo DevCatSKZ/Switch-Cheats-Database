@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7AC8CBFA0D59A04C` | 1.0.0 | 7 | [cheats/7AC8CBFA0D59A04C.txt](cheats/7AC8CBFA0D59A04C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7AC8CBFA0D59A04C (v1.0.0)
 

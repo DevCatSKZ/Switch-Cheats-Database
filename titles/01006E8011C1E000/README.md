@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F66CF247527E8B42` | ? | 6 | [cheats/F66CF247527E8B42.txt](cheats/F66CF247527E8B42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F66CF247527E8B42
 

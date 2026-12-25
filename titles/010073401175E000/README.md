@@ -8,7 +8,7 @@
 | `8778D3227D806567` | ? | 22 | [cheats/8778D3227D806567.txt](cheats/8778D3227D806567.txt) |
 | `D3CA5602F3467451` | ? | 6 | [cheats/D3CA5602F3467451.txt](cheats/D3CA5602F3467451.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8DB38F170B0149D (v1.2)
 

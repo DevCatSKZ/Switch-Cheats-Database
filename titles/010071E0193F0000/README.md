@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13B816EFA9BB9060` | ? | 5 | [cheats/13B816EFA9BB9060.txt](cheats/13B816EFA9BB9060.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13B816EFA9BB9060
 

@@ -8,7 +8,7 @@
 | `791D79EBD7A0115E` | 1.0.1 | 133 | [cheats/791D79EBD7A0115E.txt](cheats/791D79EBD7A0115E.txt) |
 | `4C1B5077EDB9D98E` | ? | 16 | [cheats/4C1B5077EDB9D98E.txt](cheats/4C1B5077EDB9D98E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1933FBAFE977FA75 (v1.0.2)
 

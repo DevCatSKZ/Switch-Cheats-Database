@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DE80092DADF600A2` | ? | 50 | [cheats/DE80092DADF600A2.txt](cheats/DE80092DADF600A2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE80092DADF600A2
 

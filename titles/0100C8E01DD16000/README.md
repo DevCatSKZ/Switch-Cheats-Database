@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3F2E96A4396944A1` | 1.3.0 | 115 | [cheats/3F2E96A4396944A1.txt](cheats/3F2E96A4396944A1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3F2E96A4396944A1 (v1.3.0)
 

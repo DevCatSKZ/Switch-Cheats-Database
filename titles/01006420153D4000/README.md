@@ -7,7 +7,7 @@
 | `257E4C339041D693` | ? | 8 | [cheats/257E4C339041D693.txt](cheats/257E4C339041D693.txt) |
 | `FC16FCF54CA9711A` | ? | 8 | [cheats/FC16FCF54CA9711A.txt](cheats/FC16FCF54CA9711A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 257E4C339041D693
 

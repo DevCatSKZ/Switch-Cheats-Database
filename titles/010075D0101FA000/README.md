@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DC21619C9456324C` | 1.0.0 | 25 | [cheats/DC21619C9456324C.txt](cheats/DC21619C9456324C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC21619C9456324C (v1.0.0)
 

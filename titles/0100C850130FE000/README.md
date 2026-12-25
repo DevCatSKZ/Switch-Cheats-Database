@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `15639F4BC0EB994E` | 1.0.2 | 26 | [cheats/15639F4BC0EB994E.txt](cheats/15639F4BC0EB994E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 15639F4BC0EB994E (v1.0.2)
 

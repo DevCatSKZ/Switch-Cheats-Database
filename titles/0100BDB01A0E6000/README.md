@@ -22,7 +22,7 @@
 | `E0A5A92EA4F37A3A` | ? | 2 | [cheats/E0A5A92EA4F37A3A.txt](cheats/E0A5A92EA4F37A3A.txt) |
 | `E6943FAD2661916E` | ? | 2 | [cheats/E6943FAD2661916E.txt](cheats/E6943FAD2661916E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 163613F9C02DA671
 

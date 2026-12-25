@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BE4EEEDC9C1C054A` | ? | 7 | [cheats/BE4EEEDC9C1C054A.txt](cheats/BE4EEEDC9C1C054A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BE4EEEDC9C1C054A
 

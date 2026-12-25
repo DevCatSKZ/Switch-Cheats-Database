@@ -11,7 +11,7 @@
 | `877A4236C64B0E4E` | ? | 12 | [cheats/877A4236C64B0E4E.txt](cheats/877A4236C64B0E4E.txt) |
 | `A85426058506934F` | ? | 27 | [cheats/A85426058506934F.txt](cheats/A85426058506934F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 364DC52DEB2A5C46 (v1.2.0)
 

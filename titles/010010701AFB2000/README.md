@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4269B38D74B7679C` | 1.3.0 | 3 | [cheats/4269B38D74B7679C.txt](cheats/4269B38D74B7679C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4269B38D74B7679C (v1.3.0)
 

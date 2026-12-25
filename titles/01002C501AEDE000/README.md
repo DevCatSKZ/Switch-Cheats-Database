@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3D1A93CBD8783C7D` | 1.1.0 | 6 | [cheats/3D1A93CBD8783C7D.txt](cheats/3D1A93CBD8783C7D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D1A93CBD8783C7D (v1.1.0)
 

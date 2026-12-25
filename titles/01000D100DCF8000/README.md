@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `86AA48E1585F2EE7` | 1.2.0 | 5 | [cheats/86AA48E1585F2EE7.txt](cheats/86AA48E1585F2EE7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 86AA48E1585F2EE7 (v1.2.0)
 

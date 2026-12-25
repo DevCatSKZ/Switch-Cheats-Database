@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `88ADD2CC1A8DDB4E` | ? | 1 | [cheats/88ADD2CC1A8DDB4E.txt](cheats/88ADD2CC1A8DDB4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 88ADD2CC1A8DDB4E
 

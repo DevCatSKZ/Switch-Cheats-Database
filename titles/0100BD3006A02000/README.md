@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D6427CCF92AF29E2` | ? | 6 | [cheats/D6427CCF92AF29E2.txt](cheats/D6427CCF92AF29E2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D6427CCF92AF29E2
 

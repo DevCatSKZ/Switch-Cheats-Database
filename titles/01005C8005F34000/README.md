@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6290D08CEB02EA4D` | 1.0.0 | 1 | [cheats/6290D08CEB02EA4D.txt](cheats/6290D08CEB02EA4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6290D08CEB02EA4D (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `28E6F0436FCA2D90` | 1.0.891299 | 22 | [cheats/28E6F0436FCA2D90.txt](cheats/28E6F0436FCA2D90.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28E6F0436FCA2D90 (v1.0.891299)
 

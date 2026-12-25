@@ -12,7 +12,7 @@
 | `927EACB5D9D14D33` | ? | 30 | [cheats/927EACB5D9D14D33.txt](cheats/927EACB5D9D14D33.txt) |
 | `B52FC65A9BB66580` | ? | 20 | [cheats/B52FC65A9BB66580.txt](cheats/B52FC65A9BB66580.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20EE036F0F679257
 

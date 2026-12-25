@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `833D81CC2E69914C` | ? | 3 | [cheats/833D81CC2E69914C.txt](cheats/833D81CC2E69914C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 833D81CC2E69914C
 

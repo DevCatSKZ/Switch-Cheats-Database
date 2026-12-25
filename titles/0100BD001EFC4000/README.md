@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AD8C995C744F2801` | 1.0.1 | 5 | [cheats/AD8C995C744F2801.txt](cheats/AD8C995C744F2801.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AD8C995C744F2801 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D8E7A91F33E3728F` | ? | 9 | [cheats/D8E7A91F33E3728F.txt](cheats/D8E7A91F33E3728F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D8E7A91F33E3728F
 

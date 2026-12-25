@@ -7,7 +7,7 @@
 | `219522748B02D4A9` | ? | 36 | [cheats/219522748B02D4A9.txt](cheats/219522748B02D4A9.txt) |
 | `4E425EFAA7C59230` | ? | 26 | [cheats/4E425EFAA7C59230.txt](cheats/4E425EFAA7C59230.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 219522748B02D4A9
 

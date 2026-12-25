@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A8D0FF7A3021645` | ? | 9 | [cheats/5A8D0FF7A3021645.txt](cheats/5A8D0FF7A3021645.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A8D0FF7A3021645
 

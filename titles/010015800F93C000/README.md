@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E6AF25ECBD97A207` | 1.0.2 | 1 | [cheats/E6AF25ECBD97A207.txt](cheats/E6AF25ECBD97A207.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E6AF25ECBD97A207 (v1.0.2)
 

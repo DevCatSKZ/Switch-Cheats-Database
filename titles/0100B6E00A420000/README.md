@@ -7,7 +7,7 @@
 | `D273F6D43B6F1AF6` | ? | 9 | [cheats/D273F6D43B6F1AF6.txt](cheats/D273F6D43B6F1AF6.txt) |
 | `E962BE62E05DDE43` | ? | 9 | [cheats/E962BE62E05DDE43.txt](cheats/E962BE62E05DDE43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D273F6D43B6F1AF6
 

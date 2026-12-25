@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E4EF84202DB9AB94` | 1.0.0 | 2 | [cheats/E4EF84202DB9AB94.txt](cheats/E4EF84202DB9AB94.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E4EF84202DB9AB94 (v1.0.0)
 

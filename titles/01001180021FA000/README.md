@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5EABC1E307D28486` | ? | 12 | [cheats/5EABC1E307D28486.txt](cheats/5EABC1E307D28486.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5EABC1E307D28486
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9C91C651555C9247` | ? | 11 | [cheats/9C91C651555C9247.txt](cheats/9C91C651555C9247.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C91C651555C9247
 

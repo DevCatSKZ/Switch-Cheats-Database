@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C97BDAA42B9410D3` | 1.0 | 1 | [cheats/C97BDAA42B9410D3.txt](cheats/C97BDAA42B9410D3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C97BDAA42B9410D3 (v1.0)
 

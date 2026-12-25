@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `924EFA9CC71A072E` | 1.02 | 35 | [cheats/924EFA9CC71A072E.txt](cheats/924EFA9CC71A072E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 924EFA9CC71A072E (v1.02)
 

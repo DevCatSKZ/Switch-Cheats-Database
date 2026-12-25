@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `94DE01F0651171F3` | ? | 3 | [cheats/94DE01F0651171F3.txt](cheats/94DE01F0651171F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 94DE01F0651171F3
 

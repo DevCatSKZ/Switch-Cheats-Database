@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3D46F1C57C982E45` | ? | 6 | [cheats/3D46F1C57C982E45.txt](cheats/3D46F1C57C982E45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D46F1C57C982E45
 

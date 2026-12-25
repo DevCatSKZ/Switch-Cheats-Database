@@ -24,7 +24,7 @@
 | `85A82C549C90D9B4` | ? | 40 | [cheats/85A82C549C90D9B4.txt](cheats/85A82C549C90D9B4.txt) |
 | `8BFC21490C5E20FF` | ? | 41 | [cheats/8BFC21490C5E20FF.txt](cheats/8BFC21490C5E20FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F74B633E480E4E16 (v1.0.6.1267)
 

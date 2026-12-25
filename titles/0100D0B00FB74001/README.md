@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D76A84B068F61C70` | ? | 7 | [cheats/D76A84B068F61C70.txt](cheats/D76A84B068F61C70.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D76A84B068F61C70
 

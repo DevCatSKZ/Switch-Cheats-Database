@@ -7,7 +7,7 @@
 | `15B87FDC1D89954C` | ? | 3 | [cheats/15B87FDC1D89954C.txt](cheats/15B87FDC1D89954C.txt) |
 | `2745FD4AFF073F4E` | ? | 1 | [cheats/2745FD4AFF073F4E.txt](cheats/2745FD4AFF073F4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 15B87FDC1D89954C
 

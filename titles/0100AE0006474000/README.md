@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AB95DDDA1868D7A7` | 1.3 | 11 | [cheats/AB95DDDA1868D7A7.txt](cheats/AB95DDDA1868D7A7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AB95DDDA1868D7A7 (v1.3)
 

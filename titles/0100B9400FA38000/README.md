@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `66EB9B52DC430942` | ? | 20 | [cheats/66EB9B52DC430942.txt](cheats/66EB9B52DC430942.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 66EB9B52DC430942
 

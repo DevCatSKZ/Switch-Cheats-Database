@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AEE6DCCC06D9C05B` | 1.0.0 | 61 | [cheats/AEE6DCCC06D9C05B.txt](cheats/AEE6DCCC06D9C05B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AEE6DCCC06D9C05B (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `766E3F3A3A383309` | 1.0.0 | 4 | [cheats/766E3F3A3A383309.txt](cheats/766E3F3A3A383309.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 766E3F3A3A383309 (v1.0.0)
 

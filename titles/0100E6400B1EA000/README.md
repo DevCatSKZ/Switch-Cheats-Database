@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D95BAAADDE3908EF` | ? | 2 | [cheats/D95BAAADDE3908EF.txt](cheats/D95BAAADDE3908EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D95BAAADDE3908EF
 

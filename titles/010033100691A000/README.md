@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AC20F6432B5CA44B` | ? | 2 | [cheats/AC20F6432B5CA44B.txt](cheats/AC20F6432B5CA44B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AC20F6432B5CA44B
 

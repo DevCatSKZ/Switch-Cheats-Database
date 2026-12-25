@@ -28,7 +28,7 @@
 | `DFE3C7C2880CE91D` | ? | 7 | [cheats/DFE3C7C2880CE91D.txt](cheats/DFE3C7C2880CE91D.txt) |
 | `E5EFEF0CABB585CC` | ? | 4 | [cheats/E5EFEF0CABB585CC.txt](cheats/E5EFEF0CABB585CC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6EE15D1E9BC5CE90 (v1.6.0)
 

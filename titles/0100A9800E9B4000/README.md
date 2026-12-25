@@ -8,7 +8,7 @@
 | `767DC7B2885026A8` | 1.1.0 | 18 | [cheats/767DC7B2885026A8.txt](cheats/767DC7B2885026A8.txt) |
 | `9CD9F2F0034FDE6B` | ? | 11 | [cheats/9CD9F2F0034FDE6B.txt](cheats/9CD9F2F0034FDE6B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A1BF67D25FC2ED0 (v1.1.0)
 

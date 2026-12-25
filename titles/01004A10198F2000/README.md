@@ -7,7 +7,7 @@
 | `996CBC51C60633B8` | ? | 10 | [cheats/996CBC51C60633B8.txt](cheats/996CBC51C60633B8.txt) |
 | `E180E5031463A391` | ? | 10 | [cheats/E180E5031463A391.txt](cheats/E180E5031463A391.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 996CBC51C60633B8
 

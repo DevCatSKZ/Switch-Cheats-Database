@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `47841761051E4741` | 1.0.0 | 35 | [cheats/47841761051E4741.txt](cheats/47841761051E4741.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 47841761051E4741 (v1.0.0)
 

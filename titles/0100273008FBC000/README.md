@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B657840C3D2D554E` | 1.0.1 | 51 | [cheats/B657840C3D2D554E.txt](cheats/B657840C3D2D554E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B657840C3D2D554E (v1.0.1)
 

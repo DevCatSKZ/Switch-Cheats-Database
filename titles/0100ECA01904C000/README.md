@@ -7,7 +7,7 @@
 | `5F8D2CB5B7509C11` | 1.1.1 | 5 | [cheats/5F8D2CB5B7509C11.txt](cheats/5F8D2CB5B7509C11.txt) |
 | `F7C9A1C51BA1A307` | ? | 11 | [cheats/F7C9A1C51BA1A307.txt](cheats/F7C9A1C51BA1A307.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F8D2CB5B7509C11 (v1.1.1)
 

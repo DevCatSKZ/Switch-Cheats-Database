@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3776E7BBC7C01E43` | 1.0.2.0 | 2 | [cheats/3776E7BBC7C01E43.txt](cheats/3776E7BBC7C01E43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3776E7BBC7C01E43 (v1.0.2.0)
 

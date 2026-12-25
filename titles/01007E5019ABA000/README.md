@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EA2FF41CF2409984` | 1.1.0 | 1 | [cheats/EA2FF41CF2409984.txt](cheats/EA2FF41CF2409984.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EA2FF41CF2409984 (v1.1.0)
 

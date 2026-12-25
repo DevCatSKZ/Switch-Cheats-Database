@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6BAF96FA4EB7D660` | 1.0.2 | 17 | [cheats/6BAF96FA4EB7D660.txt](cheats/6BAF96FA4EB7D660.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6BAF96FA4EB7D660 (v1.0.2)
 

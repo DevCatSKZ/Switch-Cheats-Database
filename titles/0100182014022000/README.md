@@ -10,7 +10,7 @@
 | `A60E8CA86C6FD704` | ? | 45 | [cheats/A60E8CA86C6FD704.txt](cheats/A60E8CA86C6FD704.txt) |
 | `B8445417486F1D89` | ? | 2 | [cheats/B8445417486F1D89.txt](cheats/B8445417486F1D89.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9151E53EE514B03A (v1.0.8)
 

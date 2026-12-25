@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8CC6E94AACEF664E` | ? | 4 | [cheats/8CC6E94AACEF664E.txt](cheats/8CC6E94AACEF664E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8CC6E94AACEF664E
 

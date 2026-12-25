@@ -7,7 +7,7 @@
 | `3B7E873FFBD81158` | 2.0.0.1 | 54 | [cheats/3B7E873FFBD81158.txt](cheats/3B7E873FFBD81158.txt) |
 | `9D8D1441710EFE55` | ? | 10 | [cheats/9D8D1441710EFE55.txt](cheats/9D8D1441710EFE55.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B7E873FFBD81158 (v2.0.0.1)
 

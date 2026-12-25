@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EADDD1DA21FAB72B` | 1.0.12 | 57 | [cheats/EADDD1DA21FAB72B.txt](cheats/EADDD1DA21FAB72B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EADDD1DA21FAB72B (v1.0.12)
 

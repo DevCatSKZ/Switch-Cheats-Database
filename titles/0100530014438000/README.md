@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B1AFBB02475AD7E3` | 1.0.1 | 113 | [cheats/B1AFBB02475AD7E3.txt](cheats/B1AFBB02475AD7E3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1AFBB02475AD7E3 (v1.0.1)
 

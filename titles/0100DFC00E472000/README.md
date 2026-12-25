@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `448C08A9533F3CAD` | 1.0.1 | 2 | [cheats/448C08A9533F3CAD.txt](cheats/448C08A9533F3CAD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 448C08A9533F3CAD (v1.0.1)
 

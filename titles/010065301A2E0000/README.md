@@ -10,7 +10,7 @@
 | `7266AEB08847B0FA` | ? | 79 | [cheats/7266AEB08847B0FA.txt](cheats/7266AEB08847B0FA.txt) |
 | `D332528665993801` | ? | 70 | [cheats/D332528665993801.txt](cheats/D332528665993801.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D214BA64D902AEDA (v1.1.0)
 

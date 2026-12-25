@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0FB01096C008B3AC` | 1.0.1 | 9 | [cheats/0FB01096C008B3AC.txt](cheats/0FB01096C008B3AC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0FB01096C008B3AC (v1.0.1)
 

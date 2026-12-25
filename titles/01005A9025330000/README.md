@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6AB29DB24F8681F9` | 1.0.0 | 7 | [cheats/6AB29DB24F8681F9.txt](cheats/6AB29DB24F8681F9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6AB29DB24F8681F9 (v1.0.0)
 

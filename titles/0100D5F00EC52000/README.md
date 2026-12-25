@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F9284CC26FC6564F` | ? | 5 | [cheats/F9284CC26FC6564F.txt](cheats/F9284CC26FC6564F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F9284CC26FC6564F
 

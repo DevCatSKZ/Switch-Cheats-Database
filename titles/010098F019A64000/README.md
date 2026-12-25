@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B8920A9247AD29C` | 1.0.0 | 17 | [cheats/9B8920A9247AD29C.txt](cheats/9B8920A9247AD29C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B8920A9247AD29C (v1.0.0)
 

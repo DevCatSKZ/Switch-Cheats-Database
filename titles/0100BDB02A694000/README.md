@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C9EDA986679A626A` | 1.0.0 | 1 | [cheats/C9EDA986679A626A.txt](cheats/C9EDA986679A626A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C9EDA986679A626A (v1.0.0)
 

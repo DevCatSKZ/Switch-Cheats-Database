@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4474303673D3B2E0` | 1.0.1 | 8 | [cheats/4474303673D3B2E0.txt](cheats/4474303673D3B2E0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4474303673D3B2E0 (v1.0.1)
 

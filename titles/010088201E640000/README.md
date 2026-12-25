@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BA28BDB19B70B30A` | 1.0.1 | 4 | [cheats/BA28BDB19B70B30A.txt](cheats/BA28BDB19B70B30A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BA28BDB19B70B30A (v1.0.1)
 

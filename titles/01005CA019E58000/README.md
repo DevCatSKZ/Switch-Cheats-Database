@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D1FCDF23E22F3F39` | 1.01 | 6 | [cheats/D1FCDF23E22F3F39.txt](cheats/D1FCDF23E22F3F39.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D1FCDF23E22F3F39 (v1.01)
 

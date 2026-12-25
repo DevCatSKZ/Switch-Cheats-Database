@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D75DBE0C21357141` | 1.1.0 | 21 | [cheats/D75DBE0C21357141.txt](cheats/D75DBE0C21357141.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D75DBE0C21357141 (v1.1.0)
 

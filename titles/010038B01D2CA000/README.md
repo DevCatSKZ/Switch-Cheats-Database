@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8C3B2AA4CDA1E98B` | ? | 4 | [cheats/8C3B2AA4CDA1E98B.txt](cheats/8C3B2AA4CDA1E98B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8C3B2AA4CDA1E98B
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BCA1A793E41A4836` | 1.3.0 | 12 | [cheats/BCA1A793E41A4836.txt](cheats/BCA1A793E41A4836.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BCA1A793E41A4836 (v1.3.0)
 

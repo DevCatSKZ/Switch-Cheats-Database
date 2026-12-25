@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `75FBAE1CEF23ED48` | ? | 12 | [cheats/75FBAE1CEF23ED48.txt](cheats/75FBAE1CEF23ED48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 75FBAE1CEF23ED48
 

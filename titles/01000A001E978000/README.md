@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8006DAE28902A3D4` | 1.1.0.0 | 13 | [cheats/8006DAE28902A3D4.txt](cheats/8006DAE28902A3D4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8006DAE28902A3D4 (v1.1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6EE12E07E6151A74` | ? | 5 | [cheats/6EE12E07E6151A74.txt](cheats/6EE12E07E6151A74.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6EE12E07E6151A74
 

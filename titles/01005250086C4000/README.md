@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ECE85107B8DC81DB` | 1.0.0 | 85 | [cheats/ECE85107B8DC81DB.txt](cheats/ECE85107B8DC81DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ECE85107B8DC81DB (v1.0.0)
 

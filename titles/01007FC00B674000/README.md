@@ -7,7 +7,7 @@
 | `3112AD812B0A0C45` | ? | 2 | [cheats/3112AD812B0A0C45.txt](cheats/3112AD812B0A0C45.txt) |
 | `8D2316A709875547` | ? | 4 | [cheats/8D2316A709875547.txt](cheats/8D2316A709875547.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3112AD812B0A0C45
 

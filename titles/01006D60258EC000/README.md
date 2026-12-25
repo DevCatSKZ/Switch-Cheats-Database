@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `73140E0A9688F3E8` | 1.0.1 | 18 | [cheats/73140E0A9688F3E8.txt](cheats/73140E0A9688F3E8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 73140E0A9688F3E8 (v1.0.1)
 

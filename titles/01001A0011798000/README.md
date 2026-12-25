@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D07802E022207509` | ? | 5 | [cheats/D07802E022207509.txt](cheats/D07802E022207509.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D07802E022207509
 

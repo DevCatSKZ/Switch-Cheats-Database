@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A7833A29BBB58648` | 1.0.0 | 4 | [cheats/A7833A29BBB58648.txt](cheats/A7833A29BBB58648.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A7833A29BBB58648 (v1.0.0)
 

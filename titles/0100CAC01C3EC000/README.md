@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0ED64E0FD2D1D949` | 1.0.0 | 11 | [cheats/0ED64E0FD2D1D949.txt](cheats/0ED64E0FD2D1D949.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0ED64E0FD2D1D949 (v1.0.0)
 

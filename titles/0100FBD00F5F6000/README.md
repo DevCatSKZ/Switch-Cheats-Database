@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B999BD4C357F1BE3` | ? | 2 | [cheats/B999BD4C357F1BE3.txt](cheats/B999BD4C357F1BE3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B999BD4C357F1BE3
 

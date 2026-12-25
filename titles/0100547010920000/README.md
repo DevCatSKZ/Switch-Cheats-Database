@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F61B94412A715BA` | 1.0.0 | 4 | [cheats/4F61B94412A715BA.txt](cheats/4F61B94412A715BA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F61B94412A715BA (v1.0.0)
 

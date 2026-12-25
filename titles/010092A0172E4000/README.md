@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C4067E8CB3258656` | 1.0.2 | 12 | [cheats/C4067E8CB3258656.txt](cheats/C4067E8CB3258656.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C4067E8CB3258656 (v1.0.2)
 

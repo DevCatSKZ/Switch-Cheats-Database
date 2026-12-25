@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `688B6CCFE599004E` | ? | 11 | [cheats/688B6CCFE599004E.txt](cheats/688B6CCFE599004E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 688B6CCFE599004E
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FCC9EDE926272493` | ? | 35 | [cheats/FCC9EDE926272493.txt](cheats/FCC9EDE926272493.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FCC9EDE926272493
 

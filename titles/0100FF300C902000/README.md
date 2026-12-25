@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EB57CF3434044523` | 1.2.0 | 2 | [cheats/EB57CF3434044523.txt](cheats/EB57CF3434044523.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EB57CF3434044523 (v1.2.0)
 

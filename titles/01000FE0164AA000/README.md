@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9D8382D802511043` | 4.1.0 | 5 | [cheats/9D8382D802511043.txt](cheats/9D8382D802511043.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9D8382D802511043 (v4.1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E215451D45562E0` | 1.0.1 | 6 | [cheats/3E215451D45562E0.txt](cheats/3E215451D45562E0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E215451D45562E0 (v1.0.1)
 

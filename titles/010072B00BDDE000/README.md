@@ -7,7 +7,7 @@
 | `188F1ED1673FACBD` | 1.0.4 | 7 | [cheats/188F1ED1673FACBD.txt](cheats/188F1ED1673FACBD.txt) |
 | `2E6FA6FAE12D8085` | ? | 2 | [cheats/2E6FA6FAE12D8085.txt](cheats/2E6FA6FAE12D8085.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 188F1ED1673FACBD (v1.0.4)
 

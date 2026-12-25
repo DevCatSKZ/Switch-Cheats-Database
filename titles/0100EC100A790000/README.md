@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F89CC6C0AE94744C` | ? | 4 | [cheats/F89CC6C0AE94744C.txt](cheats/F89CC6C0AE94744C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F89CC6C0AE94744C
 

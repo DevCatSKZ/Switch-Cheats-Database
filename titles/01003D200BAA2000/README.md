@@ -7,7 +7,7 @@
 | `3AB632DEE82D5944` | 1.0.2 | 15 | [cheats/3AB632DEE82D5944.txt](cheats/3AB632DEE82D5944.txt) |
 | `9DDA1EFEEF70DE46` | ? | 86 | [cheats/9DDA1EFEEF70DE46.txt](cheats/9DDA1EFEEF70DE46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AB632DEE82D5944 (v1.0.2)
 

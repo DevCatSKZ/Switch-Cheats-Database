@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AB58E00B5C6BB7AF` | 3.0.1 | 35 | [cheats/AB58E00B5C6BB7AF.txt](cheats/AB58E00B5C6BB7AF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AB58E00B5C6BB7AF (v3.0.1)
 

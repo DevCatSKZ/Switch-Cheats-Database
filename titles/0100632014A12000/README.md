@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32EDE94479396CE1` | ? | 1 | [cheats/32EDE94479396CE1.txt](cheats/32EDE94479396CE1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32EDE94479396CE1
 

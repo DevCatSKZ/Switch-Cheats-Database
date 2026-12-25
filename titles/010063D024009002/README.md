@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F97DD29858242FF8` | ? | 30 | [cheats/F97DD29858242FF8.txt](cheats/F97DD29858242FF8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F97DD29858242FF8
 

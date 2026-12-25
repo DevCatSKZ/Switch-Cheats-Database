@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5197521A3EED9A81` | ? | 3 | [cheats/5197521A3EED9A81.txt](cheats/5197521A3EED9A81.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5197521A3EED9A81
 

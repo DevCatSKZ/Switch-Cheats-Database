@@ -8,7 +8,7 @@
 | `4CBB479C075A1943` | ? | 2 | [cheats/4CBB479C075A1943.txt](cheats/4CBB479C075A1943.txt) |
 | `84D0B541B520ED47` | ? | 11 | [cheats/84D0B541B520ED47.txt](cheats/84D0B541B520ED47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB018DD1EE073940 (v1.0.2)
 

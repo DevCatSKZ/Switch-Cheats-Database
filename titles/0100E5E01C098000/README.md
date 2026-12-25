@@ -7,7 +7,7 @@
 | `F255EFC83DE7B07D` | 1.0.3 | 22 | [cheats/F255EFC83DE7B07D.txt](cheats/F255EFC83DE7B07D.txt) |
 | `4ABB77890BA0D8F2` | 1.0.1 | 29 | [cheats/4ABB77890BA0D8F2.txt](cheats/4ABB77890BA0D8F2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F255EFC83DE7B07D (v1.0.3)
 

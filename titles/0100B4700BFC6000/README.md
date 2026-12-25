@@ -7,7 +7,7 @@
 | `EBF7DE558D554C7E` | 1.0.5 | 9 | [cheats/EBF7DE558D554C7E.txt](cheats/EBF7DE558D554C7E.txt) |
 | `6BA63EBC3BA1B4DA` | ? | 12 | [cheats/6BA63EBC3BA1B4DA.txt](cheats/6BA63EBC3BA1B4DA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EBF7DE558D554C7E (v1.0.5)
 

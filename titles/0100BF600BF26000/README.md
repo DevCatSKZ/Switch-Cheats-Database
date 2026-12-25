@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C51FC4337E825148` | 1.0.1 | 25 | [cheats/C51FC4337E825148.txt](cheats/C51FC4337E825148.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C51FC4337E825148 (v1.0.1)
 

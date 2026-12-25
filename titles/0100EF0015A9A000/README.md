@@ -7,7 +7,7 @@
 | `667484A8F759B6FD` | 1.0.2 | 24 | [cheats/667484A8F759B6FD.txt](cheats/667484A8F759B6FD.txt) |
 | `93A2A9A7C1BE5AA3` | ? | 19 | [cheats/93A2A9A7C1BE5AA3.txt](cheats/93A2A9A7C1BE5AA3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 667484A8F759B6FD (v1.0.2)
 

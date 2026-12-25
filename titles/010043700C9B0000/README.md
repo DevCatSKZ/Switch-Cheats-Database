@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3A0106E62D85BA84` | 1.2.0 | 8 | [cheats/3A0106E62D85BA84.txt](cheats/3A0106E62D85BA84.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A0106E62D85BA84 (v1.2.0)
 

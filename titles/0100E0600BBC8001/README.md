@@ -7,7 +7,7 @@
 | `8B679E3F55BD9DE5` | ? | 17 | [cheats/8B679E3F55BD9DE5.txt](cheats/8B679E3F55BD9DE5.txt) |
 | `CB4964F21CD34F6D` | ? | 57 | [cheats/CB4964F21CD34F6D.txt](cheats/CB4964F21CD34F6D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8B679E3F55BD9DE5
 

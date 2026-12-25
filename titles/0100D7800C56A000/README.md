@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `76AFB6A1DB0A65D9` | ? | 5 | [cheats/76AFB6A1DB0A65D9.txt](cheats/76AFB6A1DB0A65D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 76AFB6A1DB0A65D9
 

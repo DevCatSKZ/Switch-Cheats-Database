@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2A82F213D5BCCC4B` | 1.09.1 | 8 | [cheats/2A82F213D5BCCC4B.txt](cheats/2A82F213D5BCCC4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2A82F213D5BCCC4B (v1.09.1)
 

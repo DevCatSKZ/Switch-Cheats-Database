@@ -7,7 +7,7 @@
 | `0FE6747D03EBA4E3` | 1.2.0 | 4 | [cheats/0FE6747D03EBA4E3.txt](cheats/0FE6747D03EBA4E3.txt) |
 | `5AAA63BEF45A8C0A` | 1.1.0 | 7 | [cheats/5AAA63BEF45A8C0A.txt](cheats/5AAA63BEF45A8C0A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0FE6747D03EBA4E3 (v1.2.0)
 

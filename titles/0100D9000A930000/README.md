@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32B4BBE0D88214D3` | 1.0.2 | 4 | [cheats/32B4BBE0D88214D3.txt](cheats/32B4BBE0D88214D3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32B4BBE0D88214D3 (v1.0.2)
 

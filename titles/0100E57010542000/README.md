@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3FB33205C25D3436` | 1.0.0 | 24 | [cheats/3FB33205C25D3436.txt](cheats/3FB33205C25D3436.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3FB33205C25D3436 (v1.0.0)
 

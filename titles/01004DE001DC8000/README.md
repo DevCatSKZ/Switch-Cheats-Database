@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `35F6DBC315CD74C7` | ? | 3 | [cheats/35F6DBC315CD74C7.txt](cheats/35F6DBC315CD74C7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 35F6DBC315CD74C7
 

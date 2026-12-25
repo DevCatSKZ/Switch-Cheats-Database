@@ -7,7 +7,7 @@
 | `80B750F7AB6A6D9B` | 1.0.1 | 8 | [cheats/80B750F7AB6A6D9B.txt](cheats/80B750F7AB6A6D9B.txt) |
 | `E4FFB041ED1E1B44` | ? | 8 | [cheats/E4FFB041ED1E1B44.txt](cheats/E4FFB041ED1E1B44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 80B750F7AB6A6D9B (v1.0.1)
 

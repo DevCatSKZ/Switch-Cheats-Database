@@ -8,7 +8,7 @@
 | `230439B784CD7724` | 1.1.8 | 43 | [cheats/230439B784CD7724.txt](cheats/230439B784CD7724.txt) |
 | `E2B550A95E471A75` | ? | 2 | [cheats/E2B550A95E471A75.txt](cheats/E2B550A95E471A75.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9375B396ADE92E2A (v1.2.12b)
 

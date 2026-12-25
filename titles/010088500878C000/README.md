@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `05F3E162D09C4C5B` | ? | 1 | [cheats/05F3E162D09C4C5B.txt](cheats/05F3E162D09C4C5B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 05F3E162D09C4C5B
 

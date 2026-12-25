@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54211726D36A8D9C` | 1.0.2 | 16 | [cheats/54211726D36A8D9C.txt](cheats/54211726D36A8D9C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54211726D36A8D9C (v1.0.2)
 

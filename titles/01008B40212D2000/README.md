@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `91925CB98ED597AB` | 1.1.1 | 15 | [cheats/91925CB98ED597AB.txt](cheats/91925CB98ED597AB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 91925CB98ED597AB (v1.1.1)
 

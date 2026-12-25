@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A1BA532E6151E8A5` | 1.0.1 | 97 | [cheats/A1BA532E6151E8A5.txt](cheats/A1BA532E6151E8A5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A1BA532E6151E8A5 (v1.0.1)
 

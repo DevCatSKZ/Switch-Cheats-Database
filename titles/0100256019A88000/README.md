@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B3B5BDB05211183` | 1.0.0 | 3 | [cheats/3B3B5BDB05211183.txt](cheats/3B3B5BDB05211183.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B3B5BDB05211183 (v1.0.0)
 

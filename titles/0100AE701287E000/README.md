@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0EB2CDC7CF560B04` | ? | 2 | [cheats/0EB2CDC7CF560B04.txt](cheats/0EB2CDC7CF560B04.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0EB2CDC7CF560B04
 

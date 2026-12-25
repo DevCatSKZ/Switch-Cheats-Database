@@ -7,7 +7,7 @@
 | `579CE7DD110A448B` | 1.2.0 | 9 | [cheats/579CE7DD110A448B.txt](cheats/579CE7DD110A448B.txt) |
 | `6D4FAB9FDC8F9E93` | ? | 5 | [cheats/6D4FAB9FDC8F9E93.txt](cheats/6D4FAB9FDC8F9E93.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 579CE7DD110A448B (v1.2.0)
 

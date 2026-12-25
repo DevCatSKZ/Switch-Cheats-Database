@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6945855DD2799048` | ? | 4 | [cheats/6945855DD2799048.txt](cheats/6945855DD2799048.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6945855DD2799048
 

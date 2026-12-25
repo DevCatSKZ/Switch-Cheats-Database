@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8FB0C2D2A6730D26` | 1.1 | 13 | [cheats/8FB0C2D2A6730D26.txt](cheats/8FB0C2D2A6730D26.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8FB0C2D2A6730D26 (v1.1)
 

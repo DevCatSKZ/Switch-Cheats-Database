@@ -8,7 +8,7 @@
 | `564956551B65DD44` | ? | 1 | [cheats/564956551B65DD44.txt](cheats/564956551B65DD44.txt) |
 | `DD95D1A6EC0ADF42` | ? | 1 | [cheats/DD95D1A6EC0ADF42.txt](cheats/DD95D1A6EC0ADF42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E8B2EEC47779448
 

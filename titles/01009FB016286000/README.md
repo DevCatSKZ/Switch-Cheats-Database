@@ -7,7 +7,7 @@
 | `F57DB1FA410FD9DD` | 2.0.2 | 31 | [cheats/F57DB1FA410FD9DD.txt](cheats/F57DB1FA410FD9DD.txt) |
 | `7BD427EF7F9C1E6A` | 2.0.0 | 33 | [cheats/7BD427EF7F9C1E6A.txt](cheats/7BD427EF7F9C1E6A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F57DB1FA410FD9DD (v2.0.2)
 

@@ -7,7 +7,7 @@
 | `1C27202E57FFC144` | 1.0.5 | 2 | [cheats/1C27202E57FFC144.txt](cheats/1C27202E57FFC144.txt) |
 | `B85CC79572D71C41` | 1.0.2 | 2 | [cheats/B85CC79572D71C41.txt](cheats/B85CC79572D71C41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C27202E57FFC144 (v1.0.5)
 

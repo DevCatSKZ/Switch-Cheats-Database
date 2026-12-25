@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ED6980128B99108A` | ? | 9 | [cheats/ED6980128B99108A.txt](cheats/ED6980128B99108A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ED6980128B99108A
 

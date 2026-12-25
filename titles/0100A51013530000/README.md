@@ -7,7 +7,7 @@
 | `38532D3EFA8C1542` | ? | 21 | [cheats/38532D3EFA8C1542.txt](cheats/38532D3EFA8C1542.txt) |
 | `B895F6F2C665554B` | ? | 2 | [cheats/B895F6F2C665554B.txt](cheats/B895F6F2C665554B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38532D3EFA8C1542
 

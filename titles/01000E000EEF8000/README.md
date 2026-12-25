@@ -7,7 +7,7 @@
 | `236D582155DD4546` | ? | 8 | [cheats/236D582155DD4546.txt](cheats/236D582155DD4546.txt) |
 | `6626E13268010C47` | ? | 5 | [cheats/6626E13268010C47.txt](cheats/6626E13268010C47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 236D582155DD4546
 

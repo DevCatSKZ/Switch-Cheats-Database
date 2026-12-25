@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `04A3C0FD3CE8553D` | ? | 1 | [cheats/04A3C0FD3CE8553D.txt](cheats/04A3C0FD3CE8553D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 04A3C0FD3CE8553D
 

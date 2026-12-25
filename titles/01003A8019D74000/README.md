@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `99CAD61C03B609F4` | 1.0.3 | 4 | [cheats/99CAD61C03B609F4.txt](cheats/99CAD61C03B609F4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 99CAD61C03B609F4 (v1.0.3)
 

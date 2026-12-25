@@ -7,7 +7,7 @@
 | `BDDD7E8FA07C8C75` | 1.0.1 | 8 | [cheats/BDDD7E8FA07C8C75.txt](cheats/BDDD7E8FA07C8C75.txt) |
 | `6337371DBB31733C` | ? | 9 | [cheats/6337371DBB31733C.txt](cheats/6337371DBB31733C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BDDD7E8FA07C8C75 (v1.0.1)
 

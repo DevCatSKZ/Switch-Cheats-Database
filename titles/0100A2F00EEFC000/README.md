@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6DACEF3FD1431455` | ? | 5 | [cheats/6DACEF3FD1431455.txt](cheats/6DACEF3FD1431455.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6DACEF3FD1431455
 

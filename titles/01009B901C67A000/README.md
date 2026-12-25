@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F20F184AED89DA62` | ? | 17 | [cheats/F20F184AED89DA62.txt](cheats/F20F184AED89DA62.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F20F184AED89DA62
 

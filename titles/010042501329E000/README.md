@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `119C804970C52CD2` | ? | 8 | [cheats/119C804970C52CD2.txt](cheats/119C804970C52CD2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 119C804970C52CD2
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4CBD150A248DA39C` | ? | 100 | [cheats/4CBD150A248DA39C.txt](cheats/4CBD150A248DA39C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4CBD150A248DA39C
 

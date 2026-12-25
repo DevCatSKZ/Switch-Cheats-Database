@@ -8,7 +8,7 @@
 | `44D8102A3A314307` | ? | 6 | [cheats/44D8102A3A314307.txt](cheats/44D8102A3A314307.txt) |
 | `C2743DA0740C6A26` | ? | 3 | [cheats/C2743DA0740C6A26.txt](cheats/C2743DA0740C6A26.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0EF3A1CEDD05AC30
 

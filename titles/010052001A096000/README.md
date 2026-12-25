@@ -8,7 +8,7 @@
 | `6E7ADC5714437430` | ? | 17 | [cheats/6E7ADC5714437430.txt](cheats/6E7ADC5714437430.txt) |
 | `C7CC59D8B60D5A6E` | ? | 22 | [cheats/C7CC59D8B60D5A6E.txt](cheats/C7CC59D8B60D5A6E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CF164AAE2BE9850D (v1.0.2)
 

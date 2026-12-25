@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A59441C82FE72733` | 1.0.1 | 7 | [cheats/A59441C82FE72733.txt](cheats/A59441C82FE72733.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A59441C82FE72733 (v1.0.1)
 

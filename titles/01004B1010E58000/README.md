@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `78C93F31319080E0` | 1.0.0 | 6 | [cheats/78C93F31319080E0.txt](cheats/78C93F31319080E0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 78C93F31319080E0 (v1.0.0)
 

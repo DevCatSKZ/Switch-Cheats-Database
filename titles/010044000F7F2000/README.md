@@ -8,7 +8,7 @@
 | `C66DF87114D6A44B` | ? | 4 | [cheats/C66DF87114D6A44B.txt](cheats/C66DF87114D6A44B.txt) |
 | `FABE51450032974D` | ? | 12 | [cheats/FABE51450032974D.txt](cheats/FABE51450032974D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 195D347B5FC2FD40
 

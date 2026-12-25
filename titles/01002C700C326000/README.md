@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E87ACAD6E878C33` | 1.0.1 | 10 | [cheats/4E87ACAD6E878C33.txt](cheats/4E87ACAD6E878C33.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E87ACAD6E878C33 (v1.0.1)
 

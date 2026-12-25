@@ -10,7 +10,7 @@
 | `18AA1A686407F14C` | 1.0.4 | 26 | [cheats/18AA1A686407F14C.txt](cheats/18AA1A686407F14C.txt) |
 | `872BD0CCED31F664` | 1.0.3 | 29 | [cheats/872BD0CCED31F664.txt](cheats/872BD0CCED31F664.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EACF2312BDA9682A (v1.1.0)
 

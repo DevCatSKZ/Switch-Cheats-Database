@@ -8,7 +8,7 @@
 | `B686E3C2AC685A41` | ? | 6 | [cheats/B686E3C2AC685A41.txt](cheats/B686E3C2AC685A41.txt) |
 | `E8A03ACD481A0D48` | ? | 3 | [cheats/E8A03ACD481A0D48.txt](cheats/E8A03ACD481A0D48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 97E45918D2113640 (v1.0.2)
 

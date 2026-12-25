@@ -9,7 +9,7 @@
 | `81CD4E0887E05420` | ? | 6 | [cheats/81CD4E0887E05420.txt](cheats/81CD4E0887E05420.txt) |
 | `881D373ADF68A62E` | ? | 7 | [cheats/881D373ADF68A62E.txt](cheats/881D373ADF68A62E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0670FFE5088A2139
 

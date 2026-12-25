@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7E2AA1ED5A6F65FA` | 1.1.2 | 5 | [cheats/7E2AA1ED5A6F65FA.txt](cheats/7E2AA1ED5A6F65FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7E2AA1ED5A6F65FA (v1.1.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `83092FBDF5F6AD4C` | 1.0.1.7 | 27 | [cheats/83092FBDF5F6AD4C.txt](cheats/83092FBDF5F6AD4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 83092FBDF5F6AD4C (v1.0.1.7)
 

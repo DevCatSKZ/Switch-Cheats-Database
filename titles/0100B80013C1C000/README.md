@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A475D0073EA170B0` | 1.0.0 | 2 | [cheats/A475D0073EA170B0.txt](cheats/A475D0073EA170B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A475D0073EA170B0 (v1.0.0)
 

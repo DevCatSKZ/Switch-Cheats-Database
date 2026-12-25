@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `392F7C459B70D848` | ? | 10 | [cheats/392F7C459B70D848.txt](cheats/392F7C459B70D848.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 392F7C459B70D848
 

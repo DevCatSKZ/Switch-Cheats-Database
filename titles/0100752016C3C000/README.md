@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3D498AD484C9FBC0` | 1.0.1 | 11 | [cheats/3D498AD484C9FBC0.txt](cheats/3D498AD484C9FBC0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D498AD484C9FBC0 (v1.0.1)
 

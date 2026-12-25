@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A6069D8D14422130` | 1.0.0 | 10 | [cheats/A6069D8D14422130.txt](cheats/A6069D8D14422130.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A6069D8D14422130 (v1.0.0)
 

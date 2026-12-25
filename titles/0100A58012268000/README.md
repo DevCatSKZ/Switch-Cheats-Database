@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95F978B38ED9B44D` | ? | 2 | [cheats/95F978B38ED9B44D.txt](cheats/95F978B38ED9B44D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95F978B38ED9B44D
 

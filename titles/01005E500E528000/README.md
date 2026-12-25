@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `28F6C06633F0534B` | ? | 4 | [cheats/28F6C06633F0534B.txt](cheats/28F6C06633F0534B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28F6C06633F0534B
 

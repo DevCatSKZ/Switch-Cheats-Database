@@ -7,7 +7,7 @@
 | `143F688EECF20045` | 1.0.2 | 11 | [cheats/143F688EECF20045.txt](cheats/143F688EECF20045.txt) |
 | `A5B52D6D2AACF9FA` | 1.0.2 | 9 | [cheats/A5B52D6D2AACF9FA.txt](cheats/A5B52D6D2AACF9FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 143F688EECF20045 (v1.0.2)
 

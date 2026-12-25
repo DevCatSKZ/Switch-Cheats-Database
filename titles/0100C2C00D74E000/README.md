@@ -7,7 +7,7 @@
 | `497BF9528E83E64B` | ? | 10 | [cheats/497BF9528E83E64B.txt](cheats/497BF9528E83E64B.txt) |
 | `D645B9F300D6B842` | ? | 4 | [cheats/D645B9F300D6B842.txt](cheats/D645B9F300D6B842.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 497BF9528E83E64B
 

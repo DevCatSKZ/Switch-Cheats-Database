@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C6F3280D8983A1BB` | ? | 43 | [cheats/C6F3280D8983A1BB.txt](cheats/C6F3280D8983A1BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C6F3280D8983A1BB
 

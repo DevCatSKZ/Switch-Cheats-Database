@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CA2AC536C1304C40` | ? | 3 | [cheats/CA2AC536C1304C40.txt](cheats/CA2AC536C1304C40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA2AC536C1304C40
 

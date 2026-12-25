@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DC2E82A825E4B747` | ? | 4 | [cheats/DC2E82A825E4B747.txt](cheats/DC2E82A825E4B747.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC2E82A825E4B747
 

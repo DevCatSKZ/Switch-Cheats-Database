@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `35C56D941EB3D44A` | ? | 5 | [cheats/35C56D941EB3D44A.txt](cheats/35C56D941EB3D44A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 35C56D941EB3D44A
 

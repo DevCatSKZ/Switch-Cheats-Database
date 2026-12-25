@@ -8,7 +8,7 @@
 | `FA6E239781A7010D` | 1.4.2 | 10 | [cheats/FA6E239781A7010D.txt](cheats/FA6E239781A7010D.txt) |
 | `FF74DAB8B9FDFC19` | ? | 6 | [cheats/FF74DAB8B9FDFC19.txt](cheats/FF74DAB8B9FDFC19.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 628A2092EB0079A3 (v1.4.5)
 

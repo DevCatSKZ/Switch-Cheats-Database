@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6956C0CAAF39A04F` | ? | 21 | [cheats/6956C0CAAF39A04F.txt](cheats/6956C0CAAF39A04F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6956C0CAAF39A04F
 

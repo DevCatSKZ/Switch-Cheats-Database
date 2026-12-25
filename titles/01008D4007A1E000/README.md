@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C3D46BB3C7059DB1` | 1.0.1 | 3 | [cheats/C3D46BB3C7059DB1.txt](cheats/C3D46BB3C7059DB1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C3D46BB3C7059DB1 (v1.0.1)
 

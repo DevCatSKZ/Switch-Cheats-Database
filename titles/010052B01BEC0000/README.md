@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8BF051A6E3110A30` | 1.062 | 18 | [cheats/8BF051A6E3110A30.txt](cheats/8BF051A6E3110A30.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8BF051A6E3110A30 (v1.062)
 

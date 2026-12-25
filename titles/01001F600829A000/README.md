@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BA25511843AC1948` | 1.0.0 | 10 | [cheats/BA25511843AC1948.txt](cheats/BA25511843AC1948.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BA25511843AC1948 (v1.0.0)
 

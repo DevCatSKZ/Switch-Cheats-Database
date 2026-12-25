@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B1E3922172A594B` | ? | 5 | [cheats/9B1E3922172A594B.txt](cheats/9B1E3922172A594B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B1E3922172A594B
 

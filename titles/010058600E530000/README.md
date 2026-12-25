@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8EB54AE3E9CD284D` | ? | 1 | [cheats/8EB54AE3E9CD284D.txt](cheats/8EB54AE3E9CD284D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8EB54AE3E9CD284D
 

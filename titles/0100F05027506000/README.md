@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `524D8F5F92E9320A` | 1.0.7 | 17 | [cheats/524D8F5F92E9320A.txt](cheats/524D8F5F92E9320A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 524D8F5F92E9320A (v1.0.7)
 

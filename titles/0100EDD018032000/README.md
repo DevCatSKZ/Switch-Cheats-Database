@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `898404C26E7EA75B` | 1.0.2 | 124 | [cheats/898404C26E7EA75B.txt](cheats/898404C26E7EA75B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 898404C26E7EA75B (v1.0.2)
 

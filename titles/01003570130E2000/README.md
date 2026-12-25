@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8AF5434B6DBB81CC` | ? | 7 | [cheats/8AF5434B6DBB81CC.txt](cheats/8AF5434B6DBB81CC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8AF5434B6DBB81CC
 

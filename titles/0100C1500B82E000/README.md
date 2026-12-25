@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2A5408063198B646` | 1.0.0 | 3 | [cheats/2A5408063198B646.txt](cheats/2A5408063198B646.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2A5408063198B646 (v1.0.0)
 

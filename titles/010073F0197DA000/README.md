@@ -8,7 +8,7 @@
 | `610271135EB79DB0` | 1.1.0 | 6 | [cheats/610271135EB79DB0.txt](cheats/610271135EB79DB0.txt) |
 | `ABB7BFBFD88E76CD` | 1.0.1 | 107 | [cheats/ABB7BFBFD88E76CD.txt](cheats/ABB7BFBFD88E76CD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 955DF07AA5F4497B (v1.4.0)
 

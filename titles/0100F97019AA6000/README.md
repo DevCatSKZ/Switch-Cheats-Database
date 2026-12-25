@@ -7,7 +7,7 @@
 | `880DD33566A40F6C` | 1.0.1 | 3 | [cheats/880DD33566A40F6C.txt](cheats/880DD33566A40F6C.txt) |
 | `832A31B2FD898542` | 1.0.0 | 13 | [cheats/832A31B2FD898542.txt](cheats/832A31B2FD898542.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 880DD33566A40F6C (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F85B34A0D760D65C` | ? | 2 | [cheats/F85B34A0D760D65C.txt](cheats/F85B34A0D760D65C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F85B34A0D760D65C
 

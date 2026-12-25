@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5E42038882812DB8` | 1.0.1 | 6 | [cheats/5E42038882812DB8.txt](cheats/5E42038882812DB8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5E42038882812DB8 (v1.0.1)
 

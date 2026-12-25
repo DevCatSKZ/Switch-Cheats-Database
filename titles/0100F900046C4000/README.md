@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E19317EE3DAF4FEA` | ? | 7 | [cheats/E19317EE3DAF4FEA.txt](cheats/E19317EE3DAF4FEA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E19317EE3DAF4FEA
 

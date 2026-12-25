@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8B36F764EB350C41` | 1.0.6 | 6 | [cheats/8B36F764EB350C41.txt](cheats/8B36F764EB350C41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8B36F764EB350C41 (v1.0.6)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EF7B49570430043E` | 1.0.0 | 6 | [cheats/EF7B49570430043E.txt](cheats/EF7B49570430043E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF7B49570430043E (v1.0.0)
 

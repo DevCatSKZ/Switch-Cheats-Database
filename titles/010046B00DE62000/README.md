@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AC3B5F9D54899EC6` | ? | 3 | [cheats/AC3B5F9D54899EC6.txt](cheats/AC3B5F9D54899EC6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AC3B5F9D54899EC6
 

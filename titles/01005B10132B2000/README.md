@@ -7,7 +7,7 @@
 | `1B51B1EFA08A4948` | ? | 31 | [cheats/1B51B1EFA08A4948.txt](cheats/1B51B1EFA08A4948.txt) |
 | `F840D4127E63312D` | ? | 56 | [cheats/F840D4127E63312D.txt](cheats/F840D4127E63312D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1B51B1EFA08A4948
 

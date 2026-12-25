@@ -13,7 +13,7 @@
 | `B33A680A4EEAEEDF` | ? | 739 | [cheats/B33A680A4EEAEEDF.txt](cheats/B33A680A4EEAEEDF.txt) |
 | `CD4463054576D9BE` | ? | 4 | [cheats/CD4463054576D9BE.txt](cheats/CD4463054576D9BE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6E5BDB9DC12E1D1 (v1.7.9b)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `828E3F510E5075E6` | 1.27.301.0 | 11 | [cheats/828E3F510E5075E6.txt](cheats/828E3F510E5075E6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 828E3F510E5075E6 (v1.27.301.0)
 

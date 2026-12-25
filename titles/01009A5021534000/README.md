@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `659FFB852B677C85` | 1.0.0 | 15 | [cheats/659FFB852B677C85.txt](cheats/659FFB852B677C85.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 659FFB852B677C85 (v1.0.0)
 

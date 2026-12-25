@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C43F5128E8E666AC` | ? | 7 | [cheats/C43F5128E8E666AC.txt](cheats/C43F5128E8E666AC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C43F5128E8E666AC
 

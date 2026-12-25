@@ -17,7 +17,7 @@
 | `959ED651BF1AE0CC` | 1.0.0 | 67 | [cheats/959ED651BF1AE0CC.txt](cheats/959ED651BF1AE0CC.txt) |
 | `DA7D68D91AB5FA3C` | ? | 29 | [cheats/DA7D68D91AB5FA3C.txt](cheats/DA7D68D91AB5FA3C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 709BFD6611529864 (v3.0.1/4.0.0)
 

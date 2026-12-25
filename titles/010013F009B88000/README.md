@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2AD00F3D29D8674F` | ? | 6 | [cheats/2AD00F3D29D8674F.txt](cheats/2AD00F3D29D8674F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AD00F3D29D8674F
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B77B17D7A517384F` | 1.0.1 | 10 | [cheats/B77B17D7A517384F.txt](cheats/B77B17D7A517384F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B77B17D7A517384F (v1.0.1)
 

@@ -12,7 +12,7 @@
 | `219B2D4EB9D25961` | ? | 19 | [cheats/219B2D4EB9D25961.txt](cheats/219B2D4EB9D25961.txt) |
 | `34FB6DEF8F659B43` | ? | 10 | [cheats/34FB6DEF8F659B43.txt](cheats/34FB6DEF8F659B43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD57B23FA4BBAD65 (v1.9.0)
 

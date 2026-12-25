@@ -10,7 +10,7 @@
 | `E46CE3FFF909B1D6` | ? | 6 | [cheats/E46CE3FFF909B1D6.txt](cheats/E46CE3FFF909B1D6.txt) |
 | `EBA346EFF38C931A` | ? | 7 | [cheats/EBA346EFF38C931A.txt](cheats/EBA346EFF38C931A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3048549AEF6B02D1
 

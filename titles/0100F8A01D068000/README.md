@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6118AD617884C404` | 1.0.1 | 9 | [cheats/6118AD617884C404.txt](cheats/6118AD617884C404.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6118AD617884C404 (v1.0.1)
 

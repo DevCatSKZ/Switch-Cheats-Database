@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `894D7DEB7C212365` | 1.0.0 | 4 | [cheats/894D7DEB7C212365.txt](cheats/894D7DEB7C212365.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 894D7DEB7C212365 (v1.0.0)
 

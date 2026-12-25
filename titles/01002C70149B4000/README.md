@@ -7,7 +7,7 @@
 | `833B93270803234E` | ? | 4 | [cheats/833B93270803234E.txt](cheats/833B93270803234E.txt) |
 | `9F158D0CDD74440B` | ? | 5 | [cheats/9F158D0CDD74440B.txt](cheats/9F158D0CDD74440B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 833B93270803234E
 

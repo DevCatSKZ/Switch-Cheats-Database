@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A9EDFE956105B58` | 1.178 | 4 | [cheats/4A9EDFE956105B58.txt](cheats/4A9EDFE956105B58.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A9EDFE956105B58 (v1.178)
 

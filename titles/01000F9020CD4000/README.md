@@ -9,7 +9,7 @@
 | `725F8E7F0C8CD0B7` | ? | 23 | [cheats/725F8E7F0C8CD0B7.txt](cheats/725F8E7F0C8CD0B7.txt) |
 | `9CC2FD3032D9C166` | ? | 9 | [cheats/9CC2FD3032D9C166.txt](cheats/9CC2FD3032D9C166.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6ACDAEE7DDC5E503 (v1.2a)
 

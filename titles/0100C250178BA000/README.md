@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5AD620F5346B1340` | ? | 12 | [cheats/5AD620F5346B1340.txt](cheats/5AD620F5346B1340.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5AD620F5346B1340
 

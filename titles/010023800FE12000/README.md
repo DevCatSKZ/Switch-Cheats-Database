@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ABA1020691A6D248` | 1.4.3 | 3 | [cheats/ABA1020691A6D248.txt](cheats/ABA1020691A6D248.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ABA1020691A6D248 (v1.4.3)
 

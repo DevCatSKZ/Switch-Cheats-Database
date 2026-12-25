@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1DCCDB6FE282748D` | ? | 15 | [cheats/1DCCDB6FE282748D.txt](cheats/1DCCDB6FE282748D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1DCCDB6FE282748D
 

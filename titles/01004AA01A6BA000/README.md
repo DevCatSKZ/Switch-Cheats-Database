@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1E08FA9F2D645EF7` | 1.0.18 | 11 | [cheats/1E08FA9F2D645EF7.txt](cheats/1E08FA9F2D645EF7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1E08FA9F2D645EF7 (v1.0.18)
 

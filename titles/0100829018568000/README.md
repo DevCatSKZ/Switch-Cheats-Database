@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E906334B0EC8FB3F` | 1.0.0 | 12 | [cheats/E906334B0EC8FB3F.txt](cheats/E906334B0EC8FB3F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E906334B0EC8FB3F (v1.0.0)
 

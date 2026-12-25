@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B9F66D47FC26DEFA` | ? | 3 | [cheats/B9F66D47FC26DEFA.txt](cheats/B9F66D47FC26DEFA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9F66D47FC26DEFA
 

@@ -7,7 +7,7 @@
 | `07650FD5E5E2B82C` | 1.0.13 | 1 | [cheats/07650FD5E5E2B82C.txt](cheats/07650FD5E5E2B82C.txt) |
 | `1D18291B37A88AB1` | ? | 7 | [cheats/1D18291B37A88AB1.txt](cheats/1D18291B37A88AB1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 07650FD5E5E2B82C (v1.0.13)
 

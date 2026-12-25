@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `777A6A89B56A68EF` | ? | 8 | [cheats/777A6A89B56A68EF.txt](cheats/777A6A89B56A68EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 777A6A89B56A68EF
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `360DF0107795CB40` | ? | 3 | [cheats/360DF0107795CB40.txt](cheats/360DF0107795CB40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 360DF0107795CB40
 

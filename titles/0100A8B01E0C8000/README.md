@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B6ACB0F1227E5A35` | 1.0.2 | 6 | [cheats/B6ACB0F1227E5A35.txt](cheats/B6ACB0F1227E5A35.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6ACB0F1227E5A35 (v1.0.2)
 

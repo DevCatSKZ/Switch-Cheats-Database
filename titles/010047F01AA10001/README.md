@@ -7,7 +7,7 @@
 | `AE937A8EA9B815AD` | 2.0.0 | 65 | [cheats/AE937A8EA9B815AD.txt](cheats/AE937A8EA9B815AD.txt) |
 | `17F0744313E5B0FB` | ? | 2 | [cheats/17F0744313E5B0FB.txt](cheats/17F0744313E5B0FB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE937A8EA9B815AD (v2.0.0)
 

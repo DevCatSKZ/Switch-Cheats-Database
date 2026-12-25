@@ -8,7 +8,7 @@
 | `897DD50B19DA26B6` | ? | 14 | [cheats/897DD50B19DA26B6.txt](cheats/897DD50B19DA26B6.txt) |
 | `A6236ED5ACD4F2A6` | ? | 14 | [cheats/A6236ED5ACD4F2A6.txt](cheats/A6236ED5ACD4F2A6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16244BF42A0E29DA
 

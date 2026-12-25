@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `15102BE545EF5007` | ? | 6 | [cheats/15102BE545EF5007.txt](cheats/15102BE545EF5007.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 15102BE545EF5007
 

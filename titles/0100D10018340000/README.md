@@ -7,7 +7,7 @@
 | `3AA7CD294EAABF20` | 1.0.3 | 5 | [cheats/3AA7CD294EAABF20.txt](cheats/3AA7CD294EAABF20.txt) |
 | `4DE55C9786289279` | 1.0.0 | 8 | [cheats/4DE55C9786289279.txt](cheats/4DE55C9786289279.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AA7CD294EAABF20 (v1.0.3)
 

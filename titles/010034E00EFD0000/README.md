@@ -8,7 +8,7 @@
 | `9B3B5F6D3D95AE4C` | ? | 3 | [cheats/9B3B5F6D3D95AE4C.txt](cheats/9B3B5F6D3D95AE4C.txt) |
 | `A845C02558E6E447` | ? | 6 | [cheats/A845C02558E6E447.txt](cheats/A845C02558E6E447.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 72353029E0DD9843
 

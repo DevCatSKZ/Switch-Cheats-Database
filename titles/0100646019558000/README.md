@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CB81C63C4FDDF454` | 1.0 | 7 | [cheats/CB81C63C4FDDF454.txt](cheats/CB81C63C4FDDF454.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CB81C63C4FDDF454 (v1.0)
 

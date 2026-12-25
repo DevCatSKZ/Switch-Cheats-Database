@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AA429D4DC7181C96` | 1.0.5 | 6 | [cheats/AA429D4DC7181C96.txt](cheats/AA429D4DC7181C96.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AA429D4DC7181C96 (v1.0.5)
 

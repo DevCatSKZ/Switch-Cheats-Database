@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1AE49F909F236EF2` | 1.0.1 | 4 | [cheats/1AE49F909F236EF2.txt](cheats/1AE49F909F236EF2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1AE49F909F236EF2 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E251D14861E7B4D` | 1.0.0 | 8 | [cheats/3E251D14861E7B4D.txt](cheats/3E251D14861E7B4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E251D14861E7B4D (v1.0.0)
 

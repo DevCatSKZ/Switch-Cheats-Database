@@ -9,7 +9,7 @@
 | `E363F4466EE5E8BE` | 2.0.74 | 123 | [cheats/E363F4466EE5E8BE.txt](cheats/E363F4466EE5E8BE.txt) |
 | `7B53433FA04477FC` | 2.0.73 | 15 | [cheats/7B53433FA04477FC.txt](cheats/7B53433FA04477FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 68EDAFD68C7BC1A1 (v2.0.76)
 

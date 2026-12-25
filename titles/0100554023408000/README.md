@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A339FE6032F5ECD` | 1.0.0 | 32 | [cheats/6A339FE6032F5ECD.txt](cheats/6A339FE6032F5ECD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A339FE6032F5ECD (v1.0.0)
 

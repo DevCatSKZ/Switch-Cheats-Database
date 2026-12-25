@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CE353AD90855EC51` | 1.0.0 | 4 | [cheats/CE353AD90855EC51.txt](cheats/CE353AD90855EC51.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE353AD90855EC51 (v1.0.0)
 

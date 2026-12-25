@@ -10,7 +10,7 @@
 | `51198224D1A8F16C` | ? | 59 | [cheats/51198224D1A8F16C.txt](cheats/51198224D1A8F16C.txt) |
 | `57C918F08B505771` | ? | 59 | [cheats/57C918F08B505771.txt](cheats/57C918F08B505771.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9FE60A212CFF9B9A (v1.0.5)
 

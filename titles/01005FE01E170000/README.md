@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D88F4E55D129A034` | ? | 7 | [cheats/D88F4E55D129A034.txt](cheats/D88F4E55D129A034.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D88F4E55D129A034
 

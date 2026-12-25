@@ -10,7 +10,7 @@
 | `5618D7AFB281E34B` | 1.0.2 | 22 | [cheats/5618D7AFB281E34B.txt](cheats/5618D7AFB281E34B.txt) |
 | `DDFAD5275DB77013` | 1.0.2 | 10 | [cheats/DDFAD5275DB77013.txt](cheats/DDFAD5275DB77013.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ED51339E17802924 (v1.2.0)
 

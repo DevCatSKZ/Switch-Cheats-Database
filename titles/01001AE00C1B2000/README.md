@@ -11,7 +11,7 @@
 | `C38678C1D242D6F5` | 1.2.0.0 | 2 | [cheats/C38678C1D242D6F5.txt](cheats/C38678C1D242D6F5.txt) |
 | `0CF694C10AF10FA8` | 1.1.0 | 2 | [cheats/0CF694C10AF10FA8.txt](cheats/0CF694C10AF10FA8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BD81FEF7E65A788B (v1.7.0)
 

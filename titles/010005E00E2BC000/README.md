@@ -7,7 +7,7 @@
 | `0D78053374218CAA` | 1.0.1 | 5 | [cheats/0D78053374218CAA.txt](cheats/0D78053374218CAA.txt) |
 | `ADE68B7681D457D7` | ? | 3 | [cheats/ADE68B7681D457D7.txt](cheats/ADE68B7681D457D7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0D78053374218CAA (v1.0.1)
 

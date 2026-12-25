@@ -13,7 +13,7 @@
 | `F5B177DF07A33D38` | ? | 6 | [cheats/F5B177DF07A33D38.txt](cheats/F5B177DF07A33D38.txt) |
 | `F92C9527298B5CCE` | ? | 18 | [cheats/F92C9527298B5CCE.txt](cheats/F92C9527298B5CCE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E853C44FDF18B88F (v4.0.1)
 

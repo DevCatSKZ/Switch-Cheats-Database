@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8AF36A929664A94D` | 1.0.1 | 1 | [cheats/8AF36A929664A94D.txt](cheats/8AF36A929664A94D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8AF36A929664A94D (v1.0.1)
 

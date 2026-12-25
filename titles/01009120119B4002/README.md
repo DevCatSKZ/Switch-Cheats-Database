@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A662532E2D1410DD` | 1.0.2 | 12 | [cheats/A662532E2D1410DD.txt](cheats/A662532E2D1410DD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A662532E2D1410DD (v1.0.2)
 

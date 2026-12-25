@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `01010D9625240FC0` | ? | 7 | [cheats/01010D9625240FC0.txt](cheats/01010D9625240FC0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 01010D9625240FC0
 

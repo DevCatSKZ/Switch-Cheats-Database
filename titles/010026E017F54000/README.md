@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EAA59F1693011055` | 1.0.0 | 6 | [cheats/EAA59F1693011055.txt](cheats/EAA59F1693011055.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EAA59F1693011055 (v1.0.0)
 

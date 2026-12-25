@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `196BE4DB8F6E4A4C` | 1.0.0 | 100 | [cheats/196BE4DB8F6E4A4C.txt](cheats/196BE4DB8F6E4A4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 196BE4DB8F6E4A4C (v1.0.0)
 

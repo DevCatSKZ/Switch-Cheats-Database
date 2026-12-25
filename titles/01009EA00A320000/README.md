@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D57263D985EFA40` | ? | 5 | [cheats/2D57263D985EFA40.txt](cheats/2D57263D985EFA40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D57263D985EFA40
 

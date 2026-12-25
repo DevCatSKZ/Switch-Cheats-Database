@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16E3B566D8AAD580` | ? | 9 | [cheats/16E3B566D8AAD580.txt](cheats/16E3B566D8AAD580.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16E3B566D8AAD580
 

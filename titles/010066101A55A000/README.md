@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `338C569A607B7C30` | 1.0.2 | 3 | [cheats/338C569A607B7C30.txt](cheats/338C569A607B7C30.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 338C569A607B7C30 (v1.0.2)
 

@@ -7,7 +7,7 @@
 | `60B4E42155E07989` | ? | 16 | [cheats/60B4E42155E07989.txt](cheats/60B4E42155E07989.txt) |
 | `AEA6B2652EA9E34B` | ? | 18 | [cheats/AEA6B2652EA9E34B.txt](cheats/AEA6B2652EA9E34B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 60B4E42155E07989
 

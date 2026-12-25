@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `489626AE0CFBFD15` | ? | 43 | [cheats/489626AE0CFBFD15.txt](cheats/489626AE0CFBFD15.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 489626AE0CFBFD15
 

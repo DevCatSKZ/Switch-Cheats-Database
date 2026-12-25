@@ -12,7 +12,7 @@
 | `2542A14F897F87ED` | ? | 63 | [cheats/2542A14F897F87ED.txt](cheats/2542A14F897F87ED.txt) |
 | `A8436BC5287C91E0` | ? | 29 | [cheats/A8436BC5287C91E0.txt](cheats/A8436BC5287C91E0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 35530D55FAB389EF (v1.6.101)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2BF421C87EA41B18` | 0.2.1.89 | 3 | [cheats/2BF421C87EA41B18.txt](cheats/2BF421C87EA41B18.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2BF421C87EA41B18 (v0.2.1.89)
 

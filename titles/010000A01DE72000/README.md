@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7A1E08B995E53C86` | ? | 3 | [cheats/7A1E08B995E53C86.txt](cheats/7A1E08B995E53C86.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A1E08B995E53C86
 

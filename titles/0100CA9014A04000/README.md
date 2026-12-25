@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `18455A3B2AE872D7` | 1.0.0 | 15 | [cheats/18455A3B2AE872D7.txt](cheats/18455A3B2AE872D7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18455A3B2AE872D7 (v1.0.0)
 

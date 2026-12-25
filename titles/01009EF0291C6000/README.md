@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AA6FF21A098B7A91` | 1.0.0 | 13 | [cheats/AA6FF21A098B7A91.txt](cheats/AA6FF21A098B7A91.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AA6FF21A098B7A91 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `21B490C1F7D43B4B` | 1.0.0 | 5 | [cheats/21B490C1F7D43B4B.txt](cheats/21B490C1F7D43B4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 21B490C1F7D43B4B (v1.0.0)
 

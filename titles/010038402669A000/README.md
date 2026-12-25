@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C1F5DA4DE9220D81` | 1.0.160306 | 5 | [cheats/C1F5DA4DE9220D81.txt](cheats/C1F5DA4DE9220D81.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C1F5DA4DE9220D81 (v1.0.160306)
 

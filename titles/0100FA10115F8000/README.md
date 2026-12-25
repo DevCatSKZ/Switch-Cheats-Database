@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `99CAC56A0829EF37` | ? | 3 | [cheats/99CAC56A0829EF37.txt](cheats/99CAC56A0829EF37.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 99CAC56A0829EF37
 

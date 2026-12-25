@@ -7,7 +7,7 @@
 | `BBF599D8F665FF4A` | 1.0.4 | 16 | [cheats/BBF599D8F665FF4A.txt](cheats/BBF599D8F665FF4A.txt) |
 | `E05627B3D675904E` | ? | 2 | [cheats/E05627B3D675904E.txt](cheats/E05627B3D675904E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BBF599D8F665FF4A (v1.0.4)
 

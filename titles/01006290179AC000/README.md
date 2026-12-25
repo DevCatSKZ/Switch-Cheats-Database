@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BA9A4C46E424D676` | ? | 3 | [cheats/BA9A4C46E424D676.txt](cheats/BA9A4C46E424D676.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BA9A4C46E424D676
 

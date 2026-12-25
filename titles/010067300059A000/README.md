@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B39E0C06B8841F1` | 1.9.589692 | 22 | [cheats/3B39E0C06B8841F1.txt](cheats/3B39E0C06B8841F1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B39E0C06B8841F1 (v1.9.589692)
 

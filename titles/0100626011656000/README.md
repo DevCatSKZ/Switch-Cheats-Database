@@ -10,7 +10,7 @@
 | `7D68E9E4670405A4` | ? | 11 | [cheats/7D68E9E4670405A4.txt](cheats/7D68E9E4670405A4.txt) |
 | `9F310253603704D9` | ? | 10 | [cheats/9F310253603704D9.txt](cheats/9F310253603704D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 761CD556AB357C87 (v1.0.5)
 

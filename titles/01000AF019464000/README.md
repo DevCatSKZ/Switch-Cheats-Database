@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F6E93F2192062A44` | 1.0 | 3 | [cheats/F6E93F2192062A44.txt](cheats/F6E93F2192062A44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6E93F2192062A44 (v1.0)
 

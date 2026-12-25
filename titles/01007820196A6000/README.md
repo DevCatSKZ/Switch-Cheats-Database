@@ -9,7 +9,7 @@
 | `90D38D285A365D9E` | ? | 20 | [cheats/90D38D285A365D9E.txt](cheats/90D38D285A365D9E.txt) |
 | `B97EF033026D1E6F` | ? | 34 | [cheats/B97EF033026D1E6F.txt](cheats/B97EF033026D1E6F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 37531419DA7654EC (v1.0.4)
 

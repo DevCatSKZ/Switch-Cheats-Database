@@ -7,7 +7,7 @@
 | `BAFD3A1CA57EEAA9` | 1.5.0 | 64 | [cheats/BAFD3A1CA57EEAA9.txt](cheats/BAFD3A1CA57EEAA9.txt) |
 | `AE937A8EA9B815AD` | ? | 65 | [cheats/AE937A8EA9B815AD.txt](cheats/AE937A8EA9B815AD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BAFD3A1CA57EEAA9 (v1.5.0)
 

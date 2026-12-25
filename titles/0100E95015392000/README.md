@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2097CA98C3C50875` | ? | 2 | [cheats/2097CA98C3C50875.txt](cheats/2097CA98C3C50875.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2097CA98C3C50875
 

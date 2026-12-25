@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3663A5C4E19B5840` | 1.0.0 | 5 | [cheats/3663A5C4E19B5840.txt](cheats/3663A5C4E19B5840.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3663A5C4E19B5840 (v1.0.0)
 

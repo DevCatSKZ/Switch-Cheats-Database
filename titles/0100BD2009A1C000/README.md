@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F6B9D27B867F2B4F` | 1.1.2.453 | 8 | [cheats/F6B9D27B867F2B4F.txt](cheats/F6B9D27B867F2B4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6B9D27B867F2B4F (v1.1.2.453)
 

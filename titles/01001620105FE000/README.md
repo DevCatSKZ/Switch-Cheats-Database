@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `555C31C0B8C8D540` | 1.0.0 | 3 | [cheats/555C31C0B8C8D540.txt](cheats/555C31C0B8C8D540.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 555C31C0B8C8D540 (v1.0.0)
 

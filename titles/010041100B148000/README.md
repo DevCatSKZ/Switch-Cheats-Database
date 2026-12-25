@@ -7,7 +7,7 @@
 | `802040931B870548` | 1.0.0 | 3 | [cheats/802040931B870548.txt](cheats/802040931B870548.txt) |
 | `99576DD9532D5D47` | 1.0.0 | 3 | [cheats/99576DD9532D5D47.txt](cheats/99576DD9532D5D47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 802040931B870548 (v1.0.0)
 

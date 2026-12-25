@@ -8,7 +8,7 @@
 | `0CEBE07A207577F9` | 1.0.2 | 35 | [cheats/0CEBE07A207577F9.txt](cheats/0CEBE07A207577F9.txt) |
 | `B45397E0E79A8F26` | ? | 31 | [cheats/B45397E0E79A8F26.txt](cheats/B45397E0E79A8F26.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1EC4D1211FB1B975 (v1.0.7)
 

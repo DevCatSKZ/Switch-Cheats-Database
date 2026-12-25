@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `505D9B393FB14E66` | 1.0.0 | 12 | [cheats/505D9B393FB14E66.txt](cheats/505D9B393FB14E66.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 505D9B393FB14E66 (v1.0.0)
 

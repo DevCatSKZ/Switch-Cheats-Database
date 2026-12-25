@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F77FD38250332F58` | 1.0.1 | 4 | [cheats/F77FD38250332F58.txt](cheats/F77FD38250332F58.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F77FD38250332F58 (v1.0.1)
 

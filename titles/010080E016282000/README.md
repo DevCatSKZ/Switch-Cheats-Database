@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DC07FB9B6EF61B45` | 1.27.301.0 | 11 | [cheats/DC07FB9B6EF61B45.txt](cheats/DC07FB9B6EF61B45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC07FB9B6EF61B45 (v1.27.301.0)
 

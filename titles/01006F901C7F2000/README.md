@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `406F004D76F961F3` | 1.0.1 | 86 | [cheats/406F004D76F961F3.txt](cheats/406F004D76F961F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 406F004D76F961F3 (v1.0.1)
 

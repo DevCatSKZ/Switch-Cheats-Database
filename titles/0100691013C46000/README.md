@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `200E842EB8C42F4A` | ? | 6 | [cheats/200E842EB8C42F4A.txt](cheats/200E842EB8C42F4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 200E842EB8C42F4A
 

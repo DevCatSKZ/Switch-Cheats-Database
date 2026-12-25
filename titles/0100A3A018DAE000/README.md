@@ -7,7 +7,7 @@
 | `060C6B8E479702CD` | 1.1.0 | 7 | [cheats/060C6B8E479702CD.txt](cheats/060C6B8E479702CD.txt) |
 | `EA1FB9DD84E0A6FC` | 1.0.4 | 9 | [cheats/EA1FB9DD84E0A6FC.txt](cheats/EA1FB9DD84E0A6FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 060C6B8E479702CD (v1.1.0)
 

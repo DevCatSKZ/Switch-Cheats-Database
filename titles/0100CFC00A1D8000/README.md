@@ -7,7 +7,7 @@
 | `CE3E20FBAD467949` | 1.0.0 | 5 | [cheats/CE3E20FBAD467949.txt](cheats/CE3E20FBAD467949.txt) |
 | `56B03164A8800B49` | ? | 5 | [cheats/56B03164A8800B49.txt](cheats/56B03164A8800B49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE3E20FBAD467949 (v1.0.0)
 

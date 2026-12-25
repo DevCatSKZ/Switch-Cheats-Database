@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `158A7F586431982E` | 1.0.5 | 3 | [cheats/158A7F586431982E.txt](cheats/158A7F586431982E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 158A7F586431982E (v1.0.5)
 

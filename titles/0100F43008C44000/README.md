@@ -11,7 +11,7 @@
 | `7FC4289C78877148` | 1.0.2 | 204 | [cheats/7FC4289C78877148.txt](cheats/7FC4289C78877148.txt) |
 | `7222E13ECF6ADB32` | 1.0.0/1.0.1 | 2,938 | [cheats/7222E13ECF6ADB32.txt](cheats/7222E13ECF6ADB32.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1F12FD919EAE86A (v2.0.2)
 

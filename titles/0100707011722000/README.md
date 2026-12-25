@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A5A9E3220A34B47` | ? | 4 | [cheats/5A5A9E3220A34B47.txt](cheats/5A5A9E3220A34B47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A5A9E3220A34B47
 

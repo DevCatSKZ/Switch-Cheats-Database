@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4BC4A8A814FD46A4` | 4.04 | 8 | [cheats/4BC4A8A814FD46A4.txt](cheats/4BC4A8A814FD46A4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4BC4A8A814FD46A4 (v4.04)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2E896B0659095DC4` | 1.2.2 | 7 | [cheats/2E896B0659095DC4.txt](cheats/2E896B0659095DC4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E896B0659095DC4 (v1.2.2)
 

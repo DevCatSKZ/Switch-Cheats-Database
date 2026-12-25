@@ -8,7 +8,7 @@
 | `87D5D35AF6571D94` | ? | 3 | [cheats/87D5D35AF6571D94.txt](cheats/87D5D35AF6571D94.txt) |
 | `BBA1D0305B1083EB` | ? | 3 | [cheats/BBA1D0305B1083EB.txt](cheats/BBA1D0305B1083EB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 50771111093285F8 (v1.0.8)
 

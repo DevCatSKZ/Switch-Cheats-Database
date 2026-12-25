@@ -7,7 +7,7 @@
 | `40961C0A47988049` | 1.0.0 | 5 | [cheats/40961C0A47988049.txt](cheats/40961C0A47988049.txt) |
 | `37BAB4D99968F748` | ? | 4 | [cheats/37BAB4D99968F748.txt](cheats/37BAB4D99968F748.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 40961C0A47988049 (v1.0.0)
 

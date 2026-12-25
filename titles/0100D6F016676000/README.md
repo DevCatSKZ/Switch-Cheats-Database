@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FFDC6FF9B444DA08` | ? | 4 | [cheats/FFDC6FF9B444DA08.txt](cheats/FFDC6FF9B444DA08.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FFDC6FF9B444DA08
 

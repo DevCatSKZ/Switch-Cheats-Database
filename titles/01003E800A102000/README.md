@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `283095029A5AB467` | 1.0.13 | 8 | [cheats/283095029A5AB467.txt](cheats/283095029A5AB467.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 283095029A5AB467 (v1.0.13)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `031067227AEB664E` | 1.0.2 | 12 | [cheats/031067227AEB664E.txt](cheats/031067227AEB664E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 031067227AEB664E (v1.0.2)
 

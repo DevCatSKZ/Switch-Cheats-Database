@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0E68197956883952` | ? | 30 | [cheats/0E68197956883952.txt](cheats/0E68197956883952.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0E68197956883952
 

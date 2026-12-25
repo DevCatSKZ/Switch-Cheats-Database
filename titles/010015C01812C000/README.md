@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A7AD6AF832AC5ED` | 1.0 | 4 | [cheats/5A7AD6AF832AC5ED.txt](cheats/5A7AD6AF832AC5ED.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A7AD6AF832AC5ED (v1.0)
 

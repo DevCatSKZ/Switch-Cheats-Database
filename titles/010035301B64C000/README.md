@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0B49741A5080F1D2` | ? | 2 | [cheats/0B49741A5080F1D2.txt](cheats/0B49741A5080F1D2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B49741A5080F1D2
 

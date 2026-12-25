@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3BF0514D5FC82E4E` | ? | 8 | [cheats/3BF0514D5FC82E4E.txt](cheats/3BF0514D5FC82E4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3BF0514D5FC82E4E
 

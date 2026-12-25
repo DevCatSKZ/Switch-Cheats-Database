@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F94D4262F0311E4D` | ? | 1 | [cheats/F94D4262F0311E4D.txt](cheats/F94D4262F0311E4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F94D4262F0311E4D
 

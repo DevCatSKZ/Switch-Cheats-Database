@@ -7,7 +7,7 @@
 | `249EAB9BF046C5EA` | 1.0.2 | 196 | [cheats/249EAB9BF046C5EA.txt](cheats/249EAB9BF046C5EA.txt) |
 | `A9A94B5DF8434BC6` | 1.0.1 | 131 | [cheats/A9A94B5DF8434BC6.txt](cheats/A9A94B5DF8434BC6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 249EAB9BF046C5EA (v1.0.2)
 

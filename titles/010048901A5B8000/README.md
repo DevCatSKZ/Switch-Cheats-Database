@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D836C194066412AE` | 1.0 | 6 | [cheats/D836C194066412AE.txt](cheats/D836C194066412AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D836C194066412AE (v1.0)
 

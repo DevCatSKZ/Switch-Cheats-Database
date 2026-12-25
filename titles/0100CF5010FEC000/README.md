@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A1CE2940D813ACAB` | 1.0.0 | 34 | [cheats/A1CE2940D813ACAB.txt](cheats/A1CE2940D813ACAB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A1CE2940D813ACAB (v1.0.0)
 

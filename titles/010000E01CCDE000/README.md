@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `612542B328FC6C1B` | 1.0 | 9 | [cheats/612542B328FC6C1B.txt](cheats/612542B328FC6C1B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 612542B328FC6C1B (v1.0)
 

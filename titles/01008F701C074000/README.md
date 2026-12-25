@@ -10,7 +10,7 @@
 | `5A63C557FF5C5646` | ? | 10 | [cheats/5A63C557FF5C5646.txt](cheats/5A63C557FF5C5646.txt) |
 | `961499295D4FF91A` | ? | 14 | [cheats/961499295D4FF91A.txt](cheats/961499295D4FF91A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F1BB173FC40702F6 (v1.1.8)
 

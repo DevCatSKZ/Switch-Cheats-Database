@@ -7,7 +7,7 @@
 | `B783994A7721864B` | ? | 6 | [cheats/B783994A7721864B.txt](cheats/B783994A7721864B.txt) |
 | `EAF9C6474584AE4A` | ? | 10 | [cheats/EAF9C6474584AE4A.txt](cheats/EAF9C6474584AE4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B783994A7721864B
 

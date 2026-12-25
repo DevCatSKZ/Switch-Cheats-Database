@@ -7,7 +7,7 @@
 | `6520258D00AEA915` | 1.0.1 | 9 | [cheats/6520258D00AEA915.txt](cheats/6520258D00AEA915.txt) |
 | `E3D4C44D41E65899` | ? | 10 | [cheats/E3D4C44D41E65899.txt](cheats/E3D4C44D41E65899.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6520258D00AEA915 (v1.0.1)
 

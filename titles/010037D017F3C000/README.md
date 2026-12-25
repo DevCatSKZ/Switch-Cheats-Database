@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EF06902B96845D0D` | 1.0.2 | 1 | [cheats/EF06902B96845D0D.txt](cheats/EF06902B96845D0D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF06902B96845D0D (v1.0.2)
 

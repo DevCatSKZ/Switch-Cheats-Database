@@ -8,7 +8,7 @@
 | `4F0D6BF7F4D47DE5` | ? | 11 | [cheats/4F0D6BF7F4D47DE5.txt](cheats/4F0D6BF7F4D47DE5.txt) |
 | `E5A353462E035F95` | ? | 11 | [cheats/E5A353462E035F95.txt](cheats/E5A353462E035F95.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A796CFCF95AEC1D (v1.0)
 

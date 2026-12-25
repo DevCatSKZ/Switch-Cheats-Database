@@ -7,7 +7,7 @@
 | `995E954E8606F40F` | ? | 4 | [cheats/995E954E8606F40F.txt](cheats/995E954E8606F40F.txt) |
 | `E3082DD62EF54F41` | ? | 13 | [cheats/E3082DD62EF54F41.txt](cheats/E3082DD62EF54F41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 995E954E8606F40F
 

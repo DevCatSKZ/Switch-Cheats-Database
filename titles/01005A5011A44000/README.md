@@ -12,7 +12,7 @@
 | `A37D57577F738A47` | ? | 16 | [cheats/A37D57577F738A47.txt](cheats/A37D57577F738A47.txt) |
 | `EDA96E07F0B5074A` | ? | 16 | [cheats/EDA96E07F0B5074A.txt](cheats/EDA96E07F0B5074A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1718CB7C2F015246
 

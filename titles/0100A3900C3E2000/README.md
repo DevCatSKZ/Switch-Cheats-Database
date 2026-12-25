@@ -7,7 +7,7 @@
 | `E74395F066FD8CCB` | 1.0.1 | 26 | [cheats/E74395F066FD8CCB.txt](cheats/E74395F066FD8CCB.txt) |
 | `BDD6DC7DA7A69290` | ? | 35 | [cheats/BDD6DC7DA7A69290.txt](cheats/BDD6DC7DA7A69290.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E74395F066FD8CCB (v1.0.1)
 

@@ -8,7 +8,7 @@
 | `9D086143D9456375` | ? | 2 | [cheats/9D086143D9456375.txt](cheats/9D086143D9456375.txt) |
 | `C9300E99B4975DCF` | ? | 10 | [cheats/C9300E99B4975DCF.txt](cheats/C9300E99B4975DCF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A27E18072EC0CFB9 (v1.0.1)
 

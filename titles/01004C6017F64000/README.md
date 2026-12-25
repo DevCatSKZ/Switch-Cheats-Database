@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `049974621FC5CE3D` | ? | 4 | [cheats/049974621FC5CE3D.txt](cheats/049974621FC5CE3D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 049974621FC5CE3D
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7C392AF48783654C` | 1.0.1 | 2 | [cheats/7C392AF48783654C.txt](cheats/7C392AF48783654C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C392AF48783654C (v1.0.1)
 

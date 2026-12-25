@@ -13,7 +13,7 @@
 | `52CC27E48904C407` | ? | 2 | [cheats/52CC27E48904C407.txt](cheats/52CC27E48904C407.txt) |
 | `A85C59AEDF83E5C9` | ? | 9 | [cheats/A85C59AEDF83E5C9.txt](cheats/A85C59AEDF83E5C9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32487E7E3D94954E (v3.1.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E76C3624D3AE3DCE` | 1.0.2 | 10 | [cheats/E76C3624D3AE3DCE.txt](cheats/E76C3624D3AE3DCE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E76C3624D3AE3DCE (v1.0.2)
 

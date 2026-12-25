@@ -8,7 +8,7 @@
 | `2BFC784E7E10DD89` | 1.0.1 | 4 | [cheats/2BFC784E7E10DD89.txt](cheats/2BFC784E7E10DD89.txt) |
 | `D587B85E8E6B2DAC` | ? | 11 | [cheats/D587B85E8E6B2DAC.txt](cheats/D587B85E8E6B2DAC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3386C3BE1DE696DF (v1.0.5)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `941057A850E286DF` | 1.0.0 | 14 | [cheats/941057A850E286DF.txt](cheats/941057A850E286DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 941057A850E286DF (v1.0.0)
 

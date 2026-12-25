@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `12B57556658E4F44` | ? | 3 | [cheats/12B57556658E4F44.txt](cheats/12B57556658E4F44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 12B57556658E4F44
 

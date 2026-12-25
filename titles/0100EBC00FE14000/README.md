@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `567F6B4A4D3FEA08` | ? | 1 | [cheats/567F6B4A4D3FEA08.txt](cheats/567F6B4A4D3FEA08.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 567F6B4A4D3FEA08
 

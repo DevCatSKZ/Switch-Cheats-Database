@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EF700397005B93F4` | 1.0.1 | 8 | [cheats/EF700397005B93F4.txt](cheats/EF700397005B93F4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF700397005B93F4 (v1.0.1)
 

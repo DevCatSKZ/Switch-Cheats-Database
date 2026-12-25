@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `30D54FEC2708DFA8` | 1.3.2 | 24 | [cheats/30D54FEC2708DFA8.txt](cheats/30D54FEC2708DFA8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 30D54FEC2708DFA8 (v1.3.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D44DC01DFF9FA2F2` | 1.0.1 | 4 | [cheats/D44DC01DFF9FA2F2.txt](cheats/D44DC01DFF9FA2F2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D44DC01DFF9FA2F2 (v1.0.1)
 

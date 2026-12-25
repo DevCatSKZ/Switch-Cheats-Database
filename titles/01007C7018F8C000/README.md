@@ -7,7 +7,7 @@
 | `D2AE0572A02F77B1` | 1.0.1 | 5 | [cheats/D2AE0572A02F77B1.txt](cheats/D2AE0572A02F77B1.txt) |
 | `47756C735E6C439C` | 1.0.0 | 4 | [cheats/47756C735E6C439C.txt](cheats/47756C735E6C439C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D2AE0572A02F77B1 (v1.0.1)
 

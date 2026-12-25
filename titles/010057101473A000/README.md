@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FED199FE706FF17D` | 1.0.0 | 5 | [cheats/FED199FE706FF17D.txt](cheats/FED199FE706FF17D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FED199FE706FF17D (v1.0.0)
 

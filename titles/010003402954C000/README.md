@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `84F418985659F64A` | 1.3.19000 | 6 | [cheats/84F418985659F64A.txt](cheats/84F418985659F64A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84F418985659F64A (v1.3.19000)
 

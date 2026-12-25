@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2A303783D368DF8A` | ? | 34 | [cheats/2A303783D368DF8A.txt](cheats/2A303783D368DF8A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2A303783D368DF8A
 

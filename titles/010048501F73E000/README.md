@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `66F8CBB7E736B06A` | 1.0.0 | 2 | [cheats/66F8CBB7E736B06A.txt](cheats/66F8CBB7E736B06A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 66F8CBB7E736B06A (v1.0.0)
 

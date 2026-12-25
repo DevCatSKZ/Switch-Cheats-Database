@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BC47AD4E7BED34E3` | 1.0.1 | 4 | [cheats/BC47AD4E7BED34E3.txt](cheats/BC47AD4E7BED34E3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BC47AD4E7BED34E3 (v1.0.1)
 

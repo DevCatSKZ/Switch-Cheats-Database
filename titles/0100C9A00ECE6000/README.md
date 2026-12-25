@@ -18,7 +18,7 @@
 | `EB79EF243458597C` | ? | 64 | [cheats/EB79EF243458597C.txt](cheats/EB79EF243458597C.txt) |
 | `FA130D66B023C501` | ? | 84 | [cheats/FA130D66B023C501.txt](cheats/FA130D66B023C501.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 001F9644440E8A9F
 

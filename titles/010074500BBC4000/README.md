@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AFAAE7E8FD18F04C` | ? | 2 | [cheats/AFAAE7E8FD18F04C.txt](cheats/AFAAE7E8FD18F04C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AFAAE7E8FD18F04C
 

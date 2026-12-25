@@ -7,7 +7,7 @@
 | `11433C3AFEE06E02` | ? | 10 | [cheats/11433C3AFEE06E02.txt](cheats/11433C3AFEE06E02.txt) |
 | `E121A5898AF4A0D9` | ? | 9 | [cheats/E121A5898AF4A0D9.txt](cheats/E121A5898AF4A0D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 11433C3AFEE06E02
 

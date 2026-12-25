@@ -7,7 +7,7 @@
 | `BEE6513BE0481C47` | 1.0.0 | 1 | [cheats/BEE6513BE0481C47.txt](cheats/BEE6513BE0481C47.txt) |
 | `DFC29A07512E727D` | ? | 32 | [cheats/DFC29A07512E727D.txt](cheats/DFC29A07512E727D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BEE6513BE0481C47 (v1.0.0)
 

@@ -8,7 +8,7 @@
 | `5077A304BB0FFB42` | ? | 4 | [cheats/5077A304BB0FFB42.txt](cheats/5077A304BB0FFB42.txt) |
 | `B99F66187B518E49` | ? | 4 | [cheats/B99F66187B518E49.txt](cheats/B99F66187B518E49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3825003B418CF448 (v1.3.3.7440)
 

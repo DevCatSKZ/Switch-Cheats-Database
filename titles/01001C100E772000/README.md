@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1B80403BE8882745` | 1.0.1 | 10 | [cheats/1B80403BE8882745.txt](cheats/1B80403BE8882745.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1B80403BE8882745 (v1.0.1)
 

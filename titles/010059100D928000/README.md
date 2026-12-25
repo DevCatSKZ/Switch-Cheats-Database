@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `188CF8540B981749` | ? | 2 | [cheats/188CF8540B981749.txt](cheats/188CF8540B981749.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 188CF8540B981749
 

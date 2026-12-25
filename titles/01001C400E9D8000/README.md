@@ -8,7 +8,7 @@
 | `3F57F096B84C7CFB` | ? | 17 | [cheats/3F57F096B84C7CFB.txt](cheats/3F57F096B84C7CFB.txt) |
 | `740094A857A59066` | ? | 8 | [cheats/740094A857A59066.txt](cheats/740094A857A59066.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 737E56D43D2C0B38 (v1.0.3)
 

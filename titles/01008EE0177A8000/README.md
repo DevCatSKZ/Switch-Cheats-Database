@@ -11,7 +11,7 @@
 | `5BA4E2E62EA4254E` | ? | 27 | [cheats/5BA4E2E62EA4254E.txt](cheats/5BA4E2E62EA4254E.txt) |
 | `885273C49EA2D61C` | ? | 36 | [cheats/885273C49EA2D61C.txt](cheats/885273C49EA2D61C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 07DF2A38D0E93B67
 

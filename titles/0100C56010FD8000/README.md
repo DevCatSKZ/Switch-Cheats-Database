@@ -7,7 +7,7 @@
 | `82051A9C802D0A4C` | ? | 11 | [cheats/82051A9C802D0A4C.txt](cheats/82051A9C802D0A4C.txt) |
 | `C8CE497181FBD794` | ? | 5 | [cheats/C8CE497181FBD794.txt](cheats/C8CE497181FBD794.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82051A9C802D0A4C
 

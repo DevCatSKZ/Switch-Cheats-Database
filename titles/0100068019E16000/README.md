@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B4BE1C2EE8F6E79` | 1.0.0 | 4 | [cheats/4B4BE1C2EE8F6E79.txt](cheats/4B4BE1C2EE8F6E79.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B4BE1C2EE8F6E79 (v1.0.0)
 

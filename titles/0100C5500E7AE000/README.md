@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B529A461F3A7D61C` | ? | 1 | [cheats/B529A461F3A7D61C.txt](cheats/B529A461F3A7D61C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B529A461F3A7D61C
 

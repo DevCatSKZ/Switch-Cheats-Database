@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E6A0AE9C4AEB449D` | 0.1 | 6 | [cheats/E6A0AE9C4AEB449D.txt](cheats/E6A0AE9C4AEB449D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E6A0AE9C4AEB449D (v0.1)
 

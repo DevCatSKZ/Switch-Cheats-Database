@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E85B413D006E7F4` | ? | 4 | [cheats/3E85B413D006E7F4.txt](cheats/3E85B413D006E7F4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E85B413D006E7F4
 

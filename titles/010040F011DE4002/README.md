@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FBB667B7D6BFA041` | ? | 3 | [cheats/FBB667B7D6BFA041.txt](cheats/FBB667B7D6BFA041.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FBB667B7D6BFA041
 

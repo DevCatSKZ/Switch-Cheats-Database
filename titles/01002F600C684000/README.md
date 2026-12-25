@@ -7,7 +7,7 @@
 | `35CEB2CB0D33364B` | ? | 4 | [cheats/35CEB2CB0D33364B.txt](cheats/35CEB2CB0D33364B.txt) |
 | `A2828CDDB18F1D4B` | ? | 5 | [cheats/A2828CDDB18F1D4B.txt](cheats/A2828CDDB18F1D4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 35CEB2CB0D33364B
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BABAC4334C4AEC5D` | 1.0.1 | 9 | [cheats/BABAC4334C4AEC5D.txt](cheats/BABAC4334C4AEC5D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BABAC4334C4AEC5D (v1.0.1)
 

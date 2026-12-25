@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CF79603EFD9E774D` | 1.0.0 | 8 | [cheats/CF79603EFD9E774D.txt](cheats/CF79603EFD9E774D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CF79603EFD9E774D (v1.0.0)
 

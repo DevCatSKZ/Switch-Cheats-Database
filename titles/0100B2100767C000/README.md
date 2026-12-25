@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9C3BB6699DC39C4E` | ? | 1 | [cheats/9C3BB6699DC39C4E.txt](cheats/9C3BB6699DC39C4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C3BB6699DC39C4E
 

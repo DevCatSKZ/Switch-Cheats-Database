@@ -7,7 +7,7 @@
 | `3C9CF3FC790DE947` | ? | 2 | [cheats/3C9CF3FC790DE947.txt](cheats/3C9CF3FC790DE947.txt) |
 | `5BBA076ED7573D40` | ? | 6 | [cheats/5BBA076ED7573D40.txt](cheats/5BBA076ED7573D40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3C9CF3FC790DE947
 

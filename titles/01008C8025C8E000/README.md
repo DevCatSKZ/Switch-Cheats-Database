@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BBA199B4CD2A58D2` | 1.1.30 | 23 | [cheats/BBA199B4CD2A58D2.txt](cheats/BBA199B4CD2A58D2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BBA199B4CD2A58D2 (v1.1.30)
 

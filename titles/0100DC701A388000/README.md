@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8C3704DA8ED39372` | 1.0.2 | 15 | [cheats/8C3704DA8ED39372.txt](cheats/8C3704DA8ED39372.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8C3704DA8ED39372 (v1.0.2)
 

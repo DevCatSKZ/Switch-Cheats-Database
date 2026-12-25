@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `92EC5E5A7338B442` | ? | 24 | [cheats/92EC5E5A7338B442.txt](cheats/92EC5E5A7338B442.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 92EC5E5A7338B442
 

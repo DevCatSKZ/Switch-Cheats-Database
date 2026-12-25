@@ -9,7 +9,7 @@
 | `BC4FA431DE1A3600` | ? | 30 | [cheats/BC4FA431DE1A3600.txt](cheats/BC4FA431DE1A3600.txt) |
 | `C7152DA887A736DE` | ? | 10 | [cheats/C7152DA887A736DE.txt](cheats/C7152DA887A736DE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0AC3416B1906BE85
 

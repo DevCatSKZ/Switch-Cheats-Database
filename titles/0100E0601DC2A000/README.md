@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A7035D5597F9987` | 1.0.0 | 5 | [cheats/5A7035D5597F9987.txt](cheats/5A7035D5597F9987.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A7035D5597F9987 (v1.0.0)
 

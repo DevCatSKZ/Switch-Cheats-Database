@@ -7,7 +7,7 @@
 | `8683E654CCD68852` | 1.1.1 | 75 | [cheats/8683E654CCD68852.txt](cheats/8683E654CCD68852.txt) |
 | `DC43F416A9B08D2A` | ? | 50 | [cheats/DC43F416A9B08D2A.txt](cheats/DC43F416A9B08D2A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8683E654CCD68852 (v1.1.1)
 

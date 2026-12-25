@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5AC3CE1D5D5805AE` | 1.0.2 | 1 | [cheats/5AC3CE1D5D5805AE.txt](cheats/5AC3CE1D5D5805AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5AC3CE1D5D5805AE (v1.0.2)
 

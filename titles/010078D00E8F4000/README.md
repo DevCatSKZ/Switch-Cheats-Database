@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BE0C58A3AE69EB4F` | ? | 3 | [cheats/BE0C58A3AE69EB4F.txt](cheats/BE0C58A3AE69EB4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BE0C58A3AE69EB4F
 

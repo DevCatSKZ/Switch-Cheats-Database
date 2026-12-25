@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4FB934CF53CA8697` | 1.3 | 5 | [cheats/4FB934CF53CA8697.txt](cheats/4FB934CF53CA8697.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4FB934CF53CA8697 (v1.3)
 

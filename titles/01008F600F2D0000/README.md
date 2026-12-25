@@ -7,7 +7,7 @@
 | `EB57CF3434044523` | 1.2.0 | 4 | [cheats/EB57CF3434044523.txt](cheats/EB57CF3434044523.txt) |
 | `C817FA3B253C70B5` | 1.1.0 | 2 | [cheats/C817FA3B253C70B5.txt](cheats/C817FA3B253C70B5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EB57CF3434044523 (v1.2.0)
 

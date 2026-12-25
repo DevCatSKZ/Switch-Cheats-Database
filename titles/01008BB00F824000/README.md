@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E844D4D06BCEB070` | 1.0.0 | 1 | [cheats/E844D4D06BCEB070.txt](cheats/E844D4D06BCEB070.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E844D4D06BCEB070 (v1.0.0)
 

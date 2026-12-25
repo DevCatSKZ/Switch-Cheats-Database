@@ -7,7 +7,7 @@
 | `48479E5BF445C161` | 1.0.2 | 7 | [cheats/48479E5BF445C161.txt](cheats/48479E5BF445C161.txt) |
 | `8E5855070D8ED018` | 1.0.0 | 15 | [cheats/8E5855070D8ED018.txt](cheats/8E5855070D8ED018.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48479E5BF445C161 (v1.0.2)
 

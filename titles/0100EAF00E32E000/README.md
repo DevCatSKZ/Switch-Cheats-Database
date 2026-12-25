@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3FF8FE0CCFB2348B` | 1.0.0 | 7 | [cheats/3FF8FE0CCFB2348B.txt](cheats/3FF8FE0CCFB2348B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3FF8FE0CCFB2348B (v1.0.0)
 

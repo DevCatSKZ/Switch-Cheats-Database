@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8984373B5DDB1B4B` | ? | 10 | [cheats/8984373B5DDB1B4B.txt](cheats/8984373B5DDB1B4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8984373B5DDB1B4B
 

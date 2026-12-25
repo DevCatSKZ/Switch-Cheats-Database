@@ -7,7 +7,7 @@
 | `3FFD52E56DD8ADB3` | 1.0.30195.0 | 27 | [cheats/3FFD52E56DD8ADB3.txt](cheats/3FFD52E56DD8ADB3.txt) |
 | `BF27B8C6E997C22D` | 1.0.30195.0 | 21 | [cheats/BF27B8C6E997C22D.txt](cheats/BF27B8C6E997C22D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3FFD52E56DD8ADB3 (v1.0.30195.0)
 

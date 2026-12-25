@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DEC358CB409CFA5F` | 1.0.13 | 6 | [cheats/DEC358CB409CFA5F.txt](cheats/DEC358CB409CFA5F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DEC358CB409CFA5F (v1.0.13)
 

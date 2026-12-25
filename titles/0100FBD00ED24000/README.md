@@ -7,7 +7,7 @@
 | `611F06C0EC29B743` | ? | 1 | [cheats/611F06C0EC29B743.txt](cheats/611F06C0EC29B743.txt) |
 | `FE50C0F9760F4343` | ? | 4 | [cheats/FE50C0F9760F4343.txt](cheats/FE50C0F9760F4343.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 611F06C0EC29B743
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B628EA55D8E98844` | ? | 6 | [cheats/B628EA55D8E98844.txt](cheats/B628EA55D8E98844.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B628EA55D8E98844
 

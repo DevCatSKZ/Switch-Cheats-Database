@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B8A73DAF4B90EA9` | ? | 4 | [cheats/9B8A73DAF4B90EA9.txt](cheats/9B8A73DAF4B90EA9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B8A73DAF4B90EA9
 

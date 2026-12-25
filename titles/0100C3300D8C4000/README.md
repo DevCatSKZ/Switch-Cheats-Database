@@ -7,7 +7,7 @@
 | `0B66B82E9902A3C1` | ? | 1 | [cheats/0B66B82E9902A3C1.txt](cheats/0B66B82E9902A3C1.txt) |
 | `7DCDA84F355F527F` | ? | 2 | [cheats/7DCDA84F355F527F.txt](cheats/7DCDA84F355F527F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B66B82E9902A3C1
 

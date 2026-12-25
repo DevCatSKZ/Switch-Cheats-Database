@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F3F8463CE72E486` | 1.0.1 | 7 | [cheats/1F3F8463CE72E486.txt](cheats/1F3F8463CE72E486.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F3F8463CE72E486 (v1.0.1)
 

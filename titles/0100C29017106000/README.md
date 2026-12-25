@@ -7,7 +7,7 @@
 | `74F3CEDA545E5DEE` | 1.0.1 | 72 | [cheats/74F3CEDA545E5DEE.txt](cheats/74F3CEDA545E5DEE.txt) |
 | `36159C112F06495E` | 1.0.0 | 24 | [cheats/36159C112F06495E.txt](cheats/36159C112F06495E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 74F3CEDA545E5DEE (v1.0.1)
 

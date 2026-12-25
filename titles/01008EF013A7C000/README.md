@@ -7,7 +7,7 @@
 | `389C6C494EEC527C` | ? | 8 | [cheats/389C6C494EEC527C.txt](cheats/389C6C494EEC527C.txt) |
 | `C22B26791E9066A9` | ? | 9 | [cheats/C22B26791E9066A9.txt](cheats/C22B26791E9066A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 389C6C494EEC527C
 

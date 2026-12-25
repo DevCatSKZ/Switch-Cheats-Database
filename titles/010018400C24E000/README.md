@@ -7,7 +7,7 @@
 | `F6667BA0D144374F` | 1.4.0 | 15 | [cheats/F6667BA0D144374F.txt](cheats/F6667BA0D144374F.txt) |
 | `4B50363368364A94` | ? | 70 | [cheats/4B50363368364A94.txt](cheats/4B50363368364A94.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6667BA0D144374F (v1.4.0)
 

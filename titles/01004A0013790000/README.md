@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `05FE9024B0AC5146` | ? | 4 | [cheats/05FE9024B0AC5146.txt](cheats/05FE9024B0AC5146.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 05FE9024B0AC5146
 

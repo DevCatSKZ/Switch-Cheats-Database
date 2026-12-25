@@ -7,7 +7,7 @@
 | `F716D367A6D7F5BA` | 1.5.3 | 21 | [cheats/F716D367A6D7F5BA.txt](cheats/F716D367A6D7F5BA.txt) |
 | `51B25EE8CF43CA53` | 1.0.2 | 2 | [cheats/51B25EE8CF43CA53.txt](cheats/51B25EE8CF43CA53.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F716D367A6D7F5BA (v1.5.3)
 

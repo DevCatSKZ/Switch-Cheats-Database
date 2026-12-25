@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2CF926BBD5D1AB4D` | 1.0.3 | 9 | [cheats/2CF926BBD5D1AB4D.txt](cheats/2CF926BBD5D1AB4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2CF926BBD5D1AB4D (v1.0.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `162182FD0AD92938` | 1.0 | 12 | [cheats/162182FD0AD92938.txt](cheats/162182FD0AD92938.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 162182FD0AD92938 (v1.0)
 

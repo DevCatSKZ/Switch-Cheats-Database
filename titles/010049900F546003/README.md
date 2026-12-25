@@ -8,7 +8,7 @@
 | `A638857E6DF584FF` | ? | 22 | [cheats/A638857E6DF584FF.txt](cheats/A638857E6DF584FF.txt) |
 | `FF44F58218C6A6B2` | ? | 14 | [cheats/FF44F58218C6A6B2.txt](cheats/FF44F58218C6A6B2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 15FDED0D90EF5D72
 

@@ -8,7 +8,7 @@
 | `37172DCF86A20C17` | ? | 2 | [cheats/37172DCF86A20C17.txt](cheats/37172DCF86A20C17.txt) |
 | `7587506B733AAD48` | ? | 1 | [cheats/7587506B733AAD48.txt](cheats/7587506B733AAD48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8C93B930348C9787 (v1.0.5)
 

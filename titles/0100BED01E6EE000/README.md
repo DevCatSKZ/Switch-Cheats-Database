@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `87F1CEF6D52392AE` | 1.0.2 | 8 | [cheats/87F1CEF6D52392AE.txt](cheats/87F1CEF6D52392AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 87F1CEF6D52392AE (v1.0.2)
 

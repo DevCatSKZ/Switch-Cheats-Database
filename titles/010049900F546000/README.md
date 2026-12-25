@@ -14,7 +14,7 @@
 | `ED0D7ACE84EEC780` | ? | 5 | [cheats/ED0D7ACE84EEC780.txt](cheats/ED0D7ACE84EEC780.txt) |
 | `FF44F58218C6A6B2` | ? | 9 | [cheats/FF44F58218C6A6B2.txt](cheats/FF44F58218C6A6B2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 15FDED0D90EF5D72
 

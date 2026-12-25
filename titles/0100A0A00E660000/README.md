@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F6168D6C148C8949` | ? | 3 | [cheats/F6168D6C148C8949.txt](cheats/F6168D6C148C8949.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6168D6C148C8949
 

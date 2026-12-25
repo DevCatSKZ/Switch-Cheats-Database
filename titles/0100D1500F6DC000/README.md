@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `56D6A748DD5CC64C` | ? | 3 | [cheats/56D6A748DD5CC64C.txt](cheats/56D6A748DD5CC64C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56D6A748DD5CC64C
 

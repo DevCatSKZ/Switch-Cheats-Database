@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8609FBB4413339C1` | 1.0.0 | 3 | [cheats/8609FBB4413339C1.txt](cheats/8609FBB4413339C1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8609FBB4413339C1 (v1.0.0)
 

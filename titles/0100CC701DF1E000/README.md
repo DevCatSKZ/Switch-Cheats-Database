@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ECA68D19825E344F` | 1.0.4 | 3 | [cheats/ECA68D19825E344F.txt](cheats/ECA68D19825E344F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ECA68D19825E344F (v1.0.4)
 

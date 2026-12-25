@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D45FE758E63D516` | 1.0.0 | 23 | [cheats/2D45FE758E63D516.txt](cheats/2D45FE758E63D516.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D45FE758E63D516 (v1.0.0)
 

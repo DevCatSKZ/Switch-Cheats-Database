@@ -1,12 +1,11 @@
 # Switch Cheats Database
 
-**3,579 games · 6,071 builds · 148,025 cheats** (updated 2026-12-24)
+**3,579 games · 6,071 builds · 148,025 cheats** (updated 2026-12-25)
 
 Cheat codes for Nintendo Switch games: every game on its own page, every build as its own
-file, and ready-made packages. | Cheat-Codes für Switch-Spiele: jedes Spiel mit eigener Seite,
-jeder Build als eigene Datei, dazu fertige Komplettpakete.
+file, and ready-made packages.
 
-## Games / Spiele
+## Games
 
 [**0-9**](games/0-9.md) · [**A**](games/A.md) · [**B**](games/B.md) · [**C**](games/C.md) · [**D**](games/D.md) · [**E**](games/E.md) · [**F**](games/F.md) · [**G**](games/G.md) · [**H**](games/H.md) · [**I**](games/I.md) · [**J**](games/J.md) · [**K**](games/K.md) · [**L**](games/L.md) · [**M**](games/M.md) · [**N**](games/N.md) · [**O**](games/O.md) · [**P**](games/P.md) · [**Q**](games/Q.md) · [**R**](games/R.md) · [**S**](games/S.md) · [**T**](games/T.md) · [**U**](games/U.md) · [**V**](games/V.md) · [**W**](games/W.md) · [**X**](games/X.md) · [**Y**](games/Y.md) · [**Z**](games/Z.md)
 
@@ -28,16 +27,15 @@ jeder Build als eigene Datei, dazu fertige Komplettpakete.
 | [DRAGON BALL Z : KAKAROT + A NEW POWER AWAKENS SET](titles/010051C0134F8000/README.md) | 14 | 1,083 |
 | [CRISIS CORE –FINAL FANTASY VII– REUNION](titles/01004BC0166CC000/README.md) | 5 | 1,021 |
 
-## All-in-one packages / Komplettpakete
+## All-in-one packages
 
-| Package | For | Unpack into / Entpacken nach |
+| Package | For | Unpack into |
 |---|---|---|
-| [switch-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch-cheats.zip) | Switch: Atmosphère and Breeze | root of the SD card / Hauptordner der SD-Karte |
-| [emulator-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-cheats.zip) | Eden, Suyu, Sudachi, Torzu, Yuzu | data folder of the emulator (contains `load/`) / Datenordner des Emulators |
+| [switch-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch-cheats.zip) | Switch: Atmosphère and Breeze | root of the SD card |
+| [emulator-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-cheats.zip) | Eden, Suyu, Sudachi, Torzu, Yuzu | data folder of the emulator (contains `load/`) |
 | [ryujinx-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/ryujinx-cheats.zip) | Ryujinx, Ryubing | data folder of Ryujinx (contains `mods/contents/`) |
 | [database.db](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/database.db) | SQLite database for programs | |
 
-**English**
 - Atmosphère switches all cheats on by default. To start with everything off, set
   `dmnt_cheats_enabled_by_default = u8!0x0` under `[atmosphere]` in
   `atmosphere/config/system_settings.ini`.
@@ -45,17 +43,9 @@ jeder Build als eigene Datei, dazu fertige Komplettpakete.
   bigger files the package holds the first 127 for Atmosphère and all of them for Breeze.
 - A cheat only works with exactly the game version (build ID) it was made for.
 
-**Deutsch**
-- Atmosphère schaltet alle Cheats von selbst ein. Soll am Anfang alles aus sein, trage
-  `dmnt_cheats_enabled_by_default = u8!0x0` unter `[atmosphere]` in
-  `atmosphere/config/system_settings.ini` ein.
-- Atmosphère liest höchstens 127 Cheats je Datei und 256 Codewörter je Cheat. Bei größeren
-  Dateien enthält das Paket die ersten 127 für Atmosphère und alle für Breeze.
-- Ein Cheat funktioniert nur mit genau der Spielversion (Build-ID), für die er gemacht wurde.
+## For programs
 
-## For programs / Für Programme
-
-No login needed. / Ohne Anmeldung abrufbar.
+No login needed.
 
 ```text
 All games   https://raw.githubusercontent.com/DevCatSKZ/Switch-Cheats-Database/main/index.json
@@ -68,8 +58,6 @@ IDs are 16 characters in capitals. `game.json` holds version, credits and cheat 
 ## Credits
 
 The codes were made by many people of the Switch cheat community; their names are kept in the
-files and on the game pages. If a code of yours should be removed, open an issue. | Die Codes
-stammen von vielen Leuten aus der Switch-Cheat-Gemeinschaft, ihre Namen stehen in den Dateien.
-Soll ein Code von dir entfernt werden, öffne ein Issue.
+files and on the game pages. If a code of yours should be removed, open an issue.
 
 This project is not affiliated with Nintendo. No games, keys or firmware are offered here.

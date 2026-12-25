@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6D43951EC594605D` | 1.0.0 | 4 | [cheats/6D43951EC594605D.txt](cheats/6D43951EC594605D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6D43951EC594605D (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `7D3546BD1B51534D` | 1.0.4 | 10 | [cheats/7D3546BD1B51534D.txt](cheats/7D3546BD1B51534D.txt) |
 | `68E9FF50D636F46D` | ? | 10 | [cheats/68E9FF50D636F46D.txt](cheats/68E9FF50D636F46D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7D3546BD1B51534D (v1.0.4)
 

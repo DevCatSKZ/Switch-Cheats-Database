@@ -7,7 +7,7 @@
 | `9E95A4957F16B841` | ? | 10 | [cheats/9E95A4957F16B841.txt](cheats/9E95A4957F16B841.txt) |
 | `E93EE07A70973D40` | ? | 2 | [cheats/E93EE07A70973D40.txt](cheats/E93EE07A70973D40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9E95A4957F16B841
 

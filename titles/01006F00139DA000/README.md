@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `594A723B33A09F4D` | 1.0.1 | 8 | [cheats/594A723B33A09F4D.txt](cheats/594A723B33A09F4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 594A723B33A09F4D (v1.0.1)
 

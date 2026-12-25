@@ -15,7 +15,7 @@
 | `F55582F3C75322B3` | ? | 99 | [cheats/F55582F3C75322B3.txt](cheats/F55582F3C75322B3.txt) |
 | `FF973E629B89AF8B` | ? | 99 | [cheats/FF973E629B89AF8B.txt](cheats/FF973E629B89AF8B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A446D1E967710943 (v1.3.0)
 

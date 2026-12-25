@@ -8,7 +8,7 @@
 | `64D3B49F38C60F55` | ? | 1 | [cheats/64D3B49F38C60F55.txt](cheats/64D3B49F38C60F55.txt) |
 | `F0E3BD5E823C6145` | ? | 6 | [cheats/F0E3BD5E823C6145.txt](cheats/F0E3BD5E823C6145.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 092E5781403F9625
 

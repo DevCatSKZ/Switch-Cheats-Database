@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `36421B01AFFC7A56` | 1.01.01223807 | 15 | [cheats/36421B01AFFC7A56.txt](cheats/36421B01AFFC7A56.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 36421B01AFFC7A56 (v1.01.01223807)
 

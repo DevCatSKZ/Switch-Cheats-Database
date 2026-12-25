@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6B5E31BAA58DB229` | 1.0.1 | 2 | [cheats/6B5E31BAA58DB229.txt](cheats/6B5E31BAA58DB229.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B5E31BAA58DB229 (v1.0.1)
 

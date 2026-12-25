@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `53A7C333F5A5164E` | 1.0.0 | 4 | [cheats/53A7C333F5A5164E.txt](cheats/53A7C333F5A5164E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53A7C333F5A5164E (v1.0.0)
 

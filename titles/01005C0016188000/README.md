@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `81BC80747439C04C` | 1.0.0 | 8 | [cheats/81BC80747439C04C.txt](cheats/81BC80747439C04C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 81BC80747439C04C (v1.0.0)
 

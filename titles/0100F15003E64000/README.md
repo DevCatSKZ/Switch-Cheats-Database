@@ -7,7 +7,7 @@
 | `1953770037ACC52A` | 1.5.0 | 338 | [cheats/1953770037ACC52A.txt](cheats/1953770037ACC52A.txt) |
 | `43FC559A975DD485` | ? | 1 | [cheats/43FC559A975DD485.txt](cheats/43FC559A975DD485.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1953770037ACC52A (v1.5.0)
 

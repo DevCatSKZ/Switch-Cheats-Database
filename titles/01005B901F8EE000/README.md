@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0DCCABFC7B4EEACE` | 1.0.4 | 1 | [cheats/0DCCABFC7B4EEACE.txt](cheats/0DCCABFC7B4EEACE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0DCCABFC7B4EEACE (v1.0.4)
 

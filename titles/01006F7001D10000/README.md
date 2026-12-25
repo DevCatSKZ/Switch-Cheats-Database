@@ -10,7 +10,7 @@
 | `BEF7BD1A79121305` | ? | 15 | [cheats/BEF7BD1A79121305.txt](cheats/BEF7BD1A79121305.txt) |
 | `FF7BE16D88B0C439` | ? | 29 | [cheats/FF7BE16D88B0C439.txt](cheats/FF7BE16D88B0C439.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 107A4D01B1BF5D44 (v1.3.0)
 

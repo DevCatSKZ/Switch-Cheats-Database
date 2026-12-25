@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AC20360BEF270347` | 1.0.0 | 7 | [cheats/AC20360BEF270347.txt](cheats/AC20360BEF270347.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AC20360BEF270347 (v1.0.0)
 

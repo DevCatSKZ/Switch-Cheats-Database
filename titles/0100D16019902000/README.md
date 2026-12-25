@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FDFA9A52DFA8D915` | 1.0.0 | 46 | [cheats/FDFA9A52DFA8D915.txt](cheats/FDFA9A52DFA8D915.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FDFA9A52DFA8D915 (v1.0.0)
 

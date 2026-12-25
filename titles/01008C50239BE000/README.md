@@ -7,7 +7,7 @@
 | `9B8010F47685DF3B` | 1.1.0 | 13 | [cheats/9B8010F47685DF3B.txt](cheats/9B8010F47685DF3B.txt) |
 | `F76737AE9BC32741` | ? | 13 | [cheats/F76737AE9BC32741.txt](cheats/F76737AE9BC32741.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B8010F47685DF3B (v1.1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DFBB168317790407` | 1.0.1 | 2 | [cheats/DFBB168317790407.txt](cheats/DFBB168317790407.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DFBB168317790407 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `11AC5288EA1BB24E` | 1.6.1 | 2 | [cheats/11AC5288EA1BB24E.txt](cheats/11AC5288EA1BB24E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 11AC5288EA1BB24E (v1.6.1)
 

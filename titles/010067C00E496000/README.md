@@ -7,7 +7,7 @@
 | `7C9C04E77258FA47` | ? | 6 | [cheats/7C9C04E77258FA47.txt](cheats/7C9C04E77258FA47.txt) |
 | `A84D1538FBFCB546` | ? | 8 | [cheats/A84D1538FBFCB546.txt](cheats/A84D1538FBFCB546.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C9C04E77258FA47
 

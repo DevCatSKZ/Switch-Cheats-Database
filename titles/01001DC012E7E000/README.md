@@ -7,7 +7,7 @@
 | `A10395220968AFA4` | 1.0.3 | 11 | [cheats/A10395220968AFA4.txt](cheats/A10395220968AFA4.txt) |
 | `AF134532A4E50784` | ? | 18 | [cheats/AF134532A4E50784.txt](cheats/AF134532A4E50784.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A10395220968AFA4 (v1.0.3)
 

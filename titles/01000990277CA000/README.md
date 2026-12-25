@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `477A358D8CA4B41A` | 1.0.0 | 5 | [cheats/477A358D8CA4B41A.txt](cheats/477A358D8CA4B41A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 477A358D8CA4B41A (v1.0.0)
 

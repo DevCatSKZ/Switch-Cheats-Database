@@ -7,7 +7,7 @@
 | `77C053D779EE97F6` | ? | 95 | [cheats/77C053D779EE97F6.txt](cheats/77C053D779EE97F6.txt) |
 | `A1D76BDCE142B968` | ? | 4 | [cheats/A1D76BDCE142B968.txt](cheats/A1D76BDCE142B968.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 77C053D779EE97F6
 

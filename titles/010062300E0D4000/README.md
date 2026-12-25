@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A156CD049516BB48` | ? | 8 | [cheats/A156CD049516BB48.txt](cheats/A156CD049516BB48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A156CD049516BB48
 

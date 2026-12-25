@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A76A682EFA30847` | ? | 5 | [cheats/5A76A682EFA30847.txt](cheats/5A76A682EFA30847.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A76A682EFA30847
 

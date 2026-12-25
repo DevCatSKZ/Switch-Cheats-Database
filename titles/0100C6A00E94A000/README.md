@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5BB8164DF0B16049` | ? | 1 | [cheats/5BB8164DF0B16049.txt](cheats/5BB8164DF0B16049.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5BB8164DF0B16049
 

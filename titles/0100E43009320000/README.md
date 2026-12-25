@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BCC92811606BD64F` | 1.0.0 | 3 | [cheats/BCC92811606BD64F.txt](cheats/BCC92811606BD64F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BCC92811606BD64F (v1.0.0)
 

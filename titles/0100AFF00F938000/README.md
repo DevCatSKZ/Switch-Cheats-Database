@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `52E597EFE89C6348` | ? | 12 | [cheats/52E597EFE89C6348.txt](cheats/52E597EFE89C6348.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 52E597EFE89C6348
 

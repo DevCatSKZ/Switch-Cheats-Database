@@ -8,7 +8,7 @@
 | `640D046F7294BBE9` | ? | 22 | [cheats/640D046F7294BBE9.txt](cheats/640D046F7294BBE9.txt) |
 | `A7A7F29B0366D99C` | ? | 1 | [cheats/A7A7F29B0366D99C.txt](cheats/A7A7F29B0366D99C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3ECC0A9FB0B72CA3
 

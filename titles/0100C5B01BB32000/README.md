@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `873BAE47AC0093C3` | ? | 5 | [cheats/873BAE47AC0093C3.txt](cheats/873BAE47AC0093C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 873BAE47AC0093C3
 

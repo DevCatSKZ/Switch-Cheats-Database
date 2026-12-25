@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF4B1C838026081B` | 1.0.5 | 5 | [cheats/BF4B1C838026081B.txt](cheats/BF4B1C838026081B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF4B1C838026081B (v1.0.5)
 

@@ -7,7 +7,7 @@
 | `5664D950CB95BFDA` | 1.40 | 98 | [cheats/5664D950CB95BFDA.txt](cheats/5664D950CB95BFDA.txt) |
 | `155B66A148BFBFBB` | ? | 13 | [cheats/155B66A148BFBFBB.txt](cheats/155B66A148BFBFBB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5664D950CB95BFDA (v1.40)
 

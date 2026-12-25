@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8945FC868C858831` | 1.0.1 | 4 | [cheats/8945FC868C858831.txt](cheats/8945FC868C858831.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8945FC868C858831 (v1.0.1)
 

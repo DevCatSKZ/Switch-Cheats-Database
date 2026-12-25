@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3672353F008DECD7` | 0.1 | 15 | [cheats/3672353F008DECD7.txt](cheats/3672353F008DECD7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3672353F008DECD7 (v0.1)
 

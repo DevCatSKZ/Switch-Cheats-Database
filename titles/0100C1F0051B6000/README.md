@@ -7,7 +7,7 @@
 | `F48BD40D89B529C1` | 1.0.2 | 34 | [cheats/F48BD40D89B529C1.txt](cheats/F48BD40D89B529C1.txt) |
 | `0E7A480A50A0D3DD` | ? | 11 | [cheats/0E7A480A50A0D3DD.txt](cheats/0E7A480A50A0D3DD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F48BD40D89B529C1 (v1.0.2)
 

@@ -8,7 +8,7 @@
 | `017384C7C95F5BA7` | 1.0.1 | 5 | [cheats/017384C7C95F5BA7.txt](cheats/017384C7C95F5BA7.txt) |
 | `7164581C4A7E5739` | 1.0.1 | 7 | [cheats/7164581C4A7E5739.txt](cheats/7164581C4A7E5739.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AC50A83A79652384 (v1.0.4)
 

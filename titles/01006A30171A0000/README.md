@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54DC897A78AA4375` | 1.2.1 | 13 | [cheats/54DC897A78AA4375.txt](cheats/54DC897A78AA4375.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54DC897A78AA4375 (v1.2.1)
 

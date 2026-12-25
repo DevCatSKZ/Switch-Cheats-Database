@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1ED621DD90BCD575` | 1.0.0 | 7 | [cheats/1ED621DD90BCD575.txt](cheats/1ED621DD90BCD575.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1ED621DD90BCD575 (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `0C96F996FDE48DA8` | 1.0.876634 | 25 | [cheats/0C96F996FDE48DA8.txt](cheats/0C96F996FDE48DA8.txt) |
 | `9EB32F76831B73F3` | 1.0.876634 | 30 | [cheats/9EB32F76831B73F3.txt](cheats/9EB32F76831B73F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C96F996FDE48DA8 (v1.0.876634)
 

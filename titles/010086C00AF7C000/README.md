@@ -16,7 +16,7 @@
 | `DCFCCD795D18F3F9` | ? | 10 | [cheats/DCFCCD795D18F3F9.txt](cheats/DCFCCD795D18F3F9.txt) |
 | `F014C53D501D35CF` | ? | 3 | [cheats/F014C53D501D35CF.txt](cheats/F014C53D501D35CF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C7DAB27F22ACD2ED (v2.2.0)
 

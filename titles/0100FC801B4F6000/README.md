@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EAC55455D8592EAF` | 1.0.0 | 2 | [cheats/EAC55455D8592EAF.txt](cheats/EAC55455D8592EAF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EAC55455D8592EAF (v1.0.0)
 

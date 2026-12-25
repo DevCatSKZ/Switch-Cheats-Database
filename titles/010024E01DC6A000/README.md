@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7880D932C45795CF` | 1.0.3 | 5 | [cheats/7880D932C45795CF.txt](cheats/7880D932C45795CF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7880D932C45795CF (v1.0.3)
 

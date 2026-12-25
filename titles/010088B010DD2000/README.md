@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5015DEA149A3C14F` | ? | 5 | [cheats/5015DEA149A3C14F.txt](cheats/5015DEA149A3C14F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5015DEA149A3C14F
 

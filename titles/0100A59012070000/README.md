@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `56E1BE633E5B9F44` | ? | 6 | [cheats/56E1BE633E5B9F44.txt](cheats/56E1BE633E5B9F44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56E1BE633E5B9F44
 

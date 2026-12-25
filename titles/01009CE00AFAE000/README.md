@@ -7,7 +7,7 @@
 | `F6B3ABA9CCF21914` | 1.0.1 | 6 | [cheats/F6B3ABA9CCF21914.txt](cheats/F6B3ABA9CCF21914.txt) |
 | `BB57E52F01EBE5E8` | ? | 2 | [cheats/BB57E52F01EBE5E8.txt](cheats/BB57E52F01EBE5E8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6B3ABA9CCF21914 (v1.0.1)
 

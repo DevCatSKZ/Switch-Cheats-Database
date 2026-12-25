@@ -7,7 +7,7 @@
 | `43D16253CD0BDD2A` | 1.0.0 | 57 | [cheats/43D16253CD0BDD2A.txt](cheats/43D16253CD0BDD2A.txt) |
 | `DC72232650D79885` | 1.0.0 | 40 | [cheats/DC72232650D79885.txt](cheats/DC72232650D79885.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43D16253CD0BDD2A (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A5F6A9D124B9E6D6` | 1.0.1 | 6 | [cheats/A5F6A9D124B9E6D6.txt](cheats/A5F6A9D124B9E6D6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A5F6A9D124B9E6D6 (v1.0.1)
 

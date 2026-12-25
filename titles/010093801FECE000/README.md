@@ -7,7 +7,7 @@
 | `9877A829811EABA1` | 1.0.5 | 4 | [cheats/9877A829811EABA1.txt](cheats/9877A829811EABA1.txt) |
 | `55381BE310987785` | 1.0.0 | 4 | [cheats/55381BE310987785.txt](cheats/55381BE310987785.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9877A829811EABA1 (v1.0.5)
 

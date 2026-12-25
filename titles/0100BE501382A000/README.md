@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A12EF68286EE36A1` | ? | 6 | [cheats/A12EF68286EE36A1.txt](cheats/A12EF68286EE36A1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A12EF68286EE36A1
 

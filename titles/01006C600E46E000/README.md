@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6D5DB3434CCF63F2` | 1.0.3 | 52 | [cheats/6D5DB3434CCF63F2.txt](cheats/6D5DB3434CCF63F2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6D5DB3434CCF63F2 (v1.0.3)
 

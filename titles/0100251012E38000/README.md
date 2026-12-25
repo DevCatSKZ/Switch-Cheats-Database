@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A83041C29CC30A41` | ? | 1 | [cheats/A83041C29CC30A41.txt](cheats/A83041C29CC30A41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A83041C29CC30A41
 

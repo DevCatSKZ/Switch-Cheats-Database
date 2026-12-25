@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EE3E88FA0BE838BA` | 1.170 | 8 | [cheats/EE3E88FA0BE838BA.txt](cheats/EE3E88FA0BE838BA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE3E88FA0BE838BA (v1.170)
 

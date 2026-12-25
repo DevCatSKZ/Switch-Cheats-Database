@@ -7,7 +7,7 @@
 | `D59D81C06F923846` | 1.7.2 | 9 | [cheats/D59D81C06F923846.txt](cheats/D59D81C06F923846.txt) |
 | `4F3D7062D176246D` | 1.2.0 | 13 | [cheats/4F3D7062D176246D.txt](cheats/4F3D7062D176246D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D59D81C06F923846 (v1.7.2)
 

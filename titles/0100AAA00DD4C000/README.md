@@ -7,7 +7,7 @@
 | `03DFFE48B573CA48` | ? | 4 | [cheats/03DFFE48B573CA48.txt](cheats/03DFFE48B573CA48.txt) |
 | `504D86D833937A40` | ? | 6 | [cheats/504D86D833937A40.txt](cheats/504D86D833937A40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03DFFE48B573CA48
 

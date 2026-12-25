@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1C61F740AACAB8CD` | 1.0.0 | 9 | [cheats/1C61F740AACAB8CD.txt](cheats/1C61F740AACAB8CD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C61F740AACAB8CD (v1.0.0)
 

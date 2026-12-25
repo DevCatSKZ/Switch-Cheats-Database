@@ -9,7 +9,7 @@
 | `D3016FC0C04020DF` | ? | 6 | [cheats/D3016FC0C04020DF.txt](cheats/D3016FC0C04020DF.txt) |
 | `D3016FC0C0402DF8` | ? | 6 | [cheats/D3016FC0C0402DF8.txt](cheats/D3016FC0C0402DF8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3016FC0C0402DFB (v1.1.0)
 

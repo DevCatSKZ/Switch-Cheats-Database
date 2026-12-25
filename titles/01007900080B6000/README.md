@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2B039C01B7596146` | 1.2.0 | 2 | [cheats/2B039C01B7596146.txt](cheats/2B039C01B7596146.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2B039C01B7596146 (v1.2.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1C2CB78E4C194BAE` | 1.0 | 4 | [cheats/1C2CB78E4C194BAE.txt](cheats/1C2CB78E4C194BAE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C2CB78E4C194BAE (v1.0)
 

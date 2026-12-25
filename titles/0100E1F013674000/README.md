@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13D5BB6D03DC2601` | ? | 2 | [cheats/13D5BB6D03DC2601.txt](cheats/13D5BB6D03DC2601.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13D5BB6D03DC2601
 

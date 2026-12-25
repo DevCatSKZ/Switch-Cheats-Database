@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E266127F36B0F24C` | ? | 6 | [cheats/E266127F36B0F24C.txt](cheats/E266127F36B0F24C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E266127F36B0F24C
 

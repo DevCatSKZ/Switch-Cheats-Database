@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DEAF0FBB8EB73E48` | ? | 4 | [cheats/DEAF0FBB8EB73E48.txt](cheats/DEAF0FBB8EB73E48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DEAF0FBB8EB73E48
 

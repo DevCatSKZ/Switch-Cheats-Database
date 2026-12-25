@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `341CD937B9A177A5` | 1.0.0 | 4 | [cheats/341CD937B9A177A5.txt](cheats/341CD937B9A177A5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 341CD937B9A177A5 (v1.0.0)
 

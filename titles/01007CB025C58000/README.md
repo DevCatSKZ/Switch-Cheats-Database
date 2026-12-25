@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B696178BB0386C3` | 1.0.2 | 6 | [cheats/4B696178BB0386C3.txt](cheats/4B696178BB0386C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B696178BB0386C3 (v1.0.2)
 

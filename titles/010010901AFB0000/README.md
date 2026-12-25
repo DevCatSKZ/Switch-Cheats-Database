@@ -7,7 +7,7 @@
 | `3D3FEFC161B49AB8` | 1.3.0.8 | 19 | [cheats/3D3FEFC161B49AB8.txt](cheats/3D3FEFC161B49AB8.txt) |
 | `491BE7996C5884DC` | 1.1.3.5 | 3 | [cheats/491BE7996C5884DC.txt](cheats/491BE7996C5884DC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D3FEFC161B49AB8 (v1.3.0.8)
 

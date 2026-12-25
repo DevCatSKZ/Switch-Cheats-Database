@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `23E022774F2E5A41` | ? | 2 | [cheats/23E022774F2E5A41.txt](cheats/23E022774F2E5A41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 23E022774F2E5A41
 

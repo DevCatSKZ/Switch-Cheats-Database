@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E74D5280EB6CC5F` | 1.3.0 | 6 | [cheats/4E74D5280EB6CC5F.txt](cheats/4E74D5280EB6CC5F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E74D5280EB6CC5F (v1.3.0)
 

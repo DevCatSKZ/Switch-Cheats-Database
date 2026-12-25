@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B046759D3BC18047` | ? | 5 | [cheats/B046759D3BC18047.txt](cheats/B046759D3BC18047.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B046759D3BC18047
 

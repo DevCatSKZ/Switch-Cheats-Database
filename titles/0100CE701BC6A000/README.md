@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `25C442A732B543F5` | 1.0.0 | 3 | [cheats/25C442A732B543F5.txt](cheats/25C442A732B543F5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 25C442A732B543F5 (v1.0.0)
 

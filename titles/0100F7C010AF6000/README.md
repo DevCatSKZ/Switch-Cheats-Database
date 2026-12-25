@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3764CE647410824A` | ? | 3 | [cheats/3764CE647410824A.txt](cheats/3764CE647410824A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3764CE647410824A
 

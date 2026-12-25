@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `992D2DF3EC0D134A` | ? | 3 | [cheats/992D2DF3EC0D134A.txt](cheats/992D2DF3EC0D134A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 992D2DF3EC0D134A
 

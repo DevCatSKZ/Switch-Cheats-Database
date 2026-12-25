@@ -10,7 +10,7 @@
 | `D9BE4EFEE8168234` | ? | 2 | [cheats/D9BE4EFEE8168234.txt](cheats/D9BE4EFEE8168234.txt) |
 | `E601D29108935CBA` | ? | 6 | [cheats/E601D29108935CBA.txt](cheats/E601D29108935CBA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6CFBB9BB8F8A2E7 (v1.8.0)
 

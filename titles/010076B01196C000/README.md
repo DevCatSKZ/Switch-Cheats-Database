@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FA302AD3E2CCA94B` | ? | 6 | [cheats/FA302AD3E2CCA94B.txt](cheats/FA302AD3E2CCA94B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA302AD3E2CCA94B
 

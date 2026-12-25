@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7F8E71143A9B0813` | 1.0.2 | 15 | [cheats/7F8E71143A9B0813.txt](cheats/7F8E71143A9B0813.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7F8E71143A9B0813 (v1.0.2)
 

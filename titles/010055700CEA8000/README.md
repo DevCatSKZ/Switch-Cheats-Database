@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5DDEA48E8172F0A9` | ? | 16 | [cheats/5DDEA48E8172F0A9.txt](cheats/5DDEA48E8172F0A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5DDEA48E8172F0A9
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2181B13F3C6DC754` | 1.0.2 | 12 | [cheats/2181B13F3C6DC754.txt](cheats/2181B13F3C6DC754.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2181B13F3C6DC754 (v1.0.2)
 

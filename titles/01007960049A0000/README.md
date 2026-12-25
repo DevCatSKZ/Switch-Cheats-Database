@@ -8,7 +8,7 @@
 | `40EA84ADF0A7BC26` | ? | 29 | [cheats/40EA84ADF0A7BC26.txt](cheats/40EA84ADF0A7BC26.txt) |
 | `7AE22DDABCE854F5` | ? | 5 | [cheats/7AE22DDABCE854F5.txt](cheats/7AE22DDABCE854F5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F19B2E01E1794F93 (v1.2.0)
 

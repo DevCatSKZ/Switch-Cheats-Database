@@ -7,7 +7,7 @@
 | `3B2968EF6B4C4741` | 1.0.1 | 4 | [cheats/3B2968EF6B4C4741.txt](cheats/3B2968EF6B4C4741.txt) |
 | `91ED99D669A4A24C` | 1.0.1 | 2 | [cheats/91ED99D669A4A24C.txt](cheats/91ED99D669A4A24C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B2968EF6B4C4741 (v1.0.1)
 

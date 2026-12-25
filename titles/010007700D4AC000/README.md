@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `47834DD89CC22747` | ? | 9 | [cheats/47834DD89CC22747.txt](cheats/47834DD89CC22747.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 47834DD89CC22747
 

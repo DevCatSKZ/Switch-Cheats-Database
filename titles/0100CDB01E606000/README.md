@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EA8FD077ED0F740E` | ? | 2 | [cheats/EA8FD077ED0F740E.txt](cheats/EA8FD077ED0F740E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EA8FD077ED0F740E
 

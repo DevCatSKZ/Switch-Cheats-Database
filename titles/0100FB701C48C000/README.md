@@ -10,7 +10,7 @@
 | `9560472A0CEA9797` | 1.0.2 | 111 | [cheats/9560472A0CEA9797.txt](cheats/9560472A0CEA9797.txt) |
 | `63624864E3F646A3` | 1.0.1 | 66 | [cheats/63624864E3F646A3.txt](cheats/63624864E3F646A3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2607DB4E41BC7717 (v1.0.9)
 

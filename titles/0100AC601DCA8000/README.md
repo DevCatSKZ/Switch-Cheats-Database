@@ -7,7 +7,7 @@
 | `4584432786F462DB` | 1.2 | 116 | [cheats/4584432786F462DB.txt](cheats/4584432786F462DB.txt) |
 | `CEABEFE77778A523` | 1.2 | 5 | [cheats/CEABEFE77778A523.txt](cheats/CEABEFE77778A523.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4584432786F462DB (v1.2)
 

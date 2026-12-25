@@ -9,7 +9,7 @@
 | `A5112833D406BEE2` | ? | 6 | [cheats/A5112833D406BEE2.txt](cheats/A5112833D406BEE2.txt) |
 | `E94C70E0CB65477E` | ? | 92 | [cheats/E94C70E0CB65477E.txt](cheats/E94C70E0CB65477E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 37B864C8E751D8B8
 

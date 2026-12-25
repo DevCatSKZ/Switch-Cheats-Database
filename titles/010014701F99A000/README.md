@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C027F1D72A5D4C63` | 1.0.1 | 1 | [cheats/C027F1D72A5D4C63.txt](cheats/C027F1D72A5D4C63.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C027F1D72A5D4C63 (v1.0.1)
 

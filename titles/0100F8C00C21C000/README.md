@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `199AEE8CFFFD5E73` | 1.0.0 | 1 | [cheats/199AEE8CFFFD5E73.txt](cheats/199AEE8CFFFD5E73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 199AEE8CFFFD5E73 (v1.0.0)
 

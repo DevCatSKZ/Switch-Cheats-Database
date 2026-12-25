@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B5CD63F318862A41` | ? | 4 | [cheats/B5CD63F318862A41.txt](cheats/B5CD63F318862A41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B5CD63F318862A41
 

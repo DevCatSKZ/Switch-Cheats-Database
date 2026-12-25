@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `711C52FC37606D45` | 1.0.8 | 44 | [cheats/711C52FC37606D45.txt](cheats/711C52FC37606D45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 711C52FC37606D45 (v1.0.8)
 

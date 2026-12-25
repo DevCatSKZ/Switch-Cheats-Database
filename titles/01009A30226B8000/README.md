@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3A26B2CB66038C18` | 1.0.1 | 5 | [cheats/3A26B2CB66038C18.txt](cheats/3A26B2CB66038C18.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A26B2CB66038C18 (v1.0.1)
 

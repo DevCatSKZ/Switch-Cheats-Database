@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `14A66A472139D638` | 2.0.3 | 15 | [cheats/14A66A472139D638.txt](cheats/14A66A472139D638.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14A66A472139D638 (v2.0.3)
 

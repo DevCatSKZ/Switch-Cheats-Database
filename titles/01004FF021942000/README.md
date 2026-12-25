@@ -7,7 +7,7 @@
 | `5D738626CE19A40F` | 1.80 | 5 | [cheats/5D738626CE19A40F.txt](cheats/5D738626CE19A40F.txt) |
 | `1C93F6946C012317` | ? | 13 | [cheats/1C93F6946C012317.txt](cheats/1C93F6946C012317.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D738626CE19A40F (v1.80)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B6E5D1E72CA8AB7A` | ? | 4 | [cheats/B6E5D1E72CA8AB7A.txt](cheats/B6E5D1E72CA8AB7A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6E5D1E72CA8AB7A
 

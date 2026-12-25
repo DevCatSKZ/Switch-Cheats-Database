@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C3C3FCA38603EF15` | 1.0.2 | 4 | [cheats/C3C3FCA38603EF15.txt](cheats/C3C3FCA38603EF15.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C3C3FCA38603EF15 (v1.0.2)
 

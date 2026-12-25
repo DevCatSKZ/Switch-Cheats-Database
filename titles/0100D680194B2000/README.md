@@ -7,7 +7,7 @@
 | `9A257FAB83444214` | 1.1.0 | 2 | [cheats/9A257FAB83444214.txt](cheats/9A257FAB83444214.txt) |
 | `B23A43495191E7AD` | 1.0.0 | 9 | [cheats/B23A43495191E7AD.txt](cheats/B23A43495191E7AD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9A257FAB83444214 (v1.1.0)
 

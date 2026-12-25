@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `42273507CFAA0D74` | 1.0.0 | 14 | [cheats/42273507CFAA0D74.txt](cheats/42273507CFAA0D74.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 42273507CFAA0D74 (v1.0.0)
 

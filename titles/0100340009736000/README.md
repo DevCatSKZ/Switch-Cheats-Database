@@ -7,7 +7,7 @@
 | `1487C206EDF65B45` | ? | 6 | [cheats/1487C206EDF65B45.txt](cheats/1487C206EDF65B45.txt) |
 | `6593D6D07B08024B` | ? | 6 | [cheats/6593D6D07B08024B.txt](cheats/6593D6D07B08024B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1487C206EDF65B45
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `403E242118364BD6` | ? | 4 | [cheats/403E242118364BD6.txt](cheats/403E242118364BD6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 403E242118364BD6
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D66FB61B6819AC2E` | ? | 20 | [cheats/D66FB61B6819AC2E.txt](cheats/D66FB61B6819AC2E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D66FB61B6819AC2E
 

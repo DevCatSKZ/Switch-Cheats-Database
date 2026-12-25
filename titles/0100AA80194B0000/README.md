@@ -7,7 +7,7 @@
 | `3A8E744D8F65CDEA` | 1.1.0 | 2 | [cheats/3A8E744D8F65CDEA.txt](cheats/3A8E744D8F65CDEA.txt) |
 | `342A165CC42E997E` | 1.0.0 | 10 | [cheats/342A165CC42E997E.txt](cheats/342A165CC42E997E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A8E744D8F65CDEA (v1.1.0)
 

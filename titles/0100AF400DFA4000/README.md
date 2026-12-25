@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F47C51DB0EE9F98A` | ? | 9 | [cheats/F47C51DB0EE9F98A.txt](cheats/F47C51DB0EE9F98A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F47C51DB0EE9F98A
 

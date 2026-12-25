@@ -9,7 +9,7 @@
 | `6A881B176CC04D49` | ? | 8 | [cheats/6A881B176CC04D49.txt](cheats/6A881B176CC04D49.txt) |
 | `B23620B7C664034B` | ? | 6 | [cheats/B23620B7C664034B.txt](cheats/B23620B7C664034B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F6C11F9AE3C2148
 

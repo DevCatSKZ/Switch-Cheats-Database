@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4BAA9E8369300BC7` | ? | 3 | [cheats/4BAA9E8369300BC7.txt](cheats/4BAA9E8369300BC7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4BAA9E8369300BC7
 

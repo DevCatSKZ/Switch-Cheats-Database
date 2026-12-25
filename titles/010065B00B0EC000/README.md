@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C212C43CBCE55E4D` | 1.0.0 | 6 | [cheats/C212C43CBCE55E4D.txt](cheats/C212C43CBCE55E4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C212C43CBCE55E4D (v1.0.0)
 

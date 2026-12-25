@@ -9,7 +9,7 @@
 | `1DD738FE18FD9BBC` | ? | 13 | [cheats/1DD738FE18FD9BBC.txt](cheats/1DD738FE18FD9BBC.txt) |
 | `DD7A7A508F483608` | ? | 29 | [cheats/DD7A7A508F483608.txt](cheats/DD7A7A508F483608.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DB17131624D04A9C (v1.0.3)
 

@@ -7,7 +7,7 @@
 | `E50048278D47174F` | 1.0.4 | 7 | [cheats/E50048278D47174F.txt](cheats/E50048278D47174F.txt) |
 | `4CD08D3EDAEF044C` | ? | 7 | [cheats/4CD08D3EDAEF044C.txt](cheats/4CD08D3EDAEF044C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E50048278D47174F (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `06544787C615088E` | ? | 6 | [cheats/06544787C615088E.txt](cheats/06544787C615088E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 06544787C615088E
 

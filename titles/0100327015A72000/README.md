@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `898CF7FACC653B6D` | 1.0.0 | 8 | [cheats/898CF7FACC653B6D.txt](cheats/898CF7FACC653B6D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 898CF7FACC653B6D (v1.0.0)
 

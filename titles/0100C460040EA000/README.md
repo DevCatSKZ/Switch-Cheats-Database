@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `38D978866DA4E740` | ? | 5 | [cheats/38D978866DA4E740.txt](cheats/38D978866DA4E740.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38D978866DA4E740
 

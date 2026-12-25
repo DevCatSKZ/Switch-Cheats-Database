@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B4EE7C055C9D50BF` | ? | 3 | [cheats/B4EE7C055C9D50BF.txt](cheats/B4EE7C055C9D50BF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B4EE7C055C9D50BF
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B99305304DF99C41` | ? | 1 | [cheats/B99305304DF99C41.txt](cheats/B99305304DF99C41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B99305304DF99C41
 

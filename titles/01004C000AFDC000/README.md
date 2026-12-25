@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `31C11FFF42BC6E6C` | 1.0.0 | 14 | [cheats/31C11FFF42BC6E6C.txt](cheats/31C11FFF42BC6E6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 31C11FFF42BC6E6C (v1.0.0)
 

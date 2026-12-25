@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FE5B26032BFC9289` | 1.0.1 | 23 | [cheats/FE5B26032BFC9289.txt](cheats/FE5B26032BFC9289.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FE5B26032BFC9289 (v1.0.1)
 

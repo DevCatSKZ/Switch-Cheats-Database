@@ -8,7 +8,7 @@
 | `C1EA4DF3B79508DD` | ? | 27 | [cheats/C1EA4DF3B79508DD.txt](cheats/C1EA4DF3B79508DD.txt) |
 | `CE1213686ECD4020` | ? | 27 | [cheats/CE1213686ECD4020.txt](cheats/CE1213686ECD4020.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D3F2F000105703F
 

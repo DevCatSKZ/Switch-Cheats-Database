@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E0EE6FB6CACDE51B` | 1.0.1 | 4 | [cheats/E0EE6FB6CACDE51B.txt](cheats/E0EE6FB6CACDE51B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0EE6FB6CACDE51B (v1.0.1)
 

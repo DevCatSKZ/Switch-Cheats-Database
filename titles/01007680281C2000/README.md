@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EB689BC8C840245A` | 1.03 | 3 | [cheats/EB689BC8C840245A.txt](cheats/EB689BC8C840245A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EB689BC8C840245A (v1.03)
 

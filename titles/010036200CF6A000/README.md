@@ -7,7 +7,7 @@
 | `61D93CE7139CD44E` | 1.0.1 | 7 | [cheats/61D93CE7139CD44E.txt](cheats/61D93CE7139CD44E.txt) |
 | `A19F68759121AF43` | ? | 8 | [cheats/A19F68759121AF43.txt](cheats/A19F68759121AF43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 61D93CE7139CD44E (v1.0.1)
 

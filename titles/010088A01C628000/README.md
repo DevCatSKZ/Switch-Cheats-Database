@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B5C9F19A2FC266A` | 1.4.10 | 9 | [cheats/4B5C9F19A2FC266A.txt](cheats/4B5C9F19A2FC266A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B5C9F19A2FC266A (v1.4.10)
 

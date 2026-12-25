@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9823111CB9442DE6` | ? | 8 | [cheats/9823111CB9442DE6.txt](cheats/9823111CB9442DE6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9823111CB9442DE6
 

@@ -7,7 +7,7 @@
 | `1A0EAEC3AE90B018` | 1.01 | 78 | [cheats/1A0EAEC3AE90B018.txt](cheats/1A0EAEC3AE90B018.txt) |
 | `6B584C5C7CF33FC7` | ? | 3 | [cheats/6B584C5C7CF33FC7.txt](cheats/6B584C5C7CF33FC7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1A0EAEC3AE90B018 (v1.01)
 

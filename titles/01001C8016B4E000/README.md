@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B713267A882DA35` | ? | 1 | [cheats/4B713267A882DA35.txt](cheats/4B713267A882DA35.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B713267A882DA35
 

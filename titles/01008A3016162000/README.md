@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF3537015C767B5B` | 1.0.2a | 10 | [cheats/AF3537015C767B5B.txt](cheats/AF3537015C767B5B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF3537015C767B5B (v1.0.2a)
 

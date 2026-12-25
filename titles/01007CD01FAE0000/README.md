@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C7108BF4BEFD8FC0` | ? | 14 | [cheats/C7108BF4BEFD8FC0.txt](cheats/C7108BF4BEFD8FC0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C7108BF4BEFD8FC0
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8F6B002FEB5D0F8E` | 0.1.6 | 4 | [cheats/8F6B002FEB5D0F8E.txt](cheats/8F6B002FEB5D0F8E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8F6B002FEB5D0F8E (v0.1.6)
 

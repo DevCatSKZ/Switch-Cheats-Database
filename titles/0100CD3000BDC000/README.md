@@ -7,7 +7,7 @@
 | `5C598E5025BF97BC` | 1.0.3 | 15 | [cheats/5C598E5025BF97BC.txt](cheats/5C598E5025BF97BC.txt) |
 | `BF91B9E86FF34541` | ? | 16 | [cheats/BF91B9E86FF34541.txt](cheats/BF91B9E86FF34541.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5C598E5025BF97BC (v1.0.3)
 

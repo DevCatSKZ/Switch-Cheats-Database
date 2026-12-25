@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2C27F0527A890A4A` | ? | 13 | [cheats/2C27F0527A890A4A.txt](cheats/2C27F0527A890A4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C27F0527A890A4A
 

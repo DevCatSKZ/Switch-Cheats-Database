@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EB415B6B0545B744` | ? | 1 | [cheats/EB415B6B0545B744.txt](cheats/EB415B6B0545B744.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EB415B6B0545B744
 

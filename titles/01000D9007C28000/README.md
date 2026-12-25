@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46FBE5279DB0511B` | ? | 7 | [cheats/46FBE5279DB0511B.txt](cheats/46FBE5279DB0511B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46FBE5279DB0511B
 

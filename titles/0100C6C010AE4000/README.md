@@ -7,7 +7,7 @@
 | `598DB82B41744B4C` | 1.285.397 | 3 | [cheats/598DB82B41744B4C.txt](cheats/598DB82B41744B4C.txt) |
 | `FC8AE7252B1E5F40` | ? | 10 | [cheats/FC8AE7252B1E5F40.txt](cheats/FC8AE7252B1E5F40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 598DB82B41744B4C (v1.285.397)
 

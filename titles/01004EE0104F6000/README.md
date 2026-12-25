@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A94795507E338446` | 1.0.0 | 7 | [cheats/A94795507E338446.txt](cheats/A94795507E338446.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A94795507E338446 (v1.0.0)
 

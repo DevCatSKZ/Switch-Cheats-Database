@@ -8,7 +8,7 @@
 | `8B335CCAAF09C7C8` | 1.3.0 | 131 | [cheats/8B335CCAAF09C7C8.txt](cheats/8B335CCAAF09C7C8.txt) |
 | `3DCC79312B977CD1` | 1.2.0 | 93 | [cheats/3DCC79312B977CD1.txt](cheats/3DCC79312B977CD1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C31E4025FBE2C434 (v1.4.0)
 

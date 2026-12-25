@@ -8,7 +8,7 @@
 | `1C6A3DBF8839AA70` | 2.0.0 | 14 | [cheats/1C6A3DBF8839AA70.txt](cheats/1C6A3DBF8839AA70.txt) |
 | `5A7A58268E5F2148` | ? | 33 | [cheats/5A7A58268E5F2148.txt](cheats/5A7A58268E5F2148.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D70CE1726C979E45 (v2.2.0)
 

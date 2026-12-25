@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BA54FAB0681683AD` | 1.0.2 | 9 | [cheats/BA54FAB0681683AD.txt](cheats/BA54FAB0681683AD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BA54FAB0681683AD (v1.0.2)
 

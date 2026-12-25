@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `75541916AAB21C49` | 1.1.0 | 2 | [cheats/75541916AAB21C49.txt](cheats/75541916AAB21C49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 75541916AAB21C49 (v1.1.0)
 

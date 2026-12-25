@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3885A17F2D28B1E7` | ? | 2 | [cheats/3885A17F2D28B1E7.txt](cheats/3885A17F2D28B1E7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3885A17F2D28B1E7
 

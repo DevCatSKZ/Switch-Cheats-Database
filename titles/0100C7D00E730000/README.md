@@ -8,7 +8,7 @@
 | `1F8C627626069B69` | ? | 15 | [cheats/1F8C627626069B69.txt](cheats/1F8C627626069B69.txt) |
 | `591CA4B00E5D84DD` | ? | 3 | [cheats/591CA4B00E5D84DD.txt](cheats/591CA4B00E5D84DD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1A9F7090D7FFFABC
 

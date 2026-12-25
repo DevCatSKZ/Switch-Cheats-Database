@@ -7,7 +7,7 @@
 | `3E1428DC75A5C0F1` | ? | 10 | [cheats/3E1428DC75A5C0F1.txt](cheats/3E1428DC75A5C0F1.txt) |
 | `48D220B1262A2EF9` | ? | 2 | [cheats/48D220B1262A2EF9.txt](cheats/48D220B1262A2EF9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E1428DC75A5C0F1
 

@@ -7,7 +7,7 @@
 | `0BF05F210BFF73EF` | ? | 2 | [cheats/0BF05F210BFF73EF.txt](cheats/0BF05F210BFF73EF.txt) |
 | `241E280992C82E65` | ? | 3 | [cheats/241E280992C82E65.txt](cheats/241E280992C82E65.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0BF05F210BFF73EF
 

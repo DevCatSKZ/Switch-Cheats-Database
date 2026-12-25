@@ -7,7 +7,7 @@
 | `75C1121985B74AFD` | 1.0.0 | 6 | [cheats/75C1121985B74AFD.txt](cheats/75C1121985B74AFD.txt) |
 | `28287543BEBA7E6E` | ? | 10 | [cheats/28287543BEBA7E6E.txt](cheats/28287543BEBA7E6E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 75C1121985B74AFD (v1.0.0)
 

@@ -8,7 +8,7 @@
 | `D13345DE88C6F94F` | 1.1.0 | 4 | [cheats/D13345DE88C6F94F.txt](cheats/D13345DE88C6F94F.txt) |
 | `9987904475EA8346` | ? | 9 | [cheats/9987904475EA8346.txt](cheats/9987904475EA8346.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A9BAB930855CED47 (v1.2.0)
 

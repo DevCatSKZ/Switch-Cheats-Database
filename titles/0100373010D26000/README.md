@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `397660B098CCF7D4` | ? | 5 | [cheats/397660B098CCF7D4.txt](cheats/397660B098CCF7D4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 397660B098CCF7D4
 

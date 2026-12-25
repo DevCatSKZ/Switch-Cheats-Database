@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `733604C8B4C5AD73` | ? | 34 | [cheats/733604C8B4C5AD73.txt](cheats/733604C8B4C5AD73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 733604C8B4C5AD73
 

@@ -10,7 +10,7 @@
 | `5667FBC45986B522` | ? | 11 | [cheats/5667FBC45986B522.txt](cheats/5667FBC45986B522.txt) |
 | `EDAC20E98757406E` | ? | 7 | [cheats/EDAC20E98757406E.txt](cheats/EDAC20E98757406E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 951770BE7167042F (v5.0.0)
 

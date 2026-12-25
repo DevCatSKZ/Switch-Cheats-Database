@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `41C80760F44B0D2F` | 1.0.2 | 11 | [cheats/41C80760F44B0D2F.txt](cheats/41C80760F44B0D2F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 41C80760F44B0D2F (v1.0.2)
 

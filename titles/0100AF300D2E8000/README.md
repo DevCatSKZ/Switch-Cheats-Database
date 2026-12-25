@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0A43EF9DDC07DD2B` | 1.0.0 | 7 | [cheats/0A43EF9DDC07DD2B.txt](cheats/0A43EF9DDC07DD2B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A43EF9DDC07DD2B (v1.0.0)
 

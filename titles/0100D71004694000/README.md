@@ -8,7 +8,7 @@
 | `460DE4E3E9B83E39` | ? | 7 | [cheats/460DE4E3E9B83E39.txt](cheats/460DE4E3E9B83E39.txt) |
 | `723EAB9AC0BB3CBF` | ? | 4 | [cheats/723EAB9AC0BB3CBF.txt](cheats/723EAB9AC0BB3CBF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 390A94DDFF4E98A2
 

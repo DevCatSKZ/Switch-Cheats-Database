@@ -9,7 +9,7 @@
 | `E8B40682041DAFDD` | ? | 3 | [cheats/E8B40682041DAFDD.txt](cheats/E8B40682041DAFDD.txt) |
 | `F744CB9E08568AA9` | ? | 3 | [cheats/F744CB9E08568AA9.txt](cheats/F744CB9E08568AA9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B61F280560A937D2 (v1.0.5)
 

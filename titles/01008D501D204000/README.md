@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7F887503B182D85D` | ? | 2 | [cheats/7F887503B182D85D.txt](cheats/7F887503B182D85D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7F887503B182D85D
 

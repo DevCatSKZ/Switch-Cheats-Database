@@ -8,7 +8,7 @@
 | `5543ADDC8E6501E2` | 1.0.5.2 | 23 | [cheats/5543ADDC8E6501E2.txt](cheats/5543ADDC8E6501E2.txt) |
 | `8F39D37C86EA460A` | ? | 4 | [cheats/8F39D37C86EA460A.txt](cheats/8F39D37C86EA460A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 473269469145C1CF (v1.2.0)
 

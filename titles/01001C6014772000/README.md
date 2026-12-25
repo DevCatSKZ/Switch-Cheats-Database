@@ -7,7 +7,7 @@
 | `077E6C9060518627` | 1.0.2 | 4 | [cheats/077E6C9060518627.txt](cheats/077E6C9060518627.txt) |
 | `0CE7EE14A2CBB718` | ? | 1 | [cheats/0CE7EE14A2CBB718.txt](cheats/0CE7EE14A2CBB718.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 077E6C9060518627 (v1.0.2)
 

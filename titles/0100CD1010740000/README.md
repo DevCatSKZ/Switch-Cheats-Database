@@ -7,7 +7,7 @@
 | `9FA43604F9EE9343` | ? | 6 | [cheats/9FA43604F9EE9343.txt](cheats/9FA43604F9EE9343.txt) |
 | `F79075633C5B7B40` | ? | 6 | [cheats/F79075633C5B7B40.txt](cheats/F79075633C5B7B40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9FA43604F9EE9343
 

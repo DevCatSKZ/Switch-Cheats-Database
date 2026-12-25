@@ -8,7 +8,7 @@
 | `268C3CD5D23F6609` | 1.1.4 | 11 | [cheats/268C3CD5D23F6609.txt](cheats/268C3CD5D23F6609.txt) |
 | `0F1169AA7D0FA452` | 1.1.0 | 72 | [cheats/0F1169AA7D0FA452.txt](cheats/0F1169AA7D0FA452.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1DA755930CEAD3C8 (v1.1.5)
 

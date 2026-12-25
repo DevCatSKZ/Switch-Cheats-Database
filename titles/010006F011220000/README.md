@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `77EC9787856BCB07` | ? | 6 | [cheats/77EC9787856BCB07.txt](cheats/77EC9787856BCB07.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 77EC9787856BCB07
 

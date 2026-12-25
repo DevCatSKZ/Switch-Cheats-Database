@@ -8,7 +8,7 @@
 | `64656A05F26586E4` | ? | 1 | [cheats/64656A05F26586E4.txt](cheats/64656A05F26586E4.txt) |
 | `F3777CD802F343FC` | ? | 5 | [cheats/F3777CD802F343FC.txt](cheats/F3777CD802F343FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE7982A1B495EC26 (v1.2.0)
 

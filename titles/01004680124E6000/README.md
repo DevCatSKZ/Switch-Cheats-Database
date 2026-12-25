@@ -7,7 +7,7 @@
 | `08171DEA7E990225` | ? | 5 | [cheats/08171DEA7E990225.txt](cheats/08171DEA7E990225.txt) |
 | `D6E8F00F5475ED38` | ? | 17 | [cheats/D6E8F00F5475ED38.txt](cheats/D6E8F00F5475ED38.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 08171DEA7E990225
 

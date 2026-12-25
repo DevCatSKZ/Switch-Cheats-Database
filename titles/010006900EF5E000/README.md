@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2A74DEB620163DBC` | ? | 1 | [cheats/2A74DEB620163DBC.txt](cheats/2A74DEB620163DBC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2A74DEB620163DBC
 

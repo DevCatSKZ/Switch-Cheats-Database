@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `70FBEC50F87B5A80` | ? | 5 | [cheats/70FBEC50F87B5A80.txt](cheats/70FBEC50F87B5A80.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 70FBEC50F87B5A80
 

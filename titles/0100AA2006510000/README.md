@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6462206160D88744` | ? | 24 | [cheats/6462206160D88744.txt](cheats/6462206160D88744.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6462206160D88744
 

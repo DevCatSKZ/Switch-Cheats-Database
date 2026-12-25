@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0F969536450CF482` | ? | 7 | [cheats/0F969536450CF482.txt](cheats/0F969536450CF482.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F969536450CF482
 

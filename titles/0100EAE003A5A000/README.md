@@ -7,7 +7,7 @@
 | `316BAF584D815AB7` | 1.5.0 | 8 | [cheats/316BAF584D815AB7.txt](cheats/316BAF584D815AB7.txt) |
 | `466E46E9AEF48D9F` | ? | 4 | [cheats/466E46E9AEF48D9F.txt](cheats/466E46E9AEF48D9F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 316BAF584D815AB7 (v1.5.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `15E0BF3BF963E58B` | 1.0.0 | 2 | [cheats/15E0BF3BF963E58B.txt](cheats/15E0BF3BF963E58B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 15E0BF3BF963E58B (v1.0.0)
 

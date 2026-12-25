@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8A716BF3F2D1B14B` | 1.0.1 | 6 | [cheats/8A716BF3F2D1B14B.txt](cheats/8A716BF3F2D1B14B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8A716BF3F2D1B14B (v1.0.1)
 

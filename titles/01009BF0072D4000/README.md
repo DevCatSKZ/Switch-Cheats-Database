@@ -11,7 +11,7 @@
 | `F829A27213D46F9F` | ? | 33 | [cheats/F829A27213D46F9F.txt](cheats/F829A27213D46F9F.txt) |
 | `F87603933ACAA161` | ? | 2 | [cheats/F87603933ACAA161.txt](cheats/F87603933ACAA161.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8F75C9B8B7FF69D9 (v1.3.0)
 

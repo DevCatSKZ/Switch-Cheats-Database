@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3990733A2735114C` | ? | 2 | [cheats/3990733A2735114C.txt](cheats/3990733A2735114C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3990733A2735114C
 

@@ -7,7 +7,7 @@
 | `862E0624ED693D44` | 1.0.2 | 5 | [cheats/862E0624ED693D44.txt](cheats/862E0624ED693D44.txt) |
 | `9E13CD2DA8CFCF47` | ? | 5 | [cheats/9E13CD2DA8CFCF47.txt](cheats/9E13CD2DA8CFCF47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 862E0624ED693D44 (v1.0.2)
 

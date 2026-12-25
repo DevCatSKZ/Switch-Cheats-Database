@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4CEE2E7A0A18E44B` | ? | 1 | [cheats/4CEE2E7A0A18E44B.txt](cheats/4CEE2E7A0A18E44B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4CEE2E7A0A18E44B
 

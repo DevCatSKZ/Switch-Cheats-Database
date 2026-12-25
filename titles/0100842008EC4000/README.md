@@ -7,7 +7,7 @@
 | `7A0202BA840A6E72` | ? | 5 | [cheats/7A0202BA840A6E72.txt](cheats/7A0202BA840A6E72.txt) |
 | `CDE43AAC8C49C618` | ? | 4 | [cheats/CDE43AAC8C49C618.txt](cheats/CDE43AAC8C49C618.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A0202BA840A6E72
 

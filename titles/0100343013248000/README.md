@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B2B4207363638E49` | ? | 3 | [cheats/B2B4207363638E49.txt](cheats/B2B4207363638E49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B2B4207363638E49
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FA012B0E290E8E44` | ? | 2 | [cheats/FA012B0E290E8E44.txt](cheats/FA012B0E290E8E44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA012B0E290E8E44
 

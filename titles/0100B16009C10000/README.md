@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2AD8FF948353FDFD` | 1.1.0 | 3 | [cheats/2AD8FF948353FDFD.txt](cheats/2AD8FF948353FDFD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AD8FF948353FDFD (v1.1.0)
 

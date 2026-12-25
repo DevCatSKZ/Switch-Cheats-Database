@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E4F4D748B244C82` | ? | 4 | [cheats/3E4F4D748B244C82.txt](cheats/3E4F4D748B244C82.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E4F4D748B244C82
 

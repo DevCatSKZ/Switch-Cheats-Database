@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B7C5DE5DE1B9F5B` | ? | 5 | [cheats/4B7C5DE5DE1B9F5B.txt](cheats/4B7C5DE5DE1B9F5B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B7C5DE5DE1B9F5B
 

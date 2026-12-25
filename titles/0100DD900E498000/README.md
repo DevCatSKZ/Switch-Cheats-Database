@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A71DC9407B10148` | ? | 4 | [cheats/6A71DC9407B10148.txt](cheats/6A71DC9407B10148.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A71DC9407B10148
 

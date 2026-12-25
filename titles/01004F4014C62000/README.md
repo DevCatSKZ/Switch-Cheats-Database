@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `61975B301708E44B` | ? | 26 | [cheats/61975B301708E44B.txt](cheats/61975B301708E44B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 61975B301708E44B
 

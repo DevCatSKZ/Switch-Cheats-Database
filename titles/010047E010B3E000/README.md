@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2BA5DABAF794914D` | ? | 3 | [cheats/2BA5DABAF794914D.txt](cheats/2BA5DABAF794914D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2BA5DABAF794914D
 

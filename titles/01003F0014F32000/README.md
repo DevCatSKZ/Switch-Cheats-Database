@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `731EA9CECD4AB381` | ? | 20 | [cheats/731EA9CECD4AB381.txt](cheats/731EA9CECD4AB381.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 731EA9CECD4AB381
 

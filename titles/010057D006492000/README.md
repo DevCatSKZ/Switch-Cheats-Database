@@ -11,7 +11,7 @@
 | `0D8A6A8804A6654C` | ? | 22 | [cheats/0D8A6A8804A6654C.txt](cheats/0D8A6A8804A6654C.txt) |
 | `D2D9A400F18D3749` | ? | 12 | [cheats/D2D9A400F18D3749.txt](cheats/D2D9A400F18D3749.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B88A8D8E5516DDE9 (v1.4.0)
 

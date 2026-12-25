@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `37E2DA99C79E9BAD` | 1.0.3 | 1 | [cheats/37E2DA99C79E9BAD.txt](cheats/37E2DA99C79E9BAD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 37E2DA99C79E9BAD (v1.0.3)
 

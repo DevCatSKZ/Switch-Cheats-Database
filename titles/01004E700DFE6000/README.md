@@ -7,7 +7,7 @@
 | `55670FA38F492343` | 1.2.0 | 4 | [cheats/55670FA38F492343.txt](cheats/55670FA38F492343.txt) |
 | `73E0765BF7B07047` | ? | 4 | [cheats/73E0765BF7B07047.txt](cheats/73E0765BF7B07047.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 55670FA38F492343 (v1.2.0)
 

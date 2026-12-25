@@ -7,7 +7,7 @@
 | `2AAE0A81D2DD489C` | 1.0.4 | 10 | [cheats/2AAE0A81D2DD489C.txt](cheats/2AAE0A81D2DD489C.txt) |
 | `9B44E06034D7BBA0` | ? | 20 | [cheats/9B44E06034D7BBA0.txt](cheats/9B44E06034D7BBA0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AAE0A81D2DD489C (v1.0.4)
 

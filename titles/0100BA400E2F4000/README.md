@@ -7,7 +7,7 @@
 | `2E428280DEC8B8AA` | ? | 2 | [cheats/2E428280DEC8B8AA.txt](cheats/2E428280DEC8B8AA.txt) |
 | `F0C1D849FF410C1D` | ? | 18 | [cheats/F0C1D849FF410C1D.txt](cheats/F0C1D849FF410C1D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E428280DEC8B8AA
 

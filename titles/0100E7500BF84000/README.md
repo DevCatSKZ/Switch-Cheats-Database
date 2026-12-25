@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EC34FB71507C2B42` | ? | 9 | [cheats/EC34FB71507C2B42.txt](cheats/EC34FB71507C2B42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EC34FB71507C2B42
 

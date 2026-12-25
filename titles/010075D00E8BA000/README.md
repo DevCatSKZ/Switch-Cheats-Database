@@ -10,7 +10,7 @@
 | `3F21B36EE62DDEBD` | ? | 2 | [cheats/3F21B36EE62DDEBD.txt](cheats/3F21B36EE62DDEBD.txt) |
 | `EBE18862AE4ECA75` | ? | 21 | [cheats/EBE18862AE4ECA75.txt](cheats/EBE18862AE4ECA75.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1FEDF6BF6D8C7392
 

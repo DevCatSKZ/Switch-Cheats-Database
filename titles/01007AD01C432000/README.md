@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `19F46B583839C54E` | 1.0.0 | 2 | [cheats/19F46B583839C54E.txt](cheats/19F46B583839C54E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 19F46B583839C54E (v1.0.0)
 

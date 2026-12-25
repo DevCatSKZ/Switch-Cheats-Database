@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A95EB5631C22043` | 1.0.0 | 2 | [cheats/5A95EB5631C22043.txt](cheats/5A95EB5631C22043.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A95EB5631C22043 (v1.0.0)
 

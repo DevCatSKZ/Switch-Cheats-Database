@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E0CD6EFF3A1A3D5A` | 100.0.93.0 | 6 | [cheats/E0CD6EFF3A1A3D5A.txt](cheats/E0CD6EFF3A1A3D5A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0CD6EFF3A1A3D5A (v100.0.93.0)
 

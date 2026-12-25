@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `278579B3D53EAC48` | 1.2.14804 | 2 | [cheats/278579B3D53EAC48.txt](cheats/278579B3D53EAC48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 278579B3D53EAC48 (v1.2.14804)
 

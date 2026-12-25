@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `93301EE57E1E4A4E` | ? | 1 | [cheats/93301EE57E1E4A4E.txt](cheats/93301EE57E1E4A4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93301EE57E1E4A4E
 

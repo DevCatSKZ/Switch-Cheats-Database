@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6BEB59A0ABBD15AD` | 1.0.0 | 10 | [cheats/6BEB59A0ABBD15AD.txt](cheats/6BEB59A0ABBD15AD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6BEB59A0ABBD15AD (v1.0.0)
 

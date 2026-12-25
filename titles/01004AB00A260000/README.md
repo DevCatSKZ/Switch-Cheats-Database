@@ -9,7 +9,7 @@
 | `DF3766A2BB651A3E` | 1.0.3 | 11 | [cheats/DF3766A2BB651A3E.txt](cheats/DF3766A2BB651A3E.txt) |
 | `5A797A3A5DA6C4F3` | ? | 9 | [cheats/5A797A3A5DA6C4F3.txt](cheats/5A797A3A5DA6C4F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9985B82CC518FFAF (v1.2.0)
 

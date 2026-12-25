@@ -8,7 +8,7 @@
 | `8407E7A232335B1A` | 1.1.0 | 29 | [cheats/8407E7A232335B1A.txt](cheats/8407E7A232335B1A.txt) |
 | `754EB9D18EEDEDEC` | ? | 14 | [cheats/754EB9D18EEDEDEC.txt](cheats/754EB9D18EEDEDEC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A51ED5E6540C4921 (v1.4.7)
 

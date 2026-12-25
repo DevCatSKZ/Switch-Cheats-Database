@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A12F43732856844` | 1.0.2105 | 8 | [cheats/5A12F43732856844.txt](cheats/5A12F43732856844.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A12F43732856844 (v1.0.2105)
 

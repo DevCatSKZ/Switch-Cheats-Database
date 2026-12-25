@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `494799A88D1CD64D` | 1.1 | 5 | [cheats/494799A88D1CD64D.txt](cheats/494799A88D1CD64D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 494799A88D1CD64D (v1.1)
 

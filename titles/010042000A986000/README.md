@@ -10,7 +10,7 @@
 | `ED620A2FD245FFE0` | ? | 20 | [cheats/ED620A2FD245FFE0.txt](cheats/ED620A2FD245FFE0.txt) |
 | `F311F4B1E6F32BE0` | ? | 29 | [cheats/F311F4B1E6F32BE0.txt](cheats/F311F4B1E6F32BE0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 687753C332CFFF53 (v1.7.3)
 

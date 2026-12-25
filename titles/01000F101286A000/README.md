@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7F069CE45B991CF1` | ? | 4 | [cheats/7F069CE45B991CF1.txt](cheats/7F069CE45B991CF1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7F069CE45B991CF1
 

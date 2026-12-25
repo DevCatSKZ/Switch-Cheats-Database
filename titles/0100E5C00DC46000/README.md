@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13082AAB64BDB509` | ? | 8 | [cheats/13082AAB64BDB509.txt](cheats/13082AAB64BDB509.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13082AAB64BDB509
 

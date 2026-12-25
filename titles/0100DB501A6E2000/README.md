@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E0E777A0A0212242` | ? | 10 | [cheats/E0E777A0A0212242.txt](cheats/E0E777A0A0212242.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0E777A0A0212242
 

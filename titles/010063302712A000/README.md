@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CCE53AD937702726` | 2.1.1 | 8 | [cheats/CCE53AD937702726.txt](cheats/CCE53AD937702726.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CCE53AD937702726 (v2.1.1)
 

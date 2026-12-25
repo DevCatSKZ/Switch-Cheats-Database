@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `553900942D6CF36D` | ? | 3 | [cheats/553900942D6CF36D.txt](cheats/553900942D6CF36D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 553900942D6CF36D
 

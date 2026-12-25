@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `20C625AC27190391` | ? | 5 | [cheats/20C625AC27190391.txt](cheats/20C625AC27190391.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20C625AC27190391
 

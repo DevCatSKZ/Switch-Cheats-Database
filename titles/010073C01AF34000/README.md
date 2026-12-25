@@ -8,7 +8,7 @@
 | `B3DFF885ABB66B5C` | 1.3.0 | 12 | [cheats/B3DFF885ABB66B5C.txt](cheats/B3DFF885ABB66B5C.txt) |
 | `2D99FA4793E426C3` | 1.1.0 | 19 | [cheats/2D99FA4793E426C3.txt](cheats/2D99FA4793E426C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C6F56735E3837278 (v1.4.0)
 

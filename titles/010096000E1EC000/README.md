@@ -7,7 +7,7 @@
 | `E5FE2EDA21830AF4` | ? | 4 | [cheats/E5FE2EDA21830AF4.txt](cheats/E5FE2EDA21830AF4.txt) |
 | `EAE04EDB51679145` | ? | 30 | [cheats/EAE04EDB51679145.txt](cheats/EAE04EDB51679145.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E5FE2EDA21830AF4
 

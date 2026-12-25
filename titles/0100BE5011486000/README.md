@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8BFBA06708A55F7B` | 1.0.0 | 14 | [cheats/8BFBA06708A55F7B.txt](cheats/8BFBA06708A55F7B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8BFBA06708A55F7B (v1.0.0)
 

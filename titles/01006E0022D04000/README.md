@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BEA6D731E0730234` | ? | 24 | [cheats/BEA6D731E0730234.txt](cheats/BEA6D731E0730234.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BEA6D731E0730234
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D047DA95370A604` | ? | 1 | [cheats/2D047DA95370A604.txt](cheats/2D047DA95370A604.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D047DA95370A604
 

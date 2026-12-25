@@ -7,7 +7,7 @@
 | `195F719B92A2C447` | 1.0.1 | 21 | [cheats/195F719B92A2C447.txt](cheats/195F719B92A2C447.txt) |
 | `5E05A7B35EEF7845` | 1.0.0 | 13 | [cheats/5E05A7B35EEF7845.txt](cheats/5E05A7B35EEF7845.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 195F719B92A2C447 (v1.0.1)
 

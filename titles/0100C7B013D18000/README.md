@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `558DE7475453A1C9` | 1.0.0 | 12 | [cheats/558DE7475453A1C9.txt](cheats/558DE7475453A1C9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 558DE7475453A1C9 (v1.0.0)
 

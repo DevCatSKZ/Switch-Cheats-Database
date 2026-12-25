@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F44858E738D5A53F` | 1.0.1 | 7 | [cheats/F44858E738D5A53F.txt](cheats/F44858E738D5A53F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F44858E738D5A53F (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B887D7FF382CD64F` | 1.0.2 | 11 | [cheats/B887D7FF382CD64F.txt](cheats/B887D7FF382CD64F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B887D7FF382CD64F (v1.0.2)
 

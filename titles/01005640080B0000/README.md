@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89A17F4A3A24595F` | ? | 3 | [cheats/89A17F4A3A24595F.txt](cheats/89A17F4A3A24595F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89A17F4A3A24595F
 

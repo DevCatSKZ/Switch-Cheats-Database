@@ -7,7 +7,7 @@
 | `59E45830B27264B4` | ? | 5 | [cheats/59E45830B27264B4.txt](cheats/59E45830B27264B4.txt) |
 | `A949900BA7FB9CB9` | ? | 5 | [cheats/A949900BA7FB9CB9.txt](cheats/A949900BA7FB9CB9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 59E45830B27264B4
 

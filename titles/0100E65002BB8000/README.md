@@ -13,7 +13,7 @@
 | `D409E82B9000AA32` | ? | 44 | [cheats/D409E82B9000AA32.txt](cheats/D409E82B9000AA32.txt) |
 | `F24CC94CB6289ED2` | ? | 11 | [cheats/F24CC94CB6289ED2.txt](cheats/F24CC94CB6289ED2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA3FB8D6C8B648EB (v1.6.9.40)
 

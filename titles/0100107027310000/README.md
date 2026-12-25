@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `02688274B7383BDB` | 1.0.0 | 8 | [cheats/02688274B7383BDB.txt](cheats/02688274B7383BDB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 02688274B7383BDB (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13C5B59EA899762F` | ? | 2 | [cheats/13C5B59EA899762F.txt](cheats/13C5B59EA899762F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13C5B59EA899762F
 

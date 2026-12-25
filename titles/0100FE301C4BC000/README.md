@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D8B02B6F4739B8F4` | 1.0.0 | 4 | [cheats/D8B02B6F4739B8F4.txt](cheats/D8B02B6F4739B8F4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D8B02B6F4739B8F4 (v1.0.0)
 

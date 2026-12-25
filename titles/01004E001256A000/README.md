@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `84A900975BBC204B` | ? | 6 | [cheats/84A900975BBC204B.txt](cheats/84A900975BBC204B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84A900975BBC204B
 

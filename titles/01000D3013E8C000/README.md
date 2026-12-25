@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6EC1A152AD773A4B` | ? | 2 | [cheats/6EC1A152AD773A4B.txt](cheats/6EC1A152AD773A4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6EC1A152AD773A4B
 

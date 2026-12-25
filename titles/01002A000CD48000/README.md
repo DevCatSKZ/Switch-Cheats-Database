@@ -7,7 +7,7 @@
 | `061D2A06CD700785` | 1.1.0 | 65 | [cheats/061D2A06CD700785.txt](cheats/061D2A06CD700785.txt) |
 | `2A797A895C35383B` | ? | 19 | [cheats/2A797A895C35383B.txt](cheats/2A797A895C35383B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 061D2A06CD700785 (v1.1.0)
 

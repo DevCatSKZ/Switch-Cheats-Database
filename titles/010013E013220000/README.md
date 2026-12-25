@@ -7,7 +7,7 @@
 | `32FC32B674AF0E48` | ? | 346 | [cheats/32FC32B674AF0E48.txt](cheats/32FC32B674AF0E48.txt) |
 | `9A4BF855FB940C4D` | ? | 19 | [cheats/9A4BF855FB940C4D.txt](cheats/9A4BF855FB940C4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32FC32B674AF0E48
 

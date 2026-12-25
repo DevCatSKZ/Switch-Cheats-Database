@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `17D0CA29336DD042` | 1.0.0 | 7 | [cheats/17D0CA29336DD042.txt](cheats/17D0CA29336DD042.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 17D0CA29336DD042 (v1.0.0)
 

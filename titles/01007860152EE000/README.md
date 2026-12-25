@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `630AB427CB952E4D` | 1.0.0 | 6 | [cheats/630AB427CB952E4D.txt](cheats/630AB427CB952E4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 630AB427CB952E4D (v1.0.0)
 

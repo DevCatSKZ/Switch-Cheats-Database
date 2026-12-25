@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `55F09D019671D740` | ? | 3 | [cheats/55F09D019671D740.txt](cheats/55F09D019671D740.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 55F09D019671D740
 

@@ -10,7 +10,7 @@
 | `6D89B45F36F95A4D` | ? | 1 | [cheats/6D89B45F36F95A4D.txt](cheats/6D89B45F36F95A4D.txt) |
 | `A07AEF606B787740` | ? | 5 | [cheats/A07AEF606B787740.txt](cheats/A07AEF606B787740.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28E19D6F448E5046 (v1.5.6)
 

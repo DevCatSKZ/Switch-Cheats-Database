@@ -8,7 +8,7 @@
 | `2701FF0058D8C59C` | ? | 61 | [cheats/2701FF0058D8C59C.txt](cheats/2701FF0058D8C59C.txt) |
 | `2CD8707981B46DAF` | ? | 62 | [cheats/2CD8707981B46DAF.txt](cheats/2CD8707981B46DAF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9976A5B49537F7D7 (v1.0.35)
 

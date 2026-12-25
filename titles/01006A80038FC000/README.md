@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3F175CD5303104D9` | 1.0.1 | 5 | [cheats/3F175CD5303104D9.txt](cheats/3F175CD5303104D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3F175CD5303104D9 (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `879FF5A94A16ECFF` | 1.0.8 | 6 | [cheats/879FF5A94A16ECFF.txt](cheats/879FF5A94A16ECFF.txt) |
 | `4990DC8D09790D73` | 1.0.0 | 4 | [cheats/4990DC8D09790D73.txt](cheats/4990DC8D09790D73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 879FF5A94A16ECFF (v1.0.8)
 

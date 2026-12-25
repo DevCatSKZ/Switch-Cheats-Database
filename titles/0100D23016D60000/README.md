@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F42EE9CDC4F4416A` | 1.0.0 | 1 | [cheats/F42EE9CDC4F4416A.txt](cheats/F42EE9CDC4F4416A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F42EE9CDC4F4416A (v1.0.0)
 

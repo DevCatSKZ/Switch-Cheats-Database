@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0B5A1C4B5B8BA398` | ? | 2 | [cheats/0B5A1C4B5B8BA398.txt](cheats/0B5A1C4B5B8BA398.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B5A1C4B5B8BA398
 

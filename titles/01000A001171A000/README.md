@@ -9,7 +9,7 @@
 | `480820C613EEEA50` | ? | 1 | [cheats/480820C613EEEA50.txt](cheats/480820C613EEEA50.txt) |
 | `E567F4C52BC3FD4A` | ? | 2 | [cheats/E567F4C52BC3FD4A.txt](cheats/E567F4C52BC3FD4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 283E6DBF59B544EF
 

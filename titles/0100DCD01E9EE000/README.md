@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E5B50F82E777550B` | ? | 13 | [cheats/E5B50F82E777550B.txt](cheats/E5B50F82E777550B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E5B50F82E777550B
 

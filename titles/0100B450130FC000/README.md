@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BC36FEAB084D9B4A` | ? | 4 | [cheats/BC36FEAB084D9B4A.txt](cheats/BC36FEAB084D9B4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BC36FEAB084D9B4A
 

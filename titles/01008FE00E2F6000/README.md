@@ -15,7 +15,7 @@
 | `F0C1D849FF410C1D` | ? | 18 | [cheats/F0C1D849FF410C1D.txt](cheats/F0C1D849FF410C1D.txt) |
 | `F55EF3484A73AEE8` | ? | 1 | [cheats/F55EF3484A73AEE8.txt](cheats/F55EF3484A73AEE8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0512BDA69B401F74 (v1.6.0)
 

@@ -10,7 +10,7 @@
 | `3973FB8AC2750BE4` | ? | 102 | [cheats/3973FB8AC2750BE4.txt](cheats/3973FB8AC2750BE4.txt) |
 | `53E622E32DB8780F` | ? | 105 | [cheats/53E622E32DB8780F.txt](cheats/53E622E32DB8780F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 012294C1E2D28A79 (v1.04)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9101CD39A5D71C29` | 1.1.1 | 3 | [cheats/9101CD39A5D71C29.txt](cheats/9101CD39A5D71C29.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9101CD39A5D71C29 (v1.1.1)
 

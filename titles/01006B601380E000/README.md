@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FA24EA3C3A512C07` | 1.0.0 | 127 | [cheats/FA24EA3C3A512C07.txt](cheats/FA24EA3C3A512C07.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA24EA3C3A512C07 (v1.0.0)
 

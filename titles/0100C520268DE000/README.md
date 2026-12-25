@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3610482B750EDDEB` | 1.0.3 | 58 | [cheats/3610482B750EDDEB.txt](cheats/3610482B750EDDEB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3610482B750EDDEB (v1.0.3)
 

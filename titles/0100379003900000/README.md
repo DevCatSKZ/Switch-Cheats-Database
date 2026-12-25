@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7F38079D766279AA` | 1.0.0 | 16 | [cheats/7F38079D766279AA.txt](cheats/7F38079D766279AA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7F38079D766279AA (v1.0.0)
 

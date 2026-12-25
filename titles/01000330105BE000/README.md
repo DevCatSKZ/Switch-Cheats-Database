@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DED774F05F23A7E9` | 1.0.0 | 3 | [cheats/DED774F05F23A7E9.txt](cheats/DED774F05F23A7E9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DED774F05F23A7E9 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2C1AF17DD546A5BF` | 1.0.4 | 11 | [cheats/2C1AF17DD546A5BF.txt](cheats/2C1AF17DD546A5BF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C1AF17DD546A5BF (v1.0.4)
 

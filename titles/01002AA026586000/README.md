@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FEABE989E734A798` | 1.1.0 | 19 | [cheats/FEABE989E734A798.txt](cheats/FEABE989E734A798.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FEABE989E734A798 (v1.1.0)
 

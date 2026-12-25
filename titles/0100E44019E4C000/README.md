@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C5FEC6AAACB0AFD6` | ? | 11 | [cheats/C5FEC6AAACB0AFD6.txt](cheats/C5FEC6AAACB0AFD6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C5FEC6AAACB0AFD6
 

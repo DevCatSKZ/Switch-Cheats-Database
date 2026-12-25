@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C5C3A5DF6275B3CD` | 1.0.0 | 7 | [cheats/C5C3A5DF6275B3CD.txt](cheats/C5C3A5DF6275B3CD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C5C3A5DF6275B3CD (v1.0.0)
 

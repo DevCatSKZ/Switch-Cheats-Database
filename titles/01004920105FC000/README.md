@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D1CBD97F27390104` | 1.0.0 | 26 | [cheats/D1CBD97F27390104.txt](cheats/D1CBD97F27390104.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D1CBD97F27390104 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `43BB1DF86BBC9380` | 1.0.0 | 7 | [cheats/43BB1DF86BBC9380.txt](cheats/43BB1DF86BBC9380.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43BB1DF86BBC9380 (v1.0.0)
 

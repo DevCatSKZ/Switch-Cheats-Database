@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DC72232650D79885` | 1.0.0 | 46 | [cheats/DC72232650D79885.txt](cheats/DC72232650D79885.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC72232650D79885 (v1.0.0)
 

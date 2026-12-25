@@ -7,7 +7,7 @@
 | `43AE51EE9766867D` | 1.0.1 | 20 | [cheats/43AE51EE9766867D.txt](cheats/43AE51EE9766867D.txt) |
 | `37CE685A99F0BC0F` | 1.0.0 | 10 | [cheats/37CE685A99F0BC0F.txt](cheats/37CE685A99F0BC0F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43AE51EE9766867D (v1.0.1)
 

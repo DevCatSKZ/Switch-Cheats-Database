@@ -14,7 +14,7 @@
 | `E39DE4485DBD213F` | ? | 5 | [cheats/E39DE4485DBD213F.txt](cheats/E39DE4485DBD213F.txt) |
 | `EA26613EA5A1479A` | ? | 6 | [cheats/EA26613EA5A1479A.txt](cheats/EA26613EA5A1479A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 225EA8C428EF4C9D
 

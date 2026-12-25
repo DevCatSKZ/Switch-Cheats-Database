@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D92F465FE9920BB6` | 1.0.2 | 2 | [cheats/D92F465FE9920BB6.txt](cheats/D92F465FE9920BB6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D92F465FE9920BB6 (v1.0.2)
 

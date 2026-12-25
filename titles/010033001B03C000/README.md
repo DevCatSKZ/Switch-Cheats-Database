@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3662478EE0B08C5E` | 1.0.0 | 5 | [cheats/3662478EE0B08C5E.txt](cheats/3662478EE0B08C5E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3662478EE0B08C5E (v1.0.0)
 

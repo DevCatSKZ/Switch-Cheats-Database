@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5DEB62B4085E8B45` | ? | 2 | [cheats/5DEB62B4085E8B45.txt](cheats/5DEB62B4085E8B45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5DEB62B4085E8B45
 

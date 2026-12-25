@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0B845F32035C523B` | 1.0.8 | 6 | [cheats/0B845F32035C523B.txt](cheats/0B845F32035C523B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B845F32035C523B (v1.0.8)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5F6B815C4130B6C0` | ? | 6 | [cheats/5F6B815C4130B6C0.txt](cheats/5F6B815C4130B6C0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F6B815C4130B6C0
 

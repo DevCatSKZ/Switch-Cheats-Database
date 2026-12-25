@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F3E7DB983AAEE9CC` | ? | 2 | [cheats/F3E7DB983AAEE9CC.txt](cheats/F3E7DB983AAEE9CC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F3E7DB983AAEE9CC
 

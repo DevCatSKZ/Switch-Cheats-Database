@@ -7,7 +7,7 @@
 | `33C1E9D597634BE7` | 1.01 | 12 | [cheats/33C1E9D597634BE7.txt](cheats/33C1E9D597634BE7.txt) |
 | `C16D7043D9BEE9E0` | ? | 10 | [cheats/C16D7043D9BEE9E0.txt](cheats/C16D7043D9BEE9E0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 33C1E9D597634BE7 (v1.01)
 

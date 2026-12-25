@@ -12,7 +12,7 @@
 | `8D1A8768E333A516` | ? | 6 | [cheats/8D1A8768E333A516.txt](cheats/8D1A8768E333A516.txt) |
 | `B4F65AE9BECA79FD` | ? | 5 | [cheats/B4F65AE9BECA79FD.txt](cheats/B4F65AE9BECA79FD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 834C489E5AB3106C (v1.1.0)
 

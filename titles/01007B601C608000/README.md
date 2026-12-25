@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `11551A9526D6EC67` | ? | 3 | [cheats/11551A9526D6EC67.txt](cheats/11551A9526D6EC67.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 11551A9526D6EC67
 

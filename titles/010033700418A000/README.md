@@ -7,7 +7,7 @@
 | `C50B3AE5B8C2EE42` | ? | 4 | [cheats/C50B3AE5B8C2EE42.txt](cheats/C50B3AE5B8C2EE42.txt) |
 | `C68BC0A4F96DB645` | ? | 9 | [cheats/C68BC0A4F96DB645.txt](cheats/C68BC0A4F96DB645.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C50B3AE5B8C2EE42
 

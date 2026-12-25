@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9A9B1A4513A3576B` | ? | 2 | [cheats/9A9B1A4513A3576B.txt](cheats/9A9B1A4513A3576B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9A9B1A4513A3576B
 

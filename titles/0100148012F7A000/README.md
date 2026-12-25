@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `40BB457F738E3CBE` | ? | 5 | [cheats/40BB457F738E3CBE.txt](cheats/40BB457F738E3CBE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 40BB457F738E3CBE
 

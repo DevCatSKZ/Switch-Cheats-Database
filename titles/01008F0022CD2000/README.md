@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BC18BFC4C64571A9` | 1.0.1 | 4 | [cheats/BC18BFC4C64571A9.txt](cheats/BC18BFC4C64571A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BC18BFC4C64571A9 (v1.0.1)
 

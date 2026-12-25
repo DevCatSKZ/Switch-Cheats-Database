@@ -7,7 +7,7 @@
 | `7F555BCFAC873E7A` | 1.0.2 | 5 | [cheats/7F555BCFAC873E7A.txt](cheats/7F555BCFAC873E7A.txt) |
 | `537BEE1F2FFC7F7F` | ? | 4 | [cheats/537BEE1F2FFC7F7F.txt](cheats/537BEE1F2FFC7F7F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7F555BCFAC873E7A (v1.0.2)
 

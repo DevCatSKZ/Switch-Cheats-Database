@@ -7,7 +7,7 @@
 | `6BEC9B23B09DF46C` | 1.0.0 | 84 | [cheats/6BEC9B23B09DF46C.txt](cheats/6BEC9B23B09DF46C.txt) |
 | `FB4239AA962B429B` | 1.0.0 | 2 | [cheats/FB4239AA962B429B.txt](cheats/FB4239AA962B429B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6BEC9B23B09DF46C (v1.0.0)
 

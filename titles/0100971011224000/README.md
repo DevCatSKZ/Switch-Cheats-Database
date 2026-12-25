@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16F03A8A9FF95742` | 1.0.0 | 4 | [cheats/16F03A8A9FF95742.txt](cheats/16F03A8A9FF95742.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16F03A8A9FF95742 (v1.0.0)
 

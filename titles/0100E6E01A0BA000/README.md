@@ -7,7 +7,7 @@
 | `B9E717477E09DDCD` | 1.0.2 | 5 | [cheats/B9E717477E09DDCD.txt](cheats/B9E717477E09DDCD.txt) |
 | `6E7ADC5714437430` | ? | 17 | [cheats/6E7ADC5714437430.txt](cheats/6E7ADC5714437430.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9E717477E09DDCD (v1.0.2)
 

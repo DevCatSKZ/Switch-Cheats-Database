@@ -7,7 +7,7 @@
 | `D3DD5B220DCEB626` | 1.8 | 78 | [cheats/D3DD5B220DCEB626.txt](cheats/D3DD5B220DCEB626.txt) |
 | `E883DFFD31C64950` | ? | 9 | [cheats/E883DFFD31C64950.txt](cheats/E883DFFD31C64950.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3DD5B220DCEB626 (v1.8)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D6E5754880AF8BE3` | ? | 4 | [cheats/D6E5754880AF8BE3.txt](cheats/D6E5754880AF8BE3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D6E5754880AF8BE3
 

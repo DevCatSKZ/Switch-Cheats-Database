@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF820E231E92DEAC` | 1.0.0 | 6 | [cheats/AF820E231E92DEAC.txt](cheats/AF820E231E92DEAC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF820E231E92DEAC (v1.0.0)
 

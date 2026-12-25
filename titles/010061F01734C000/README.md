@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8061F16D8D8FCB47` | 1.1.8 | 4 | [cheats/8061F16D8D8FCB47.txt](cheats/8061F16D8D8FCB47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8061F16D8D8FCB47 (v1.1.8)
 

@@ -9,7 +9,7 @@
 | `91F1E17F8DBD0B4A` | 1.0.2 | 59 | [cheats/91F1E17F8DBD0B4A.txt](cheats/91F1E17F8DBD0B4A.txt) |
 | `91F1E17F8D8D0B4A` | ? | 15 | [cheats/91F1E17F8D8D0B4A.txt](cheats/91F1E17F8D8D0B4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 68B9365EC9FDEF47 (v1.0.4)
 

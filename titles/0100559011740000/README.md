@@ -10,7 +10,7 @@
 | `44C9289FBB51455F` | ? | 108 | [cheats/44C9289FBB51455F.txt](cheats/44C9289FBB51455F.txt) |
 | `639F1DC48C1B6F11` | ? | 4 | [cheats/639F1DC48C1B6F11.txt](cheats/639F1DC48C1B6F11.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D2FD97779381FB9A (v16.0.2)
 

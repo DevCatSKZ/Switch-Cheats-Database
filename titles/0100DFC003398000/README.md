@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D17185A3FADE4AFA` | 1.0.0 | 4 | [cheats/D17185A3FADE4AFA.txt](cheats/D17185A3FADE4AFA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D17185A3FADE4AFA (v1.0.0)
 

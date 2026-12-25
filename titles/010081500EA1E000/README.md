@@ -8,7 +8,7 @@
 | `6BDD78EA97ACB4EC` | ? | 3 | [cheats/6BDD78EA97ACB4EC.txt](cheats/6BDD78EA97ACB4EC.txt) |
 | `6D18AF70D6FFE1C2` | ? | 4 | [cheats/6D18AF70D6FFE1C2.txt](cheats/6D18AF70D6FFE1C2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 57F46046A792060D (v1.5.0)
 

@@ -8,7 +8,7 @@
 | `20AA93B5B902A282` | 1.0.6 | 38 | [cheats/20AA93B5B902A282.txt](cheats/20AA93B5B902A282.txt) |
 | `C03DBE92E81037A1` | ? | 8 | [cheats/C03DBE92E81037A1.txt](cheats/C03DBE92E81037A1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 210904D2E8F23B0B (v1.0.7)
 

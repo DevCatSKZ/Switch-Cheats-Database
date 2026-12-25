@@ -7,7 +7,7 @@
 | `FD84337DB6559628` | 1.0.2 | 3 | [cheats/FD84337DB6559628.txt](cheats/FD84337DB6559628.txt) |
 | `B771B34505774A8E` | ? | 112 | [cheats/B771B34505774A8E.txt](cheats/B771B34505774A8E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FD84337DB6559628 (v1.0.2)
 

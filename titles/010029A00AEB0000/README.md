@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E982392825A0B048` | ? | 5 | [cheats/E982392825A0B048.txt](cheats/E982392825A0B048.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E982392825A0B048
 

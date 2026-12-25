@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A869308E69CF3308` | 1.0.0 | 5 | [cheats/A869308E69CF3308.txt](cheats/A869308E69CF3308.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A869308E69CF3308 (v1.0.0)
 

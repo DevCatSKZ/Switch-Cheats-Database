@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7D09E382FD87FCD4` | 1.0.0 | 5 | [cheats/7D09E382FD87FCD4.txt](cheats/7D09E382FD87FCD4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7D09E382FD87FCD4 (v1.0.0)
 

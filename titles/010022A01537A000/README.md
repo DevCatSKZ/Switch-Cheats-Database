@@ -7,7 +7,7 @@
 | `3C3403E4FD99C440` | ? | 2 | [cheats/3C3403E4FD99C440.txt](cheats/3C3403E4FD99C440.txt) |
 | `99A95BAE73258749` | ? | 10 | [cheats/99A95BAE73258749.txt](cheats/99A95BAE73258749.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3C3403E4FD99C440
 

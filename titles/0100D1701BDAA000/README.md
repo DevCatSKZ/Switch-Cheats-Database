@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `36593142F2F4A890` | 1.25.24 | 4 | [cheats/36593142F2F4A890.txt](cheats/36593142F2F4A890.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 36593142F2F4A890 (v1.25.24)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FAC657E2A78DA428` | ? | 1 | [cheats/FAC657E2A78DA428.txt](cheats/FAC657E2A78DA428.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FAC657E2A78DA428
 

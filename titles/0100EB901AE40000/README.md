@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F34B5D7275D81E47` | 1.0.1 | 4 | [cheats/F34B5D7275D81E47.txt](cheats/F34B5D7275D81E47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F34B5D7275D81E47 (v1.0.1)
 

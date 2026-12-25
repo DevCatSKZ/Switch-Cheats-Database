@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `65C66922BB286344` | ? | 37 | [cheats/65C66922BB286344.txt](cheats/65C66922BB286344.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 65C66922BB286344
 

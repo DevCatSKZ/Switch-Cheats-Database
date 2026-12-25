@@ -7,7 +7,7 @@
 | `598723C7A3D43935` | 1.1.0 | 21 | [cheats/598723C7A3D43935.txt](cheats/598723C7A3D43935.txt) |
 | `C2932C4D1C84ED7D` | 1.1.0 | 46 | [cheats/C2932C4D1C84ED7D.txt](cheats/C2932C4D1C84ED7D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 598723C7A3D43935 (v1.1.0)
 

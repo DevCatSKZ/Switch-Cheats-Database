@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E0F8D1AB9A89843` | 1.1.0 | 4 | [cheats/8E0F8D1AB9A89843.txt](cheats/8E0F8D1AB9A89843.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E0F8D1AB9A89843 (v1.1.0)
 

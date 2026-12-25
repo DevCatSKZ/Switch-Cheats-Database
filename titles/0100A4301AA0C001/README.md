@@ -7,7 +7,7 @@
 | `9E762F59BA61292A` | ? | 2 | [cheats/9E762F59BA61292A.txt](cheats/9E762F59BA61292A.txt) |
 | `E689394FD20302EB` | ? | 51 | [cheats/E689394FD20302EB.txt](cheats/E689394FD20302EB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9E762F59BA61292A
 

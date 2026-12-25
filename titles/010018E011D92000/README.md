@@ -12,7 +12,7 @@
 | `609FAC97880FA04C` | ? | 116 | [cheats/609FAC97880FA04C.txt](cheats/609FAC97880FA04C.txt) |
 | `D75246EC33C2F64B` | ? | 2 | [cheats/D75246EC33C2F64B.txt](cheats/D75246EC33C2F64B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38F59CBDA2EB9C44 (v1.3.0)
 

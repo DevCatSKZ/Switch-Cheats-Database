@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3D292F6718EB0046` | ? | 4 | [cheats/3D292F6718EB0046.txt](cheats/3D292F6718EB0046.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D292F6718EB0046
 

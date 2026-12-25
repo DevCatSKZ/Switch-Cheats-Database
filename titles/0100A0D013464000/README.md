@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D4A2E6CE65603944` | ? | 6 | [cheats/D4A2E6CE65603944.txt](cheats/D4A2E6CE65603944.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4A2E6CE65603944
 

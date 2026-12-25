@@ -7,7 +7,7 @@
 | `E084503F265EF44C` | ? | 4 | [cheats/E084503F265EF44C.txt](cheats/E084503F265EF44C.txt) |
 | `E185FA010520954A` | ? | 4 | [cheats/E185FA010520954A.txt](cheats/E185FA010520954A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E084503F265EF44C
 

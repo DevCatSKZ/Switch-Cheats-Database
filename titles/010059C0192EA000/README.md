@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `279C0DDF17EFEC4F` | ? | 16 | [cheats/279C0DDF17EFEC4F.txt](cheats/279C0DDF17EFEC4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 279C0DDF17EFEC4F
 

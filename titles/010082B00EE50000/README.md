@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E500D494507154C` | ? | 2 | [cheats/8E500D494507154C.txt](cheats/8E500D494507154C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E500D494507154C
 

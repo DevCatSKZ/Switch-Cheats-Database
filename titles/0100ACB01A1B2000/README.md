@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AA55D3B417DF098B` | 1.0.1 | 23 | [cheats/AA55D3B417DF098B.txt](cheats/AA55D3B417DF098B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AA55D3B417DF098B (v1.0.1)
 

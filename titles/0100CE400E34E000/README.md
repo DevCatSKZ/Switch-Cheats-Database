@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D01CBD41CAA0D840` | ? | 4 | [cheats/D01CBD41CAA0D840.txt](cheats/D01CBD41CAA0D840.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D01CBD41CAA0D840
 

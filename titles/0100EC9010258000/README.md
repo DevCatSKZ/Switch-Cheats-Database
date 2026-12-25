@@ -12,7 +12,7 @@
 | `CCCDC48539E8CC1F` | ? | 32 | [cheats/CCCDC48539E8CC1F.txt](cheats/CCCDC48539E8CC1F.txt) |
 | `FF092115439D1F8A` | ? | 5 | [cheats/FF092115439D1F8A.txt](cheats/FF092115439D1F8A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8817441976E32E94 (v1.0.9)
 

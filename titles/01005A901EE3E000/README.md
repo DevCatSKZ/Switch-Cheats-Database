@@ -7,7 +7,7 @@
 | `38D106CC56D947D1` | 1.03 | 15 | [cheats/38D106CC56D947D1.txt](cheats/38D106CC56D947D1.txt) |
 | `F356867FD4995EA7` | 1.00 | 13 | [cheats/F356867FD4995EA7.txt](cheats/F356867FD4995EA7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38D106CC56D947D1 (v1.03)
 

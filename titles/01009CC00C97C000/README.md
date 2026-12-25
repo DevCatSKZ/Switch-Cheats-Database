@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D81D2492B00F45D2` | ? | 3 | [cheats/D81D2492B00F45D2.txt](cheats/D81D2492B00F45D2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D81D2492B00F45D2
 

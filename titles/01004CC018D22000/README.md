@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D84505496AA9A670` | 1.0.0 | 4 | [cheats/D84505496AA9A670.txt](cheats/D84505496AA9A670.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D84505496AA9A670 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D9C7864AB8C45C61` | 1.0.1 | 19 | [cheats/D9C7864AB8C45C61.txt](cheats/D9C7864AB8C45C61.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D9C7864AB8C45C61 (v1.0.1)
 

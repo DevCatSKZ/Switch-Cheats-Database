@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E76E60EF4FE21DEC` | ? | 2 | [cheats/E76E60EF4FE21DEC.txt](cheats/E76E60EF4FE21DEC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E76E60EF4FE21DEC
 

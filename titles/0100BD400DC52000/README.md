@@ -12,7 +12,7 @@
 | `D368BC1E9495514A` | ? | 5 | [cheats/D368BC1E9495514A.txt](cheats/D368BC1E9495514A.txt) |
 | `E3061FEBC48C144D` | ? | 20 | [cheats/E3061FEBC48C144D.txt](cheats/E3061FEBC48C144D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 482B575F4CCE512B (v1.15)
 

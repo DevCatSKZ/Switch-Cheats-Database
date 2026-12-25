@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D4DDFD82E5D30F43` | 1.0.4 | 19 | [cheats/D4DDFD82E5D30F43.txt](cheats/D4DDFD82E5D30F43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4DDFD82E5D30F43 (v1.0.4)
 

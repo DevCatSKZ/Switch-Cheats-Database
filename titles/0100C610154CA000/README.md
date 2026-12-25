@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0165B41B30590E77` | 1.3.0 | 6 | [cheats/0165B41B30590E77.txt](cheats/0165B41B30590E77.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0165B41B30590E77 (v1.3.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `163BC59F0663454E` | 1.5.22.2 | 8 | [cheats/163BC59F0663454E.txt](cheats/163BC59F0663454E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 163BC59F0663454E (v1.5.22.2)
 

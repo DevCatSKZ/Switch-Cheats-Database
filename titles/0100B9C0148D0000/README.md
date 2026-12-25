@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DDAF9ECB76590A4B` | ? | 2 | [cheats/DDAF9ECB76590A4B.txt](cheats/DDAF9ECB76590A4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DDAF9ECB76590A4B
 

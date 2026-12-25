@@ -7,7 +7,7 @@
 | `16C66DA3A4576F9B` | 1.2.12971.20.8 | 7 | [cheats/16C66DA3A4576F9B.txt](cheats/16C66DA3A4576F9B.txt) |
 | `507D73E10F8F2C8B` | 1.0.6 | 10 | [cheats/507D73E10F8F2C8B.txt](cheats/507D73E10F8F2C8B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16C66DA3A4576F9B (v1.2.12971.20.8)
 

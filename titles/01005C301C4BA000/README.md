@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C4C4B41B7BF05208` | 1.0.0 | 3 | [cheats/C4C4B41B7BF05208.txt](cheats/C4C4B41B7BF05208.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C4C4B41B7BF05208 (v1.0.0)
 

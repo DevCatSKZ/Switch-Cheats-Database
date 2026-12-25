@@ -7,7 +7,7 @@
 | `582B12EA6FC34845` | ? | 8 | [cheats/582B12EA6FC34845.txt](cheats/582B12EA6FC34845.txt) |
 | `C22C6B213D9F9C40` | ? | 6 | [cheats/C22C6B213D9F9C40.txt](cheats/C22C6B213D9F9C40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 582B12EA6FC34845
 

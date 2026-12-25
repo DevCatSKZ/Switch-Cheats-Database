@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `12A99F6002FD464E` | 1.0.0 | 6 | [cheats/12A99F6002FD464E.txt](cheats/12A99F6002FD464E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 12A99F6002FD464E (v1.0.0)
 

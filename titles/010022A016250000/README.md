@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D9D13603133F3D89` | 1.0.5 | 5 | [cheats/D9D13603133F3D89.txt](cheats/D9D13603133F3D89.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D9D13603133F3D89 (v1.0.5)
 

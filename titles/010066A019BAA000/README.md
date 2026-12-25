@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E231ABF6A8CBA232` | 1.0.2 | 10 | [cheats/E231ABF6A8CBA232.txt](cheats/E231ABF6A8CBA232.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E231ABF6A8CBA232 (v1.0.2)
 

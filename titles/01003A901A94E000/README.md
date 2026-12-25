@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DCC5A9D6EE5BB7D8` | ? | 8 | [cheats/DCC5A9D6EE5BB7D8.txt](cheats/DCC5A9D6EE5BB7D8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DCC5A9D6EE5BB7D8
 

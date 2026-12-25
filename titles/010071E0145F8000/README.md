@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CF6371F1A91BCB4D` | ? | 22 | [cheats/CF6371F1A91BCB4D.txt](cheats/CF6371F1A91BCB4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CF6371F1A91BCB4D
 

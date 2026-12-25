@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A4A3B8758B309BAC` | ? | 16 | [cheats/A4A3B8758B309BAC.txt](cheats/A4A3B8758B309BAC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A4A3B8758B309BAC
 

@@ -8,7 +8,7 @@
 | `06A06F7F844B3048` | ? | 15 | [cheats/06A06F7F844B3048.txt](cheats/06A06F7F844B3048.txt) |
 | `39E84E8CA98F7445` | ? | 5 | [cheats/39E84E8CA98F7445.txt](cheats/39E84E8CA98F7445.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 603713F56498A749 (v1.1.0)
 

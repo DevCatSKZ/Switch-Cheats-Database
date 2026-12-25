@@ -7,7 +7,7 @@
 | `B853770C72416F65` | 1.0.5 | 59 | [cheats/B853770C72416F65.txt](cheats/B853770C72416F65.txt) |
 | `9F334187B57BA085` | ? | 4 | [cheats/9F334187B57BA085.txt](cheats/9F334187B57BA085.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B853770C72416F65 (v1.0.5)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `651E6AED4F29B966` | 1.0.1 | 5 | [cheats/651E6AED4F29B966.txt](cheats/651E6AED4F29B966.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 651E6AED4F29B966 (v1.0.1)
 

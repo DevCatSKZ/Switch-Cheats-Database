@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9ABBFB8ABCA4A14F` | 1.0.0 | 6 | [cheats/9ABBFB8ABCA4A14F.txt](cheats/9ABBFB8ABCA4A14F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9ABBFB8ABCA4A14F (v1.0.0)
 

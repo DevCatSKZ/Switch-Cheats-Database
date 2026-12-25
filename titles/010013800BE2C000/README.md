@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E4473CEEDCC3CC4F` | 1.0.0 | 13 | [cheats/E4473CEEDCC3CC4F.txt](cheats/E4473CEEDCC3CC4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E4473CEEDCC3CC4F (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `87D0FCD94B1E1B3D` | 1.0.0 | 5 | [cheats/87D0FCD94B1E1B3D.txt](cheats/87D0FCD94B1E1B3D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 87D0FCD94B1E1B3D (v1.0.0)
 

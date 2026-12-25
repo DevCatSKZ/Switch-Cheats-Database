@@ -17,7 +17,7 @@
 | `C5E0C2DB39A8D8A3` | ? | 5 | [cheats/C5E0C2DB39A8D8A3.txt](cheats/C5E0C2DB39A8D8A3.txt) |
 | `FC9EA4CCC955D579` | ? | 22 | [cheats/FC9EA4CCC955D579.txt](cheats/FC9EA4CCC955D579.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 965EAB9CEB8EB867 (v1.4.1)
 

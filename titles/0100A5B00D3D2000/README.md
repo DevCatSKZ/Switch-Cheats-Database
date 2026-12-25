@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `438D108A71CC054F` | 1.0.0 | 4 | [cheats/438D108A71CC054F.txt](cheats/438D108A71CC054F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 438D108A71CC054F (v1.0.0)
 

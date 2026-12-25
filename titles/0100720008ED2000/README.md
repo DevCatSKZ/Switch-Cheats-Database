@@ -11,7 +11,7 @@
 | `6CD0059343D5C11A` | ? | 8 | [cheats/6CD0059343D5C11A.txt](cheats/6CD0059343D5C11A.txt) |
 | `FE906F0365D9DCFE` | ? | 6 | [cheats/FE906F0365D9DCFE.txt](cheats/FE906F0365D9DCFE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13A66415DFD9FC45 (v1.5.0)
 

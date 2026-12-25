@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BFBCA454BDC81C38` | 1.0.1 | 12 | [cheats/BFBCA454BDC81C38.txt](cheats/BFBCA454BDC81C38.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BFBCA454BDC81C38 (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `3A8D0F8EE79CF08A` | ? | 26 | [cheats/3A8D0F8EE79CF08A.txt](cheats/3A8D0F8EE79CF08A.txt) |
 | `4BC3DE4EA95C471D` | ? | 33 | [cheats/4BC3DE4EA95C471D.txt](cheats/4BC3DE4EA95C471D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A8D0F8EE79CF08A
 

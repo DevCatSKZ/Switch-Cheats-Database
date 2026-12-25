@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A2AD2E750B402FAC` | 1.0.1 | 6 | [cheats/A2AD2E750B402FAC.txt](cheats/A2AD2E750B402FAC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A2AD2E750B402FAC (v1.0.1)
 

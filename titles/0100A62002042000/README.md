@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B426F56F027E8231` | 1.0.2 | 92 | [cheats/B426F56F027E8231.txt](cheats/B426F56F027E8231.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B426F56F027E8231 (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `296CF76CB7810950` | ? | 3 | [cheats/296CF76CB7810950.txt](cheats/296CF76CB7810950.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 296CF76CB7810950
 

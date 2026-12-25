@@ -13,7 +13,7 @@
 | `C7D0F1FA0481664B` | ? | 2 | [cheats/C7D0F1FA0481664B.txt](cheats/C7D0F1FA0481664B.txt) |
 | `FABEA3570955694A` | ? | 2 | [cheats/FABEA3570955694A.txt](cheats/FABEA3570955694A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4908D49C64869842
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `68F342EE56D16D4B` | ? | 2 | [cheats/68F342EE56D16D4B.txt](cheats/68F342EE56D16D4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 68F342EE56D16D4B
 

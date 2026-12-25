@@ -7,7 +7,7 @@
 | `0F73F1D52820F90B` | 1.4.4 | 3 | [cheats/0F73F1D52820F90B.txt](cheats/0F73F1D52820F90B.txt) |
 | `EE24CC35BE30E682` | ? | 3 | [cheats/EE24CC35BE30E682.txt](cheats/EE24CC35BE30E682.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F73F1D52820F90B (v1.4.4)
 

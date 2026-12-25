@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B9AD0BA1BA44D40B` | 1.0.2 | 5 | [cheats/B9AD0BA1BA44D40B.txt](cheats/B9AD0BA1BA44D40B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9AD0BA1BA44D40B (v1.0.2)
 

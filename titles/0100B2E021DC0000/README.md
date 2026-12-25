@@ -7,7 +7,7 @@
 | `970AEDD5E3FAA1F4` | 1.1.1 | 14 | [cheats/970AEDD5E3FAA1F4.txt](cheats/970AEDD5E3FAA1F4.txt) |
 | `DBD2D487678FFD50` | 1.0.4 | 14 | [cheats/DBD2D487678FFD50.txt](cheats/DBD2D487678FFD50.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 970AEDD5E3FAA1F4 (v1.1.1)
 

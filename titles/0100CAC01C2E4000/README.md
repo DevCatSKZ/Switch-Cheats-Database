@@ -7,7 +7,7 @@
 | `15A2A70FBB56C2B1` | 1.0.3 | 22 | [cheats/15A2A70FBB56C2B1.txt](cheats/15A2A70FBB56C2B1.txt) |
 | `26441C1A9F62CFDC` | 1.0.2 | 11 | [cheats/26441C1A9F62CFDC.txt](cheats/26441C1A9F62CFDC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 15A2A70FBB56C2B1 (v1.0.3)
 

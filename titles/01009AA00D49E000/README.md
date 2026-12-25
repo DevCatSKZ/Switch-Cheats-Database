@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6DC378BD561B8A43` | ? | 2 | [cheats/6DC378BD561B8A43.txt](cheats/6DC378BD561B8A43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6DC378BD561B8A43
 

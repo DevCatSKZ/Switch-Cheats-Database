@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `83660EC2ECF527D3` | ? | 39 | [cheats/83660EC2ECF527D3.txt](cheats/83660EC2ECF527D3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 83660EC2ECF527D3
 

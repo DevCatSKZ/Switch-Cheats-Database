@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `17C0A0E68DFD834F` | 1.0 | 6 | [cheats/17C0A0E68DFD834F.txt](cheats/17C0A0E68DFD834F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 17C0A0E68DFD834F (v1.0)
 

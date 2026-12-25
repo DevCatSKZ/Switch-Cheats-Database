@@ -7,7 +7,7 @@
 | `082815456F5BD744` | 1.1.2 | 10 | [cheats/082815456F5BD744.txt](cheats/082815456F5BD744.txt) |
 | `BFD5BD430097654C` | ? | 8 | [cheats/BFD5BD430097654C.txt](cheats/BFD5BD430097654C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 082815456F5BD744 (v1.1.2)
 

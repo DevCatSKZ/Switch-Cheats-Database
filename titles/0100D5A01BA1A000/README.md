@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6C35BD37606C0772` | 1.0 | 1 | [cheats/6C35BD37606C0772.txt](cheats/6C35BD37606C0772.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6C35BD37606C0772 (v1.0)
 

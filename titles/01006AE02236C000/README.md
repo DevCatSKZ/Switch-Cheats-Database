@@ -9,7 +9,7 @@
 | `E4425CCD2D325272` | ? | 3 | [cheats/E4425CCD2D325272.txt](cheats/E4425CCD2D325272.txt) |
 | `E5DF7BEDD6BC1B0F` | ? | 4 | [cheats/E5DF7BEDD6BC1B0F.txt](cheats/E5DF7BEDD6BC1B0F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43B775EC81DB2B63 (v1.30)
 

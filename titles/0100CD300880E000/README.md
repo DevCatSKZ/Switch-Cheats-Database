@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FADC5BB443B6D715` | 1.0.3 | 28 | [cheats/FADC5BB443B6D715.txt](cheats/FADC5BB443B6D715.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FADC5BB443B6D715 (v1.0.3)
 

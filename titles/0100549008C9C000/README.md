@@ -7,7 +7,7 @@
 | `DE32B7731B63FE48` | 1.0.1 | 6 | [cheats/DE32B7731B63FE48.txt](cheats/DE32B7731B63FE48.txt) |
 | `876049D0D3D7CA4A` | ? | 9 | [cheats/876049D0D3D7CA4A.txt](cheats/876049D0D3D7CA4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE32B7731B63FE48 (v1.0.1)
 

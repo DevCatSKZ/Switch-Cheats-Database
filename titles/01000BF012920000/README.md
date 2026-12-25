@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FF756020D95B3EC5` | 1.0.0 | 9 | [cheats/FF756020D95B3EC5.txt](cheats/FF756020D95B3EC5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FF756020D95B3EC5 (v1.0.0)
 

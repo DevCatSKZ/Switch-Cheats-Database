@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BBF8EB91E352E244` | ? | 2 | [cheats/BBF8EB91E352E244.txt](cheats/BBF8EB91E352E244.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BBF8EB91E352E244
 

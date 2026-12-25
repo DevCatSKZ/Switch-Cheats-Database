@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6C8970071EF11148` | 2.0.0 | 6 | [cheats/6C8970071EF11148.txt](cheats/6C8970071EF11148.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6C8970071EF11148 (v2.0.0)
 

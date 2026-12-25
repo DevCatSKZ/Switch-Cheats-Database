@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CC2CBFACF38B006D` | 1.0.2 | 3 | [cheats/CC2CBFACF38B006D.txt](cheats/CC2CBFACF38B006D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC2CBFACF38B006D (v1.0.2)
 

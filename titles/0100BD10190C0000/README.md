@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `45C15AE4450708FD` | 1.10.0 | 103 | [cheats/45C15AE4450708FD.txt](cheats/45C15AE4450708FD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 45C15AE4450708FD (v1.10.0)
 

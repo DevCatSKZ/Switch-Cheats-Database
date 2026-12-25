@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2769E70ED09EA790` | 1.0.0 | 30 | [cheats/2769E70ED09EA790.txt](cheats/2769E70ED09EA790.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2769E70ED09EA790 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AC81F731198BBA41` | ? | 2 | [cheats/AC81F731198BBA41.txt](cheats/AC81F731198BBA41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AC81F731198BBA41
 

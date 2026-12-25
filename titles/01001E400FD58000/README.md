@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54D347DC37E12941` | ? | 2 | [cheats/54D347DC37E12941.txt](cheats/54D347DC37E12941.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54D347DC37E12941
 

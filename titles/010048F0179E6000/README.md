@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `01CC3E5ED220355E` | 1.0.0 | 2 | [cheats/01CC3E5ED220355E.txt](cheats/01CC3E5ED220355E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 01CC3E5ED220355E (v1.0.0)
 

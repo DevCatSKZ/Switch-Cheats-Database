@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6E3697980FB82E82` | ? | 3 | [cheats/6E3697980FB82E82.txt](cheats/6E3697980FB82E82.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6E3697980FB82E82
 

@@ -12,7 +12,7 @@
 | `C3E3F12D5C46367D` | ? | 9 | [cheats/C3E3F12D5C46367D.txt](cheats/C3E3F12D5C46367D.txt) |
 | `C3E70A04E648674A` | ? | 52 | [cheats/C3E70A04E648674A.txt](cheats/C3E70A04E648674A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E77331AA7883B588 (v1.2.1)
 

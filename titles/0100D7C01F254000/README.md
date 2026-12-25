@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `94B4FA4F36E01BE3` | 1.0.1 | 26 | [cheats/94B4FA4F36E01BE3.txt](cheats/94B4FA4F36E01BE3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 94B4FA4F36E01BE3 (v1.0.1)
 

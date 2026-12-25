@@ -8,7 +8,7 @@
 | `48E6DB6A91B59943` | ? | 4 | [cheats/48E6DB6A91B59943.txt](cheats/48E6DB6A91B59943.txt) |
 | `B27A372645A23E48` | ? | 4 | [cheats/B27A372645A23E48.txt](cheats/B27A372645A23E48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 39FBFC95E715944A (v1.0.3)
 

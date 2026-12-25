@@ -8,7 +8,7 @@
 | `46FFD77D1647F1AE` | ? | 6 | [cheats/46FFD77D1647F1AE.txt](cheats/46FFD77D1647F1AE.txt) |
 | `B8030081E944E100` | ? | 5 | [cheats/B8030081E944E100.txt](cheats/B8030081E944E100.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 030E8ED4B6ECD104
 

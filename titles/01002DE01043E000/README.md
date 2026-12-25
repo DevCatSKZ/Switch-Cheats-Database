@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7ACA9116672A7795` | 1.0.0 | 2 | [cheats/7ACA9116672A7795.txt](cheats/7ACA9116672A7795.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7ACA9116672A7795 (v1.0.0)
 

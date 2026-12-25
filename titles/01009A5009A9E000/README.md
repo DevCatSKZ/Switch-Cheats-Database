@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `069E3EFC16365FFD` | 1.0.1 | 17 | [cheats/069E3EFC16365FFD.txt](cheats/069E3EFC16365FFD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 069E3EFC16365FFD (v1.0.1)
 

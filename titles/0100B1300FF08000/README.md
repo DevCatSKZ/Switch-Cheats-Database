@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6F043B70DE8F5893` | ? | 6 | [cheats/6F043B70DE8F5893.txt](cheats/6F043B70DE8F5893.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6F043B70DE8F5893
 

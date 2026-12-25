@@ -10,7 +10,7 @@
 | `5087AF2917D85858` | ? | 29 | [cheats/5087AF2917D85858.txt](cheats/5087AF2917D85858.txt) |
 | `D007651BC7C6A51E` | ? | 174 | [cheats/D007651BC7C6A51E.txt](cheats/D007651BC7C6A51E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F77F1559371C0EC6 (v2.1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BEB7DBC76531771E` | 1.0.0 | 4 | [cheats/BEB7DBC76531771E.txt](cheats/BEB7DBC76531771E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BEB7DBC76531771E (v1.0.0)
 

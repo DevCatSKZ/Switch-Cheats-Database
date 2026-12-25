@@ -7,7 +7,7 @@
 | `3E829F9D2A644E30` | ? | 5 | [cheats/3E829F9D2A644E30.txt](cheats/3E829F9D2A644E30.txt) |
 | `67151D1939307C2F` | ? | 94 | [cheats/67151D1939307C2F.txt](cheats/67151D1939307C2F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E829F9D2A644E30
 

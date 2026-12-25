@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5FE9CE990F89B692` | 1.0.0 | 2 | [cheats/5FE9CE990F89B692.txt](cheats/5FE9CE990F89B692.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5FE9CE990F89B692 (v1.0.0)
 

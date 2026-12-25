@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `30B812AB1BA3D447` | 1.0.0 | 10 | [cheats/30B812AB1BA3D447.txt](cheats/30B812AB1BA3D447.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 30B812AB1BA3D447 (v1.0.0)
 

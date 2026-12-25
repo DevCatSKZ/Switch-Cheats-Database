@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `44BF12F892CB017A` | 1.16.4.16 | 6 | [cheats/44BF12F892CB017A.txt](cheats/44BF12F892CB017A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 44BF12F892CB017A (v1.16.4.16)
 

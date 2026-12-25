@@ -7,7 +7,7 @@
 | `CF22083371DDACB2` | 1.0.1 | 134 | [cheats/CF22083371DDACB2.txt](cheats/CF22083371DDACB2.txt) |
 | `6E1059ADB083B99F` | ? | 103 | [cheats/6E1059ADB083B99F.txt](cheats/6E1059ADB083B99F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CF22083371DDACB2 (v1.0.1)
 

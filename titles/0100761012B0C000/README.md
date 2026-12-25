@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89B21F067B29073A` | 1.0.0 | 3 | [cheats/89B21F067B29073A.txt](cheats/89B21F067B29073A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89B21F067B29073A (v1.0.0)
 

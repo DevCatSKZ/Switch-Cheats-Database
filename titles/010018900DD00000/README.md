@@ -9,7 +9,7 @@
 | `9B97E6F23F01A044` | ? | 4 | [cheats/9B97E6F23F01A044.txt](cheats/9B97E6F23F01A044.txt) |
 | `C35190AD7468CB42` | ? | 6 | [cheats/C35190AD7468CB42.txt](cheats/C35190AD7468CB42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2816930E5331DF42
 

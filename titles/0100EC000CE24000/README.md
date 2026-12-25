@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B117CBA20EB26A4F` | ? | 5 | [cheats/B117CBA20EB26A4F.txt](cheats/B117CBA20EB26A4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B117CBA20EB26A4F
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A2321140C00C7DF` | ? | 47 | [cheats/5A2321140C00C7DF.txt](cheats/5A2321140C00C7DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A2321140C00C7DF
 

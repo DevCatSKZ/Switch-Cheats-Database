@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F7DE0EBC3764568A` | 1.3.0 | 4 | [cheats/F7DE0EBC3764568A.txt](cheats/F7DE0EBC3764568A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F7DE0EBC3764568A (v1.3.0)
 

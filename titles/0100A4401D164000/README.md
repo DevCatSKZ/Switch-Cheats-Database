@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F20FA237EF080F26` | 1.0.2 | 15 | [cheats/F20FA237EF080F26.txt](cheats/F20FA237EF080F26.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F20FA237EF080F26 (v1.0.2)
 

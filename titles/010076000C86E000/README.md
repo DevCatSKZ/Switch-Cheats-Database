@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `297C61613E8D8B2C` | 1.0.0 | 3 | [cheats/297C61613E8D8B2C.txt](cheats/297C61613E8D8B2C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 297C61613E8D8B2C (v1.0.0)
 

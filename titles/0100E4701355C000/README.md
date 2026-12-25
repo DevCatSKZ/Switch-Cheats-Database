@@ -7,7 +7,7 @@
 | `8486D9D7E525D331` | 2.0.4 | 11 | [cheats/8486D9D7E525D331.txt](cheats/8486D9D7E525D331.txt) |
 | `B4E61E315D54142F` | ? | 7 | [cheats/B4E61E315D54142F.txt](cheats/B4E61E315D54142F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8486D9D7E525D331 (v2.0.4)
 

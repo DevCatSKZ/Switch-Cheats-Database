@@ -7,7 +7,7 @@
 | `E1D8B399B787AE41` | 1.0.3 | 11 | [cheats/E1D8B399B787AE41.txt](cheats/E1D8B399B787AE41.txt) |
 | `687AB956C7A3914B` | ? | 36 | [cheats/687AB956C7A3914B.txt](cheats/687AB956C7A3914B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E1D8B399B787AE41 (v1.0.3)
 

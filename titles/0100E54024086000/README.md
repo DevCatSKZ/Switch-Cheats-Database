@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8D0CC3191DCE0D4E` | 1.0.0 | 7 | [cheats/8D0CC3191DCE0D4E.txt](cheats/8D0CC3191DCE0D4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8D0CC3191DCE0D4E (v1.0.0)
 

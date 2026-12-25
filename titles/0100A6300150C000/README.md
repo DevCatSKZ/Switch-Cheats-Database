@@ -7,7 +7,7 @@
 | `13793F02E257147F` | 1.0.3e | 12 | [cheats/13793F02E257147F.txt](cheats/13793F02E257147F.txt) |
 | `C5FED26BF457566D` | ? | 24 | [cheats/C5FED26BF457566D.txt](cheats/C5FED26BF457566D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13793F02E257147F (v1.0.3e)
 

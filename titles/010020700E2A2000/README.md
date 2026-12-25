@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ABB6D79D34F721BC` | ? | 79 | [cheats/ABB6D79D34F721BC.txt](cheats/ABB6D79D34F721BC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ABB6D79D34F721BC
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4C328C448D094A41` | 1.1.1 | 10 | [cheats/4C328C448D094A41.txt](cheats/4C328C448D094A41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C328C448D094A41 (v1.1.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D76D38B9E285E4CC` | 1.1.0 | 3 | [cheats/D76D38B9E285E4CC.txt](cheats/D76D38B9E285E4CC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D76D38B9E285E4CC (v1.1.0)
 

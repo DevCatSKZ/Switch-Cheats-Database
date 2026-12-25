@@ -13,7 +13,7 @@
 | `AB82DAD4706E0747` | ? | 7 | [cheats/AB82DAD4706E0747.txt](cheats/AB82DAD4706E0747.txt) |
 | `EBD208B4B2BF0B42` | ? | 349 | [cheats/EBD208B4B2BF0B42.txt](cheats/EBD208B4B2BF0B42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BEBC5ACDDB4E124F (v1.1.0)
 

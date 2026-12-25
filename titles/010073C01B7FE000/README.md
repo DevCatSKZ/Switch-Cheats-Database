@@ -7,7 +7,7 @@
 | `F294A4EBE966E8A9` | 1.04 | 8 | [cheats/F294A4EBE966E8A9.txt](cheats/F294A4EBE966E8A9.txt) |
 | `20667075DF3336AC` | 1.02.07 | 48 | [cheats/20667075DF3336AC.txt](cheats/20667075DF3336AC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F294A4EBE966E8A9 (v1.04)
 

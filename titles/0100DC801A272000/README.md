@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A717B9BC878370BC` | 1.2.1 | 2 | [cheats/A717B9BC878370BC.txt](cheats/A717B9BC878370BC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A717B9BC878370BC (v1.2.1)
 

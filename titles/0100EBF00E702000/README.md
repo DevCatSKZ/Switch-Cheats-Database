@@ -7,7 +7,7 @@
 | `5EC132F471291B7E` | 1.0.0 | 41 | [cheats/5EC132F471291B7E.txt](cheats/5EC132F471291B7E.txt) |
 | `23F96033817361EA` | ? | 5 | [cheats/23F96033817361EA.txt](cheats/23F96033817361EA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5EC132F471291B7E (v1.0.0)
 

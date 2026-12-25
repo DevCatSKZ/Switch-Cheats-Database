@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A8AC006445691DFD` | ? | 14 | [cheats/A8AC006445691DFD.txt](cheats/A8AC006445691DFD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A8AC006445691DFD
 

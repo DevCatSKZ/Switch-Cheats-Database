@@ -7,7 +7,7 @@
 | `261FA67F1C963A1C` | ? | 2 | [cheats/261FA67F1C963A1C.txt](cheats/261FA67F1C963A1C.txt) |
 | `41C02541BC629910` | ? | 4 | [cheats/41C02541BC629910.txt](cheats/41C02541BC629910.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 261FA67F1C963A1C
 

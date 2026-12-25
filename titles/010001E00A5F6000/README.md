@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C80EF6E755322446` | ? | 4 | [cheats/C80EF6E755322446.txt](cheats/C80EF6E755322446.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C80EF6E755322446
 

@@ -8,7 +8,7 @@
 | `4C4513D976582B4A` | ? | 14 | [cheats/4C4513D976582B4A.txt](cheats/4C4513D976582B4A.txt) |
 | `A071148FE679E76D` | ? | 1 | [cheats/A071148FE679E76D.txt](cheats/A071148FE679E76D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C3225B609AD4F3BA (v1.2.0)
 

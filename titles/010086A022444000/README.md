@@ -9,7 +9,7 @@
 | `3A2DAA0C8467A230` | 1.260 | 17 | [cheats/3A2DAA0C8467A230.txt](cheats/3A2DAA0C8467A230.txt) |
 | `CDED9F20A070657C` | 1.260 | 20 | [cheats/CDED9F20A070657C.txt](cheats/CDED9F20A070657C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2742236EC0D8096 (v1.308)
 

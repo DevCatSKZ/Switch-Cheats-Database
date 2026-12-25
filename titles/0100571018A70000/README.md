@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `336CBE521EBB4A4A` | ? | 12 | [cheats/336CBE521EBB4A4A.txt](cheats/336CBE521EBB4A4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 336CBE521EBB4A4A
 

@@ -7,7 +7,7 @@
 | `B364D60129657AED` | 1.0.2 | 7 | [cheats/B364D60129657AED.txt](cheats/B364D60129657AED.txt) |
 | `DB05AF6E93537CD6` | ? | 4 | [cheats/DB05AF6E93537CD6.txt](cheats/DB05AF6E93537CD6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B364D60129657AED (v1.0.2)
 

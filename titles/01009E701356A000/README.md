@@ -7,7 +7,7 @@
 | `72E8F20EBBDBA296` | 1.0.1 | 103 | [cheats/72E8F20EBBDBA296.txt](cheats/72E8F20EBBDBA296.txt) |
 | `7A4BD7BD8C9388FA` | ? | 13 | [cheats/7A4BD7BD8C9388FA.txt](cheats/7A4BD7BD8C9388FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 72E8F20EBBDBA296 (v1.0.1)
 

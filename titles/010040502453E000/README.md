@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8EBF2DDF238E0AFC` | 1.4.0 | 5 | [cheats/8EBF2DDF238E0AFC.txt](cheats/8EBF2DDF238E0AFC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8EBF2DDF238E0AFC (v1.4.0)
 

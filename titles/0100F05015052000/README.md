@@ -7,7 +7,7 @@
 | `D25000FA1BD13D9B` | 1.0.3 | 13 | [cheats/D25000FA1BD13D9B.txt](cheats/D25000FA1BD13D9B.txt) |
 | `9941FF76A54112F0` | ? | 13 | [cheats/9941FF76A54112F0.txt](cheats/9941FF76A54112F0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D25000FA1BD13D9B (v1.0.3)
 

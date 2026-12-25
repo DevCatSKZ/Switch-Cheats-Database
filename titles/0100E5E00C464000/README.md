@@ -8,7 +8,7 @@
 | `35712A42CF7D37C9` | ? | 3 | [cheats/35712A42CF7D37C9.txt](cheats/35712A42CF7D37C9.txt) |
 | `390A4067482509C9` | ? | 9 | [cheats/390A4067482509C9.txt](cheats/390A4067482509C9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C7BE7A7C6253B52D (v1.1.0)
 

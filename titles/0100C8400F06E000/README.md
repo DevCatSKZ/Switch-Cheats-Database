@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `60C4D8CBA4D4A25C` | ? | 22 | [cheats/60C4D8CBA4D4A25C.txt](cheats/60C4D8CBA4D4A25C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 60C4D8CBA4D4A25C
 

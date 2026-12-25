@@ -7,7 +7,7 @@
 | `B1C8B55E8D400E57` | 1.0.1 | 3 | [cheats/B1C8B55E8D400E57.txt](cheats/B1C8B55E8D400E57.txt) |
 | `221C5199DE0AD409` | ? | 4 | [cheats/221C5199DE0AD409.txt](cheats/221C5199DE0AD409.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1C8B55E8D400E57 (v1.0.1)
 

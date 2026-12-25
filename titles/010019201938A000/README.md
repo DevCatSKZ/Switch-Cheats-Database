@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `733351E6BD1FCEAD` | 1.0.1 | 2 | [cheats/733351E6BD1FCEAD.txt](cheats/733351E6BD1FCEAD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 733351E6BD1FCEAD (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `62488500F7894744` | ? | 7 | [cheats/62488500F7894744.txt](cheats/62488500F7894744.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 62488500F7894744
 

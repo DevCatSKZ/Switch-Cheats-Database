@@ -7,7 +7,7 @@
 | `050847C027473AE3` | ? | 9 | [cheats/050847C027473AE3.txt](cheats/050847C027473AE3.txt) |
 | `69A91B92A8C21DC2` | ? | 9 | [cheats/69A91B92A8C21DC2.txt](cheats/69A91B92A8C21DC2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 050847C027473AE3
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E8E4E5B2FD64A0E` | 1.1.1 | 32 | [cheats/4E8E4E5B2FD64A0E.txt](cheats/4E8E4E5B2FD64A0E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E8E4E5B2FD64A0E (v1.1.1)
 

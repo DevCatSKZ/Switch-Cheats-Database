@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D809429F56D1CA44` | ? | 4 | [cheats/D809429F56D1CA44.txt](cheats/D809429F56D1CA44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D809429F56D1CA44
 

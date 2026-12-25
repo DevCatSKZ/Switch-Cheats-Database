@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0158D831EFDB0880` | 1.0.0 | 2 | [cheats/0158D831EFDB0880.txt](cheats/0158D831EFDB0880.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0158D831EFDB0880 (v1.0.0)
 

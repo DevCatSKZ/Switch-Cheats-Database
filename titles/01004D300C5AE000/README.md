@@ -7,7 +7,7 @@
 | `A6CE40DC3AEDB1BE` | 1.1.0 | 30 | [cheats/A6CE40DC3AEDB1BE.txt](cheats/A6CE40DC3AEDB1BE.txt) |
 | `D9BA7DB72FFAFECD` | 1.0.0 | 55 | [cheats/D9BA7DB72FFAFECD.txt](cheats/D9BA7DB72FFAFECD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A6CE40DC3AEDB1BE (v1.1.0)
 

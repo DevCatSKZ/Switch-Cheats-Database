@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6674D85B7A37A96F` | ? | 1 | [cheats/6674D85B7A37A96F.txt](cheats/6674D85B7A37A96F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6674D85B7A37A96F
 

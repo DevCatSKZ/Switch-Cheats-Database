@@ -7,7 +7,7 @@
 | `A9E99D1CFFC554C7` | 1.0.5 | 10 | [cheats/A9E99D1CFFC554C7.txt](cheats/A9E99D1CFFC554C7.txt) |
 | `18894B1DA8CCF481` | ? | 7 | [cheats/18894B1DA8CCF481.txt](cheats/18894B1DA8CCF481.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A9E99D1CFFC554C7 (v1.0.5)
 

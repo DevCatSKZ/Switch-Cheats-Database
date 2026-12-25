@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C79C211A4AEED94D` | 1.0.0.0 | 4 | [cheats/C79C211A4AEED94D.txt](cheats/C79C211A4AEED94D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C79C211A4AEED94D (v1.0.0.0)
 

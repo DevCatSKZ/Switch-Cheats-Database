@@ -7,7 +7,7 @@
 | `1838099AAE00B548` | 1.0.1 | 5 | [cheats/1838099AAE00B548.txt](cheats/1838099AAE00B548.txt) |
 | `9BF460FB87A78144` | ? | 1 | [cheats/9BF460FB87A78144.txt](cheats/9BF460FB87A78144.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1838099AAE00B548 (v1.0.1)
 

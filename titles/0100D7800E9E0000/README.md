@@ -11,7 +11,7 @@
 | `A712FF9389602DCB` | ? | 36 | [cheats/A712FF9389602DCB.txt](cheats/A712FF9389602DCB.txt) |
 | `E419DA6F3BF16A1C` | ? | 38 | [cheats/E419DA6F3BF16A1C.txt](cheats/E419DA6F3BF16A1C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 92C25172D38DFEDB (v1.1.1)
 

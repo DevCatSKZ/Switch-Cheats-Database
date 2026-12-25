@@ -17,7 +17,7 @@
 | `ED6715CB8E011E31` | ? | 45 | [cheats/ED6715CB8E011E31.txt](cheats/ED6715CB8E011E31.txt) |
 | `F73BB6E8E8DF350D` | ? | 45 | [cheats/F73BB6E8E8DF350D.txt](cheats/F73BB6E8E8DF350D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AAA4D3E5A1A0F88 (v1.15)
 

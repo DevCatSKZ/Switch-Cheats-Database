@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D3C44AD39AAFD46` | 1.0.0 | 6 | [cheats/2D3C44AD39AAFD46.txt](cheats/2D3C44AD39AAFD46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D3C44AD39AAFD46 (v1.0.0)
 

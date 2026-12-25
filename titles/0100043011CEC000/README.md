@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9965D21EE9EA2969` | ? | 2 | [cheats/9965D21EE9EA2969.txt](cheats/9965D21EE9EA2969.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9965D21EE9EA2969
 

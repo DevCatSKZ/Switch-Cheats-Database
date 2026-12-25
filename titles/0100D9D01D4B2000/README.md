@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `91992983364CD179` | 1.0.013 | 1 | [cheats/91992983364CD179.txt](cheats/91992983364CD179.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 91992983364CD179 (v1.0.013)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E1BCED80FFD14436` | 1.0.0 | 29 | [cheats/E1BCED80FFD14436.txt](cheats/E1BCED80FFD14436.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E1BCED80FFD14436 (v1.0.0)
 

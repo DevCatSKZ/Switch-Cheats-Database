@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1C17B1E3C3318F45` | 1.6.2 | 3 | [cheats/1C17B1E3C3318F45.txt](cheats/1C17B1E3C3318F45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C17B1E3C3318F45 (v1.6.2)
 

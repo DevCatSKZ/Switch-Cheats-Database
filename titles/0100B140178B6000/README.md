@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `94EA2A7C7EE32EEF` | 1.0.1 | 6 | [cheats/94EA2A7C7EE32EEF.txt](cheats/94EA2A7C7EE32EEF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 94EA2A7C7EE32EEF (v1.0.1)
 

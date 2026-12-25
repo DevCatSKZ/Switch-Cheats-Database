@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AE582FD3B0D42D1F` | 1.0.0 | 7 | [cheats/AE582FD3B0D42D1F.txt](cheats/AE582FD3B0D42D1F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE582FD3B0D42D1F (v1.0.0)
 

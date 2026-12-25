@@ -8,7 +8,7 @@
 | `7FF1CE75DE313BBA` | 1.0.1 | 5 | [cheats/7FF1CE75DE313BBA.txt](cheats/7FF1CE75DE313BBA.txt) |
 | `EFE9C44348FFAA09` | 1.0.1 | 14 | [cheats/EFE9C44348FFAA09.txt](cheats/EFE9C44348FFAA09.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0909B4AC280D9D77 (v1.0.3)
 

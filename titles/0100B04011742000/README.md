@@ -42,7 +42,7 @@
 | `F9A22A6E845144C6` | ? | 4 | [cheats/F9A22A6E845144C6.txt](cheats/F9A22A6E845144C6.txt) |
 | `FB33A330870D348E` | ? | 4 | [cheats/FB33A330870D348E.txt](cheats/FB33A330870D348E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C9A3DD7702075ECD (v16.0.2)
 

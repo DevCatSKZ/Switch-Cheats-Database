@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B3D9968A24489C72` | 1.0.0 | 3 | [cheats/B3D9968A24489C72.txt](cheats/B3D9968A24489C72.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3D9968A24489C72 (v1.0.0)
 

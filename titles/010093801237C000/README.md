@@ -11,7 +11,7 @@
 | `C447858C965A1A2E` | ? | 9 | [cheats/C447858C965A1A2E.txt](cheats/C447858C965A1A2E.txt) |
 | `E8E8EC3FD0159D65` | ? | 13 | [cheats/E8E8EC3FD0159D65.txt](cheats/E8E8EC3FD0159D65.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 646761F643AFEBB3 (v2.1.0)
 

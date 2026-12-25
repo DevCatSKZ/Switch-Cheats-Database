@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F1363EC8CC83C73` | 1.1.0 | 119 | [cheats/1F1363EC8CC83C73.txt](cheats/1F1363EC8CC83C73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F1363EC8CC83C73 (v1.1.0)
 

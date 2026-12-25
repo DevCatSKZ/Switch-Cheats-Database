@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A066C2C4CA84AFA4` | ? | 3 | [cheats/A066C2C4CA84AFA4.txt](cheats/A066C2C4CA84AFA4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A066C2C4CA84AFA4
 

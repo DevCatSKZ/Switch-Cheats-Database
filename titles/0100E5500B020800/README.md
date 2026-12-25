@@ -7,7 +7,7 @@
 | `FBD5D6C83ED9A340` | ? | 3 | [cheats/FBD5D6C83ED9A340.txt](cheats/FBD5D6C83ED9A340.txt) |
 | `FF16116308DF4E4B` | ? | 3 | [cheats/FF16116308DF4E4B.txt](cheats/FF16116308DF4E4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FBD5D6C83ED9A340
 

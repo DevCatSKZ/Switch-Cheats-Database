@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C4DF04F647BDC727` | 1.0.0 | 21 | [cheats/C4DF04F647BDC727.txt](cheats/C4DF04F647BDC727.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C4DF04F647BDC727 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32EB581C7D9BE094` | 1.0.3 | 22 | [cheats/32EB581C7D9BE094.txt](cheats/32EB581C7D9BE094.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32EB581C7D9BE094 (v1.0.3)
 

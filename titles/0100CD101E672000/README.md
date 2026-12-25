@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `410B74BBB164C344` | 1.0.0 | 5 | [cheats/410B74BBB164C344.txt](cheats/410B74BBB164C344.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 410B74BBB164C344 (v1.0.0)
 

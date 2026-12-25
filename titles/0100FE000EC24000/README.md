@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `28843F0341014540` | ? | 28 | [cheats/28843F0341014540.txt](cheats/28843F0341014540.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28843F0341014540
 

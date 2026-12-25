@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89B01FA88FBABCDF` | 1.0.2 | 106 | [cheats/89B01FA88FBABCDF.txt](cheats/89B01FA88FBABCDF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89B01FA88FBABCDF (v1.0.2)
 

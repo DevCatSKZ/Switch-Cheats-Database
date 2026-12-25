@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9E53D5D46399C21A` | 1.0.0 | 3 | [cheats/9E53D5D46399C21A.txt](cheats/9E53D5D46399C21A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9E53D5D46399C21A (v1.0.0)
 

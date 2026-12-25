@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D93FA66964036F0E` | 1.0.0 | 1 | [cheats/D93FA66964036F0E.txt](cheats/D93FA66964036F0E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D93FA66964036F0E (v1.0.0)
 

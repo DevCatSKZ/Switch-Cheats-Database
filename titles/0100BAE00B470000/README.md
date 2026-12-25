@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `184FC082F199328E` | 1.0.0 | 7 | [cheats/184FC082F199328E.txt](cheats/184FC082F199328E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 184FC082F199328E (v1.0.0)
 

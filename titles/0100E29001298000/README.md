@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `14A906483411B74E` | ? | 14 | [cheats/14A906483411B74E.txt](cheats/14A906483411B74E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14A906483411B74E
 

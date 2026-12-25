@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9D2BAA0D77241296` | 1.908 | 2 | [cheats/9D2BAA0D77241296.txt](cheats/9D2BAA0D77241296.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9D2BAA0D77241296 (v1.908)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4329F538F6A82A49` | 1.0.1 | 1 | [cheats/4329F538F6A82A49.txt](cheats/4329F538F6A82A49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4329F538F6A82A49 (v1.0.1)
 

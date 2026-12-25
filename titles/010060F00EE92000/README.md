@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `87E3F1492D37734D` | ? | 5 | [cheats/87E3F1492D37734D.txt](cheats/87E3F1492D37734D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 87E3F1492D37734D
 

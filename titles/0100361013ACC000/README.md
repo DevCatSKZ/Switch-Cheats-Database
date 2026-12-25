@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E8D5A386597A9C4C` | ? | 31 | [cheats/E8D5A386597A9C4C.txt](cheats/E8D5A386597A9C4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8D5A386597A9C4C
 

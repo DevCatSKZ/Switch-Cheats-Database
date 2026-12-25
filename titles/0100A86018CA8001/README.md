@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7FB85C6328A6F9F3` | 1.0.1 | 6 | [cheats/7FB85C6328A6F9F3.txt](cheats/7FB85C6328A6F9F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7FB85C6328A6F9F3 (v1.0.1)
 

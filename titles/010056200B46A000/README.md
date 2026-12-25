@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E05627B3D675904E` | ? | 3 | [cheats/E05627B3D675904E.txt](cheats/E05627B3D675904E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E05627B3D675904E
 

@@ -8,7 +8,7 @@
 | `F23D39F8883AD24F` | ? | 4 | [cheats/F23D39F8883AD24F.txt](cheats/F23D39F8883AD24F.txt) |
 | `F6DEBBD2E6F94B4C` | ? | 3 | [cheats/F6DEBBD2E6F94B4C.txt](cheats/F6DEBBD2E6F94B4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 98604B111C24534C
 

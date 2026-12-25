@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `192A2CA0EBEB9845` | ? | 28 | [cheats/192A2CA0EBEB9845.txt](cheats/192A2CA0EBEB9845.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 192A2CA0EBEB9845
 

@@ -13,7 +13,7 @@
 | `93D2A3C80C572CC2` | ? | 9 | [cheats/93D2A3C80C572CC2.txt](cheats/93D2A3C80C572CC2.txt) |
 | `C5FCC1A2A19FA5EE` | ? | 8 | [cheats/C5FCC1A2A19FA5EE.txt](cheats/C5FCC1A2A19FA5EE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A98AED47B317106C (v3.0.60151)
 

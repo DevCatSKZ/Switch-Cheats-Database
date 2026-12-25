@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E2473BD100BBD50` | 1.0.1 | 3 | [cheats/3E2473BD100BBD50.txt](cheats/3E2473BD100BBD50.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E2473BD100BBD50 (v1.0.1)
 

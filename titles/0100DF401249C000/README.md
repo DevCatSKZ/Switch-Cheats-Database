@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `161D40765906024C` | 1.0.0 | 6 | [cheats/161D40765906024C.txt](cheats/161D40765906024C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 161D40765906024C (v1.0.0)
 

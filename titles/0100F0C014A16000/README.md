@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A74E51D7713EB94F` | ? | 10 | [cheats/A74E51D7713EB94F.txt](cheats/A74E51D7713EB94F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A74E51D7713EB94F
 

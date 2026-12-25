@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BD5CD5189BC90093` | ? | 4 | [cheats/BD5CD5189BC90093.txt](cheats/BD5CD5189BC90093.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BD5CD5189BC90093
 

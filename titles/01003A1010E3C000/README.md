@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DC7A206287057848` | 1.0.0 | 5 | [cheats/DC7A206287057848.txt](cheats/DC7A206287057848.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC7A206287057848 (v1.0.0)
 

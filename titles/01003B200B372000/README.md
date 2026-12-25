@@ -7,7 +7,7 @@
 | `410FF5167BF63892` | 1.3.1 | 2 | [cheats/410FF5167BF63892.txt](cheats/410FF5167BF63892.txt) |
 | `7375E3124C4762C8` | ? | 5 | [cheats/7375E3124C4762C8.txt](cheats/7375E3124C4762C8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 410FF5167BF63892 (v1.3.1)
 

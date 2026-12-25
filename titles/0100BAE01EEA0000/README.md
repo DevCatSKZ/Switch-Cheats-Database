@@ -7,7 +7,7 @@
 | `56CB246F5724B3CC` | 1.1.0 | 37 | [cheats/56CB246F5724B3CC.txt](cheats/56CB246F5724B3CC.txt) |
 | `23E535E2967725BD` | 1.0.1 | 32 | [cheats/23E535E2967725BD.txt](cheats/23E535E2967725BD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56CB246F5724B3CC (v1.1.0)
 

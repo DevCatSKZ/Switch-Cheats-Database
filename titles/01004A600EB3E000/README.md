@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `56C0212550AEE846` | ? | 2 | [cheats/56C0212550AEE846.txt](cheats/56C0212550AEE846.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56C0212550AEE846
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `708D37C60573541F` | ? | 2 | [cheats/708D37C60573541F.txt](cheats/708D37C60573541F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 708D37C60573541F
 

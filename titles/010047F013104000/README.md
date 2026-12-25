@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `319115D455581D4D` | ? | 5 | [cheats/319115D455581D4D.txt](cheats/319115D455581D4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 319115D455581D4D
 

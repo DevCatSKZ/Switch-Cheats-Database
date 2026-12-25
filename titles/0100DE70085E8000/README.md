@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F18ACDA7A11CB287` | 1.0.0 | 6 | [cheats/F18ACDA7A11CB287.txt](cheats/F18ACDA7A11CB287.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F18ACDA7A11CB287 (v1.0.0)
 

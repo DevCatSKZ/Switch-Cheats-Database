@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7541670DE3A49D9F` | ? | 9 | [cheats/7541670DE3A49D9F.txt](cheats/7541670DE3A49D9F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7541670DE3A49D9F
 

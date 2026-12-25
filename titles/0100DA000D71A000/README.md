@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1CC83AEA9778D972` | 1.0.0 | 3 | [cheats/1CC83AEA9778D972.txt](cheats/1CC83AEA9778D972.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1CC83AEA9778D972 (v1.0.0)
 

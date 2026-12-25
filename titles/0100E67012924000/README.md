@@ -8,7 +8,7 @@
 | `CAF28AE07F8CF6C0` | ? | 9 | [cheats/CAF28AE07F8CF6C0.txt](cheats/CAF28AE07F8CF6C0.txt) |
 | `EF9887F9546BD28C` | ? | 9 | [cheats/EF9887F9546BD28C.txt](cheats/EF9887F9546BD28C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B151A224A429F9A7 (v4.04b)
 

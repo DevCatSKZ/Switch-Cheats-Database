@@ -7,7 +7,7 @@
 | `AE71A9D29B5EFD07` | 1.0.2 | 5 | [cheats/AE71A9D29B5EFD07.txt](cheats/AE71A9D29B5EFD07.txt) |
 | `9509FB88AEE8EA70` | ? | 5 | [cheats/9509FB88AEE8EA70.txt](cheats/9509FB88AEE8EA70.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE71A9D29B5EFD07 (v1.0.2)
 

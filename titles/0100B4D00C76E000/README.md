@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54E9C7460334EEB4` | 1.0.1 | 4 | [cheats/54E9C7460334EEB4.txt](cheats/54E9C7460334EEB4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54E9C7460334EEB4 (v1.0.1)
 

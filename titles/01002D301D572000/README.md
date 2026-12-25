@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `76C878B6AFE786A9` | 1.0.0 | 5 | [cheats/76C878B6AFE786A9.txt](cheats/76C878B6AFE786A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 76C878B6AFE786A9 (v1.0.0)
 

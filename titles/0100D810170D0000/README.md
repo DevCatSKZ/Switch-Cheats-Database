@@ -8,7 +8,7 @@
 | `71A1800E1093191B` | 1.1 | 10 | [cheats/71A1800E1093191B.txt](cheats/71A1800E1093191B.txt) |
 | `976AB66E91F587B8` | ? | 12 | [cheats/976AB66E91F587B8.txt](cheats/976AB66E91F587B8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0240741FC426C6C4 (v1.4)
 

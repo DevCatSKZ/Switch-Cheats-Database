@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A028E4F0C384A83C` | 1.1.0 | 3 | [cheats/A028E4F0C384A83C.txt](cheats/A028E4F0C384A83C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A028E4F0C384A83C (v1.1.0)
 

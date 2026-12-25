@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7D0857406047CAEF` | ? | 1 | [cheats/7D0857406047CAEF.txt](cheats/7D0857406047CAEF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7D0857406047CAEF
 

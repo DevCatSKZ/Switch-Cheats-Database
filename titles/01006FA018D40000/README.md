@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DB7E474BEFABB6A0` | 1.0.2 | 8 | [cheats/DB7E474BEFABB6A0.txt](cheats/DB7E474BEFABB6A0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DB7E474BEFABB6A0 (v1.0.2)
 

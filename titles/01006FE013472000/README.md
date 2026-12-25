@@ -8,7 +8,7 @@
 | `0413A570BF2B3AA7` | ? | 19 | [cheats/0413A570BF2B3AA7.txt](cheats/0413A570BF2B3AA7.txt) |
 | `0849177680386645` | ? | 9 | [cheats/0849177680386645.txt](cheats/0849177680386645.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2841E26D7FB8AA17 (v1.1.1)
 

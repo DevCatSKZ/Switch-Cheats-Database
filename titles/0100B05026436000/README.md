@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D46E0AE1E7C075F` | 1.0.2 | 3 | [cheats/2D46E0AE1E7C075F.txt](cheats/2D46E0AE1E7C075F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D46E0AE1E7C075F (v1.0.2)
 

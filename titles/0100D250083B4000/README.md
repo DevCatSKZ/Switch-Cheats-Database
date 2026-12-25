@@ -8,7 +8,7 @@
 | `51156CAC4DD69C27` | ? | 9 | [cheats/51156CAC4DD69C27.txt](cheats/51156CAC4DD69C27.txt) |
 | `ECF47ADE11877035` | ? | 12 | [cheats/ECF47ADE11877035.txt](cheats/ECF47ADE11877035.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56E611CAC30AED49 (v1.2.0)
 

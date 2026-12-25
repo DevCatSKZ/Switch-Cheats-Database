@@ -7,7 +7,7 @@
 | `21CBB4A941C5FE49` | ? | 10 | [cheats/21CBB4A941C5FE49.txt](cheats/21CBB4A941C5FE49.txt) |
 | `4403F1E8097BAD4C` | ? | 2 | [cheats/4403F1E8097BAD4C.txt](cheats/4403F1E8097BAD4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 21CBB4A941C5FE49
 

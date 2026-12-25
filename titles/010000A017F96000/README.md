@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `74B371D6F53655DB` | 1.0.3 | 5 | [cheats/74B371D6F53655DB.txt](cheats/74B371D6F53655DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 74B371D6F53655DB (v1.0.3)
 

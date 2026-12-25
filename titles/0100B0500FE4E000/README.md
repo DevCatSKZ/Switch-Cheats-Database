@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `951D09EECE122A47` | 1.0.0 | 4 | [cheats/951D09EECE122A47.txt](cheats/951D09EECE122A47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 951D09EECE122A47 (v1.0.0)
 

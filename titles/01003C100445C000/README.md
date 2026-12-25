@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B6B5C780A08D494D` | ? | 4 | [cheats/B6B5C780A08D494D.txt](cheats/B6B5C780A08D494D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6B5C780A08D494D
 

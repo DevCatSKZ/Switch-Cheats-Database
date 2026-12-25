@@ -9,7 +9,7 @@
 | `92A6C699E4BAE7DA` | ? | 77 | [cheats/92A6C699E4BAE7DA.txt](cheats/92A6C699E4BAE7DA.txt) |
 | `CA86DBB44A335EAD` | ? | 123 | [cheats/CA86DBB44A335EAD.txt](cheats/CA86DBB44A335EAD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BEDAE701DD8565CD (v1.0.3)
 

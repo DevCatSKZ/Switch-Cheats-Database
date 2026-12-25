@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF06160B4D5E2FA6` | ? | 4 | [cheats/BF06160B4D5E2FA6.txt](cheats/BF06160B4D5E2FA6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF06160B4D5E2FA6
 

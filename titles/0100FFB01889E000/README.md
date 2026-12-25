@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9D4F4760A92C75B0` | 1.0.4 | 9 | [cheats/9D4F4760A92C75B0.txt](cheats/9D4F4760A92C75B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9D4F4760A92C75B0 (v1.0.4)
 

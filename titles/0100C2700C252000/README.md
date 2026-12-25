@@ -7,7 +7,7 @@
 | `318F9F225A532857` | 1.2.0 | 3 | [cheats/318F9F225A532857.txt](cheats/318F9F225A532857.txt) |
 | `DA4276DF8ADE4EEC` | ? | 4 | [cheats/DA4276DF8ADE4EEC.txt](cheats/DA4276DF8ADE4EEC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 318F9F225A532857 (v1.2.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `10AC397225817D31` | 1.0.2 | 1 | [cheats/10AC397225817D31.txt](cheats/10AC397225817D31.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 10AC397225817D31 (v1.0.2)
 

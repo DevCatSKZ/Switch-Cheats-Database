@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E80D3CC1C0BAC34C` | ? | 3 | [cheats/E80D3CC1C0BAC34C.txt](cheats/E80D3CC1C0BAC34C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E80D3CC1C0BAC34C
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D4911813945BA5CC` | ? | 11 | [cheats/D4911813945BA5CC.txt](cheats/D4911813945BA5CC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4911813945BA5CC
 

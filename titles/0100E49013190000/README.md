@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B122A99E438C394C` | ? | 7 | [cheats/B122A99E438C394C.txt](cheats/B122A99E438C394C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B122A99E438C394C
 

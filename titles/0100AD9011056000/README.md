@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `419CEEA03CCB6E43` | ? | 7 | [cheats/419CEEA03CCB6E43.txt](cheats/419CEEA03CCB6E43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 419CEEA03CCB6E43
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `24DB68E0A702F77A` | ? | 3 | [cheats/24DB68E0A702F77A.txt](cheats/24DB68E0A702F77A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 24DB68E0A702F77A
 

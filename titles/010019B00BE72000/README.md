@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `03B058B1F6BE7195` | 1.0.0 | 2 | [cheats/03B058B1F6BE7195.txt](cheats/03B058B1F6BE7195.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03B058B1F6BE7195 (v1.0.0)
 

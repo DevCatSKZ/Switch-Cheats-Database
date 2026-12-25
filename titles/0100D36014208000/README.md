@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `611F8DAED643A82D` | ? | 4 | [cheats/611F8DAED643A82D.txt](cheats/611F8DAED643A82D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 611F8DAED643A82D
 

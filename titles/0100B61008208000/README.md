@@ -7,7 +7,7 @@
 | `1AE1F9F6E9756C30` | ? | 17 | [cheats/1AE1F9F6E9756C30.txt](cheats/1AE1F9F6E9756C30.txt) |
 | `2DE1664F7B114BE5` | ? | 6 | [cheats/2DE1664F7B114BE5.txt](cheats/2DE1664F7B114BE5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1AE1F9F6E9756C30
 

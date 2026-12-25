@@ -7,7 +7,7 @@
 | `7C8300554B47A1FF` | 1.1.1 | 10 | [cheats/7C8300554B47A1FF.txt](cheats/7C8300554B47A1FF.txt) |
 | `CF05E98D9E7B8AA4` | 1.0.1 | 4 | [cheats/CF05E98D9E7B8AA4.txt](cheats/CF05E98D9E7B8AA4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C8300554B47A1FF (v1.1.1)
 

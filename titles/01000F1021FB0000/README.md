@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0AB1F8E1ADFA5416` | 1.0.1 | 86 | [cheats/0AB1F8E1ADFA5416.txt](cheats/0AB1F8E1ADFA5416.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0AB1F8E1ADFA5416 (v1.0.1)
 

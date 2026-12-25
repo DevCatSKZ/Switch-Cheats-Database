@@ -8,7 +8,7 @@
 | `4F30069D2EDE974A` | ? | 4 | [cheats/4F30069D2EDE974A.txt](cheats/4F30069D2EDE974A.txt) |
 | `703E05C8FA44594E` | ? | 3 | [cheats/703E05C8FA44594E.txt](cheats/703E05C8FA44594E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 91A6639441289B4C (v1.1.0)
 

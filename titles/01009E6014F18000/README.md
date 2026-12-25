@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `62DDB75AFC960446` | ? | 7 | [cheats/62DDB75AFC960446.txt](cheats/62DDB75AFC960446.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 62DDB75AFC960446
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `24017817548C5EB7` | 1.3.0 | 28 | [cheats/24017817548C5EB7.txt](cheats/24017817548C5EB7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 24017817548C5EB7 (v1.3.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5C4143CDF7C32775` | 1.0.0 | 5 | [cheats/5C4143CDF7C32775.txt](cheats/5C4143CDF7C32775.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5C4143CDF7C32775 (v1.0.0)
 

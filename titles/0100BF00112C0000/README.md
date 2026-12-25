@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `93A79C77DA81F7F1` | 1.0.1 | 107 | [cheats/93A79C77DA81F7F1.txt](cheats/93A79C77DA81F7F1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93A79C77DA81F7F1 (v1.0.1)
 

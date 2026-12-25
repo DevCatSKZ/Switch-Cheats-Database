@@ -7,7 +7,7 @@
 | `263A614E7553B225` | 1.0.2 | 16 | [cheats/263A614E7553B225.txt](cheats/263A614E7553B225.txt) |
 | `7B602A49470C9221` | 1.0.0 | 16 | [cheats/7B602A49470C9221.txt](cheats/7B602A49470C9221.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 263A614E7553B225 (v1.0.2)
 

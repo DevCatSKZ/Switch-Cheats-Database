@@ -8,7 +8,7 @@
 | `ADC8FED84D846EE8` | ? | 7 | [cheats/ADC8FED84D846EE8.txt](cheats/ADC8FED84D846EE8.txt) |
 | `E7E57340FB0313D1` | ? | 23 | [cheats/E7E57340FB0313D1.txt](cheats/E7E57340FB0313D1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8983C5A34B178E5C (v1.0.2)
 

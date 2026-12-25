@@ -15,7 +15,7 @@
 | `E4BE86E6B192931E` | ? | 4 | [cheats/E4BE86E6B192931E.txt](cheats/E4BE86E6B192931E.txt) |
 | `EE762E3C16403A53` | ? | 83 | [cheats/EE762E3C16403A53.txt](cheats/EE762E3C16403A53.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0CCC6BB309EBB8D (v1.5.2)
 

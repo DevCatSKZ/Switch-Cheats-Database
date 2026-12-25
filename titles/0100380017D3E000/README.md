@@ -8,7 +8,7 @@
 | `623FEFFE8A1B28EB` | ? | 105 | [cheats/623FEFFE8A1B28EB.txt](cheats/623FEFFE8A1B28EB.txt) |
 | `96C3649FD053BFC7` | ? | 107 | [cheats/96C3649FD053BFC7.txt](cheats/96C3649FD053BFC7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03840C116AAD67BA
 

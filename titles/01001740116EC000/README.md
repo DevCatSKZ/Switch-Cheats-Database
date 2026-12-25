@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4C7871760FA6A44C` | ? | 2 | [cheats/4C7871760FA6A44C.txt](cheats/4C7871760FA6A44C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C7871760FA6A44C
 

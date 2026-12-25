@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0090CBFF9230C84F` | ? | 11 | [cheats/0090CBFF9230C84F.txt](cheats/0090CBFF9230C84F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0090CBFF9230C84F
 

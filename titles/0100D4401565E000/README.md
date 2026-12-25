@@ -7,7 +7,7 @@
 | `0058D033DAA48B17` | 1.0.2 | 19 | [cheats/0058D033DAA48B17.txt](cheats/0058D033DAA48B17.txt) |
 | `A6742C9FD2D34157` | ? | 18 | [cheats/A6742C9FD2D34157.txt](cheats/A6742C9FD2D34157.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0058D033DAA48B17 (v1.0.2)
 

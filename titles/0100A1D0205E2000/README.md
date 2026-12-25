@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E55A25F9AD86D59A` | ? | 3 | [cheats/E55A25F9AD86D59A.txt](cheats/E55A25F9AD86D59A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E55A25F9AD86D59A
 

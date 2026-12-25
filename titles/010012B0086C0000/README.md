@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BBAE8B50000E47AF` | 1.0.0 | 58 | [cheats/BBAE8B50000E47AF.txt](cheats/BBAE8B50000E47AF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BBAE8B50000E47AF (v1.0.0)
 

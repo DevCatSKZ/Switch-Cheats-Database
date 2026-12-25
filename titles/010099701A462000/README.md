@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `869EE787F171754D` | 1.0.0 | 4 | [cheats/869EE787F171754D.txt](cheats/869EE787F171754D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 869EE787F171754D (v1.0.0)
 

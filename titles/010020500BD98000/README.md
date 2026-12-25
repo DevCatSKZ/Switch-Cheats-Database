@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `881BAC95C002184F` | ? | 2 | [cheats/881BAC95C002184F.txt](cheats/881BAC95C002184F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 881BAC95C002184F
 

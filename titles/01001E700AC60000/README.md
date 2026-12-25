@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `28071EC935DBB7A3` | ? | 5 | [cheats/28071EC935DBB7A3.txt](cheats/28071EC935DBB7A3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28071EC935DBB7A3
 

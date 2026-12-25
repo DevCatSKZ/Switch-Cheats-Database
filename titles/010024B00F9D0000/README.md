@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F53E00D05581144` | ? | 5 | [cheats/1F53E00D05581144.txt](cheats/1F53E00D05581144.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F53E00D05581144
 

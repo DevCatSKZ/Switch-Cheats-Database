@@ -7,7 +7,7 @@
 | `DF2D64FB63F1BD00` | 1.0.2 | 3 | [cheats/DF2D64FB63F1BD00.txt](cheats/DF2D64FB63F1BD00.txt) |
 | `5507B771E68E9DB9` | ? | 88 | [cheats/5507B771E68E9DB9.txt](cheats/5507B771E68E9DB9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DF2D64FB63F1BD00 (v1.0.2)
 

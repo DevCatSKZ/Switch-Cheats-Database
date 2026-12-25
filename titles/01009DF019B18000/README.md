@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7BFE779FAC47A755` | 1.2 | 16 | [cheats/7BFE779FAC47A755.txt](cheats/7BFE779FAC47A755.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7BFE779FAC47A755 (v1.2)
 

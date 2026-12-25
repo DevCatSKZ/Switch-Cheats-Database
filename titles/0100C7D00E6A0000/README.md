@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3873D07A0F36F124` | 1.0.2 | 19 | [cheats/3873D07A0F36F124.txt](cheats/3873D07A0F36F124.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3873D07A0F36F124 (v1.0.2)
 

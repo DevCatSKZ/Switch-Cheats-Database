@@ -7,7 +7,7 @@
 | `BE7051CB9022834A` | 1.2.0 | 3 | [cheats/BE7051CB9022834A.txt](cheats/BE7051CB9022834A.txt) |
 | `023D9CE57D7FF64B` | ? | 3 | [cheats/023D9CE57D7FF64B.txt](cheats/023D9CE57D7FF64B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BE7051CB9022834A (v1.2.0)
 

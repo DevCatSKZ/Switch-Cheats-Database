@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `82E28CE7709D9C15` | ? | 1 | [cheats/82E28CE7709D9C15.txt](cheats/82E28CE7709D9C15.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82E28CE7709D9C15
 

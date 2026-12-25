@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95C0FE19E496BA23` | ? | 6 | [cheats/95C0FE19E496BA23.txt](cheats/95C0FE19E496BA23.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95C0FE19E496BA23
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `976CB106D479D045` | ? | 5 | [cheats/976CB106D479D045.txt](cheats/976CB106D479D045.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 976CB106D479D045
 

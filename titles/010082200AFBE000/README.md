@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95F1724B8C468D93` | ? | 12 | [cheats/95F1724B8C468D93.txt](cheats/95F1724B8C468D93.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95F1724B8C468D93
 

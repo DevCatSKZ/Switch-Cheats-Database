@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B73E372B81FBA06` | 1.0.0 | 9 | [cheats/4B73E372B81FBA06.txt](cheats/4B73E372B81FBA06.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B73E372B81FBA06 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CE31F943F1E25699` | 1.0.1 | 4 | [cheats/CE31F943F1E25699.txt](cheats/CE31F943F1E25699.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE31F943F1E25699 (v1.0.1)
 

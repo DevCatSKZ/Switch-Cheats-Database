@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0006911274ED4C4E` | 1.0.4 | 2 | [cheats/0006911274ED4C4E.txt](cheats/0006911274ED4C4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0006911274ED4C4E (v1.0.4)
 

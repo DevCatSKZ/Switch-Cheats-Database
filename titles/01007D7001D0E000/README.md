@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3AD80BD8CFCB3423` | 1.0.1 | 15 | [cheats/3AD80BD8CFCB3423.txt](cheats/3AD80BD8CFCB3423.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AD80BD8CFCB3423 (v1.0.1)
 

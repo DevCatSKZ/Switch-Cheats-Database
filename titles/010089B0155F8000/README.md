@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3D95185F02E2984F` | ? | 2 | [cheats/3D95185F02E2984F.txt](cheats/3D95185F02E2984F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D95185F02E2984F
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `066442551A10FEA7` | ? | 11 | [cheats/066442551A10FEA7.txt](cheats/066442551A10FEA7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 066442551A10FEA7
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CC2E6D5B25117458` | ? | 16 | [cheats/CC2E6D5B25117458.txt](cheats/CC2E6D5B25117458.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC2E6D5B25117458
 

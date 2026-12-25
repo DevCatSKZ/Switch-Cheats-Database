@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5B863A6EFCE084B0` | 1.0.1 | 22 | [cheats/5B863A6EFCE084B0.txt](cheats/5B863A6EFCE084B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5B863A6EFCE084B0 (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `B9E42653FB44EF2B` | 1.4.0 | 100 | [cheats/B9E42653FB44EF2B.txt](cheats/B9E42653FB44EF2B.txt) |
 | `A3F25086D203D916` | 1.3.0 | 120 | [cheats/A3F25086D203D916.txt](cheats/A3F25086D203D916.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9E42653FB44EF2B (v1.4.0)
 

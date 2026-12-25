@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9889452E84C5394C` | 1.0.2 | 6 | [cheats/9889452E84C5394C.txt](cheats/9889452E84C5394C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9889452E84C5394C (v1.0.2)
 

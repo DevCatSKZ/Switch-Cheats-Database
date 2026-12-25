@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F203511733AE3449` | ? | 14 | [cheats/F203511733AE3449.txt](cheats/F203511733AE3449.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F203511733AE3449
 

@@ -8,7 +8,7 @@
 | `6A3E02D91948EC42` | ? | 50 | [cheats/6A3E02D91948EC42.txt](cheats/6A3E02D91948EC42.txt) |
 | `F48FBF0922D5424A` | ? | 25 | [cheats/F48FBF0922D5424A.txt](cheats/F48FBF0922D5424A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 59FDEC2DF3DFFE4A
 

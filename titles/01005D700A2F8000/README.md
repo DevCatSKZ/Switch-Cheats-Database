@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F6DB096BF36FB72` | 1.0.0 | 8 | [cheats/1F6DB096BF36FB72.txt](cheats/1F6DB096BF36FB72.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F6DB096BF36FB72 (v1.0.0)
 

@@ -8,7 +8,7 @@
 | `929C0BEA2BF097F7` | 1.0.0 | 38 | [cheats/929C0BEA2BF097F7.txt](cheats/929C0BEA2BF097F7.txt) |
 | `D3FA3AA21A0EB48C` | 1.0.0 | 44 | [cheats/D3FA3AA21A0EB48C.txt](cheats/D3FA3AA21A0EB48C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 26D8482BAD9998B2 (v1.7.0)
 

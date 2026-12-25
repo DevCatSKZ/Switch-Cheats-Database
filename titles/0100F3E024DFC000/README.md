@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F09FD343105D328B` | 1.1.0 | 46 | [cheats/F09FD343105D328B.txt](cheats/F09FD343105D328B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F09FD343105D328B (v1.1.0)
 

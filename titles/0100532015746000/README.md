@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `887EC8C9A74C314F` | ? | 15 | [cheats/887EC8C9A74C314F.txt](cheats/887EC8C9A74C314F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 887EC8C9A74C314F
 

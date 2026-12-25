@@ -7,7 +7,7 @@
 | `5D769ABCAD9F2743` | 1.0.1 | 32 | [cheats/5D769ABCAD9F2743.txt](cheats/5D769ABCAD9F2743.txt) |
 | `436B1120BAEFC846` | ? | 2 | [cheats/436B1120BAEFC846.txt](cheats/436B1120BAEFC846.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D769ABCAD9F2743 (v1.0.1)
 

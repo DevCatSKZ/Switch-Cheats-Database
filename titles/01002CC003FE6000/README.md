@@ -7,7 +7,7 @@
 | `13C816F2A273653C` | 1.0.6 | 9 | [cheats/13C816F2A273653C.txt](cheats/13C816F2A273653C.txt) |
 | `630DC5DE0776E6E8` | ? | 7 | [cheats/630DC5DE0776E6E8.txt](cheats/630DC5DE0776E6E8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13C816F2A273653C (v1.0.6)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5F7AF50B024D47EB` | 1.0.1 | 13 | [cheats/5F7AF50B024D47EB.txt](cheats/5F7AF50B024D47EB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F7AF50B024D47EB (v1.0.1)
 

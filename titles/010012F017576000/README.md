@@ -16,7 +16,7 @@
 | `CDDB96D4B0300900` | ? | 49 | [cheats/CDDB96D4B0300900.txt](cheats/CDDB96D4B0300900.txt) |
 | `F742686C2BBECB08` | ? | 20 | [cheats/F742686C2BBECB08.txt](cheats/F742686C2BBECB08.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 025BB989678F795C
 

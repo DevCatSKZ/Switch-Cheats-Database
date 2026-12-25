@@ -7,7 +7,7 @@
 | `7DCD7A8BB4D3DE46` | ? | 4 | [cheats/7DCD7A8BB4D3DE46.txt](cheats/7DCD7A8BB4D3DE46.txt) |
 | `B51ED813DDD61748` | ? | 2 | [cheats/B51ED813DDD61748.txt](cheats/B51ED813DDD61748.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7DCD7A8BB4D3DE46
 

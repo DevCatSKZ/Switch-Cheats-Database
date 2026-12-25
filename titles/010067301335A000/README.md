@@ -11,7 +11,7 @@
 | `3ED7AB567CB162F7` | 1.0.19 | 2 | [cheats/3ED7AB567CB162F7.txt](cheats/3ED7AB567CB162F7.txt) |
 | `EF72A8FCEDA36394` | 1.0.10 | 2 | [cheats/EF72A8FCEDA36394.txt](cheats/EF72A8FCEDA36394.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E250BE553747FF31 (v1.0.39)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8CDB26F131CAE447` | 1.0.0 | 4 | [cheats/8CDB26F131CAE447.txt](cheats/8CDB26F131CAE447.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8CDB26F131CAE447 (v1.0.0)
 

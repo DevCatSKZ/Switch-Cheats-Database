@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B8A596E19E7EB74C` | 1.0.1 | 2 | [cheats/B8A596E19E7EB74C.txt](cheats/B8A596E19E7EB74C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B8A596E19E7EB74C (v1.0.1)
 

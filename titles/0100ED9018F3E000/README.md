@@ -8,7 +8,7 @@
 | `F55824F5201DD704` | 1.0.7 | 41 | [cheats/F55824F5201DD704.txt](cheats/F55824F5201DD704.txt) |
 | `FD10D10CF6D29BAE` | 1.0.4 | 51 | [cheats/FD10D10CF6D29BAE.txt](cheats/FD10D10CF6D29BAE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C41D7979F97401A7 (v1.04)
 

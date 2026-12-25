@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0E2063003976C8B4` | 1.0.3 | 9 | [cheats/0E2063003976C8B4.txt](cheats/0E2063003976C8B4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0E2063003976C8B4 (v1.0.3)
 

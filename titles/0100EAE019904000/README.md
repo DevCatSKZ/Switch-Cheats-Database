@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `743CD6A40363900C` | 1.0.0a | 12 | [cheats/743CD6A40363900C.txt](cheats/743CD6A40363900C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 743CD6A40363900C (v1.0.0a)
 

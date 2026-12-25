@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `167EDEE127F74449` | ? | 2 | [cheats/167EDEE127F74449.txt](cheats/167EDEE127F74449.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 167EDEE127F74449
 

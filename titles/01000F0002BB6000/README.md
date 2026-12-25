@@ -11,7 +11,7 @@
 | `64771F8D1E0D6AC4` | ? | 2 | [cheats/64771F8D1E0D6AC4.txt](cheats/64771F8D1E0D6AC4.txt) |
 | `B05C886DE8291583` | ? | 2 | [cheats/B05C886DE8291583.txt](cheats/B05C886DE8291583.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9E072D97284BE2F3 (v2.1.0)
 

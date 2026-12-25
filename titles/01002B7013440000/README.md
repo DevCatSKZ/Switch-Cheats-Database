@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A19E113723E5C32E` | 1.0.2 | 2 | [cheats/A19E113723E5C32E.txt](cheats/A19E113723E5C32E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A19E113723E5C32E (v1.0.2)
 

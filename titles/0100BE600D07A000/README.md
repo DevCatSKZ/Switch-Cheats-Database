@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5DC3C46EF8C9EE48` | ? | 3 | [cheats/5DC3C46EF8C9EE48.txt](cheats/5DC3C46EF8C9EE48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5DC3C46EF8C9EE48
 

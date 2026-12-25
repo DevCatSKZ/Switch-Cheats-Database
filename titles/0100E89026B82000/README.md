@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `84CFA5CDD741D7BA` | ? | 3 | [cheats/84CFA5CDD741D7BA.txt](cheats/84CFA5CDD741D7BA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84CFA5CDD741D7BA
 

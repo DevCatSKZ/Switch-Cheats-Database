@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B0DB8A9E370B6A48` | ? | 10 | [cheats/B0DB8A9E370B6A48.txt](cheats/B0DB8A9E370B6A48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0DB8A9E370B6A48
 

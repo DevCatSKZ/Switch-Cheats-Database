@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B45218F11402B61A` | 2.1 | 44 | [cheats/B45218F11402B61A.txt](cheats/B45218F11402B61A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B45218F11402B61A (v2.1)
 

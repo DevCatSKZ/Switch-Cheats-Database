@@ -8,7 +8,7 @@
 | `8529F6BD4D1AC688` | ? | 5 | [cheats/8529F6BD4D1AC688.txt](cheats/8529F6BD4D1AC688.txt) |
 | `EB388107C2C7630A` | ? | 4 | [cheats/EB388107C2C7630A.txt](cheats/EB388107C2C7630A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A508FAE5EE5A625
 

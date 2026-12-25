@@ -7,7 +7,7 @@
 | `0EDBC12F53AEB997` | 1.0.105 | 18 | [cheats/0EDBC12F53AEB997.txt](cheats/0EDBC12F53AEB997.txt) |
 | `68CE5826B316692B` | ? | 8 | [cheats/68CE5826B316692B.txt](cheats/68CE5826B316692B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0EDBC12F53AEB997 (v1.0.105)
 

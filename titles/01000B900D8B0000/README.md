@@ -11,7 +11,7 @@
 | `BD63F1CDF679829E` | ? | 8 | [cheats/BD63F1CDF679829E.txt](cheats/BD63F1CDF679829E.txt) |
 | `DC18649D072E8743` | ? | 2 | [cheats/DC18649D072E8743.txt](cheats/DC18649D072E8743.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B56C9667B592EB4
 

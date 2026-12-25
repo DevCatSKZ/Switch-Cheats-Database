@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4AFC691C3D3C9542` | ? | 3 | [cheats/4AFC691C3D3C9542.txt](cheats/4AFC691C3D3C9542.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4AFC691C3D3C9542
 

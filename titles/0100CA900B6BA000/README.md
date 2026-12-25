@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F529FA78F576C24A` | ? | 8 | [cheats/F529FA78F576C24A.txt](cheats/F529FA78F576C24A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F529FA78F576C24A
 

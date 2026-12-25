@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F8C066A1E59D8CCE` | 1.0.0 | 41 | [cheats/F8C066A1E59D8CCE.txt](cheats/F8C066A1E59D8CCE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F8C066A1E59D8CCE (v1.0.0)
 

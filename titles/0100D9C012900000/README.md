@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D4B46056FB686A5` | ? | 11 | [cheats/2D4B46056FB686A5.txt](cheats/2D4B46056FB686A5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D4B46056FB686A5
 

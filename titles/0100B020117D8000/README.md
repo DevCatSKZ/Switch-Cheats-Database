@@ -7,7 +7,7 @@
 | `793A31892F3AD547` | ? | 22 | [cheats/793A31892F3AD547.txt](cheats/793A31892F3AD547.txt) |
 | `895B31A76EB93591` | ? | 12 | [cheats/895B31A76EB93591.txt](cheats/895B31A76EB93591.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 793A31892F3AD547
 

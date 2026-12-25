@@ -8,7 +8,7 @@
 | `085659E0252B1E4D` | ? | 4 | [cheats/085659E0252B1E4D.txt](cheats/085659E0252B1E4D.txt) |
 | `4F24119A1946C5BC` | ? | 7 | [cheats/4F24119A1946C5BC.txt](cheats/4F24119A1946C5BC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 77F3914D90E59E89 (v1.1.1)
 

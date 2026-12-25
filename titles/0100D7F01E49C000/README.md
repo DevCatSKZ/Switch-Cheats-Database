@@ -7,7 +7,7 @@
 | `85333A19D9A362C0` | ? | 7 | [cheats/85333A19D9A362C0.txt](cheats/85333A19D9A362C0.txt) |
 | `B64816774A8B47CD` | ? | 7 | [cheats/B64816774A8B47CD.txt](cheats/B64816774A8B47CD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 85333A19D9A362C0
 

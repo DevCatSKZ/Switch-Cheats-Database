@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A63DB09DC3C1B945` | 1.0.0 | 4 | [cheats/A63DB09DC3C1B945.txt](cheats/A63DB09DC3C1B945.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A63DB09DC3C1B945 (v1.0.0)
 

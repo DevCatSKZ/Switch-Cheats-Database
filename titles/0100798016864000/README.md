@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `017A93D627FD61EC` | 1.0.1 | 2 | [cheats/017A93D627FD61EC.txt](cheats/017A93D627FD61EC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 017A93D627FD61EC (v1.0.1)
 

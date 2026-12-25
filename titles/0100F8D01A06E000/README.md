@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3887EA9C5969F3E1` | ? | 8 | [cheats/3887EA9C5969F3E1.txt](cheats/3887EA9C5969F3E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3887EA9C5969F3E1
 

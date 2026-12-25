@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `079F4F1DBC05F1BC` | 1.0.2 | 3 | [cheats/079F4F1DBC05F1BC.txt](cheats/079F4F1DBC05F1BC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 079F4F1DBC05F1BC (v1.0.2)
 

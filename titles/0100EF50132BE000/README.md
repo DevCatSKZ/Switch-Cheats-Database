@@ -9,7 +9,7 @@
 | `5B3112FD2C83E1AC` | ? | 14 | [cheats/5B3112FD2C83E1AC.txt](cheats/5B3112FD2C83E1AC.txt) |
 | `816BFB8A2F5B5916` | ? | 18 | [cheats/816BFB8A2F5B5916.txt](cheats/816BFB8A2F5B5916.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA48B344ED72F24D (v1.0.7)
 

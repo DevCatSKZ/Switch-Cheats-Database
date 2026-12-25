@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6FE4E4924C8542AC` | ? | 4 | [cheats/6FE4E4924C8542AC.txt](cheats/6FE4E4924C8542AC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6FE4E4924C8542AC
 

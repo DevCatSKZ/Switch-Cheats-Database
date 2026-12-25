@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1962DDA88596D44A` | ? | 6 | [cheats/1962DDA88596D44A.txt](cheats/1962DDA88596D44A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1962DDA88596D44A
 

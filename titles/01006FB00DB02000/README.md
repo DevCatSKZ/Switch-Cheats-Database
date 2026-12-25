@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `898CB70F55C96045` | ? | 7 | [cheats/898CB70F55C96045.txt](cheats/898CB70F55C96045.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 898CB70F55C96045
 

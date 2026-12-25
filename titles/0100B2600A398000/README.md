@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F11440ABC24DEB09` | ? | 6 | [cheats/F11440ABC24DEB09.txt](cheats/F11440ABC24DEB09.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F11440ABC24DEB09
 

@@ -7,7 +7,7 @@
 | `562F197C579E7A45` | 1.0.1 | 7 | [cheats/562F197C579E7A45.txt](cheats/562F197C579E7A45.txt) |
 | `69EE3835AA82D64D` | ? | 1 | [cheats/69EE3835AA82D64D.txt](cheats/69EE3835AA82D64D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 562F197C579E7A45 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BC4E330977D29CC5` | 1.2.0 | 3 | [cheats/BC4E330977D29CC5.txt](cheats/BC4E330977D29CC5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BC4E330977D29CC5 (v1.2.0)
 

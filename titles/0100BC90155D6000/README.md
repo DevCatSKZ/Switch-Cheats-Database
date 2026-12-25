@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DE50B82CDF502241` | ? | 17 | [cheats/DE50B82CDF502241.txt](cheats/DE50B82CDF502241.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE50B82CDF502241
 

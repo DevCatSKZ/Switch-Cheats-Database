@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `622DD70E54D2084A` | ? | 6 | [cheats/622DD70E54D2084A.txt](cheats/622DD70E54D2084A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 622DD70E54D2084A
 

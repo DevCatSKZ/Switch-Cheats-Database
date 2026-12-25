@@ -8,7 +8,7 @@
 | `2CEC14B73753CF62` | ? | 4 | [cheats/2CEC14B73753CF62.txt](cheats/2CEC14B73753CF62.txt) |
 | `78680E8A35F31D50` | ? | 8 | [cheats/78680E8A35F31D50.txt](cheats/78680E8A35F31D50.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C03C9F6A862543F9 (v1.0.1)
 

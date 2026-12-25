@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `915A86B4D6A5EACD` | ? | 7 | [cheats/915A86B4D6A5EACD.txt](cheats/915A86B4D6A5EACD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 915A86B4D6A5EACD
 

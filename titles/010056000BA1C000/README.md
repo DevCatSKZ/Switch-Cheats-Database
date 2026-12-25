@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C1E79C256BDF6E41` | ? | 2 | [cheats/C1E79C256BDF6E41.txt](cheats/C1E79C256BDF6E41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C1E79C256BDF6E41
 

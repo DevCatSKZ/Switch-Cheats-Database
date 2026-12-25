@@ -8,7 +8,7 @@
 | `34595D4A89892B43` | ? | 4 | [cheats/34595D4A89892B43.txt](cheats/34595D4A89892B43.txt) |
 | `DD0B39252695D247` | ? | 4 | [cheats/DD0B39252695D247.txt](cheats/DD0B39252695D247.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 02BF2264596E6C42
 

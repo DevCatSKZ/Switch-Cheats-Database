@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `28663C90B7402063` | 1.0.1 | 6 | [cheats/28663C90B7402063.txt](cheats/28663C90B7402063.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28663C90B7402063 (v1.0.1)
 

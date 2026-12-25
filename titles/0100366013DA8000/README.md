@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `17600453F946D5B6` | ? | 2 | [cheats/17600453F946D5B6.txt](cheats/17600453F946D5B6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 17600453F946D5B6
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `29CCA88A99029547` | ? | 4 | [cheats/29CCA88A99029547.txt](cheats/29CCA88A99029547.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 29CCA88A99029547
 

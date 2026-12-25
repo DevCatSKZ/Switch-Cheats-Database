@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E26A54F785A76EE7` | 1.0.1 | 10 | [cheats/E26A54F785A76EE7.txt](cheats/E26A54F785A76EE7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E26A54F785A76EE7 (v1.0.1)
 

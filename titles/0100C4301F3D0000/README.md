@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E317EC31BC22AE88` | 1.1.1 | 5 | [cheats/E317EC31BC22AE88.txt](cheats/E317EC31BC22AE88.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E317EC31BC22AE88 (v1.1.1)
 

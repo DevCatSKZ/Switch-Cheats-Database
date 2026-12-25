@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `21610CABD4340C7F` | 1.0.0 | 5 | [cheats/21610CABD4340C7F.txt](cheats/21610CABD4340C7F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 21610CABD4340C7F (v1.0.0)
 

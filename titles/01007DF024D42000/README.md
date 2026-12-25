@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C835FB7FCBFCF8DC` | 1.0.2 | 12 | [cheats/C835FB7FCBFCF8DC.txt](cheats/C835FB7FCBFCF8DC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C835FB7FCBFCF8DC (v1.0.2)
 

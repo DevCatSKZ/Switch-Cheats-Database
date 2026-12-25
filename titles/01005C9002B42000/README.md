@@ -7,7 +7,7 @@
 | `E7C1ECA56D362EF6` | 1.0.1 | 8 | [cheats/E7C1ECA56D362EF6.txt](cheats/E7C1ECA56D362EF6.txt) |
 | `A980C9A9AA329EE2` | ? | 5 | [cheats/A980C9A9AA329EE2.txt](cheats/A980C9A9AA329EE2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E7C1ECA56D362EF6 (v1.0.1)
 

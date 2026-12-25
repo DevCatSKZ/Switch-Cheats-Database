@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `089898E9F7812443` | ? | 3 | [cheats/089898E9F7812443.txt](cheats/089898E9F7812443.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 089898E9F7812443
 

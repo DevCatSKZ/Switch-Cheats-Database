@@ -7,7 +7,7 @@
 | `116535367286904C` | ? | 10 | [cheats/116535367286904C.txt](cheats/116535367286904C.txt) |
 | `AB06B6DA4CEC6646` | ? | 10 | [cheats/AB06B6DA4CEC6646.txt](cheats/AB06B6DA4CEC6646.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 116535367286904C
 

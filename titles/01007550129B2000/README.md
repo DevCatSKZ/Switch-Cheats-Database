@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `541EC1D423BC2D40` | ? | 9 | [cheats/541EC1D423BC2D40.txt](cheats/541EC1D423BC2D40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 541EC1D423BC2D40
 

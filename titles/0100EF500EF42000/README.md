@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BAA6DB7690E723BC` | 1.0.19 | 5 | [cheats/BAA6DB7690E723BC.txt](cheats/BAA6DB7690E723BC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BAA6DB7690E723BC (v1.0.19)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CD94FCB8CC23B24A` | 1.2.0 | 1 | [cheats/CD94FCB8CC23B24A.txt](cheats/CD94FCB8CC23B24A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD94FCB8CC23B24A (v1.2.0)
 

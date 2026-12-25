@@ -14,7 +14,7 @@
 | `E8EDED95565F2F99` | ? | 9 | [cheats/E8EDED95565F2F99.txt](cheats/E8EDED95565F2F99.txt) |
 | `F73C6504D378C38B` | ? | 2 | [cheats/F73C6504D378C38B.txt](cheats/F73C6504D378C38B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0695B4CD67E6B5C2
 

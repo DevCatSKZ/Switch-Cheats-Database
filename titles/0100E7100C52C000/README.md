@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D29FA0C8B15E7842` | 1.0.0 | 8 | [cheats/D29FA0C8B15E7842.txt](cheats/D29FA0C8B15E7842.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D29FA0C8B15E7842 (v1.0.0)
 

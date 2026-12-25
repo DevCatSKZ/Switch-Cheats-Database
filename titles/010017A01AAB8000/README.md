@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0F21D514CFAAA662` | 1.0.0 | 8 | [cheats/0F21D514CFAAA662.txt](cheats/0F21D514CFAAA662.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F21D514CFAAA662 (v1.0.0)
 

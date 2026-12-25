@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D77B313E8C1C00C5` | ? | 8 | [cheats/D77B313E8C1C00C5.txt](cheats/D77B313E8C1C00C5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D77B313E8C1C00C5
 

@@ -12,7 +12,7 @@
 | `5DDEA48E8172F0A9` | ? | 20 | [cheats/5DDEA48E8172F0A9.txt](cheats/5DDEA48E8172F0A9.txt) |
 | `A2241F15842996D7` | ? | 13 | [cheats/A2241F15842996D7.txt](cheats/A2241F15842996D7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 79CD7C99F9189705 (v1.6.5)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C6EBE40F77DBCA62` | ? | 1 | [cheats/C6EBE40F77DBCA62.txt](cheats/C6EBE40F77DBCA62.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C6EBE40F77DBCA62
 

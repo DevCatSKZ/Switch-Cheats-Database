@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F89E4DFA72CF1B10` | 1.4.10 | 3 | [cheats/F89E4DFA72CF1B10.txt](cheats/F89E4DFA72CF1B10.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F89E4DFA72CF1B10 (v1.4.10)
 

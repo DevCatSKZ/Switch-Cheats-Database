@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `50ECDB66433E1D4B` | 1.0 | 2 | [cheats/50ECDB66433E1D4B.txt](cheats/50ECDB66433E1D4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 50ECDB66433E1D4B (v1.0)
 

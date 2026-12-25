@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A7643F3B7D8EE906` | 1.0.1 | 10 | [cheats/A7643F3B7D8EE906.txt](cheats/A7643F3B7D8EE906.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A7643F3B7D8EE906 (v1.0.1)
 

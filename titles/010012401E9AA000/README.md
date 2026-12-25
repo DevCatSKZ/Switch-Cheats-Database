@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F65C53E42AB68274` | 1.0.1 | 4 | [cheats/F65C53E42AB68274.txt](cheats/F65C53E42AB68274.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F65C53E42AB68274 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2A4C1E3F532C3A46` | 1.0.1 | 5 | [cheats/2A4C1E3F532C3A46.txt](cheats/2A4C1E3F532C3A46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2A4C1E3F532C3A46 (v1.0.1)
 

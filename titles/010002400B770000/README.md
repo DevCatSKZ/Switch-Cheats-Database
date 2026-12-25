@@ -7,7 +7,7 @@
 | `DA7031694C1A704F` | 1.0.5 | 29 | [cheats/DA7031694C1A704F.txt](cheats/DA7031694C1A704F.txt) |
 | `794239BA67EEAD43` | 1.0.2 | 12 | [cheats/794239BA67EEAD43.txt](cheats/794239BA67EEAD43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DA7031694C1A704F (v1.0.5)
 

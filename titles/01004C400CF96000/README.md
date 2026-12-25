@@ -8,7 +8,7 @@
 | `348F18A8850B1E15` | ? | 28 | [cheats/348F18A8850B1E15.txt](cheats/348F18A8850B1E15.txt) |
 | `A452AC23054A5E87` | ? | 34 | [cheats/A452AC23054A5E87.txt](cheats/A452AC23054A5E87.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 19AC0C2FB3AE75F1
 

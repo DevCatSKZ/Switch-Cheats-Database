@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7E25622D50D562BF` | 1.0.1 | 2 | [cheats/7E25622D50D562BF.txt](cheats/7E25622D50D562BF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7E25622D50D562BF (v1.0.1)
 

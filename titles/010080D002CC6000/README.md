@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A08736D63A033846` | 1.0.0 | 1 | [cheats/A08736D63A033846.txt](cheats/A08736D63A033846.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A08736D63A033846 (v1.0.0)
 

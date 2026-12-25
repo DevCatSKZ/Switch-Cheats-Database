@@ -7,7 +7,7 @@
 | `25C24171344C071D` | ? | 4 | [cheats/25C24171344C071D.txt](cheats/25C24171344C071D.txt) |
 | `FF4C1C4FD0D9651C` | ? | 3 | [cheats/FF4C1C4FD0D9651C.txt](cheats/FF4C1C4FD0D9651C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 25C24171344C071D
 

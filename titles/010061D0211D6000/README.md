@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B71884EF9E7AEBDF` | 1.00.5.01 | 7 | [cheats/B71884EF9E7AEBDF.txt](cheats/B71884EF9E7AEBDF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B71884EF9E7AEBDF (v1.00.5.01)
 

@@ -7,7 +7,7 @@
 | `27A4723579D81133` | 1.01 | 11 | [cheats/27A4723579D81133.txt](cheats/27A4723579D81133.txt) |
 | `6559C96F6A92504D` | 1.0.1 | 2 | [cheats/6559C96F6A92504D.txt](cheats/6559C96F6A92504D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 27A4723579D81133 (v1.01)
 

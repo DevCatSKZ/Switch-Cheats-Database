@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CDCE5BC55AB45BD2` | 1.1 | 6 | [cheats/CDCE5BC55AB45BD2.txt](cheats/CDCE5BC55AB45BD2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CDCE5BC55AB45BD2 (v1.1)
 

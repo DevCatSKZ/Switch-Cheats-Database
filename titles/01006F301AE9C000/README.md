@@ -9,7 +9,7 @@
 | `A0FE04D33C315329` | 1.0 | 5 | [cheats/A0FE04D33C315329.txt](cheats/A0FE04D33C315329.txt) |
 | `30C71B46C100EC39` | ? | 5 | [cheats/30C71B46C100EC39.txt](cheats/30C71B46C100EC39.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F50C38B64DE532F7 (v1.12)
 

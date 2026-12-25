@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `581B2B50678F2941` | ? | 4 | [cheats/581B2B50678F2941.txt](cheats/581B2B50678F2941.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 581B2B50678F2941
 

@@ -7,7 +7,7 @@
 | `A0A745DA9AE25946` | 2.2.0 | 3 | [cheats/A0A745DA9AE25946.txt](cheats/A0A745DA9AE25946.txt) |
 | `146EAADFE847C841` | ? | 2 | [cheats/146EAADFE847C841.txt](cheats/146EAADFE847C841.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A0A745DA9AE25946 (v2.2.0)
 

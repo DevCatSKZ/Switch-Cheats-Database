@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7A450848CFDEC18E` | 1.9.6 | 79 | [cheats/7A450848CFDEC18E.txt](cheats/7A450848CFDEC18E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A450848CFDEC18E (v1.9.6)
 

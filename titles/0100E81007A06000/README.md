@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C66BDC9D71DF113F` | 1.0.2 | 7 | [cheats/C66BDC9D71DF113F.txt](cheats/C66BDC9D71DF113F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C66BDC9D71DF113F (v1.0.2)
 

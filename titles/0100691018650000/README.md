@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F880175C155D7D58` | 1.0.2m | 5 | [cheats/F880175C155D7D58.txt](cheats/F880175C155D7D58.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F880175C155D7D58 (v1.0.2m)
 

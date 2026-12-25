@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `07E588DEE173734D` | 1.0.0 | 6 | [cheats/07E588DEE173734D.txt](cheats/07E588DEE173734D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 07E588DEE173734D (v1.0.0)
 

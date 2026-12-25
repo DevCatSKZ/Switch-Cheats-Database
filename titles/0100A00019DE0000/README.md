@@ -8,7 +8,7 @@
 | `B7331EA87C8C47F0` | 1.0.133082 | 6 | [cheats/B7331EA87C8C47F0.txt](cheats/B7331EA87C8C47F0.txt) |
 | `E4F736641889B26F` | 1.0.131248 | 11 | [cheats/E4F736641889B26F.txt](cheats/E4F736641889B26F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D14F5C237197144 (v1.0.137572)
 

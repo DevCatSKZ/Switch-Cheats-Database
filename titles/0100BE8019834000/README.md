@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0C08584382C0D9C8` | ? | 25 | [cheats/0C08584382C0D9C8.txt](cheats/0C08584382C0D9C8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C08584382C0D9C8
 

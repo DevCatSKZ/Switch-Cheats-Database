@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E3938FA78579C1CA` | 2.0.2 | 91 | [cheats/E3938FA78579C1CA.txt](cheats/E3938FA78579C1CA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E3938FA78579C1CA (v2.0.2)
 

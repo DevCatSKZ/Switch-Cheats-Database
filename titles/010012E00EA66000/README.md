@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D502DEF7E95E447` | 1.0.3 | 2 | [cheats/2D502DEF7E95E447.txt](cheats/2D502DEF7E95E447.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D502DEF7E95E447 (v1.0.3)
 

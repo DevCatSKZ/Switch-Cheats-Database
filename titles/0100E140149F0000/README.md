@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `140BC7B2AAEB4D43` | ? | 12 | [cheats/140BC7B2AAEB4D43.txt](cheats/140BC7B2AAEB4D43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 140BC7B2AAEB4D43
 

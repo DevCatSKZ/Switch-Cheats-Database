@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `23B711B95E9F4C78` | ? | 7 | [cheats/23B711B95E9F4C78.txt](cheats/23B711B95E9F4C78.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 23B711B95E9F4C78
 

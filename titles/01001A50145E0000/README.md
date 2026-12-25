@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `811FB7885B2D7247` | ? | 6 | [cheats/811FB7885B2D7247.txt](cheats/811FB7885B2D7247.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 811FB7885B2D7247
 

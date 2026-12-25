@@ -7,7 +7,7 @@
 | `6481D646ECF808A4` | 0.12 | 6 | [cheats/6481D646ECF808A4.txt](cheats/6481D646ECF808A4.txt) |
 | `6F71B281E947A964` | 0.12 | 6 | [cheats/6F71B281E947A964.txt](cheats/6F71B281E947A964.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6481D646ECF808A4 (v0.12)
 

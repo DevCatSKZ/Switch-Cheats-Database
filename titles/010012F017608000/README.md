@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F370608945394A0A` | 1.0.0 | 1 | [cheats/F370608945394A0A.txt](cheats/F370608945394A0A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F370608945394A0A (v1.0.0)
 

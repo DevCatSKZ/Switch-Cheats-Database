@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E5C27A92E788774D` | ? | 2 | [cheats/E5C27A92E788774D.txt](cheats/E5C27A92E788774D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E5C27A92E788774D
 

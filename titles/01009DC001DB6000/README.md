@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BA81650BEC0CBD54` | 1.0.1 | 13 | [cheats/BA81650BEC0CBD54.txt](cheats/BA81650BEC0CBD54.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BA81650BEC0CBD54 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `672682D615771C45` | ? | 5 | [cheats/672682D615771C45.txt](cheats/672682D615771C45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 672682D615771C45
 

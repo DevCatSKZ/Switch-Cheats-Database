@@ -7,7 +7,7 @@
 | `28CA9267FD93E850` | 1.0.2 | 57 | [cheats/28CA9267FD93E850.txt](cheats/28CA9267FD93E850.txt) |
 | `5B8A84D880998114` | 1.0.1 | 24 | [cheats/5B8A84D880998114.txt](cheats/5B8A84D880998114.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28CA9267FD93E850 (v1.0.2)
 

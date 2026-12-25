@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AB4C861FD0C87F47` | 1.0.2 | 2 | [cheats/AB4C861FD0C87F47.txt](cheats/AB4C861FD0C87F47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AB4C861FD0C87F47 (v1.0.2)
 

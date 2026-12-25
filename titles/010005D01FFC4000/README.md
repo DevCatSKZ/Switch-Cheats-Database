@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `53CFCCBC092FB9E7` | 1.0.3 | 1 | [cheats/53CFCCBC092FB9E7.txt](cheats/53CFCCBC092FB9E7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53CFCCBC092FB9E7 (v1.0.3)
 

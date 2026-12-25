@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1CD4CF40FC6C78B9` | 1.0.1 | 13 | [cheats/1CD4CF40FC6C78B9.txt](cheats/1CD4CF40FC6C78B9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1CD4CF40FC6C78B9 (v1.0.1)
 

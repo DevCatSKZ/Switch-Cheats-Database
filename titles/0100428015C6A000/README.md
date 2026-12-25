@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ECCA4788A949FA49` | ? | 13 | [cheats/ECCA4788A949FA49.txt](cheats/ECCA4788A949FA49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ECCA4788A949FA49
 

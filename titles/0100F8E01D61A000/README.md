@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B2BE85EDB843D95C` | 1.0.0 | 6 | [cheats/B2BE85EDB843D95C.txt](cheats/B2BE85EDB843D95C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B2BE85EDB843D95C (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `9B4979A234077441` | ? | 23 | [cheats/9B4979A234077441.txt](cheats/9B4979A234077441.txt) |
 | `AC7114153A1DA944` | ? | 17 | [cheats/AC7114153A1DA944.txt](cheats/AC7114153A1DA944.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B4979A234077441
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8AE3FAC28FFDBA0E` | ? | 5 | [cheats/8AE3FAC28FFDBA0E.txt](cheats/8AE3FAC28FFDBA0E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8AE3FAC28FFDBA0E
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F5F97F2D8A78F237` | ? | 2 | [cheats/F5F97F2D8A78F237.txt](cheats/F5F97F2D8A78F237.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F5F97F2D8A78F237
 

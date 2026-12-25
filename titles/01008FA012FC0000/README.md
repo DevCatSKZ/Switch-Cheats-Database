@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B192F49CDBC0746` | 1.0.0 | 18 | [cheats/9B192F49CDBC0746.txt](cheats/9B192F49CDBC0746.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B192F49CDBC0746 (v1.0.0)
 

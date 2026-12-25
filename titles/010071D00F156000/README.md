@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FC82339DCAA50B42` | ? | 3 | [cheats/FC82339DCAA50B42.txt](cheats/FC82339DCAA50B42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FC82339DCAA50B42
 

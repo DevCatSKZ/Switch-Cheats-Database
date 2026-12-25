@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F93698A5605676B` | 1.0.1 | 7 | [cheats/4F93698A5605676B.txt](cheats/4F93698A5605676B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F93698A5605676B (v1.0.1)
 

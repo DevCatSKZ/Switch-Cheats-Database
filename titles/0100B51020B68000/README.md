@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2A5AFA507F906AB0` | 1.0.3 | 28 | [cheats/2A5AFA507F906AB0.txt](cheats/2A5AFA507F906AB0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2A5AFA507F906AB0 (v1.0.3)
 

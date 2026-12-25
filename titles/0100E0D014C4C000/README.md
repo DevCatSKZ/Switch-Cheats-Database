@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4033E17AA065677A` | 1.0.0 | 5 | [cheats/4033E17AA065677A.txt](cheats/4033E17AA065677A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4033E17AA065677A (v1.0.0)
 

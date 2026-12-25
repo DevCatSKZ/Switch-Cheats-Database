@@ -9,7 +9,7 @@
 | `59624BD909DFDD4B` | ? | 8 | [cheats/59624BD909DFDD4B.txt](cheats/59624BD909DFDD4B.txt) |
 | `D5285C0A02FDC14C` | ? | 4 | [cheats/D5285C0A02FDC14C.txt](cheats/D5285C0A02FDC14C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE35389BEB0FF248 (v1.1.0)
 

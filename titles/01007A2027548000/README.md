@@ -9,7 +9,7 @@
 | `73FC676F184065C3` | 1.0.0 | 10 | [cheats/73FC676F184065C3.txt](cheats/73FC676F184065C3.txt) |
 | `9F413493104C21D9` | 1.0.0 | 4 | [cheats/9F413493104C21D9.txt](cheats/9F413493104C21D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E4E0E0B4D5D763C (v1.0.5)
 

@@ -7,7 +7,7 @@
 | `CA7FACAEC708311C` | 1.0.3 | 7 | [cheats/CA7FACAEC708311C.txt](cheats/CA7FACAEC708311C.txt) |
 | `789E7B6351D8C862` | ? | 1 | [cheats/789E7B6351D8C862.txt](cheats/789E7B6351D8C862.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA7FACAEC708311C (v1.0.3)
 

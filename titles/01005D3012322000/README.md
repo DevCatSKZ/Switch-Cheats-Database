@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C9FE7052AA82234C` | ? | 1 | [cheats/C9FE7052AA82234C.txt](cheats/C9FE7052AA82234C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C9FE7052AA82234C
 

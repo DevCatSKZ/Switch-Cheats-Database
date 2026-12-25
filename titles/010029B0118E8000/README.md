@@ -7,7 +7,7 @@
 | `799D1061182C1302` | 1.0.3 | 6 | [cheats/799D1061182C1302.txt](cheats/799D1061182C1302.txt) |
 | `3515E683E1D5E5A1` | ? | 18 | [cheats/3515E683E1D5E5A1.txt](cheats/3515E683E1D5E5A1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 799D1061182C1302 (v1.0.3)
 

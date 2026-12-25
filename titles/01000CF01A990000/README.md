@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `35D212B4A2BA133A` | ? | 5 | [cheats/35D212B4A2BA133A.txt](cheats/35D212B4A2BA133A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 35D212B4A2BA133A
 

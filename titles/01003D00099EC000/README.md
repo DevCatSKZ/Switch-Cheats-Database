@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32C72B0D3FDF012F` | ? | 6 | [cheats/32C72B0D3FDF012F.txt](cheats/32C72B0D3FDF012F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32C72B0D3FDF012F
 

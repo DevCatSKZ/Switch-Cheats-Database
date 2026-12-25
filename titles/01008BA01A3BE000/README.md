@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FB971E69C5ED730B` | 1.0.1 | 7 | [cheats/FB971E69C5ED730B.txt](cheats/FB971E69C5ED730B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB971E69C5ED730B (v1.0.1)
 

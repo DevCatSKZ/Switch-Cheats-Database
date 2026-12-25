@@ -7,7 +7,7 @@
 | `B0CE5CCDFF637507` | 1.0.2 | 21 | [cheats/B0CE5CCDFF637507.txt](cheats/B0CE5CCDFF637507.txt) |
 | `EB75A3490903F50D` | ? | 10 | [cheats/EB75A3490903F50D.txt](cheats/EB75A3490903F50D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0CE5CCDFF637507 (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5441813A911B7B45` | 1.1.0 | 5 | [cheats/5441813A911B7B45.txt](cheats/5441813A911B7B45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5441813A911B7B45 (v1.1.0)
 

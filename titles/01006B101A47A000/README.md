@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D1C82B352237578D` | ? | 4 | [cheats/D1C82B352237578D.txt](cheats/D1C82B352237578D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D1C82B352237578D
 

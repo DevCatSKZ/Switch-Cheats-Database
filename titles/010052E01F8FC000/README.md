@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E8D4056A658FE603` | 2.0.1 | 5 | [cheats/E8D4056A658FE603.txt](cheats/E8D4056A658FE603.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8D4056A658FE603 (v2.0.1)
 

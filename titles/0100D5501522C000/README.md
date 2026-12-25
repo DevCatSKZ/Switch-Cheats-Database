@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54E89AF3414E549A` | 1.0.0 | 100 | [cheats/54E89AF3414E549A.txt](cheats/54E89AF3414E549A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54E89AF3414E549A (v1.0.0)
 

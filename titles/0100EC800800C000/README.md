@@ -7,7 +7,7 @@
 | `295564276378B0DF` | 1.0.1 | 26 | [cheats/295564276378B0DF.txt](cheats/295564276378B0DF.txt) |
 | `577EFDFDBB7545CF` | 1.0.0 | 26 | [cheats/577EFDFDBB7545CF.txt](cheats/577EFDFDBB7545CF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 295564276378B0DF (v1.0.1)
 

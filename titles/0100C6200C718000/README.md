@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8ED19E5D6A9D71E7` | 1.0.0 | 23 | [cheats/8ED19E5D6A9D71E7.txt](cheats/8ED19E5D6A9D71E7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8ED19E5D6A9D71E7 (v1.0.0)
 

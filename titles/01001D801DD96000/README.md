@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `357203C6AFBF9CB7` | 2.0.0d | 8 | [cheats/357203C6AFBF9CB7.txt](cheats/357203C6AFBF9CB7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 357203C6AFBF9CB7 (v2.0.0d)
 

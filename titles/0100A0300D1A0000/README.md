@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `63B9577D6F33E149` | ? | 4 | [cheats/63B9577D6F33E149.txt](cheats/63B9577D6F33E149.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 63B9577D6F33E149
 

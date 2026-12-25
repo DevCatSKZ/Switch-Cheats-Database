@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D05E2FC4BED8CF5` | 1.1.0 | 3 | [cheats/2D05E2FC4BED8CF5.txt](cheats/2D05E2FC4BED8CF5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D05E2FC4BED8CF5 (v1.1.0)
 

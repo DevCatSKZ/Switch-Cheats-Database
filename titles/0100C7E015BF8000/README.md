@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `525DBBDC331F1BA3` | ? | 19 | [cheats/525DBBDC331F1BA3.txt](cheats/525DBBDC331F1BA3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 525DBBDC331F1BA3
 

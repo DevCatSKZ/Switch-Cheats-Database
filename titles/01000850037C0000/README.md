@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2EAAF5F168F363D9` | 1.0.2 | 4 | [cheats/2EAAF5F168F363D9.txt](cheats/2EAAF5F168F363D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2EAAF5F168F363D9 (v1.0.2)
 

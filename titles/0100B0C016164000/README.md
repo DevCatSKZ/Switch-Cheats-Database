@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1DDE90708AD5D6F9` | 1.0.2a | 10 | [cheats/1DDE90708AD5D6F9.txt](cheats/1DDE90708AD5D6F9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1DDE90708AD5D6F9 (v1.0.2a)
 

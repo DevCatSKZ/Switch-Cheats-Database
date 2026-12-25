@@ -8,7 +8,7 @@
 | `220AA80516734F4C` | ? | 2 | [cheats/220AA80516734F4C.txt](cheats/220AA80516734F4C.txt) |
 | `2B7C360D075F7544` | ? | 19 | [cheats/2B7C360D075F7544.txt](cheats/2B7C360D075F7544.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 04E656ECEDB75A45
 

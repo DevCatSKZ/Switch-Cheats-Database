@@ -7,7 +7,7 @@
 | `7769608A9494E5DB` | 1.0.2 | 10 | [cheats/7769608A9494E5DB.txt](cheats/7769608A9494E5DB.txt) |
 | `AAC1A3684EA9CECF` | ? | 8 | [cheats/AAC1A3684EA9CECF.txt](cheats/AAC1A3684EA9CECF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7769608A9494E5DB (v1.0.2)
 

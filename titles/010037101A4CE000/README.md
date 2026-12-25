@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `945A92FC45D08E25` | 1.30 | 4 | [cheats/945A92FC45D08E25.txt](cheats/945A92FC45D08E25.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 945A92FC45D08E25 (v1.30)
 

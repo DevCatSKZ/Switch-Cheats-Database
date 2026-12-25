@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1FF8B9516C232386` | ? | 39 | [cheats/1FF8B9516C232386.txt](cheats/1FF8B9516C232386.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1FF8B9516C232386
 

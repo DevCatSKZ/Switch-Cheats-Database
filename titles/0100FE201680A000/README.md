@@ -7,7 +7,7 @@
 | `982ACB302FBCA399` | 1.0.1 | 3 | [cheats/982ACB302FBCA399.txt](cheats/982ACB302FBCA399.txt) |
 | `89D0AA352421357D` | ? | 4 | [cheats/89D0AA352421357D.txt](cheats/89D0AA352421357D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 982ACB302FBCA399 (v1.0.1)
 

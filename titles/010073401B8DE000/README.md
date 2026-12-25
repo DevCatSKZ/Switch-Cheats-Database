@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95EEB05346887CC6` | ? | 8 | [cheats/95EEB05346887CC6.txt](cheats/95EEB05346887CC6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95EEB05346887CC6
 

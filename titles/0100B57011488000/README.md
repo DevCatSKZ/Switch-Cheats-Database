@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C920E632A1B1160F` | 1.0.4 | 5 | [cheats/C920E632A1B1160F.txt](cheats/C920E632A1B1160F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C920E632A1B1160F (v1.0.4)
 

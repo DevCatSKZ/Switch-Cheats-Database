@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `264BB3F6D92FCFBB` | 1.0.1 | 8 | [cheats/264BB3F6D92FCFBB.txt](cheats/264BB3F6D92FCFBB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 264BB3F6D92FCFBB (v1.0.1)
 

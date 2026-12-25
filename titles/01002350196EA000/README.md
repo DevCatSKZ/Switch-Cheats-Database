@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6064A722673D68EF` | ? | 6 | [cheats/6064A722673D68EF.txt](cheats/6064A722673D68EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6064A722673D68EF
 

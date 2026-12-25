@@ -9,7 +9,7 @@
 | `9CF2AF5B7FD156BC` | 1.0.0 | 11 | [cheats/9CF2AF5B7FD156BC.txt](cheats/9CF2AF5B7FD156BC.txt) |
 | `14F313FD9D44962C` | ? | 6 | [cheats/14F313FD9D44962C.txt](cheats/14F313FD9D44962C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5E85F631BFA6930E (v1.0.7)
 

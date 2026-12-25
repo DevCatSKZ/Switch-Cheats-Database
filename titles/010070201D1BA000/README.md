@@ -8,7 +8,7 @@
 | `D088A85603A66130` | ? | 2 | [cheats/D088A85603A66130.txt](cheats/D088A85603A66130.txt) |
 | `E3BB082EF716D913` | ? | 4 | [cheats/E3BB082EF716D913.txt](cheats/E3BB082EF716D913.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82349360C21DD101 (v1.2.1)
 

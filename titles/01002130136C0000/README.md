@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F780A21406F4AA4E` | ? | 16 | [cheats/F780A21406F4AA4E.txt](cheats/F780A21406F4AA4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F780A21406F4AA4E
 

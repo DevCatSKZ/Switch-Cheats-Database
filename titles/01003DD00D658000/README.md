@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32FC35DF1C50E1F1` | 1.14.0 | 7 | [cheats/32FC35DF1C50E1F1.txt](cheats/32FC35DF1C50E1F1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32FC35DF1C50E1F1 (v1.14.0)
 

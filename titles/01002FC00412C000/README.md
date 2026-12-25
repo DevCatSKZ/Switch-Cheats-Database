@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `23DE09333E8A3EE2` | ? | 90 | [cheats/23DE09333E8A3EE2.txt](cheats/23DE09333E8A3EE2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 23DE09333E8A3EE2
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4CB1DC253D230B2C` | ? | 4 | [cheats/4CB1DC253D230B2C.txt](cheats/4CB1DC253D230B2C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4CB1DC253D230B2C
 

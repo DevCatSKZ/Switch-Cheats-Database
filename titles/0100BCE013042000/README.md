@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E54049229AB01648` | 1.0.0 | 14 | [cheats/E54049229AB01648.txt](cheats/E54049229AB01648.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E54049229AB01648 (v1.0.0)
 

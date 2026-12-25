@@ -8,7 +8,7 @@
 | `89075DA1DE1945C9` | ? | 38 | [cheats/89075DA1DE1945C9.txt](cheats/89075DA1DE1945C9.txt) |
 | `E0D8FB949ED755BB` | ? | 4 | [cheats/E0D8FB949ED755BB.txt](cheats/E0D8FB949ED755BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A40B29138017EE8
 

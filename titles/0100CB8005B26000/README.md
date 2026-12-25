@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `619D3570BF6B9B7B` | ? | 5 | [cheats/619D3570BF6B9B7B.txt](cheats/619D3570BF6B9B7B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 619D3570BF6B9B7B
 

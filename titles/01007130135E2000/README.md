@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `70A49340A64D574B` | ? | 1 | [cheats/70A49340A64D574B.txt](cheats/70A49340A64D574B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 70A49340A64D574B
 

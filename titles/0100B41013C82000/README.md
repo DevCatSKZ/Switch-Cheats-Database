@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9346D69ABD4CC24B` | 1.0.7 | 16 | [cheats/9346D69ABD4CC24B.txt](cheats/9346D69ABD4CC24B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9346D69ABD4CC24B (v1.0.7)
 

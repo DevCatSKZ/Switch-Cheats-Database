@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2FBE522F4DBAD51E` | 1.0.2 | 3 | [cheats/2FBE522F4DBAD51E.txt](cheats/2FBE522F4DBAD51E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2FBE522F4DBAD51E (v1.0.2)
 

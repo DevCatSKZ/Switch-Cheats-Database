@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A853D6A12B29F4E8` | ? | 5 | [cheats/A853D6A12B29F4E8.txt](cheats/A853D6A12B29F4E8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A853D6A12B29F4E8
 

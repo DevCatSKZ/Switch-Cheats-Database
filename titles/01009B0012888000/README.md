@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1F0D0B00618A9A4B` | ? | 4 | [cheats/1F0D0B00618A9A4B.txt](cheats/1F0D0B00618A9A4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F0D0B00618A9A4B
 

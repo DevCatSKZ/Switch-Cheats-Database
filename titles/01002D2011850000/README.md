@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6DA1D223E4557E3D` | 1.0.0 | 7 | [cheats/6DA1D223E4557E3D.txt](cheats/6DA1D223E4557E3D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6DA1D223E4557E3D (v1.0.0)
 

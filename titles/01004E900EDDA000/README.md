@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E67D4F728F112046` | ? | 5 | [cheats/E67D4F728F112046.txt](cheats/E67D4F728F112046.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E67D4F728F112046
 

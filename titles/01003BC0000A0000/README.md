@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1729DD426870976B` | ? | 5 | [cheats/1729DD426870976B.txt](cheats/1729DD426870976B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1729DD426870976B
 

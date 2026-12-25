@@ -7,7 +7,7 @@
 | `C1FFA39D6BEDCE46` | 1.1.0 | 4 | [cheats/C1FFA39D6BEDCE46.txt](cheats/C1FFA39D6BEDCE46.txt) |
 | `E33E4CD60710AC4D` | 1.0.2 | 4 | [cheats/E33E4CD60710AC4D.txt](cheats/E33E4CD60710AC4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C1FFA39D6BEDCE46 (v1.1.0)
 

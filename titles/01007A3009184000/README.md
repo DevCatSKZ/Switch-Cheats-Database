@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `928EFE2954F68055` | 1.0.0 | 108 | [cheats/928EFE2954F68055.txt](cheats/928EFE2954F68055.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 928EFE2954F68055 (v1.0.0)
 

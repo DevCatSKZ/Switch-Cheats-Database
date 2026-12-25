@@ -7,7 +7,7 @@
 | `C55F6B8AEFA54324` | 1.0.3 | 46 | [cheats/C55F6B8AEFA54324.txt](cheats/C55F6B8AEFA54324.txt) |
 | `E5816E16CC5D72A5` | ? | 9 | [cheats/E5816E16CC5D72A5.txt](cheats/E5816E16CC5D72A5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C55F6B8AEFA54324 (v1.0.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C26E93197DEB4004` | 1.0.0 | 7 | [cheats/C26E93197DEB4004.txt](cheats/C26E93197DEB4004.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C26E93197DEB4004 (v1.0.0)
 

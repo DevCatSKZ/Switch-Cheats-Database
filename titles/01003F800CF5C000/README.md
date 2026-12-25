@@ -7,7 +7,7 @@
 | `6535310591F44DA1` | ? | 8 | [cheats/6535310591F44DA1.txt](cheats/6535310591F44DA1.txt) |
 | `C6D310A3669A5742` | ? | 3 | [cheats/C6D310A3669A5742.txt](cheats/C6D310A3669A5742.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6535310591F44DA1
 

@@ -8,7 +8,7 @@
 | `DEB6B520BB1E0352` | ? | 30 | [cheats/DEB6B520BB1E0352.txt](cheats/DEB6B520BB1E0352.txt) |
 | `ED2C2056AF00B1C7` | ? | 8 | [cheats/ED2C2056AF00B1C7.txt](cheats/ED2C2056AF00B1C7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2CDB9B9D70010E88 (v1.0.1)
 

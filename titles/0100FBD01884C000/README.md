@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B448BDC132E733EA` | ? | 23 | [cheats/B448BDC132E733EA.txt](cheats/B448BDC132E733EA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B448BDC132E733EA
 

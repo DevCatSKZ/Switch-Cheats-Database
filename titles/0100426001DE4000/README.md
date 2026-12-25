@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A7015107CF210C4C` | ? | 3 | [cheats/A7015107CF210C4C.txt](cheats/A7015107CF210C4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A7015107CF210C4C
 

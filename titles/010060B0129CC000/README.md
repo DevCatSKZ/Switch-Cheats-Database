@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A57EC49B5438344` | 1.0.0 | 5 | [cheats/6A57EC49B5438344.txt](cheats/6A57EC49B5438344.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A57EC49B5438344 (v1.0.0)
 

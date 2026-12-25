@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C357055026D9706E` | 1.0.0 | 2 | [cheats/C357055026D9706E.txt](cheats/C357055026D9706E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C357055026D9706E (v1.0.0)
 

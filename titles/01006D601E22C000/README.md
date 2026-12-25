@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89EBCBB6084CDF41` | 1.0 | 7 | [cheats/89EBCBB6084CDF41.txt](cheats/89EBCBB6084CDF41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89EBCBB6084CDF41 (v1.0)
 

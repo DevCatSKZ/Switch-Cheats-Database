@@ -9,7 +9,7 @@
 | `82BCE946568DD041` | ? | 5 | [cheats/82BCE946568DD041.txt](cheats/82BCE946568DD041.txt) |
 | `CD6B72795A650749` | ? | 7 | [cheats/CD6B72795A650749.txt](cheats/CD6B72795A650749.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5814A3099A30B54A (v1.1.0)
 

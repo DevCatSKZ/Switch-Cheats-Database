@@ -7,7 +7,7 @@
 | `217C9ECF258C0312` | 1.0.6 | 85 | [cheats/217C9ECF258C0312.txt](cheats/217C9ECF258C0312.txt) |
 | `2FD5846E250C61CE` | ? | 74 | [cheats/2FD5846E250C61CE.txt](cheats/2FD5846E250C61CE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 217C9ECF258C0312 (v1.0.6)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2B839A3905710D48` | ? | 4 | [cheats/2B839A3905710D48.txt](cheats/2B839A3905710D48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2B839A3905710D48
 

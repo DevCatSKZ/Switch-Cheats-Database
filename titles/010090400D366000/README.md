@@ -8,7 +8,7 @@
 | `3C58651F0107FBE1` | ? | 31 | [cheats/3C58651F0107FBE1.txt](cheats/3C58651F0107FBE1.txt) |
 | `99A367D031056E1F` | ? | 18 | [cheats/99A367D031056E1F.txt](cheats/99A367D031056E1F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A0C6C2D22DEA7933 (v1.0.5)
 

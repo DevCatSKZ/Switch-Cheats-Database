@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A68D66C915322E4F` | ? | 4 | [cheats/A68D66C915322E4F.txt](cheats/A68D66C915322E4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A68D66C915322E4F
 

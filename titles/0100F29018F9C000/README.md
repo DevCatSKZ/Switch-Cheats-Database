@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E5E5BD4A33BC647` | 2.0.17 | 8 | [cheats/8E5E5BD4A33BC647.txt](cheats/8E5E5BD4A33BC647.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E5E5BD4A33BC647 (v2.0.17)
 

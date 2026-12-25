@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E3D0BA009ED53707` | 1.0.1 | 2 | [cheats/E3D0BA009ED53707.txt](cheats/E3D0BA009ED53707.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E3D0BA009ED53707 (v1.0.1)
 

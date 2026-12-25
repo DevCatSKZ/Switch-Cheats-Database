@@ -10,7 +10,7 @@
 | `C7D5D3AFB3B946B5` | ? | 11 | [cheats/C7D5D3AFB3B946B5.txt](cheats/C7D5D3AFB3B946B5.txt) |
 | `FA0DF26D18A712FD` | ? | 3 | [cheats/FA0DF26D18A712FD.txt](cheats/FA0DF26D18A712FD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82BF132698A09A49 (v1.0.6)
 

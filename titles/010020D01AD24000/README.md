@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E2796CCEFB617CB` | 1.0.2 | 4 | [cheats/3E2796CCEFB617CB.txt](cheats/3E2796CCEFB617CB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E2796CCEFB617CB (v1.0.2)
 

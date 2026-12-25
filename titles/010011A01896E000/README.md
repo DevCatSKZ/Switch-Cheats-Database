@@ -7,7 +7,7 @@
 | `D3D25DD7BA30C7F0` | 1.0.2 | 12 | [cheats/D3D25DD7BA30C7F0.txt](cheats/D3D25DD7BA30C7F0.txt) |
 | `515D1ACE582780FB` | ? | 20 | [cheats/515D1ACE582780FB.txt](cheats/515D1ACE582780FB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3D25DD7BA30C7F0 (v1.0.2)
 

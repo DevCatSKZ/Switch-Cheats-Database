@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6B1A71C6E7329803` | ? | 3 | [cheats/6B1A71C6E7329803.txt](cheats/6B1A71C6E7329803.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B1A71C6E7329803
 

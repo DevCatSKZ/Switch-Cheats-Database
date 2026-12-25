@@ -7,7 +7,7 @@
 | `FAD1AF4EDC6DB267` | 1.0.6 | 95 | [cheats/FAD1AF4EDC6DB267.txt](cheats/FAD1AF4EDC6DB267.txt) |
 | `2D31515A27C3ECEC` | ? | 4 | [cheats/2D31515A27C3ECEC.txt](cheats/2D31515A27C3ECEC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FAD1AF4EDC6DB267 (v1.0.6)
 

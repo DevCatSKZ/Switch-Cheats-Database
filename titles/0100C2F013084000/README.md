@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D0FCD671804C1B42` | ? | 1 | [cheats/D0FCD671804C1B42.txt](cheats/D0FCD671804C1B42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D0FCD671804C1B42
 

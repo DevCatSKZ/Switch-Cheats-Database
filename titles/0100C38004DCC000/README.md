@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2EF0F322F3A40E7D` | ? | 3 | [cheats/2EF0F322F3A40E7D.txt](cheats/2EF0F322F3A40E7D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2EF0F322F3A40E7D
 

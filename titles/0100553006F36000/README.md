@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `38C57174E8CB6A34` | ? | 3 | [cheats/38C57174E8CB6A34.txt](cheats/38C57174E8CB6A34.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38C57174E8CB6A34
 

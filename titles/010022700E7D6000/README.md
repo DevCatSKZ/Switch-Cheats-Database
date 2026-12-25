@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CE59C773211A1A49` | 1.0.0 | 2 | [cheats/CE59C773211A1A49.txt](cheats/CE59C773211A1A49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE59C773211A1A49 (v1.0.0)
 

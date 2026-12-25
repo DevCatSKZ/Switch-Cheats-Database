@@ -7,7 +7,7 @@
 | `ABBA41088700B6DE` | ? | 14 | [cheats/ABBA41088700B6DE.txt](cheats/ABBA41088700B6DE.txt) |
 | `E33E6767E0D727FA` | ? | 36 | [cheats/E33E6767E0D727FA.txt](cheats/E33E6767E0D727FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ABBA41088700B6DE
 

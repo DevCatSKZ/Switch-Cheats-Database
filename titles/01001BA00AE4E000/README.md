@@ -7,7 +7,7 @@
 | `352D01C0D629B74F` | ? | 2 | [cheats/352D01C0D629B74F.txt](cheats/352D01C0D629B74F.txt) |
 | `45E162B5385DC449` | ? | 3 | [cheats/45E162B5385DC449.txt](cheats/45E162B5385DC449.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 352D01C0D629B74F
 

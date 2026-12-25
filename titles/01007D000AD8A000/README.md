@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A8D1F8391E7D4D31` | 1.0.0 | 13 | [cheats/A8D1F8391E7D4D31.txt](cheats/A8D1F8391E7D4D31.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A8D1F8391E7D4D31 (v1.0.0)
 

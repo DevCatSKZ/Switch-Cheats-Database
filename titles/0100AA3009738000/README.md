@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C317CAF34F49A74B` | ? | 4 | [cheats/C317CAF34F49A74B.txt](cheats/C317CAF34F49A74B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C317CAF34F49A74B
 

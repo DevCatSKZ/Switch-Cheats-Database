@@ -10,7 +10,7 @@
 | `2A979C3FDF717642` | 1.1.0 | 7 | [cheats/2A979C3FDF717642.txt](cheats/2A979C3FDF717642.txt) |
 | `D8E60563C302AA41` | ? | 8 | [cheats/D8E60563C302AA41.txt](cheats/D8E60563C302AA41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB6206B43C698A4B (v1.8.0)
 

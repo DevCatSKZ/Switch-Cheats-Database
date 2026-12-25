@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A86FEFBE2A227A0A` | 1.0.0 | 18 | [cheats/A86FEFBE2A227A0A.txt](cheats/A86FEFBE2A227A0A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A86FEFBE2A227A0A (v1.0.0)
 

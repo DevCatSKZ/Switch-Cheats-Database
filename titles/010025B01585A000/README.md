@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B7115DE9A751F050` | 1.2.1 | 5 | [cheats/B7115DE9A751F050.txt](cheats/B7115DE9A751F050.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B7115DE9A751F050 (v1.2.1)
 

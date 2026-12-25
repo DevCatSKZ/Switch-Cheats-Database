@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `76A489F3BD3642FA` | 2.0.1 | 11 | [cheats/76A489F3BD3642FA.txt](cheats/76A489F3BD3642FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 76A489F3BD3642FA (v2.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FA25FB5B096F956F` | 1.0.2 | 4 | [cheats/FA25FB5B096F956F.txt](cheats/FA25FB5B096F956F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA25FB5B096F956F (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FF82E119649917BF` | 1.0.2 | 5 | [cheats/FF82E119649917BF.txt](cheats/FF82E119649917BF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FF82E119649917BF (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7C94BABBDDF3D243` | ? | 1 | [cheats/7C94BABBDDF3D243.txt](cheats/7C94BABBDDF3D243.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C94BABBDDF3D243
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `302704F1B073434D` | 1.1.0 | 12 | [cheats/302704F1B073434D.txt](cheats/302704F1B073434D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 302704F1B073434D (v1.1.0)
 

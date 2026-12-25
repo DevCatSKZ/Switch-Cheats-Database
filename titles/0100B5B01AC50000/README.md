@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AFE27BDB9B2BE2CE` | 1.0.14 | 8 | [cheats/AFE27BDB9B2BE2CE.txt](cheats/AFE27BDB9B2BE2CE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AFE27BDB9B2BE2CE (v1.0.14)
 

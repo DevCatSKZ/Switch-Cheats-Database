@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E64099A8449C88F0` | 0.3.0.29423 | 29 | [cheats/E64099A8449C88F0.txt](cheats/E64099A8449C88F0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E64099A8449C88F0 (v0.3.0.29423)
 

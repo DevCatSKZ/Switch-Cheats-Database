@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E2B4D4BD9BE1740D` | 1.0.1 | 4 | [cheats/E2B4D4BD9BE1740D.txt](cheats/E2B4D4BD9BE1740D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E2B4D4BD9BE1740D (v1.0.1)
 

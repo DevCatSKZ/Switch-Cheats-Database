@@ -8,7 +8,7 @@
 | `1D69F09FC684A7D1` | 1.0.4 | 12 | [cheats/1D69F09FC684A7D1.txt](cheats/1D69F09FC684A7D1.txt) |
 | `D8AEEEB4E7F1AB63` | 1.0.2 | 52 | [cheats/D8AEEEB4E7F1AB63.txt](cheats/D8AEEEB4E7F1AB63.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D29E899E84E1854 (v1.0.5)
 

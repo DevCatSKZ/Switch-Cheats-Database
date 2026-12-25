@@ -7,7 +7,7 @@
 | `D5184DADFB82B39C` | 1.0.3 | 7 | [cheats/D5184DADFB82B39C.txt](cheats/D5184DADFB82B39C.txt) |
 | `5CC7A76ED820CF4C` | ? | 7 | [cheats/5CC7A76ED820CF4C.txt](cheats/5CC7A76ED820CF4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D5184DADFB82B39C (v1.0.3)
 

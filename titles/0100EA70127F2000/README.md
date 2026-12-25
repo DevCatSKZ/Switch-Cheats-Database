@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7A13A0E5D4CB8E47` | ? | 3 | [cheats/7A13A0E5D4CB8E47.txt](cheats/7A13A0E5D4CB8E47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A13A0E5D4CB8E47
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `533706AAC25C8E69` | 1.0.1 | 42 | [cheats/533706AAC25C8E69.txt](cheats/533706AAC25C8E69.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 533706AAC25C8E69 (v1.0.1)
 

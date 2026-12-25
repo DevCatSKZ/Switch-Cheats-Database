@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F000171741236440` | ? | 4 | [cheats/F000171741236440.txt](cheats/F000171741236440.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F000171741236440
 

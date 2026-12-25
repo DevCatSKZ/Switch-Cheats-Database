@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ECF24A58A58EFC40` | 1.0.0 | 8 | [cheats/ECF24A58A58EFC40.txt](cheats/ECF24A58A58EFC40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ECF24A58A58EFC40 (v1.0.0)
 

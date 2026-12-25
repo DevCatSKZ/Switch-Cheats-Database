@@ -7,7 +7,7 @@
 | `1F7E1CEF42EE2E07` | 1.4.9 | 8 | [cheats/1F7E1CEF42EE2E07.txt](cheats/1F7E1CEF42EE2E07.txt) |
 | `CC12017484472511` | 1.4.9 | 11 | [cheats/CC12017484472511.txt](cheats/CC12017484472511.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F7E1CEF42EE2E07 (v1.4.9)
 

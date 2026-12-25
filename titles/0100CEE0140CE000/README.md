@@ -7,7 +7,7 @@
 | `17CEF19E3899E814` | ? | 2 | [cheats/17CEF19E3899E814.txt](cheats/17CEF19E3899E814.txt) |
 | `4B9F056D355024CC` | ? | 13 | [cheats/4B9F056D355024CC.txt](cheats/4B9F056D355024CC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 17CEF19E3899E814
 

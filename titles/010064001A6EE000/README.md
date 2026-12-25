@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `38B7A8F05F3D31BB` | 1.1.7 | 5 | [cheats/38B7A8F05F3D31BB.txt](cheats/38B7A8F05F3D31BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38B7A8F05F3D31BB (v1.1.7)
 

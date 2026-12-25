@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `75C0383EC4773F49` | ? | 5 | [cheats/75C0383EC4773F49.txt](cheats/75C0383EC4773F49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 75C0383EC4773F49
 

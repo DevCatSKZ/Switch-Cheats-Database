@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D4801982FD785F42` | ? | 3 | [cheats/D4801982FD785F42.txt](cheats/D4801982FD785F42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D4801982FD785F42
 

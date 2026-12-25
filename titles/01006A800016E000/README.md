@@ -23,7 +23,7 @@
 | `D45361E905C9E3C1` | ? | 12 | [cheats/D45361E905C9E3C1.txt](cheats/D45361E905C9E3C1.txt) |
 | `FD471EB458C915E7` | ? | 4 | [cheats/FD471EB458C915E7.txt](cheats/FD471EB458C915E7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 730C2141EEBF9885 (v13.0.3)
 

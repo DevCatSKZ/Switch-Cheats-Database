@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `43C02489330D1AD1` | 1.0 | 4 | [cheats/43C02489330D1AD1.txt](cheats/43C02489330D1AD1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43C02489330D1AD1 (v1.0)
 

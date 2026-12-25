@@ -7,7 +7,7 @@
 | `3BEC0EF7B2DFA80D` | 1.0.1 | 4 | [cheats/3BEC0EF7B2DFA80D.txt](cheats/3BEC0EF7B2DFA80D.txt) |
 | `5D8A35B1528D9BEC` | ? | 4 | [cheats/5D8A35B1528D9BEC.txt](cheats/5D8A35B1528D9BEC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3BEC0EF7B2DFA80D (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `29CE3C79D6826F72` | 1.0.0 | 8 | [cheats/29CE3C79D6826F72.txt](cheats/29CE3C79D6826F72.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 29CE3C79D6826F72 (v1.0.0)
 

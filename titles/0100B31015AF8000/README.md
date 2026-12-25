@@ -7,7 +7,7 @@
 | `0D20B5FF11828346` | 1.1.6a | 12 | [cheats/0D20B5FF11828346.txt](cheats/0D20B5FF11828346.txt) |
 | `469507DFA61AF848` | ? | 7 | [cheats/469507DFA61AF848.txt](cheats/469507DFA61AF848.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0D20B5FF11828346 (v1.1.6a)
 

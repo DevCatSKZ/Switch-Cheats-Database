@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89DDB76DC0CCA744` | 1.0.0 | 4 | [cheats/89DDB76DC0CCA744.txt](cheats/89DDB76DC0CCA744.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89DDB76DC0CCA744 (v1.0.0)
 

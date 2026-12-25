@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C19F934FA13E7503` | 1.0.0 | 19 | [cheats/C19F934FA13E7503.txt](cheats/C19F934FA13E7503.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C19F934FA13E7503 (v1.0.0)
 

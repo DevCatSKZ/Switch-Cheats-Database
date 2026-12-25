@@ -9,7 +9,7 @@
 | `95FA701F6A1F1409` | ? | 8 | [cheats/95FA701F6A1F1409.txt](cheats/95FA701F6A1F1409.txt) |
 | `C56FA2C9627A26CF` | ? | 93 | [cheats/C56FA2C9627A26CF.txt](cheats/C56FA2C9627A26CF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE14D183190A44D2 (v1.22)
 

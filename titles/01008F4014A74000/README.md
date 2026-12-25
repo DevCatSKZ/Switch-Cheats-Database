@@ -7,7 +7,7 @@
 | `B7FF059E225348DF` | ? | 9 | [cheats/B7FF059E225348DF.txt](cheats/B7FF059E225348DF.txt) |
 | `BA30581E9C9E6C3B` | ? | 144 | [cheats/BA30581E9C9E6C3B.txt](cheats/BA30581E9C9E6C3B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B7FF059E225348DF
 

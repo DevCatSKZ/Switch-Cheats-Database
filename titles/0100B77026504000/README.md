@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `01D6756CBD246988` | 1.0.0 | 5 | [cheats/01D6756CBD246988.txt](cheats/01D6756CBD246988.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 01D6756CBD246988 (v1.0.0)
 

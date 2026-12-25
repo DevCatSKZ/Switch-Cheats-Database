@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E148A730C3F49770` | 1.0.2 | 12 | [cheats/E148A730C3F49770.txt](cheats/E148A730C3F49770.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E148A730C3F49770 (v1.0.2)
 

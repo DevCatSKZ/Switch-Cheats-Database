@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `07C3F500203A719B` | 1.0.0 | 8 | [cheats/07C3F500203A719B.txt](cheats/07C3F500203A719B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 07C3F500203A719B (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0B3B48A6D1FA1FA0` | 1.0.0 | 13 | [cheats/0B3B48A6D1FA1FA0.txt](cheats/0B3B48A6D1FA1FA0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B3B48A6D1FA1FA0 (v1.0.0)
 

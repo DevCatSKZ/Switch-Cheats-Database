@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0BCB64748910A69D` | 1.0.1 | 7 | [cheats/0BCB64748910A69D.txt](cheats/0BCB64748910A69D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0BCB64748910A69D (v1.0.1)
 

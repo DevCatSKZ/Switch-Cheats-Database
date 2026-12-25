@@ -7,7 +7,7 @@
 | `5DB69691DDC47B45` | ? | 8 | [cheats/5DB69691DDC47B45.txt](cheats/5DB69691DDC47B45.txt) |
 | `CFD9AB668979EA45` | ? | 6 | [cheats/CFD9AB668979EA45.txt](cheats/CFD9AB668979EA45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5DB69691DDC47B45
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `868B309B1918024C` | 1.1.1 | 4 | [cheats/868B309B1918024C.txt](cheats/868B309B1918024C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 868B309B1918024C (v1.1.1)
 

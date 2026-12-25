@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EE8FF8AB280B735F` | 1.0.0 | 4 | [cheats/EE8FF8AB280B735F.txt](cheats/EE8FF8AB280B735F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE8FF8AB280B735F (v1.0.0)
 

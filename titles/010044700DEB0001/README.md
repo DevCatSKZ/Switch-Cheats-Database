@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3DEF0E36AA8C6592` | 1.0.1 | 22 | [cheats/3DEF0E36AA8C6592.txt](cheats/3DEF0E36AA8C6592.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3DEF0E36AA8C6592 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0A547E79E76C8849` | ? | 2 | [cheats/0A547E79E76C8849.txt](cheats/0A547E79E76C8849.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A547E79E76C8849
 

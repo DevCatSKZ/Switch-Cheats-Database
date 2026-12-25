@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5CE73A6B3E1732A9` | 3.0.2 | 12 | [cheats/5CE73A6B3E1732A9.txt](cheats/5CE73A6B3E1732A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5CE73A6B3E1732A9 (v3.0.2)
 

@@ -7,7 +7,7 @@
 | `4EEA2970DF38ECE1` | 1.0.3 | 13 | [cheats/4EEA2970DF38ECE1.txt](cheats/4EEA2970DF38ECE1.txt) |
 | `BBFD41DF5BA37D79` | ? | 12 | [cheats/BBFD41DF5BA37D79.txt](cheats/BBFD41DF5BA37D79.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4EEA2970DF38ECE1 (v1.0.3)
 

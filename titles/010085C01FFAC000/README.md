@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B2B452A95C2BC712` | 1.0.0 | 5 | [cheats/B2B452A95C2BC712.txt](cheats/B2B452A95C2BC712.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B2B452A95C2BC712 (v1.0.0)
 

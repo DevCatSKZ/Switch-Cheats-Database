@@ -8,7 +8,7 @@
 | `A3BCE5521B979943` | ? | 13 | [cheats/A3BCE5521B979943.txt](cheats/A3BCE5521B979943.txt) |
 | `CB248EFC0E80B579` | ? | 2 | [cheats/CB248EFC0E80B579.txt](cheats/CB248EFC0E80B579.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2F3FCA7B168909B9
 

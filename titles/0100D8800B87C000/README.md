@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9C010911589C624F` | 1.0.3.37670 | 3 | [cheats/9C010911589C624F.txt](cheats/9C010911589C624F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C010911589C624F (v1.0.3.37670)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `27EFBB8FA331C148` | 1.0.0 | 4 | [cheats/27EFBB8FA331C148.txt](cheats/27EFBB8FA331C148.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 27EFBB8FA331C148 (v1.0.0)
 

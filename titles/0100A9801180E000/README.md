@@ -8,7 +8,7 @@
 | `3DDC1E43A0C36D40` | ? | 5 | [cheats/3DDC1E43A0C36D40.txt](cheats/3DDC1E43A0C36D40.txt) |
 | `912318946167DC48` | ? | 5 | [cheats/912318946167DC48.txt](cheats/912318946167DC48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0ADB498E82BC644 (v1.0.2)
 

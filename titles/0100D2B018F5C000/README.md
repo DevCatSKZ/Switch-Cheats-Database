@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4595B6741B93ED55` | ? | 10 | [cheats/4595B6741B93ED55.txt](cheats/4595B6741B93ED55.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4595B6741B93ED55
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A83BDDAB8194FF40` | ? | 23 | [cheats/A83BDDAB8194FF40.txt](cheats/A83BDDAB8194FF40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A83BDDAB8194FF40
 

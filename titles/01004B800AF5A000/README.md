@@ -8,7 +8,7 @@
 | `7F601C10C52ECF17` | ? | 6 | [cheats/7F601C10C52ECF17.txt](cheats/7F601C10C52ECF17.txt) |
 | `B98E9D18B061B2F0` | ? | 8 | [cheats/B98E9D18B061B2F0.txt](cheats/B98E9D18B061B2F0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82DECA0A867052BF (v1.1.1)
 

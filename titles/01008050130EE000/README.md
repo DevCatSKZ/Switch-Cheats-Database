@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B14BBCEE9DDE7CB` | ? | 5 | [cheats/3B14BBCEE9DDE7CB.txt](cheats/3B14BBCEE9DDE7CB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B14BBCEE9DDE7CB
 

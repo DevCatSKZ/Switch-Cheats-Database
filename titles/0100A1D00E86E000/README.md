@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9CD9F2F0034FDE6B` | ? | 11 | [cheats/9CD9F2F0034FDE6B.txt](cheats/9CD9F2F0034FDE6B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9CD9F2F0034FDE6B
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F4C0CBC58671D714` | 1.0.1 | 6 | [cheats/F4C0CBC58671D714.txt](cheats/F4C0CBC58671D714.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F4C0CBC58671D714 (v1.0.1)
 

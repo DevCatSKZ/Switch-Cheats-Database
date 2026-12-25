@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A27AFF8558D58D57` | 1.0.2 | 7 | [cheats/A27AFF8558D58D57.txt](cheats/A27AFF8558D58D57.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A27AFF8558D58D57 (v1.0.2)
 

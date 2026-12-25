@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8D298584CDE83D4F` | ? | 6 | [cheats/8D298584CDE83D4F.txt](cheats/8D298584CDE83D4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8D298584CDE83D4F
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DEFE7D368A6C2F41` | ? | 5 | [cheats/DEFE7D368A6C2F41.txt](cheats/DEFE7D368A6C2F41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DEFE7D368A6C2F41
 

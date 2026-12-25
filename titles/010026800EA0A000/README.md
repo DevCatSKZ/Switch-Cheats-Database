@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A7578001B492C202` | ? | 23 | [cheats/A7578001B492C202.txt](cheats/A7578001B492C202.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A7578001B492C202
 

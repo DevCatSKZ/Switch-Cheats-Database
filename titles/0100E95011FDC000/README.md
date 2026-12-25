@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2F2FCA041EA27841` | ? | 6 | [cheats/2F2FCA041EA27841.txt](cheats/2F2FCA041EA27841.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2F2FCA041EA27841
 

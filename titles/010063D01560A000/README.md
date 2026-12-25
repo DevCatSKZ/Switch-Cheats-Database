@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D6000138D9555C49` | 1.01 | 22 | [cheats/D6000138D9555C49.txt](cheats/D6000138D9555C49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D6000138D9555C49 (v1.01)
 

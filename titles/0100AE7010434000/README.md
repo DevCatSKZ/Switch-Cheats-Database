@@ -7,7 +7,7 @@
 | `5915CDDDC4EEA6CD` | 1.1.0 | 93 | [cheats/5915CDDDC4EEA6CD.txt](cheats/5915CDDDC4EEA6CD.txt) |
 | `FE9740932C2C4FCB` | ? | 2 | [cheats/FE9740932C2C4FCB.txt](cheats/FE9740932C2C4FCB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5915CDDDC4EEA6CD (v1.1.0)
 

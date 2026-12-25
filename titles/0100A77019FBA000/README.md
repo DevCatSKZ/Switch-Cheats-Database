@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `282F0CDC676A9158` | 1.0.0 | 29 | [cheats/282F0CDC676A9158.txt](cheats/282F0CDC676A9158.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 282F0CDC676A9158 (v1.0.0)
 

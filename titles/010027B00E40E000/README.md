@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `663E05AB067861EC` | 1.0.0 | 85 | [cheats/663E05AB067861EC.txt](cheats/663E05AB067861EC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 663E05AB067861EC (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3012EB62B098D6DB` | 1.0.0 | 4 | [cheats/3012EB62B098D6DB.txt](cheats/3012EB62B098D6DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3012EB62B098D6DB (v1.0.0)
 

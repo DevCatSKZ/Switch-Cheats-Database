@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6D69E98BE519CA47` | ? | 3 | [cheats/6D69E98BE519CA47.txt](cheats/6D69E98BE519CA47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6D69E98BE519CA47
 

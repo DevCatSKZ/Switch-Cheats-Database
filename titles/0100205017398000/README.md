@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9C5D6E39780F23BB` | 1.0.1 | 6 | [cheats/9C5D6E39780F23BB.txt](cheats/9C5D6E39780F23BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C5D6E39780F23BB (v1.0.1)
 

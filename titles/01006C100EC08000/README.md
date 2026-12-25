@@ -15,7 +15,7 @@
 | `C0D8B6C79FF73399` | ? | 4 | [cheats/C0D8B6C79FF73399.txt](cheats/C0D8B6C79FF73399.txt) |
 | `FD6B97411349DDB3` | ? | 3 | [cheats/FD6B97411349DDB3.txt](cheats/FD6B97411349DDB3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13F573E3017996E4 (v1.17.0.0)
 

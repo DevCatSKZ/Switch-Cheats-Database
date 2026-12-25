@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E4853E9FF148FDD9` | 1.17.25086.0 | 11 | [cheats/E4853E9FF148FDD9.txt](cheats/E4853E9FF148FDD9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E4853E9FF148FDD9 (v1.17.25086.0)
 

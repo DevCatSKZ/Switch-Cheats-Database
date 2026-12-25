@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ACA9B1D2613EA359` | 1.0.0 | 3 | [cheats/ACA9B1D2613EA359.txt](cheats/ACA9B1D2613EA359.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ACA9B1D2613EA359 (v1.0.0)
 

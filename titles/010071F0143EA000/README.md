@@ -8,7 +8,7 @@
 | `023CC158D8E47176` | 1.0.1 | 71 | [cheats/023CC158D8E47176.txt](cheats/023CC158D8E47176.txt) |
 | `8A25CB320BEDF519` | 1.0.0 | 42 | [cheats/8A25CB320BEDF519.txt](cheats/8A25CB320BEDF519.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F62A7D41CAAC7D6D (v1.0.2)
 

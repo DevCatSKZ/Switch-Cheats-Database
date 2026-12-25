@@ -7,7 +7,7 @@
 | `C35D9FD083B9A746` | 20250819.48 | 5 | [cheats/C35D9FD083B9A746.txt](cheats/C35D9FD083B9A746.txt) |
 | `A05F8D39AFB46156` | ? | 16 | [cheats/A05F8D39AFB46156.txt](cheats/A05F8D39AFB46156.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C35D9FD083B9A746 (v20250819.48)
 

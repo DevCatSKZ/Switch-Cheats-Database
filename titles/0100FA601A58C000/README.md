@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `275CAA9D145A7611` | 1.0.0 | 2 | [cheats/275CAA9D145A7611.txt](cheats/275CAA9D145A7611.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 275CAA9D145A7611 (v1.0.0)
 

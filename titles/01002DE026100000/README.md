@@ -7,7 +7,7 @@
 | `C4E16EE40AFB432F` | 1.0.1 | 24 | [cheats/C4E16EE40AFB432F.txt](cheats/C4E16EE40AFB432F.txt) |
 | `2B5604935A74C9F8` | 1.0.0 | 5 | [cheats/2B5604935A74C9F8.txt](cheats/2B5604935A74C9F8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C4E16EE40AFB432F (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `473D222EB1BDAD47` | 1.0.6 | 10 | [cheats/473D222EB1BDAD47.txt](cheats/473D222EB1BDAD47.txt) |
 | `87115C31CE810D45` | ? | 2 | [cheats/87115C31CE810D45.txt](cheats/87115C31CE810D45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 473D222EB1BDAD47 (v1.0.6)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0C8E5002675F7F2C` | 1.4.0 | 8 | [cheats/0C8E5002675F7F2C.txt](cheats/0C8E5002675F7F2C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C8E5002675F7F2C (v1.4.0)
 

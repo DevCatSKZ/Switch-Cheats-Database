@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E5A353462E035F95` | ? | 11 | [cheats/E5A353462E035F95.txt](cheats/E5A353462E035F95.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E5A353462E035F95
 

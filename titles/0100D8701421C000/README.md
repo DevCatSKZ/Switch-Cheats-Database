@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9C95108FD8F7464A` | 1.0.3 | 39 | [cheats/9C95108FD8F7464A.txt](cheats/9C95108FD8F7464A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C95108FD8F7464A (v1.0.3)
 

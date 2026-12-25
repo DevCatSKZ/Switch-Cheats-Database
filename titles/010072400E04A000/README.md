@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2B242D6BB478F127` | ? | 2 | [cheats/2B242D6BB478F127.txt](cheats/2B242D6BB478F127.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2B242D6BB478F127
 

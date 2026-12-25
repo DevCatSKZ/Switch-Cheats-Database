@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0BB3B1A39B34AC1B` | ? | 3 | [cheats/0BB3B1A39B34AC1B.txt](cheats/0BB3B1A39B34AC1B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0BB3B1A39B34AC1B
 

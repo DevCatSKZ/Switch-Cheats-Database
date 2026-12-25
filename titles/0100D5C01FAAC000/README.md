@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `479500C611E77B8F` | 1.00 | 14 | [cheats/479500C611E77B8F.txt](cheats/479500C611E77B8F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 479500C611E77B8F (v1.00)
 

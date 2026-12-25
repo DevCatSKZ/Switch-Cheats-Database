@@ -7,7 +7,7 @@
 | `E417100FFEEFD1DE` | 0.4 | 93 | [cheats/E417100FFEEFD1DE.txt](cheats/E417100FFEEFD1DE.txt) |
 | `2E387D52731F6CF8` | ? | 2 | [cheats/2E387D52731F6CF8.txt](cheats/2E387D52731F6CF8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E417100FFEEFD1DE (v0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AD575E1C5D3E414B` | 1.0.0 | 1 | [cheats/AD575E1C5D3E414B.txt](cheats/AD575E1C5D3E414B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AD575E1C5D3E414B (v1.0.0)
 

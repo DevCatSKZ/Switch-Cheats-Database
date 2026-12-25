@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6CB9AA4D4E880356` | 1.0.0 | 8 | [cheats/6CB9AA4D4E880356.txt](cheats/6CB9AA4D4E880356.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6CB9AA4D4E880356 (v1.0.0)
 

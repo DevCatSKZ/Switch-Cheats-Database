@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8275FBE1EC5191C2` | 1.1.0 | 27 | [cheats/8275FBE1EC5191C2.txt](cheats/8275FBE1EC5191C2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8275FBE1EC5191C2 (v1.1.0)
 

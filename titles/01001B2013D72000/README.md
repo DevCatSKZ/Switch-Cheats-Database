@@ -11,7 +11,7 @@
 | `6094D142D4D7C99D` | ? | 5 | [cheats/6094D142D4D7C99D.txt](cheats/6094D142D4D7C99D.txt) |
 | `A719B112B688C739` | ? | 5 | [cheats/A719B112B688C739.txt](cheats/A719B112B688C739.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 10A4A3005C5A0534
 

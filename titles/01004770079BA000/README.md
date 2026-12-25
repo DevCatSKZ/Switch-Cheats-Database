@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DFA48A2646766742` | 1.0 | 6 | [cheats/DFA48A2646766742.txt](cheats/DFA48A2646766742.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DFA48A2646766742 (v1.0)
 

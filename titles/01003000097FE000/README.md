@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C8FADC5AF4CD1DFC` | 1.0.1 | 4 | [cheats/C8FADC5AF4CD1DFC.txt](cheats/C8FADC5AF4CD1DFC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C8FADC5AF4CD1DFC (v1.0.1)
 

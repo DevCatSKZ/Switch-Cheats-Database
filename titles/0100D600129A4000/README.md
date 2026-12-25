@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `18974DFCC74E58FC` | ? | 5 | [cheats/18974DFCC74E58FC.txt](cheats/18974DFCC74E58FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18974DFCC74E58FC
 

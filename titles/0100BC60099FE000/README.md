@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E1C499387103542` | 1.1.5p | 6 | [cheats/4E1C499387103542.txt](cheats/4E1C499387103542.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E1C499387103542 (v1.1.5p)
 

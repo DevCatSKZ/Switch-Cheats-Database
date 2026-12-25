@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A64A3713EEA60CA` | 1.0.1.7 | 7 | [cheats/4A64A3713EEA60CA.txt](cheats/4A64A3713EEA60CA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A64A3713EEA60CA (v1.0.1.7)
 

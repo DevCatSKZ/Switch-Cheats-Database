@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BBCB1ADAF557A83C` | 1.0.4 | 6 | [cheats/BBCB1ADAF557A83C.txt](cheats/BBCB1ADAF557A83C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BBCB1ADAF557A83C (v1.0.4)
 

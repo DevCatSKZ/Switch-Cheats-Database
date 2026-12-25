@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FBD3D1C7E433A2BB` | 1.0.0 | 2 | [cheats/FBD3D1C7E433A2BB.txt](cheats/FBD3D1C7E433A2BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FBD3D1C7E433A2BB (v1.0.0)
 

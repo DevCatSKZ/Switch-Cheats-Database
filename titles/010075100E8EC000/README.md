@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C2FD606DDEDAAA8B` | ? | 8 | [cheats/C2FD606DDEDAAA8B.txt](cheats/C2FD606DDEDAAA8B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2FD606DDEDAAA8B
 

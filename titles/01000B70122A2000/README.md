@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5CFDD9F0DAF0308E` | ? | 6 | [cheats/5CFDD9F0DAF0308E.txt](cheats/5CFDD9F0DAF0308E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5CFDD9F0DAF0308E
 

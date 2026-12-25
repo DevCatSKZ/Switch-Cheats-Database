@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95CCD8C368E39EA1` | 1.4.0 | 39 | [cheats/95CCD8C368E39EA1.txt](cheats/95CCD8C368E39EA1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95CCD8C368E39EA1 (v1.4.0)
 

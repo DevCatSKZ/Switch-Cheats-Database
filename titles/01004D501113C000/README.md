@@ -7,7 +7,7 @@
 | `3AC30B12FEAD3149` | 1.0.4 | 2 | [cheats/3AC30B12FEAD3149.txt](cheats/3AC30B12FEAD3149.txt) |
 | `6C295313079C434D` | ? | 4 | [cheats/6C295313079C434D.txt](cheats/6C295313079C434D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AC30B12FEAD3149 (v1.0.4)
 

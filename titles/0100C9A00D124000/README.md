@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FDC133D5EDCC9945` | ? | 3 | [cheats/FDC133D5EDCC9945.txt](cheats/FDC133D5EDCC9945.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FDC133D5EDCC9945
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `069B9A025B219E56` | 1.0.0 | 4 | [cheats/069B9A025B219E56.txt](cheats/069B9A025B219E56.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 069B9A025B219E56 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4EF86EE130D9AE72` | 1.0.5 | 7 | [cheats/4EF86EE130D9AE72.txt](cheats/4EF86EE130D9AE72.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4EF86EE130D9AE72 (v1.0.5)
 

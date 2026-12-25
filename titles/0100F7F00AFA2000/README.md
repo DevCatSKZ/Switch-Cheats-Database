@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F8BA90E5CF567C5B` | 1.0.0 | 8 | [cheats/F8BA90E5CF567C5B.txt](cheats/F8BA90E5CF567C5B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F8BA90E5CF567C5B (v1.0.0)
 

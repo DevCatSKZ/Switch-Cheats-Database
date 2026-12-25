@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4AD27BBD4BF026C9` | ? | 4 | [cheats/4AD27BBD4BF026C9.txt](cheats/4AD27BBD4BF026C9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4AD27BBD4BF026C9
 

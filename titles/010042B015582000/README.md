@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5C9C43F6DC663949` | ? | 4 | [cheats/5C9C43F6DC663949.txt](cheats/5C9C43F6DC663949.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5C9C43F6DC663949
 

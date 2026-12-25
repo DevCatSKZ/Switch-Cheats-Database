@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `92D64159071E039F` | ? | 2 | [cheats/92D64159071E039F.txt](cheats/92D64159071E039F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 92D64159071E039F
 

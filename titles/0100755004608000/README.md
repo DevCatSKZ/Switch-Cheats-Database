@@ -7,7 +7,7 @@
 | `CD197B478B92DAE8` | 1.0.1 | 10 | [cheats/CD197B478B92DAE8.txt](cheats/CD197B478B92DAE8.txt) |
 | `E6565A2D8F70B84C` | ? | 5 | [cheats/E6565A2D8F70B84C.txt](cheats/E6565A2D8F70B84C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD197B478B92DAE8 (v1.0.1)
 

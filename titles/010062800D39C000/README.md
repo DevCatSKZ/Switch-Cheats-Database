@@ -7,7 +7,7 @@
 | `28240EE1884416AE` | 1.0.5 | 84 | [cheats/28240EE1884416AE.txt](cheats/28240EE1884416AE.txt) |
 | `00114D2EC3F08A53` | ? | 9 | [cheats/00114D2EC3F08A53.txt](cheats/00114D2EC3F08A53.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28240EE1884416AE (v1.0.5)
 

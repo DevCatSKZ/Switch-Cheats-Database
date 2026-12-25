@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B7A1E12C165644E` | ? | 8 | [cheats/9B7A1E12C165644E.txt](cheats/9B7A1E12C165644E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B7A1E12C165644E
 

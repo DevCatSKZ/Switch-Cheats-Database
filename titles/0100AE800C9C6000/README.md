@@ -7,7 +7,7 @@
 | `6E114D3262F05290` | ? | 2 | [cheats/6E114D3262F05290.txt](cheats/6E114D3262F05290.txt) |
 | `7253A3BBE715D092` | ? | 4 | [cheats/7253A3BBE715D092.txt](cheats/7253A3BBE715D092.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6E114D3262F05290
 

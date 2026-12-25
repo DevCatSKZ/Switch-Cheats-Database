@@ -8,7 +8,7 @@
 | `98ABC1AFA513404A` | 1.1.0 | 10 | [cheats/98ABC1AFA513404A.txt](cheats/98ABC1AFA513404A.txt) |
 | `7EF14F11EA37D414` | ? | 6 | [cheats/7EF14F11EA37D414.txt](cheats/7EF14F11EA37D414.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F35D3DF7CC780649 (v1.1.1)
 

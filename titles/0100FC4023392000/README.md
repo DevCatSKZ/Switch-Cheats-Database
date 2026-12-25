@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `67BC56855AB3E8A3` | 1.02.2 | 6 | [cheats/67BC56855AB3E8A3.txt](cheats/67BC56855AB3E8A3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 67BC56855AB3E8A3 (v1.02.2)
 

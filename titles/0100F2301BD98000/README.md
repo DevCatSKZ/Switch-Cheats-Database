@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DDC6C9D467D63725` | 1.0.1 | 14 | [cheats/DDC6C9D467D63725.txt](cheats/DDC6C9D467D63725.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DDC6C9D467D63725 (v1.0.1)
 

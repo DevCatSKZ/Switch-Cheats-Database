@@ -8,7 +8,7 @@
 | `34AE27060A0DE1D5` | 1.0.0 | 13 | [cheats/34AE27060A0DE1D5.txt](cheats/34AE27060A0DE1D5.txt) |
 | `F90B6144FAEC579B` | ? | 98 | [cheats/F90B6144FAEC579B.txt](cheats/F90B6144FAEC579B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 44EB9091B80AE639 (v1.0.1)
 

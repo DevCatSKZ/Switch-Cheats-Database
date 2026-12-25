@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `61CDD17992865CF4` | ? | 1 | [cheats/61CDD17992865CF4.txt](cheats/61CDD17992865CF4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 61CDD17992865CF4
 

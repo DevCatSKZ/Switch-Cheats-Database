@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95782219A41D9481` | ? | 2 | [cheats/95782219A41D9481.txt](cheats/95782219A41D9481.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95782219A41D9481
 

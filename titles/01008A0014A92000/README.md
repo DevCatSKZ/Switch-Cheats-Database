@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7041BC78D64745A1` | 1.2.0 | 2 | [cheats/7041BC78D64745A1.txt](cheats/7041BC78D64745A1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7041BC78D64745A1 (v1.2.0)
 

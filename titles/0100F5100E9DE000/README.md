@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9CDCB9B1DD852C49` | ? | 2 | [cheats/9CDCB9B1DD852C49.txt](cheats/9CDCB9B1DD852C49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9CDCB9B1DD852C49
 

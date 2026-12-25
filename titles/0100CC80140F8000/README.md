@@ -9,7 +9,7 @@
 | `116A8E9D8DE993B7` | ? | 20 | [cheats/116A8E9D8DE993B7.txt](cheats/116A8E9D8DE993B7.txt) |
 | `2AA7F33234696651` | ? | 58 | [cheats/2AA7F33234696651.txt](cheats/2AA7F33234696651.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9CB4490E8A718BAE (v1.1.1)
 

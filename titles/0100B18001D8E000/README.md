@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E1AF3B11A41F81C` | ? | 6 | [cheats/4E1AF3B11A41F81C.txt](cheats/4E1AF3B11A41F81C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E1AF3B11A41F81C
 

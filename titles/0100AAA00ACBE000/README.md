@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `33595A329F26E3C6` | ? | 9 | [cheats/33595A329F26E3C6.txt](cheats/33595A329F26E3C6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 33595A329F26E3C6
 

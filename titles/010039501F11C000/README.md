@@ -7,7 +7,7 @@
 | `B174F363C2823CBE` | 1.0.0.3 | 3 | [cheats/B174F363C2823CBE.txt](cheats/B174F363C2823CBE.txt) |
 | `6307805569FDFD22` | 0.9.6.5 | 3 | [cheats/6307805569FDFD22.txt](cheats/6307805569FDFD22.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B174F363C2823CBE (v1.0.0.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BEA2B0468A24EE33` | 1.0.0 | 16 | [cheats/BEA2B0468A24EE33.txt](cheats/BEA2B0468A24EE33.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BEA2B0468A24EE33 (v1.0.0)
 

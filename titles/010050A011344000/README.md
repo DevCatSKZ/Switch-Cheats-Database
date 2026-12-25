@@ -7,7 +7,7 @@
 | `B0708A7BE9D178D9` | ? | 1 | [cheats/B0708A7BE9D178D9.txt](cheats/B0708A7BE9D178D9.txt) |
 | `B4508F122C4E512E` | ? | 1 | [cheats/B4508F122C4E512E.txt](cheats/B4508F122C4E512E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B0708A7BE9D178D9
 

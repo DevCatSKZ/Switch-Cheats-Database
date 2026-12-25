@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `48E19A79BD94264C` | ? | 3 | [cheats/48E19A79BD94264C.txt](cheats/48E19A79BD94264C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48E19A79BD94264C
 

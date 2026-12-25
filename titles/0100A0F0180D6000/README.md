@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4D42A2CA8232E8EB` | 1.0.0 | 15 | [cheats/4D42A2CA8232E8EB.txt](cheats/4D42A2CA8232E8EB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4D42A2CA8232E8EB (v1.0.0)
 

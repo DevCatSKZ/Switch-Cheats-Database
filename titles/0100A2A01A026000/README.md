@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `131559E2D0D0AF6A` | 1.4.8.0 | 8 | [cheats/131559E2D0D0AF6A.txt](cheats/131559E2D0D0AF6A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 131559E2D0D0AF6A (v1.4.8.0)
 

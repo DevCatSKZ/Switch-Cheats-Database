@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EE76FAE8ECC4A13E` | 1.0.0.0.0 | 15 | [cheats/EE76FAE8ECC4A13E.txt](cheats/EE76FAE8ECC4A13E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE76FAE8ECC4A13E (v1.0.0.0.0)
 

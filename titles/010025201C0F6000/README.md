@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7503C0916E511CBC` | 1.0.0 | 1 | [cheats/7503C0916E511CBC.txt](cheats/7503C0916E511CBC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7503C0916E511CBC (v1.0.0)
 

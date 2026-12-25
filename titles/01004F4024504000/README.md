@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DD94D8957BCB4F0B` | 1.0.3 | 9 | [cheats/DD94D8957BCB4F0B.txt](cheats/DD94D8957BCB4F0B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD94D8957BCB4F0B (v1.0.3)
 

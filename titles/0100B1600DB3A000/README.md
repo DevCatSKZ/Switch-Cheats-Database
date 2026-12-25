@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `86892EF0ABDAAAA3` | ? | 1 | [cheats/86892EF0ABDAAAA3.txt](cheats/86892EF0ABDAAAA3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 86892EF0ABDAAAA3
 

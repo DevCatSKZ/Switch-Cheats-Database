@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4D1C7699D3FE0E32` | ? | 7 | [cheats/4D1C7699D3FE0E32.txt](cheats/4D1C7699D3FE0E32.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4D1C7699D3FE0E32
 

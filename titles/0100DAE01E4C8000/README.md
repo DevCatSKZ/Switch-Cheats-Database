@@ -11,7 +11,7 @@
 | `2D532E9C1B773907` | ? | 52 | [cheats/2D532E9C1B773907.txt](cheats/2D532E9C1B773907.txt) |
 | `A1B50A4CE91A2C90` | ? | 74 | [cheats/A1B50A4CE91A2C90.txt](cheats/A1B50A4CE91A2C90.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2EF3BB19EAC3B0A5 (v1.5.0)
 

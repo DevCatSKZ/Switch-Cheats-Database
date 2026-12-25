@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `407978D722447B25` | 1.0.1 | 2 | [cheats/407978D722447B25.txt](cheats/407978D722447B25.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 407978D722447B25 (v1.0.1)
 

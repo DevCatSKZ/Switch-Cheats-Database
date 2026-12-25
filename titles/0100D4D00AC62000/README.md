@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4449CEB401F9D642` | ? | 1 | [cheats/4449CEB401F9D642.txt](cheats/4449CEB401F9D642.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4449CEB401F9D642
 

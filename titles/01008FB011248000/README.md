@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9906622A5B311548` | 1.0.0 | 3 | [cheats/9906622A5B311548.txt](cheats/9906622A5B311548.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9906622A5B311548 (v1.0.0)
 

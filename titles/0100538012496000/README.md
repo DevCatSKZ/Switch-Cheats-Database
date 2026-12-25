@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `55F3E1211440FA49` | ? | 11 | [cheats/55F3E1211440FA49.txt](cheats/55F3E1211440FA49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 55F3E1211440FA49
 

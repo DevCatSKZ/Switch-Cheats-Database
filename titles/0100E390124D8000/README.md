@@ -7,7 +7,7 @@
 | `4D33981B6DB6125A` | 1.0.3 | 17 | [cheats/4D33981B6DB6125A.txt](cheats/4D33981B6DB6125A.txt) |
 | `2B2967745A4C4098` | ? | 23 | [cheats/2B2967745A4C4098.txt](cheats/2B2967745A4C4098.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4D33981B6DB6125A (v1.0.3)
 

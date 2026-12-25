@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BCCDE89E5DDC5B83` | ? | 2 | [cheats/BCCDE89E5DDC5B83.txt](cheats/BCCDE89E5DDC5B83.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BCCDE89E5DDC5B83
 

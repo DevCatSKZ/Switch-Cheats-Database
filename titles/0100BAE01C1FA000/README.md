@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `03DBF7F74D2AA2B5` | 1.0.1 | 8 | [cheats/03DBF7F74D2AA2B5.txt](cheats/03DBF7F74D2AA2B5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03DBF7F74D2AA2B5 (v1.0.1)
 

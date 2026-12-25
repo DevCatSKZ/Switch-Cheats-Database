@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AA9E5E7A799D8CB0` | ? | 2 | [cheats/AA9E5E7A799D8CB0.txt](cheats/AA9E5E7A799D8CB0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AA9E5E7A799D8CB0
 

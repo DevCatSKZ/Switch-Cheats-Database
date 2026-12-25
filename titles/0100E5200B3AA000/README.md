@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `641E694BA2DA2241` | 1.0.0 | 15 | [cheats/641E694BA2DA2241.txt](cheats/641E694BA2DA2241.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 641E694BA2DA2241 (v1.0.0)
 

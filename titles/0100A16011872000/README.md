@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DF8DDC222B04C24D` | ? | 10 | [cheats/DF8DDC222B04C24D.txt](cheats/DF8DDC222B04C24D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DF8DDC222B04C24D
 

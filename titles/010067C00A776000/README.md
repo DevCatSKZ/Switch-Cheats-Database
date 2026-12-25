@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6B3808BCFEA9BE42` | ? | 7 | [cheats/6B3808BCFEA9BE42.txt](cheats/6B3808BCFEA9BE42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B3808BCFEA9BE42
 

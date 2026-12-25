@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6EEE72F49489A4F2` | ? | 9 | [cheats/6EEE72F49489A4F2.txt](cheats/6EEE72F49489A4F2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6EEE72F49489A4F2
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `743C88F0F1C33DBB` | ? | 5 | [cheats/743C88F0F1C33DBB.txt](cheats/743C88F0F1C33DBB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 743C88F0F1C33DBB
 

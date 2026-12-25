@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `029C2837B0EEE8A9` | 1.2.0 | 5 | [cheats/029C2837B0EEE8A9.txt](cheats/029C2837B0EEE8A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 029C2837B0EEE8A9 (v1.2.0)
 

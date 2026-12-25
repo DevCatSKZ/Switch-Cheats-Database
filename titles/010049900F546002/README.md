@@ -8,7 +8,7 @@
 | `B21E3733E11D6FCF` | ? | 58 | [cheats/B21E3733E11D6FCF.txt](cheats/B21E3733E11D6FCF.txt) |
 | `ED0D7ACE84EEC780` | ? | 15 | [cheats/ED0D7ACE84EEC780.txt](cheats/ED0D7ACE84EEC780.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 64000C752A890EFB
 

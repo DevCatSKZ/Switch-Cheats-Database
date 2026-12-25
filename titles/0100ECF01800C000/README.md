@@ -8,7 +8,7 @@
 | `36CF381F16E1319E` | ? | 2 | [cheats/36CF381F16E1319E.txt](cheats/36CF381F16E1319E.txt) |
 | `48A71FCD62D17832` | ? | 10 | [cheats/48A71FCD62D17832.txt](cheats/48A71FCD62D17832.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32C307CDDB535E66
 

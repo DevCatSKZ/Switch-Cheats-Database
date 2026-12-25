@@ -7,7 +7,7 @@
 | `6290D08CEB02EA4D` | 1.0.0 | 2 | [cheats/6290D08CEB02EA4D.txt](cheats/6290D08CEB02EA4D.txt) |
 | `CFF50AFDA441CC05` | ? | 2 | [cheats/CFF50AFDA441CC05.txt](cheats/CFF50AFDA441CC05.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6290D08CEB02EA4D (v1.0.0)
 

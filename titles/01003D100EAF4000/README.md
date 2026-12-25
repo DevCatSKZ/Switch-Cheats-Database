@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `56B2E6241792D94E` | ? | 2 | [cheats/56B2E6241792D94E.txt](cheats/56B2E6241792D94E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56B2E6241792D94E
 

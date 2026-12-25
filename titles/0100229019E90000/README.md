@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4D1FEDF34719B5C3` | 1.0.2 | 3 | [cheats/4D1FEDF34719B5C3.txt](cheats/4D1FEDF34719B5C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4D1FEDF34719B5C3 (v1.0.2)
 

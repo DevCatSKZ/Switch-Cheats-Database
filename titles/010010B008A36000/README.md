@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6CE5D7797E98BE64` | ? | 15 | [cheats/6CE5D7797E98BE64.txt](cheats/6CE5D7797E98BE64.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6CE5D7797E98BE64
 

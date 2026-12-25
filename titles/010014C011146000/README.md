@@ -10,7 +10,7 @@
 | `90BBAF36DD244C48` | ? | 12 | [cheats/90BBAF36DD244C48.txt](cheats/90BBAF36DD244C48.txt) |
 | `EA42275C4211A045` | ? | 2 | [cheats/EA42275C4211A045.txt](cheats/EA42275C4211A045.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5B050C55B8264040 (v1.23.55063)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `31E49EEA600A6248` | 1.0.3 | 10 | [cheats/31E49EEA600A6248.txt](cheats/31E49EEA600A6248.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 31E49EEA600A6248 (v1.0.3)
 

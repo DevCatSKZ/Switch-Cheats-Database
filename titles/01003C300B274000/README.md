@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `83ED8627CB8A9801` | ? | 11 | [cheats/83ED8627CB8A9801.txt](cheats/83ED8627CB8A9801.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 83ED8627CB8A9801
 

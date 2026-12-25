@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3F09BBD480EE3646` | ? | 10 | [cheats/3F09BBD480EE3646.txt](cheats/3F09BBD480EE3646.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3F09BBD480EE3646
 

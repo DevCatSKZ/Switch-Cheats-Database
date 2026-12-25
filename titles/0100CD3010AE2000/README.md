@@ -7,7 +7,7 @@
 | `53EA0196A4AEB260` | 1.3.0 | 15 | [cheats/53EA0196A4AEB260.txt](cheats/53EA0196A4AEB260.txt) |
 | `9E1A51ECC69BB047` | ? | 4 | [cheats/9E1A51ECC69BB047.txt](cheats/9E1A51ECC69BB047.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53EA0196A4AEB260 (v1.3.0)
 

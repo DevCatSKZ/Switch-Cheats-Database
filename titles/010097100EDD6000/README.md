@@ -7,7 +7,7 @@
 | `7F4216B6E784A4B2` | 1.4 | 95 | [cheats/7F4216B6E784A4B2.txt](cheats/7F4216B6E784A4B2.txt) |
 | `73ACE23D9E196304` | ? | 1 | [cheats/73ACE23D9E196304.txt](cheats/73ACE23D9E196304.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7F4216B6E784A4B2 (v1.4)
 

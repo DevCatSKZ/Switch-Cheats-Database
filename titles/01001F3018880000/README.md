@@ -9,7 +9,7 @@
 | `5CEA26D7402736C5` | ? | 16 | [cheats/5CEA26D7402736C5.txt](cheats/5CEA26D7402736C5.txt) |
 | `8658F44A961ED74B` | ? | 91 | [cheats/8658F44A961ED74B.txt](cheats/8658F44A961ED74B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 57F46046A792060D (v1.5.0)
 

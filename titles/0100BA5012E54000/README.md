@@ -11,7 +11,7 @@
 | `822293637951B6AF` | ? | 5 | [cheats/822293637951B6AF.txt](cheats/822293637951B6AF.txt) |
 | `B37AF26C8E032A28` | ? | 4 | [cheats/B37AF26C8E032A28.txt](cheats/B37AF26C8E032A28.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 24A0B446B6C8DAD2
 

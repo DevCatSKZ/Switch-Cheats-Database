@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C56E6F514FADC5C5` | 1.1.9 | 8 | [cheats/C56E6F514FADC5C5.txt](cheats/C56E6F514FADC5C5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C56E6F514FADC5C5 (v1.1.9)
 

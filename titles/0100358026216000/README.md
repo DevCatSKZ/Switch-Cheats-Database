@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DC5CB164D9736DE4` | 1.1.1 | 15 | [cheats/DC5CB164D9736DE4.txt](cheats/DC5CB164D9736DE4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC5CB164D9736DE4 (v1.1.1)
 

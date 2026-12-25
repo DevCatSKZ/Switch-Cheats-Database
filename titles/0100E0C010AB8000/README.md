@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2F7F83F5FC76D702` | 1.0.0 | 11 | [cheats/2F7F83F5FC76D702.txt](cheats/2F7F83F5FC76D702.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2F7F83F5FC76D702 (v1.0.0)
 

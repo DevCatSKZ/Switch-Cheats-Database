@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CA6A651294CF3FD4` | 1.0.1 | 1 | [cheats/CA6A651294CF3FD4.txt](cheats/CA6A651294CF3FD4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA6A651294CF3FD4 (v1.0.1)
 

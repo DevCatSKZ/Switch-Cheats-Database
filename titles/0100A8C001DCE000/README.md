@@ -7,7 +7,7 @@
 | `C09022663B2B7B12` | ? | 12 | [cheats/C09022663B2B7B12.txt](cheats/C09022663B2B7B12.txt) |
 | `E407E42F60E86164` | ? | 12 | [cheats/E407E42F60E86164.txt](cheats/E407E42F60E86164.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C09022663B2B7B12
 

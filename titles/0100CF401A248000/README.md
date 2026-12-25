@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `17535E9EE55C1D55` | 1.0.0 | 45 | [cheats/17535E9EE55C1D55.txt](cheats/17535E9EE55C1D55.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 17535E9EE55C1D55 (v1.0.0)
 

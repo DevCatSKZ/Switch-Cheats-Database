@@ -9,7 +9,7 @@
 | `AD288DAF31DEEDFD` | 1.0.2 | 12 | [cheats/AD288DAF31DEEDFD.txt](cheats/AD288DAF31DEEDFD.txt) |
 | `2A4A71E176DAA356` | 1.0.1 | 24 | [cheats/2A4A71E176DAA356.txt](cheats/2A4A71E176DAA356.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 97EB11E9B56A96E5 (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7AA99F168BBE05DE` | ? | 27 | [cheats/7AA99F168BBE05DE.txt](cheats/7AA99F168BBE05DE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7AA99F168BBE05DE
 

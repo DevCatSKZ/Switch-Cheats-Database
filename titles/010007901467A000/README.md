@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9F15FCD4717ADA85` | ? | 9 | [cheats/9F15FCD4717ADA85.txt](cheats/9F15FCD4717ADA85.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9F15FCD4717ADA85
 

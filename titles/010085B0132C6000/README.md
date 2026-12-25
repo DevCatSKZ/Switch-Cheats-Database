@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F22E24C47124154` | ? | 52 | [cheats/4F22E24C47124154.txt](cheats/4F22E24C47124154.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F22E24C47124154
 

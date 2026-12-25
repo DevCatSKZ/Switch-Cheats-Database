@@ -7,7 +7,7 @@
 | `D1E6EA9384C3674B` | 1.2.0 | 2 | [cheats/D1E6EA9384C3674B.txt](cheats/D1E6EA9384C3674B.txt) |
 | `A3179FEF84570923` | ? | 2 | [cheats/A3179FEF84570923.txt](cheats/A3179FEF84570923.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D1E6EA9384C3674B (v1.2.0)
 

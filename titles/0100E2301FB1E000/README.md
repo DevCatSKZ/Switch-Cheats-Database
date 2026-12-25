@@ -7,7 +7,7 @@
 | `8B1DB18B88FF70A8` | ? | 9 | [cheats/8B1DB18B88FF70A8.txt](cheats/8B1DB18B88FF70A8.txt) |
 | `FB5890C7BF9090A2` | ? | 9 | [cheats/FB5890C7BF9090A2.txt](cheats/FB5890C7BF9090A2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8B1DB18B88FF70A8
 

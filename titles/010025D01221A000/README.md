@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A14C2625F66DB48` | ? | 12 | [cheats/4A14C2625F66DB48.txt](cheats/4A14C2625F66DB48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A14C2625F66DB48
 

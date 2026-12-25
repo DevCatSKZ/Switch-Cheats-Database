@@ -16,7 +16,7 @@
 | `082CE09B06E33A12` | 1.0.0 | 42 | [cheats/082CE09B06E33A12.txt](cheats/082CE09B06E33A12.txt) |
 | `6F32C68DD3BC7D77` | ? | 85 | [cheats/6F32C68DD3BC7D77.txt](cheats/6F32C68DD3BC7D77.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E14FEFF36CC9362C (v1.5.0)
 

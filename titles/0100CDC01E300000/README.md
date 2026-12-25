@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CBCA93D536E0C141` | ? | 6 | [cheats/CBCA93D536E0C141.txt](cheats/CBCA93D536E0C141.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CBCA93D536E0C141
 

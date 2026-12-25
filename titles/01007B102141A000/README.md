@@ -7,7 +7,7 @@
 | `11D7F970861DFA66` | 1.0.6 | 12 | [cheats/11D7F970861DFA66.txt](cheats/11D7F970861DFA66.txt) |
 | `A8C6A84FBCF08724` | 1.0.5 | 34 | [cheats/A8C6A84FBCF08724.txt](cheats/A8C6A84FBCF08724.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 11D7F970861DFA66 (v1.0.6)
 

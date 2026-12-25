@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A242ED7F31DB4F6` | 1.0.0 | 6 | [cheats/4A242ED7F31DB4F6.txt](cheats/4A242ED7F31DB4F6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A242ED7F31DB4F6 (v1.0.0)
 

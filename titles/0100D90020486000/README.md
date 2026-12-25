@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7356E80B4451168B` | 1.0.3 | 4 | [cheats/7356E80B4451168B.txt](cheats/7356E80B4451168B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7356E80B4451168B (v1.0.3)
 

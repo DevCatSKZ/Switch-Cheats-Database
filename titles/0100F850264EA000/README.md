@@ -7,7 +7,7 @@
 | `1D425F95B91E0DF8` | 1.0.2 | 5 | [cheats/1D425F95B91E0DF8.txt](cheats/1D425F95B91E0DF8.txt) |
 | `F6D62A3F0A6DC59C` | 1.0.0 | 5 | [cheats/F6D62A3F0A6DC59C.txt](cheats/F6D62A3F0A6DC59C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1D425F95B91E0DF8 (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4AB92853F8551341` | ? | 13 | [cheats/4AB92853F8551341.txt](cheats/4AB92853F8551341.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4AB92853F8551341
 

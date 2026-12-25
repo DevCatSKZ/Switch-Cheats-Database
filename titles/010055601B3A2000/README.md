@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9A02E2250135292A` | 1.0.1 | 5 | [cheats/9A02E2250135292A.txt](cheats/9A02E2250135292A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9A02E2250135292A (v1.0.1)
 

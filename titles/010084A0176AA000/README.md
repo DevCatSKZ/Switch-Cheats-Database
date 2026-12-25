@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0908A65F552F2E53` | 1.0.2 | 12 | [cheats/0908A65F552F2E53.txt](cheats/0908A65F552F2E53.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0908A65F552F2E53 (v1.0.2)
 

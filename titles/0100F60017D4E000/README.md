@@ -7,7 +7,7 @@
 | `3FAFCD48DF2D504F` | ? | 10 | [cheats/3FAFCD48DF2D504F.txt](cheats/3FAFCD48DF2D504F.txt) |
 | `E6583B0931AB2E4E` | ? | 10 | [cheats/E6583B0931AB2E4E.txt](cheats/E6583B0931AB2E4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3FAFCD48DF2D504F
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `489A7372C2FD7948` | ? | 1 | [cheats/489A7372C2FD7948.txt](cheats/489A7372C2FD7948.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 489A7372C2FD7948
 

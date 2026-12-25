@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4278BAF87482EC4B` | ? | 4 | [cheats/4278BAF87482EC4B.txt](cheats/4278BAF87482EC4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4278BAF87482EC4B
 

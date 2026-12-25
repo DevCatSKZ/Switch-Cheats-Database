@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `38430AC28C4ECD4C` | ? | 3 | [cheats/38430AC28C4ECD4C.txt](cheats/38430AC28C4ECD4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38430AC28C4ECD4C
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BB7B2F62784F5FAA` | ? | 9 | [cheats/BB7B2F62784F5FAA.txt](cheats/BB7B2F62784F5FAA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BB7B2F62784F5FAA
 

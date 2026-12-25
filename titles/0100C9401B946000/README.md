@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DA37C617A069994E` | 1.29.2 | 3 | [cheats/DA37C617A069994E.txt](cheats/DA37C617A069994E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DA37C617A069994E (v1.29.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B559CDE7BC2AD148` | ? | 2 | [cheats/B559CDE7BC2AD148.txt](cheats/B559CDE7BC2AD148.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B559CDE7BC2AD148
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CE013D6A859D0911` | 1.0.0 | 6 | [cheats/CE013D6A859D0911.txt](cheats/CE013D6A859D0911.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE013D6A859D0911 (v1.0.0)
 

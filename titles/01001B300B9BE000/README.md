@@ -26,7 +26,7 @@
 | `EAFC2CEF9B161D20` | ? | 23 | [cheats/EAFC2CEF9B161D20.txt](cheats/EAFC2CEF9B161D20.txt) |
 | `F41035C3496E3544` | ? | 150 | [cheats/F41035C3496E3544.txt](cheats/F41035C3496E3544.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2607A74F5DF7754C (v2.7.7.92380)
 

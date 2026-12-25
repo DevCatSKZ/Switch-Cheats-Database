@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E32265E56EE025FB` | 1.0.2 | 3 | [cheats/E32265E56EE025FB.txt](cheats/E32265E56EE025FB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E32265E56EE025FB (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `349733674F10BFB2` | ? | 9 | [cheats/349733674F10BFB2.txt](cheats/349733674F10BFB2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 349733674F10BFB2
 

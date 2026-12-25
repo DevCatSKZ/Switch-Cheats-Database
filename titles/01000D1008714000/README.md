@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A331029FBA7353B7` | ? | 5 | [cheats/A331029FBA7353B7.txt](cheats/A331029FBA7353B7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A331029FBA7353B7
 

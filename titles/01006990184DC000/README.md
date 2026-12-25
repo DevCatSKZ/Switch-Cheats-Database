@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9C144C259DEABB6D` | 1.0.3 | 1 | [cheats/9C144C259DEABB6D.txt](cheats/9C144C259DEABB6D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C144C259DEABB6D (v1.0.3)
 

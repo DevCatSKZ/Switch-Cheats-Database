@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `83CBA75BAA01B4DB` | 1.0.0 | 7 | [cheats/83CBA75BAA01B4DB.txt](cheats/83CBA75BAA01B4DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 83CBA75BAA01B4DB (v1.0.0)
 

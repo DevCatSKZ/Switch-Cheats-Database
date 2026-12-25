@@ -7,7 +7,7 @@
 | `38CC3A07FD67AED7` | 1.1.7 | 19 | [cheats/38CC3A07FD67AED7.txt](cheats/38CC3A07FD67AED7.txt) |
 | `F054AB2A083C1AA4` | 1.1.3 | 24 | [cheats/F054AB2A083C1AA4.txt](cheats/F054AB2A083C1AA4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 38CC3A07FD67AED7 (v1.1.7)
 

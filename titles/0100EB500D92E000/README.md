@@ -8,7 +8,7 @@
 | `2C0A1EF7F60C432E` | 1.0.19 | 5 | [cheats/2C0A1EF7F60C432E.txt](cheats/2C0A1EF7F60C432E.txt) |
 | `5E462A2E7FA7136C` | ? | 8 | [cheats/5E462A2E7FA7136C.txt](cheats/5E462A2E7FA7136C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CFB78C2488245FF6 (v1.0.22)
 

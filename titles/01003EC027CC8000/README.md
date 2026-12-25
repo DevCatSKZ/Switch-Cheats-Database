@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `84CA95B165E778E3` | 1.0.3 | 40 | [cheats/84CA95B165E778E3.txt](cheats/84CA95B165E778E3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84CA95B165E778E3 (v1.0.3)
 

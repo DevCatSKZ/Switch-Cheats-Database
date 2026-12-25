@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7B9A17288E5DD344` | 1.0.1 | 5 | [cheats/7B9A17288E5DD344.txt](cheats/7B9A17288E5DD344.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7B9A17288E5DD344 (v1.0.1)
 

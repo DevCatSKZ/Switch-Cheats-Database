@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `72556BDF87FF54EA` | ? | 2 | [cheats/72556BDF87FF54EA.txt](cheats/72556BDF87FF54EA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 72556BDF87FF54EA
 

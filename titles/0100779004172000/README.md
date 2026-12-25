@@ -7,7 +7,7 @@
 | `FCEDEA4C677DD643` | 1.0.1 | 2 | [cheats/FCEDEA4C677DD643.txt](cheats/FCEDEA4C677DD643.txt) |
 | `300060790D4C2C4A` | ? | 3 | [cheats/300060790D4C2C4A.txt](cheats/300060790D4C2C4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FCEDEA4C677DD643 (v1.0.1)
 

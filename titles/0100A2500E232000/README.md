@@ -7,7 +7,7 @@
 | `899A1B60B0B44747` | ? | 6 | [cheats/899A1B60B0B44747.txt](cheats/899A1B60B0B44747.txt) |
 | `FB9B6960F530944D` | ? | 3 | [cheats/FB9B6960F530944D.txt](cheats/FB9B6960F530944D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 899A1B60B0B44747
 

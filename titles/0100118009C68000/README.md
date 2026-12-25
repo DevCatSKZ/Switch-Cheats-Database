@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A9DC352AAF1F548` | ? | 4 | [cheats/5A9DC352AAF1F548.txt](cheats/5A9DC352AAF1F548.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A9DC352AAF1F548
 

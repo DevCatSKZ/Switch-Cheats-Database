@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E9FDF38AE89D4265` | 1.0.0 | 3 | [cheats/E9FDF38AE89D4265.txt](cheats/E9FDF38AE89D4265.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E9FDF38AE89D4265 (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `B55B6DBC68ECA640` | ? | 3 | [cheats/B55B6DBC68ECA640.txt](cheats/B55B6DBC68ECA640.txt) |
 | `ECA39AD294492A40` | ? | 3 | [cheats/ECA39AD294492A40.txt](cheats/ECA39AD294492A40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B55B6DBC68ECA640
 

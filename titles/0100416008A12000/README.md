@@ -7,7 +7,7 @@
 | `D89F30F59FB8FB77` | 1.0.1 | 12 | [cheats/D89F30F59FB8FB77.txt](cheats/D89F30F59FB8FB77.txt) |
 | `BDB65BAE30A95ABE` | 1.0.0 | 7 | [cheats/BDB65BAE30A95ABE.txt](cheats/BDB65BAE30A95ABE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D89F30F59FB8FB77 (v1.0.1)
 

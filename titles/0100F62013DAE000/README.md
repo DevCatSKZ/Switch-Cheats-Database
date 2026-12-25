@@ -7,7 +7,7 @@
 | `CAAB49AAB17E5044` | 1.6 | 9 | [cheats/CAAB49AAB17E5044.txt](cheats/CAAB49AAB17E5044.txt) |
 | `265B7EE5BB75864A` | ? | 25 | [cheats/265B7EE5BB75864A.txt](cheats/265B7EE5BB75864A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CAAB49AAB17E5044 (v1.6)
 

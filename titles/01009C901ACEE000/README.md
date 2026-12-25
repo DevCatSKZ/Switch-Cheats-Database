@@ -7,7 +7,7 @@
 | `28F0F26428DF8C89` | 1.0.0 | 6 | [cheats/28F0F26428DF8C89.txt](cheats/28F0F26428DF8C89.txt) |
 | `78BD7CEFA261C9DA` | ? | 6 | [cheats/78BD7CEFA261C9DA.txt](cheats/78BD7CEFA261C9DA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28F0F26428DF8C89 (v1.0.0)
 

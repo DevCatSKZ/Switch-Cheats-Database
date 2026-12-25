@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ECA7BCDC056188AD` | 1.0.0 | 7 | [cheats/ECA7BCDC056188AD.txt](cheats/ECA7BCDC056188AD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ECA7BCDC056188AD (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `71BC018CC0C03B3B` | 1.0.1 | 7 | [cheats/71BC018CC0C03B3B.txt](cheats/71BC018CC0C03B3B.txt) |
 | `ACD3DC5D31B7E7FE` | 1.0.0 | 6 | [cheats/ACD3DC5D31B7E7FE.txt](cheats/ACD3DC5D31B7E7FE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 71BC018CC0C03B3B (v1.0.1)
 

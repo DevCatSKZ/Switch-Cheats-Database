@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `25CE48F161DDF0CB` | 1.1.0 | 2 | [cheats/25CE48F161DDF0CB.txt](cheats/25CE48F161DDF0CB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 25CE48F161DDF0CB (v1.1.0)
 

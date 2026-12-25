@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `469A52D777C7104D` | 1.0.1 | 8 | [cheats/469A52D777C7104D.txt](cheats/469A52D777C7104D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 469A52D777C7104D (v1.0.1)
 

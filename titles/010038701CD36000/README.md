@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1A1EA3EEEDF3AA7F` | 1.0.0 | 3 | [cheats/1A1EA3EEEDF3AA7F.txt](cheats/1A1EA3EEEDF3AA7F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1A1EA3EEEDF3AA7F (v1.0.0)
 

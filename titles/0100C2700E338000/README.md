@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D37C29F215A33A45` | ? | 2 | [cheats/D37C29F215A33A45.txt](cheats/D37C29F215A33A45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D37C29F215A33A45
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0CAFE20D98847B76` | 1.01.06 | 4 | [cheats/0CAFE20D98847B76.txt](cheats/0CAFE20D98847B76.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0CAFE20D98847B76 (v1.01.06)
 

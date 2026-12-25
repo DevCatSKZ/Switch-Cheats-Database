@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `37BAB4D99968F748` | ? | 4 | [cheats/37BAB4D99968F748.txt](cheats/37BAB4D99968F748.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 37BAB4D99968F748
 

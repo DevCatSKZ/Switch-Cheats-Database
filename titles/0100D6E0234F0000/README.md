@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E705A7F301F62A61` | 1.0.3 | 7 | [cheats/E705A7F301F62A61.txt](cheats/E705A7F301F62A61.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E705A7F301F62A61 (v1.0.3)
 

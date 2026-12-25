@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CC9ABDFA887F316D` | 1.3.0 | 88 | [cheats/CC9ABDFA887F316D.txt](cheats/CC9ABDFA887F316D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC9ABDFA887F316D (v1.3.0)
 

@@ -8,7 +8,7 @@
 | `43DF498AFEDEE217` | ? | 33 | [cheats/43DF498AFEDEE217.txt](cheats/43DF498AFEDEE217.txt) |
 | `F9D1ECEBB1F2D952` | ? | 5 | [cheats/F9D1ECEBB1F2D952.txt](cheats/F9D1ECEBB1F2D952.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20AFAC2934B74A51
 

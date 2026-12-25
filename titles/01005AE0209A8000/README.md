@@ -7,7 +7,7 @@
 | `7FB0CED6B8B51B80` | 1.8.0 | 18 | [cheats/7FB0CED6B8B51B80.txt](cheats/7FB0CED6B8B51B80.txt) |
 | `CF46E1D304E869DF` | 1.0.1 | 18 | [cheats/CF46E1D304E869DF.txt](cheats/CF46E1D304E869DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7FB0CED6B8B51B80 (v1.8.0)
 

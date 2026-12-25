@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BDFC6F3EA589874D` | ? | 6 | [cheats/BDFC6F3EA589874D.txt](cheats/BDFC6F3EA589874D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BDFC6F3EA589874D
 

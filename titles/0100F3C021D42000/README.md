@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `261B050AA05CF06D` | 1.0.1 | 6 | [cheats/261B050AA05CF06D.txt](cheats/261B050AA05CF06D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 261B050AA05CF06D (v1.0.1)
 

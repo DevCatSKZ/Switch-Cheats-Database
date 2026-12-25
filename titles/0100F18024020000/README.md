@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `800C268AA89270E5` | 1.0 | 5 | [cheats/800C268AA89270E5.txt](cheats/800C268AA89270E5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 800C268AA89270E5 (v1.0)
 

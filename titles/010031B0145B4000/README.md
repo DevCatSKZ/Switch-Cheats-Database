@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EAF3511193618B2A` | 1.05 | 10 | [cheats/EAF3511193618B2A.txt](cheats/EAF3511193618B2A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EAF3511193618B2A (v1.05)
 

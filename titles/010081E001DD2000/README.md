@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `440BA52CE133424A` | 1.0.0 | 9 | [cheats/440BA52CE133424A.txt](cheats/440BA52CE133424A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 440BA52CE133424A (v1.0.0)
 

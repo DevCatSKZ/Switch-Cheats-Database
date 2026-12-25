@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `336A031E50ADDEA3` | 1.0.0 | 2 | [cheats/336A031E50ADDEA3.txt](cheats/336A031E50ADDEA3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 336A031E50ADDEA3 (v1.0.0)
 

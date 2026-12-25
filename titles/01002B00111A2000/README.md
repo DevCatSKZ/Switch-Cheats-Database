@@ -11,7 +11,7 @@
 | `908CD685037018E9` | ? | 15 | [cheats/908CD685037018E9.txt](cheats/908CD685037018E9.txt) |
 | `935EBE83C4A06583` | ? | 86 | [cheats/935EBE83C4A06583.txt](cheats/935EBE83C4A06583.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C3CF52BF2B05D731 (v1.3.0)
 

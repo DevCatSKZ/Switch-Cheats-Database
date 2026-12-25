@@ -10,7 +10,7 @@
 | `4FD0F117E250F4F9` | ? | 3 | [cheats/4FD0F117E250F4F9.txt](cheats/4FD0F117E250F4F9.txt) |
 | `5E0B2AB13F32AF9A` | ? | 6 | [cheats/5E0B2AB13F32AF9A.txt](cheats/5E0B2AB13F32AF9A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EED1291D86692DD3 (v1.6.0.0)
 

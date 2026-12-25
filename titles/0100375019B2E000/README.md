@@ -7,7 +7,7 @@
 | `65DD0A8AC9E58CEB` | 1.0.3 | 18 | [cheats/65DD0A8AC9E58CEB.txt](cheats/65DD0A8AC9E58CEB.txt) |
 | `6BFE3AB84EE53B5E` | 1.0.2 | 12 | [cheats/6BFE3AB84EE53B5E.txt](cheats/6BFE3AB84EE53B5E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 65DD0A8AC9E58CEB (v1.0.3)
 

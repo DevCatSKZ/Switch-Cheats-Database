@@ -8,7 +8,7 @@
 | `4B2DB08F6277D771` | ? | 12 | [cheats/4B2DB08F6277D771.txt](cheats/4B2DB08F6277D771.txt) |
 | `5730DCF4C2DD8EBA` | ? | 12 | [cheats/5730DCF4C2DD8EBA.txt](cheats/5730DCF4C2DD8EBA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0570324E7DC2D797
 

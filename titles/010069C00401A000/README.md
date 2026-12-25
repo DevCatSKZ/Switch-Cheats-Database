@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `87B9B2E7C8997FDB` | ? | 6 | [cheats/87B9B2E7C8997FDB.txt](cheats/87B9B2E7C8997FDB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 87B9B2E7C8997FDB
 

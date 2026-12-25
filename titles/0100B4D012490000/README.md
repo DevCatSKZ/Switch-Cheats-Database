@@ -7,7 +7,7 @@
 | `722ADBB54278776D` | ? | 5 | [cheats/722ADBB54278776D.txt](cheats/722ADBB54278776D.txt) |
 | `DEED081549EB305B` | ? | 9 | [cheats/DEED081549EB305B.txt](cheats/DEED081549EB305B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 722ADBB54278776D
 

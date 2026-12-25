@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2BC3F1356EFA8560` | ? | 12 | [cheats/2BC3F1356EFA8560.txt](cheats/2BC3F1356EFA8560.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2BC3F1356EFA8560
 

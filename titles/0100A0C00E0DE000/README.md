@@ -7,7 +7,7 @@
 | `77DF5278A401D291` | 1.6.0 | 15 | [cheats/77DF5278A401D291.txt](cheats/77DF5278A401D291.txt) |
 | `2EC4D1B667108246` | ? | 5 | [cheats/2EC4D1B667108246.txt](cheats/2EC4D1B667108246.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 77DF5278A401D291 (v1.6.0)
 

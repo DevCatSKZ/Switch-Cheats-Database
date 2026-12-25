@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `903196324D35DB4E` | ? | 11 | [cheats/903196324D35DB4E.txt](cheats/903196324D35DB4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 903196324D35DB4E
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1D327B699C913A47` | 1.1.0 | 16 | [cheats/1D327B699C913A47.txt](cheats/1D327B699C913A47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1D327B699C913A47 (v1.1.0)
 

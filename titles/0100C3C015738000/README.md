@@ -7,7 +7,7 @@
 | `2E80DF19EDC11145` | ? | 10 | [cheats/2E80DF19EDC11145.txt](cheats/2E80DF19EDC11145.txt) |
 | `79B4095E7178694F` | ? | 10 | [cheats/79B4095E7178694F.txt](cheats/79B4095E7178694F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E80DF19EDC11145
 

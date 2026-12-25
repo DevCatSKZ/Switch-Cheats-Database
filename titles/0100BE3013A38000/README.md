@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C55DF60AEBBB4EAE` | 1.0.2 | 8 | [cheats/C55DF60AEBBB4EAE.txt](cheats/C55DF60AEBBB4EAE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C55DF60AEBBB4EAE (v1.0.2)
 

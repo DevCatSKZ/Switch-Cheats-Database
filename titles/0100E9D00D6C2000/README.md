@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9A5B6A581DFE374C` | ? | 3 | [cheats/9A5B6A581DFE374C.txt](cheats/9A5B6A581DFE374C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9A5B6A581DFE374C
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B4A72D51461E41A` | 1.0.1 | 12 | [cheats/4B4A72D51461E41A.txt](cheats/4B4A72D51461E41A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B4A72D51461E41A (v1.0.1)
 

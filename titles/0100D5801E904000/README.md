@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C6C1CAD7DD0F94EF` | 1.0.4 | 2 | [cheats/C6C1CAD7DD0F94EF.txt](cheats/C6C1CAD7DD0F94EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C6C1CAD7DD0F94EF (v1.0.4)
 

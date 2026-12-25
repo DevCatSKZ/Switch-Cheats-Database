@@ -7,7 +7,7 @@
 | `621EE66A6743D750` | 1.0.1 | 17 | [cheats/621EE66A6743D750.txt](cheats/621EE66A6743D750.txt) |
 | `ADC8FED84D846EE8` | ? | 22 | [cheats/ADC8FED84D846EE8.txt](cheats/ADC8FED84D846EE8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 621EE66A6743D750 (v1.0.1)
 

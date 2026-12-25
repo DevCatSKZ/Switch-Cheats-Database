@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D724828447669524` | 1.0.0 | 2 | [cheats/D724828447669524.txt](cheats/D724828447669524.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D724828447669524 (v1.0.0)
 

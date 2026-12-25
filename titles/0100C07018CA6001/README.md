@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C271AFE5627D2169` | 1.0.0 | 9 | [cheats/C271AFE5627D2169.txt](cheats/C271AFE5627D2169.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C271AFE5627D2169 (v1.0.0)
 

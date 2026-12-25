@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6B85214AE4DA299F` | 1.2.1 | 6 | [cheats/6B85214AE4DA299F.txt](cheats/6B85214AE4DA299F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B85214AE4DA299F (v1.2.1)
 

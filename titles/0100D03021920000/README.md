@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C9E29556249C3100` | 1.0.2 | 21 | [cheats/C9E29556249C3100.txt](cheats/C9E29556249C3100.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C9E29556249C3100 (v1.0.2)
 

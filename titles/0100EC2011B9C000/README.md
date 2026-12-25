@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `52374A85F1EC7A44` | ? | 2 | [cheats/52374A85F1EC7A44.txt](cheats/52374A85F1EC7A44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 52374A85F1EC7A44
 

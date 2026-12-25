@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9DDB09ED29CFD95F` | ? | 4 | [cheats/9DDB09ED29CFD95F.txt](cheats/9DDB09ED29CFD95F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9DDB09ED29CFD95F
 

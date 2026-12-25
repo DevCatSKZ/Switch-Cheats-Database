@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `56DE44E38C9A4B44` | ? | 3 | [cheats/56DE44E38C9A4B44.txt](cheats/56DE44E38C9A4B44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56DE44E38C9A4B44
 

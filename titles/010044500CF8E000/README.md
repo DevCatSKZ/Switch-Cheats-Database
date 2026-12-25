@@ -7,7 +7,7 @@
 | `9B3DDF2FB9100E51` | 1.1.0 | 69 | [cheats/9B3DDF2FB9100E51.txt](cheats/9B3DDF2FB9100E51.txt) |
 | `052FCB358955ED48` | ? | 3 | [cheats/052FCB358955ED48.txt](cheats/052FCB358955ED48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B3DDF2FB9100E51 (v1.1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `67C9CA1428222752` | 1.0.0 | 47 | [cheats/67C9CA1428222752.txt](cheats/67C9CA1428222752.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 67C9CA1428222752 (v1.0.0)
 

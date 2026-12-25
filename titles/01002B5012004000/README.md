@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `27E9E9DD95465D4E` | 1.0.0 | 6 | [cheats/27E9E9DD95465D4E.txt](cheats/27E9E9DD95465D4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 27E9E9DD95465D4E (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B2A838FE966CB54E` | 1.0.0 | 2 | [cheats/B2A838FE966CB54E.txt](cheats/B2A838FE966CB54E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B2A838FE966CB54E (v1.0.0)
 

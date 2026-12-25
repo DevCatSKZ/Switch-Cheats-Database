@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `06281C2C7552D226` | 1.0.0 | 8 | [cheats/06281C2C7552D226.txt](cheats/06281C2C7552D226.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 06281C2C7552D226 (v1.0.0)
 

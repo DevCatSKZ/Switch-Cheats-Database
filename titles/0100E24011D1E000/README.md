@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A93E92489A625147` | 1.11 | 2 | [cheats/A93E92489A625147.txt](cheats/A93E92489A625147.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A93E92489A625147 (v1.11)
 

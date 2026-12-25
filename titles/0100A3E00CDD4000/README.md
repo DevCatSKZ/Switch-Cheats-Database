@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A787B2580D70DF2F` | 1.3.0 | 5 | [cheats/A787B2580D70DF2F.txt](cheats/A787B2580D70DF2F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A787B2580D70DF2F (v1.3.0)
 

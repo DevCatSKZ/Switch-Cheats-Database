@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8AC5AB12589A13BE` | 1.0.1 | 12 | [cheats/8AC5AB12589A13BE.txt](cheats/8AC5AB12589A13BE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8AC5AB12589A13BE (v1.0.1)
 

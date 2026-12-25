@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF127F2A7813C637` | ? | 2 | [cheats/AF127F2A7813C637.txt](cheats/AF127F2A7813C637.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF127F2A7813C637
 

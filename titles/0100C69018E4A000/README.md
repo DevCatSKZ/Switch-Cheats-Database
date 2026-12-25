@@ -9,7 +9,7 @@
 | `3B5290AE19D72380` | ? | 27 | [cheats/3B5290AE19D72380.txt](cheats/3B5290AE19D72380.txt) |
 | `671E7EBC9B527ED8` | ? | 27 | [cheats/671E7EBC9B527ED8.txt](cheats/671E7EBC9B527ED8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 715B46F900C6C8C4 (v1.9.13726.20.65)
 

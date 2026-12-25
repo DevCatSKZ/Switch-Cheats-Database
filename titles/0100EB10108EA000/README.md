@@ -7,7 +7,7 @@
 | `99C3B03AA94F9ED7` | ? | 5 | [cheats/99C3B03AA94F9ED7.txt](cheats/99C3B03AA94F9ED7.txt) |
 | `E4E950730783F283` | ? | 4 | [cheats/E4E950730783F283.txt](cheats/E4E950730783F283.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 99C3B03AA94F9ED7
 

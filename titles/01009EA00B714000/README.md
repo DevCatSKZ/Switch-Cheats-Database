@@ -13,7 +13,7 @@
 | `FC03E9C290B99944` | ? | 11 | [cheats/FC03E9C290B99944.txt](cheats/FC03E9C290B99944.txt) |
 | `FD04FC9F3849184D` | ? | 6 | [cheats/FD04FC9F3849184D.txt](cheats/FD04FC9F3849184D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC0392FB78995746 (v1.7.0)
 

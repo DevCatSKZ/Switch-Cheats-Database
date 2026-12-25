@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C30A2D719AAF3A38` | 1.0.0 | 9 | [cheats/C30A2D719AAF3A38.txt](cheats/C30A2D719AAF3A38.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C30A2D719AAF3A38 (v1.0.0)
 

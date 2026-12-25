@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `386BEBC9FECA6589` | 1.0.0 | 5 | [cheats/386BEBC9FECA6589.txt](cheats/386BEBC9FECA6589.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 386BEBC9FECA6589 (v1.0.0)
 

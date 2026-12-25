@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7A209CDC777FA2A5` | 1.14.2.0 | 2 | [cheats/7A209CDC777FA2A5.txt](cheats/7A209CDC777FA2A5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A209CDC777FA2A5 (v1.14.2.0)
 

@@ -7,7 +7,7 @@
 | `0988BA5931F79147` | 1.14.0 | 2 | [cheats/0988BA5931F79147.txt](cheats/0988BA5931F79147.txt) |
 | `378A61255CA26C4E` | ? | 4 | [cheats/378A61255CA26C4E.txt](cheats/378A61255CA26C4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0988BA5931F79147 (v1.14.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0F9AFFB0CCBEAD2E` | ? | 2 | [cheats/0F9AFFB0CCBEAD2E.txt](cheats/0F9AFFB0CCBEAD2E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F9AFFB0CCBEAD2E
 

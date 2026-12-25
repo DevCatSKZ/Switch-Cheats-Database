@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2C7A626BA5F25D5F` | 1.0.1 | 107 | [cheats/2C7A626BA5F25D5F.txt](cheats/2C7A626BA5F25D5F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C7A626BA5F25D5F (v1.0.1)
 

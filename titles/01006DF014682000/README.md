@@ -8,7 +8,7 @@
 | `437D1636AA93D390` | 1.0.2 | 13 | [cheats/437D1636AA93D390.txt](cheats/437D1636AA93D390.txt) |
 | `F0D0A9CC07EF507B` | ? | 10 | [cheats/F0D0A9CC07EF507B.txt](cheats/F0D0A9CC07EF507B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5FCC5A8EDF6244C4 (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E37415338F94905A` | ? | 5 | [cheats/E37415338F94905A.txt](cheats/E37415338F94905A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E37415338F94905A
 

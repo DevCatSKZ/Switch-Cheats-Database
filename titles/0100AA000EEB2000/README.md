@@ -9,7 +9,7 @@
 | `890C24797AE69073` | ? | 133 | [cheats/890C24797AE69073.txt](cheats/890C24797AE69073.txt) |
 | `B781309CF5399C6A` | ? | 118 | [cheats/B781309CF5399C6A.txt](cheats/B781309CF5399C6A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5CE05588B1D56EC0
 

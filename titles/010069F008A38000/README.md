@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `17BDA7A970B681FF` | 1.0.1 | 6 | [cheats/17BDA7A970B681FF.txt](cheats/17BDA7A970B681FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 17BDA7A970B681FF (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BF1CC1D6D44BD1AE` | 1.0.0 | 5 | [cheats/BF1CC1D6D44BD1AE.txt](cheats/BF1CC1D6D44BD1AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BF1CC1D6D44BD1AE (v1.0.0)
 

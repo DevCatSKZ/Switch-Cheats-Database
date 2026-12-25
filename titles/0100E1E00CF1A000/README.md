@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CF6726CDEC67C44F` | ? | 8 | [cheats/CF6726CDEC67C44F.txt](cheats/CF6726CDEC67C44F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CF6726CDEC67C44F
 

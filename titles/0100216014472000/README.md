@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3CCC1ED23383F22F` | ? | 2 | [cheats/3CCC1ED23383F22F.txt](cheats/3CCC1ED23383F22F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3CCC1ED23383F22F
 

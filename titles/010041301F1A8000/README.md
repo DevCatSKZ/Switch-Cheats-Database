@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B66E88F1D2A38B3E` | 1.0 | 3 | [cheats/B66E88F1D2A38B3E.txt](cheats/B66E88F1D2A38B3E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B66E88F1D2A38B3E (v1.0)
 

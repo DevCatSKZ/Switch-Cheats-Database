@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16DF2D999C7ADAD7` | ? | 106 | [cheats/16DF2D999C7ADAD7.txt](cheats/16DF2D999C7ADAD7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16DF2D999C7ADAD7
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6715BD4DE2E7001D` | 1.1.0 | 6 | [cheats/6715BD4DE2E7001D.txt](cheats/6715BD4DE2E7001D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6715BD4DE2E7001D (v1.1.0)
 

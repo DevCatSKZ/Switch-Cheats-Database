@@ -7,7 +7,7 @@
 | `65EF4BC77B974E05` | 1.0.8 | 10 | [cheats/65EF4BC77B974E05.txt](cheats/65EF4BC77B974E05.txt) |
 | `EE5B01D270102C92` | ? | 2 | [cheats/EE5B01D270102C92.txt](cheats/EE5B01D270102C92.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 65EF4BC77B974E05 (v1.0.8)
 

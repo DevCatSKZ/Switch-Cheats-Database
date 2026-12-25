@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `64A8DA29D4719019` | ? | 4 | [cheats/64A8DA29D4719019.txt](cheats/64A8DA29D4719019.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 64A8DA29D4719019
 

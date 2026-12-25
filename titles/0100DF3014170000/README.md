@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AE447162B398E86D` | ? | 7 | [cheats/AE447162B398E86D.txt](cheats/AE447162B398E86D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE447162B398E86D
 

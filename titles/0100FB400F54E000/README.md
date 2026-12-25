@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `72971EF198D7792B` | ? | 2 | [cheats/72971EF198D7792B.txt](cheats/72971EF198D7792B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 72971EF198D7792B
 

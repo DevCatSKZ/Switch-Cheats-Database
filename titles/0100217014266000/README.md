@@ -7,7 +7,7 @@
 | `2F81A2EC9B298B37` | 1.0.1 | 130 | [cheats/2F81A2EC9B298B37.txt](cheats/2F81A2EC9B298B37.txt) |
 | `6464CF665ABC9842` | ? | 131 | [cheats/6464CF665ABC9842.txt](cheats/6464CF665ABC9842.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2F81A2EC9B298B37 (v1.0.1)
 

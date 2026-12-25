@@ -7,7 +7,7 @@
 | `9B3DE98F500BA4FF` | ? | 8 | [cheats/9B3DE98F500BA4FF.txt](cheats/9B3DE98F500BA4FF.txt) |
 | `E1783A922CA90E2F` | ? | 4 | [cheats/E1783A922CA90E2F.txt](cheats/E1783A922CA90E2F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B3DE98F500BA4FF
 

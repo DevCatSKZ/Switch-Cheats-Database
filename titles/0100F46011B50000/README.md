@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AD1D1E92D1BD38D5` | ? | 4 | [cheats/AD1D1E92D1BD38D5.txt](cheats/AD1D1E92D1BD38D5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AD1D1E92D1BD38D5
 

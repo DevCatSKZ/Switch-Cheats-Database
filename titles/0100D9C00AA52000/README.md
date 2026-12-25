@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B1F3C4E8D93B74A` | 1.0.0 | 5 | [cheats/3B1F3C4E8D93B74A.txt](cheats/3B1F3C4E8D93B74A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B1F3C4E8D93B74A (v1.0.0)
 

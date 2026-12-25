@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F30069D2EDE974A` | ? | 4 | [cheats/4F30069D2EDE974A.txt](cheats/4F30069D2EDE974A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F30069D2EDE974A
 

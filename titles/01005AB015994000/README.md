@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6F1BEE519CDF2B7C` | 1.0.0 | 7 | [cheats/6F1BEE519CDF2B7C.txt](cheats/6F1BEE519CDF2B7C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6F1BEE519CDF2B7C (v1.0.0)
 

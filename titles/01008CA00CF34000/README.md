@@ -7,7 +7,7 @@
 | `8CA43E408D847247` | 1.0.1 | 3 | [cheats/8CA43E408D847247.txt](cheats/8CA43E408D847247.txt) |
 | `FCE8993D4423A144` | ? | 7 | [cheats/FCE8993D4423A144.txt](cheats/FCE8993D4423A144.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8CA43E408D847247 (v1.0.1)
 

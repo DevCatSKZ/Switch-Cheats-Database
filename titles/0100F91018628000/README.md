@@ -9,7 +9,7 @@
 | `E0AD8C25141AC915` | ? | 6 | [cheats/E0AD8C25141AC915.txt](cheats/E0AD8C25141AC915.txt) |
 | `F854382C73D2D429` | ? | 6 | [cheats/F854382C73D2D429.txt](cheats/F854382C73D2D429.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4786B053B8806C30 (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `DC8170C81CB4F142` | ? | 5 | [cheats/DC8170C81CB4F142.txt](cheats/DC8170C81CB4F142.txt) |
 | `EB87BF4D8C40564A` | ? | 5 | [cheats/EB87BF4D8C40564A.txt](cheats/EB87BF4D8C40564A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DC8170C81CB4F142
 

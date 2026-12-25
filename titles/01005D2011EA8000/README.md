@@ -8,7 +8,7 @@
 | `5C549B9BF83F254F` | ? | 14 | [cheats/5C549B9BF83F254F.txt](cheats/5C549B9BF83F254F.txt) |
 | `C7CF8F4FD4F19648` | ? | 7 | [cheats/C7CF8F4FD4F19648.txt](cheats/C7CF8F4FD4F19648.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F878E7CFCCBE14C
 

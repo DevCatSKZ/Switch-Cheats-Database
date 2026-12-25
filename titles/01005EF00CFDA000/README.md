@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0DF02AB1AA74AD0A` | 1.0.0 | 8 | [cheats/0DF02AB1AA74AD0A.txt](cheats/0DF02AB1AA74AD0A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0DF02AB1AA74AD0A (v1.0.0)
 

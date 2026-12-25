@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `88E11D3D8A79074F` | 1.0.0 | 6 | [cheats/88E11D3D8A79074F.txt](cheats/88E11D3D8A79074F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 88E11D3D8A79074F (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `1FE2563D9B1FF9B4` | ? | 11 | [cheats/1FE2563D9B1FF9B4.txt](cheats/1FE2563D9B1FF9B4.txt) |
 | `B9C8987A2F5EE46E` | ? | 10 | [cheats/B9C8987A2F5EE46E.txt](cheats/B9C8987A2F5EE46E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1FE2563D9B1FF9B4
 

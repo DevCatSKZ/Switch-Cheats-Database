@@ -7,7 +7,7 @@
 | `99F9D4269E90B84E` | ? | 2 | [cheats/99F9D4269E90B84E.txt](cheats/99F9D4269E90B84E.txt) |
 | `BD98F25704EC9447` | ? | 9 | [cheats/BD98F25704EC9447.txt](cheats/BD98F25704EC9447.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 99F9D4269E90B84E
 

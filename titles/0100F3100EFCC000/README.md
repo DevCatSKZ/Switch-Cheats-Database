@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6FDC6FFE937E5D78` | ? | 24 | [cheats/6FDC6FFE937E5D78.txt](cheats/6FDC6FFE937E5D78.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6FDC6FFE937E5D78
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CC39C06BF1194EB6` | 1.0.0 | 20 | [cheats/CC39C06BF1194EB6.txt](cheats/CC39C06BF1194EB6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC39C06BF1194EB6 (v1.0.0)
 

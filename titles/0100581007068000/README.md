@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `83F63A18C3490647` | 1.0.0 | 13 | [cheats/83F63A18C3490647.txt](cheats/83F63A18C3490647.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 83F63A18C3490647 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `95EA0179C1343A43` | 1.0.0 | 68 | [cheats/95EA0179C1343A43.txt](cheats/95EA0179C1343A43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 95EA0179C1343A43 (v1.0.0)
 

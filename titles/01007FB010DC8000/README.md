@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D3744AF2C376CDC4` | ? | 89 | [cheats/D3744AF2C376CDC4.txt](cheats/D3744AF2C376CDC4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3744AF2C376CDC4
 

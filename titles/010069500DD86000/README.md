@@ -7,7 +7,7 @@
 | `5AD84EFD9D28FDDE` | 1.0.0 | 21 | [cheats/5AD84EFD9D28FDDE.txt](cheats/5AD84EFD9D28FDDE.txt) |
 | `8ED19E5D6A9D71E7` | ? | 23 | [cheats/8ED19E5D6A9D71E7.txt](cheats/8ED19E5D6A9D71E7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5AD84EFD9D28FDDE (v1.0.0)
 

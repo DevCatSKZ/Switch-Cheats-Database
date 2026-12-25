@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89009B7BAF9012E5` | 1.0.1 | 5 | [cheats/89009B7BAF9012E5.txt](cheats/89009B7BAF9012E5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89009B7BAF9012E5 (v1.0.1)
 

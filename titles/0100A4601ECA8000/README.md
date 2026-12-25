@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B2F958F20F05BBC0` | 1.0.0 | 5 | [cheats/B2F958F20F05BBC0.txt](cheats/B2F958F20F05BBC0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B2F958F20F05BBC0 (v1.0.0)
 

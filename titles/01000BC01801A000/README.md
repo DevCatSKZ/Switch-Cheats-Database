@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6991A2E8D58C12D3` | ? | 13 | [cheats/6991A2E8D58C12D3.txt](cheats/6991A2E8D58C12D3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6991A2E8D58C12D3
 

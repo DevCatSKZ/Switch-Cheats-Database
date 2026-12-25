@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F82F507FB0C82B4D` | 1.0.0 | 2 | [cheats/F82F507FB0C82B4D.txt](cheats/F82F507FB0C82B4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F82F507FB0C82B4D (v1.0.0)
 

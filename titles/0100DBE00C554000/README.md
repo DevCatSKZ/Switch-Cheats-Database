@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BE9B1BE2C3EB8846` | 1.0.0 | 3 | [cheats/BE9B1BE2C3EB8846.txt](cheats/BE9B1BE2C3EB8846.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BE9B1BE2C3EB8846 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `81B7D2CA1A4BA899` | ? | 7 | [cheats/81B7D2CA1A4BA899.txt](cheats/81B7D2CA1A4BA899.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 81B7D2CA1A4BA899
 

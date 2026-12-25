@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5F93174ED502CEBA` | 1.0.0 | 11 | [cheats/5F93174ED502CEBA.txt](cheats/5F93174ED502CEBA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F93174ED502CEBA (v1.0.0)
 

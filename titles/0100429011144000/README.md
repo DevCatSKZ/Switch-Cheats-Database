@@ -8,7 +8,7 @@
 | `3D69FB7AB6106948` | ? | 10 | [cheats/3D69FB7AB6106948.txt](cheats/3D69FB7AB6106948.txt) |
 | `90BBAF36DD244C48` | ? | 12 | [cheats/90BBAF36DD244C48.txt](cheats/90BBAF36DD244C48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3DB5A1EDAF8454F (v1.23.83358)
 

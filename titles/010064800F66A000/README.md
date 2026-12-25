@@ -7,7 +7,7 @@
 | `1C37C3673E0E4E7A` | 1.0.2 | 9 | [cheats/1C37C3673E0E4E7A.txt](cheats/1C37C3673E0E4E7A.txt) |
 | `88D224694A04940F` | ? | 19 | [cheats/88D224694A04940F.txt](cheats/88D224694A04940F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1C37C3673E0E4E7A (v1.0.2)
 

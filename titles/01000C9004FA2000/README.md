@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `10597EDB95065A24` | 1.0.0 | 12 | [cheats/10597EDB95065A24.txt](cheats/10597EDB95065A24.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 10597EDB95065A24 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF7CF48B21607841` | ? | 9 | [cheats/AF7CF48B21607841.txt](cheats/AF7CF48B21607841.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF7CF48B21607841
 

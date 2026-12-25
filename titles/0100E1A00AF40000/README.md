@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `84F3EBF079D0C34D` | 1.0.1 | 37 | [cheats/84F3EBF079D0C34D.txt](cheats/84F3EBF079D0C34D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 84F3EBF079D0C34D (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1CAA05A4630E7769` | 1.4.0 | 4 | [cheats/1CAA05A4630E7769.txt](cheats/1CAA05A4630E7769.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1CAA05A4630E7769 (v1.4.0)
 

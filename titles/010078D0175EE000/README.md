@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8DC09D55790D4844` | 1.0.0 | 4 | [cheats/8DC09D55790D4844.txt](cheats/8DC09D55790D4844.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8DC09D55790D4844 (v1.0.0)
 

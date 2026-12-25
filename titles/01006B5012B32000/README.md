@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E13EE84F3A5F642` | 1.0.0 | 2 | [cheats/3E13EE84F3A5F642.txt](cheats/3E13EE84F3A5F642.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E13EE84F3A5F642 (v1.0.0)
 

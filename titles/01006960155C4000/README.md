@@ -7,7 +7,7 @@
 | `0A79F00465234A41` | ? | 10 | [cheats/0A79F00465234A41.txt](cheats/0A79F00465234A41.txt) |
 | `C08E8542DE755D42` | ? | 2 | [cheats/C08E8542DE755D42.txt](cheats/C08E8542DE755D42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A79F00465234A41
 

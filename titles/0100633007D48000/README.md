@@ -10,7 +10,7 @@
 | `67A6793CBA7C71FE` | ? | 14 | [cheats/67A6793CBA7C71FE.txt](cheats/67A6793CBA7C71FE.txt) |
 | `D1CEB177087BE472` | ? | 16 | [cheats/D1CEB177087BE472.txt](cheats/D1CEB177087BE472.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB968CFB649A5842 (v1.4.3.2)
 

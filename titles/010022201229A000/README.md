@@ -9,7 +9,7 @@
 | `2277B2804ED2C1C6` | 1.2.3 | 6 | [cheats/2277B2804ED2C1C6.txt](cheats/2277B2804ED2C1C6.txt) |
 | `E1A7BAF96C0B02F6` | 1.2.2 | 6 | [cheats/E1A7BAF96C0B02F6.txt](cheats/E1A7BAF96C0B02F6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8606D491B3218EDB (v1.3.4)
 

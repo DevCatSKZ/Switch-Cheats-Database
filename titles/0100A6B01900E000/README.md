@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `876C479825C037B1` | ? | 93 | [cheats/876C479825C037B1.txt](cheats/876C479825C037B1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 876C479825C037B1
 

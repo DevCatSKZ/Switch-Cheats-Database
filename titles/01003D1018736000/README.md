@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0F193508F9EF9840` | 1.0.0 | 9 | [cheats/0F193508F9EF9840.txt](cheats/0F193508F9EF9840.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0F193508F9EF9840 (v1.0.0)
 

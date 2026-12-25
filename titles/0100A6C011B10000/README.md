@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `863C6D1966C8217F` | 1.0.0 | 10 | [cheats/863C6D1966C8217F.txt](cheats/863C6D1966C8217F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 863C6D1966C8217F (v1.0.0)
 

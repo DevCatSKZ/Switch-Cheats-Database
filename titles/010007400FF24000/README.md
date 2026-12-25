@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `090B1F7F7AF35D00` | 1.0.1 | 21 | [cheats/090B1F7F7AF35D00.txt](cheats/090B1F7F7AF35D00.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 090B1F7F7AF35D00 (v1.0.1)
 

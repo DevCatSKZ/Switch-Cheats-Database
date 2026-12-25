@@ -13,7 +13,7 @@
 | `A1B50A4CE91A2C90` | ? | 12 | [cheats/A1B50A4CE91A2C90.txt](cheats/A1B50A4CE91A2C90.txt) |
 | `A1DB14453EE84E08` | ? | 42 | [cheats/A1DB14453EE84E08.txt](cheats/A1DB14453EE84E08.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2EF3BB19EAC3B0A5 (v1.5.0)
 

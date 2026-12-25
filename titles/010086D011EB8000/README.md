@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EDF9C3851A2EC4A0` | ? | 2 | [cheats/EDF9C3851A2EC4A0.txt](cheats/EDF9C3851A2EC4A0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EDF9C3851A2EC4A0
 

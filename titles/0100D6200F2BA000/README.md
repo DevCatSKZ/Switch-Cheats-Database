@@ -7,7 +7,7 @@
 | `6726A5080B7FBAC7` | ? | 22 | [cheats/6726A5080B7FBAC7.txt](cheats/6726A5080B7FBAC7.txt) |
 | `A89B6B019E1F02EF` | ? | 16 | [cheats/A89B6B019E1F02EF.txt](cheats/A89B6B019E1F02EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6726A5080B7FBAC7
 

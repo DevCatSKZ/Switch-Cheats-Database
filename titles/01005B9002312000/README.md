@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `148657004CD52EAF` | ? | 4 | [cheats/148657004CD52EAF.txt](cheats/148657004CD52EAF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 148657004CD52EAF
 

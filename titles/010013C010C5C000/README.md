@@ -8,7 +8,7 @@
 | `435CC4987292944F` | ? | 9 | [cheats/435CC4987292944F.txt](cheats/435CC4987292944F.txt) |
 | `A8EC2A50DFFAF94F` | ? | 22 | [cheats/A8EC2A50DFFAF94F.txt](cheats/A8EC2A50DFFAF94F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1D054498CF18F143
 

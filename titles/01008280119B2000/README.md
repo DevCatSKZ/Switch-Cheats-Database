@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A438AAA96812FE44` | ? | 1 | [cheats/A438AAA96812FE44.txt](cheats/A438AAA96812FE44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A438AAA96812FE44
 

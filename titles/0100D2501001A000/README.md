@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E2B065027E78663` | 1.0.0 | 14 | [cheats/4E2B065027E78663.txt](cheats/4E2B065027E78663.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E2B065027E78663 (v1.0.0)
 

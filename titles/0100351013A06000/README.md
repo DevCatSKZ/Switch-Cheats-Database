@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `668D86248CB21165` | ? | 5 | [cheats/668D86248CB21165.txt](cheats/668D86248CB21165.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 668D86248CB21165
 

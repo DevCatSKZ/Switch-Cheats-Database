@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `814BB22A30CB2D84` | 1.0.0 | 3 | [cheats/814BB22A30CB2D84.txt](cheats/814BB22A30CB2D84.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 814BB22A30CB2D84 (v1.0.0)
 

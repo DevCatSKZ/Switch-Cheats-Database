@@ -7,7 +7,7 @@
 | `3D7FCD24D5EE4042` | ? | 11 | [cheats/3D7FCD24D5EE4042.txt](cheats/3D7FCD24D5EE4042.txt) |
 | `D54A9E2CC4BA2947` | ? | 8 | [cheats/D54A9E2CC4BA2947.txt](cheats/D54A9E2CC4BA2947.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D7FCD24D5EE4042
 

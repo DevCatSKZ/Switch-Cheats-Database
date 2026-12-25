@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9EAA0A8818EA8546` | ? | 2 | [cheats/9EAA0A8818EA8546.txt](cheats/9EAA0A8818EA8546.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9EAA0A8818EA8546
 

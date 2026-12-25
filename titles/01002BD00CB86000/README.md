@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `828197C1DA25EA47` | ? | 6 | [cheats/828197C1DA25EA47.txt](cheats/828197C1DA25EA47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 828197C1DA25EA47
 

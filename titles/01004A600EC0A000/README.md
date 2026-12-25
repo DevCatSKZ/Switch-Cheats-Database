@@ -14,7 +14,7 @@
 | `CADE195FE9F14B2A` | ? | 16 | [cheats/CADE195FE9F14B2A.txt](cheats/CADE195FE9F14B2A.txt) |
 | `FDBD4273618F7207` | ? | 4 | [cheats/FDBD4273618F7207.txt](cheats/FDBD4273618F7207.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 70F3F6751D73C644 (v1.3.4)
 

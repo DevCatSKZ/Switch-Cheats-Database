@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F80363545EAA634A` | 1.0.0 | 3 | [cheats/F80363545EAA634A.txt](cheats/F80363545EAA634A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F80363545EAA634A (v1.0.0)
 

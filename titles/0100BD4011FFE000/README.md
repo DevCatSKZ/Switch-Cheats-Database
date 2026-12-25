@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C8627E913DEB5943` | 1.0.2 | 6 | [cheats/C8627E913DEB5943.txt](cheats/C8627E913DEB5943.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C8627E913DEB5943 (v1.0.2)
 

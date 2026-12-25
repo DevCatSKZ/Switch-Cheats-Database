@@ -7,7 +7,7 @@
 | `815A2C19D1767896` | 1.0.1 | 39 | [cheats/815A2C19D1767896.txt](cheats/815A2C19D1767896.txt) |
 | `0C869F41B8B9175E` | ? | 13 | [cheats/0C869F41B8B9175E.txt](cheats/0C869F41B8B9175E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 815A2C19D1767896 (v1.0.1)
 

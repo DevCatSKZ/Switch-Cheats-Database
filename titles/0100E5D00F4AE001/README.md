@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `546537EDE7D31355` | ? | 6 | [cheats/546537EDE7D31355.txt](cheats/546537EDE7D31355.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 546537EDE7D31355
 

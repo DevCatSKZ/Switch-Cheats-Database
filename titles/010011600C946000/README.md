@@ -7,7 +7,7 @@
 | `EF72A4B5BF1973F3` | 1.2.1 | 4 | [cheats/EF72A4B5BF1973F3.txt](cheats/EF72A4B5BF1973F3.txt) |
 | `2FF317A1828BC0FC` | ? | 2 | [cheats/2FF317A1828BC0FC.txt](cheats/2FF317A1828BC0FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF72A4B5BF1973F3 (v1.2.1)
 

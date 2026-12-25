@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A73E8BF6D692314A` | ? | 6 | [cheats/A73E8BF6D692314A.txt](cheats/A73E8BF6D692314A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A73E8BF6D692314A
 

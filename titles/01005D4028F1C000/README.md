@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0C5EF7EA8F559A29` | 0.1.0.29650 | 34 | [cheats/0C5EF7EA8F559A29.txt](cheats/0C5EF7EA8F559A29.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C5EF7EA8F559A29 (v0.1.0.29650)
 

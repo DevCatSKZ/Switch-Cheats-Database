@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EE2490D5530CF03F` | ? | 4 | [cheats/EE2490D5530CF03F.txt](cheats/EE2490D5530CF03F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EE2490D5530CF03F
 

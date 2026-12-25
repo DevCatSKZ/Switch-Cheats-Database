@@ -7,7 +7,7 @@
 | `68792D09C3CF40EA` | ? | 93 | [cheats/68792D09C3CF40EA.txt](cheats/68792D09C3CF40EA.txt) |
 | `F5B7B4175E432E46` | ? | 83 | [cheats/F5B7B4175E432E46.txt](cheats/F5B7B4175E432E46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 68792D09C3CF40EA
 

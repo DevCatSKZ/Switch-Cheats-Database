@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B72E50654484B5C1` | 1.0 | 6 | [cheats/B72E50654484B5C1.txt](cheats/B72E50654484B5C1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B72E50654484B5C1 (v1.0)
 

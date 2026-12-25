@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4C6727375D877B90` | 1.01 | 4 | [cheats/4C6727375D877B90.txt](cheats/4C6727375D877B90.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C6727375D877B90 (v1.01)
 

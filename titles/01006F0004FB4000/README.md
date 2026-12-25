@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4935E4EF30E27318` | 1.0.0 | 5 | [cheats/4935E4EF30E27318.txt](cheats/4935E4EF30E27318.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4935E4EF30E27318 (v1.0.0)
 

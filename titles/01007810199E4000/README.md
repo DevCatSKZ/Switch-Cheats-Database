@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A1C395F26A0144F7` | 1.8 | 3 | [cheats/A1C395F26A0144F7.txt](cheats/A1C395F26A0144F7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A1C395F26A0144F7 (v1.8)
 

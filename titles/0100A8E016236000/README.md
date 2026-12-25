@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `82AF4E16BBC0BEC8` | 1.0.0 | 17 | [cheats/82AF4E16BBC0BEC8.txt](cheats/82AF4E16BBC0BEC8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82AF4E16BBC0BEC8 (v1.0.0)
 

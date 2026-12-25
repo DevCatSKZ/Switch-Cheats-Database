@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E1C377AD4E43DEC7` | 1.0.0 | 8 | [cheats/E1C377AD4E43DEC7.txt](cheats/E1C377AD4E43DEC7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E1C377AD4E43DEC7 (v1.0.0)
 

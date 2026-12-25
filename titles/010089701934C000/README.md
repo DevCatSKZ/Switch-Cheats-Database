@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5AEA32C501E4C03B` | 1.0.0 | 20 | [cheats/5AEA32C501E4C03B.txt](cheats/5AEA32C501E4C03B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5AEA32C501E4C03B (v1.0.0)
 

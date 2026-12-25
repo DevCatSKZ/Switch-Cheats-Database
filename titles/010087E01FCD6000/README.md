@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ACD959FBAECADE00` | 2.0.27 | 8 | [cheats/ACD959FBAECADE00.txt](cheats/ACD959FBAECADE00.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ACD959FBAECADE00 (v2.0.27)
 

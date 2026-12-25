@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `53B9D027023E4D44` | ? | 3 | [cheats/53B9D027023E4D44.txt](cheats/53B9D027023E4D44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53B9D027023E4D44
 

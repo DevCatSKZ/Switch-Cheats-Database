@@ -7,7 +7,7 @@
 | `8F55F6F72C9E9F4E` | ? | 5 | [cheats/8F55F6F72C9E9F4E.txt](cheats/8F55F6F72C9E9F4E.txt) |
 | `C3AF706F3F7844EA` | ? | 5 | [cheats/C3AF706F3F7844EA.txt](cheats/C3AF706F3F7844EA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8F55F6F72C9E9F4E
 

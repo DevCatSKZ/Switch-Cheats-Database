@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `082877BEBFC541F0` | 0.7 | 14 | [cheats/082877BEBFC541F0.txt](cheats/082877BEBFC541F0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 082877BEBFC541F0 (v0.7)
 

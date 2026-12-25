@@ -8,7 +8,7 @@
 | `841ACBA67F588DF5` | 1.2.0 | 6 | [cheats/841ACBA67F588DF5.txt](cheats/841ACBA67F588DF5.txt) |
 | `695AF56D26630F0D` | 1.1.0 | 13 | [cheats/695AF56D26630F0D.txt](cheats/695AF56D26630F0D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A753E6CFC9A3A3D9 (v1.4.3)
 

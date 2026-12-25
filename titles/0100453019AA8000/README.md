@@ -8,7 +8,7 @@
 | `2A720C7CE5C84905` | 1.0.2 | 121 | [cheats/2A720C7CE5C84905.txt](cheats/2A720C7CE5C84905.txt) |
 | `3F2425864CF22684` | 1.0.1 | 72 | [cheats/3F2425864CF22684.txt](cheats/3F2425864CF22684.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EC4ED46BBC4A9EBB (v2.0.0)
 

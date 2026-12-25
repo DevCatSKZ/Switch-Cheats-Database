@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CEED69743F258249` | 1.1.0 | 2 | [cheats/CEED69743F258249.txt](cheats/CEED69743F258249.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CEED69743F258249 (v1.1.0)
 

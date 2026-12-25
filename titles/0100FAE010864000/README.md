@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `22F902EA52FB9449` | ? | 9 | [cheats/22F902EA52FB9449.txt](cheats/22F902EA52FB9449.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 22F902EA52FB9449
 

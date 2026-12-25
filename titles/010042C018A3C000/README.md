@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3CB1B2D3096CE166` | ? | 11 | [cheats/3CB1B2D3096CE166.txt](cheats/3CB1B2D3096CE166.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3CB1B2D3096CE166
 

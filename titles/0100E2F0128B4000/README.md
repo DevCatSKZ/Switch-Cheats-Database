@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AC6FC4429263DB45` | ? | 6 | [cheats/AC6FC4429263DB45.txt](cheats/AC6FC4429263DB45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AC6FC4429263DB45
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `41A645991B6FD04B` | ? | 29 | [cheats/41A645991B6FD04B.txt](cheats/41A645991B6FD04B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 41A645991B6FD04B
 

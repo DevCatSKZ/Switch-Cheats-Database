@@ -8,7 +8,7 @@
 | `AB09E78CDFEC6E08` | ? | 1 | [cheats/AB09E78CDFEC6E08.txt](cheats/AB09E78CDFEC6E08.txt) |
 | `FF114A09D935BE7A` | ? | 3 | [cheats/FF114A09D935BE7A.txt](cheats/FF114A09D935BE7A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8A39E660F956BB00 (v1.0.3)
 

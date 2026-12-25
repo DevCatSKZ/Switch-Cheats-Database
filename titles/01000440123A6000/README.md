@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5971FEAA4EE83249` | ? | 4 | [cheats/5971FEAA4EE83249.txt](cheats/5971FEAA4EE83249.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5971FEAA4EE83249
 

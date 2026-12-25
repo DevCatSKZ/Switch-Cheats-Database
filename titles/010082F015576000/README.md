@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8BFBF5B8A7098443` | 1.0.5 | 9 | [cheats/8BFBF5B8A7098443.txt](cheats/8BFBF5B8A7098443.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8BFBF5B8A7098443 (v1.0.5)
 

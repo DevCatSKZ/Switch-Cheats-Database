@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `27A3DDAA287C00B4` | 1.0.0 | 6 | [cheats/27A3DDAA287C00B4.txt](cheats/27A3DDAA287C00B4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 27A3DDAA287C00B4 (v1.0.0)
 

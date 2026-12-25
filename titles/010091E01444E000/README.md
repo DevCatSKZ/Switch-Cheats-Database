@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DE0B0B4EFD81E24D` | ? | 6 | [cheats/DE0B0B4EFD81E24D.txt](cheats/DE0B0B4EFD81E24D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DE0B0B4EFD81E24D
 

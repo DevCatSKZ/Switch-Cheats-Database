@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FBE4C2EAE551F40A` | 1.0.1 | 9 | [cheats/FBE4C2EAE551F40A.txt](cheats/FBE4C2EAE551F40A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FBE4C2EAE551F40A (v1.0.1)
 

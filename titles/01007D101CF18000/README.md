@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ACB1249491DD1AE9` | 1.1.9 | 21 | [cheats/ACB1249491DD1AE9.txt](cheats/ACB1249491DD1AE9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ACB1249491DD1AE9 (v1.1.9)
 

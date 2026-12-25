@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `567CB20694B517F3` | ? | 6 | [cheats/567CB20694B517F3.txt](cheats/567CB20694B517F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 567CB20694B517F3
 

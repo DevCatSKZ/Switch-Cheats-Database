@@ -7,7 +7,7 @@
 | `0EFFE4AF1DEC3A79` | 1.0.1 | 38 | [cheats/0EFFE4AF1DEC3A79.txt](cheats/0EFFE4AF1DEC3A79.txt) |
 | `78F37BB55D015BE3` | 1.0.0 | 70 | [cheats/78F37BB55D015BE3.txt](cheats/78F37BB55D015BE3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0EFFE4AF1DEC3A79 (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `59AF76C13F680B7C` | ? | 2 | [cheats/59AF76C13F680B7C.txt](cheats/59AF76C13F680B7C.txt) |
 | `688C23D524730AB8` | ? | 4 | [cheats/688C23D524730AB8.txt](cheats/688C23D524730AB8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 59AF76C13F680B7C
 

@@ -11,7 +11,7 @@
 | `85FE2552D4DDF999` | ? | 22 | [cheats/85FE2552D4DDF999.txt](cheats/85FE2552D4DDF999.txt) |
 | `DCA2852837972B29` | ? | 10 | [cheats/DCA2852837972B29.txt](cheats/DCA2852837972B29.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0E8F4C919CF90AA2
 

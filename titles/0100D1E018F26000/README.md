@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `40B99A5B8D3C5C48` | 1.0.0 | 37 | [cheats/40B99A5B8D3C5C48.txt](cheats/40B99A5B8D3C5C48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 40B99A5B8D3C5C48 (v1.0.0)
 

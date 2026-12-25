@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F822B545F3B71A4E` | 1.0.0 | 3 | [cheats/F822B545F3B71A4E.txt](cheats/F822B545F3B71A4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F822B545F3B71A4E (v1.0.0)
 

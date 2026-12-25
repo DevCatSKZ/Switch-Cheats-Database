@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0AE4D1770B196094` | 1.3 | 13 | [cheats/0AE4D1770B196094.txt](cheats/0AE4D1770B196094.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0AE4D1770B196094 (v1.3)
 

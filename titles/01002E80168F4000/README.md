@@ -9,7 +9,7 @@
 | `69C0F55C75CB4D4C` | ? | 11 | [cheats/69C0F55C75CB4D4C.txt](cheats/69C0F55C75CB4D4C.txt) |
 | `7597240B0E03DC43` | ? | 18 | [cheats/7597240B0E03DC43.txt](cheats/7597240B0E03DC43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EBDE14682B70A042 (v1.0.2)
 

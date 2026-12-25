@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `174471C5192F8647` | 1.0.0 | 2 | [cheats/174471C5192F8647.txt](cheats/174471C5192F8647.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 174471C5192F8647 (v1.0.0)
 

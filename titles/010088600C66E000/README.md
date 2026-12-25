@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `967D32BE4B10B67E` | 1.0.1 | 6 | [cheats/967D32BE4B10B67E.txt](cheats/967D32BE4B10B67E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 967D32BE4B10B67E (v1.0.1)
 

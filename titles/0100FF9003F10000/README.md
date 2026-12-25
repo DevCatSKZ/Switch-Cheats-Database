@@ -7,7 +7,7 @@
 | `EFDB994EC18A3A4F` | 1.0.2 | 3 | [cheats/EFDB994EC18A3A4F.txt](cheats/EFDB994EC18A3A4F.txt) |
 | `84052A5D8A59604C` | ? | 2 | [cheats/84052A5D8A59604C.txt](cheats/84052A5D8A59604C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EFDB994EC18A3A4F (v1.0.2)
 

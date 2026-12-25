@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89647E6361E7CD48` | 1.1.1 | 1 | [cheats/89647E6361E7CD48.txt](cheats/89647E6361E7CD48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89647E6361E7CD48 (v1.1.1)
 

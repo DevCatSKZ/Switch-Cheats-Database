@@ -8,7 +8,7 @@
 | `445A7E604FA1A98B` | ? | 4 | [cheats/445A7E604FA1A98B.txt](cheats/445A7E604FA1A98B.txt) |
 | `6B8A78EA6780099A` | ? | 6 | [cheats/6B8A78EA6780099A.txt](cheats/6B8A78EA6780099A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 29E1CD0FBB24697E (v1.1.5)
 

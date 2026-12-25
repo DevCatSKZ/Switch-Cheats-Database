@@ -8,7 +8,7 @@
 | `B38D51E0391187EC` | 1.0.4 | 9 | [cheats/B38D51E0391187EC.txt](cheats/B38D51E0391187EC.txt) |
 | `1527E76F9F184833` | ? | 3 | [cheats/1527E76F9F184833.txt](cheats/1527E76F9F184833.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8BFBF5B8A7098443 (v1.0.5)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E20D79032180CF3C` | 1.3.0 | 69 | [cheats/E20D79032180CF3C.txt](cheats/E20D79032180CF3C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E20D79032180CF3C (v1.3.0)
 

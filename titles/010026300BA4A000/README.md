@@ -12,7 +12,7 @@
 | `C7FF904FC4340565` | ? | 11 | [cheats/C7FF904FC4340565.txt](cheats/C7FF904FC4340565.txt) |
 | `F1496A8D2EFFC1D2` | ? | 2 | [cheats/F1496A8D2EFFC1D2.txt](cheats/F1496A8D2EFFC1D2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 334AB8BB31621C07 (v2.2.1)
 

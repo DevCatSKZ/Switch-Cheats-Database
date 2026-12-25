@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2AF552CC09E0B42D` | ? | 5 | [cheats/2AF552CC09E0B42D.txt](cheats/2AF552CC09E0B42D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AF552CC09E0B42D
 

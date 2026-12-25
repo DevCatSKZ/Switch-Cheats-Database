@@ -14,7 +14,7 @@
 | `5A7EEBF172343616` | ? | 295 | [cheats/5A7EEBF172343616.txt](cheats/5A7EEBF172343616.txt) |
 | `9D2DB721A9894075` | ? | 260 | [cheats/9D2DB721A9894075.txt](cheats/9D2DB721A9894075.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A3B75BCD3311385A (v1.3.2)
 

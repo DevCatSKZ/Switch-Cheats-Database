@@ -7,7 +7,7 @@
 | `03802B9F8E7DC2D8` | 0.22.23 | 7 | [cheats/03802B9F8E7DC2D8.txt](cheats/03802B9F8E7DC2D8.txt) |
 | `2EFD050BA143CC73` | 0.22.23 | 4 | [cheats/2EFD050BA143CC73.txt](cheats/2EFD050BA143CC73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 03802B9F8E7DC2D8 (v0.22.23)
 

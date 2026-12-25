@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `76891617FE876B5F` | ? | 10 | [cheats/76891617FE876B5F.txt](cheats/76891617FE876B5F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 76891617FE876B5F
 

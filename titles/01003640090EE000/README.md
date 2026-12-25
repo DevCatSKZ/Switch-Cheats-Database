@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7A0202BA840A6E72` | ? | 5 | [cheats/7A0202BA840A6E72.txt](cheats/7A0202BA840A6E72.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7A0202BA840A6E72
 

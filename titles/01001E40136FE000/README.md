@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `67FCF2133C80E746` | ? | 1 | [cheats/67FCF2133C80E746.txt](cheats/67FCF2133C80E746.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 67FCF2133C80E746
 

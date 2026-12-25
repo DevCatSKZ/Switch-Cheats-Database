@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0D0B32EF782E2B68` | 1.326 | 5 | [cheats/0D0B32EF782E2B68.txt](cheats/0D0B32EF782E2B68.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0D0B32EF782E2B68 (v1.326)
 

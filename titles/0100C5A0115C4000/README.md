@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B35A2167F134094D` | 1.0.0 | 3 | [cheats/B35A2167F134094D.txt](cheats/B35A2167F134094D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B35A2167F134094D (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E8785F78D8D42B74` | ? | 5 | [cheats/E8785F78D8D42B74.txt](cheats/E8785F78D8D42B74.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8785F78D8D42B74
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F806F1A4AE09A4A` | ? | 6 | [cheats/4F806F1A4AE09A4A.txt](cheats/4F806F1A4AE09A4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F806F1A4AE09A4A
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `711F2270BA94194E` | ? | 7 | [cheats/711F2270BA94194E.txt](cheats/711F2270BA94194E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 711F2270BA94194E
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `51AE5DF244C2F1EE` | 1.0.0 | 2 | [cheats/51AE5DF244C2F1EE.txt](cheats/51AE5DF244C2F1EE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 51AE5DF244C2F1EE (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BFAFD5923550BB52` | 1.0.1 | 3 | [cheats/BFAFD5923550BB52.txt](cheats/BFAFD5923550BB52.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BFAFD5923550BB52 (v1.0.1)
 

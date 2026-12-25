@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8A7B02F272D29440` | ? | 2 | [cheats/8A7B02F272D29440.txt](cheats/8A7B02F272D29440.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8A7B02F272D29440
 

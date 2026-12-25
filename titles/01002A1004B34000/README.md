@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `16D2C9FDC70E9D41` | 1.0.0 | 3 | [cheats/16D2C9FDC70E9D41.txt](cheats/16D2C9FDC70E9D41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 16D2C9FDC70E9D41 (v1.0.0)
 

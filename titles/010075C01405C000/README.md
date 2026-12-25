@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BB52C1E6BC85DA52` | 1.0.0 | 98 | [cheats/BB52C1E6BC85DA52.txt](cheats/BB52C1E6BC85DA52.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BB52C1E6BC85DA52 (v1.0.0)
 

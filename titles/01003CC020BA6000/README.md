@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DD290B29BFEF9CB0` | 1.1.1 | 5 | [cheats/DD290B29BFEF9CB0.txt](cheats/DD290B29BFEF9CB0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD290B29BFEF9CB0 (v1.1.1)
 

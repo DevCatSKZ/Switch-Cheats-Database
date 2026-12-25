@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13AA28E27D5F017F` | 1.6 | 2 | [cheats/13AA28E27D5F017F.txt](cheats/13AA28E27D5F017F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13AA28E27D5F017F (v1.6)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A632F96B1E43A9BC` | 1.0.4 | 8 | [cheats/A632F96B1E43A9BC.txt](cheats/A632F96B1E43A9BC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A632F96B1E43A9BC (v1.0.4)
 

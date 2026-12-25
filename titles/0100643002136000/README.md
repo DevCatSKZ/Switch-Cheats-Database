@@ -7,7 +7,7 @@
 | `7B0E2611E8C9CAE5` | ? | 92 | [cheats/7B0E2611E8C9CAE5.txt](cheats/7B0E2611E8C9CAE5.txt) |
 | `99E56E5136A1316B` | ? | 11 | [cheats/99E56E5136A1316B.txt](cheats/99E56E5136A1316B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7B0E2611E8C9CAE5
 

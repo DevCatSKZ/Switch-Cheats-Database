@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E621CC4F5AC77B1C` | ? | 3 | [cheats/E621CC4F5AC77B1C.txt](cheats/E621CC4F5AC77B1C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E621CC4F5AC77B1C
 

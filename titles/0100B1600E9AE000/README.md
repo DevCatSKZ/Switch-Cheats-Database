@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8C63DC11B503FF79` | 1.0.12 | 2 | [cheats/8C63DC11B503FF79.txt](cheats/8C63DC11B503FF79.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8C63DC11B503FF79 (v1.0.12)
 

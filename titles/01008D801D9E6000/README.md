@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E5B78CACC762A50` | 1.3.0 | 2 | [cheats/4E5B78CACC762A50.txt](cheats/4E5B78CACC762A50.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E5B78CACC762A50 (v1.3.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1A9DF794AC0099F3` | ? | 10 | [cheats/1A9DF794AC0099F3.txt](cheats/1A9DF794AC0099F3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1A9DF794AC0099F3
 

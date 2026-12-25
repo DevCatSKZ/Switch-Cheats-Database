@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C2DAC77C25BB7944` | ? | 1 | [cheats/C2DAC77C25BB7944.txt](cheats/C2DAC77C25BB7944.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2DAC77C25BB7944
 

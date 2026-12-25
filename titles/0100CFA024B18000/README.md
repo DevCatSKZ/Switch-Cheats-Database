@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A655760FAB424C3` | 1.0.7 | 9 | [cheats/5A655760FAB424C3.txt](cheats/5A655760FAB424C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A655760FAB424C3 (v1.0.7)
 

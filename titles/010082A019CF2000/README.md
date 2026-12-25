@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1FDC0E54EBAE95A8` | 1.0.0 | 2 | [cheats/1FDC0E54EBAE95A8.txt](cheats/1FDC0E54EBAE95A8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1FDC0E54EBAE95A8 (v1.0.0)
 

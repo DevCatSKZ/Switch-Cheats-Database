@@ -7,7 +7,7 @@
 | `1240543CEB00C149` | 1.0.0 | 5 | [cheats/1240543CEB00C149.txt](cheats/1240543CEB00C149.txt) |
 | `7515BCA2CD8C6042` | ? | 2 | [cheats/7515BCA2CD8C6042.txt](cheats/7515BCA2CD8C6042.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1240543CEB00C149 (v1.0.0)
 

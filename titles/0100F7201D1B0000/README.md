@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CD84BA04D152B398` | 1.0.0 | 10 | [cheats/CD84BA04D152B398.txt](cheats/CD84BA04D152B398.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD84BA04D152B398 (v1.0.0)
 

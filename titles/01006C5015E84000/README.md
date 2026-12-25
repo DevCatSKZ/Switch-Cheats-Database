@@ -11,7 +11,7 @@
 | `724B2516EE06DB35` | ? | 2 | [cheats/724B2516EE06DB35.txt](cheats/724B2516EE06DB35.txt) |
 | `8CD5ADBF3BBF1D5D` | ? | 9 | [cheats/8CD5ADBF3BBF1D5D.txt](cheats/8CD5ADBF3BBF1D5D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 22FEBB6E53E35455
 

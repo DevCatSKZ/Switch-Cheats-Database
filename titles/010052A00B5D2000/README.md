@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `01C46C3E39C5370F` | 1.1.0 | 6 | [cheats/01C46C3E39C5370F.txt](cheats/01C46C3E39C5370F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 01C46C3E39C5370F (v1.1.0)
 

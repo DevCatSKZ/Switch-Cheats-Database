@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3B47E57FD8B8EE7B` | 1.0.2 | 4 | [cheats/3B47E57FD8B8EE7B.txt](cheats/3B47E57FD8B8EE7B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3B47E57FD8B8EE7B (v1.0.2)
 

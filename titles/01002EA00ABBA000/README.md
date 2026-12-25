@@ -7,7 +7,7 @@
 | `542B1D1D14978B82` | 1.2.0 | 13 | [cheats/542B1D1D14978B82.txt](cheats/542B1D1D14978B82.txt) |
 | `159108E2E30C21FF` | ? | 9 | [cheats/159108E2E30C21FF.txt](cheats/159108E2E30C21FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 542B1D1D14978B82 (v1.2.0)
 

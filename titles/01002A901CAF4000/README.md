@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `733CC1A11A7D0D78` | ? | 4 | [cheats/733CC1A11A7D0D78.txt](cheats/733CC1A11A7D0D78.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 733CC1A11A7D0D78
 

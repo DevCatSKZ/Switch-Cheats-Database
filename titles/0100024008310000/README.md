@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A65E31F83F2CBB54` | 1.0.3 | 33 | [cheats/A65E31F83F2CBB54.txt](cheats/A65E31F83F2CBB54.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A65E31F83F2CBB54 (v1.0.3)
 

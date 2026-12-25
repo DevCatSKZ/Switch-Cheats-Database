@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `56CA7A237771DDB6` | 1.01 | 4 | [cheats/56CA7A237771DDB6.txt](cheats/56CA7A237771DDB6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 56CA7A237771DDB6 (v1.01)
 

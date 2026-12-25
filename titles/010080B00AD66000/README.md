@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `24DB41FCD513D080` | 1.11 | 8 | [cheats/24DB41FCD513D080.txt](cheats/24DB41FCD513D080.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 24DB41FCD513D080 (v1.11)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7CD4B4499375D0DB` | 1.0.0 | 9 | [cheats/7CD4B4499375D0DB.txt](cheats/7CD4B4499375D0DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7CD4B4499375D0DB (v1.0.0)
 

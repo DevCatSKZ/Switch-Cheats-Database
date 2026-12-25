@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B34A5D9F6322D859` | 1.0.2 | 5 | [cheats/B34A5D9F6322D859.txt](cheats/B34A5D9F6322D859.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B34A5D9F6322D859 (v1.0.2)
 

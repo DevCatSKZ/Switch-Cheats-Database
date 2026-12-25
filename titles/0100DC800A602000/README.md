@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4264F9050557D760` | ? | 16 | [cheats/4264F9050557D760.txt](cheats/4264F9050557D760.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4264F9050557D760
 

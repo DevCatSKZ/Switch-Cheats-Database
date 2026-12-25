@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8B562B57837A3D48` | ? | 20 | [cheats/8B562B57837A3D48.txt](cheats/8B562B57837A3D48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8B562B57837A3D48
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C6A2E52D93F3B282` | 1.0.1 | 9 | [cheats/C6A2E52D93F3B282.txt](cheats/C6A2E52D93F3B282.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C6A2E52D93F3B282 (v1.0.1)
 

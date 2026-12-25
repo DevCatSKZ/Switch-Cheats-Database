@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `93FBA1F3BEB581CD` | 1.0.3 | 3 | [cheats/93FBA1F3BEB581CD.txt](cheats/93FBA1F3BEB581CD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93FBA1F3BEB581CD (v1.0.3)
 

@@ -7,7 +7,7 @@
 | `158AF044F62A4AA2` | ? | 1 | [cheats/158AF044F62A4AA2.txt](cheats/158AF044F62A4AA2.txt) |
 | `9CA62CC01A646921` | ? | 2 | [cheats/9CA62CC01A646921.txt](cheats/9CA62CC01A646921.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 158AF044F62A4AA2
 

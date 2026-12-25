@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `47F64E0A2EBFF34C` | ? | 15 | [cheats/47F64E0A2EBFF34C.txt](cheats/47F64E0A2EBFF34C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 47F64E0A2EBFF34C
 

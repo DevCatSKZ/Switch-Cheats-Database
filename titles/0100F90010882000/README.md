@@ -7,7 +7,7 @@
 | `11C2B5B0961CD855` | 2021.04.08 | 19 | [cheats/11C2B5B0961CD855.txt](cheats/11C2B5B0961CD855.txt) |
 | `31FC374BE830F17E` | ? | 11 | [cheats/31FC374BE830F17E.txt](cheats/31FC374BE830F17E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 11C2B5B0961CD855 (v2021.04.08)
 

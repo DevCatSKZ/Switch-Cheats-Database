@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E85777DF5C90FA22` | ? | 1 | [cheats/E85777DF5C90FA22.txt](cheats/E85777DF5C90FA22.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E85777DF5C90FA22
 

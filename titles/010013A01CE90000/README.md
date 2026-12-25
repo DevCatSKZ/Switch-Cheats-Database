@@ -7,7 +7,7 @@
 | `11438C2588BE2B48` | 1.010 | 10 | [cheats/11438C2588BE2B48.txt](cheats/11438C2588BE2B48.txt) |
 | `382911847B1A79C7` | ? | 4 | [cheats/382911847B1A79C7.txt](cheats/382911847B1A79C7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 11438C2588BE2B48 (v1.010)
 

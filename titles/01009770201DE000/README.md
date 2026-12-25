@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3A254903D2C2024A` | ? | 20 | [cheats/3A254903D2C2024A.txt](cheats/3A254903D2C2024A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A254903D2C2024A
 

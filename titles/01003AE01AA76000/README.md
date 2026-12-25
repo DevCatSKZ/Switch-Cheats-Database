@@ -9,7 +9,7 @@
 | `0F09DF1B3AA9E3FD` | ? | 14 | [cheats/0F09DF1B3AA9E3FD.txt](cheats/0F09DF1B3AA9E3FD.txt) |
 | `FBF410FC5DD41876` | ? | 26 | [cheats/FBF410FC5DD41876.txt](cheats/FBF410FC5DD41876.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6C46135714ABB870 (v1.3.2)
 

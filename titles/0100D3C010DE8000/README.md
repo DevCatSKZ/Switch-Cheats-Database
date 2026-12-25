@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4980E9E242678015` | ? | 23 | [cheats/4980E9E242678015.txt](cheats/4980E9E242678015.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4980E9E242678015
 

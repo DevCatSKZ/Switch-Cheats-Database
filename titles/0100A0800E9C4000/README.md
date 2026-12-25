@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D27FD8A515077F34` | 4.04b | 13 | [cheats/D27FD8A515077F34.txt](cheats/D27FD8A515077F34.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D27FD8A515077F34 (v4.04b)
 

@@ -8,7 +8,7 @@
 | `75D4475D3DF62441` | ? | 2 | [cheats/75D4475D3DF62441.txt](cheats/75D4475D3DF62441.txt) |
 | `8CCF811806BD1A46` | ? | 10 | [cheats/8CCF811806BD1A46.txt](cheats/8CCF811806BD1A46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 18A00EFBFC61974F
 

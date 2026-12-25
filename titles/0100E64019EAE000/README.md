@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D0E78AAB810757D` | 1.0.0 | 2 | [cheats/5D0E78AAB810757D.txt](cheats/5D0E78AAB810757D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D0E78AAB810757D (v1.0.0)
 

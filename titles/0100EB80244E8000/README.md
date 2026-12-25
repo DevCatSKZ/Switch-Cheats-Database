@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3A44FF0AB1692C91` | 1.21 | 16 | [cheats/3A44FF0AB1692C91.txt](cheats/3A44FF0AB1692C91.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3A44FF0AB1692C91 (v1.21)
 

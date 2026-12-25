@@ -9,7 +9,7 @@
 | `2727A7B623D82317` | ? | 104 | [cheats/2727A7B623D82317.txt](cheats/2727A7B623D82317.txt) |
 | `E6AC5FA6078FC1E4` | ? | 104 | [cheats/E6AC5FA6078FC1E4.txt](cheats/E6AC5FA6078FC1E4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C00035707F523521 (v1.1)
 

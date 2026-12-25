@@ -7,7 +7,7 @@
 | `42C31D96E7A82B43` | 1.3.0 | 5 | [cheats/42C31D96E7A82B43.txt](cheats/42C31D96E7A82B43.txt) |
 | `95C6F28B19DF2D4F` | ? | 7 | [cheats/95C6F28B19DF2D4F.txt](cheats/95C6F28B19DF2D4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 42C31D96E7A82B43 (v1.3.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `196AC2BDEBA69477` | ? | 5 | [cheats/196AC2BDEBA69477.txt](cheats/196AC2BDEBA69477.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 196AC2BDEBA69477
 

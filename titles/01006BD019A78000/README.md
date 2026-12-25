@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F54FC539CAF24C64` | 1.6.0.1 | 5 | [cheats/F54FC539CAF24C64.txt](cheats/F54FC539CAF24C64.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F54FC539CAF24C64 (v1.6.0.1)
 

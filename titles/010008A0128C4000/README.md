@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A437E84F0F0158E1` | ? | 2 | [cheats/A437E84F0F0158E1.txt](cheats/A437E84F0F0158E1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A437E84F0F0158E1
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8BD94543A145AFBB` | 1.0.7 | 4 | [cheats/8BD94543A145AFBB.txt](cheats/8BD94543A145AFBB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8BD94543A145AFBB (v1.0.7)
 

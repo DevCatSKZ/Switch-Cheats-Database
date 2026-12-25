@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E235BF68ABEC79D6` | 1.5.1.1 | 7 | [cheats/E235BF68ABEC79D6.txt](cheats/E235BF68ABEC79D6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E235BF68ABEC79D6 (v1.5.1.1)
 

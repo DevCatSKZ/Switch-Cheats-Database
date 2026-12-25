@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F8697F92BF87DB49` | ? | 1 | [cheats/F8697F92BF87DB49.txt](cheats/F8697F92BF87DB49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F8697F92BF87DB49
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3D6C9B29555D9CD4` | ? | 29 | [cheats/3D6C9B29555D9CD4.txt](cheats/3D6C9B29555D9CD4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D6C9B29555D9CD4
 

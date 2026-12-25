@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8A6EE4F53FCA3C44` | ? | 2 | [cheats/8A6EE4F53FCA3C44.txt](cheats/8A6EE4F53FCA3C44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8A6EE4F53FCA3C44
 

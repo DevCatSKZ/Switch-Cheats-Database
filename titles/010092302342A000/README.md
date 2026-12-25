@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `25C4FA137A27DBF1` | ? | 19 | [cheats/25C4FA137A27DBF1.txt](cheats/25C4FA137A27DBF1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 25C4FA137A27DBF1
 

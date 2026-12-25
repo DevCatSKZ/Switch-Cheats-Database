@@ -23,7 +23,7 @@
 | `E3C7E73DC1261246` | ? | 96 | [cheats/E3C7E73DC1261246.txt](cheats/E3C7E73DC1261246.txt) |
 | `FAC51B97919FDB45` | ? | 95 | [cheats/FAC51B97919FDB45.txt](cheats/FAC51B97919FDB45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 316A4D4881A9F1E0 (v1.5.28)
 

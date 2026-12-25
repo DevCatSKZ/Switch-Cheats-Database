@@ -7,7 +7,7 @@
 | `062E5AB0B5BDA14F` | ? | 3 | [cheats/062E5AB0B5BDA14F.txt](cheats/062E5AB0B5BDA14F.txt) |
 | `B667F988DAB60947` | ? | 5 | [cheats/B667F988DAB60947.txt](cheats/B667F988DAB60947.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 062E5AB0B5BDA14F
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `54D8052277B779C3` | 1.0.0 | 7 | [cheats/54D8052277B779C3.txt](cheats/54D8052277B779C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54D8052277B779C3 (v1.0.0)
 

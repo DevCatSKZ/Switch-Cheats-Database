@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `345F918E2934551A` | ? | 5 | [cheats/345F918E2934551A.txt](cheats/345F918E2934551A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 345F918E2934551A
 

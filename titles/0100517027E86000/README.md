@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DD0DC94DA6F6E6D7` | 1.0.0 | 11 | [cheats/DD0DC94DA6F6E6D7.txt](cheats/DD0DC94DA6F6E6D7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD0DC94DA6F6E6D7 (v1.0.0)
 

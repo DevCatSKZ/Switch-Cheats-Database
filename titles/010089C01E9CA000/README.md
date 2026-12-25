@@ -7,7 +7,7 @@
 | `C05F42851F168030` | 1.5.1 | 6 | [cheats/C05F42851F168030.txt](cheats/C05F42851F168030.txt) |
 | `7A62060177A96AAD` | 1.2 | 4 | [cheats/7A62060177A96AAD.txt](cheats/7A62060177A96AAD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C05F42851F168030 (v1.5.1)
 

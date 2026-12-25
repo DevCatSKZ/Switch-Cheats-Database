@@ -7,7 +7,7 @@
 | `D9BA7DB72FFAFECD` | 1.0.0 | 20 | [cheats/D9BA7DB72FFAFECD.txt](cheats/D9BA7DB72FFAFECD.txt) |
 | `3C5F1E198A79FBA2` | ? | 2 | [cheats/3C5F1E198A79FBA2.txt](cheats/3C5F1E198A79FBA2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D9BA7DB72FFAFECD (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `19C0219A57C5E241` | ? | 4 | [cheats/19C0219A57C5E241.txt](cheats/19C0219A57C5E241.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 19C0219A57C5E241
 

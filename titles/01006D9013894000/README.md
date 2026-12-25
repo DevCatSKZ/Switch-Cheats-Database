@@ -7,7 +7,7 @@
 | `9DCA1A70C6414A49` | 2.2.0 | 10 | [cheats/9DCA1A70C6414A49.txt](cheats/9DCA1A70C6414A49.txt) |
 | `F0AFC43D4E9E6540` | ? | 7 | [cheats/F0AFC43D4E9E6540.txt](cheats/F0AFC43D4E9E6540.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9DCA1A70C6414A49 (v2.2.0)
 

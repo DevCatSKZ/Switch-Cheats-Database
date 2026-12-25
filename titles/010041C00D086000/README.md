@@ -9,7 +9,7 @@
 | `AB507FA827AFFF86` | ? | 7 | [cheats/AB507FA827AFFF86.txt](cheats/AB507FA827AFFF86.txt) |
 | `E3F099C642642DD2` | ? | 4 | [cheats/E3F099C642642DD2.txt](cheats/E3F099C642642DD2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9D2EFCF198F2247F (v1.07.1)
 

@@ -7,7 +7,7 @@
 | `20A7DA8968B2BE43` | ? | 1 | [cheats/20A7DA8968B2BE43.txt](cheats/20A7DA8968B2BE43.txt) |
 | `ED68B450593ED2D6` | ? | 1 | [cheats/ED68B450593ED2D6.txt](cheats/ED68B450593ED2D6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20A7DA8968B2BE43
 

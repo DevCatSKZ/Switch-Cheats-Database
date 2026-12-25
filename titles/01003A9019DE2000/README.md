@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `456AD9B9F7B5DE4D` | ? | 3 | [cheats/456AD9B9F7B5DE4D.txt](cheats/456AD9B9F7B5DE4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 456AD9B9F7B5DE4D
 

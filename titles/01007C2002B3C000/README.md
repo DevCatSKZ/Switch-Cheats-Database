@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9F04DFF0E1149440` | ? | 3 | [cheats/9F04DFF0E1149440.txt](cheats/9F04DFF0E1149440.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9F04DFF0E1149440
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `04412F942E20AA4B` | 1.0.0 | 10 | [cheats/04412F942E20AA4B.txt](cheats/04412F942E20AA4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 04412F942E20AA4B (v1.0.0)
 

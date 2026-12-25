@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B33414BF1F4504C` | ? | 5 | [cheats/9B33414BF1F4504C.txt](cheats/9B33414BF1F4504C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B33414BF1F4504C
 

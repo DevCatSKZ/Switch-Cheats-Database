@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `593BD545295A65FB` | ? | 2 | [cheats/593BD545295A65FB.txt](cheats/593BD545295A65FB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 593BD545295A65FB
 

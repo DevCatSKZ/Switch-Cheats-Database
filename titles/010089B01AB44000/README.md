@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `48419AE7D9BE8B45` | 1.0.1 | 5 | [cheats/48419AE7D9BE8B45.txt](cheats/48419AE7D9BE8B45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48419AE7D9BE8B45 (v1.0.1)
 

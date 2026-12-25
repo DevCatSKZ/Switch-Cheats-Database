@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ED3194E1728594DB` | 1.0.9 | 4 | [cheats/ED3194E1728594DB.txt](cheats/ED3194E1728594DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ED3194E1728594DB (v1.0.9)
 

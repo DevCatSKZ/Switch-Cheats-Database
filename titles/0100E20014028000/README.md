@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5ED66AB27852D64B` | ? | 1 | [cheats/5ED66AB27852D64B.txt](cheats/5ED66AB27852D64B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5ED66AB27852D64B
 

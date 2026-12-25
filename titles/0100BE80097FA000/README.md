@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `24B914A613DD2511` | 1.0.1 | 3 | [cheats/24B914A613DD2511.txt](cheats/24B914A613DD2511.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 24B914A613DD2511 (v1.0.1)
 

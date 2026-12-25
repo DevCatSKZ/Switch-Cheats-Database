@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `51416F403EFAA3B9` | ? | 1 | [cheats/51416F403EFAA3B9.txt](cheats/51416F403EFAA3B9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 51416F403EFAA3B9
 

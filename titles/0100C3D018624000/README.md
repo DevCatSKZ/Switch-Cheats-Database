@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46BE119E47C60DFB` | 1.4.0b | 5 | [cheats/46BE119E47C60DFB.txt](cheats/46BE119E47C60DFB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46BE119E47C60DFB (v1.4.0b)
 

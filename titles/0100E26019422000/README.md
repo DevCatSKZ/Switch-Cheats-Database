@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FB152FB431677E62` | 1.0.1 | 6 | [cheats/FB152FB431677E62.txt](cheats/FB152FB431677E62.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB152FB431677E62 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1765890577923CD4` | ? | 9 | [cheats/1765890577923CD4.txt](cheats/1765890577923CD4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1765890577923CD4
 

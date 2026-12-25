@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `49CF6B0B0A62F9E2` | 1.0.1 | 149 | [cheats/49CF6B0B0A62F9E2.txt](cheats/49CF6B0B0A62F9E2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 49CF6B0B0A62F9E2 (v1.0.1)
 

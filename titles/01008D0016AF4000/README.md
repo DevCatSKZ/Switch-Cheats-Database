@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FB827BF029E0778A` | 1.0.0 | 29 | [cheats/FB827BF029E0778A.txt](cheats/FB827BF029E0778A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FB827BF029E0778A (v1.0.0)
 

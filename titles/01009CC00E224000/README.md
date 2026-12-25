@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0379AC316B16FBC1` | 1.0.4 | 4 | [cheats/0379AC316B16FBC1.txt](cheats/0379AC316B16FBC1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0379AC316B16FBC1 (v1.0.4)
 

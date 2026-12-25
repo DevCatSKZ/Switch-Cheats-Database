@@ -8,7 +8,7 @@
 | `4F49BD851B16182C` | ? | 2 | [cheats/4F49BD851B16182C.txt](cheats/4F49BD851B16182C.txt) |
 | `BF8FD76564319AB3` | ? | 2 | [cheats/BF8FD76564319AB3.txt](cheats/BF8FD76564319AB3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A1B406278346C2B (v1.0.8)
 

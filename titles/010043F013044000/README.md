@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FF3B532334E35F08` | 1.0.2 | 9 | [cheats/FF3B532334E35F08.txt](cheats/FF3B532334E35F08.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FF3B532334E35F08 (v1.0.2)
 

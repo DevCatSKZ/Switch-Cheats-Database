@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7043957168D38C49` | 1.1.1 | 6 | [cheats/7043957168D38C49.txt](cheats/7043957168D38C49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7043957168D38C49 (v1.1.1)
 

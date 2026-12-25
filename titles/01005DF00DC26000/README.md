@@ -8,7 +8,7 @@
 | `0BC8E0955E19E9ED` | ? | 8 | [cheats/0BC8E0955E19E9ED.txt](cheats/0BC8E0955E19E9ED.txt) |
 | `7D388942A921E50A` | ? | 45 | [cheats/7D388942A921E50A.txt](cheats/7D388942A921E50A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 029C2837B0EEE8A9 (v1.2.0)
 

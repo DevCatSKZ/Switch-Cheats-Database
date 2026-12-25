@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `280589B597ABE848` | ? | 6 | [cheats/280589B597ABE848.txt](cheats/280589B597ABE848.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 280589B597ABE848
 

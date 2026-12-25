@@ -9,7 +9,7 @@
 | `B4C22C2A6B42CB3D` | ? | 5 | [cheats/B4C22C2A6B42CB3D.txt](cheats/B4C22C2A6B42CB3D.txt) |
 | `EACF4443D4078F41` | ? | 10 | [cheats/EACF4443D4078F41.txt](cheats/EACF4443D4078F41.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A4EA361912D1FAAC
 

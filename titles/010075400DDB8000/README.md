@@ -9,7 +9,7 @@
 | `BA8129448B1ECB07` | ? | 98 | [cheats/BA8129448B1ECB07.txt](cheats/BA8129448B1ECB07.txt) |
 | `E500A363D43B1CCC` | ? | 1 | [cheats/E500A363D43B1CCC.txt](cheats/E500A363D43B1CCC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9C4A5006B994E86E
 

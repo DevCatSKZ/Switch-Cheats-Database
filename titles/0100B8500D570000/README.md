@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D6DB4C4B00699A19` | ? | 3 | [cheats/D6DB4C4B00699A19.txt](cheats/D6DB4C4B00699A19.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D6DB4C4B00699A19
 

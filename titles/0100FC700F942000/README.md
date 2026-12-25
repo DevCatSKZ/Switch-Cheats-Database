@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `74E0C0485919C342` | ? | 4 | [cheats/74E0C0485919C342.txt](cheats/74E0C0485919C342.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 74E0C0485919C342
 

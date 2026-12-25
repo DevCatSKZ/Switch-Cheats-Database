@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `368CBB55306E8541` | ? | 4 | [cheats/368CBB55306E8541.txt](cheats/368CBB55306E8541.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 368CBB55306E8541
 

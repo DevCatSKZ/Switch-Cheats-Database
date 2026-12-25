@@ -7,7 +7,7 @@
 | `910FF901233E5DA6` | 1.0.5 | 6 | [cheats/910FF901233E5DA6.txt](cheats/910FF901233E5DA6.txt) |
 | `493FAAC380DF0CB1` | 1.0.2 | 24 | [cheats/493FAAC380DF0CB1.txt](cheats/493FAAC380DF0CB1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 910FF901233E5DA6 (v1.0.5)
 

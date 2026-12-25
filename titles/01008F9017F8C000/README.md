@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `14485C26D327F52A` | ? | 6 | [cheats/14485C26D327F52A.txt](cheats/14485C26D327F52A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14485C26D327F52A
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7BAB90C1D4103503` | 1.0.0 | 4 | [cheats/7BAB90C1D4103503.txt](cheats/7BAB90C1D4103503.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7BAB90C1D4103503 (v1.0.0)
 

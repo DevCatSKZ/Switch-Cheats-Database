@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `468CB48665C6E82D` | 1.0.1 | 9 | [cheats/468CB48665C6E82D.txt](cheats/468CB48665C6E82D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 468CB48665C6E82D (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7962A26B5EAA9252` | 1.0.1b | 4 | [cheats/7962A26B5EAA9252.txt](cheats/7962A26B5EAA9252.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7962A26B5EAA9252 (v1.0.1b)
 

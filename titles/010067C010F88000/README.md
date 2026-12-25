@@ -8,7 +8,7 @@
 | `95B083BD9D0DC15C` | ? | 2 | [cheats/95B083BD9D0DC15C.txt](cheats/95B083BD9D0DC15C.txt) |
 | `E717DF86CE42CD4D` | ? | 4 | [cheats/E717DF86CE42CD4D.txt](cheats/E717DF86CE42CD4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3EB41EC2FCAD4D68 (v1.0.3)
 

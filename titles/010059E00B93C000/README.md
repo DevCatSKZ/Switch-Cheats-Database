@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `60798EAF949E504C` | 1.0.0 | 3 | [cheats/60798EAF949E504C.txt](cheats/60798EAF949E504C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 60798EAF949E504C (v1.0.0)
 

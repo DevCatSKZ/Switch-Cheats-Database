@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `929D9160BA57A570` | 1.0.1 | 16 | [cheats/929D9160BA57A570.txt](cheats/929D9160BA57A570.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 929D9160BA57A570 (v1.0.1)
 

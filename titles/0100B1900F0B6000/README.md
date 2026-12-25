@@ -8,7 +8,7 @@
 | `D469AA790876B5F6` | ? | 24 | [cheats/D469AA790876B5F6.txt](cheats/D469AA790876B5F6.txt) |
 | `F062735CE0525729` | ? | 21 | [cheats/F062735CE0525729.txt](cheats/F062735CE0525729.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 688F083106E7467D (v1.1.0)
 

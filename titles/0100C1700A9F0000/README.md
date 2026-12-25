@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C7E03551B705BA49` | ? | 6 | [cheats/C7E03551B705BA49.txt](cheats/C7E03551B705BA49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C7E03551B705BA49
 

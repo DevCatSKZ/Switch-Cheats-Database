@@ -7,7 +7,7 @@
 | `C6B32F4D3D4243FF` | 1.1.3.0 | 9 | [cheats/C6B32F4D3D4243FF.txt](cheats/C6B32F4D3D4243FF.txt) |
 | `9E9D887D59F7F7DB` | 1.1.1.0 | 9 | [cheats/9E9D887D59F7F7DB.txt](cheats/9E9D887D59F7F7DB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C6B32F4D3D4243FF (v1.1.3.0)
 

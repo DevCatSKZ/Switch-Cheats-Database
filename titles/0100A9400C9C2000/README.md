@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `33463E11899166BB` | 1.0.0 | 202 | [cheats/33463E11899166BB.txt](cheats/33463E11899166BB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 33463E11899166BB (v1.0.0)
 

@@ -7,7 +7,7 @@
 | `12024D08CCFD25EB` | 1.1.1 | 24 | [cheats/12024D08CCFD25EB.txt](cheats/12024D08CCFD25EB.txt) |
 | `CEC15ED08AA67444` | ? | 23 | [cheats/CEC15ED08AA67444.txt](cheats/CEC15ED08AA67444.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 12024D08CCFD25EB (v1.1.1)
 

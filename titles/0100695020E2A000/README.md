@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D15B35B22094A8B` | 1.0.0 | 6 | [cheats/2D15B35B22094A8B.txt](cheats/2D15B35B22094A8B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D15B35B22094A8B (v1.0.0)
 

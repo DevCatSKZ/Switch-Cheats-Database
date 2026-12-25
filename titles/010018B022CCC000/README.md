@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B926B70AE06F731` | 1.0.2 | 20 | [cheats/9B926B70AE06F731.txt](cheats/9B926B70AE06F731.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B926B70AE06F731 (v1.0.2)
 

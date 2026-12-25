@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2780AB82FEC4CF0D` | ? | 6 | [cheats/2780AB82FEC4CF0D.txt](cheats/2780AB82FEC4CF0D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2780AB82FEC4CF0D
 

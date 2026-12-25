@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D1A4590FBB68204B` | 1.0.0 | 6 | [cheats/D1A4590FBB68204B.txt](cheats/D1A4590FBB68204B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D1A4590FBB68204B (v1.0.0)
 

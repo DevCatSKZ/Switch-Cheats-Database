@@ -7,7 +7,7 @@
 | `5CF3E96CD7395216` | 1.0.3 | 27 | [cheats/5CF3E96CD7395216.txt](cheats/5CF3E96CD7395216.txt) |
 | `9DBD3A11A397E96E` | ? | 20 | [cheats/9DBD3A11A397E96E.txt](cheats/9DBD3A11A397E96E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5CF3E96CD7395216 (v1.0.3)
 

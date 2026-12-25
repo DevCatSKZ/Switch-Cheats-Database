@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7549C94801D0D772` | 1.0.1 | 6 | [cheats/7549C94801D0D772.txt](cheats/7549C94801D0D772.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7549C94801D0D772 (v1.0.1)
 

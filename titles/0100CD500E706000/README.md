@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A8CB9F8EBBFB0D4E` | ? | 2 | [cheats/A8CB9F8EBBFB0D4E.txt](cheats/A8CB9F8EBBFB0D4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A8CB9F8EBBFB0D4E
 

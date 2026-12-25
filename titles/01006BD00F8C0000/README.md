@@ -7,7 +7,7 @@
 | `06B9D4461DC8A442` | ? | 12 | [cheats/06B9D4461DC8A442.txt](cheats/06B9D4461DC8A442.txt) |
 | `D13DEE59BE762AB5` | ? | 11 | [cheats/D13DEE59BE762AB5.txt](cheats/D13DEE59BE762AB5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 06B9D4461DC8A442
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32D6E6C4F9D89524` | 1.0.0 | 10 | [cheats/32D6E6C4F9D89524.txt](cheats/32D6E6C4F9D89524.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32D6E6C4F9D89524 (v1.0.0)
 

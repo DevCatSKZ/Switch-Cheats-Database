@@ -8,7 +8,7 @@
 | `297B31EB4A82FDAE` | 1.0.3 | 13 | [cheats/297B31EB4A82FDAE.txt](cheats/297B31EB4A82FDAE.txt) |
 | `53798CDEFC36576F` | ? | 6 | [cheats/53798CDEFC36576F.txt](cheats/53798CDEFC36576F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5E3F71147A485112 (v1.4.9)
 

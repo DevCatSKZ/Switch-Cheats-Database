@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `320A17744AEFD67F` | 1.0.0 | 19 | [cheats/320A17744AEFD67F.txt](cheats/320A17744AEFD67F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 320A17744AEFD67F (v1.0.0)
 

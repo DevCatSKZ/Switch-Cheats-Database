@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `70A638F4BF06CA4E` | 1.0.0 | 3 | [cheats/70A638F4BF06CA4E.txt](cheats/70A638F4BF06CA4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 70A638F4BF06CA4E (v1.0.0)
 

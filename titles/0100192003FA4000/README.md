@@ -10,7 +10,7 @@
 | `758226EAE49FE1BB` | ? | 26 | [cheats/758226EAE49FE1BB.txt](cheats/758226EAE49FE1BB.txt) |
 | `F0CFD7525A606642` | ? | 6 | [cheats/F0CFD7525A606642.txt](cheats/F0CFD7525A606642.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B166FC2D795D2AA1 (v1.7)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CFEB7D84B13A6AB5` | 1.0.1 | 2 | [cheats/CFEB7D84B13A6AB5.txt](cheats/CFEB7D84B13A6AB5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CFEB7D84B13A6AB5 (v1.0.1)
 

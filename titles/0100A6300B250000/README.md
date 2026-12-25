@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7980AD54FEF93945` | 1.0.2 | 47 | [cheats/7980AD54FEF93945.txt](cheats/7980AD54FEF93945.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7980AD54FEF93945 (v1.0.2)
 

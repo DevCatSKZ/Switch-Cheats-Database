@@ -8,7 +8,7 @@
 | `53A19549706EC741` | ? | 9 | [cheats/53A19549706EC741.txt](cheats/53A19549706EC741.txt) |
 | `AF7CF48B21607841` | ? | 4 | [cheats/AF7CF48B21607841.txt](cheats/AF7CF48B21607841.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 196AF69487ACB540 (v1.0.3)
 

@@ -9,7 +9,7 @@
 | `7D5566784A94EC45` | ? | 2 | [cheats/7D5566784A94EC45.txt](cheats/7D5566784A94EC45.txt) |
 | `AACC3E192951142C` | ? | 2 | [cheats/AACC3E192951142C.txt](cheats/AACC3E192951142C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 333E26389D65CC97
 

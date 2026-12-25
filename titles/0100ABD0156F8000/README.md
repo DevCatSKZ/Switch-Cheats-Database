@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F2C994AB5CA5A756` | ? | 3 | [cheats/F2C994AB5CA5A756.txt](cheats/F2C994AB5CA5A756.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F2C994AB5CA5A756
 

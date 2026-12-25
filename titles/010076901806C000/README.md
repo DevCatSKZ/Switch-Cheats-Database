@@ -8,7 +8,7 @@
 | `6AC1BB9A37B0EC43` | ? | 10 | [cheats/6AC1BB9A37B0EC43.txt](cheats/6AC1BB9A37B0EC43.txt) |
 | `87C53822C31302EA` | ? | 10 | [cheats/87C53822C31302EA.txt](cheats/87C53822C31302EA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C4700E500079C74 (v1.0.5)
 

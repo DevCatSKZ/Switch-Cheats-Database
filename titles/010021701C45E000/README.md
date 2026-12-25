@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7EBC493F993AED1D` | 1.0.0 | 8 | [cheats/7EBC493F993AED1D.txt](cheats/7EBC493F993AED1D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7EBC493F993AED1D (v1.0.0)
 

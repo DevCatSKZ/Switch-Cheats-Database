@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0D2088E1F2AF8DDC` | 1.0.0 | 4 | [cheats/0D2088E1F2AF8DDC.txt](cheats/0D2088E1F2AF8DDC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0D2088E1F2AF8DDC (v1.0.0)
 

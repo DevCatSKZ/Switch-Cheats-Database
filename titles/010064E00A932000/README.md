@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `525B902E6F916EA5` | 1.0.1 | 7 | [cheats/525B902E6F916EA5.txt](cheats/525B902E6F916EA5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 525B902E6F916EA5 (v1.0.1)
 

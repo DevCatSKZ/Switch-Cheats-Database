@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2AA620F5ACDA9754` | ? | 7 | [cheats/2AA620F5ACDA9754.txt](cheats/2AA620F5ACDA9754.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AA620F5ACDA9754
 

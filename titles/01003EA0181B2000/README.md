@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `88BCC80AC717E03B` | 1.0.0 | 3 | [cheats/88BCC80AC717E03B.txt](cheats/88BCC80AC717E03B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 88BCC80AC717E03B (v1.0.0)
 

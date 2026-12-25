@@ -7,7 +7,7 @@
 | `4EED78E274C5824B` | 1.0.0 | 8 | [cheats/4EED78E274C5824B.txt](cheats/4EED78E274C5824B.txt) |
 | `1962DDA88596D44A` | ? | 6 | [cheats/1962DDA88596D44A.txt](cheats/1962DDA88596D44A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4EED78E274C5824B (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6966BABBA2654F12` | 1.0.4 | 5 | [cheats/6966BABBA2654F12.txt](cheats/6966BABBA2654F12.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6966BABBA2654F12 (v1.0.4)
 

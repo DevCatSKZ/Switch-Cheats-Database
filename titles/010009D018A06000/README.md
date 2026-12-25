@@ -7,7 +7,7 @@
 | `1A6C27F8DCFE45CB` | 1.6.0 | 25 | [cheats/1A6C27F8DCFE45CB.txt](cheats/1A6C27F8DCFE45CB.txt) |
 | `3AAA28C9CB8367B9` | 1.1.1 | 7 | [cheats/3AAA28C9CB8367B9.txt](cheats/3AAA28C9CB8367B9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1A6C27F8DCFE45CB (v1.6.0)
 

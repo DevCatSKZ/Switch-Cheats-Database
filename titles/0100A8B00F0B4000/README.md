@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `92511355705EA8C5` | 0.1.2341.233 | 76 | [cheats/92511355705EA8C5.txt](cheats/92511355705EA8C5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 92511355705EA8C5 (v0.1.2341.233)
 

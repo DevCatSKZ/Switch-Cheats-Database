@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E1E188AA898B0AC6` | 1.0.0 | 7 | [cheats/E1E188AA898B0AC6.txt](cheats/E1E188AA898B0AC6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E1E188AA898B0AC6 (v1.0.0)
 

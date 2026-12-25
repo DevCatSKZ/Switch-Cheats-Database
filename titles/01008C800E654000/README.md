@@ -8,7 +8,7 @@
 | `9E885A66C9CA0DE1` | ? | 10 | [cheats/9E885A66C9CA0DE1.txt](cheats/9E885A66C9CA0DE1.txt) |
 | `E90D985D706DF59F` | ? | 8 | [cheats/E90D985D706DF59F.txt](cheats/E90D985D706DF59F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9E70F504EFE74A5B
 

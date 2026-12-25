@@ -10,7 +10,7 @@
 | `153DB27728D41305` | 1.1.0 | 11 | [cheats/153DB27728D41305.txt](cheats/153DB27728D41305.txt) |
 | `A947DDE7826A3562` | 1.0.1 | 68 | [cheats/A947DDE7826A3562.txt](cheats/A947DDE7826A3562.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 540477886936CDC5 (v1.5.1)
 

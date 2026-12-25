@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A8DD9BCC29745AE5` | 1.0.0 | 166 | [cheats/A8DD9BCC29745AE5.txt](cheats/A8DD9BCC29745AE5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A8DD9BCC29745AE5 (v1.0.0)
 

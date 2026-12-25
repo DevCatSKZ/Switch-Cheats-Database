@@ -10,7 +10,7 @@
 | `C1389EE7FD1F1AE5` | 1.0.0 | 5 | [cheats/C1389EE7FD1F1AE5.txt](cheats/C1389EE7FD1F1AE5.txt) |
 | `0F01D505966DABF6` | ? | 407 | [cheats/0F01D505966DABF6.txt](cheats/0F01D505966DABF6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 44D207EA6428E3F1 (v1.0.4)
 

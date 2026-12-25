@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `859A3A3D296D44E8` | 1.0.4 | 4 | [cheats/859A3A3D296D44E8.txt](cheats/859A3A3D296D44E8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 859A3A3D296D44E8 (v1.0.4)
 

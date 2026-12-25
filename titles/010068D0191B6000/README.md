@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `864A25AD21856649` | 1.0.0 | 11 | [cheats/864A25AD21856649.txt](cheats/864A25AD21856649.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 864A25AD21856649 (v1.0.0)
 

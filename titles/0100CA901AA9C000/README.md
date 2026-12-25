@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `70BD4BC32C10BFFE` | ? | 2 | [cheats/70BD4BC32C10BFFE.txt](cheats/70BD4BC32C10BFFE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 70BD4BC32C10BFFE
 

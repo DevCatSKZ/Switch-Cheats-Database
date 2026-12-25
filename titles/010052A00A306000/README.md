@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `82C4A7A267C13022` | 1.0.0 | 6 | [cheats/82C4A7A267C13022.txt](cheats/82C4A7A267C13022.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 82C4A7A267C13022 (v1.0.0)
 

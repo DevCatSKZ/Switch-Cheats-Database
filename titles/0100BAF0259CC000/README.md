@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CB78CD408169E207` | 1.0.15 | 10 | [cheats/CB78CD408169E207.txt](cheats/CB78CD408169E207.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CB78CD408169E207 (v1.0.15)
 

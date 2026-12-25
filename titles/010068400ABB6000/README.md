@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `180B54BCBA560D43` | ? | 3 | [cheats/180B54BCBA560D43.txt](cheats/180B54BCBA560D43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 180B54BCBA560D43
 

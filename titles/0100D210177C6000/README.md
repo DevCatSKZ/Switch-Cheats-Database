@@ -7,7 +7,7 @@
 | `9510D677DCCE4447` | 1.1.3 | 10 | [cheats/9510D677DCCE4447.txt](cheats/9510D677DCCE4447.txt) |
 | `C30E9E92F86C4143` | ? | 11 | [cheats/C30E9E92F86C4143.txt](cheats/C30E9E92F86C4143.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9510D677DCCE4447 (v1.1.3)
 

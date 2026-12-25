@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D05837BBC3F60208` | ? | 2 | [cheats/D05837BBC3F60208.txt](cheats/D05837BBC3F60208.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D05837BBC3F60208
 

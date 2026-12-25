@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C356ED633D2BF7FC` | 1.0.2 | 6 | [cheats/C356ED633D2BF7FC.txt](cheats/C356ED633D2BF7FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C356ED633D2BF7FC (v1.0.2)
 

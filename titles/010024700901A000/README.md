@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9CDFB0CD24CAE030` | 1.0.4 | 102 | [cheats/9CDFB0CD24CAE030.txt](cheats/9CDFB0CD24CAE030.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9CDFB0CD24CAE030 (v1.0.4)
 

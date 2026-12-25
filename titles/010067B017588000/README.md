@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A2FA3E8184E6D4C4` | 1.0.0 | 3 | [cheats/A2FA3E8184E6D4C4.txt](cheats/A2FA3E8184E6D4C4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A2FA3E8184E6D4C4 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A2F53727FEAA4D98` | ? | 16 | [cheats/A2F53727FEAA4D98.txt](cheats/A2F53727FEAA4D98.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A2F53727FEAA4D98
 

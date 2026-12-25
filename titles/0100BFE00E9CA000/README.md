@@ -13,7 +13,7 @@
 | `986CE0BB97D63CE6` | ? | 4 | [cheats/986CE0BB97D63CE6.txt](cheats/986CE0BB97D63CE6.txt) |
 | `CAF28AE07F8CF6C0` | ? | 9 | [cheats/CAF28AE07F8CF6C0.txt](cheats/CAF28AE07F8CF6C0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D27FD8A515077F34 (v4.04b)
 

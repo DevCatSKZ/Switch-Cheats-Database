@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `021E57FE033A4343` | ? | 1 | [cheats/021E57FE033A4343.txt](cheats/021E57FE033A4343.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 021E57FE033A4343
 

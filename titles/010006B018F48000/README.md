@@ -7,7 +7,7 @@
 | `F6673B1867314301` | 1.0.1.2 | 4 | [cheats/F6673B1867314301.txt](cheats/F6673B1867314301.txt) |
 | `957532ED0D78F681` | 1.0.1.0 | 3 | [cheats/957532ED0D78F681.txt](cheats/957532ED0D78F681.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F6673B1867314301 (v1.0.1.2)
 

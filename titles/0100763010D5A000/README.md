@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B1285FB749D8FA45` | 1.0.1 | 10 | [cheats/B1285FB749D8FA45.txt](cheats/B1285FB749D8FA45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B1285FB749D8FA45 (v1.0.1)
 

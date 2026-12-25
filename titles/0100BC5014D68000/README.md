@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6EC8ACB10D0CA14F` | ? | 9 | [cheats/6EC8ACB10D0CA14F.txt](cheats/6EC8ACB10D0CA14F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6EC8ACB10D0CA14F
 

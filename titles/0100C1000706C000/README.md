@@ -7,7 +7,7 @@
 | `94B20FD4BC79108E` | 1.1.0 | 6 | [cheats/94B20FD4BC79108E.txt](cheats/94B20FD4BC79108E.txt) |
 | `05F6F8467F81D8D0` | 1.0.2 | 7 | [cheats/05F6F8467F81D8D0.txt](cheats/05F6F8467F81D8D0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 94B20FD4BC79108E (v1.1.0)
 

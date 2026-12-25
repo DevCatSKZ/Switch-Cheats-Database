@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DD4F8858BB96EA80` | 1.8 | 4 | [cheats/DD4F8858BB96EA80.txt](cheats/DD4F8858BB96EA80.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD4F8858BB96EA80 (v1.8)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C4748E5EB7F6E0C9` | 1.0.3.0 | 8 | [cheats/C4748E5EB7F6E0C9.txt](cheats/C4748E5EB7F6E0C9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C4748E5EB7F6E0C9 (v1.0.3.0)
 

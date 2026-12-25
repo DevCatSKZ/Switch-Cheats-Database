@@ -7,7 +7,7 @@
 | `EBB5459731354538` | 1.0.2 | 60 | [cheats/EBB5459731354538.txt](cheats/EBB5459731354538.txt) |
 | `7CE83658C7B53BB6` | 1.0.1 | 20 | [cheats/7CE83658C7B53BB6.txt](cheats/7CE83658C7B53BB6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EBB5459731354538 (v1.0.2)
 

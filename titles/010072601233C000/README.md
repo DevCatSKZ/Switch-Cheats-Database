@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0BC179DEB4A21746` | ? | 4 | [cheats/0BC179DEB4A21746.txt](cheats/0BC179DEB4A21746.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0BC179DEB4A21746
 

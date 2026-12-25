@@ -10,7 +10,7 @@
 | `2BEC44119F552636` | ? | 28 | [cheats/2BEC44119F552636.txt](cheats/2BEC44119F552636.txt) |
 | `B2CD5B75CEF4812E` | ? | 28 | [cheats/B2CD5B75CEF4812E.txt](cheats/B2CD5B75CEF4812E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6AF2C0FA614CC87 (v3.0.1)
 

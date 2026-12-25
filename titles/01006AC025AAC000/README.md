@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BB4A01F9867F072F` | 1.0.1 | 3 | [cheats/BB4A01F9867F072F.txt](cheats/BB4A01F9867F072F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BB4A01F9867F072F (v1.0.1)
 

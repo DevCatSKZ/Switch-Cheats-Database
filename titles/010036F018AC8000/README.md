@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `909EA56A6AFE31C0` | ? | 5 | [cheats/909EA56A6AFE31C0.txt](cheats/909EA56A6AFE31C0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 909EA56A6AFE31C0
 

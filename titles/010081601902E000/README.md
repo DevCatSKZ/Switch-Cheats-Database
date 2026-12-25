@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `158DDC23BA898A4B` | 1.0.0 | 3 | [cheats/158DDC23BA898A4B.txt](cheats/158DDC23BA898A4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 158DDC23BA898A4B (v1.0.0)
 

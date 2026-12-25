@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CDD1C03D9879B8C4` | 1.0.0 | 6 | [cheats/CDD1C03D9879B8C4.txt](cheats/CDD1C03D9879B8C4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CDD1C03D9879B8C4 (v1.0.0)
 

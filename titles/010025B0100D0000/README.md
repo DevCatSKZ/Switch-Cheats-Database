@@ -7,7 +7,7 @@
 | `54274C14E7A05FAE` | 1.0.2 | 4 | [cheats/54274C14E7A05FAE.txt](cheats/54274C14E7A05FAE.txt) |
 | `49A60B9FB8A62BF3` | ? | 3 | [cheats/49A60B9FB8A62BF3.txt](cheats/49A60B9FB8A62BF3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 54274C14E7A05FAE (v1.0.2)
 

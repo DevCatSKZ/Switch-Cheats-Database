@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5ED0481AD083A501` | 1.2.0.0 | 4 | [cheats/5ED0481AD083A501.txt](cheats/5ED0481AD083A501.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5ED0481AD083A501 (v1.2.0.0)
 

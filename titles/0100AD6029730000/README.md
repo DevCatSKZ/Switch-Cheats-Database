@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9F413493104C21D9` | 1.0.0 | 4 | [cheats/9F413493104C21D9.txt](cheats/9F413493104C21D9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9F413493104C21D9 (v1.0.0)
 

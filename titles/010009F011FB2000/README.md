@@ -7,7 +7,7 @@
 | `5CE9F689B77C794B` | ? | 5 | [cheats/5CE9F689B77C794B.txt](cheats/5CE9F689B77C794B.txt) |
 | `A22FE7B6EE7ADD57` | ? | 5 | [cheats/A22FE7B6EE7ADD57.txt](cheats/A22FE7B6EE7ADD57.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5CE9F689B77C794B
 

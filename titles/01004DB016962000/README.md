@@ -9,7 +9,7 @@
 | `4069910D0EA55597` | ? | 18 | [cheats/4069910D0EA55597.txt](cheats/4069910D0EA55597.txt) |
 | `520B1BC82E287CEA` | ? | 18 | [cheats/520B1BC82E287CEA.txt](cheats/520B1BC82E287CEA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 073A081D5B725070
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FAD4615A54DCC997` | ? | 2 | [cheats/FAD4615A54DCC997.txt](cheats/FAD4615A54DCC997.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FAD4615A54DCC997
 

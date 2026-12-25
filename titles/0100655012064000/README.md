@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A52E0E29438C94A` | ? | 3 | [cheats/4A52E0E29438C94A.txt](cheats/4A52E0E29438C94A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A52E0E29438C94A
 

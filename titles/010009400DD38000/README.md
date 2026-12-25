@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2CEC14B73753CF62` | ? | 4 | [cheats/2CEC14B73753CF62.txt](cheats/2CEC14B73753CF62.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2CEC14B73753CF62
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FE343C581BA5B49F` | 1.0.2 | 12 | [cheats/FE343C581BA5B49F.txt](cheats/FE343C581BA5B49F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FE343C581BA5B49F (v1.0.2)
 

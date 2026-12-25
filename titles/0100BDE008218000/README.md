@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `67D4D404C8E0DD12` | ? | 2 | [cheats/67D4D404C8E0DD12.txt](cheats/67D4D404C8E0DD12.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 67D4D404C8E0DD12
 

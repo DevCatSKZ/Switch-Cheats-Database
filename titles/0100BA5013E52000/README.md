@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `450F1E06CB093F4E` | ? | 3 | [cheats/450F1E06CB093F4E.txt](cheats/450F1E06CB093F4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 450F1E06CB093F4E
 

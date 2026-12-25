@@ -7,7 +7,7 @@
 | `D970FE74DB19F121` | 1.0.3 | 11 | [cheats/D970FE74DB19F121.txt](cheats/D970FE74DB19F121.txt) |
 | `48681F1D90704F6C` | 1.0.2 | 12 | [cheats/48681F1D90704F6C.txt](cheats/48681F1D90704F6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D970FE74DB19F121 (v1.0.3)
 

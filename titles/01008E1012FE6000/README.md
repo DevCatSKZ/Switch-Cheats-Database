@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `00F4A58101E98447` | ? | 3 | [cheats/00F4A58101E98447.txt](cheats/00F4A58101E98447.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 00F4A58101E98447
 

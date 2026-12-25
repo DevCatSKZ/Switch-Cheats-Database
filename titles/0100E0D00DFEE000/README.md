@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A7DC83325C7B69A9` | ? | 2 | [cheats/A7DC83325C7B69A9.txt](cheats/A7DC83325C7B69A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A7DC83325C7B69A9
 

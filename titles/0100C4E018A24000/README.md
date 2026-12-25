@@ -7,7 +7,7 @@
 | `FA425936F5294B73` | 1.0.7.2.1 | 13 | [cheats/FA425936F5294B73.txt](cheats/FA425936F5294B73.txt) |
 | `C478B6B3E91E01F2` | 1.0.0 | 12 | [cheats/C478B6B3E91E01F2.txt](cheats/C478B6B3E91E01F2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA425936F5294B73 (v1.0.7.2.1)
 

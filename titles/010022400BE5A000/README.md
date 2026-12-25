@@ -7,7 +7,7 @@
 | `CDC49702EE3DF923` | 1.0.1 | 7 | [cheats/CDC49702EE3DF923.txt](cheats/CDC49702EE3DF923.txt) |
 | `EF8EE6DED15EC7FA` | ? | 6 | [cheats/EF8EE6DED15EC7FA.txt](cheats/EF8EE6DED15EC7FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CDC49702EE3DF923 (v1.0.1)
 

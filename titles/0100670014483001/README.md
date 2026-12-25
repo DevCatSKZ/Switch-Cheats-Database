@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3C84924902DFE3CF` | ? | 8 | [cheats/3C84924902DFE3CF.txt](cheats/3C84924902DFE3CF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3C84924902DFE3CF
 

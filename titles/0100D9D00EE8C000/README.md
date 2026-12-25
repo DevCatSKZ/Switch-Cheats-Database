@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B9146E1CAD9E36BA` | 1.0.0 | 19 | [cheats/B9146E1CAD9E36BA.txt](cheats/B9146E1CAD9E36BA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9146E1CAD9E36BA (v1.0.0)
 

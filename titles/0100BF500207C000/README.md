@@ -17,7 +17,7 @@
 | `BF2258D318ED0B07` | ? | 27 | [cheats/BF2258D318ED0B07.txt](cheats/BF2258D318ED0B07.txt) |
 | `E380EB35262B4F9C` | ? | 21 | [cheats/E380EB35262B4F9C.txt](cheats/E380EB35262B4F9C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 461B14E505AB9555 (v1.60)
 

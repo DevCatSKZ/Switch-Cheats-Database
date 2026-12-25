@@ -7,7 +7,7 @@
 | `237FC7EFDA6C98B1` | 1.8.0 | 25 | [cheats/237FC7EFDA6C98B1.txt](cheats/237FC7EFDA6C98B1.txt) |
 | `1A6C27F8DCFE45CB` | 1.6.0.0 | 25 | [cheats/1A6C27F8DCFE45CB.txt](cheats/1A6C27F8DCFE45CB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 237FC7EFDA6C98B1 (v1.8.0)
 

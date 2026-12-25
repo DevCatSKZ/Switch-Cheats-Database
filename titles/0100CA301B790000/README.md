@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9057548F8CB772B7` | ? | 5 | [cheats/9057548F8CB772B7.txt](cheats/9057548F8CB772B7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9057548F8CB772B7
 

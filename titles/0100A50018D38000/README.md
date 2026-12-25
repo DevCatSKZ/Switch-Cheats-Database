@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D2138FAC3769A5FA` | 1.0.0 | 3 | [cheats/D2138FAC3769A5FA.txt](cheats/D2138FAC3769A5FA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D2138FAC3769A5FA (v1.0.0)
 

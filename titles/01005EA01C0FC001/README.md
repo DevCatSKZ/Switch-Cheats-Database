@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D91C67509C6AED8D` | 1.1.0 | 12 | [cheats/D91C67509C6AED8D.txt](cheats/D91C67509C6AED8D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D91C67509C6AED8D (v1.1.0)
 

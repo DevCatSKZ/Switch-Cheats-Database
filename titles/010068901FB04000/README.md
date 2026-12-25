@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0534D52EA5E45628` | 1.1.0 | 4 | [cheats/0534D52EA5E45628.txt](cheats/0534D52EA5E45628.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0534D52EA5E45628 (v1.1.0)
 

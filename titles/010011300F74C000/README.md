@@ -7,7 +7,7 @@
 | `6C3210E6DB52484A` | ? | 1 | [cheats/6C3210E6DB52484A.txt](cheats/6C3210E6DB52484A.txt) |
 | `D0621765DE125240` | ? | 5 | [cheats/D0621765DE125240.txt](cheats/D0621765DE125240.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6C3210E6DB52484A
 

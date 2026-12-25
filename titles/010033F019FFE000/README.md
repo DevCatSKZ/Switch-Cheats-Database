@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F463E25D812EA801` | 1.3.7.1 | 16 | [cheats/F463E25D812EA801.txt](cheats/F463E25D812EA801.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F463E25D812EA801 (v1.3.7.1)
 

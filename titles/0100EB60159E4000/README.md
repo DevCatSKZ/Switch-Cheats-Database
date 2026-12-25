@@ -9,7 +9,7 @@
 | `38118245F23B2522` | ? | 2 | [cheats/38118245F23B2522.txt](cheats/38118245F23B2522.txt) |
 | `9E47489DDAFA3530` | ? | 101 | [cheats/9E47489DDAFA3530.txt](cheats/9E47489DDAFA3530.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7B0A450883BA2321 (v3.2.000)
 

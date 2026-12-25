@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7FE0A7323D2E968A` | 1.0.0 | 4 | [cheats/7FE0A7323D2E968A.txt](cheats/7FE0A7323D2E968A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7FE0A7323D2E968A (v1.0.0)
 

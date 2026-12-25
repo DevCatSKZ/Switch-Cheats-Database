@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `502DCB0CB8A361DE` | ? | 41 | [cheats/502DCB0CB8A361DE.txt](cheats/502DCB0CB8A361DE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 502DCB0CB8A361DE
 

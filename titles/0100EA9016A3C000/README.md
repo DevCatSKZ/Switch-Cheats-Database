@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `41650C1E9023A44B` | 1.0.2 | 6 | [cheats/41650C1E9023A44B.txt](cheats/41650C1E9023A44B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 41650C1E9023A44B (v1.0.2)
 

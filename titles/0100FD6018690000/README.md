@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C00BC721EEAC5AC2` | 1.0.3 | 5 | [cheats/C00BC721EEAC5AC2.txt](cheats/C00BC721EEAC5AC2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C00BC721EEAC5AC2 (v1.0.3)
 

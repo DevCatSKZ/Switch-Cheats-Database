@@ -8,7 +8,7 @@
 | `4DBCE15EDEB87A4C` | ? | 3 | [cheats/4DBCE15EDEB87A4C.txt](cheats/4DBCE15EDEB87A4C.txt) |
 | `5B0505B54116E948` | ? | 4 | [cheats/5B0505B54116E948.txt](cheats/5B0505B54116E948.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F0B56A498C439946 (v1.23.4)
 

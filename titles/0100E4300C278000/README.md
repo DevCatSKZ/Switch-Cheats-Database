@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32821B95B7B08A42` | ? | 4 | [cheats/32821B95B7B08A42.txt](cheats/32821B95B7B08A42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32821B95B7B08A42
 

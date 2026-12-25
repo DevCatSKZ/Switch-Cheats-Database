@@ -7,7 +7,7 @@
 | `F15D4F7092756A32` | 1.0.2 | 5 | [cheats/F15D4F7092756A32.txt](cheats/F15D4F7092756A32.txt) |
 | `E9849E22467B5E3B` | ? | 4 | [cheats/E9849E22467B5E3B.txt](cheats/E9849E22467B5E3B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F15D4F7092756A32 (v1.0.2)
 

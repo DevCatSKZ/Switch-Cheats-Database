@@ -7,7 +7,7 @@
 | `2AA76C5455C93BD7` | 4.1.0 | 6 | [cheats/2AA76C5455C93BD7.txt](cheats/2AA76C5455C93BD7.txt) |
 | `970CE1FD6206960D` | 4.0.1 | 5 | [cheats/970CE1FD6206960D.txt](cheats/970CE1FD6206960D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2AA76C5455C93BD7 (v4.1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `48C172D0E2F4BE42` | 0.1 | 2 | [cheats/48C172D0E2F4BE42.txt](cheats/48C172D0E2F4BE42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 48C172D0E2F4BE42 (v0.1)
 

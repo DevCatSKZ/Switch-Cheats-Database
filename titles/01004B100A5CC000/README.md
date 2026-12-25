@@ -7,7 +7,7 @@
 | `4E7978E35F9D7490` | 1.1.3 | 4 | [cheats/4E7978E35F9D7490.txt](cheats/4E7978E35F9D7490.txt) |
 | `2144E3740A714489` | ? | 3 | [cheats/2144E3740A714489.txt](cheats/2144E3740A714489.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E7978E35F9D7490 (v1.1.3)
 

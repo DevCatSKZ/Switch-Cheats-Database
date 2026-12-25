@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FA5BD6E5A82C17A0` | 2.0.0 | 46 | [cheats/FA5BD6E5A82C17A0.txt](cheats/FA5BD6E5A82C17A0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FA5BD6E5A82C17A0 (v2.0.0)
 

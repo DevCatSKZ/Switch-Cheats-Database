@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `47B04792D093604E` | ? | 4 | [cheats/47B04792D093604E.txt](cheats/47B04792D093604E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 47B04792D093604E
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4EB19EA36BA4FE00` | 1.0.0 | 13 | [cheats/4EB19EA36BA4FE00.txt](cheats/4EB19EA36BA4FE00.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4EB19EA36BA4FE00 (v1.0.0)
 

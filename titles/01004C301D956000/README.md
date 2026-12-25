@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DD5EE45AAAACB548` | ? | 3 | [cheats/DD5EE45AAAACB548.txt](cheats/DD5EE45AAAACB548.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DD5EE45AAAACB548
 

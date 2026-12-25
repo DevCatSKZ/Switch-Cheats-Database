@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0C32E068C5AD1EBE` | ? | 2 | [cheats/0C32E068C5AD1EBE.txt](cheats/0C32E068C5AD1EBE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C32E068C5AD1EBE
 

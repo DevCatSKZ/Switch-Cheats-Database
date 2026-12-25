@@ -10,7 +10,7 @@
 | `6FB56071CCB321B6` | ? | 35 | [cheats/6FB56071CCB321B6.txt](cheats/6FB56071CCB321B6.txt) |
 | `7061706EF4D97B84` | ? | 36 | [cheats/7061706EF4D97B84.txt](cheats/7061706EF4D97B84.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B898981D361D0201 (v1.0.8)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7C1FB4DAA7666BEE` | 1.0.2 | 8 | [cheats/7C1FB4DAA7666BEE.txt](cheats/7C1FB4DAA7666BEE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7C1FB4DAA7666BEE (v1.0.2)
 

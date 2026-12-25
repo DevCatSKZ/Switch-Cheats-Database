@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3615878EA54C0043` | ? | 3 | [cheats/3615878EA54C0043.txt](cheats/3615878EA54C0043.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3615878EA54C0043
 

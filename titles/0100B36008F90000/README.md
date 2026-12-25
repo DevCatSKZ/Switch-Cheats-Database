@@ -15,7 +15,7 @@
 | `09AD6947189FC6D9` | 1.2.0 | 79 | [cheats/09AD6947189FC6D9.txt](cheats/09AD6947189FC6D9.txt) |
 | `0100B36008F90800` | ? | 97 | [cheats/0100B36008F90800.txt](cheats/0100B36008F90800.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 06DA764115889906 (v5.0.0)
 

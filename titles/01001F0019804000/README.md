@@ -7,7 +7,7 @@
 | `93747E10D2E58CB4` | 1.0.1 | 60 | [cheats/93747E10D2E58CB4.txt](cheats/93747E10D2E58CB4.txt) |
 | `0D949C276FA7CC9E` | ? | 12 | [cheats/0D949C276FA7CC9E.txt](cheats/0D949C276FA7CC9E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93747E10D2E58CB4 (v1.0.1)
 

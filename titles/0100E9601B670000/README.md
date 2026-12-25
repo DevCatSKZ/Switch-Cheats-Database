@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9504B605D23106E8` | 0.0 | 7 | [cheats/9504B605D23106E8.txt](cheats/9504B605D23106E8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9504B605D23106E8 (v0.0)
 

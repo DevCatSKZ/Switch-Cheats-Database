@@ -7,7 +7,7 @@
 | `7BB82A75CC91FBA5` | ? | 77 | [cheats/7BB82A75CC91FBA5.txt](cheats/7BB82A75CC91FBA5.txt) |
 | `D7E2AA6DF4DDAAFA` | ? | 95 | [cheats/D7E2AA6DF4DDAAFA.txt](cheats/D7E2AA6DF4DDAAFA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7BB82A75CC91FBA5
 

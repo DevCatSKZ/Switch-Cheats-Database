@@ -11,7 +11,7 @@
 | `41353EF03C96CF44` | ? | 10 | [cheats/41353EF03C96CF44.txt](cheats/41353EF03C96CF44.txt) |
 | `B3116BD471906840` | ? | 1 | [cheats/B3116BD471906840.txt](cheats/B3116BD471906840.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 69B592D46012E549 (v2.1.92)
 

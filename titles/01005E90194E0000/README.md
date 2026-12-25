@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E44DB6CAB7018E42` | 1.0.0 | 10 | [cheats/E44DB6CAB7018E42.txt](cheats/E44DB6CAB7018E42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E44DB6CAB7018E42 (v1.0.0)
 

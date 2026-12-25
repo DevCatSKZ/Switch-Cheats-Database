@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C5F61671A83CC8B0` | 1.0.1 | 6 | [cheats/C5F61671A83CC8B0.txt](cheats/C5F61671A83CC8B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C5F61671A83CC8B0 (v1.0.1)
 

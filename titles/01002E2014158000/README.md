@@ -7,7 +7,7 @@
 | `A2FD98846A80B591` | 1.2.0 | 8 | [cheats/A2FD98846A80B591.txt](cheats/A2FD98846A80B591.txt) |
 | `3D4F465A7DD52DEC` | 1.0.1 | 9 | [cheats/3D4F465A7DD52DEC.txt](cheats/3D4F465A7DD52DEC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A2FD98846A80B591 (v1.2.0)
 

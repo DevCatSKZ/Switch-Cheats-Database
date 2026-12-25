@@ -8,7 +8,7 @@
 | `654ABCB47971B3B5` | ? | 20 | [cheats/654ABCB47971B3B5.txt](cheats/654ABCB47971B3B5.txt) |
 | `D66FB61B6819AC2E` | ? | 20 | [cheats/D66FB61B6819AC2E.txt](cheats/D66FB61B6819AC2E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 501AC89610199626
 

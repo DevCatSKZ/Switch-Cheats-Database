@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E1251E46A5BCAAA` | 1.0.1 | 7 | [cheats/8E1251E46A5BCAAA.txt](cheats/8E1251E46A5BCAAA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E1251E46A5BCAAA (v1.0.1)
 

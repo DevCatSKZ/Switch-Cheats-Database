@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F04D4FE8BF580369` | 1.0.1 | 2 | [cheats/F04D4FE8BF580369.txt](cheats/F04D4FE8BF580369.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F04D4FE8BF580369 (v1.0.1)
 

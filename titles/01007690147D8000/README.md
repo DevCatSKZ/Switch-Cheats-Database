@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B37F668E6958BA44` | 1.0.0 | 4 | [cheats/B37F668E6958BA44.txt](cheats/B37F668E6958BA44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B37F668E6958BA44 (v1.0.0)
 

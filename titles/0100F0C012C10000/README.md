@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2E9D4A761AB93843` | 1.0.0 | 12 | [cheats/2E9D4A761AB93843.txt](cheats/2E9D4A761AB93843.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E9D4A761AB93843 (v1.0.0)
 

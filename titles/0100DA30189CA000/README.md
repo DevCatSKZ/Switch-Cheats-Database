@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E3DC4FD0A35D25D8` | 1.1.0 | 5 | [cheats/E3DC4FD0A35D25D8.txt](cheats/E3DC4FD0A35D25D8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E3DC4FD0A35D25D8 (v1.1.0)
 

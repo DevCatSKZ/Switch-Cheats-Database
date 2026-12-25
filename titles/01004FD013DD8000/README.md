@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AE4597A6D71585BC` | ? | 2 | [cheats/AE4597A6D71585BC.txt](cheats/AE4597A6D71585BC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE4597A6D71585BC
 

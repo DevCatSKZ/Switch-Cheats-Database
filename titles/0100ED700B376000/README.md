@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D8014DA69CAF4D6C` | ? | 8 | [cheats/D8014DA69CAF4D6C.txt](cheats/D8014DA69CAF4D6C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D8014DA69CAF4D6C
 

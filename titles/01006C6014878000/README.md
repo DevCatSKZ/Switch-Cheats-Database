@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2CF49E4270162942` | 1.0.0 | 9 | [cheats/2CF49E4270162942.txt](cheats/2CF49E4270162942.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2CF49E4270162942 (v1.0.0)
 

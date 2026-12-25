@@ -8,7 +8,7 @@
 | `349976952AEA8592` | ? | 3 | [cheats/349976952AEA8592.txt](cheats/349976952AEA8592.txt) |
 | `EC41B6C0CCC15421` | ? | 3 | [cheats/EC41B6C0CCC15421.txt](cheats/EC41B6C0CCC15421.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 61C6EECE55CC7DFA (v3.1.0.12)
 

@@ -7,7 +7,7 @@
 | `D0B3501DC634C120` | 1.0.1 | 29 | [cheats/D0B3501DC634C120.txt](cheats/D0B3501DC634C120.txt) |
 | `CC01700D7BC40CC9` | ? | 1 | [cheats/CC01700D7BC40CC9.txt](cheats/CC01700D7BC40CC9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D0B3501DC634C120 (v1.0.1)
 

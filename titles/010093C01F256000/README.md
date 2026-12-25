@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CABB3B5447C2F79F` | 1.0.1 | 11 | [cheats/CABB3B5447C2F79F.txt](cheats/CABB3B5447C2F79F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CABB3B5447C2F79F (v1.0.1)
 

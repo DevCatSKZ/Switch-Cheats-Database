@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `14820510AB9E2701` | 1.0 | 1 | [cheats/14820510AB9E2701.txt](cheats/14820510AB9E2701.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14820510AB9E2701 (v1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2CA718653E59A64B` | ? | 3 | [cheats/2CA718653E59A64B.txt](cheats/2CA718653E59A64B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2CA718653E59A64B
 

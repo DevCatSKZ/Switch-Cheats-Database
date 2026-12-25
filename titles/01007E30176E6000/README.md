@@ -9,7 +9,7 @@
 | `5D62FCFDF3A3B5D0` | ? | 10 | [cheats/5D62FCFDF3A3B5D0.txt](cheats/5D62FCFDF3A3B5D0.txt) |
 | `D4B96627F45CAB79` | ? | 94 | [cheats/D4B96627F45CAB79.txt](cheats/D4B96627F45CAB79.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 20F6DC74F8FB9601 (v1.05.0)
 

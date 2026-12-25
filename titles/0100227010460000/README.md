@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `738AE024B3AECB69` | 1.0.0 | 10 | [cheats/738AE024B3AECB69.txt](cheats/738AE024B3AECB69.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 738AE024B3AECB69 (v1.0.0)
 

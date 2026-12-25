@@ -8,7 +8,7 @@
 | `018F3A9582C69140` | 1.0.0 | 49 | [cheats/018F3A9582C69140.txt](cheats/018F3A9582C69140.txt) |
 | `1F983D0615CC3D47` | ? | 313 | [cheats/1F983D0615CC3D47.txt](cheats/1F983D0615CC3D47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 002190DECA0E9A4B (v1.0.0)
 

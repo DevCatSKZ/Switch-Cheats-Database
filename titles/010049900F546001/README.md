@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9D00360EA7CEAC4E` | ? | 69 | [cheats/9D00360EA7CEAC4E.txt](cheats/9D00360EA7CEAC4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9D00360EA7CEAC4E
 

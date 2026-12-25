@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9A1266CA1BFC5C7B` | 1.0.0 | 8 | [cheats/9A1266CA1BFC5C7B.txt](cheats/9A1266CA1BFC5C7B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9A1266CA1BFC5C7B (v1.0.0)
 

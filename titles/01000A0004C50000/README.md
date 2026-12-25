@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4427C1B4902C4449` | 1.0.3 | 1 | [cheats/4427C1B4902C4449.txt](cheats/4427C1B4902C4449.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4427C1B4902C4449 (v1.0.3)
 

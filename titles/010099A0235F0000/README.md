@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `06C0F43A17CCB5B8` | 1.0 | 7 | [cheats/06C0F43A17CCB5B8.txt](cheats/06C0F43A17CCB5B8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 06C0F43A17CCB5B8 (v1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0431838EE209527E` | ? | 4 | [cheats/0431838EE209527E.txt](cheats/0431838EE209527E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0431838EE209527E
 

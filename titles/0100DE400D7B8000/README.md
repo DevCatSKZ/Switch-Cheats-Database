@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6980F28D418A55B6` | ? | 5 | [cheats/6980F28D418A55B6.txt](cheats/6980F28D418A55B6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6980F28D418A55B6
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C4B40301FB00E359` | 1.0.1 | 4 | [cheats/C4B40301FB00E359.txt](cheats/C4B40301FB00E359.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C4B40301FB00E359 (v1.0.1)
 

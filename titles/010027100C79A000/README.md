@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `78680E8A35F31D50` | ? | 25 | [cheats/78680E8A35F31D50.txt](cheats/78680E8A35F31D50.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 78680E8A35F31D50
 

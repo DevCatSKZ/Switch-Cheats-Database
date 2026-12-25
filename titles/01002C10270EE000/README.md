@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A554E3DFAB96AF86` | 1.0.0 | 5 | [cheats/A554E3DFAB96AF86.txt](cheats/A554E3DFAB96AF86.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A554E3DFAB96AF86 (v1.0.0)
 

@@ -8,7 +8,7 @@
 | `0B0ED086A895204C` | ? | 6 | [cheats/0B0ED086A895204C.txt](cheats/0B0ED086A895204C.txt) |
 | `87AB66D783094E44` | ? | 7 | [cheats/87AB66D783094E44.txt](cheats/87AB66D783094E44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D3A8F87E96C94045 (v2.0.0)
 

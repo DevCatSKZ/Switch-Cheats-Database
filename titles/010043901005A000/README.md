@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D06812E9F4D77318` | ? | 6 | [cheats/D06812E9F4D77318.txt](cheats/D06812E9F4D77318.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D06812E9F4D77318
 

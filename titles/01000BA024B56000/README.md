@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F4959BD3DA9F60B8` | 1.0 | 5 | [cheats/F4959BD3DA9F60B8.txt](cheats/F4959BD3DA9F60B8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F4959BD3DA9F60B8 (v1.0)
 

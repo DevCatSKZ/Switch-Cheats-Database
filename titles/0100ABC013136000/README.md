@@ -8,7 +8,7 @@
 | `AFBCB88282102D05` | ? | 42 | [cheats/AFBCB88282102D05.txt](cheats/AFBCB88282102D05.txt) |
 | `B3557F8129024C70` | ? | 34 | [cheats/B3557F8129024C70.txt](cheats/B3557F8129024C70.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0B3AC195C9F27084
 

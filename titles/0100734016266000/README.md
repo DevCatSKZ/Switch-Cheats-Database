@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DA93E82DBB8374FE` | 1.0.2 | 34 | [cheats/DA93E82DBB8374FE.txt](cheats/DA93E82DBB8374FE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DA93E82DBB8374FE (v1.0.2)
 

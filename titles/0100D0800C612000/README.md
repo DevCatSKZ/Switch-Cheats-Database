@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `22A13E2C7FB7F796` | ? | 6 | [cheats/22A13E2C7FB7F796.txt](cheats/22A13E2C7FB7F796.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 22A13E2C7FB7F796
 

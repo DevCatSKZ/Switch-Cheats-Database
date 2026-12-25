@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4FF93BE275DCE443` | ? | 8 | [cheats/4FF93BE275DCE443.txt](cheats/4FF93BE275DCE443.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4FF93BE275DCE443
 

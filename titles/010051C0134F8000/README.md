@@ -19,7 +19,7 @@
 | `FBE93AAAA4C11567` | ? | 13 | [cheats/FBE93AAAA4C11567.txt](cheats/FBE93AAAA4C11567.txt) |
 | `FFD9B653EAE305F7` | ? | 117 | [cheats/FFD9B653EAE305F7.txt](cheats/FFD9B653EAE305F7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E99DFFA39354B606 (v1.70)
 

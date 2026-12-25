@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2CD73D6B5D65673C` | 1.0.1 | 24 | [cheats/2CD73D6B5D65673C.txt](cheats/2CD73D6B5D65673C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2CD73D6B5D65673C (v1.0.1)
 

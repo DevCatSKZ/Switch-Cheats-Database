@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7473EE6CC65B8772` | 1.0.0 | 16 | [cheats/7473EE6CC65B8772.txt](cheats/7473EE6CC65B8772.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7473EE6CC65B8772 (v1.0.0)
 

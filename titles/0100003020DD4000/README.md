@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1770464F04B9417F` | 1.0.0 | 8 | [cheats/1770464F04B9417F.txt](cheats/1770464F04B9417F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1770464F04B9417F (v1.0.0)
 

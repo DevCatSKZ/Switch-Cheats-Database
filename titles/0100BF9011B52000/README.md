@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7B64DBA6FFF3B5DD` | ? | 1 | [cheats/7B64DBA6FFF3B5DD.txt](cheats/7B64DBA6FFF3B5DD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7B64DBA6FFF3B5DD
 

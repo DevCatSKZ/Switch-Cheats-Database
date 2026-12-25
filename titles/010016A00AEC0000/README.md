@@ -7,7 +7,7 @@
 | `5C9CCD358BE85FC9` | 1.0.13 | 14 | [cheats/5C9CCD358BE85FC9.txt](cheats/5C9CCD358BE85FC9.txt) |
 | `C99DA50E73027754` | ? | 12 | [cheats/C99DA50E73027754.txt](cheats/C99DA50E73027754.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5C9CCD358BE85FC9 (v1.0.13)
 

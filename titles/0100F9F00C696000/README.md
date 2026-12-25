@@ -21,7 +21,7 @@
 | `DFCFAFF44673EF2B` | ? | 8 | [cheats/DFCFAFF44673EF2B.txt](cheats/DFCFAFF44673EF2B.txt) |
 | `ED5D2D9DF7A61C7D` | ? | 7 | [cheats/ED5D2D9DF7A61C7D.txt](cheats/ED5D2D9DF7A61C7D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BE5EE5A46FCDE180 (v1.4.0)
 

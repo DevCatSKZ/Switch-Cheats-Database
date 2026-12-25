@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `25DDE567A0816046` | 1.34.0 | 3 | [cheats/25DDE567A0816046.txt](cheats/25DDE567A0816046.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 25DDE567A0816046 (v1.34.0)
 

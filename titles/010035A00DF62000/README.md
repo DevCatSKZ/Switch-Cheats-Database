@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D0BE93D85D02C64E` | ? | 9 | [cheats/D0BE93D85D02C64E.txt](cheats/D0BE93D85D02C64E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D0BE93D85D02C64E
 

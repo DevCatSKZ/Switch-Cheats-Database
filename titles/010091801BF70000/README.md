@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4BD980379C105B5E` | ? | 4 | [cheats/4BD980379C105B5E.txt](cheats/4BD980379C105B5E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4BD980379C105B5E
 

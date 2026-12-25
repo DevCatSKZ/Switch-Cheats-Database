@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FF2969EB2A940ABA` | 1.0.2 | 12 | [cheats/FF2969EB2A940ABA.txt](cheats/FF2969EB2A940ABA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FF2969EB2A940ABA (v1.0.2)
 

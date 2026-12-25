@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F0E71BF7EB56937B` | ? | 6 | [cheats/F0E71BF7EB56937B.txt](cheats/F0E71BF7EB56937B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F0E71BF7EB56937B
 

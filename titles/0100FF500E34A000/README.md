@@ -8,7 +8,7 @@
 | `1EC9082CB52ECAF5` | ? | 149 | [cheats/1EC9082CB52ECAF5.txt](cheats/1EC9082CB52ECAF5.txt) |
 | `2E071B4562D6656B` | ? | 96 | [cheats/2E071B4562D6656B.txt](cheats/2E071B4562D6656B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 92C78BB3DCBBC3F7 (v1.1.2)
 

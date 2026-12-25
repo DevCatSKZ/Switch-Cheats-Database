@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `50D257B4A78AB9E2` | 2.0.7.1 | 10 | [cheats/50D257B4A78AB9E2.txt](cheats/50D257B4A78AB9E2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 50D257B4A78AB9E2 (v2.0.7.1)
 

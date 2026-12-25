@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3AF310C7483C404E` | ? | 1 | [cheats/3AF310C7483C404E.txt](cheats/3AF310C7483C404E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3AF310C7483C404E
 

@@ -7,7 +7,7 @@
 | `1EA294AF01F90F4C` | ? | 349 | [cheats/1EA294AF01F90F4C.txt](cheats/1EA294AF01F90F4C.txt) |
 | `A4095ADD59310847` | ? | 4 | [cheats/A4095ADD59310847.txt](cheats/A4095ADD59310847.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1EA294AF01F90F4C
 

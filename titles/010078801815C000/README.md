@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4006212D5E19477D` | 1.1 | 4 | [cheats/4006212D5E19477D.txt](cheats/4006212D5E19477D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4006212D5E19477D (v1.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EEC8E7475D2B06C0` | ? | 4 | [cheats/EEC8E7475D2B06C0.txt](cheats/EEC8E7475D2B06C0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EEC8E7475D2B06C0
 

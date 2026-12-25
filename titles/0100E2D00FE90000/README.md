@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A712FF9389602DCB` | ? | 36 | [cheats/A712FF9389602DCB.txt](cheats/A712FF9389602DCB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A712FF9389602DCB
 

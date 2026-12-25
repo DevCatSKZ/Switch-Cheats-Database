@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `313070FB7967E9C7` | 1.0.0 | 7 | [cheats/313070FB7967E9C7.txt](cheats/313070FB7967E9C7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 313070FB7967E9C7 (v1.0.0)
 

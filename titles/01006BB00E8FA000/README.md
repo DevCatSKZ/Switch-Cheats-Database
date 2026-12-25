@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AA4B3C8E4ACE0F47` | 1.0.0 | 4 | [cheats/AA4B3C8E4ACE0F47.txt](cheats/AA4B3C8E4ACE0F47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AA4B3C8E4ACE0F47 (v1.0.0)
 

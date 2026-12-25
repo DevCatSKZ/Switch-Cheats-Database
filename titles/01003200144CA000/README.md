@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F215A4A152BA0C0A` | 1.0.0 | 3 | [cheats/F215A4A152BA0C0A.txt](cheats/F215A4A152BA0C0A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F215A4A152BA0C0A (v1.0.0)
 

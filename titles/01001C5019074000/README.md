@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `17937D402F7440DA` | ? | 11 | [cheats/17937D402F7440DA.txt](cheats/17937D402F7440DA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 17937D402F7440DA
 

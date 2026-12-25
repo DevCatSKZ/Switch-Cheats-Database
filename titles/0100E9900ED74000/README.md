@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B5E50E20DEA65D80` | ? | 9 | [cheats/B5E50E20DEA65D80.txt](cheats/B5E50E20DEA65D80.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B5E50E20DEA65D80
 

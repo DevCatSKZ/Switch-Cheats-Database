@@ -7,7 +7,7 @@
 | `EB526F5A41621D69` | 1.0.2 | 31 | [cheats/EB526F5A41621D69.txt](cheats/EB526F5A41621D69.txt) |
 | `DC27156B7AB58D31` | ? | 26 | [cheats/DC27156B7AB58D31.txt](cheats/DC27156B7AB58D31.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EB526F5A41621D69 (v1.0.2)
 

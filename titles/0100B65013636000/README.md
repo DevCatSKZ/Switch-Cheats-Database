@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `664244C1CBABE8B7` | 1.0.0 | 1 | [cheats/664244C1CBABE8B7.txt](cheats/664244C1CBABE8B7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 664244C1CBABE8B7 (v1.0.0)
 

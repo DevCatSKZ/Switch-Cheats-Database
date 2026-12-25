@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F0F1F7C836290C48` | ? | 15 | [cheats/F0F1F7C836290C48.txt](cheats/F0F1F7C836290C48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F0F1F7C836290C48
 

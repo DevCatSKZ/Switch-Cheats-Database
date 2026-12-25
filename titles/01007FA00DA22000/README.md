@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `829F522F9904634E` | 1.0.0 | 2 | [cheats/829F522F9904634E.txt](cheats/829F522F9904634E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 829F522F9904634E (v1.0.0)
 

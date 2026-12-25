@@ -8,7 +8,7 @@
 | `772010C59B988E26` | 1.2.0 | 2 | [cheats/772010C59B988E26.txt](cheats/772010C59B988E26.txt) |
 | `98D835A423BDBCFA` | 1.1.0 | 2 | [cheats/98D835A423BDBCFA.txt](cheats/98D835A423BDBCFA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 24F8968E4D6A169A (v1.3.1)
 

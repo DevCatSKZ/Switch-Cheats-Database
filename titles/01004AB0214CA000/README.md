@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8FADA444FA64AC46` | 1.0.0 | 5 | [cheats/8FADA444FA64AC46.txt](cheats/8FADA444FA64AC46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8FADA444FA64AC46 (v1.0.0)
 

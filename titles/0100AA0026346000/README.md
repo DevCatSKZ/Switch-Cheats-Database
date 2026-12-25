@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C27DD7AACDCA97C3` | 1.0.1 | 6 | [cheats/C27DD7AACDCA97C3.txt](cheats/C27DD7AACDCA97C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C27DD7AACDCA97C3 (v1.0.1)
 

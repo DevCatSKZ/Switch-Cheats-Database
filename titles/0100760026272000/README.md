@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B57A73DD745CE134` | 1.0.0 | 6 | [cheats/B57A73DD745CE134.txt](cheats/B57A73DD745CE134.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B57A73DD745CE134 (v1.0.0)
 

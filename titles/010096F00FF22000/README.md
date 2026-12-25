@@ -7,7 +7,7 @@
 | `F7C233469F20EE3F` | 1.0.2 | 34 | [cheats/F7C233469F20EE3F.txt](cheats/F7C233469F20EE3F.txt) |
 | `B5EA86B6AEFEEB73` | ? | 47 | [cheats/B5EA86B6AEFEEB73.txt](cheats/B5EA86B6AEFEEB73.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F7C233469F20EE3F (v1.0.2)
 

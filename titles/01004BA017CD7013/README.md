@@ -7,7 +7,7 @@
 | `4B86FC4FDF7B1A70` | 1.0.1 | 15 | [cheats/4B86FC4FDF7B1A70.txt](cheats/4B86FC4FDF7B1A70.txt) |
 | `289036C6C8F8BE5B` | 1.0 | 4 | [cheats/289036C6C8F8BE5B.txt](cheats/289036C6C8F8BE5B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B86FC4FDF7B1A70 (v1.0.1)
 

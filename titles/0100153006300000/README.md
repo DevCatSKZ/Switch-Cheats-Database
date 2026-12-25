@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C632B6C8CD8250B1` | 1.0.2 | 2 | [cheats/C632B6C8CD8250B1.txt](cheats/C632B6C8CD8250B1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C632B6C8CD8250B1 (v1.0.2)
 

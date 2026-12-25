@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2035B599BFF68B0D` | ? | 12 | [cheats/2035B599BFF68B0D.txt](cheats/2035B599BFF68B0D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2035B599BFF68B0D
 

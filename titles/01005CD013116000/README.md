@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `429485E8C171AA7E` | ? | 3 | [cheats/429485E8C171AA7E.txt](cheats/429485E8C171AA7E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 429485E8C171AA7E
 

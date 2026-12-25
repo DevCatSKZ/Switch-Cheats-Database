@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9B3795D79E82816F` | 1.0.0 | 9 | [cheats/9B3795D79E82816F.txt](cheats/9B3795D79E82816F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9B3795D79E82816F (v1.0.0)
 

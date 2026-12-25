@@ -9,7 +9,7 @@
 | `824B38A25986B2AB` | 1.3 | 17 | [cheats/824B38A25986B2AB.txt](cheats/824B38A25986B2AB.txt) |
 | `4C9D2B6D782B5B05` | ? | 12 | [cheats/4C9D2B6D782B5B05.txt](cheats/4C9D2B6D782B5B05.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0AE4D1770B196094 (v1.3)
 

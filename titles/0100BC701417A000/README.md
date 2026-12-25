@@ -7,7 +7,7 @@
 | `1F8808E4FC7516D2` | 1.0.1 | 18 | [cheats/1F8808E4FC7516D2.txt](cheats/1F8808E4FC7516D2.txt) |
 | `3F7B53D09B3B4672` | ? | 37 | [cheats/3F7B53D09B3B4672.txt](cheats/3F7B53D09B3B4672.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1F8808E4FC7516D2 (v1.0.1)
 

@@ -7,7 +7,7 @@
 | `E8418C6B4BDCC1EE` | 1.02 | 11 | [cheats/E8418C6B4BDCC1EE.txt](cheats/E8418C6B4BDCC1EE.txt) |
 | `153EE73742BFF405` | ? | 11 | [cheats/153EE73742BFF405.txt](cheats/153EE73742BFF405.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8418C6B4BDCC1EE (v1.02)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D5256AE494F034C3` | 1.0.1 | 7 | [cheats/D5256AE494F034C3.txt](cheats/D5256AE494F034C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D5256AE494F034C3 (v1.0.1)
 

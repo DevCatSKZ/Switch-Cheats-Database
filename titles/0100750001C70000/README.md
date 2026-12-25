@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D5446193E5BC2E4C` | ? | 1 | [cheats/D5446193E5BC2E4C.txt](cheats/D5446193E5BC2E4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D5446193E5BC2E4C
 

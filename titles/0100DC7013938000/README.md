@@ -7,7 +7,7 @@
 | `E0E11E95C0DE34D3` | 1.0.5 | 10 | [cheats/E0E11E95C0DE34D3.txt](cheats/E0E11E95C0DE34D3.txt) |
 | `E75A371D6C1DA9B0` | ? | 2 | [cheats/E75A371D6C1DA9B0.txt](cheats/E75A371D6C1DA9B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E0E11E95C0DE34D3 (v1.0.5)
 

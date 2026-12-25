@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5D6F2751999D884B` | ? | 2 | [cheats/5D6F2751999D884B.txt](cheats/5D6F2751999D884B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5D6F2751999D884B
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4779B3A56B655418` | 1.0.1 | 32 | [cheats/4779B3A56B655418.txt](cheats/4779B3A56B655418.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4779B3A56B655418 (v1.0.1)
 

@@ -13,7 +13,7 @@
 | `B781309CF5399C6A` | ? | 144 | [cheats/B781309CF5399C6A.txt](cheats/B781309CF5399C6A.txt) |
 | `E963F5692EB8AEDD` | ? | 64 | [cheats/E963F5692EB8AEDD.txt](cheats/E963F5692EB8AEDD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 421C5411B487EB4D (v4.0.0)
 

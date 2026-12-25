@@ -9,7 +9,7 @@
 | `7AEABB797C931714` | ? | 2 | [cheats/7AEABB797C931714.txt](cheats/7AEABB797C931714.txt) |
 | `C7A77FDCD50915D8` | ? | 12 | [cheats/C7A77FDCD50915D8.txt](cheats/C7A77FDCD50915D8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C25898AC240E814 (v1.0.4)
 

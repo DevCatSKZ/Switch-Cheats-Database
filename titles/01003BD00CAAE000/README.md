@@ -9,7 +9,7 @@
 | `88C0CD2F98B39F8B` | ? | 5 | [cheats/88C0CD2F98B39F8B.txt](cheats/88C0CD2F98B39F8B.txt) |
 | `C8FDF722E6BACFFA` | ? | 8 | [cheats/C8FDF722E6BACFFA.txt](cheats/C8FDF722E6BACFFA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8B40EBBA7244C94A (v1.6)
 

@@ -7,7 +7,7 @@
 | `F2FE5EF877839F4F` | 1.2.0 | 20 | [cheats/F2FE5EF877839F4F.txt](cheats/F2FE5EF877839F4F.txt) |
 | `94C6C3FC4D99C443` | 1.1.0 | 10 | [cheats/94C6C3FC4D99C443.txt](cheats/94C6C3FC4D99C443.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F2FE5EF877839F4F (v1.2.0)
 

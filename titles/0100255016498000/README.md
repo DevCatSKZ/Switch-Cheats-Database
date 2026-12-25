@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `12024D08CCFD25EB` | 1.1.1 | 5 | [cheats/12024D08CCFD25EB.txt](cheats/12024D08CCFD25EB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 12024D08CCFD25EB (v1.1.1)
 

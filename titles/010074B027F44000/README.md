@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9EF6AFC25299F7BC` | 1.0 | 1 | [cheats/9EF6AFC25299F7BC.txt](cheats/9EF6AFC25299F7BC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9EF6AFC25299F7BC (v1.0)
 

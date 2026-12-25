@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C2CFBA98AB20C0D7` | 1.0.1 | 14 | [cheats/C2CFBA98AB20C0D7.txt](cheats/C2CFBA98AB20C0D7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2CFBA98AB20C0D7 (v1.0.1)
 

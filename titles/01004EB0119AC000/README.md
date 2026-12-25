@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F386B1AED15C029C` | 1.0.0 | 2 | [cheats/F386B1AED15C029C.txt](cheats/F386B1AED15C029C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F386B1AED15C029C (v1.0.0)
 

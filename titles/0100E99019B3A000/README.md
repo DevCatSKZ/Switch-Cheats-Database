@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A3E62638229CD03A` | ? | 2 | [cheats/A3E62638229CD03A.txt](cheats/A3E62638229CD03A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A3E62638229CD03A
 

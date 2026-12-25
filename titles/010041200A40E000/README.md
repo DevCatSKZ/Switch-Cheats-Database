@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D2B0D0B0A6045847` | ? | 2 | [cheats/D2B0D0B0A6045847.txt](cheats/D2B0D0B0A6045847.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D2B0D0B0A6045847
 

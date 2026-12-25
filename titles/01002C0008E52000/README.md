@@ -8,7 +8,7 @@
 | `F244B656B1CAFE52` | 1.0.2 | 168 | [cheats/F244B656B1CAFE52.txt](cheats/F244B656B1CAFE52.txt) |
 | `E16A71D239010576` | ? | 3 | [cheats/E16A71D239010576.txt](cheats/E16A71D239010576.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9E812D3826D6E7AC (v1.1.0)
 

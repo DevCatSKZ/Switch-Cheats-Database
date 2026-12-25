@@ -7,7 +7,7 @@
 | `206C185E2F5A9A2E` | 3.3 | 1 | [cheats/206C185E2F5A9A2E.txt](cheats/206C185E2F5A9A2E.txt) |
 | `C41D950BA5984BFC` | ? | 3 | [cheats/C41D950BA5984BFC.txt](cheats/C41D950BA5984BFC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 206C185E2F5A9A2E (v3.3)
 

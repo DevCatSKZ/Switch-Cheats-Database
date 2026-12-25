@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6B31D2952C15E949` | 1.0.0 | 100 | [cheats/6B31D2952C15E949.txt](cheats/6B31D2952C15E949.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B31D2952C15E949 (v1.0.0)
 

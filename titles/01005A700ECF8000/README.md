@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4489B63F8F7FAA49` | ? | 7 | [cheats/4489B63F8F7FAA49.txt](cheats/4489B63F8F7FAA49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4489B63F8F7FAA49
 

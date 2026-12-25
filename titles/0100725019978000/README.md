@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `887BFD31AA935D78` | ? | 7 | [cheats/887BFD31AA935D78.txt](cheats/887BFD31AA935D78.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 887BFD31AA935D78
 

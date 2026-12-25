@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6F15B1BF4F819B98` | 1.0.0 | 11 | [cheats/6F15B1BF4F819B98.txt](cheats/6F15B1BF4F819B98.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6F15B1BF4F819B98 (v1.0.0)
 

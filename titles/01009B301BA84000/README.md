@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C2E0CB8BC3568A39` | 1.0.0 | 2 | [cheats/C2E0CB8BC3568A39.txt](cheats/C2E0CB8BC3568A39.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2E0CB8BC3568A39 (v1.0.0)
 

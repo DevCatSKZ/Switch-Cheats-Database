@@ -7,7 +7,7 @@
 | `2E4D1158A395F558` | ? | 1 | [cheats/2E4D1158A395F558.txt](cheats/2E4D1158A395F558.txt) |
 | `AC8DA787C7A8E2B9` | ? | 5 | [cheats/AC8DA787C7A8E2B9.txt](cheats/AC8DA787C7A8E2B9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2E4D1158A395F558
 

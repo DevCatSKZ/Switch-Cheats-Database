@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B6A0DEFB7D316045` | 1.54 | 4 | [cheats/B6A0DEFB7D316045.txt](cheats/B6A0DEFB7D316045.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B6A0DEFB7D316045 (v1.54)
 

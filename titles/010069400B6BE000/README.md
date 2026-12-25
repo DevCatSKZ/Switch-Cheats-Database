@@ -8,7 +8,7 @@
 | `45BC618B7067A346` | ? | 7 | [cheats/45BC618B7067A346.txt](cheats/45BC618B7067A346.txt) |
 | `7E00252E0CDC2E4C` | ? | 7 | [cheats/7E00252E0CDC2E4C.txt](cheats/7E00252E0CDC2E4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5105F83D319C8143 (v1.0.4)
 

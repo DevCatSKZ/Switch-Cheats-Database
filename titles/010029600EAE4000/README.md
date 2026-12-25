@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7B4F8C2530BB4564` | 1.0.0 | 8 | [cheats/7B4F8C2530BB4564.txt](cheats/7B4F8C2530BB4564.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7B4F8C2530BB4564 (v1.0.0)
 

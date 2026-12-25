@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CE32AC446AAEEED9` | 1.3.4.3 | 7 | [cheats/CE32AC446AAEEED9.txt](cheats/CE32AC446AAEEED9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CE32AC446AAEEED9 (v1.3.4.3)
 

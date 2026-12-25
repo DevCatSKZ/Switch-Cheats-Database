@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E8F1613FA8389CF0` | ? | 3 | [cheats/E8F1613FA8389CF0.txt](cheats/E8F1613FA8389CF0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E8F1613FA8389CF0
 

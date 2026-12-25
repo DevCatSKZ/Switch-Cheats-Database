@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6186CFEC5352CB54` | ? | 1 | [cheats/6186CFEC5352CB54.txt](cheats/6186CFEC5352CB54.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6186CFEC5352CB54
 

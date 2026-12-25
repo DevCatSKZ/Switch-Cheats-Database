@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EBE31096AB13ED43` | 1.0.1 | 4 | [cheats/EBE31096AB13ED43.txt](cheats/EBE31096AB13ED43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EBE31096AB13ED43 (v1.0.1)
 

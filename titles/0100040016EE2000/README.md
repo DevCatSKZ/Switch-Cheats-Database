@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `331E3DFBDF650226` | 0.1 | 129 | [cheats/331E3DFBDF650226.txt](cheats/331E3DFBDF650226.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 331E3DFBDF650226 (v0.1)
 

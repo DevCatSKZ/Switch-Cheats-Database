@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `96699685D7D91A3E` | ? | 9 | [cheats/96699685D7D91A3E.txt](cheats/96699685D7D91A3E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 96699685D7D91A3E
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3E06EE2FFD061DF1` | ? | 3 | [cheats/3E06EE2FFD061DF1.txt](cheats/3E06EE2FFD061DF1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3E06EE2FFD061DF1
 

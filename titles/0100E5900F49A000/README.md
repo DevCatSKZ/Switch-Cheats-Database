@@ -7,7 +7,7 @@
 | `A8BA2A8F93AAE647` | 1.3.1.0 | 2 | [cheats/A8BA2A8F93AAE647.txt](cheats/A8BA2A8F93AAE647.txt) |
 | `1E6BD2F99D2E0547` | ? | 6 | [cheats/1E6BD2F99D2E0547.txt](cheats/1E6BD2F99D2E0547.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A8BA2A8F93AAE647 (v1.3.1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `50221310D086A129` | ? | 2 | [cheats/50221310D086A129.txt](cheats/50221310D086A129.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 50221310D086A129
 

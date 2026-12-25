@@ -7,7 +7,7 @@
 | `C0D9B410A09A4ADD` | 1.0.5 | 112 | [cheats/C0D9B410A09A4ADD.txt](cheats/C0D9B410A09A4ADD.txt) |
 | `728D92CB9E54CE7A` | ? | 108 | [cheats/728D92CB9E54CE7A.txt](cheats/728D92CB9E54CE7A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C0D9B410A09A4ADD (v1.0.5)
 

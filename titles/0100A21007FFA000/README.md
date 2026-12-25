@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8AEBD36F3700963B` | ? | 3 | [cheats/8AEBD36F3700963B.txt](cheats/8AEBD36F3700963B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8AEBD36F3700963B
 

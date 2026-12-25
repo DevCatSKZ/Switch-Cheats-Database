@@ -10,7 +10,7 @@
 | `C72372C4BD3F9E47` | ? | 8 | [cheats/C72372C4BD3F9E47.txt](cheats/C72372C4BD3F9E47.txt) |
 | `CD13D3722E4EA24A` | ? | 11 | [cheats/CD13D3722E4EA24A.txt](cheats/CD13D3722E4EA24A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1CC0F472AAA0CB44
 

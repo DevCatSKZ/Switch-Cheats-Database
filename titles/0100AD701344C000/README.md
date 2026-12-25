@@ -7,7 +7,7 @@
 | `A45E10D137D7FB6C` | 1.0.2 | 12 | [cheats/A45E10D137D7FB6C.txt](cheats/A45E10D137D7FB6C.txt) |
 | `230115D50145B816` | ? | 4 | [cheats/230115D50145B816.txt](cheats/230115D50145B816.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A45E10D137D7FB6C (v1.0.2)
 

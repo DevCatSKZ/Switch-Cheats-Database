@@ -10,7 +10,7 @@
 | `807D7729BF02E4A8` | ? | 4 | [cheats/807D7729BF02E4A8.txt](cheats/807D7729BF02E4A8.txt) |
 | `81BFF0770AE9412A` | ? | 4 | [cheats/81BFF0770AE9412A.txt](cheats/81BFF0770AE9412A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8BECF8B1CDBE7035 (v16.6.10)
 

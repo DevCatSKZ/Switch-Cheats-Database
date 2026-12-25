@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E808AE4E7752B34` | 1.0.2 | 6 | [cheats/4E808AE4E7752B34.txt](cheats/4E808AE4E7752B34.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E808AE4E7752B34 (v1.0.2)
 

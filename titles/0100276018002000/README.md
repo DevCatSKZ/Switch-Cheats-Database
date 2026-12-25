@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `314761C8FD30894F` | 1.0.1 | 18 | [cheats/314761C8FD30894F.txt](cheats/314761C8FD30894F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 314761C8FD30894F (v1.0.1)
 

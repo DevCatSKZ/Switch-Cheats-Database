@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9D5ABEC66FEC1D77` | 1.0.1 | 2 | [cheats/9D5ABEC66FEC1D77.txt](cheats/9D5ABEC66FEC1D77.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9D5ABEC66FEC1D77 (v1.0.1)
 

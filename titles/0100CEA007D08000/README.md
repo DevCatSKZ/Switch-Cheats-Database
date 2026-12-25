@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B238FA943D2A300D` | ? | 1 | [cheats/B238FA943D2A300D.txt](cheats/B238FA943D2A300D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B238FA943D2A300D
 

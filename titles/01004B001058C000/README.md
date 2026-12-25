@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F3D71B69AAE71376` | 1.0.0 | 6 | [cheats/F3D71B69AAE71376.txt](cheats/F3D71B69AAE71376.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F3D71B69AAE71376 (v1.0.0)
 

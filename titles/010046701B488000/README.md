@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2C19FC8C49BC4310` | 1.01 | 40 | [cheats/2C19FC8C49BC4310.txt](cheats/2C19FC8C49BC4310.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2C19FC8C49BC4310 (v1.01)
 

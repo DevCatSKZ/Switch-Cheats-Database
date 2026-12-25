@@ -7,7 +7,7 @@
 | `78B2A4515A1BE171` | 1.0.2 | 31 | [cheats/78B2A4515A1BE171.txt](cheats/78B2A4515A1BE171.txt) |
 | `60CB539D3F2EF5F4` | 1.0.1 | 30 | [cheats/60CB539D3F2EF5F4.txt](cheats/60CB539D3F2EF5F4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 78B2A4515A1BE171 (v1.0.2)
 

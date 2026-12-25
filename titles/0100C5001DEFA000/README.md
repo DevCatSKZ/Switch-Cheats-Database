@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `53C2F31125EF027E` | 1.0.0 | 5 | [cheats/53C2F31125EF027E.txt](cheats/53C2F31125EF027E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 53C2F31125EF027E (v1.0.0)
 

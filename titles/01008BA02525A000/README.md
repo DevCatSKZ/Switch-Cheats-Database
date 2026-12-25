@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D1F98EB4615FC0B2` | 1.0.4 | 6 | [cheats/D1F98EB4615FC0B2.txt](cheats/D1F98EB4615FC0B2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D1F98EB4615FC0B2 (v1.0.4)
 

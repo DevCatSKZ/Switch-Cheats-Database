@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `606F37176B3DD269` | 1.0.2 | 7 | [cheats/606F37176B3DD269.txt](cheats/606F37176B3DD269.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 606F37176B3DD269 (v1.0.2)
 

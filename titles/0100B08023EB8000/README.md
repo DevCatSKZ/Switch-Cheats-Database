@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46AE9130A159CDDB` | 1.0 | 15 | [cheats/46AE9130A159CDDB.txt](cheats/46AE9130A159CDDB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46AE9130A159CDDB (v1.0)
 

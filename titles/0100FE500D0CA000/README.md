@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C581C65CD5743ADF` | 1.0.0 | 7 | [cheats/C581C65CD5743ADF.txt](cheats/C581C65CD5743ADF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C581C65CD5743ADF (v1.0.0)
 

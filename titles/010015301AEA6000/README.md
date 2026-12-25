@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `66EFEDAE335F79DE` | ? | 4 | [cheats/66EFEDAE335F79DE.txt](cheats/66EFEDAE335F79DE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 66EFEDAE335F79DE
 

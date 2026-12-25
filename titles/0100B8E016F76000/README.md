@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `992787E2B5425994` | 1.0.2 | 20 | [cheats/992787E2B5425994.txt](cheats/992787E2B5425994.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 992787E2B5425994 (v1.0.2)
 

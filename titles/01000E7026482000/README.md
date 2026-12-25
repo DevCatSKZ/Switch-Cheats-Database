@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9828F98CD07D69F0` | 2.2.2.0 | 15 | [cheats/9828F98CD07D69F0.txt](cheats/9828F98CD07D69F0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9828F98CD07D69F0 (v2.2.2.0)
 

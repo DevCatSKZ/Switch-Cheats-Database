@@ -7,7 +7,7 @@
 | `C0A75CFE9B9B814A` | 1.0.2 | 7 | [cheats/C0A75CFE9B9B814A.txt](cheats/C0A75CFE9B9B814A.txt) |
 | `3F4477107AB9B84C` | ? | 4 | [cheats/3F4477107AB9B84C.txt](cheats/3F4477107AB9B84C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C0A75CFE9B9B814A (v1.0.2)
 

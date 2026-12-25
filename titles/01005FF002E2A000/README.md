@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F466DA1D713533C2` | 1.0.2 | 2 | [cheats/F466DA1D713533C2.txt](cheats/F466DA1D713533C2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F466DA1D713533C2 (v1.0.2)
 

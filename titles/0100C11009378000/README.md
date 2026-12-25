@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `13197CCF3745E1C5` | 1.0.1 | 5 | [cheats/13197CCF3745E1C5.txt](cheats/13197CCF3745E1C5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 13197CCF3745E1C5 (v1.0.1)
 

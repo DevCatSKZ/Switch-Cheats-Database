@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4A30E3F987FB714A` | ? | 6 | [cheats/4A30E3F987FB714A.txt](cheats/4A30E3F987FB714A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4A30E3F987FB714A
 

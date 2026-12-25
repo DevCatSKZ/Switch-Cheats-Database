@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `21CC83CF5A6C67AE` | 1.0.1 | 1 | [cheats/21CC83CF5A6C67AE.txt](cheats/21CC83CF5A6C67AE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 21CC83CF5A6C67AE (v1.0.1)
 

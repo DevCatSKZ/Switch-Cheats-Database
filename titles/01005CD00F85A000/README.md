@@ -7,7 +7,7 @@
 | `4630FBC60041C444` | ? | 4 | [cheats/4630FBC60041C444.txt](cheats/4630FBC60041C444.txt) |
 | `4C43A24535E79D47` | ? | 4 | [cheats/4C43A24535E79D47.txt](cheats/4C43A24535E79D47.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4630FBC60041C444
 

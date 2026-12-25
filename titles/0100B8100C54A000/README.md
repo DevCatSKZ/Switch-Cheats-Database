@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4E587FE27A463D4C` | 1.0.3-5 | 26 | [cheats/4E587FE27A463D4C.txt](cheats/4E587FE27A463D4C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4E587FE27A463D4C (v1.0.3-5)
 

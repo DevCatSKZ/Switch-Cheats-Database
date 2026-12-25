@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D8F700A70F7DF4F2` | ? | 11 | [cheats/D8F700A70F7DF4F2.txt](cheats/D8F700A70F7DF4F2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D8F700A70F7DF4F2
 

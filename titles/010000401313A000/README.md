@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F97054189A86DE4F` | ? | 6 | [cheats/F97054189A86DE4F.txt](cheats/F97054189A86DE4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F97054189A86DE4F
 

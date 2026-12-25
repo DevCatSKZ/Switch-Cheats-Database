@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `249DA9F78526A3BF` | 1.0.8 | 8 | [cheats/249DA9F78526A3BF.txt](cheats/249DA9F78526A3BF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 249DA9F78526A3BF (v1.0.8)
 

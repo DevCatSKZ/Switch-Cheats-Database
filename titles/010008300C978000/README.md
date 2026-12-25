@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `607440A612128046` | 1.0.1 | 4 | [cheats/607440A612128046.txt](cheats/607440A612128046.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 607440A612128046 (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8E52B43604CABAE7` | 1.0.0 | 4 | [cheats/8E52B43604CABAE7.txt](cheats/8E52B43604CABAE7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8E52B43604CABAE7 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1967A586CA3F9594` | 1.1.0 | 7 | [cheats/1967A586CA3F9594.txt](cheats/1967A586CA3F9594.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1967A586CA3F9594 (v1.1.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CC4BC737AE660299` | 1.0 | 3 | [cheats/CC4BC737AE660299.txt](cheats/CC4BC737AE660299.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC4BC737AE660299 (v1.0)
 

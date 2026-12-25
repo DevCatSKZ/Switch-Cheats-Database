@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `480B952AD15D7B4B` | 1.0.0 | 2 | [cheats/480B952AD15D7B4B.txt](cheats/480B952AD15D7B4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 480B952AD15D7B4B (v1.0.0)
 

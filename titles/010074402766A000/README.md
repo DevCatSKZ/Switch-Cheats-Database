@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3471ED7EE80D9A1A` | 1.0.1 | 9 | [cheats/3471ED7EE80D9A1A.txt](cheats/3471ED7EE80D9A1A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3471ED7EE80D9A1A (v1.0.1)
 

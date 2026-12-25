@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `80876AF5CEF98E23` | ? | 12 | [cheats/80876AF5CEF98E23.txt](cheats/80876AF5CEF98E23.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 80876AF5CEF98E23
 

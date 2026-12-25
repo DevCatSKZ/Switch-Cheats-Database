@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D30C78263BFF3CA9` | ? | 4 | [cheats/D30C78263BFF3CA9.txt](cheats/D30C78263BFF3CA9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D30C78263BFF3CA9
 

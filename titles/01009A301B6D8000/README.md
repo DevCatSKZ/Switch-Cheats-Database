@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3DFC12EC5BDDB68C` | 1.2.3r | 9 | [cheats/3DFC12EC5BDDB68C.txt](cheats/3DFC12EC5BDDB68C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3DFC12EC5BDDB68C (v1.2.3r)
 

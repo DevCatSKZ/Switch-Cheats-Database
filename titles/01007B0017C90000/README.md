@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A5386A3ED05C3A39` | 1.0.0 | 6 | [cheats/A5386A3ED05C3A39.txt](cheats/A5386A3ED05C3A39.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A5386A3ED05C3A39 (v1.0.0)
 

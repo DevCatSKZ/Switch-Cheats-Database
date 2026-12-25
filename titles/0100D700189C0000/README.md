@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B3A628500D65416C` | 1.0.2 | 3 | [cheats/B3A628500D65416C.txt](cheats/B3A628500D65416C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3A628500D65416C (v1.0.2)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D45552F973C9FA42` | 1.0.0 | 26 | [cheats/D45552F973C9FA42.txt](cheats/D45552F973C9FA42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D45552F973C9FA42 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CCC8A98FD8EC5F3C` | 1.03 | 9 | [cheats/CCC8A98FD8EC5F3C.txt](cheats/CCC8A98FD8EC5F3C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CCC8A98FD8EC5F3C (v1.03)
 

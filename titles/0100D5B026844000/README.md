@@ -7,7 +7,7 @@
 | `FDE81DD4A0BEF165` | 1.0.2 | 38 | [cheats/FDE81DD4A0BEF165.txt](cheats/FDE81DD4A0BEF165.txt) |
 | `96C4CCA112FB0B02` | 1.0.1 | 36 | [cheats/96C4CCA112FB0B02.txt](cheats/96C4CCA112FB0B02.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FDE81DD4A0BEF165 (v1.0.2)
 

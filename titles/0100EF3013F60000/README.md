@@ -7,7 +7,7 @@
 | `A164C9DAB8988B11` | ? | 8 | [cheats/A164C9DAB8988B11.txt](cheats/A164C9DAB8988B11.txt) |
 | `AD8FA9F610DB1015` | ? | 10 | [cheats/AD8FA9F610DB1015.txt](cheats/AD8FA9F610DB1015.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A164C9DAB8988B11
 

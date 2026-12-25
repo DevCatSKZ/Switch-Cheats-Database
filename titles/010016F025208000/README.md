@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B617B4257091116E` | 1.0.3 | 2 | [cheats/B617B4257091116E.txt](cheats/B617B4257091116E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B617B4257091116E (v1.0.3)
 

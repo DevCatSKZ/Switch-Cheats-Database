@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2D5B93C856CDF009` | 1.0.1 | 2 | [cheats/2D5B93C856CDF009.txt](cheats/2D5B93C856CDF009.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2D5B93C856CDF009 (v1.0.1)
 

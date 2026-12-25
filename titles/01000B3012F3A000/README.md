@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `72C59093E64EAB49` | ? | 2 | [cheats/72C59093E64EAB49.txt](cheats/72C59093E64EAB49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 72C59093E64EAB49
 

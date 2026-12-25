@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EF59059DB97EBC68` | ? | 7 | [cheats/EF59059DB97EBC68.txt](cheats/EF59059DB97EBC68.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EF59059DB97EBC68
 

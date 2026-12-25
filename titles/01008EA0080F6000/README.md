@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8FAB041B6BD95A26` | ? | 19 | [cheats/8FAB041B6BD95A26.txt](cheats/8FAB041B6BD95A26.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8FAB041B6BD95A26
 

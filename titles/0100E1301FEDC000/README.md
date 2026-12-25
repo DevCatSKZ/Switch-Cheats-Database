@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1CC6E9FA89FF25A9` | ? | 5 | [cheats/1CC6E9FA89FF25A9.txt](cheats/1CC6E9FA89FF25A9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1CC6E9FA89FF25A9
 

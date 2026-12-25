@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A6A50D6081B0C317` | ? | 3 | [cheats/A6A50D6081B0C317.txt](cheats/A6A50D6081B0C317.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A6A50D6081B0C317
 

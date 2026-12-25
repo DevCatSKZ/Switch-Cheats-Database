@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BFA92380757EF97D` | 1.3.0 | 100 | [cheats/BFA92380757EF97D.txt](cheats/BFA92380757EF97D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BFA92380757EF97D (v1.3.0)
 

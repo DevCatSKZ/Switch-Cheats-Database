@@ -7,7 +7,7 @@
 | `21B127E9667F3CCB` | ? | 22 | [cheats/21B127E9667F3CCB.txt](cheats/21B127E9667F3CCB.txt) |
 | `BCCABE04AAA3BD58` | ? | 6 | [cheats/BCCABE04AAA3BD58.txt](cheats/BCCABE04AAA3BD58.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 21B127E9667F3CCB
 

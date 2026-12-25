@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `265D9D65A1F8A32F` | 1.0.0 | 9 | [cheats/265D9D65A1F8A32F.txt](cheats/265D9D65A1F8A32F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 265D9D65A1F8A32F (v1.0.0)
 

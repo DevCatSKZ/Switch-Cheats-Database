@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7F905307009BCB3A` | ? | 5 | [cheats/7F905307009BCB3A.txt](cheats/7F905307009BCB3A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7F905307009BCB3A
 

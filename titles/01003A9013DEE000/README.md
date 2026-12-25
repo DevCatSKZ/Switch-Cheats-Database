@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `274132861EAA8465` | 1.0.1 | 6 | [cheats/274132861EAA8465.txt](cheats/274132861EAA8465.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 274132861EAA8465 (v1.0.1)
 

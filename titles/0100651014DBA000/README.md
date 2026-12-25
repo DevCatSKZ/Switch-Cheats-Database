@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `789C2939A757C0CD` | 1.0.0 | 10 | [cheats/789C2939A757C0CD.txt](cheats/789C2939A757C0CD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 789C2939A757C0CD (v1.0.0)
 

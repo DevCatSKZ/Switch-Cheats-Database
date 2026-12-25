@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A4CC4C44C07AEC14` | 1.0.0 | 26 | [cheats/A4CC4C44C07AEC14.txt](cheats/A4CC4C44C07AEC14.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A4CC4C44C07AEC14 (v1.0.0)
 

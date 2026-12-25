@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A44F64BA820EAA46` | ? | 4 | [cheats/A44F64BA820EAA46.txt](cheats/A44F64BA820EAA46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A44F64BA820EAA46
 

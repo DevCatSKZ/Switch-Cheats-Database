@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D020A51E502B056F` | 1.0.0 | 9 | [cheats/D020A51E502B056F.txt](cheats/D020A51E502B056F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D020A51E502B056F (v1.0.0)
 

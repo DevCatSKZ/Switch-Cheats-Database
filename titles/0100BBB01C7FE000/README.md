@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0A3CBB829DB69221` | 1.0.0 | 3 | [cheats/0A3CBB829DB69221.txt](cheats/0A3CBB829DB69221.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A3CBB829DB69221 (v1.0.0)
 

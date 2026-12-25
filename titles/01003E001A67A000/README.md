@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `30A396AC73D6F381` | 1.0.2 | 39 | [cheats/30A396AC73D6F381.txt](cheats/30A396AC73D6F381.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 30A396AC73D6F381 (v1.0.2)
 

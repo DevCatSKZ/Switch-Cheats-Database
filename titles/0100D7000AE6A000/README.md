@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `101279C95BF61B40` | 1.0.0 | 3 | [cheats/101279C95BF61B40.txt](cheats/101279C95BF61B40.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 101279C95BF61B40 (v1.0.0)
 

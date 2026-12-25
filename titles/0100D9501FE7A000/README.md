@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B3E2444F8F0A6C58` | 1.0.1 | 5 | [cheats/B3E2444F8F0A6C58.txt](cheats/B3E2444F8F0A6C58.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3E2444F8F0A6C58 (v1.0.1)
 

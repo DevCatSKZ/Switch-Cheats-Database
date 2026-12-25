@@ -7,7 +7,7 @@
 | `381EBB12FB9A8C78` | 1.0.1 | 51 | [cheats/381EBB12FB9A8C78.txt](cheats/381EBB12FB9A8C78.txt) |
 | `B46F93E6EE5F4298` | ? | 14 | [cheats/B46F93E6EE5F4298.txt](cheats/B46F93E6EE5F4298.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 381EBB12FB9A8C78 (v1.0.1)
 

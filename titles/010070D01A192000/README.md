@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5310B77281A7E5EF` | 1.0.0 | 15 | [cheats/5310B77281A7E5EF.txt](cheats/5310B77281A7E5EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5310B77281A7E5EF (v1.0.0)
 

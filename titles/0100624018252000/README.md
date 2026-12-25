@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B3D64D2D3041678D` | ? | 13 | [cheats/B3D64D2D3041678D.txt](cheats/B3D64D2D3041678D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B3D64D2D3041678D
 

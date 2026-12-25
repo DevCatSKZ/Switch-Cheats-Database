@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `89996C4EED1F7A45` | ? | 4 | [cheats/89996C4EED1F7A45.txt](cheats/89996C4EED1F7A45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 89996C4EED1F7A45
 

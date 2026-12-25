@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CC8D0CEF5B9E88CA` | 1.0.2 | 21 | [cheats/CC8D0CEF5B9E88CA.txt](cheats/CC8D0CEF5B9E88CA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CC8D0CEF5B9E88CA (v1.0.2)
 

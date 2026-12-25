@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `9CC2FD3032D9C166` | ? | 9 | [cheats/9CC2FD3032D9C166.txt](cheats/9CC2FD3032D9C166.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9CC2FD3032D9C166
 

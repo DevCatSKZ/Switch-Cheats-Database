@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DF88243BD9DE62AB` | 1.0.987 | 1 | [cheats/DF88243BD9DE62AB.txt](cheats/DF88243BD9DE62AB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DF88243BD9DE62AB (v1.0.987)
 

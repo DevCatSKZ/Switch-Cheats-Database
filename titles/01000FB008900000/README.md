@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AB085264CA5A9442` | ? | 4 | [cheats/AB085264CA5A9442.txt](cheats/AB085264CA5A9442.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AB085264CA5A9442
 

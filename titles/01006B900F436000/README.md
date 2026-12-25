@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `32DCACD4D7DC1C48` | ? | 2 | [cheats/32DCACD4D7DC1C48.txt](cheats/32DCACD4D7DC1C48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 32DCACD4D7DC1C48
 

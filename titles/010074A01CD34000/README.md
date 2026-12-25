@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ED9DF7F2A227854F` | 1.00.10 | 3 | [cheats/ED9DF7F2A227854F.txt](cheats/ED9DF7F2A227854F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ED9DF7F2A227854F (v1.00.10)
 

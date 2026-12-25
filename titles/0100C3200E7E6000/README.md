@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AC35C0188EE353D0` | ? | 2 | [cheats/AC35C0188EE353D0.txt](cheats/AC35C0188EE353D0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AC35C0188EE353D0
 

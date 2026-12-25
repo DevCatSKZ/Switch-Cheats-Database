@@ -7,7 +7,7 @@
 | `F059F0A7FD3108F4` | 1.0.0.55 | 3 | [cheats/F059F0A7FD3108F4.txt](cheats/F059F0A7FD3108F4.txt) |
 | `D585932EB2BB46B0` | 1.0.0.54 | 107 | [cheats/D585932EB2BB46B0.txt](cheats/D585932EB2BB46B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F059F0A7FD3108F4 (v1.0.0.55)
 

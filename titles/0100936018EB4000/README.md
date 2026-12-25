@@ -8,7 +8,7 @@
 | `ECF483EF8F957D50` | 1.0.1 | 55 | [cheats/ECF483EF8F957D50.txt](cheats/ECF483EF8F957D50.txt) |
 | `5CD4D359AFE5A266` | ? | 14 | [cheats/5CD4D359AFE5A266.txt](cheats/5CD4D359AFE5A266.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5E341429F2C9B2C5 (v1.0.2)
 

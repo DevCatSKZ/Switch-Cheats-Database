@@ -8,7 +8,7 @@
 | `1812915CF5B12646` | ? | 12 | [cheats/1812915CF5B12646.txt](cheats/1812915CF5B12646.txt) |
 | `1BED7508CA97E540` | ? | 6 | [cheats/1BED7508CA97E540.txt](cheats/1BED7508CA97E540.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FBAF2DBE9F2F6546 (v1.1.0.3)
 

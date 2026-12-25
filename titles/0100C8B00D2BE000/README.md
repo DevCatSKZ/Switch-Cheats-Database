@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3D23184747F25B4D` | ? | 3 | [cheats/3D23184747F25B4D.txt](cheats/3D23184747F25B4D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3D23184747F25B4D
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D1E6EA9384C3674B` | 4.5.2.1 | 9 | [cheats/D1E6EA9384C3674B.txt](cheats/D1E6EA9384C3674B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D1E6EA9384C3674B (v4.5.2.1)
 

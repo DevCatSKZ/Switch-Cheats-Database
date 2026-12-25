@@ -7,7 +7,7 @@
 | `047FDD0C5AF5F1C5` | 1.0.1 | 14 | [cheats/047FDD0C5AF5F1C5.txt](cheats/047FDD0C5AF5F1C5.txt) |
 | `3469A1B2E0FEA93C` | ? | 10 | [cheats/3469A1B2E0FEA93C.txt](cheats/3469A1B2E0FEA93C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 047FDD0C5AF5F1C5 (v1.0.1)
 

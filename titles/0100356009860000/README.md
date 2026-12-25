@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0A9C8C76D0B32948` | ? | 9 | [cheats/0A9C8C76D0B32948.txt](cheats/0A9C8C76D0B32948.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0A9C8C76D0B32948
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7E0AFD1097E8DADD` | 1.0.0 | 7 | [cheats/7E0AFD1097E8DADD.txt](cheats/7E0AFD1097E8DADD.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7E0AFD1097E8DADD (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6DB781A57AB0DCF6` | 1.0.2 | 3 | [cheats/6DB781A57AB0DCF6.txt](cheats/6DB781A57AB0DCF6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6DB781A57AB0DCF6 (v1.0.2)
 

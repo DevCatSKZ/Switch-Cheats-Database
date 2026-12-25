@@ -9,7 +9,7 @@
 | `B47CC79B88B7091E` | 1.1.0 | 50 | [cheats/B47CC79B88B7091E.txt](cheats/B47CC79B88B7091E.txt) |
 | `F1FF2D71EBD91A09` | 1.1.0 | 30 | [cheats/F1FF2D71EBD91A09.txt](cheats/F1FF2D71EBD91A09.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4104F9C7041985F4 (v1.2.0)
 

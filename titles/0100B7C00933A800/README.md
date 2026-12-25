@@ -7,7 +7,7 @@
 | `3C8B5AEAA796F844` | 1.0.1 | 16 | [cheats/3C8B5AEAA796F844.txt](cheats/3C8B5AEAA796F844.txt) |
 | `BB89070F5B0028FF` | ? | 16 | [cheats/BB89070F5B0028FF.txt](cheats/BB89070F5B0028FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3C8B5AEAA796F844 (v1.0.1)
 

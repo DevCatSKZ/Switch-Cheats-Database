@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C2444C9B57DDE5D3` | ? | 3 | [cheats/C2444C9B57DDE5D3.txt](cheats/C2444C9B57DDE5D3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C2444C9B57DDE5D3
 

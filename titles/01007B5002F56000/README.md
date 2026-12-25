@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `61FA6EEDA9A63672` | 1.0.0 | 45 | [cheats/61FA6EEDA9A63672.txt](cheats/61FA6EEDA9A63672.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 61FA6EEDA9A63672 (v1.0.0)
 

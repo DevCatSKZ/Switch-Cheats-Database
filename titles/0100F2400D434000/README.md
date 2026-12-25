@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8EB9F6FB15B3428B` | 1.0.6 | 1 | [cheats/8EB9F6FB15B3428B.txt](cheats/8EB9F6FB15B3428B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8EB9F6FB15B3428B (v1.0.6)
 

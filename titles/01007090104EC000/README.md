@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `925F0E0D520E8A4E` | 1.0.1 | 3 | [cheats/925F0E0D520E8A4E.txt](cheats/925F0E0D520E8A4E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 925F0E0D520E8A4E (v1.0.1)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1DE026588EBA8442` | ? | 6 | [cheats/1DE026588EBA8442.txt](cheats/1DE026588EBA8442.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1DE026588EBA8442
 

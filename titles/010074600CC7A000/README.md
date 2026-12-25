@@ -8,7 +8,7 @@
 | `5236854392C05E4D` | ? | 2 | [cheats/5236854392C05E4D.txt](cheats/5236854392C05E4D.txt) |
 | `710B99C18AA32240` | ? | 5 | [cheats/710B99C18AA32240.txt](cheats/710B99C18AA32240.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4D4FCFD3BE47484A
 

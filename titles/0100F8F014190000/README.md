@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF7114F019CE6E1D` | 1.0.1 | 83 | [cheats/AF7114F019CE6E1D.txt](cheats/AF7114F019CE6E1D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF7114F019CE6E1D (v1.0.1)
 

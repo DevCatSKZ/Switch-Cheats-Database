@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4B632573CA5C160E` | 1.10 | 11 | [cheats/4B632573CA5C160E.txt](cheats/4B632573CA5C160E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4B632573CA5C160E (v1.10)
 

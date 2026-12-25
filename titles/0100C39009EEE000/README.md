@@ -7,7 +7,7 @@
 | `3785B9800028344E` | 1.3.0 | 5 | [cheats/3785B9800028344E.txt](cheats/3785B9800028344E.txt) |
 | `56B03164A8800B49` | ? | 5 | [cheats/56B03164A8800B49.txt](cheats/56B03164A8800B49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3785B9800028344E (v1.3.0)
 

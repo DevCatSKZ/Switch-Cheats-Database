@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `29BCB9BEA8FCA218` | 1.0.0 | 27 | [cheats/29BCB9BEA8FCA218.txt](cheats/29BCB9BEA8FCA218.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 29BCB9BEA8FCA218 (v1.0.0)
 

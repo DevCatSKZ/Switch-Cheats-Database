@@ -15,7 +15,7 @@
 | `E22EE1B82E5B8835` | ? | 12 | [cheats/E22EE1B82E5B8835.txt](cheats/E22EE1B82E5B8835.txt) |
 | `E6D27D568F3EA9C8` | ? | 5 | [cheats/E6D27D568F3EA9C8.txt](cheats/E6D27D568F3EA9C8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 70A2F7FC803E2D0E (v1.7.0)
 

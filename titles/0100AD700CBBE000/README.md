@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B90544EF4061B848` | ? | 18 | [cheats/B90544EF4061B848.txt](cheats/B90544EF4061B848.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B90544EF4061B848
 

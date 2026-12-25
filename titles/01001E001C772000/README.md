@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E7017E228677B2D8` | 1.0.0 | 4 | [cheats/E7017E228677B2D8.txt](cheats/E7017E228677B2D8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E7017E228677B2D8 (v1.0.0)
 

@@ -10,7 +10,7 @@
 | `36C8DAD452C65A62` | ? | 10 | [cheats/36C8DAD452C65A62.txt](cheats/36C8DAD452C65A62.txt) |
 | `7592657B25736761` | ? | 10 | [cheats/7592657B25736761.txt](cheats/7592657B25736761.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F712547C68C66A0A (v1.0.7)
 

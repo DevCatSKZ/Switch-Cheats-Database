@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `1AA4FD0FCA644CD3` | 1.0.2 | 2 | [cheats/1AA4FD0FCA644CD3.txt](cheats/1AA4FD0FCA644CD3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 1AA4FD0FCA644CD3 (v1.0.2)
 

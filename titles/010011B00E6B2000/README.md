@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `759961046D584045` | ? | 2 | [cheats/759961046D584045.txt](cheats/759961046D584045.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 759961046D584045
 

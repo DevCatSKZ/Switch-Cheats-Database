@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B85C787255A5FC19` | ? | 12 | [cheats/B85C787255A5FC19.txt](cheats/B85C787255A5FC19.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B85C787255A5FC19
 

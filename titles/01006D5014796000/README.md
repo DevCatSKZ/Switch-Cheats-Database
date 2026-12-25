@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C19C80633BEE4BD1` | ? | 3 | [cheats/C19C80633BEE4BD1.txt](cheats/C19C80633BEE4BD1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C19C80633BEE4BD1
 

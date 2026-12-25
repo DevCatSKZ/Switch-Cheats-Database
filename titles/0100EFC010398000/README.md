@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `63FD61894F94112F` | ? | 2 | [cheats/63FD61894F94112F.txt](cheats/63FD61894F94112F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 63FD61894F94112F
 

@@ -7,7 +7,7 @@
 | `D70341137DAA544C` | 1.0.2 | 16 | [cheats/D70341137DAA544C.txt](cheats/D70341137DAA544C.txt) |
 | `B18F4EAC4D5148A1` | 1.0.1 | 9 | [cheats/B18F4EAC4D5148A1.txt](cheats/B18F4EAC4D5148A1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D70341137DAA544C (v1.0.2)
 

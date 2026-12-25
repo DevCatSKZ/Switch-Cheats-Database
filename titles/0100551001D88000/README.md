@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D0222F29AB9BB64C` | 1.0.2 | 16 | [cheats/D0222F29AB9BB64C.txt](cheats/D0222F29AB9BB64C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D0222F29AB9BB64C (v1.0.2)
 

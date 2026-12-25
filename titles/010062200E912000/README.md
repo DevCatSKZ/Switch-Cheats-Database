@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `976D33B11368EF49` | ? | 2 | [cheats/976D33B11368EF49.txt](cheats/976D33B11368EF49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 976D33B11368EF49
 

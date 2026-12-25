@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `443A5A12BBE809B5` | 1.0.1 | 3 | [cheats/443A5A12BBE809B5.txt](cheats/443A5A12BBE809B5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 443A5A12BBE809B5 (v1.0.1)
 

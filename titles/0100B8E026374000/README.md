@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3DF4B6DA34C740DF` | 1.0.1 | 20 | [cheats/3DF4B6DA34C740DF.txt](cheats/3DF4B6DA34C740DF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3DF4B6DA34C740DF (v1.0.1)
 

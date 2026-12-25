@@ -7,7 +7,7 @@
 | `8C853C65D7FF824F` | 1.0.5 | 8 | [cheats/8C853C65D7FF824F.txt](cheats/8C853C65D7FF824F.txt) |
 | `18D0D1ABA92C624D` | ? | 3 | [cheats/18D0D1ABA92C624D.txt](cheats/18D0D1ABA92C624D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8C853C65D7FF824F (v1.0.5)
 

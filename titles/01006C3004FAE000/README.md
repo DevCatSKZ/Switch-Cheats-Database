@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6A68DC16168178FE` | 1.0.0 | 4 | [cheats/6A68DC16168178FE.txt](cheats/6A68DC16168178FE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6A68DC16168178FE (v1.0.0)
 

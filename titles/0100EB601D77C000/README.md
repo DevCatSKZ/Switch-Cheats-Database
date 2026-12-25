@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `8551F33A28808C97` | 1.0.0 | 9 | [cheats/8551F33A28808C97.txt](cheats/8551F33A28808C97.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8551F33A28808C97 (v1.0.0)
 

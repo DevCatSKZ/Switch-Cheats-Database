@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A85B486DDE923795` | 1.0.1 | 28 | [cheats/A85B486DDE923795.txt](cheats/A85B486DDE923795.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A85B486DDE923795 (v1.0.1)
 

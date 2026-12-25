@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `635E7DB24F2BCD32` | 1.0 | 4 | [cheats/635E7DB24F2BCD32.txt](cheats/635E7DB24F2BCD32.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 635E7DB24F2BCD32 (v1.0)
 

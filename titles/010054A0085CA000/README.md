@@ -7,7 +7,7 @@
 | `325E49E94A030B7E` | 1.0.4 | 7 | [cheats/325E49E94A030B7E.txt](cheats/325E49E94A030B7E.txt) |
 | `744E00542FF45574` | ? | 39 | [cheats/744E00542FF45574.txt](cheats/744E00542FF45574.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 325E49E94A030B7E (v1.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `437743A9A4E50B44` | ? | 2 | [cheats/437743A9A4E50B44.txt](cheats/437743A9A4E50B44.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 437743A9A4E50B44
 

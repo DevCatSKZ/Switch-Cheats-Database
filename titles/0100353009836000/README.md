@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2BDB81F455CDD65F` | 1.0.0 | 2 | [cheats/2BDB81F455CDD65F.txt](cheats/2BDB81F455CDD65F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2BDB81F455CDD65F (v1.0.0)
 

@@ -8,7 +8,7 @@
 | `9955E96CC5CED88F` | 1.0.1 | 65 | [cheats/9955E96CC5CED88F.txt](cheats/9955E96CC5CED88F.txt) |
 | `6176C5A4466EDA4F` | ? | 87 | [cheats/6176C5A4466EDA4F.txt](cheats/6176C5A4466EDA4F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE2768797E3337EE (v1.0.3)
 

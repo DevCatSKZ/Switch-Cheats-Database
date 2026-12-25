@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F7091A6F61C17505` | 1.0.1 | 3 | [cheats/F7091A6F61C17505.txt](cheats/F7091A6F61C17505.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F7091A6F61C17505 (v1.0.1)
 

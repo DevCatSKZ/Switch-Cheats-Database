@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4EF7280050789A42` | 1.0.0 | 8 | [cheats/4EF7280050789A42.txt](cheats/4EF7280050789A42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4EF7280050789A42 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `781EC9B63BA99E98` | 1.0.2 | 5 | [cheats/781EC9B63BA99E98.txt](cheats/781EC9B63BA99E98.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 781EC9B63BA99E98 (v1.0.2)
 

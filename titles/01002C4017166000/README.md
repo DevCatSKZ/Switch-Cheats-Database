@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F579F31660CF0897` | 1.3 | 4 | [cheats/F579F31660CF0897.txt](cheats/F579F31660CF0897.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F579F31660CF0897 (v1.3)
 

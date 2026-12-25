@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `93C7C51DE4983904` | 1.5.0 | 6 | [cheats/93C7C51DE4983904.txt](cheats/93C7C51DE4983904.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 93C7C51DE4983904 (v1.5.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4BC8E672AB936554` | 1.28 | 3 | [cheats/4BC8E672AB936554.txt](cheats/4BC8E672AB936554.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4BC8E672AB936554 (v1.28)
 

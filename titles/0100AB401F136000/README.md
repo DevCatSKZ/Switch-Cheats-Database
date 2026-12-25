@@ -11,7 +11,7 @@
 | `A5A9BE575510A230` | ? | 110 | [cheats/A5A9BE575510A230.txt](cheats/A5A9BE575510A230.txt) |
 | `EDAA0E6F256456FC` | ? | 107 | [cheats/EDAA0E6F256456FC.txt](cheats/EDAA0E6F256456FC.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2167621035D65F3E (v1.08)
 

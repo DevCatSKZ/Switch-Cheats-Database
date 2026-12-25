@@ -10,7 +10,7 @@
 | `84B07884F70B3CD7` | ? | 8 | [cheats/84B07884F70B3CD7.txt](cheats/84B07884F70B3CD7.txt) |
 | `AAC1A3684EA9CECF` | ? | 8 | [cheats/AAC1A3684EA9CECF.txt](cheats/AAC1A3684EA9CECF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CA77083E259D87A2 (v2.0.4)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EAF244798CB7A240` | 1.0.0 | 2 | [cheats/EAF244798CB7A240.txt](cheats/EAF244798CB7A240.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EAF244798CB7A240 (v1.0.0)
 

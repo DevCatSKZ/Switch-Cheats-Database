@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `EA6AA4D862265741` | 1.0.0 | 10 | [cheats/EA6AA4D862265741.txt](cheats/EA6AA4D862265741.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## EA6AA4D862265741 (v1.0.0)
 

@@ -8,7 +8,7 @@
 | `265D097CCE8D8A49` | ? | 7 | [cheats/265D097CCE8D8A49.txt](cheats/265D097CCE8D8A49.txt) |
 | `33C2F7FB7B9CDC48` | ? | 10 | [cheats/33C2F7FB7B9CDC48.txt](cheats/33C2F7FB7B9CDC48.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 069084599B9FE640
 

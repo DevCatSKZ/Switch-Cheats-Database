@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `2080D236D8C164EA` | 1.0.0 | 4 | [cheats/2080D236D8C164EA.txt](cheats/2080D236D8C164EA.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2080D236D8C164EA (v1.0.0)
 

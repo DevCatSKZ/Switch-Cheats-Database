@@ -8,7 +8,7 @@
 | `44A80ACE9D0681A6` | ? | 2 | [cheats/44A80ACE9D0681A6.txt](cheats/44A80ACE9D0681A6.txt) |
 | `EC792EE441368F4B` | ? | 1 | [cheats/EC792EE441368F4B.txt](cheats/EC792EE441368F4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 25E86D4AF2490D40
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0CEC3CF278065941` | 1.0.0 | 2 | [cheats/0CEC3CF278065941.txt](cheats/0CEC3CF278065941.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0CEC3CF278065941 (v1.0.0)
 

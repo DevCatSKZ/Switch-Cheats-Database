@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `29410CA2711A4145` | 2.0.3 | 8 | [cheats/29410CA2711A4145.txt](cheats/29410CA2711A4145.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 29410CA2711A4145 (v2.0.3)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `671DB2118A8BBCB5` | 1.02.2021 | 14 | [cheats/671DB2118A8BBCB5.txt](cheats/671DB2118A8BBCB5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 671DB2118A8BBCB5 (v1.02.2021)
 

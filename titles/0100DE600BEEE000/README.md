@@ -8,7 +8,7 @@
 | `C619CC7FE091C312` | ? | 10 | [cheats/C619CC7FE091C312.txt](cheats/C619CC7FE091C312.txt) |
 | `FFEDEB38F462558E` | ? | 10 | [cheats/FFEDEB38F462558E.txt](cheats/FFEDEB38F462558E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A8631EDCC0013045 (v1.6.1)
 

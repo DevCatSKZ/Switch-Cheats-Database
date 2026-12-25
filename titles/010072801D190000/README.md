@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5A490D18E57E4E8A` | ? | 4 | [cheats/5A490D18E57E4E8A.txt](cheats/5A490D18E57E4E8A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5A490D18E57E4E8A
 

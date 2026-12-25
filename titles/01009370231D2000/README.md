@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `43D3BE9F26AFE910` | ? | 8 | [cheats/43D3BE9F26AFE910.txt](cheats/43D3BE9F26AFE910.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 43D3BE9F26AFE910
 

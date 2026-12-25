@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3020D5D465C0C4B7` | 1.00 | 4 | [cheats/3020D5D465C0C4B7.txt](cheats/3020D5D465C0C4B7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3020D5D465C0C4B7 (v1.00)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A91A62F1EF498080` | 1.0.2 | 13 | [cheats/A91A62F1EF498080.txt](cheats/A91A62F1EF498080.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A91A62F1EF498080 (v1.0.2)
 

@@ -8,7 +8,7 @@
 | `CE42204CB46AC947` | ? | 17 | [cheats/CE42204CB46AC947.txt](cheats/CE42204CB46AC947.txt) |
 | `F13369F746E75D43` | ? | 18 | [cheats/F13369F746E75D43.txt](cheats/F13369F746E75D43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2B99BE136D8C1F49
 

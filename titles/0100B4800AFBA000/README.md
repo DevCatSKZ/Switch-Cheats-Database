@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CD7B66EE170AEF9A` | 1.0.0 | 4 | [cheats/CD7B66EE170AEF9A.txt](cheats/CD7B66EE170AEF9A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CD7B66EE170AEF9A (v1.0.0)
 

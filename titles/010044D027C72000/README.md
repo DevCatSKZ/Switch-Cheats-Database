@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4281149AA999B7B8` | 2.0.20 | 4 | [cheats/4281149AA999B7B8.txt](cheats/4281149AA999B7B8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4281149AA999B7B8 (v2.0.20)
 

@@ -10,7 +10,7 @@
 | `788DD38AD97F1D12` | ? | 21 | [cheats/788DD38AD97F1D12.txt](cheats/788DD38AD97F1D12.txt) |
 | `A27C9BA72927796A` | ? | 1 | [cheats/A27C9BA72927796A.txt](cheats/A27C9BA72927796A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 79E5950FFA85ACF6 (v1.4.0)
 

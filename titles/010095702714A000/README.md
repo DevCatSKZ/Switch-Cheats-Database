@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6B7DF894D28284B7` | 1.132b | 9 | [cheats/6B7DF894D28284B7.txt](cheats/6B7DF894D28284B7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B7DF894D28284B7 (v1.132b)
 

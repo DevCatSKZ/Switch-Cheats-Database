@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A70B9EB509780B4A` | 1.0.4 | 25 | [cheats/A70B9EB509780B4A.txt](cheats/A70B9EB509780B4A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A70B9EB509780B4A (v1.0.4)
 

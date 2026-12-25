@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `98F36C45C6C78AB6` | 1.0.0 | 7 | [cheats/98F36C45C6C78AB6.txt](cheats/98F36C45C6C78AB6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 98F36C45C6C78AB6 (v1.0.0)
 

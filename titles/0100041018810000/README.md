@@ -7,7 +7,7 @@
 | `52EBCD6C4FA2E4E1` | ? | 2 | [cheats/52EBCD6C4FA2E4E1.txt](cheats/52EBCD6C4FA2E4E1.txt) |
 | `80329F07550C8B54` | ? | 4 | [cheats/80329F07550C8B54.txt](cheats/80329F07550C8B54.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 52EBCD6C4FA2E4E1
 

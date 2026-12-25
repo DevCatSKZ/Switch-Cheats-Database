@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `CBBAB0DAD19D4C42` | ? | 2 | [cheats/CBBAB0DAD19D4C42.txt](cheats/CBBAB0DAD19D4C42.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## CBBAB0DAD19D4C42
 

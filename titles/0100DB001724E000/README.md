@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7802B51E6C8C6335` | ? | 9 | [cheats/7802B51E6C8C6335.txt](cheats/7802B51E6C8C6335.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7802B51E6C8C6335
 

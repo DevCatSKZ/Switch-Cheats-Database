@@ -7,7 +7,7 @@
 | `98E3DDB2B92F4B61` | 1.0.1 | 9 | [cheats/98E3DDB2B92F4B61.txt](cheats/98E3DDB2B92F4B61.txt) |
 | `4C58810EA9FA7C56` | ? | 5 | [cheats/4C58810EA9FA7C56.txt](cheats/4C58810EA9FA7C56.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 98E3DDB2B92F4B61 (v1.0.1)
 

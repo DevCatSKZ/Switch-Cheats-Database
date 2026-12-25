@@ -10,7 +10,7 @@
 | `B98244D9F41763D6` | ? | 67 | [cheats/B98244D9F41763D6.txt](cheats/B98244D9F41763D6.txt) |
 | `E7E1382D5EB931B0` | ? | 14 | [cheats/E7E1382D5EB931B0.txt](cheats/E7E1382D5EB931B0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 8C08B9719E085F91 (v2.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D49165C05EAD8AE1` | 1.4.5 | 7 | [cheats/D49165C05EAD8AE1.txt](cheats/D49165C05EAD8AE1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D49165C05EAD8AE1 (v1.4.5)
 

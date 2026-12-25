@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3728E6EB07B4E9EF` | ? | 11 | [cheats/3728E6EB07B4E9EF.txt](cheats/3728E6EB07B4E9EF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3728E6EB07B4E9EF
 

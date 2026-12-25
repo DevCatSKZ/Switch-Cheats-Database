@@ -7,7 +7,7 @@
 | `348A591EB153405B` | 1.0.1 | 34 | [cheats/348A591EB153405B.txt](cheats/348A591EB153405B.txt) |
 | `30A61812075B2AD6` | 1.0.0 | 25 | [cheats/30A61812075B2AD6.txt](cheats/30A61812075B2AD6.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 348A591EB153405B (v1.0.1)
 

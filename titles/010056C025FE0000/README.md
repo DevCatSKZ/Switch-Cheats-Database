@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B86F130FB19006FF` | 1.2.18 | 8 | [cheats/B86F130FB19006FF.txt](cheats/B86F130FB19006FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B86F130FB19006FF (v1.2.18)
 

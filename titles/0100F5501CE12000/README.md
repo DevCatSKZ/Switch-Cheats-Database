@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BBC786ACB2E2C676` | 1.0.0 | 4 | [cheats/BBC786ACB2E2C676.txt](cheats/BBC786ACB2E2C676.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BBC786ACB2E2C676 (v1.0.0)
 

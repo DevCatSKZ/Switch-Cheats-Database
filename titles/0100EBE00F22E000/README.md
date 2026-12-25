@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `5096FEAE6650CA36` | ? | 2 | [cheats/5096FEAE6650CA36.txt](cheats/5096FEAE6650CA36.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5096FEAE6650CA36
 

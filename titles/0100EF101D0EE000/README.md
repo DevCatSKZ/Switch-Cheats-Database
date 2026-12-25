@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F34B163F0D1C1674` | 1.0.0 | 3 | [cheats/F34B163F0D1C1674.txt](cheats/F34B163F0D1C1674.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F34B163F0D1C1674 (v1.0.0)
 

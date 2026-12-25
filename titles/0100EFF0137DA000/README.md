@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AF17820C7D8C761E` | ? | 3 | [cheats/AF17820C7D8C761E.txt](cheats/AF17820C7D8C761E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AF17820C7D8C761E
 

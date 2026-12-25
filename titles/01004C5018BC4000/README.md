@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `C0BFB0CC5AA5EA3B` | ? | 4 | [cheats/C0BFB0CC5AA5EA3B.txt](cheats/C0BFB0CC5AA5EA3B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C0BFB0CC5AA5EA3B
 

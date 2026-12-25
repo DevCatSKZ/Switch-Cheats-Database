@@ -7,7 +7,7 @@
 | `10844A7A20C5597E` | 1.0.4 | 111 | [cheats/10844A7A20C5597E.txt](cheats/10844A7A20C5597E.txt) |
 | `21F90AA03BED43F0` | 1.0.2 | 116 | [cheats/21F90AA03BED43F0.txt](cheats/21F90AA03BED43F0.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 10844A7A20C5597E (v1.0.4)
 

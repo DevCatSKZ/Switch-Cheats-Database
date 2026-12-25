@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A68030D1F8F072D8` | 1.0.0 | 10 | [cheats/A68030D1F8F072D8.txt](cheats/A68030D1F8F072D8.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A68030D1F8F072D8 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `33A2D4BC79A60230` | 1.0.5 | 11 | [cheats/33A2D4BC79A60230.txt](cheats/33A2D4BC79A60230.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 33A2D4BC79A60230 (v1.0.5)
 

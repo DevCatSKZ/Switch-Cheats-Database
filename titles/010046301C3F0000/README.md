@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `85E01E0ACB443307` | 1.0.1 | 6 | [cheats/85E01E0ACB443307.txt](cheats/85E01E0ACB443307.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 85E01E0ACB443307 (v1.0.1)
 

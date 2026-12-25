@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4DF9DA0BD7A61546` | 1.03 | 8 | [cheats/4DF9DA0BD7A61546.txt](cheats/4DF9DA0BD7A61546.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4DF9DA0BD7A61546 (v1.03)
 

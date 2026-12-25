@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `ABCB3FC8F707DC9D` | ? | 5 | [cheats/ABCB3FC8F707DC9D.txt](cheats/ABCB3FC8F707DC9D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## ABCB3FC8F707DC9D
 

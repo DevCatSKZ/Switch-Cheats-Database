@@ -7,7 +7,7 @@
 | `9FC46F388F6C684C` | 1.7 | 2 | [cheats/9FC46F388F6C684C.txt](cheats/9FC46F388F6C684C.txt) |
 | `62EB499A85240245` | 1.6 | 12 | [cheats/62EB499A85240245.txt](cheats/62EB499A85240245.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9FC46F388F6C684C (v1.7)
 

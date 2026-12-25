@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46EFCAE09E6C9747` | ? | 8 | [cheats/46EFCAE09E6C9747.txt](cheats/46EFCAE09E6C9747.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46EFCAE09E6C9747
 

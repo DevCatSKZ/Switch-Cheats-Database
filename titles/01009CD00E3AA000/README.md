@@ -7,7 +7,7 @@
 | `4C28D9B591F7BA41` | ? | 3 | [cheats/4C28D9B591F7BA41.txt](cheats/4C28D9B591F7BA41.txt) |
 | `A52F93FC12D20448` | ? | 3 | [cheats/A52F93FC12D20448.txt](cheats/A52F93FC12D20448.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4C28D9B591F7BA41
 

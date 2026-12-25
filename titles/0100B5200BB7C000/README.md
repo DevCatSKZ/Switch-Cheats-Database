@@ -7,7 +7,7 @@
 | `9386AB7FD676D747` | 1.7.2 | 3 | [cheats/9386AB7FD676D747.txt](cheats/9386AB7FD676D747.txt) |
 | `8E06E89604736B46` | ? | 3 | [cheats/8E06E89604736B46.txt](cheats/8E06E89604736B46.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 9386AB7FD676D747 (v1.7.2)
 

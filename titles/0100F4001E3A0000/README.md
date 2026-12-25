@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `109B5F2FD26E1A2B` | 1.0.1 | 18 | [cheats/109B5F2FD26E1A2B.txt](cheats/109B5F2FD26E1A2B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 109B5F2FD26E1A2B (v1.0.1)
 

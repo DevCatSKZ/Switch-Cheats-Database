@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F72DFF014D37DF0A` | 1.0.0 | 7 | [cheats/F72DFF014D37DF0A.txt](cheats/F72DFF014D37DF0A.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F72DFF014D37DF0A (v1.0.0)
 

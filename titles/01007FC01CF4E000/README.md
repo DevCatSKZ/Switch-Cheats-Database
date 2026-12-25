@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `4F5FB4B8163628A4` | 1.35 | 6 | [cheats/4F5FB4B8163628A4.txt](cheats/4F5FB4B8163628A4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 4F5FB4B8163628A4 (v1.35)
 

@@ -11,7 +11,7 @@
 | `EEE2B36B6080D949` | ? | 17 | [cheats/EEE2B36B6080D949.txt](cheats/EEE2B36B6080D949.txt) |
 | `FD058635CD4E2B43` | ? | 30 | [cheats/FD058635CD4E2B43.txt](cheats/FD058635CD4E2B43.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 65EEA5A401B6F042 (v1.3.0)
 

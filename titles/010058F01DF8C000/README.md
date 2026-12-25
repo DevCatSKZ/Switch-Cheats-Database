@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F0787926C4CFF8F1` | 2.4.0 | 12 | [cheats/F0787926C4CFF8F1.txt](cheats/F0787926C4CFF8F1.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F0787926C4CFF8F1 (v2.4.0)
 

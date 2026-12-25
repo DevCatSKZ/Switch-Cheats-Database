@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `496A2F5A9CE4FBEB` | 1.0.1 | 29 | [cheats/496A2F5A9CE4FBEB.txt](cheats/496A2F5A9CE4FBEB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 496A2F5A9CE4FBEB (v1.0.1)
 

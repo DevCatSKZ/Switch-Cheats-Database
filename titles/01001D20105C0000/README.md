@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `3CAA8A15D6B681FF` | 1.0.0 | 111 | [cheats/3CAA8A15D6B681FF.txt](cheats/3CAA8A15D6B681FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 3CAA8A15D6B681FF (v1.0.0)
 

@@ -11,7 +11,7 @@
 | `999AAC4CC07E36BC` | ? | 16 | [cheats/999AAC4CC07E36BC.txt](cheats/999AAC4CC07E36BC.txt) |
 | `BB89070F5B0028FF` | ? | 19 | [cheats/BB89070F5B0028FF.txt](cheats/BB89070F5B0028FF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 060F827BD2B38703 (v1.1.1)
 

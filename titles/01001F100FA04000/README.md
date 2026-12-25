@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `97118B66CAAE2840` | ? | 1 | [cheats/97118B66CAAE2840.txt](cheats/97118B66CAAE2840.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 97118B66CAAE2840
 

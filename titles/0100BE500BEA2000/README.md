@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7ED6B28290C61CBE` | ? | 3 | [cheats/7ED6B28290C61CBE.txt](cheats/7ED6B28290C61CBE.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7ED6B28290C61CBE
 

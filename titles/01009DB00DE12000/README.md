@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `934946857AE782C7` | 1.0.0 | 7 | [cheats/934946857AE782C7.txt](cheats/934946857AE782C7.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 934946857AE782C7 (v1.0.0)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `28ED06F94D767478` | 1.0.0 | 133 | [cheats/28ED06F94D767478.txt](cheats/28ED06F94D767478.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 28ED06F94D767478 (v1.0.0)
 

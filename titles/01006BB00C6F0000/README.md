@@ -7,7 +7,7 @@
 | `909E904AF78AC1B8` | 1.1.0 | 88 | [cheats/909E904AF78AC1B8.txt](cheats/909E904AF78AC1B8.txt) |
 | `AE16F71E002AF8CB` | ? | 79 | [cheats/AE16F71E002AF8CB.txt](cheats/AE16F71E002AF8CB.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 909E904AF78AC1B8 (v1.1.0)
 

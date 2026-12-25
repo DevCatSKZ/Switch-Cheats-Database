@@ -7,7 +7,7 @@
 | `0100AD80208A8000` | 1.50 | 15 | [cheats/0100AD80208A8000.txt](cheats/0100AD80208A8000.txt) |
 | `05CA2D8BFAE05719` | 1.0.8 | 5 | [cheats/05CA2D8BFAE05719.txt](cheats/05CA2D8BFAE05719.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0100AD80208A8000 (v1.50)
 

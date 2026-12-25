@@ -8,7 +8,7 @@
 | `619D3570BF6B9B7B` | ? | 5 | [cheats/619D3570BF6B9B7B.txt](cheats/619D3570BF6B9B7B.txt) |
 | `CE8A42E1A1C73B26` | ? | 8 | [cheats/CE8A42E1A1C73B26.txt](cheats/CE8A42E1A1C73B26.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 937209E79E2E0E5D (v1.4.2a)
 

@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `B9360479C445B355` | 1.2.9 | 7 | [cheats/B9360479C445B355.txt](cheats/B9360479C445B355.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## B9360479C445B355 (v1.2.9)
 

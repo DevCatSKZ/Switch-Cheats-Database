@@ -7,7 +7,7 @@
 | `05DE5A7F20BD1532` | 1.0.0 | 45 | [cheats/05DE5A7F20BD1532.txt](cheats/05DE5A7F20BD1532.txt) |
 | `9A7AD92F9A3E38E2` | ? | 6 | [cheats/9A7AD92F9A3E38E2.txt](cheats/9A7AD92F9A3E38E2.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 05DE5A7F20BD1532 (v1.0.0)
 

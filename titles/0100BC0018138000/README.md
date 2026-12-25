@@ -7,7 +7,7 @@
 | `97F9664CFB272154` | 1.0.1 | 106 | [cheats/97F9664CFB272154.txt](cheats/97F9664CFB272154.txt) |
 | `E968832CADE2AD7C` | ? | 95 | [cheats/E968832CADE2AD7C.txt](cheats/E968832CADE2AD7C.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 97F9664CFB272154 (v1.0.1)
 

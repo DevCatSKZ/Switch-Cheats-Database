@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `FE87BEB149F96C45` | 1.0.0 | 2 | [cheats/FE87BEB149F96C45.txt](cheats/FE87BEB149F96C45.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## FE87BEB149F96C45 (v1.0.0)
 

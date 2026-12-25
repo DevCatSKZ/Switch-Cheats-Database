@@ -7,7 +7,7 @@
 | `36D4DFB5DA75B787` | ? | 11 | [cheats/36D4DFB5DA75B787.txt](cheats/36D4DFB5DA75B787.txt) |
 | `EBC2FA4A226E0774` | ? | 12 | [cheats/EBC2FA4A226E0774.txt](cheats/EBC2FA4A226E0774.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 36D4DFB5DA75B787
 

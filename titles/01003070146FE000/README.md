@@ -9,7 +9,7 @@
 | `9A318D7FC3DD902F` | ? | 12 | [cheats/9A318D7FC3DD902F.txt](cheats/9A318D7FC3DD902F.txt) |
 | `AFC57887C8397A84` | ? | 2 | [cheats/AFC57887C8397A84.txt](cheats/AFC57887C8397A84.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 2A4E4A1D261AE00C
 

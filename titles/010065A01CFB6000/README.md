@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0C2E6A2CCC933EBF` | 1.0.2 | 15 | [cheats/0C2E6A2CCC933EBF.txt](cheats/0C2E6A2CCC933EBF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 0C2E6A2CCC933EBF (v1.0.2)
 

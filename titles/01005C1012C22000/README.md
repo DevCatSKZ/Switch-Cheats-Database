@@ -7,7 +7,7 @@
 | `699FAB245432F155` | 1.0.0 | 2 | [cheats/699FAB245432F155.txt](cheats/699FAB245432F155.txt) |
 | `166CCC3F97EFE368` | ? | 2 | [cheats/166CCC3F97EFE368.txt](cheats/166CCC3F97EFE368.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 699FAB245432F155 (v1.0.0)
 

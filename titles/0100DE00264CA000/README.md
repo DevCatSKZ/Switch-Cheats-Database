@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `DA181A37FA97957B` | 1.0.2 | 3 | [cheats/DA181A37FA97957B.txt](cheats/DA181A37FA97957B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DA181A37FA97957B (v1.0.2)
 

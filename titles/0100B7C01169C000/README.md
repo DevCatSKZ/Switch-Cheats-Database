@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6B8C6BD1C4C4F145` | ? | 3 | [cheats/6B8C6BD1C4C4F145.txt](cheats/6B8C6BD1C4C4F145.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6B8C6BD1C4C4F145
 

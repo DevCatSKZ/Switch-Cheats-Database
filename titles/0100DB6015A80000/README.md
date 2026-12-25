@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D2CDEA0D6D37E5E9` | ? | 3 | [cheats/D2CDEA0D6D37E5E9.txt](cheats/D2CDEA0D6D37E5E9.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D2CDEA0D6D37E5E9
 

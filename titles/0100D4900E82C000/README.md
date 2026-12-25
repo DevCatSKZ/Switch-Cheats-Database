@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `85C362CC9790F0ED` | 1.0.0 | 41 | [cheats/85C362CC9790F0ED.txt](cheats/85C362CC9790F0ED.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 85C362CC9790F0ED (v1.0.0)
 

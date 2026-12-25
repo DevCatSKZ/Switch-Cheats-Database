@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `404C24B13D16DA49` | ? | 3 | [cheats/404C24B13D16DA49.txt](cheats/404C24B13D16DA49.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 404C24B13D16DA49
 

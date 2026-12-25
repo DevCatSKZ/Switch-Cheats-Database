@@ -7,7 +7,7 @@
 | `C638A0730217792B` | 1.4.1 | 3 | [cheats/C638A0730217792B.txt](cheats/C638A0730217792B.txt) |
 | `01ACE43E724259C3` | 1.2 | 17 | [cheats/01ACE43E724259C3.txt](cheats/01ACE43E724259C3.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## C638A0730217792B (v1.4.1)
 

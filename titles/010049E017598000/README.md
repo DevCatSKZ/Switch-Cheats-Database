@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `AE9B62EBE7664970` | 1.0 | 5 | [cheats/AE9B62EBE7664970.txt](cheats/AE9B62EBE7664970.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## AE9B62EBE7664970 (v1.0)
 

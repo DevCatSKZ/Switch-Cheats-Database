@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `BB922A6C235A847E` | 1.0.0 | 17 | [cheats/BB922A6C235A847E.txt](cheats/BB922A6C235A847E.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## BB922A6C235A847E (v1.0.0)
 

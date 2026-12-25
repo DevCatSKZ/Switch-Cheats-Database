@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `F5B039D1056DD92B` | 1.0.1 | 2 | [cheats/F5B039D1056DD92B.txt](cheats/F5B039D1056DD92B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F5B039D1056DD92B (v1.0.1)
 

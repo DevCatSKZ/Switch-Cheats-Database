@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7084BDA5918C68C4` | ? | 2 | [cheats/7084BDA5918C68C4.txt](cheats/7084BDA5918C68C4.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7084BDA5918C68C4
 

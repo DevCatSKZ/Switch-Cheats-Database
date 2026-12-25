@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `6891F262CBC1FE4B` | ? | 3 | [cheats/6891F262CBC1FE4B.txt](cheats/6891F262CBC1FE4B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 6891F262CBC1FE4B
 

@@ -7,7 +7,7 @@
 | `222C0A2546723943` | 1.0.2 | 9 | [cheats/222C0A2546723943.txt](cheats/222C0A2546723943.txt) |
 | `8F3E77E1322E9F6F` | 1.0.1 | 14 | [cheats/8F3E77E1322E9F6F.txt](cheats/8F3E77E1322E9F6F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 222C0A2546723943 (v1.0.2)
 

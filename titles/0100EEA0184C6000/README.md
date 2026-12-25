@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D9F3E7F3E9F4E328` | 1.0.0 | 2 | [cheats/D9F3E7F3E9F4E328.txt](cheats/D9F3E7F3E9F4E328.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D9F3E7F3E9F4E328 (v1.0.0)
 

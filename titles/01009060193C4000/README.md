@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `D7E9732CA22D597F` | 0.1 | 1 | [cheats/D7E9732CA22D597F.txt](cheats/D7E9732CA22D597F.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## D7E9732CA22D597F (v0.1)
 

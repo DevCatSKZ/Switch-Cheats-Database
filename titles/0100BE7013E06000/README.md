@@ -7,7 +7,7 @@
 | `14C7986BEB94A1A1` | 1.0.1 | 32 | [cheats/14C7986BEB94A1A1.txt](cheats/14C7986BEB94A1A1.txt) |
 | `2C931E8A8748ECCF` | ? | 3 | [cheats/2C931E8A8748ECCF.txt](cheats/2C931E8A8748ECCF.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 14C7986BEB94A1A1 (v1.0.1)
 

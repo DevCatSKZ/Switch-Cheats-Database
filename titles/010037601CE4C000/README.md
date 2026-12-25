@@ -7,7 +7,7 @@
 | `F257B01EE2C528D8` | 1.0.4 | 9 | [cheats/F257B01EE2C528D8.txt](cheats/F257B01EE2C528D8.txt) |
 | `BF751E545D69F2B5` | 1.0.2 | 16 | [cheats/BF751E545D69F2B5.txt](cheats/BF751E545D69F2B5.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## F257B01EE2C528D8 (v1.0.4)
 

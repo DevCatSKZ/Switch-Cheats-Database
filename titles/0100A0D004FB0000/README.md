@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `46F7CA498F8E3A92` | 1.0.0 | 7 | [cheats/46F7CA498F8E3A92.txt](cheats/46F7CA498F8E3A92.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 46F7CA498F8E3A92 (v1.0.0)
 

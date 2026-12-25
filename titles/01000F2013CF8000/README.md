@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `7D646A32A37BF945` | 1.0.0 | 7 | [cheats/7D646A32A37BF945.txt](cheats/7D646A32A37BF945.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 7D646A32A37BF945 (v1.0.0)
 

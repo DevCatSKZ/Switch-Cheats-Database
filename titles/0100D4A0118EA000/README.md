@@ -7,7 +7,7 @@
 | `DB285A63A090884F` | 1.0.0.5 | 2 | [cheats/DB285A63A090884F.txt](cheats/DB285A63A090884F.txt) |
 | `BE248FA714078251` | ? | 2 | [cheats/BE248FA714078251.txt](cheats/BE248FA714078251.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## DB285A63A090884F (v1.0.0.5)
 

@@ -7,7 +7,7 @@
 | `375A0E11B2397340` | 1.1.1 | 6 | [cheats/375A0E11B2397340.txt](cheats/375A0E11B2397340.txt) |
 | `BFBA9856A1EAF74D` | ? | 15 | [cheats/BFBA9856A1EAF74D.txt](cheats/BFBA9856A1EAF74D.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 375A0E11B2397340 (v1.1.1)
 

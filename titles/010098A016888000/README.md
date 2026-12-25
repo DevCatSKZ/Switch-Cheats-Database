@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `A2F9055621C76754` | 1.1.2 | 4 | [cheats/A2F9055621C76754.txt](cheats/A2F9055621C76754.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## A2F9055621C76754 (v1.1.2)
 

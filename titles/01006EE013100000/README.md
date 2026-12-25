@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `E710A0E5ED885042` | ? | 5 | [cheats/E710A0E5ED885042.txt](cheats/E710A0E5ED885042.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## E710A0E5ED885042
 

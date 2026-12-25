@@ -7,7 +7,7 @@
 | `5F81A4AB2E5F2653` | 1.0.3 | 4 | [cheats/5F81A4AB2E5F2653.txt](cheats/5F81A4AB2E5F2653.txt) |
 | `BAAEFA4EEB668B7B` | ? | 1 | [cheats/BAAEFA4EEB668B7B.txt](cheats/BAAEFA4EEB668B7B.txt) |
 
-[← All games / Alle Spiele](../../README.md)
+[← All games](../../README.md)
 
 ## 5F81A4AB2E5F2653 (v1.0.3)
 
