@@ -1,6 +1,6 @@
 # Tales of Graces™f Remastered
 
-**Title ID:** `01005E701D168000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01005E701D168000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

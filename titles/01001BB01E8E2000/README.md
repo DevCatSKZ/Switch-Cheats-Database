@@ -1,6 +1,6 @@
 # FANTASIAN Neo Dimension
 
-**Title ID:** `01001BB01E8E2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001BB01E8E2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

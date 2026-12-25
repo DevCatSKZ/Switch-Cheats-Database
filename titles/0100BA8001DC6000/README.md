@@ -1,6 +1,6 @@
 # ACA NEOGEO METAL SLUG 3
 
-**Title ID:** `0100BA8001DC6000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BA8001DC6000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

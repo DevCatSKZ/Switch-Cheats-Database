@@ -1,6 +1,6 @@
 # Double Cross
 
-**Title ID:** `0100F7300BD8E000` · **Publisher:** 13AM Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100F7300BD8E000` · **Publisher:** 13AM Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

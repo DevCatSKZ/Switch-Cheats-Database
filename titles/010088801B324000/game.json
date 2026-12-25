@@ -4,6 +4,7 @@
  "publisher": "IGGYMOB",
  "released": "20231018",
  "regions": "EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9B743181AB8A26F9",

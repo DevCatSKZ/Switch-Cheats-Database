@@ -1,6 +1,6 @@
 # Bacon Man: An Adventure
 
-**Title ID:** `0100EAF00E32E000` · **Publisher:** Skymap Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EAF00E32E000` · **Publisher:** Skymap Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

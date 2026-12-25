@@ -1,6 +1,6 @@
 # Chained Beasts
 
-**Title ID:** `0100B04026946800` · **Publisher:** Featherweight Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B04026946800` · **Publisher:** Featherweight Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

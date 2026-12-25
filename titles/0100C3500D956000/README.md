@@ -1,6 +1,6 @@
 # 神獄塔 メアリスケルター2 for Nintendo Switch
 
-**Title ID:** `0100C3500D956000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100C3500D956000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # The Final Station
 
-**Title ID:** `0100CDC00789E000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CDC00789E000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

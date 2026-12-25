@@ -1,6 +1,6 @@
 # Rainbow Moon
 
-**Title ID:** `010012501B8E6000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010012501B8E6000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

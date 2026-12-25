@@ -1,6 +1,6 @@
 # Samurai Academy: Paws of Fury
 
-**Title ID:** `0100900023DBE000` · **Publisher:** MAXIMUM ENT FRANCE · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100900023DBE000` · **Publisher:** MAXIMUM ENT FRANCE · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

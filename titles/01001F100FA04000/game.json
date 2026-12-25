@@ -4,6 +4,7 @@
  "publisher": "Mobge",
  "released": "20200220",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "97118B66CAAE2840",

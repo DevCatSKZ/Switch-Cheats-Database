@@ -1,6 +1,6 @@
 # Super Dragonfly Chronicles
 
-**Title ID:** `0100967012972000` · **Publisher:** Marco Ayala Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100967012972000` · **Publisher:** Marco Ayala Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

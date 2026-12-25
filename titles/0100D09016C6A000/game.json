@@ -4,6 +4,7 @@
  "publisher": "Square Enix",
  "released": "20221213",
  "regions": "HK/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "4710B51EB3A3C05C",

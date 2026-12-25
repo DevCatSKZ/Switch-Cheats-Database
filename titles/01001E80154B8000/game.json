@@ -4,6 +4,7 @@
  "publisher": "PERFECT WORLD GAMES",
  "released": "20211013",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "78E9E4048E352F33",

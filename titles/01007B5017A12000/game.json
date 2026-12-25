@@ -4,6 +4,7 @@
  "publisher": "SLOCLAP",
  "released": "20221108",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CE14D183190A44D2",

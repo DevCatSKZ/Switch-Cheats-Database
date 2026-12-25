@@ -1,6 +1,6 @@
 # Moorhuhn Jump and Run 'Traps and Treasures 2'
 
-**Title ID:** `01002AB017786000` · **Publisher:** Higgs Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002AB017786000` · **Publisher:** Higgs Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

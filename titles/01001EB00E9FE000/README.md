@@ -1,6 +1,6 @@
 # Beast Quest
 
-**Title ID:** `01001EB00E9FE000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001EB00E9FE000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

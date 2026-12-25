@@ -1,6 +1,6 @@
 # Game Boy™ – Nintendo Switch Online
 
-**Title ID:** `0100C62011050000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C62011050000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

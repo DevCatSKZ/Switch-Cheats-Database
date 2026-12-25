@@ -1,6 +1,6 @@
 # Oddworld: Stranger's Wrath
 
-**Title ID:** `01002EA00ABBA000` · **Publisher:** Oddworld Inhabitants · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002EA00ABBA000` · **Publisher:** Oddworld Inhabitants · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

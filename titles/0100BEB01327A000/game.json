@@ -4,6 +4,7 @@
  "publisher": "Elden Pixels",
  "released": "20210218",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ABCB3FC8F707DC9D",

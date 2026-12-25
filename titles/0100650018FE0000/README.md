@@ -1,6 +1,6 @@
 # Kingdom Come Deliverance: Royal Edition
 
-**Title ID:** `0100650018FE0000` · **Publisher:** PLAION · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100650018FE0000` · **Publisher:** PLAION · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

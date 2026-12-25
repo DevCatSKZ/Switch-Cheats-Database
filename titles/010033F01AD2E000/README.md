@@ -1,6 +1,6 @@
 # Wizardry: Proving Grounds of the Mad Overlord
 
-**Title ID:** `010033F01AD2E000` · **Publisher:** Digital Eclipse · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010033F01AD2E000` · **Publisher:** Digital Eclipse · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

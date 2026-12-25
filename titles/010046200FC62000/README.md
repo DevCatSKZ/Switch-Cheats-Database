@@ -1,6 +1,6 @@
 # Kingdom Rush Frontiers
 
-**Title ID:** `010046200FC62000` · **Publisher:** Ironhide Game Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010046200FC62000` · **Publisher:** Ironhide Game Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

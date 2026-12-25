@@ -1,6 +1,6 @@
 # Mantis Burn Racing
 
-**Title ID:** `0100E98002F6E000` · **Publisher:** VooFoo Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E98002F6E000` · **Publisher:** VooFoo Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

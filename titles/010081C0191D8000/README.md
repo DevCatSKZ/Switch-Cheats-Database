@@ -1,6 +1,6 @@
 # Rune Factory 3 Special
 
-**Title ID:** `010081C0191D8000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `010081C0191D8000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

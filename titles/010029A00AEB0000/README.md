@@ -1,6 +1,6 @@
 # Survive! MR.CUBE
 
-**Title ID:** `010029A00AEB0000` · **Publisher:** Intragames · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010029A00AEB0000` · **Publisher:** Intragames · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

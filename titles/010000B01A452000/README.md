@@ -1,6 +1,6 @@
 # Jujutsu Kaisen Cursed Clash
 
-**Title ID:** `010000B01A452000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010000B01A452000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

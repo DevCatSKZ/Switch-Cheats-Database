@@ -4,6 +4,7 @@
  "publisher": "ARC SYSTEM WORKS",
  "released": "20200416",
  "regions": "HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C4994905D081354C",

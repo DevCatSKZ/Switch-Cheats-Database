@@ -1,6 +1,6 @@
 # Valley
 
-**Title ID:** `0100E0E00B108000` · **Publisher:** Blue Isle Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E0E00B108000` · **Publisher:** Blue Isle Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

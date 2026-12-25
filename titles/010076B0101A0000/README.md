@@ -1,6 +1,6 @@
 # YesterMorrow
 
-**Title ID:** `010076B0101A0000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010076B0101A0000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

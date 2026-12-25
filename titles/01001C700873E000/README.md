@@ -1,6 +1,6 @@
 # GOD EATER 3
 
-**Title ID:** `01001C700873E000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001C700873E000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

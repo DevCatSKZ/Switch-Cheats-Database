@@ -1,6 +1,6 @@
 # LOL Surprise! Remix: We Rule The World
 
-**Title ID:** `0100F2B0123AE000` · **Publisher:** Nighthawk Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2B0123AE000` · **Publisher:** Nighthawk Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

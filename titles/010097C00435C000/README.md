@@ -1,6 +1,6 @@
 # Leif's Adventure: Netherworld Hero
 
-**Title ID:** `010097C00435C000` · **Publisher:** Mindscape · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010097C00435C000` · **Publisher:** Mindscape · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

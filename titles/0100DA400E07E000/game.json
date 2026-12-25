@@ -4,6 +4,7 @@
  "publisher": "Atypical Games",
  "released": "20190613",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8AC5AB12589A13BE",

@@ -1,6 +1,6 @@
 # The Zombie Smasher
 
-**Title ID:** `01008BE019266000` · **Publisher:** Midnight Works · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008BE019266000` · **Publisher:** Midnight Works · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

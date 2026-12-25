@@ -1,6 +1,6 @@
 # クトゥルフ神話RPG 水晶の呼び声 Plus
 
-**Title ID:** `0100AF60198C4000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100AF60198C4000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Souldiers
 
-**Title ID:** `0100439016FF6000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100439016FF6000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

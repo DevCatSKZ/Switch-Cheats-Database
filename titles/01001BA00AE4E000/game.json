@@ -4,6 +4,7 @@
  "publisher": "EnjoyUp Games",
  "released": "20180727",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "352D01C0D629B74F",

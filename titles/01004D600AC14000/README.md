@@ -1,6 +1,6 @@
 # Super Neptunia RPG
 
-**Title ID:** `01004D600AC14000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01004D600AC14000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

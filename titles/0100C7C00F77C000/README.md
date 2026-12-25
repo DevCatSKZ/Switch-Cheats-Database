@@ -1,6 +1,6 @@
 # This Strange Realm of Mine
 
-**Title ID:** `0100C7C00F77C000` · **Publisher:** Doomster Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C7C00F77C000` · **Publisher:** Doomster Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

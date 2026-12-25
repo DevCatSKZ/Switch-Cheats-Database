@@ -1,6 +1,6 @@
 # 那由多の軌跡 アド・アストラ
 
-**Title ID:** `0100327015A72000` · **Publisher:** 日本ファルコム · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100327015A72000` · **Publisher:** 日本ファルコム · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

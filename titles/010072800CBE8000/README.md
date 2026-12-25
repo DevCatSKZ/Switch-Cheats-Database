@@ -1,6 +1,6 @@
 # PC Building Simulator
 
-**Title ID:** `010072800CBE8000` · **Publisher:** The Irregular Corporation · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010072800CBE8000` · **Publisher:** The Irregular Corporation · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

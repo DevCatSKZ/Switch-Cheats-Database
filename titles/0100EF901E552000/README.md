@@ -1,6 +1,6 @@
 # ENDER MAGNOLIA-Bloom in the mist-
 
-**Title ID:** `0100EF901E552000` · **Publisher:** Binary Haze Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EF901E552000` · **Publisher:** Binary Haze Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

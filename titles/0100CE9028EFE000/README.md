@@ -1,6 +1,6 @@
 # The Walking Dead: Streets of Survival
 
-**Title ID:** `0100CE9028EFE000` · **Publisher:** Trailmark Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CE9028EFE000` · **Publisher:** Trailmark Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

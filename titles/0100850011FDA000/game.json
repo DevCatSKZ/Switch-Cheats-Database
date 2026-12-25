@@ -4,6 +4,7 @@
  "publisher": "Kodobur Yazilim",
  "released": "20210222",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DA2839FCE6E16A4E",

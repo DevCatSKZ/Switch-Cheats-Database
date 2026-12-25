@@ -1,6 +1,6 @@
 # Arkanoid vs. Space Invaders
 
-**Title ID:** `0100C56012C96000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C56012C96000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

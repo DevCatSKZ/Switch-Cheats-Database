@@ -1,6 +1,6 @@
 # The World Ends with You®: Final Remix
 
-**Title ID:** `0100C1500B82E000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C1500B82E000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

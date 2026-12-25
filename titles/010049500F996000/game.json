@@ -4,6 +4,7 @@
  "publisher": "KOMODO",
  "released": "20200227",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ED2C2056AF00B1C7",

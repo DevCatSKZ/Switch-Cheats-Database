@@ -4,6 +4,7 @@
  "publisher": "Klei Entertainment",
  "released": "20181009",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AE324830FE37FC72",

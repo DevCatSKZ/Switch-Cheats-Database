@@ -1,6 +1,6 @@
 # Metal Slug Tactics
 
-**Title ID:** `0100BE6015772000` · **Publisher:** Dotemu · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BE6015772000` · **Publisher:** Dotemu · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

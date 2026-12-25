@@ -1,6 +1,6 @@
 # リベンジ・オブ・ジャスティス
 
-**Title ID:** `010027400F708000` · **Publisher:** ケムコ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010027400F708000` · **Publisher:** ケムコ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

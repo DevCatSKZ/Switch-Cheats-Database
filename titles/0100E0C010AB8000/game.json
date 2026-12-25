@@ -4,6 +4,7 @@
  "publisher": "Vikalb",
  "released": "20200901",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2F7F83F5FC76D702",

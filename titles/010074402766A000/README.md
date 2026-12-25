@@ -1,6 +1,6 @@
 # Sacred 2 Remaster
 
-**Title ID:** `010074402766A000` · **Publisher:** THQ Nordic · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010074402766A000` · **Publisher:** THQ Nordic · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

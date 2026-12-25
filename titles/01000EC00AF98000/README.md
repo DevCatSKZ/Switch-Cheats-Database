@@ -1,6 +1,6 @@
 # Furi Definitive Edition
 
-**Title ID:** `01000EC00AF98000` · **Publisher:** Limited Run Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01000EC00AF98000` · **Publisher:** Limited Run Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

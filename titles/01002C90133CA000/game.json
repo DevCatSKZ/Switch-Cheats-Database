@@ -4,6 +4,7 @@
  "publisher": "Gotcha Gotcha Games",
  "released": "20210121",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6186CFEC5352CB54",

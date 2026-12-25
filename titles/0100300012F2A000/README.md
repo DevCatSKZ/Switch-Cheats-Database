@@ -1,6 +1,6 @@
 # Advance Wars 1 plus 2 Re-Boot Camp
 
-**Title ID:** `0100300012F2A000` · **Publisher:** Nintendo · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100300012F2A000` · **Publisher:** Nintendo · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

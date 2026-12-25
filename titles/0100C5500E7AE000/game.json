@@ -4,6 +4,7 @@
  "publisher": "b-alive",
  "released": "20191108",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B529A461F3A7D61C",

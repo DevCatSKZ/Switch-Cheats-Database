@@ -1,6 +1,6 @@
 # RetroRealms
 
-**Title ID:** `01001C801E82C000` · **Publisher:** Boss Team Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001C801E82C000` · **Publisher:** Boss Team Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

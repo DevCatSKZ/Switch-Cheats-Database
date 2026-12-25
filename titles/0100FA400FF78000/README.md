@@ -1,6 +1,6 @@
 # SkateBIRD
 
-**Title ID:** `0100FA400FF78000` · **Publisher:** Glass Bottom Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FA400FF78000` · **Publisher:** Glass Bottom Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

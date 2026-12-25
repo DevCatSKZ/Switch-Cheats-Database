@@ -4,6 +4,7 @@
  "publisher": "Brian Farina",
  "released": "20260421",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "13AA28E27D5F017F",

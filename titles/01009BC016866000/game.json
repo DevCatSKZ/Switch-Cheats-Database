@@ -4,6 +4,7 @@
  "publisher": "Headup Games",
  "released": "20220414",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EAF244798CB7A240",

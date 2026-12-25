@@ -1,6 +1,6 @@
 # LEGO® Star Wars™: The Skywalker Saga
 
-**Title ID:** `010042D00D900000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010042D00D900000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

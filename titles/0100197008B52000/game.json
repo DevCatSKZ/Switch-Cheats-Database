@@ -4,6 +4,7 @@
  "publisher": "Antab Studio",
  "released": "20180606",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "50ECDB66433E1D4B",

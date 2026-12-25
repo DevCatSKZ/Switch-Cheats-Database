@@ -1,6 +1,6 @@
 # DYNASTY WARRIORS 8: Xtreme Legends Definitive Edition
 
-**Title ID:** `0100E9A00CB30000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E9A00CB30000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Untold Tales",
  "released": "20220331",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2C27F0527A890A4A",

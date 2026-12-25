@@ -1,6 +1,6 @@
 # Rush Rally Origins
 
-**Title ID:** `0100EA00147A8000` · **Publisher:** Brownmonster · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EA00147A8000` · **Publisher:** Brownmonster · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

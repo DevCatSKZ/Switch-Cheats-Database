@@ -1,6 +1,6 @@
 # Cryogear
 
-**Title ID:** `0100AC100CCF6000` · **Publisher:** PolarityFlow, · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100AC100CCF6000` · **Publisher:** PolarityFlow, · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

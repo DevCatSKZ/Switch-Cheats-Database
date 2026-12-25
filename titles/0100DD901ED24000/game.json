@@ -1,9 +1,10 @@
 {
  "id": "0100DD901ED24000",
- "name": "Story of Seasons: Grand Bazaar Nintendo Switch™ 2 Edition",
+ "name": "Story of Seasons: Grand Bazaar",
  "publisher": "Marvelous Europe",
  "released": "20250827",
  "regions": "AU/EU",
+ "console": "Switch",
  "builds": [
   {
    "id": "06655D5993305594",

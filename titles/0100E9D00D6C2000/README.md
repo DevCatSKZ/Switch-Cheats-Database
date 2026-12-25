@@ -1,6 +1,6 @@
 # TOUHOU Spell Bubble
 
-**Title ID:** `0100E9D00D6C2000` · **Publisher:** TAITO · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E9D00D6C2000` · **Publisher:** TAITO · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # TCG Card Shop Simulator
 
-**Title ID:** `010079D02773C000` · **Publisher:** OPNeon Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010079D02773C000` · **Publisher:** OPNeon Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

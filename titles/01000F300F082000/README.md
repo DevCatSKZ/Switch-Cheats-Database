@@ -1,6 +1,6 @@
 # Reaper: Tale of a Pale Swordsman
 
-**Title ID:** `01000F300F082000` · **Publisher:** Hexage · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000F300F082000` · **Publisher:** Hexage · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

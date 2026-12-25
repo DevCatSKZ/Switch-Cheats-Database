@@ -1,6 +1,6 @@
 # Decay of Logos
 
-**Title ID:** `010027700FD2E000` · **Publisher:** Amplify Creations · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010027700FD2E000` · **Publisher:** Amplify Creations · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "4Divinity",
  "released": "20260526",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "744AFDD55CA8B4E0",

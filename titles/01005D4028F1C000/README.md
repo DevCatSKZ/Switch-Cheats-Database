@@ -1,6 +1,6 @@
 # Warrior Cats: Clans of the Forest
 
-**Title ID:** `01005D4028F1C000` · **Publisher:** Trailmark Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005D4028F1C000` · **Publisher:** Trailmark Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

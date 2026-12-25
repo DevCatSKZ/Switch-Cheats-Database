@@ -1,6 +1,6 @@
 # Rogue Singularity
 
-**Title ID:** `010068400ABB6000` · **Publisher:** Nnooo · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010068400ABB6000` · **Publisher:** Nnooo · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

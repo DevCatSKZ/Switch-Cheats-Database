@@ -1,6 +1,6 @@
 # Dusk Diver
 
-**Title ID:** `0100B2B00E7AA000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B2B00E7AA000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "AlternativeSoftware",
  "released": "20200423",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2FBE522F4DBAD51E",

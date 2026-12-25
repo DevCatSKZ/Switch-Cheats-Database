@@ -1,6 +1,6 @@
 # Bayonetta™ 3
 
-**Title ID:** `01004A4010FEA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004A4010FEA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

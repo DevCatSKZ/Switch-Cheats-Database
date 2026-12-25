@@ -1,6 +1,6 @@
 # Resident Evil Revelations
 
-**Title ID:** `0100643002136000` · **Publisher:** CAPCOM · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100643002136000` · **Publisher:** CAPCOM · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

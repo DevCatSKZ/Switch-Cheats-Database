@@ -1,6 +1,6 @@
 # Nuclear Throne
 
-**Title ID:** `0100CFE00CE6E000` · **Publisher:** Vlambeer · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CFE00CE6E000` · **Publisher:** Vlambeer · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

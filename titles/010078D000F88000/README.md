@@ -1,6 +1,6 @@
 # DRAGON BALL XENOVERSE 2 for Nintendo Switch
 
-**Title ID:** `010078D000F88000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010078D000F88000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 9 Years of Shadows
 
-**Title ID:** `01000C9015D42000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000C9015D42000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

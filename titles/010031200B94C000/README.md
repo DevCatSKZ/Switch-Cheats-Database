@@ -1,6 +1,6 @@
 # My Friend Pedro
 
-**Title ID:** `010031200B94C000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010031200B94C000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

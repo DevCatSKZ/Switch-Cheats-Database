@@ -1,6 +1,6 @@
 # XIII
 
-**Title ID:** `01006CA00E9FA000` · **Publisher:** Microids · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006CA00E9FA000` · **Publisher:** Microids · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

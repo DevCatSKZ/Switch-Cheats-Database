@@ -1,6 +1,6 @@
 # Asdivine Saga
 
-**Title ID:** `0100B7F015BF2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B7F015BF2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

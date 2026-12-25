@@ -1,6 +1,6 @@
 # Morkull Ascend to the Gods
 
-**Title ID:** `0100216025F8C000` · **Publisher:** Pdpartid@games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100216025F8C000` · **Publisher:** Pdpartid@games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

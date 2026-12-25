@@ -4,6 +4,7 @@
  "publisher": "Apogee Entertainment",
  "released": "20250129",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E130BB2D9909BC63",

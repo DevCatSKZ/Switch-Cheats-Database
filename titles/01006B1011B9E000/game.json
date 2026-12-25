@@ -4,6 +4,7 @@
  "publisher": "Insane Code",
  "released": "20200507",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EC51DFFB9B35A24F",

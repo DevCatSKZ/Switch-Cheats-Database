@@ -1,6 +1,6 @@
 # Cuphead
 
-**Title ID:** `0100A5C00D162000` · **Publisher:** StudioMDHR · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A5C00D162000` · **Publisher:** StudioMDHR · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

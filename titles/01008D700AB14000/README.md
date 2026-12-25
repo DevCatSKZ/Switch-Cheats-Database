@@ -1,6 +1,6 @@
 # The Bug Butcher
 
-**Title ID:** `01008D700AB14000` · **Publisher:** 2Awesome Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008D700AB14000` · **Publisher:** 2Awesome Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

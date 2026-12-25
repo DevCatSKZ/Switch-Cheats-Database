@@ -1,6 +1,6 @@
 # Hyrule Warriors: Age of Imprisonment
 
-**Title ID:** `04003F40232DE000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch 2 · **Title ID:** `04003F40232DE000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

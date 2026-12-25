@@ -1,6 +1,6 @@
 # Pokémon™: Let’s Go, Pikachu!
 
-**Title ID:** `010003F003A34000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010003F003A34000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

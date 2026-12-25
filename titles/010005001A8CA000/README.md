@@ -1,6 +1,6 @@
 # TRANSFORMERS: EARTHSPARK - Expedition
 
-**Title ID:** `010005001A8CA000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010005001A8CA000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

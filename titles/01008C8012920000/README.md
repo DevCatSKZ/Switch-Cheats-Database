@@ -1,6 +1,6 @@
 # Dying Light: Definitive Edition
 
-**Title ID:** `01008C8012920000` · **Publisher:** Techland · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008C8012920000` · **Publisher:** Techland · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

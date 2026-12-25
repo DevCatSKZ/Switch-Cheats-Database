@@ -1,6 +1,6 @@
 # Cursed to Golf
 
-**Title ID:** `0100807017C76000` · **Publisher:** Thunderful · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100807017C76000` · **Publisher:** Thunderful · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

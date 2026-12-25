@@ -1,6 +1,6 @@
 # MistWorld the after
 
-**Title ID:** `010003801579A000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010003801579A000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

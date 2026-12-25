@@ -1,6 +1,6 @@
 # Hotshot Racing
 
-**Title ID:** `0100BDE008218000` · **Publisher:** Curve Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BDE008218000` · **Publisher:** Curve Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

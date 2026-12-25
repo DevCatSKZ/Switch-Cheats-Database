@@ -1,6 +1,6 @@
 # SEGA AGES Thunder Force IV
 
-**Title ID:** `0100D6800AC5C000` · **Publisher:** SEGA · **Region:** AU/EU/JP
+**Console:** Nintendo Switch · **Title ID:** `0100D6800AC5C000` · **Publisher:** SEGA · **Region:** AU/EU/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

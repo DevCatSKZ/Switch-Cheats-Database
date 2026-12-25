@@ -1,6 +1,6 @@
 # BLAZBLUE CROSS TAG BATTLE
 
-**Title ID:** `0100B61008208000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B61008208000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

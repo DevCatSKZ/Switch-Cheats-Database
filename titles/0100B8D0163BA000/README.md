@@ -1,6 +1,6 @@
 # Before We Leave
 
-**Title ID:** `0100B8D0163BA000` · **Publisher:** Team17 · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B8D0163BA000` · **Publisher:** Team17 · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # SOLATERIA
 
-**Title ID:** `01000D7024C08000` · **Publisher:** SHINSEGAE I&C · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000D7024C08000` · **Publisher:** SHINSEGAE I&C · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

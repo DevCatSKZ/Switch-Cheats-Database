@@ -4,6 +4,7 @@
  "publisher": "Flyhigh Works",
  "released": "20240215",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A68030D1F8F072D8",

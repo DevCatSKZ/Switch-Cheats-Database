@@ -1,6 +1,6 @@
 # Oh!Edo Towns
 
-**Title ID:** `01009A700DA8E000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009A700DA8E000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

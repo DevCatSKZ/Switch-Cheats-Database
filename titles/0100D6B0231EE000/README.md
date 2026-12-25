@@ -1,6 +1,6 @@
 # Arisen Force: Life Devotee
 
-**Title ID:** `0100D6B0231EE000` · **Publisher:** Lemport · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D6B0231EE000` · **Publisher:** Lemport · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

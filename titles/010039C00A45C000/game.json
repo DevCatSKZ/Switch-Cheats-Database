@@ -4,6 +4,7 @@
  "publisher": "Cosmocat Games",
  "released": "20180608",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "35C56D941EB3D44A",

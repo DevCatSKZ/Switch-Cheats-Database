@@ -4,6 +4,7 @@
  "publisher": "Double Eleven",
  "released": "20180531",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6D863B684DB5BD73",

@@ -4,6 +4,7 @@
  "publisher": "Johnny Ostad",
  "released": "20231019",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EFAF16A01F494234",

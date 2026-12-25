@@ -4,6 +4,7 @@
  "publisher": "CHIBIG",
  "released": "20240821",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EA8FD077ED0F740E",

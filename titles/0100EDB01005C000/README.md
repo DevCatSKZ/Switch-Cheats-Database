@@ -1,6 +1,6 @@
 # Galaxy Warfighter
 
-**Title ID:** `0100EDB01005C000` · **Publisher:** JoyBits · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EDB01005C000` · **Publisher:** JoyBits · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # R-Type Dimensions III
 
-**Title ID:** `0100B7E026A50000` · **Publisher:** ININ Games · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B7E026A50000` · **Publisher:** ININ Games · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

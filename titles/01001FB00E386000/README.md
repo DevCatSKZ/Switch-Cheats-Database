@@ -1,6 +1,6 @@
 # 닌자 세이비어 : 리턴 오브 워리어즈
 
-**Title ID:** `01001FB00E386000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01001FB00E386000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

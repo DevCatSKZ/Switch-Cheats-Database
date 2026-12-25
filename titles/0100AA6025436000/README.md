@@ -1,6 +1,6 @@
 # BROK: The Brawl Bar
 
-**Title ID:** `0100AA6025436000` · **Publisher:** COWCAT · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA6025436000` · **Publisher:** COWCAT · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

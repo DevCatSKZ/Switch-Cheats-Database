@@ -4,6 +4,7 @@
  "publisher": "ATENT GAMES",
  "released": "20200904",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "66EB9B52DC430942",

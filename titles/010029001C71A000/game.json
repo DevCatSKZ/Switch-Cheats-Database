@@ -4,6 +4,7 @@
  "publisher": "TuanisApps",
  "released": "20251031",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "46C9CA097A81A799",

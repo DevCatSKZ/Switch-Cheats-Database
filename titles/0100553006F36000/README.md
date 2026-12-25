@@ -1,6 +1,6 @@
 # ワンピース 海賊無双３ デラックスエディション
 
-**Title ID:** `0100553006F36000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100553006F36000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

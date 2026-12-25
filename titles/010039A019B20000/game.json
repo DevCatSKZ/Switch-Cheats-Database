@@ -4,6 +4,7 @@
  "publisher": "xiaoxiao",
  "released": "20230126",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3672353F008DECD7",

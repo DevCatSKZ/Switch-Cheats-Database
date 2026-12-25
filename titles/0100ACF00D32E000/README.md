@@ -1,6 +1,6 @@
 # The Demon Crystal
 
-**Title ID:** `0100ACF00D32E000` · **Publisher:** Regista · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ACF00D32E000` · **Publisher:** Regista · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

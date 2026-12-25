@@ -1,6 +1,6 @@
 # Vaccine Rebirth
 
-**Title ID:** `010038E01A582000` · **Publisher:** RNC · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010038E01A582000` · **Publisher:** RNC · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

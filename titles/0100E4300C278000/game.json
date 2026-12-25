@@ -4,6 +4,7 @@
  "publisher": "Cuddle Monster",
  "released": "20190418",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "32821B95B7B08A42",

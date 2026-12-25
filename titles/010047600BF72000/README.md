@@ -1,6 +1,6 @@
 # Rain World
 
-**Title ID:** `010047600BF72000` · **Publisher:** Akupara Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010047600BF72000` · **Publisher:** Akupara Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

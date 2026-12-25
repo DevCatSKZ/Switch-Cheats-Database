@@ -1,6 +1,6 @@
 # De: Yabatanien
 
-**Title ID:** `01003F80133CC000` · **Publisher:** MoonGlass · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003F80133CC000` · **Publisher:** MoonGlass · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

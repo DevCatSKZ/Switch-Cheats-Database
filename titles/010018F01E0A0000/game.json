@@ -4,6 +4,7 @@
  "publisher": "Studio Sai",
  "released": "20241017",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1AA4FD0FCA644CD3",

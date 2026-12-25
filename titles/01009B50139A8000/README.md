@@ -1,6 +1,6 @@
 # ドラえもん のび太の牧場物語 大自然の王国とみんなの家
 
-**Title ID:** `01009B50139A8000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01009B50139A8000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

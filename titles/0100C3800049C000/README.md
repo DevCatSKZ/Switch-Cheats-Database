@@ -1,6 +1,6 @@
 # モンスターハンターダブルクロス™ Nintendo Switch Ver.
 
-**Title ID:** `0100C3800049C000` · **Publisher:** カプコン · **Region:** JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100C3800049C000` · **Publisher:** カプコン · **Region:** JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

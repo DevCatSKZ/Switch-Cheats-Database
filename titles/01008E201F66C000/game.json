@@ -4,6 +4,7 @@
  "publisher": "Live Wire",
  "released": "20241219",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DC11145D254619D2",

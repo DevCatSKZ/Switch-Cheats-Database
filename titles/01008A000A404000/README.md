@@ -1,6 +1,6 @@
 # The Lost Child
 
-**Title ID:** `01008A000A404000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008A000A404000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

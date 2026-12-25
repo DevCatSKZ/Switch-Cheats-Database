@@ -1,6 +1,6 @@
 # ACA NEOGEO SHOCK TROOPERS 2nd Squad
 
-**Title ID:** `01004DE001DC8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004DE001DC8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

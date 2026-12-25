@@ -4,6 +4,7 @@
  "publisher": "Krome Studios",
  "released": "20230926",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4786B053B8806C30",

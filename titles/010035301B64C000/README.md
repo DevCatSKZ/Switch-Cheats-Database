@@ -1,6 +1,6 @@
 # Tough Law
 
-**Title ID:** `010035301B64C000` · **Publisher:** Cledman Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010035301B64C000` · **Publisher:** Cledman Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

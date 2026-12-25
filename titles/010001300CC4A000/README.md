@@ -1,6 +1,6 @@
 # Unruly Heroes
 
-**Title ID:** `010001300CC4A000` · **Publisher:** Magic Design Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010001300CC4A000` · **Publisher:** Magic Design Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

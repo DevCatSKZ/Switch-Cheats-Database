@@ -1,6 +1,6 @@
 # Record of Agarest War
 
-**Title ID:** `010071E0193F0000` · **Publisher:** Aksys Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010071E0193F0000` · **Publisher:** Aksys Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

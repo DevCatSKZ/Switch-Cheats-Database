@@ -4,6 +4,7 @@
  "publisher": "Saber Interactive Incorporated",
  "released": "20191004",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0FE6747D03EBA4E3",

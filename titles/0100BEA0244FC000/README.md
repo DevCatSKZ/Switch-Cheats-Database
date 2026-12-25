@@ -1,6 +1,6 @@
 # Majogami
 
-**Title ID:** `0100BEA0244FC000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BEA0244FC000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

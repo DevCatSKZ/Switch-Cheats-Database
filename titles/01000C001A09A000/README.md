@@ -1,6 +1,6 @@
 # Fashion Dreamer
 
-**Title ID:** `01000C001A09A000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01000C001A09A000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

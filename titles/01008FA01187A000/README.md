@@ -1,6 +1,6 @@
 # Prinny® 2: Dawn of Operation Panties, Dood!
 
-**Title ID:** `01008FA01187A000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008FA01187A000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Jets'n'Guns 2
 
-**Title ID:** `01000BF012920000` · **Publisher:** Rake in Grass · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000BF012920000` · **Publisher:** Rake in Grass · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

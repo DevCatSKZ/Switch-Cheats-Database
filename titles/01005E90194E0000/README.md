@@ -1,6 +1,6 @@
 # Monster Menu The Scavenger's Cookbook Demo
 
-**Title ID:** `01005E90194E0000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005E90194E0000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

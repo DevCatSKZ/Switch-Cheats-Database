@@ -1,6 +1,6 @@
 # World to the West
 
-**Title ID:** `0100CB60092A2000` · **Publisher:** Rain · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100CB60092A2000` · **Publisher:** Rain · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

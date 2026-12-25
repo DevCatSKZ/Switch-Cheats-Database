@@ -4,6 +4,7 @@
  "publisher": "Blizzard Entertainment",
  "released": "20181102",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2607A74F5DF7754C",

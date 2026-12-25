@@ -4,6 +4,7 @@
  "publisher": "Funbox Media",
  "released": "20191107",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B9F66D47FC26DEFA",

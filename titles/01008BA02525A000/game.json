@@ -4,6 +4,7 @@
  "publisher": "AdHoc Studio",
  "released": "20260128",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D1F98EB4615FC0B2",

@@ -1,6 +1,6 @@
 # Phoenotopia : Awakening
 
-**Title ID:** `01005E100A4F0000` · **Publisher:** Cape Cosmic · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01005E100A4F0000` · **Publisher:** Cape Cosmic · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

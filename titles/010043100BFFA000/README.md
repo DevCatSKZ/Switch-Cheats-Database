@@ -1,6 +1,6 @@
 # Samurai Riot Definitive Edition
 
-**Title ID:** `010043100BFFA000` · **Publisher:** Wako Factory · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010043100BFFA000` · **Publisher:** Wako Factory · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

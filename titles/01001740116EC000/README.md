@@ -1,6 +1,6 @@
 # Zombie's Cool
 
-**Title ID:** `01001740116EC000` · **Publisher:** Game Museum · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001740116EC000` · **Publisher:** Game Museum · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

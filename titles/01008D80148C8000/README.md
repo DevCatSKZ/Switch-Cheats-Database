@@ -1,6 +1,6 @@
 # King of Seas
 
-**Title ID:** `01008D80148C8000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008D80148C8000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

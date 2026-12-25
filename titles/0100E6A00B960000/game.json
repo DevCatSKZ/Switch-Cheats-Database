@@ -4,6 +4,7 @@
  "publisher": "NIS America",
  "released": "20190326",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1D20C4A989B37608",

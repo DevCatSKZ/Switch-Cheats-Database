@@ -1,6 +1,6 @@
 # Genetic Disaster
 
-**Title ID:** `010014901144C000` · **Publisher:** Drageus Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010014901144C000` · **Publisher:** Drageus Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

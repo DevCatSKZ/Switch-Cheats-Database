@@ -1,6 +1,6 @@
 # Krut: The Mythic Wings
 
-**Title ID:** `0100E4F016262000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4F016262000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

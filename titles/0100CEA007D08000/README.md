@@ -1,6 +1,6 @@
 # Crypt of the NecroDancer: Nintendo Switch Edition
 
-**Title ID:** `0100CEA007D08000` · **Publisher:** Brace Yourself Games · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CEA007D08000` · **Publisher:** Brace Yourself Games · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

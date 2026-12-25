@@ -1,6 +1,6 @@
 # Cave Story+
 
-**Title ID:** `0100A55003B5C000` · **Publisher:** Nicalis · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100A55003B5C000` · **Publisher:** Nicalis · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

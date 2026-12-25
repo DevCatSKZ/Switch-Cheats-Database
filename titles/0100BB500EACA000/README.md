@@ -1,6 +1,6 @@
 # STAR WARS™ Jedi Knight II: Jedi Outcast™
 
-**Title ID:** `0100BB500EACA000` · **Publisher:** Aspyr · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BB500EACA000` · **Publisher:** Aspyr · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

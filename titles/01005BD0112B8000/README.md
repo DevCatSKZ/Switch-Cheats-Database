@@ -1,6 +1,6 @@
 # Mushroom Heroes
 
-**Title ID:** `01005BD0112B8000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005BD0112B8000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Darius Cozmic Collection Console
 
-**Title ID:** `01000330105BE000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000330105BE000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

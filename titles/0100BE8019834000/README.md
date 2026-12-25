@@ -1,6 +1,6 @@
 # Dire Vengeance Deluxe
 
-**Title ID:** `0100BE8019834000` · **Publisher:** Magic Shot Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BE8019834000` · **Publisher:** Magic Shot Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

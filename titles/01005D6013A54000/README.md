@@ -1,6 +1,6 @@
 # Osyaberi! Horijyo! Gekihori
 
-**Title ID:** `01005D6013A54000` · **Publisher:** First Press Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005D6013A54000` · **Publisher:** First Press Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

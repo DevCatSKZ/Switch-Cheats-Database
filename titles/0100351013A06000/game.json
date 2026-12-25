@@ -4,6 +4,7 @@
  "publisher": "RunicCodes",
  "released": "20210107",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "668D86248CB21165",

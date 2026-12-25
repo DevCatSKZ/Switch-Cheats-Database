@@ -4,6 +4,7 @@
  "publisher": "RNC",
  "released": "20230525",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F3634475DBAD773A",

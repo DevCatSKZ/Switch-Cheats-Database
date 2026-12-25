@@ -4,6 +4,7 @@
  "publisher": "Victory Road",
  "released": "20210401",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BCD8AA948BA1AFA0",

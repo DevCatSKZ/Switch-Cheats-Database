@@ -4,6 +4,7 @@
  "publisher": "SHUEISHA GAMES",
  "released": "20230626",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "17535E9EE55C1D55",

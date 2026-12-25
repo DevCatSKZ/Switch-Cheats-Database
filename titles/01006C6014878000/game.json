@@ -4,6 +4,7 @@
  "publisher": "Cloud M1",
  "released": "20210728",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2CF49E4270162942",

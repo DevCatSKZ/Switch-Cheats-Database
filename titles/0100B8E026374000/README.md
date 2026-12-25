@@ -1,6 +1,6 @@
 # DEMONS' NIGHT FEVER
 
-**Title ID:** `0100B8E026374000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B8E026374000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

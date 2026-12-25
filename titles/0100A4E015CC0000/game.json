@@ -4,6 +4,7 @@
  "publisher": "日本一ソフトウェア",
  "released": "20220331",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "0B3B48A6D1FA1FA0",

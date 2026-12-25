@@ -1,6 +1,6 @@
 # Caveblazers
 
-**Title ID:** `01001A100C0E8000` · **Publisher:** Yogscast Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001A100C0E8000` · **Publisher:** Yogscast Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

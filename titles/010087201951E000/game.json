@@ -4,6 +4,7 @@
  "publisher": "Studio Moondowner",
  "released": "20230228",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "53CCB179193DC7C3",

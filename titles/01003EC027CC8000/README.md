@@ -1,6 +1,8 @@
 # Deep Rock Galactic: Survivor
 
-**Title ID:** `01003EC027CC8000` · **Publisher:** Ghost Ship Publishing · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003EC027CC8000` · **Publisher:** Ghost Ship Publishing · **Region:** AU/EU/JP/KR/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Trials of Olympus
 
-**Title ID:** `0100FC10255FC000` · **Publisher:** EpiXR Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100FC10255FC000` · **Publisher:** EpiXR Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

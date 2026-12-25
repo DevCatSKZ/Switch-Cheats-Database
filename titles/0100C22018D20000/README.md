@@ -1,6 +1,6 @@
 # We Love Katamari REROLL+ Royal Reverie
 
-**Title ID:** `0100C22018D20000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100C22018D20000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

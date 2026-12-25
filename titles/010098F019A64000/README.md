@@ -1,6 +1,6 @@
 # LOST EPIC
 
-**Title ID:** `010098F019A64000` · **Publisher:** oneoreight · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010098F019A64000` · **Publisher:** oneoreight · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

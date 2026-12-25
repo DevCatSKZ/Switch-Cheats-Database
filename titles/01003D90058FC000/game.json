@@ -4,6 +4,7 @@
  "publisher": "Deck 13",
  "released": "20200709",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "21B127E9667F3CCB",

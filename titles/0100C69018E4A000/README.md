@@ -1,6 +1,6 @@
 # The Last Faith
 
-**Title ID:** `0100C69018E4A000` · **Publisher:** Playstack · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C69018E4A000` · **Publisher:** Playstack · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # WitchSpring3 \[Re:Fine\] - The Story of Eirudy
 
-**Title ID:** `010091F014E5C000` · **Publisher:** KIWIWALKS · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010091F014E5C000` · **Publisher:** KIWIWALKS · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

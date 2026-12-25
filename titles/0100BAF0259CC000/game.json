@@ -4,6 +4,7 @@
  "publisher": "LongYou Game",
  "released": "20260326",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CB78CD408169E207",

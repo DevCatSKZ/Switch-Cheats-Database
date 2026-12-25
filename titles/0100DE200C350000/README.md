@@ -1,6 +1,6 @@
 # Chasm
 
-**Title ID:** `0100DE200C350000` · **Publisher:** Bit Kid · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DE200C350000` · **Publisher:** Bit Kid · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

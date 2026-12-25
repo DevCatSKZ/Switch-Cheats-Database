@@ -1,6 +1,6 @@
 # Atelier Ryza: Ever Darkness & the Secret Hideout DX
 
-**Title ID:** `0100199023B2E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100199023B2E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

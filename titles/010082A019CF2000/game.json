@@ -4,6 +4,7 @@
  "publisher": "Sometimes You",
  "released": "20230505",
  "regions": "AU/EU/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1FDC0E54EBAE95A8",

@@ -1,6 +1,6 @@
 # Etrian Odyssey HD (JP)
 
-**Title ID:** `01008A3016162000` · **Publisher:** アトラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01008A3016162000` · **Publisher:** アトラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

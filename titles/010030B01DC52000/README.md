@@ -1,6 +1,6 @@
 # Constance
 
-**Title ID:** `010030B01DC52000` · **Publisher:** btf · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010030B01DC52000` · **Publisher:** btf · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Sports Story
 
-**Title ID:** `010025B0100D0000` · **Publisher:** Sidebar Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010025B0100D0000` · **Publisher:** Sidebar Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

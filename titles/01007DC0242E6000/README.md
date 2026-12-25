@@ -1,6 +1,6 @@
 # The Great Rebellion: Edition 2084
 
-**Title ID:** `01007DC0242E6000` · **Publisher:** AIP · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007DC0242E6000` · **Publisher:** AIP · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

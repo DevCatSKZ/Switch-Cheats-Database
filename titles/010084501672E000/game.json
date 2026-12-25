@@ -4,6 +4,7 @@
  "publisher": "Armor Games Studios",
  "released": "20220824",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AF820E231E92DEAC",

@@ -1,6 +1,6 @@
 # Clubhouse Games™: 51 Worldwide Classics
 
-**Title ID:** `010047700D540000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010047700D540000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

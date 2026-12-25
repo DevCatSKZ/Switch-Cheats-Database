@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! Legacy of the Duelist : Link Evolution
 
-**Title ID:** `010022400BE5A000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010022400BE5A000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Digital Eclipse",
  "released": "20241210",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "15A2A70FBB56C2B1",

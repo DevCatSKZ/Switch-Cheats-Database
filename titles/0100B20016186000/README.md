@@ -1,6 +1,6 @@
 # Oaken
 
-**Title ID:** `0100B20016186000` · **Publisher:** Goblinz Studio · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B20016186000` · **Publisher:** Goblinz Studio · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

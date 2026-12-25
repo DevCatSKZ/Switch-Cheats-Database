@@ -1,6 +1,6 @@
 # Negative: The Way of Shinobi
 
-**Title ID:** `01008390136FC000` · **Publisher:** Art Games Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008390136FC000` · **Publisher:** Art Games Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

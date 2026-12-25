@@ -1,6 +1,6 @@
 # Bayonetta Origins Cereza and the Lost Demon
 
-**Title ID:** `0100CF5010FEC000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CF5010FEC000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Arcade Classics Anniversary Collection
 
-**Title ID:** `010050000D6C4000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010050000D6C4000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Layton's Mystery Journey™: Katrielle and the Millionaires' Conspiracy Deluxe Edition
 
-**Title ID:** `0100CE500D226000` · **Publisher:** LEVEL5 · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100CE500D226000` · **Publisher:** LEVEL5 · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

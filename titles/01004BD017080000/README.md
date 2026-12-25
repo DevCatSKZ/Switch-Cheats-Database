@@ -1,6 +1,6 @@
 # Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars
 
-**Title ID:** `01004BD017080000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004BD017080000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

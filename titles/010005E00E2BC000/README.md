@@ -1,6 +1,6 @@
 # 9 Monkeys of Shaolin
 
-**Title ID:** `010005E00E2BC000` · **Publisher:** PLAION · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010005E00E2BC000` · **Publisher:** PLAION · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

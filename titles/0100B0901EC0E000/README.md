@@ -1,6 +1,6 @@
 # Alien Survivors: To Starship Resurrection
 
-**Title ID:** `0100B0901EC0E000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B0901EC0E000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

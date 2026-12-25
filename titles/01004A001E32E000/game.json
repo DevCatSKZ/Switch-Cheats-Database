@@ -4,6 +4,7 @@
  "publisher": "GSC Game World",
  "released": "20241031",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0214CA2211DE8313",

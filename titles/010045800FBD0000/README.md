@@ -1,6 +1,6 @@
 # Mushihimesama
 
-**Title ID:** `010045800FBD0000` · **Publisher:** Live Wire · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010045800FBD0000` · **Publisher:** Live Wire · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

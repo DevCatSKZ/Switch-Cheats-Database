@@ -1,6 +1,6 @@
 # Vigil: The Longest Night
 
-**Title ID:** `01002D100EF3A000` · **Publisher:** Glass Heart Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002D100EF3A000` · **Publisher:** Glass Heart Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

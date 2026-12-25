@@ -1,6 +1,6 @@
 # Spirit Mancer
 
-**Title ID:** `01007E501D458000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007E501D458000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

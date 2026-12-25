@@ -1,6 +1,6 @@
 # Rune Factory 3 Special
 
-**Title ID:** `0100E000191B4000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100E000191B4000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

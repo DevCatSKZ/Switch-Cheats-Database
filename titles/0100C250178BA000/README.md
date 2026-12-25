@@ -1,6 +1,6 @@
 # amazin' George 2
 
-**Title ID:** `0100C250178BA000` · **Publisher:** SPACEFARER GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C250178BA000` · **Publisher:** SPACEFARER GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

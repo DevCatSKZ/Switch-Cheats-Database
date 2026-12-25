@@ -1,6 +1,6 @@
 # MEGATON MUSASHI W: WIRED Standard Edition
 
-**Title ID:** `01003EB01C2F0000` · **Publisher:** LEVEL5 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003EB01C2F0000` · **Publisher:** LEVEL5 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

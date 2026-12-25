@@ -1,6 +1,6 @@
 # Octopath Traveler™
 
-**Title ID:** `010057D006492000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010057D006492000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

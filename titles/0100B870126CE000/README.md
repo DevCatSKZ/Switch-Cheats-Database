@@ -1,6 +1,6 @@
 # Shin Megami Tensei V
 
-**Title ID:** `0100B870126CE000` · **Publisher:** Nintendo · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100B870126CE000` · **Publisher:** Nintendo · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

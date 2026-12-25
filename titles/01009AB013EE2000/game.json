@@ -4,6 +4,7 @@
  "publisher": "Ziggurat",
  "released": "20210909",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B85C787255A5FC19",

@@ -1,6 +1,6 @@
 # SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated
 
-**Title ID:** `010062800D39C000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010062800D39C000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

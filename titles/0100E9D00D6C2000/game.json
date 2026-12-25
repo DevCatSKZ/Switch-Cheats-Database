@@ -4,6 +4,7 @@
  "publisher": "TAITO",
  "released": "20201029",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9A5B6A581DFE374C",

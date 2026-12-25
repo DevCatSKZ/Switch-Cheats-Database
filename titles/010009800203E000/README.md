@@ -1,6 +1,6 @@
 # WWE 2K18
 
-**Title ID:** `010009800203E000` · **Publisher:** 2K · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010009800203E000` · **Publisher:** 2K · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

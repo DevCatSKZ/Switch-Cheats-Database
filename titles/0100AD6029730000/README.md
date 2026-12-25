@@ -1,6 +1,6 @@
 # Trails in the Sky 2nd Chapter Demo
 
-**Title ID:** `0100AD6029730000` · **Publisher:** GungHo America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD6029730000` · **Publisher:** GungHo America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

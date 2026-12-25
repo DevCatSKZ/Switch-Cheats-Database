@@ -1,6 +1,6 @@
 # River Tails - Stronger Together
 
-**Title ID:** `0100FE901BF98000` · **Publisher:** GRAVITY GAME ARISE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FE901BF98000` · **Publisher:** GRAVITY GAME ARISE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

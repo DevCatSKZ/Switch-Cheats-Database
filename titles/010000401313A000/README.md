@@ -1,6 +1,6 @@
 # Demong Hunter
 
-**Title ID:** `010000401313A000` · **Publisher:** TROOOZE · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010000401313A000` · **Publisher:** TROOOZE · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

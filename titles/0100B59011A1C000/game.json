@@ -4,6 +4,7 @@
  "publisher": "SC Ovilex Soft",
  "released": "20200605",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FE87BEB149F96C45",

@@ -1,6 +1,6 @@
 # Shalnor Legends 2: Trials of Thunder
 
-**Title ID:** `0100EB601D3AE000` · **Publisher:** Johnny Ostad · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB601D3AE000` · **Publisher:** Johnny Ostad · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

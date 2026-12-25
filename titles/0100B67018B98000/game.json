@@ -4,6 +4,7 @@
  "publisher": "ハムスター",
  "released": "20221215",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "EDB7D47483CD6F10",

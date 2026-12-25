@@ -1,6 +1,6 @@
 # Yomawari: The Long Night Collection
 
-**Title ID:** `010012F00B6F2000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010012F00B6F2000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

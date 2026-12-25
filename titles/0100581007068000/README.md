@@ -1,6 +1,6 @@
 # Lost Castle
 
-**Title ID:** `0100581007068000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100581007068000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

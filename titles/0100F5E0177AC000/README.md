@@ -1,6 +1,6 @@
 # 도라에몽 진구의 목장이야기 대자연의 왕국과 모두의 집
 
-**Title ID:** `0100F5E0177AC000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100F5E0177AC000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

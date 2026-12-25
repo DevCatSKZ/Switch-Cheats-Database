@@ -1,6 +1,6 @@
 # SAMURAI SPIRITS
 
-**Title ID:** `01008FC00D964000` · **Publisher:** SNK · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `01008FC00D964000` · **Publisher:** SNK · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

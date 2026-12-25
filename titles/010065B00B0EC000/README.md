@@ -1,6 +1,6 @@
 # Rise and Shine
 
-**Title ID:** `010065B00B0EC000` · **Publisher:** Super Mega Team · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010065B00B0EC000` · **Publisher:** Super Mega Team · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # JUMP FORCE - Deluxe Edition
 
-**Title ID:** `0100183010F12000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100183010F12000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

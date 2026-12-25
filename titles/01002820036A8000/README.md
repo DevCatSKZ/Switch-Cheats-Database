@@ -1,6 +1,6 @@
 # Sine Mora EX
 
-**Title ID:** `01002820036A8000` · **Publisher:** HandyGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002820036A8000` · **Publisher:** HandyGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

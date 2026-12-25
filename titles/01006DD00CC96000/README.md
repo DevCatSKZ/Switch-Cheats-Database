@@ -1,6 +1,6 @@
 # 걸즈 앤 판처 드림 탱크 매치 DX
 
-**Title ID:** `01006DD00CC96000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01006DD00CC96000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

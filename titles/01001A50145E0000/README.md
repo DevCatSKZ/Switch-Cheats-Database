@@ -1,6 +1,6 @@
 # Gangsta Paradise
 
-**Title ID:** `01001A50145E0000` · **Publisher:** Prison Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001A50145E0000` · **Publisher:** Prison Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

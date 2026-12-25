@@ -1,6 +1,6 @@
 # Musashi vs Cthulhu
 
-**Title ID:** `010000A01DE72000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010000A01DE72000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

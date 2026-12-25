@@ -1,6 +1,6 @@
 # Shin Megami Tensei V: Vengeance
 
-**Title ID:** `0100FD401AB0E000` · **Publisher:** SEGA · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100FD401AB0E000` · **Publisher:** SEGA · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

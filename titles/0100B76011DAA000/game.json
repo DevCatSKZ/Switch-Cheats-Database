@@ -4,6 +4,7 @@
  "publisher": "Lion Castle",
  "released": "20210223",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ED6980128B99108A",

@@ -4,6 +4,7 @@
  "publisher": "Vodeo Games",
  "released": "20210923",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E23BCB7A015C8437",

@@ -4,6 +4,7 @@
  "publisher": "Game Mill",
  "released": "20221025",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0CAFE20D98847B76",

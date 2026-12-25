@@ -1,6 +1,6 @@
 # Metal Gear Solid 2: Sons of Liberty
 
-**Title ID:** `0100A4301AA0C001` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A4301AA0C001` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Ska Studios",
  "released": "20180802",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ECF47ADE11877035",

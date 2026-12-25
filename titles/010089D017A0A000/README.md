@@ -1,6 +1,6 @@
 # Soccer Story
 
-**Title ID:** `010089D017A0A000` · **Publisher:** No More Robots · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010089D017A0A000` · **Publisher:** No More Robots · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

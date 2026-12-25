@@ -1,6 +1,6 @@
 # Mega Man Star Force Legacy Collection
 
-**Title ID:** `0100C99024EDE000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C99024EDE000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

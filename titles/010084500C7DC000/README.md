@@ -1,6 +1,6 @@
 # Angry Video Game Nerd I & II Deluxe
 
-**Title ID:** `010084500C7DC000` · **Publisher:** Screenwave Media · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010084500C7DC000` · **Publisher:** Screenwave Media · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

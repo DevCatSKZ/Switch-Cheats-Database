@@ -1,6 +1,8 @@
-# ONE PIECE 海賊無双4 Nintendo Switch 2 Edition
+# ONE PIECE 海賊無双4
 
-**Title ID:** `010089C00DA6A000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010089C00DA6A000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

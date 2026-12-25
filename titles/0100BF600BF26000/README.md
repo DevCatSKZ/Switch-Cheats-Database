@@ -1,6 +1,6 @@
 # Chocobo's Mystery Dungeon: Every Buddy!
 
-**Title ID:** `0100BF600BF26000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BF600BF26000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Ukiyo Publishing",
  "released": "20180508",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4CB1DC253D230B2C",

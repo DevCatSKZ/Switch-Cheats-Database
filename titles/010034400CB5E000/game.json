@@ -4,6 +4,7 @@
  "publisher": "Candleman Games",
  "released": "20191003",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "55AA8D007FAEC044",

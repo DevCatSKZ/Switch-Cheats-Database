@@ -1,6 +1,6 @@
 # サムライフォース：斬！
 
-**Title ID:** `01009050133B4000` · **Publisher:** ナツメアタリ · **Region:** JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01009050133B4000` · **Publisher:** ナツメアタリ · **Region:** JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Two Point Campus
 
-**Title ID:** `0100D4A012FF2000` · **Publisher:** SEGA · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4A012FF2000` · **Publisher:** SEGA · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

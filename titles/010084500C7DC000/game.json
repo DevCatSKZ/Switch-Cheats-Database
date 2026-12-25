@@ -4,6 +4,7 @@
  "publisher": "Screenwave Media",
  "released": "20201030",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3BAF3D80B6C82243",

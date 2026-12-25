@@ -1,6 +1,6 @@
 # Infinite Tanks World War 2
 
-**Title ID:** `010057101473A000` · **Publisher:** Atypical Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010057101473A000` · **Publisher:** Atypical Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

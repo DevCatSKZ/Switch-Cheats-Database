@@ -4,6 +4,7 @@
  "publisher": "Petoons Studio",
  "released": "20260430",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "524D8F5F92E9320A",

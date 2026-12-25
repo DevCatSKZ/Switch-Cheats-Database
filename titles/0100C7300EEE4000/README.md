@@ -1,6 +1,6 @@
 # Zombie Army Trilogy
 
-**Title ID:** `0100C7300EEE4000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C7300EEE4000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

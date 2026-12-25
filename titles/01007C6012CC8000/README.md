@@ -1,6 +1,6 @@
 # Minecraft Legends
 
-**Title ID:** `01007C6012CC8000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007C6012CC8000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

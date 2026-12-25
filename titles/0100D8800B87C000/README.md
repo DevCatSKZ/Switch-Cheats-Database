@@ -1,6 +1,6 @@
 # Cities: Skylines - Nintendo Switch™ Edition
 
-**Title ID:** `0100D8800B87C000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D8800B87C000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

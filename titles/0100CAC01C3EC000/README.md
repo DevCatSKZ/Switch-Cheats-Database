@@ -1,6 +1,6 @@
 # Grace of Letoile
 
-**Title ID:** `0100CAC01C3EC000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CAC01C3EC000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

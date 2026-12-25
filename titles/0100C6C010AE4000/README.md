@@ -1,6 +1,6 @@
 # Clive 'N' Wrench
 
-**Title ID:** `0100C6C010AE4000` · **Publisher:** Numskull Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C6C010AE4000` · **Publisher:** Numskull Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

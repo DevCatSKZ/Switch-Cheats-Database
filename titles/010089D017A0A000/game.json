@@ -4,6 +4,7 @@
  "publisher": "No More Robots",
  "released": "20221129",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CC2CBFACF38B006D",

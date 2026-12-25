@@ -4,6 +4,7 @@
  "publisher": "2Awesome Studio",
  "released": "20181108",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1763C8105148364A",

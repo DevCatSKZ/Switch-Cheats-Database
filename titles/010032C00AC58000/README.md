@@ -1,6 +1,6 @@
 # Dragon's Dogma: Dark Arisen
 
-**Title ID:** `010032C00AC58000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010032C00AC58000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

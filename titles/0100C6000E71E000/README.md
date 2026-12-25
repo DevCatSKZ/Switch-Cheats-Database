@@ -1,6 +1,6 @@
 # KINGDOM HEARTS Melody of Memory
 
-**Title ID:** `0100C6000E71E000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100C6000E71E000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

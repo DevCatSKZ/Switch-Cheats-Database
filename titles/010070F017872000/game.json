@@ -4,6 +4,7 @@
  "publisher": "Skybound Games",
  "released": "20230822",
  "regions": "AU/EU/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2BF421C87EA41B18",

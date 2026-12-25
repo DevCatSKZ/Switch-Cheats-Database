@@ -1,6 +1,6 @@
 # Before The Green Moon
 
-**Title ID:** `0100A8D01B2DA000` · **Publisher:** Turnfollow · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A8D01B2DA000` · **Publisher:** Turnfollow · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

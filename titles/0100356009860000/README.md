@@ -1,6 +1,6 @@
 # Dragon Sinker
 
-**Title ID:** `0100356009860000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100356009860000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

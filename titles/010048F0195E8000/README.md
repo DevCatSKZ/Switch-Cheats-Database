@@ -1,6 +1,6 @@
 # Quake II
 
-**Title ID:** `010048F0195E8000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010048F0195E8000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

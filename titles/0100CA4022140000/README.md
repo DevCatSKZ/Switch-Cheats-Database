@@ -1,6 +1,6 @@
 # City of Springs
 
-**Title ID:** `0100CA4022140000` · **Publisher:** The Naked Dev · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CA4022140000` · **Publisher:** The Naked Dev · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

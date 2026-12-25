@@ -1,6 +1,6 @@
 # The Witcher 3: Wild Hunt – Complete Edition
 
-**Title ID:** `0100A0800E9C4000` · **Publisher:** CD PROJEKT
+**Console:** Nintendo Switch · **Title ID:** `0100A0800E9C4000` · **Publisher:** CD PROJEKT
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

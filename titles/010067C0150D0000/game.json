@@ -4,6 +4,7 @@
  "publisher": "Outright Games",
  "released": "20220923",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C357055026D9706E",

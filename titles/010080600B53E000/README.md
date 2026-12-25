@@ -1,6 +1,6 @@
 # Evil Defenders
 
-**Title ID:** `010080600B53E000` · **Publisher:** Crazy Panda · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010080600B53E000` · **Publisher:** Crazy Panda · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

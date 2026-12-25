@@ -4,6 +4,7 @@
  "publisher": "Funselektor",
  "released": "20210812",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "116535367286904C",

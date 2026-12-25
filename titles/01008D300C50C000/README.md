@@ -1,6 +1,6 @@
 # Super Nintendo Entertainment System™ – Nintendo Classics
 
-**Title ID:** `01008D300C50C000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008D300C50C000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

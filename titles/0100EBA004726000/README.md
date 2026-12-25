@@ -1,6 +1,6 @@
 # Huntdown
 
-**Title ID:** `0100EBA004726000` · **Publisher:** Coffee Stain · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100EBA004726000` · **Publisher:** Coffee Stain · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

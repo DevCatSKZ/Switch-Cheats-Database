@@ -1,6 +1,6 @@
 # STURMWIND EX
 
-**Title ID:** `0100C5500E7AE000` · **Publisher:** b-alive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C5500E7AE000` · **Publisher:** b-alive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

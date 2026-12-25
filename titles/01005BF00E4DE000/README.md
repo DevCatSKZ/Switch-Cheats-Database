@@ -1,6 +1,6 @@
 # Rabi-Ribi
 
-**Title ID:** `01005BF00E4DE000` · **Publisher:** Winking · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005BF00E4DE000` · **Publisher:** Winking · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

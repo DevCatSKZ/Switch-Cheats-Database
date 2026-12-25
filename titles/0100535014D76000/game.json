@@ -4,6 +4,7 @@
  "publisher": "Cygames",
  "released": "20220628",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5BA1C162571DBD01",

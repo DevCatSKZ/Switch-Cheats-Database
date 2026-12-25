@@ -4,6 +4,7 @@
  "publisher": "Creamative",
  "released": "20200806",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A853D6A12B29F4E8",

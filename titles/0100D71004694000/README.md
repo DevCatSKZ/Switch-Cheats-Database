@@ -1,6 +1,6 @@
 # Minecraft
 
-**Title ID:** `0100D71004694000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D71004694000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

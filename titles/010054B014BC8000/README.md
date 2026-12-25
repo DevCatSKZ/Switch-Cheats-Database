@@ -1,6 +1,6 @@
 # Sofia (JP)
 
-**Title ID:** `010054B014BC8000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010054B014BC8000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Waku Waku Games",
  "released": "20240704",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "53C2F31125EF027E",

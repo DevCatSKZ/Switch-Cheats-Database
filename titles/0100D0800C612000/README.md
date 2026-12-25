@@ -1,6 +1,6 @@
 # SEGA AGES Thunder Force AC
 
-**Title ID:** `0100D0800C612000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D0800C612000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

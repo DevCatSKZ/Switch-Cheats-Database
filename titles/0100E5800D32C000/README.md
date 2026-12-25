@@ -1,6 +1,6 @@
 # Zombieland: Double Tap- Road Trip
 
-**Title ID:** `0100E5800D32C000` · **Publisher:** Game Mill · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100E5800D32C000` · **Publisher:** Game Mill · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

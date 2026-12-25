@@ -1,6 +1,6 @@
 # Dragons: Legends of The Nine Realms
 
-**Title ID:** `010067C0150D0000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010067C0150D0000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

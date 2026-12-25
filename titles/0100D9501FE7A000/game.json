@@ -4,6 +4,7 @@
  "publisher": "Rokaplay",
  "released": "20250307",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B3E2444F8F0A6C58",

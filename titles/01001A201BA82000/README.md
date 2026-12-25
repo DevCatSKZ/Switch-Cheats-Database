@@ -1,6 +1,6 @@
 # Class of Heroes 2G: Remaster Edition
 
-**Title ID:** `01001A201BA82000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001A201BA82000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

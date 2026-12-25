@@ -4,6 +4,7 @@
  "publisher": "Jollypunch Games",
  "released": "20200528",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DE9F681AED612147",

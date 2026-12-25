@@ -1,6 +1,6 @@
 # Ikenfell
 
-**Title ID:** `010040900AF46000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010040900AF46000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

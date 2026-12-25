@@ -1,6 +1,6 @@
 # FINAL FANTASY XV POCKET EDITION HD
 
-**Title ID:** `010068F00AA78000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010068F00AA78000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

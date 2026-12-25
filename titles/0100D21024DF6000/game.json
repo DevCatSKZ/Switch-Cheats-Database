@@ -4,6 +4,7 @@
  "publisher": "COLOPL",
  "released": "20260423",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7EB3607F2CDA1906",

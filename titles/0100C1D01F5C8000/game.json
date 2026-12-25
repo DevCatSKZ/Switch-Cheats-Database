@@ -4,6 +4,7 @@
  "publisher": "Bushiroad",
  "released": "20250313",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F19ADA2857DA795E",

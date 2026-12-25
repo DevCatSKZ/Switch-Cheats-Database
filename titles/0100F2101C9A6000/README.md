@@ -1,6 +1,6 @@
 # Yohane the Parhelion - NUMAZU in the MIRAGE -
 
-**Title ID:** `0100F2101C9A6000` · **Publisher:** BeXide · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2101C9A6000` · **Publisher:** BeXide · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

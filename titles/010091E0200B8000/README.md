@@ -1,6 +1,6 @@
 # Dagon: Complete Edition
 
-**Title ID:** `010091E0200B8000` · **Publisher:** Feardemic · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010091E0200B8000` · **Publisher:** Feardemic · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

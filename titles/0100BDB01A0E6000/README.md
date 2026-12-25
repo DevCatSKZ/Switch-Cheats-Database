@@ -1,6 +1,6 @@
 # EA SPORTS FC™ 24
 
-**Title ID:** `0100BDB01A0E6000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BDB01A0E6000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

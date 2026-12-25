@@ -4,6 +4,7 @@
  "publisher": "Adrian Corpuz",
  "released": "20221020",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8E5E5BD4A33BC647",

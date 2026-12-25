@@ -1,6 +1,6 @@
 # Arcade Archives IKARI III -THE RESCUE-
 
-**Title ID:** `01004B1010E58000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004B1010E58000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

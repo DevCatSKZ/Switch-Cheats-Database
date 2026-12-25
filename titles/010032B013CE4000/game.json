@@ -4,6 +4,7 @@
  "publisher": "NGDEV",
  "released": "20210916",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "96CD3B41506ED18C",

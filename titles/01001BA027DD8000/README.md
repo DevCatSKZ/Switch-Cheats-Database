@@ -1,6 +1,6 @@
 # ほの暮しの庭
 
-**Title ID:** `01001BA027DD8000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01001BA027DD8000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "PLATINUMROCKET",
  "released": "20190404",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B1662BB6D8542F4A",

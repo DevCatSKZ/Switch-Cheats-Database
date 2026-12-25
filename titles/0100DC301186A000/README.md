@@ -1,6 +1,6 @@
 # Life is Strange Remastered
 
-**Title ID:** `0100DC301186A000` · **Publisher:** Square Enix Europe LTD · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DC301186A000` · **Publisher:** Square Enix Europe LTD · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

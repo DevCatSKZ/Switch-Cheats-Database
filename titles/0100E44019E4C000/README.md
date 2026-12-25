@@ -1,6 +1,6 @@
 # マーセナリーズラメント 銀狼と巫女を廻る七つ星
 
-**Title ID:** `0100E44019E4C000` · **Publisher:** ライドオンジャパン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E44019E4C000` · **Publisher:** ライドオンジャパン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

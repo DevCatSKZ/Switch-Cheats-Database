@@ -1,6 +1,6 @@
 # Outbreak: Endless Nightmares
 
-**Title ID:** `0100A0D013464000` · **Publisher:** Dead Drop Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A0D013464000` · **Publisher:** Dead Drop Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

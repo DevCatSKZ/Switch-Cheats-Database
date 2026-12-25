@@ -4,6 +4,7 @@
  "publisher": "REDDEER.GAMES",
  "released": "20260310",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A554E3DFAB96AF86",

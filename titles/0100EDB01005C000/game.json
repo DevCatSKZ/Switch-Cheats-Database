@@ -4,6 +4,7 @@
  "publisher": "JoyBits",
  "released": "20200416",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CA634037FF84AD42",

@@ -4,6 +4,7 @@
  "publisher": "ROCKFISH Games",
  "released": "20181211",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "71873FEB4648FA39",

@@ -4,6 +4,7 @@
  "publisher": "Antonios Pelekanos",
  "released": "20200604",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8D298584CDE83D4F",

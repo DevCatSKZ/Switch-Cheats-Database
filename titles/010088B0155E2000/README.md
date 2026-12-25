@@ -1,6 +1,6 @@
 # Warhammer 40,000: Shootas, Blood & Teef
 
-**Title ID:** `010088B0155E2000` · **Publisher:** Rogueside · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010088B0155E2000` · **Publisher:** Rogueside · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

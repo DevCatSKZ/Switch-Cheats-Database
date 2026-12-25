@@ -1,6 +1,6 @@
 # Silent Hope
 
-**Title ID:** `0100E6E01A0BA000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100E6E01A0BA000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Orn: The Tiny Forest Sprite
 
-**Title ID:** `01006C70102EA000` · **Publisher:** FIVE12 GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006C70102EA000` · **Publisher:** FIVE12 GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

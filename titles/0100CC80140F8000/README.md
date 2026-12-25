@@ -1,6 +1,6 @@
 # TRIANGLE STRATEGY™
 
-**Title ID:** `0100CC80140F8000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CC80140F8000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

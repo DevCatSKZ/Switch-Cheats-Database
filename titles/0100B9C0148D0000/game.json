@@ -4,6 +4,7 @@
  "publisher": "Monomi Park",
  "released": "20210811",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DDAF9ECB76590A4B",

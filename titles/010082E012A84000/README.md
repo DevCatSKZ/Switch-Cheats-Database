@@ -1,6 +1,6 @@
 # STORY OF SEASONS: Pioneers of Olive Town
 
-**Title ID:** `010082E012A84000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010082E012A84000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

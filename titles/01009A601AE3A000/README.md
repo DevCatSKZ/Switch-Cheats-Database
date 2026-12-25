@@ -1,6 +1,6 @@
 # Punch Club 2: Fast Forward
 
-**Title ID:** `01009A601AE3A000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009A601AE3A000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

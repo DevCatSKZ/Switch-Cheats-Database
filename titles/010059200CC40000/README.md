@@ -1,6 +1,6 @@
 # Mist Hunter
 
-**Title ID:** `010059200CC40000` · **Publisher:** Flox Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010059200CC40000` · **Publisher:** Flox Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

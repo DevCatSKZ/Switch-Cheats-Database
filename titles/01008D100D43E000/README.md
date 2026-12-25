@@ -1,6 +1,6 @@
 # Saints Row IV®: Re-Elected™
 
-**Title ID:** `01008D100D43E000` · **Publisher:** PLAION · **Region:** EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008D100D43E000` · **Publisher:** PLAION · **Region:** EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

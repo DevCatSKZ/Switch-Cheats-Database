@@ -1,6 +1,6 @@
 # CONTRA: ROGUE CORPS
 
-**Title ID:** `0100F2600D710000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2600D710000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

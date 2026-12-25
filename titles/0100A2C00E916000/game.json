@@ -4,6 +4,7 @@
  "publisher": "Gameplay First",
  "released": "20230720",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8E247758EE52BB9D",

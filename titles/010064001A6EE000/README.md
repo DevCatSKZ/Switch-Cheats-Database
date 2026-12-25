@@ -1,6 +1,6 @@
 # Knights of Braveland
 
-**Title ID:** `010064001A6EE000` · **Publisher:** Ellada Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010064001A6EE000` · **Publisher:** Ellada Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

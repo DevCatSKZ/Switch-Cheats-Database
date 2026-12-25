@@ -1,6 +1,6 @@
 # Hammerwatch
 
-**Title ID:** `01003B9007E86000` · **Publisher:** BlitWorks · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003B9007E86000` · **Publisher:** BlitWorks · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

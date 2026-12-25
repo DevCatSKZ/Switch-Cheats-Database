@@ -1,6 +1,6 @@
 # RiME
 
-**Title ID:** `0100A62002042000` · **Publisher:** Grey Box · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A62002042000` · **Publisher:** Grey Box · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

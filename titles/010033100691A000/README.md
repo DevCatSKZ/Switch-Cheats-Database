@@ -1,6 +1,6 @@
 # The Coma: Recut
 
-**Title ID:** `010033100691A000` · **Publisher:** Devespresso Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010033100691A000` · **Publisher:** Devespresso Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

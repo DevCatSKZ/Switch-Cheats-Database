@@ -4,6 +4,7 @@
  "publisher": "NCSOFT",
  "released": "20201110",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "13D5BB6D03DC2601",

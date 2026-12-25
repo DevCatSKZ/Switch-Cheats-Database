@@ -1,6 +1,6 @@
 # 熱血硬派くにおくん外伝 リバーシティガールズ2
 
-**Title ID:** `01002E80168F4000` · **Publisher:** アークシステムワークス · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01002E80168F4000` · **Publisher:** アークシステムワークス · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

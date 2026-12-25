@@ -1,6 +1,6 @@
 # The Legend of Heroes: Trails to Azure
 
-**Title ID:** `0100FBE015910000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FBE015910000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

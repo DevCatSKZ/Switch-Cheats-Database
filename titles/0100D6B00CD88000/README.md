@@ -1,6 +1,6 @@
 # YUMENIKKI -DREAM DIARY-
 
-**Title ID:** `0100D6B00CD88000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D6B00CD88000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

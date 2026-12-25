@@ -1,6 +1,6 @@
 # LA-MULANA 2
 
-**Title ID:** `010038000F644000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010038000F644000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

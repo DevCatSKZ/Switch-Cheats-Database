@@ -1,6 +1,6 @@
 # Taxi Chaos
 
-**Title ID:** `0100B76011DAA000` · **Publisher:** Lion Castle · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B76011DAA000` · **Publisher:** Lion Castle · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

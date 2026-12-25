@@ -4,6 +4,7 @@
  "publisher": "SQUARE ENIX",
  "released": "20190430",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "598723C7A3D43935",

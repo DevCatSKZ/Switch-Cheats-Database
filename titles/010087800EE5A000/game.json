@@ -4,6 +4,7 @@
  "publisher": "D-O",
  "released": "20190829",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3F09BBD480EE3646",

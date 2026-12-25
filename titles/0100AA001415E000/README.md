@@ -1,6 +1,6 @@
 # FINAL FANTASY VI
 
-**Title ID:** `0100AA001415E000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA001415E000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

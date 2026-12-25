@@ -1,6 +1,6 @@
 # Pankapu
 
-**Title ID:** `0100635006C32000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100635006C32000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

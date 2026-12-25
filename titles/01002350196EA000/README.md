@@ -1,6 +1,6 @@
 # SHINOBI NON GRATA
 
-**Title ID:** `01002350196EA000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002350196EA000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

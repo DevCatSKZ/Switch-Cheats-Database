@@ -1,6 +1,6 @@
 # The Last Dragon Slayer
 
-**Title ID:** `010000501492E000` · **Publisher:** Ignatios Productions · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010000501492E000` · **Publisher:** Ignatios Productions · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

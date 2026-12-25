@@ -1,6 +1,6 @@
 # DRAGON QUEST VII Reimagined Demo
 
-**Title ID:** `010021701C45E000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010021701C45E000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

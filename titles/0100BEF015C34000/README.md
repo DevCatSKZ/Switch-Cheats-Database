@@ -1,6 +1,6 @@
 # 로맨싱 사가 2
 
-**Title ID:** `0100BEF015C34000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100BEF015C34000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Remothered: Broken Porcelain
 
-**Title ID:** `0100FBD00F5F6000` · **Publisher:** Stormind Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FBD00F5F6000` · **Publisher:** Stormind Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

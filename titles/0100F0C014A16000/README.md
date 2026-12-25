@@ -1,6 +1,6 @@
 # Eternal Radiance
 
-**Title ID:** `0100F0C014A16000` · **Publisher:** Visualnoveler · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F0C014A16000` · **Publisher:** Visualnoveler · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

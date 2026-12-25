@@ -1,6 +1,6 @@
 # Goblin Sword
 
-**Title ID:** `010067C010F88000` · **Publisher:** Gelato Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010067C010F88000` · **Publisher:** Gelato Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

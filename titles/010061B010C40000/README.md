@@ -1,6 +1,6 @@
 # Ittle Dew 2+
 
-**Title ID:** `010061B010C40000` · **Publisher:** Ludosity · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010061B010C40000` · **Publisher:** Ludosity · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

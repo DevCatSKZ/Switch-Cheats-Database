@@ -4,6 +4,7 @@
  "publisher": "Electronic Arts",
  "released": "20210319",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "82051A9C802D0A4C",

@@ -1,6 +1,6 @@
 # Fit Boxing Fist of the North Star -You are already thin- (JP)
 
-**Title ID:** `0100205017398000` · **Publisher:** イマジニア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100205017398000` · **Publisher:** イマジニア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

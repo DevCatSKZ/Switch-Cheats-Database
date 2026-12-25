@@ -4,6 +4,7 @@
  "publisher": "PlayEveryWare",
  "released": "20171019",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F35372F6362E4E05",

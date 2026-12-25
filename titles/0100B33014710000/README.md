@@ -1,6 +1,6 @@
 # Castlevania Advance Collection
 
-**Title ID:** `0100B33014710000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B33014710000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

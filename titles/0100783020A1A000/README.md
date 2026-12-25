@@ -1,6 +1,6 @@
 # Kynseed
 
-**Title ID:** `0100783020A1A000` · **Publisher:** PixelCount Studios · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100783020A1A000` · **Publisher:** PixelCount Studios · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

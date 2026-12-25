@@ -1,6 +1,6 @@
 # Farmagia
 
-**Title ID:** `01002C101E2C4000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01002C101E2C4000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

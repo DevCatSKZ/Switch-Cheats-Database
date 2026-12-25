@@ -4,6 +4,7 @@
  "publisher": "Silver Lining Interactive",
  "released": "20200416",
  "regions": null,
+ "console": "Switch",
  "builds": [
   {
    "id": "C0A75CFE9B9B814A",

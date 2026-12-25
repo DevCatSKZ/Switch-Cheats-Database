@@ -1,6 +1,6 @@
 # SHINOBI: Art of Vengeance DEMO
 
-**Title ID:** `0100F18024020000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F18024020000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

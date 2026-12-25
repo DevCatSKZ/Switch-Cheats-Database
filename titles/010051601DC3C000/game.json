@@ -4,6 +4,7 @@
  "publisher": "Kairosoft",
  "released": "20240307",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "464B55D5B4F1CFA7",

@@ -4,6 +4,7 @@
  "publisher": "ロケットエンジン",
  "released": "20230706",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "69DCBA3B11E93C99",

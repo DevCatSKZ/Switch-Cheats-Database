@@ -4,6 +4,7 @@
  "publisher": "ININ Games",
  "released": "20240509",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0588F26188CFFE0F",

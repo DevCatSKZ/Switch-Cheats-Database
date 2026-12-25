@@ -4,6 +4,7 @@
  "publisher": "New Tales",
  "released": "20260924",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "671DB2118A8BBCB5",

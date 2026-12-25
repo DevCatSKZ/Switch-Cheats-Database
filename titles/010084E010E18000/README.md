@@ -1,6 +1,6 @@
 # NAMCO MUSEUM® ARCHIVES Vol 1
 
-**Title ID:** `010084E010E18000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010084E010E18000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

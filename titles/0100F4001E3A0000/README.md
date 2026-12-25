@@ -1,6 +1,6 @@
 # Ys Memoire: The Oath in Felghana
 
-**Title ID:** `0100F4001E3A0000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100F4001E3A0000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

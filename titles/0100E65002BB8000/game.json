@@ -4,6 +4,7 @@
  "publisher": "ConcernedApe",
  "released": "20171005",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FA3FB8D6C8B648EB",

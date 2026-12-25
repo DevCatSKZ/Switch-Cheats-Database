@@ -1,6 +1,6 @@
 # PATAPON 1+2 REPLAY
 
-**Title ID:** `01006DC020DB8000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006DC020DB8000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

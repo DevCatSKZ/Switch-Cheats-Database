@@ -1,6 +1,6 @@
 # 無双OROCHI２ Ultimate
 
-**Title ID:** `0100153006300000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100153006300000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

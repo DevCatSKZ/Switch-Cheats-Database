@@ -4,6 +4,7 @@
  "publisher": "Guigu Studio",
  "released": "20240131",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2607DB4E41BC7717",

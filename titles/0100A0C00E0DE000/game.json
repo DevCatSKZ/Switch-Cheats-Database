@@ -4,6 +4,7 @@
  "publisher": "Megagon Industries",
  "released": "20200507",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "77DF5278A401D291",

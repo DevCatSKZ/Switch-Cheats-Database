@@ -1,6 +1,6 @@
 # Wargroove 2
 
-**Title ID:** `0100AD401A2F0000` · **Publisher:** Chucklefish · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD401A2F0000` · **Publisher:** Chucklefish · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

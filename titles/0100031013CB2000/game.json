@@ -4,6 +4,7 @@
  "publisher": "Clickteam",
  "released": "20221007",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4BAA9E8369300BC7",

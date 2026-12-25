@@ -1,6 +1,6 @@
 # ＮＡＲＵＴＯ－ナルト－ 疾風伝 ナルティメットストーム４ ROAD TO BORUTO
 
-**Title ID:** `01003F800CF5C000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01003F800CF5C000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

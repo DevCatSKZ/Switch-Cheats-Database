@@ -1,6 +1,6 @@
 # Pikmin™ 3 Deluxe
 
-**Title ID:** `0100F4C009322000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F4C009322000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

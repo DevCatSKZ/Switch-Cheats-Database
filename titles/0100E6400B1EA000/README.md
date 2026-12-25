@@ -1,6 +1,6 @@
 # MONSTER HUNTER GENERATIONS ULTIMATE™ Demo
 
-**Title ID:** `0100E6400B1EA000` · **Publisher:** CAPCOM · **Region:** EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100E6400B1EA000` · **Publisher:** CAPCOM · **Region:** EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

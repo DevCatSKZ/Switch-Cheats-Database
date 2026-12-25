@@ -1,6 +1,6 @@
 # 이스 IX -몬스트룸 녹스-
 
-**Title ID:** `0100798016864000` · **Publisher:** Clouded Leopard Entertainment · **Region:** KR
+**Console:** Nintendo Switch · **Title ID:** `0100798016864000` · **Publisher:** Clouded Leopard Entertainment · **Region:** KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

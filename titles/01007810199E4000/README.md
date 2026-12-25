@@ -1,6 +1,6 @@
 # Age of Heroes: The Beginning
 
-**Title ID:** `01007810199E4000` · **Publisher:** Green Sauce Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007810199E4000` · **Publisher:** Green Sauce Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

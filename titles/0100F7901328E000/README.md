@@ -1,6 +1,6 @@
 # BLUE REFLECTION TIE/帝
 
-**Title ID:** `0100F7901328E000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100F7901328E000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

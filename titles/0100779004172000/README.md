@@ -1,6 +1,6 @@
 # Golf Story
 
-**Title ID:** `0100779004172000` · **Publisher:** Sidebar Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100779004172000` · **Publisher:** Sidebar Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Scrap Riders
 
-**Title ID:** `0100EEA018BAC000` · **Publisher:** Microids · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EEA018BAC000` · **Publisher:** Microids · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

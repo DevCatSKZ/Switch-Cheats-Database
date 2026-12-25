@@ -4,6 +4,7 @@
  "publisher": "Origamihero Games",
  "released": "20230622",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4D60633B989D2E34",

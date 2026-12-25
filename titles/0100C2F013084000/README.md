@@ -1,6 +1,6 @@
 # Descenders(ディセンダーズ)
 
-**Title ID:** `0100C2F013084000` · **Publisher:** Game Source Entertainment · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100C2F013084000` · **Publisher:** Game Source Entertainment · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

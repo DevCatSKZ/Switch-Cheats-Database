@@ -4,6 +4,7 @@
  "publisher": "Netmarble Corporation",
  "released": "20201105",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F6667BA0D144374F",

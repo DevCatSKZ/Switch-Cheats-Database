@@ -4,6 +4,7 @@
  "publisher": "Disney Electronic Content",
  "released": "20191029",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6DACEF3FD1431455",

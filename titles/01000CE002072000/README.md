@@ -1,6 +1,6 @@
 # The LEGO® NINJAGO® Movie Videogame
 
-**Title ID:** `01000CE002072000` · **Publisher:** WB Games · **Region:** AU/EU/HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01000CE002072000` · **Publisher:** WB Games · **Region:** AU/EU/HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

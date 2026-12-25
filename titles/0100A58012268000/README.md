@@ -1,6 +1,6 @@
 # マーセナリーズブレイズ 黎明の双竜
 
-**Title ID:** `0100A58012268000` · **Publisher:** ライドオンジャパン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100A58012268000` · **Publisher:** ライドオンジャパン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

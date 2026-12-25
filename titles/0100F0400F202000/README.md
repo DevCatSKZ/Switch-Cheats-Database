@@ -1,6 +1,6 @@
 # No More Heroes
 
-**Title ID:** `0100F0400F202000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F0400F202000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

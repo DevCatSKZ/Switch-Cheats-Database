@@ -1,6 +1,6 @@
 # 二ノ国 白き聖灰の女王 for Nintendo Switch
 
-**Title ID:** `010032400E700000` · **Publisher:** レベルファイブ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010032400E700000` · **Publisher:** レベルファイブ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

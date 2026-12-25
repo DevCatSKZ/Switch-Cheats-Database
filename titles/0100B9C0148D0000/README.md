@@ -1,6 +1,6 @@
 # Slime Rancher: Plortable Edition
 
-**Title ID:** `0100B9C0148D0000` · **Publisher:** Monomi Park · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B9C0148D0000` · **Publisher:** Monomi Park · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Boulder Dash 30th Anniversary
 
-**Title ID:** `0100DB20107BE000` · **Publisher:** BBG Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DB20107BE000` · **Publisher:** BBG Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

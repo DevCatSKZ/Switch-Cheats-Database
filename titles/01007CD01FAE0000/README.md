@@ -1,6 +1,6 @@
 # BAKERU
 
-**Title ID:** `01007CD01FAE0000` · **Publisher:** Spike Chunsoft · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01007CD01FAE0000` · **Publisher:** Spike Chunsoft · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

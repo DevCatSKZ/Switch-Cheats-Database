@@ -1,6 +1,6 @@
 # ACA NeoGeo: Ghost Pilots
 
-**Title ID:** `01005D700A2F8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01005D700A2F8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

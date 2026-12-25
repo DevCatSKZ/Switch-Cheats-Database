@@ -4,6 +4,7 @@
  "publisher": "Pingle Studio",
  "released": "20250619",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "261B050AA05CF06D",

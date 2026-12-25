@@ -1,6 +1,6 @@
 # R-Type Dimensions EX
 
-**Title ID:** `0100E5400BE64000` · **Publisher:** Tozai Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E5400BE64000` · **Publisher:** Tozai Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

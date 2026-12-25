@@ -1,6 +1,6 @@
 # Minoria
 
-**Title ID:** `0100FAE010864000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FAE010864000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

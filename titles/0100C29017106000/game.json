@@ -4,6 +4,7 @@
  "publisher": "スクウェア・エニックス",
  "released": "20220722",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "74F3CEDA545E5DEE",

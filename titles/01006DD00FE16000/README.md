@@ -1,6 +1,6 @@
 # ウルトラエージ
 
-**Title ID:** `01006DD00FE16000` · **Publisher:** イントラゲームズ · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01006DD00FE16000` · **Publisher:** イントラゲームズ · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

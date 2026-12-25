@@ -1,6 +1,6 @@
 # Spiritfarer
 
-**Title ID:** `0100BD400DC52000` · **Publisher:** Thunder Lotus Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD400DC52000` · **Publisher:** Thunder Lotus Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

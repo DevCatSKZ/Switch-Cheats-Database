@@ -1,6 +1,6 @@
 # Harvest Moon: Light of Hope Special Edition
 
-**Title ID:** `0100766008ADE000` · **Publisher:** Thunderful Games · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100766008ADE000` · **Publisher:** Thunderful Games · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

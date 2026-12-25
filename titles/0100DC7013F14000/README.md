@@ -1,6 +1,6 @@
 # Alfred Hitchcock - Vertigo
 
-**Title ID:** `0100DC7013F14000` · **Publisher:** Microids · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DC7013F14000` · **Publisher:** Microids · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

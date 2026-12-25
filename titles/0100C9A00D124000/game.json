@@ -4,6 +4,7 @@
  "publisher": "VEEWO GAMES",
  "released": "20190321",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FDC133D5EDCC9945",

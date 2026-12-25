@@ -1,6 +1,6 @@
 # Wolfstride
 
-**Title ID:** `0100052012B02000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100052012B02000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

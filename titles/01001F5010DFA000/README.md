@@ -1,6 +1,6 @@
 # Pokémon Legends: Arceus
 
-**Title ID:** `01001F5010DFA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001F5010DFA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

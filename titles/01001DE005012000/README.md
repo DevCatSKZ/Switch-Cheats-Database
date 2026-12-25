@@ -1,6 +1,6 @@
 # Quest of Dungeons
 
-**Title ID:** `01001DE005012000` · **Publisher:** Upfall Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001DE005012000` · **Publisher:** Upfall Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

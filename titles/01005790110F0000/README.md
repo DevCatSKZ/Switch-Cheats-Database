@@ -1,6 +1,6 @@
 # Cobra Kai: The Karate Kid Saga Continues
 
-**Title ID:** `01005790110F0000` · **Publisher:** Game Mill · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01005790110F0000` · **Publisher:** Game Mill · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

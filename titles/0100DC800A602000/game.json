@@ -4,6 +4,7 @@
  "publisher": "Codemasters",
  "released": "20190919",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4264F9050557D760",

@@ -1,6 +1,6 @@
 # 初音ミク Project DIVA MEGA39's
 
-**Title ID:** `0100F3100DA46000` · **Publisher:** セガ · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100F3100DA46000` · **Publisher:** セガ · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

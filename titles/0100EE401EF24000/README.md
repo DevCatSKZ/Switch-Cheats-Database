@@ -1,6 +1,6 @@
 # DAMON and BABY
 
-**Title ID:** `0100EE401EF24000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EE401EF24000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

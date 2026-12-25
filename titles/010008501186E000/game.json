@@ -4,6 +4,7 @@
  "publisher": "Square Enix Europe LTD",
  "released": "20220927",
  "regions": "AU/EU/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "30B812AB1BA3D447",

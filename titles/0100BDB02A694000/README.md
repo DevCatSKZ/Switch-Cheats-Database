@@ -1,6 +1,6 @@
 # Top Down Rally Racing
 
-**Title ID:** `0100BDB02A694000` · **Publisher:** Pix Arts · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BDB02A694000` · **Publisher:** Pix Arts · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

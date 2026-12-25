@@ -1,6 +1,6 @@
 # Neo Sprint
 
-**Title ID:** `0100D5A01BA1A000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D5A01BA1A000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

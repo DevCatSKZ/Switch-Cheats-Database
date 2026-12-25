@@ -1,6 +1,6 @@
 # Colossus Down
 
-**Title ID:** `0100E2F0128B4000` · **Publisher:** Mango Protocol · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E2F0128B4000` · **Publisher:** Mango Protocol · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

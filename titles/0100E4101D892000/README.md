@@ -1,6 +1,6 @@
 # Borzoi Adventure
 
-**Title ID:** `0100E4101D892000` · **Publisher:** Gametry · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4101D892000` · **Publisher:** Gametry · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Ubisoft",
  "released": "20201112",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7B64DBA6FFF3B5DD",

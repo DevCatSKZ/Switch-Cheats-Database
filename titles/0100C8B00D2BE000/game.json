@@ -4,6 +4,7 @@
  "publisher": "Pugstorm",
  "released": "20200716",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3D23184747F25B4D",

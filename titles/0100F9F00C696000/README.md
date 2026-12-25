@@ -1,6 +1,6 @@
 # Crash™ Team Racing Nitro-Fueled
 
-**Title ID:** `0100F9F00C696000` · **Publisher:** Activision · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F9F00C696000` · **Publisher:** Activision · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

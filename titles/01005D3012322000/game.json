@@ -4,6 +4,7 @@
  "publisher": "Digital Game Group",
  "released": "20200612",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C9FE7052AA82234C",

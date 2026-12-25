@@ -1,6 +1,8 @@
 # Shadow Labyrinth
 
-**Title ID:** `0100B4001E0E6000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100B4001E0E6000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

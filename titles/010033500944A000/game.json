@@ -4,6 +4,7 @@
  "publisher": "Phoenixx",
  "released": "20171228",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "CD0578FFC3B7C72E",

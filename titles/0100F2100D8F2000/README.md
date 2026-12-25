@@ -1,6 +1,6 @@
 # Battle Supremacy - Ground Assault
 
-**Title ID:** `0100F2100D8F2000` · **Publisher:** Atypical Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2100D8F2000` · **Publisher:** Atypical Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

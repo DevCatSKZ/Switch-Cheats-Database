@@ -1,6 +1,6 @@
 # Atelier Meruru \~The Apprentice of Arland\~ DX
 
-**Title ID:** `0100ADD00C6FA000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ADD00C6FA000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

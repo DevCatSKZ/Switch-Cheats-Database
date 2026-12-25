@@ -1,6 +1,6 @@
 # WRC 10 The Official Game
 
-**Title ID:** `01003E3014AFE000` · **Publisher:** Nacon · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01003E3014AFE000` · **Publisher:** Nacon · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

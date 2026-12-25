@@ -4,6 +4,7 @@
  "publisher": "Activision",
  "released": "20190903",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D2775FAFCF4835CB",

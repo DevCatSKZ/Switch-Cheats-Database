@@ -1,6 +1,6 @@
 # 僕のヒーローアカデミア One 's Justice2
 
-**Title ID:** `010011100DBF2000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010011100DBF2000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

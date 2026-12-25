@@ -4,6 +4,7 @@
  "publisher": "Conradical Games",
  "released": "20221201",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6991A2E8D58C12D3",

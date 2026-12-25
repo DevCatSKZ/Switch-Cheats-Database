@@ -1,6 +1,6 @@
 # Fable of Fairy Stones:妖精石物語
 
-**Title ID:** `0100E3D0103CE000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E3D0103CE000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

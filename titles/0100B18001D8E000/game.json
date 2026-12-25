@@ -4,6 +4,7 @@
  "publisher": "Tomorrow Corporation",
  "released": "20170316",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4E1AF3B11A41F81C",

@@ -4,6 +4,7 @@
  "publisher": "Gamuzumi",
  "released": "20221021",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0B5A1C4B5B8BA398",

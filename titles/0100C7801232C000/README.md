@@ -1,6 +1,6 @@
 # Alphadia Genesis
 
-**Title ID:** `0100C7801232C000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C7801232C000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

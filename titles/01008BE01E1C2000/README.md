@@ -1,6 +1,6 @@
 # SaGa Emerald Beyond
 
-**Title ID:** `01008BE01E1C2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008BE01E1C2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 30XX
 
-**Title ID:** `010059B017F9E000` · **Publisher:** Batterystaple · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010059B017F9E000` · **Publisher:** Batterystaple · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

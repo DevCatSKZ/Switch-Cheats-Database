@@ -1,6 +1,6 @@
 # Baldo The guardian owls
 
-**Title ID:** `0100A75005E92000` · **Publisher:** Naps Team · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A75005E92000` · **Publisher:** Naps Team · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

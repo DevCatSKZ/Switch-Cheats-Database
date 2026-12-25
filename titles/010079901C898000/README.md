@@ -1,6 +1,6 @@
 # Legacy of Kain™ Soul Reaver 1&2 Remastered
 
-**Title ID:** `010079901C898000` · **Publisher:** Aspyr · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010079901C898000` · **Publisher:** Aspyr · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

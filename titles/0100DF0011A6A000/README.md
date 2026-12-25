@@ -1,6 +1,6 @@
 # Bladed Fury
 
-**Title ID:** `0100DF0011A6A000` · **Publisher:** PM Studios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100DF0011A6A000` · **Publisher:** PM Studios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Ultra Age
 
-**Title ID:** `0100DDB015CDA000` · **Publisher:** DANGEN Entertainment
+**Console:** Nintendo Switch · **Title ID:** `0100DDB015CDA000` · **Publisher:** DANGEN Entertainment
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

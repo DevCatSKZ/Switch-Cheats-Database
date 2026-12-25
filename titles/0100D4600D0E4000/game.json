@@ -4,6 +4,7 @@
  "publisher": "No More Robots",
  "released": "20201106",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DA3378ADC2ECB844",

@@ -1,6 +1,6 @@
 # STORY OF SEASONS: A Wonderful Life
 
-**Title ID:** `01001F0019804000` · **Publisher:** SEGA · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01001F0019804000` · **Publisher:** SEGA · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

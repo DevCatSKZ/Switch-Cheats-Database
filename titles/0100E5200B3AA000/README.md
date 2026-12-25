@@ -1,6 +1,6 @@
 # 勇者ネプテューヌ 世界よ宇宙よ刮目せよ！！ アルティメットＲＰＧ宣言！！
 
-**Title ID:** `0100E5200B3AA000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E5200B3AA000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

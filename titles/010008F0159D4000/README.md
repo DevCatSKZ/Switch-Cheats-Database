@@ -1,6 +1,6 @@
 # The Pale Beyond
 
-**Title ID:** `010008F0159D4000` · **Publisher:** Fellow Traveller · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010008F0159D4000` · **Publisher:** Fellow Traveller · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

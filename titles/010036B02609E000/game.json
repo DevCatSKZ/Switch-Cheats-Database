@@ -4,6 +4,7 @@
  "publisher": "Flying Rat Studio",
  "released": "20260721",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C7E754AB93795877",

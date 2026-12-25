@@ -4,6 +4,7 @@
  "publisher": "Cococucumber",
  "released": "20191210",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0CEC3CF278065941",

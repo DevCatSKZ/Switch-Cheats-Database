@@ -1,6 +1,6 @@
 # Pang Adventures
 
-**Title ID:** `010087300B730000` · **Publisher:** Dotemu · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010087300B730000` · **Publisher:** Dotemu · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Is It Wrong to Try to Pick Up Girls in a Dungeon? Familia Myth Infinite Combate
 
-**Title ID:** `010063E0104BE000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010063E0104BE000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

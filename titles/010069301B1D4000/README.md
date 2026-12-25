@@ -1,6 +1,6 @@
 # Monster Hunter Stories
 
-**Title ID:** `010069301B1D4000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010069301B1D4000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

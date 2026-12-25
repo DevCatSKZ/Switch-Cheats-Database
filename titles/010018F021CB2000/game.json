@@ -4,6 +4,7 @@
  "publisher": "Megabit Publishing",
  "released": "20260827",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9808E5E4055A16A5",

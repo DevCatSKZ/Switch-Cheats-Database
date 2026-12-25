@@ -1,6 +1,6 @@
 # Mad Tower Tycoon
 
-**Title ID:** `0100C5F012A3C000` · **Publisher:** Toplitz Productions · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C5F012A3C000` · **Publisher:** Toplitz Productions · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

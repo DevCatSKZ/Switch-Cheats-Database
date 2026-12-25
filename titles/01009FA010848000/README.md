@@ -1,6 +1,6 @@
 # Rogue Heroes: Ruins of Tasos
 
-**Title ID:** `01009FA010848000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009FA010848000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

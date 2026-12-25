@@ -1,6 +1,6 @@
 # Trifox
 
-**Title ID:** `0100391015642000` · **Publisher:** Glowfish Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100391015642000` · **Publisher:** Glowfish Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

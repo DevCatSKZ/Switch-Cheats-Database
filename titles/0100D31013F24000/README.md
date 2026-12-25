@@ -1,6 +1,6 @@
 # Toon Shooters 2: The Freelancers
 
-**Title ID:** `0100D31013F24000` · **Publisher:** Four Fats · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D31013F24000` · **Publisher:** Four Fats · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

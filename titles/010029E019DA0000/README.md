@@ -1,6 +1,8 @@
 # R-Type Tactics I • II Cosmos
 
-**Title ID:** `010029E019DA0000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010029E019DA0000` · **Publisher:** NIS America · **Region:** AU/EU/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

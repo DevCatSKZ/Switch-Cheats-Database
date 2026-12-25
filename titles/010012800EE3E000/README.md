@@ -1,6 +1,6 @@
 # Tamashii
 
-**Title ID:** `010012800EE3E000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010012800EE3E000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

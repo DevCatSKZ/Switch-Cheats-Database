@@ -4,6 +4,7 @@
  "publisher": "Arc Games",
  "released": "20230322",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F06D8090C0E5E688",

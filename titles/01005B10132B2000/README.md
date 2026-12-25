@@ -1,6 +1,6 @@
 # Double Dragon Neon
 
-**Title ID:** `01005B10132B2000` · **Publisher:** Majesco Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005B10132B2000` · **Publisher:** Majesco Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

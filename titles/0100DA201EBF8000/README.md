@@ -1,6 +1,6 @@
 # Disney Epic Mickey: Rebrushed
 
-**Title ID:** `0100DA201EBF8000` · **Publisher:** THQ Nordic ジャパン · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100DA201EBF8000` · **Publisher:** THQ Nordic ジャパン · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

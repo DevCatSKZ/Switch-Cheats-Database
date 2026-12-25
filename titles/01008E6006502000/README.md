@@ -1,6 +1,6 @@
 # Aegis Defenders
 
-**Title ID:** `01008E6006502000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008E6006502000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

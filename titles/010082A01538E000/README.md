@@ -1,6 +1,6 @@
 # Atelier Sophie 2: The Alchemist of the Mysterious Dream
 
-**Title ID:** `010082A01538E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010082A01538E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

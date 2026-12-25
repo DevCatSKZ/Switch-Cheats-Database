@@ -1,6 +1,6 @@
 # 魔法司書アリアナ ～七英傑の書～
 
-**Title ID:** `01007AD02208A000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007AD02208A000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

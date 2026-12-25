@@ -4,6 +4,7 @@
  "publisher": "neos",
  "released": "20241024",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B6ACB0F1227E5A35",

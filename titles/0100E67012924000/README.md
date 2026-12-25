@@ -1,6 +1,6 @@
 # The Witcher 3: Wild Hunt
 
-**Title ID:** `0100E67012924000` · **Publisher:** CD PROJEKT · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E67012924000` · **Publisher:** CD PROJEKT · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

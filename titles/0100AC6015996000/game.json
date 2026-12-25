@@ -4,6 +4,7 @@
  "publisher": "JUSTDAN",
  "released": "20211014",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9C444C4EAC73544E",

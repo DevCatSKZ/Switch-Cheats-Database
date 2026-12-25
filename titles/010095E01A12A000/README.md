@@ -1,6 +1,6 @@
 # Afterimage
 
-**Title ID:** `010095E01A12A000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010095E01A12A000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

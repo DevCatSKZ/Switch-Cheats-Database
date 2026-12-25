@@ -1,6 +1,6 @@
 # OBAKEIDORO 2: Chase & Seek
 
-**Title ID:** `010044D027C72000` · **Publisher:** FREE STYLE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010044D027C72000` · **Publisher:** FREE STYLE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

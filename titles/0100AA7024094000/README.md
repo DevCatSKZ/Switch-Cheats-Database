@@ -1,6 +1,6 @@
 # MLB® The Show™ 26
 
-**Title ID:** `0100AA7024094000` · **Publisher:** MLBAM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA7024094000` · **Publisher:** MLBAM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

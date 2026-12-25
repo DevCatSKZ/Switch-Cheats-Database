@@ -1,6 +1,6 @@
 # Beekyr Reloaded
 
-**Title ID:** `0100F8900ADC8000` · **Publisher:** Akaoni Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F8900ADC8000` · **Publisher:** Akaoni Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

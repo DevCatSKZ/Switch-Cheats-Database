@@ -1,6 +1,6 @@
 # サムライジャック：時空の戦い
 
-**Title ID:** `010085B0132C6000` · **Publisher:** DMM GAMES · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010085B0132C6000` · **Publisher:** DMM GAMES · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

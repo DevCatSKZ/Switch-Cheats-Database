@@ -4,6 +4,7 @@
  "publisher": "7Levels",
  "released": "20180323",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B6B5C780A08D494D",

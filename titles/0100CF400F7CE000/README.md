@@ -1,6 +1,6 @@
 # 遙かなる時空の中で７
 
-**Title ID:** `0100CF400F7CE000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100CF400F7CE000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

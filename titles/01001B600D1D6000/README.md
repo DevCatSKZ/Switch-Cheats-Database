@@ -1,6 +1,6 @@
 # SWORD ART ONLINE: Hollow Realization Deluxe Edition
 
-**Title ID:** `01001B600D1D6000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01001B600D1D6000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

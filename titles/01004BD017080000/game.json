@@ -4,6 +4,7 @@
  "publisher": "KONAMI",
  "released": "20250306",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A481E5E6A88FDFB7",

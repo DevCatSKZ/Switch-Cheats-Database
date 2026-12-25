@@ -4,6 +4,7 @@
  "publisher": "RAINYFROG",
  "released": "20221201",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1F1363EC8CC83C73",

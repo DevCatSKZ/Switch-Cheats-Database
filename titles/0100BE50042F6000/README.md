@@ -1,6 +1,6 @@
 # Yono and the Celestial Elephants
 
-**Title ID:** `0100BE50042F6000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BE50042F6000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

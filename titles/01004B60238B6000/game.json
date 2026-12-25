@@ -4,6 +4,7 @@
  "publisher": "Gloomsoft",
  "released": "20261022",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F72DFF014D37DF0A",

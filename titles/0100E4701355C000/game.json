@@ -4,6 +4,7 @@
  "publisher": "Grimorio of Games",
  "released": "20210128",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8486D9D7E525D331",

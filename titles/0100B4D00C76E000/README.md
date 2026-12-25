@@ -1,6 +1,6 @@
 # JUMANJI: The Video Game
 
-**Title ID:** `0100B4D00C76E000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B4D00C76E000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

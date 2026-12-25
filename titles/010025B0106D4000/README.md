@@ -1,6 +1,6 @@
 # Zombie Army Trilogy
 
-**Title ID:** `010025B0106D4000` · **Publisher:** RebellionInteract
+**Console:** Nintendo Switch · **Title ID:** `010025B0106D4000` · **Publisher:** RebellionInteract
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Alchemy Games",
  "released": "20260304",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9828F98CD07D69F0",

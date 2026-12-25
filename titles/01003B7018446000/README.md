@@ -1,6 +1,6 @@
 # Itorah
 
-**Title ID:** `01003B7018446000` · **Publisher:** Assemble Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003B7018446000` · **Publisher:** Assemble Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

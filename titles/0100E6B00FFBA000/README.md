@@ -1,6 +1,6 @@
 # King Lucas
 
-**Title ID:** `0100E6B00FFBA000` · **Publisher:** Hidden Trap · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E6B00FFBA000` · **Publisher:** Hidden Trap · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Reef Entertainment",
  "released": "20211001",
  "regions": "EU",
+ "console": "Switch",
  "builds": [
   {
    "id": "FBE4C2EAE551F40A",

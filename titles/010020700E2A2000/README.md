@@ -1,6 +1,6 @@
 # Disaster Report 4: Summer Memories
 
-**Title ID:** `010020700E2A2000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010020700E2A2000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

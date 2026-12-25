@@ -1,6 +1,6 @@
 # GYLT
 
-**Title ID:** `0100AC601DCA8000` · **Publisher:** TEQUILAWORKS · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AC601DCA8000` · **Publisher:** TEQUILAWORKS · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

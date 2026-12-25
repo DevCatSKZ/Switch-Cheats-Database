@@ -1,6 +1,6 @@
 # HAUNTED: Halloween '86
 
-**Title ID:** `010085500F6B6000` · **Publisher:** Mega Cat Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010085500F6B6000` · **Publisher:** Mega Cat Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

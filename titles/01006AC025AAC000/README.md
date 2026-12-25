@@ -1,6 +1,6 @@
 # Marsupilami 2 Salsa Palombia
 
-**Title ID:** `01006AC025AAC000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006AC025AAC000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

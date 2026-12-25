@@ -1,6 +1,6 @@
 # Nova Lands
 
-**Title ID:** `01004AA01A6BA000` · **Publisher:** HYPETRAIN DIGITAL · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004AA01A6BA000` · **Publisher:** HYPETRAIN DIGITAL · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

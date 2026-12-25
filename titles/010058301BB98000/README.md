@@ -1,6 +1,6 @@
 # Tales of Xillia Remastered
 
-**Title ID:** `010058301BB98000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010058301BB98000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # MELTY BLOOD: TYPE LUMINA
 
-**Title ID:** `01001E30126A0000` · **Publisher:** Lasengle · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001E30126A0000` · **Publisher:** Lasengle · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

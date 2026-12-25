@@ -1,6 +1,6 @@
 # Nordic Ashes: The Complete Saga
 
-**Title ID:** `0100F2501DEB0000` · **Publisher:** Noxfall Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2501DEB0000` · **Publisher:** Noxfall Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

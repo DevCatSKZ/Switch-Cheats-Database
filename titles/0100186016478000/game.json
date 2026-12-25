@@ -4,6 +4,7 @@
  "publisher": "Crispy Creative",
  "released": "20231205",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B08B1EE28040E95A",

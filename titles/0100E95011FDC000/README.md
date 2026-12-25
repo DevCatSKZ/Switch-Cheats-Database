@@ -1,6 +1,6 @@
 # Aircraft Evolution
 
-**Title ID:** `0100E95011FDC000` · **Publisher:** Sometimes You · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100E95011FDC000` · **Publisher:** Sometimes You · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

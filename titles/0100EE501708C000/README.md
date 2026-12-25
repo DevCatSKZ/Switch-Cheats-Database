@@ -1,6 +1,6 @@
 # ラジルギ２
 
-**Title ID:** `0100EE501708C000` · **Publisher:** BEEP · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100EE501708C000` · **Publisher:** BEEP · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Hunting Simulator
 
-**Title ID:** `0100C460040EA000` · **Publisher:** Nacon · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C460040EA000` · **Publisher:** Nacon · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

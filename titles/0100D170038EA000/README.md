@@ -1,6 +1,6 @@
 # ACA NeoGeo: Sengoku
 
-**Title ID:** `0100D170038EA000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D170038EA000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

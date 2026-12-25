@@ -1,6 +1,6 @@
 # Cavern of Dreams
 
-**Title ID:** `0100B5101DA3E000` · **Publisher:** Super Rare Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B5101DA3E000` · **Publisher:** Super Rare Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

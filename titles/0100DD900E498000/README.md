@@ -1,6 +1,6 @@
 # DOUBLE DRAGON Ⅱ: The Revenge
 
-**Title ID:** `0100DD900E498000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100DD900E498000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

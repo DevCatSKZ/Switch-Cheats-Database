@@ -4,6 +4,7 @@
  "publisher": "Humble Hearts",
  "released": "20180910",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E962BE62E05DDE43",

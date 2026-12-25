@@ -4,6 +4,7 @@
  "publisher": "Lasengle",
  "released": "20210930",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "030E8ED4B6ECD104",

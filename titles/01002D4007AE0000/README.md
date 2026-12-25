@@ -1,6 +1,6 @@
 # Mega Man Legacy Collection
 
-**Title ID:** `01002D4007AE0000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002D4007AE0000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

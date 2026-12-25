@@ -1,6 +1,6 @@
 # Dwarf Journey
 
-**Title ID:** `01009E8013FCE000` · **Publisher:** Orube Game Studio · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009E8013FCE000` · **Publisher:** Orube Game Studio · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

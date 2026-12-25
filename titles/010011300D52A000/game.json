@@ -4,6 +4,7 @@
  "publisher": "Black Sun Game Publishing",
  "released": "20190227",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2CA718653E59A64B",

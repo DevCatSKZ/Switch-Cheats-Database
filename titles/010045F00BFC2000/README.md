@@ -1,6 +1,6 @@
 # GIGA WRECKER ALT.
 
-**Title ID:** `010045F00BFC2000` · **Publisher:** Thunderful Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010045F00BFC2000` · **Publisher:** Thunderful Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

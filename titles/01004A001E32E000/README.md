@@ -1,6 +1,6 @@
 # S.T.A.L.K.E.R.: Shadow Of Chornobyl
 
-**Title ID:** `01004A001E32E000` · **Publisher:** GSC Game World · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004A001E32E000` · **Publisher:** GSC Game World · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

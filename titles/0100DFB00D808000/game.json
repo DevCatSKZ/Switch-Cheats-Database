@@ -4,6 +4,7 @@
  "publisher": "Onion Games",
  "released": "20190627",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "29410CA2711A4145",

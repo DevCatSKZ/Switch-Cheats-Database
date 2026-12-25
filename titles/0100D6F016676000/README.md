@@ -1,6 +1,6 @@
 # Seven Pirates H
 
-**Title ID:** `0100D6F016676000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100D6F016676000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

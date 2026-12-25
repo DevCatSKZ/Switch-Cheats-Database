@@ -4,6 +4,7 @@
  "publisher": "PM Studios",
  "released": "20230331",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0DF84BFE1556A443",

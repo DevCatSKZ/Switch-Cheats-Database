@@ -1,6 +1,6 @@
 # Turbo Kid
 
-**Title ID:** `010094001DB1C000` · **Publisher:** Outerminds · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010094001DB1C000` · **Publisher:** Outerminds · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

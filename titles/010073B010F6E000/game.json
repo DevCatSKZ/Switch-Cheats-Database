@@ -4,6 +4,7 @@
  "publisher": "Graffiti Games",
  "released": "20210204",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B4294CC08D3D1358",

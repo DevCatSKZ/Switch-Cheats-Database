@@ -1,6 +1,6 @@
 # スナックワールド トレジャラーズ ゴールド
 
-**Title ID:** `010072B007418000` · **Publisher:** レベルファイブ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010072B007418000` · **Publisher:** レベルファイブ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

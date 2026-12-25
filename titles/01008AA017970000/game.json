@@ -4,6 +4,7 @@
  "publisher": "MAXIMUM ENT FRANCE",
  "released": "20220421",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "735DD6F91756FC48",

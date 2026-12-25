@@ -1,6 +1,6 @@
 # GONNER2
 
-**Title ID:** `0100EA70127F2000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100EA70127F2000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "PD Design Studio",
  "released": "20190314",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3663A5C4E19B5840",

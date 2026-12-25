@@ -1,6 +1,6 @@
 # Ys Memoire: Revelations in Celceta
 
-**Title ID:** `01006E0022D04000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01006E0022D04000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

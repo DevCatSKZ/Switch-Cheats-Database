@@ -4,6 +4,7 @@
  "publisher": "FiveAcesPublishing",
  "released": "20190131",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "878C20B66512E926",

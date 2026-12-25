@@ -1,6 +1,6 @@
 # Earthion
 
-**Title ID:** `01000F7022FE0000` · **Publisher:** SUPERDELUXE GAMES · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01000F7022FE0000` · **Publisher:** SUPERDELUXE GAMES · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

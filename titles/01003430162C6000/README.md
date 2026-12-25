@@ -1,6 +1,6 @@
 # Dyna Bomb 2
 
-**Title ID:** `01003430162C6000` · **Publisher:** 7 Raven Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003430162C6000` · **Publisher:** 7 Raven Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

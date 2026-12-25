@@ -1,6 +1,6 @@
 # Glittering Sword
 
-**Title ID:** `0100230013D0C000` · **Publisher:** ESDigital Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100230013D0C000` · **Publisher:** ESDigital Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

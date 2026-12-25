@@ -4,6 +4,7 @@
  "publisher": "Rainmaker Productions",
  "released": "20240530",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5F8D2CB5B7509C11",

@@ -1,6 +1,6 @@
 # Little Big Adventure - Twinsen's Quest
 
-**Title ID:** `0100BB901FA12000` · **Publisher:** Microids · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BB901FA12000` · **Publisher:** Microids · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

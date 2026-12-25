@@ -1,6 +1,6 @@
 # Tomodachi Life: Living the Dream
 
-**Title ID:** `010051F0207B2000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010051F0207B2000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

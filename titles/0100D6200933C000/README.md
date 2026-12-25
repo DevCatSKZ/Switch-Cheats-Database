@@ -1,6 +1,6 @@
 # Nickelodeon Kart Racers
 
-**Title ID:** `0100D6200933C000` · **Publisher:** Game Mill · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100D6200933C000` · **Publisher:** Game Mill · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

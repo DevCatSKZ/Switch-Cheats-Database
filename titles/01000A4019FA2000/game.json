@@ -4,6 +4,7 @@
  "publisher": "Double Dagger Studio",
  "released": "20240509",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0AC3416B1906BE85",

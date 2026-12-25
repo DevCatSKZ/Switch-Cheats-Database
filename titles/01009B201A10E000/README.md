@@ -1,6 +1,6 @@
 # Caverns of Mars: Recharged
 
-**Title ID:** `01009B201A10E000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009B201A10E000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

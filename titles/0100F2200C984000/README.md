@@ -1,6 +1,6 @@
 # Mortal Kombat 11
 
-**Title ID:** `0100F2200C984000` · **Publisher:** WB Games · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2200C984000` · **Publisher:** WB Games · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # HOT WHEELS UNLEASHED™
 
-**Title ID:** `0100AA60136D2000` · **Publisher:** Milestone · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA60136D2000` · **Publisher:** Milestone · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

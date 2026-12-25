@@ -1,6 +1,6 @@
 # Phantom Brave: The Lost Hero
 
-**Title ID:** `01000AE01E316000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000AE01E316000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

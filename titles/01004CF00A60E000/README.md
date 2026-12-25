@@ -1,6 +1,6 @@
 # Super Saurio Fly
 
-**Title ID:** `01004CF00A60E000` · **Publisher:** FraxelGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004CF00A60E000` · **Publisher:** FraxelGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

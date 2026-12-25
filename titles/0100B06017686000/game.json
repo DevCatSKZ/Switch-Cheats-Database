@@ -4,6 +4,7 @@
  "publisher": "NEOWIZ",
  "released": "20220427",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "80A6528448378AAB",

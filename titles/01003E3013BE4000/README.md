@@ -1,6 +1,6 @@
 # Myastere -Ruins of Deazniff-
 
-**Title ID:** `01003E3013BE4000` · **Publisher:** DIGIMERCE · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01003E3013BE4000` · **Publisher:** DIGIMERCE · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

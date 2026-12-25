@@ -4,6 +4,7 @@
  "publisher": "MLBAM",
  "released": "20260317",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BFAFD5923550BB52",

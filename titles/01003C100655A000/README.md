@@ -1,6 +1,6 @@
 # Azure Striker GUNVOLT: STRIKER PACK
 
-**Title ID:** `01003C100655A000` · **Publisher:** Inti Creates · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003C100655A000` · **Publisher:** Inti Creates · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

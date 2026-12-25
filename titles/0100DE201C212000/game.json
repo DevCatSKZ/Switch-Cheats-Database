@@ -4,6 +4,7 @@
  "publisher": "Angry Mob Games",
  "released": "20240801",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F5DD6A75968AF2F1",

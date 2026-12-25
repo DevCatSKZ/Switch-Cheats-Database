@@ -1,6 +1,6 @@
 # Zumba - Treasure of the Marble Sea
 
-**Title ID:** `01006AB023FAC000` · **Publisher:** EpiXR Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006AB023FAC000` · **Publisher:** EpiXR Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

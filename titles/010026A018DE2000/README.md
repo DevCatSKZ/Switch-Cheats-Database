@@ -1,6 +1,6 @@
 # BIOMORPH
 
-**Title ID:** `010026A018DE2000` · **Publisher:** Lucid Dreams Studio · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010026A018DE2000` · **Publisher:** Lucid Dreams Studio · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

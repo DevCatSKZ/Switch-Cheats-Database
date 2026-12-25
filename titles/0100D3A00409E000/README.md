@@ -1,6 +1,6 @@
 # LEGO® Marvel Super Heroes 2
 
-**Title ID:** `0100D3A00409E000` · **Publisher:** WB Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100D3A00409E000` · **Publisher:** WB Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

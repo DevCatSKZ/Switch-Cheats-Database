@@ -1,6 +1,6 @@
 # The Hong Kong Massacre
 
-**Title ID:** `0100EA9016A3C000` · **Publisher:** SOFT SOURCE · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100EA9016A3C000` · **Publisher:** SOFT SOURCE · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

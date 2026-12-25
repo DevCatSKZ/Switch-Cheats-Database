@@ -4,6 +4,7 @@
  "publisher": "Wube Software",
  "released": "20221028",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0F97D8856CEA9876",

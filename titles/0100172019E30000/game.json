@@ -4,6 +4,7 @@
  "publisher": "BluSped Studio",
  "released": "20230706",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4A9EDFE956105B58",

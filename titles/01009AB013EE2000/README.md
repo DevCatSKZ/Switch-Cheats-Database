@@ -1,6 +1,6 @@
 # BloodRayne Betrayal: Fresh Bites
 
-**Title ID:** `01009AB013EE2000` · **Publisher:** Ziggurat · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009AB013EE2000` · **Publisher:** Ziggurat · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Shovel Knight: King of Cards
 
-**Title ID:** `01008B20022AA000` · **Publisher:** Yacht Club Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008B20022AA000` · **Publisher:** Yacht Club Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

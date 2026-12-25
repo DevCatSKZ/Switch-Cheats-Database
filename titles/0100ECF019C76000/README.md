@@ -1,6 +1,6 @@
 # Magin: The Rat Project
 
-**Title ID:** `0100ECF019C76000` · **Publisher:** Daedalic Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100ECF019C76000` · **Publisher:** Daedalic Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

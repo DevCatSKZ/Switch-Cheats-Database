@@ -1,6 +1,6 @@
 # Spinny's Journey
 
-**Title ID:** `01001E40136FE000` · **Publisher:** Thunder Sparrow · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001E40136FE000` · **Publisher:** Thunder Sparrow · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

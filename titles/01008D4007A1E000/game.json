@@ -4,6 +4,7 @@
  "publisher": "Red Barrels",
  "released": "20180227",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C3D46BB3C7059DB1",

@@ -1,6 +1,6 @@
 # Sonic Colors: Ultimate
 
-**Title ID:** `010040E0116B8000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010040E0116B8000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

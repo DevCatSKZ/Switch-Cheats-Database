@@ -1,6 +1,6 @@
 # クエストオブダンジョンズ
 
-**Title ID:** `0100CBA005160000` · **Publisher:** フライハイワークス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100CBA005160000` · **Publisher:** フライハイワークス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

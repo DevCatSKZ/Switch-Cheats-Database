@@ -1,6 +1,6 @@
 # Death Kid
 
-**Title ID:** `0100F34023938000` · **Publisher:** Take IT Studio! · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F34023938000` · **Publisher:** Take IT Studio! · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Soedesco",
  "released": "20220930",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2780AB82FEC4CF0D",

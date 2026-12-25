@@ -1,6 +1,6 @@
 # ACE COMBAT™7: SKIES UNKNOWN DELUXE EDITION
 
-**Title ID:** `010039301B7E0000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010039301B7E0000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

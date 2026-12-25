@@ -1,6 +1,6 @@
 # Romancing SaGa 3
 
-**Title ID:** `0100D0400D27A000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D0400D27A000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

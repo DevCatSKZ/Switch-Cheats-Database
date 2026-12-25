@@ -1,6 +1,6 @@
 # Voidwrought
 
-**Title ID:** `0100DAE01E9C6000` · **Publisher:** Kwalee · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DAE01E9C6000` · **Publisher:** Kwalee · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

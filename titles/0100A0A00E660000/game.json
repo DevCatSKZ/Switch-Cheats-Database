@@ -4,6 +4,7 @@
  "publisher": "Four Fats",
  "released": "20200106",
  "regions": "AU/EU/HK/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F6168D6C148C8949",

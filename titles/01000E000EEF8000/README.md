@@ -1,6 +1,6 @@
 # Aldred Knight
 
-**Title ID:** `01000E000EEF8000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000E000EEF8000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

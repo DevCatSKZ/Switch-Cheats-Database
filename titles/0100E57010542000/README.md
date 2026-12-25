@@ -1,6 +1,6 @@
 # 英雄伝説 閃の軌跡Ⅲ
 
-**Title ID:** `0100E57010542000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E57010542000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

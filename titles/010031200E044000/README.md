@@ -1,6 +1,6 @@
 # Two Point Hospital™
 
-**Title ID:** `010031200E044000` · **Publisher:** SEGA · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010031200E044000` · **Publisher:** SEGA · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

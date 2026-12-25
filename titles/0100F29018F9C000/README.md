@@ -1,6 +1,6 @@
 # Hatchwell
 
-**Title ID:** `0100F29018F9C000` · **Publisher:** Adrian Corpuz · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F29018F9C000` · **Publisher:** Adrian Corpuz · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

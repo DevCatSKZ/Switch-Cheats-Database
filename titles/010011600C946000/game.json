@@ -4,6 +4,7 @@
  "publisher": "Grasshopper Manufacture",
  "released": "20190118",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EF72A4B5BF1973F3",

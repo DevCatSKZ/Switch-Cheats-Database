@@ -1,6 +1,6 @@
 # Cookie Cutter
 
-**Title ID:** `0100F2F019EB8000` · **Publisher:** Rogue Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2F019EB8000` · **Publisher:** Rogue Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

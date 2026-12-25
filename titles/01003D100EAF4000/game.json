@@ -4,6 +4,7 @@
  "publisher": "MoonGlass",
  "released": "20191031",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "56B2E6241792D94E",

@@ -1,6 +1,6 @@
 # ドラゴンクエスト トレジャーズ 蒼き瞳と大空の羅針盤
 
-**Title ID:** `0100217014266000` · **Publisher:** スクウェア・エニックス · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100217014266000` · **Publisher:** スクウェア・エニックス · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

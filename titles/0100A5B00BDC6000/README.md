@@ -1,6 +1,6 @@
 # FINAL FANTASY VII
 
-**Title ID:** `0100A5B00BDC6000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A5B00BDC6000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

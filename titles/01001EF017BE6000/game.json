@@ -4,6 +4,7 @@
  "publisher": "マーベラス",
  "released": "20230302",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "D446B00CFA1EED5B",

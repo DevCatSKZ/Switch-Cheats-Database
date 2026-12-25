@@ -1,6 +1,6 @@
 # Exit the Gungeon
 
-**Title ID:** `0100DD30110CC000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DD30110CC000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

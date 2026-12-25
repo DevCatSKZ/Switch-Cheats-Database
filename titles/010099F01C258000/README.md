@@ -1,6 +1,6 @@
 # The Legend of Legacy HD Remastered
 
-**Title ID:** `010099F01C258000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010099F01C258000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

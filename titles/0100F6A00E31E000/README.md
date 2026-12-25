@@ -1,6 +1,6 @@
 # 侍道外伝 KATANAKAMI
 
-**Title ID:** `0100F6A00E31E000` · **Publisher:** スパイク・チュンソフト · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100F6A00E31E000` · **Publisher:** スパイク・チュンソフト · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

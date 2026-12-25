@@ -1,6 +1,6 @@
 # CRYMACHINA
 
-**Title ID:** `010055B01AA08000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010055B01AA08000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

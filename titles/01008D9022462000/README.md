@@ -1,6 +1,6 @@
 # The Rogue Prince of Persia
 
-**Title ID:** `01008D9022462000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008D9022462000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

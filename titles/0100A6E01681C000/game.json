@@ -4,6 +4,7 @@
  "publisher": "24Frame",
  "released": "20230308",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C4E99A309F64124E",

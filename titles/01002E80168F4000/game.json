@@ -4,6 +4,7 @@
  "publisher": "アークシステムワークス",
  "released": "20221201",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "EBDE14682B70A042",

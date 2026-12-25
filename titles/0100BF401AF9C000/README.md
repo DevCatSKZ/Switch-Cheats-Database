@@ -1,6 +1,6 @@
 # 御伽活劇 豆狸のバケル ～オラクル祭太郎の祭難！！～
 
-**Title ID:** `0100BF401AF9C000` · **Publisher:** グッド・フィール · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100BF401AF9C000` · **Publisher:** グッド・フィール · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

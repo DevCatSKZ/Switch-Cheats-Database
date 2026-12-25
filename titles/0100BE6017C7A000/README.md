@@ -1,6 +1,6 @@
 # Akai Katana Shin (JP)
 
-**Title ID:** `0100BE6017C7A000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BE6017C7A000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

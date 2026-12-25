@@ -1,6 +1,6 @@
 # Arcade Archives TIME PILOT '84
 
-**Title ID:** `01003200144CA000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01003200144CA000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

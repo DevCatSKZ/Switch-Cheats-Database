@@ -1,6 +1,6 @@
 # 妖怪ウォッチ1 for Nintendo Switch
 
-**Title ID:** `0100C0000CEEA000` · **Publisher:** レベルファイブ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100C0000CEEA000` · **Publisher:** レベルファイブ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

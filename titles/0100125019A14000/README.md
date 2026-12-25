@@ -1,6 +1,6 @@
 # Have a Nice Death
 
-**Title ID:** `0100125019A14000` · **Publisher:** Arc Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100125019A14000` · **Publisher:** Arc Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

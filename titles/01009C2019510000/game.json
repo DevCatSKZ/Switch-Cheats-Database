@@ -4,6 +4,7 @@
  "publisher": "Plug In Digital",
  "released": "20230607",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "60185E241E995EC1",

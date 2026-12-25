@@ -1,6 +1,6 @@
 # Kill The Crows
 
-**Title ID:** `01008D201F4E4000` · **Publisher:** 5minlab · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008D201F4E4000` · **Publisher:** 5minlab · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

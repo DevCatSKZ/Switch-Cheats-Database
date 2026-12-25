@@ -4,6 +4,7 @@
  "publisher": "10:10 Games",
  "released": "20241206",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F0787926C4CFF8F1",

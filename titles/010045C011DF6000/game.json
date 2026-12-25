@@ -4,6 +4,7 @@
  "publisher": "Ivan Panasenko",
  "released": "20200917",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "768520E5EB082918",

@@ -1,6 +1,6 @@
 # Farmagia
 
-**Title ID:** `010037C01E2A2000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010037C01E2A2000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # FUSER™
 
-**Title ID:** `0100E1F013674000` · **Publisher:** NCSOFT · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E1F013674000` · **Publisher:** NCSOFT · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,8 @@
 # Subnautica
 
-**Title ID:** `0100429011144000` · **Publisher:** Unknown Worlds Entertainment · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100429011144000` · **Publisher:** Unknown Worlds Entertainment · **Region:** AU/EU/JP/KR/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

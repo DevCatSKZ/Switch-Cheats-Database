@@ -1,6 +1,6 @@
 # Fuga: Melodies of Steel
 
-**Title ID:** `01000130120EE000` · **Publisher:** CyberConnect2 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000130120EE000` · **Publisher:** CyberConnect2 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

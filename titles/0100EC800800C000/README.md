@@ -1,6 +1,6 @@
 # NARUTO SHIPPUDEN: Ultimate Ninja Storm Trilogy
 
-**Title ID:** `0100EC800800C000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EC800800C000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

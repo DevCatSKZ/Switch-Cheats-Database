@@ -1,6 +1,6 @@
 # Inscryption
 
-**Title ID:** `010027F017B12000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010027F017B12000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

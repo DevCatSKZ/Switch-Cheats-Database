@@ -1,6 +1,6 @@
 # Nine Sols
 
-**Title ID:** `0100D810170D0000` · **Publisher:** RED CANDLE GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D810170D0000` · **Publisher:** RED CANDLE GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

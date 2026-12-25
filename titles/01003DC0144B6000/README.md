@@ -1,6 +1,6 @@
 # Outer Wilds
 
-**Title ID:** `01003DC0144B6000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003DC0144B6000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

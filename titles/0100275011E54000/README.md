@@ -1,6 +1,6 @@
 # G-MODEアーカイブス06 史上最強 宮本ジュリア
 
-**Title ID:** `0100275011E54000` · **Publisher:** ジー・モード · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100275011E54000` · **Publisher:** ジー・モード · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

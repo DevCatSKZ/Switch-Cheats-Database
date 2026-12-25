@@ -1,6 +1,6 @@
 # Moon Hunters
 
-**Title ID:** `01004FD00382A000` · **Publisher:** Kitfox Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004FD00382A000` · **Publisher:** Kitfox Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # MOBILE SUIT GUNDAM SEED BATTLE DESTINY REMASTERED
 
-**Title ID:** `010093C01F256000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010093C01F256000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

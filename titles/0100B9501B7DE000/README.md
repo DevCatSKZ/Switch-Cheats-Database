@@ -1,6 +1,6 @@
 # Luna & Monsters Tower Defense -The deprived magical kingdom-
 
-**Title ID:** `0100B9501B7DE000` · **Publisher:** Luna's Tail Creative · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B9501B7DE000` · **Publisher:** Luna's Tail Creative · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

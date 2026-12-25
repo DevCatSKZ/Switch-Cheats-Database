@@ -4,6 +4,7 @@
  "publisher": "Ravenage Games",
  "released": "20240725",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8AF36A929664A94D",

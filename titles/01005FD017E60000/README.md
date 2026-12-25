@@ -1,6 +1,6 @@
 # Warhammer 40,000: Boltgun
 
-**Title ID:** `01005FD017E60000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005FD017E60000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # GODS Remastered
 
-**Title ID:** `0100BAA00AE16000` · **Publisher:** Robot Riot · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BAA00AE16000` · **Publisher:** Robot Riot · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

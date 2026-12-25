@@ -1,6 +1,6 @@
 # 残月の鎖宮 -Labyrinth of Zangetsu-
 
-**Title ID:** `010040A014F54000` · **Publisher:** アクワイア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010040A014F54000` · **Publisher:** アクワイア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

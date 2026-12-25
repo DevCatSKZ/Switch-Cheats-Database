@@ -4,6 +4,7 @@
  "publisher": "Rockstar Games (fan port)",
  "released": "20021029",
  "regions": "Homebrew",
+ "console": "Switch",
  "builds": [
   {
    "id": "56E7B8F33024D194",

@@ -1,6 +1,6 @@
 # The Legend of Heroes: Trails of Cold Steel III
 
-**Title ID:** `01005420101DA000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005420101DA000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

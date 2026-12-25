@@ -1,6 +1,6 @@
 # NBA 2K23
 
-**Title ID:** `0100ACA017E4E000` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100ACA017E4E000` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

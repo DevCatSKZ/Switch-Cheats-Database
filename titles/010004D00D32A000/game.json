@@ -4,6 +4,7 @@
  "publisher": "Game Mill",
  "released": "20191015",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ECA39AD294492A40",

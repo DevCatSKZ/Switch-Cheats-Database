@@ -1,6 +1,6 @@
 # Gryphon Knight Epic: Definitive Edition
 
-**Title ID:** `0100A16011872000` · **Publisher:** Cyber Rhino Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A16011872000` · **Publisher:** Cyber Rhino Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

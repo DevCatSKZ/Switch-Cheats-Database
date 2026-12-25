@@ -1,6 +1,6 @@
 # モンスターハンターライズ
 
-**Title ID:** `01000EE01724C000` · **Publisher:** カプコン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01000EE01724C000` · **Publisher:** カプコン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

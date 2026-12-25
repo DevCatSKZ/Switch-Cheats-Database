@@ -1,6 +1,6 @@
 # HEROINE ANTHEM ZERO episode 1
 
-**Title ID:** `01001B70080F0000` · **Publisher:** Winking · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001B70080F0000` · **Publisher:** Winking · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

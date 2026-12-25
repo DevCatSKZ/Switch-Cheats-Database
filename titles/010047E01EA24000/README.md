@@ -1,6 +1,6 @@
 # Star Overdrive
 
-**Title ID:** `010047E01EA24000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010047E01EA24000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

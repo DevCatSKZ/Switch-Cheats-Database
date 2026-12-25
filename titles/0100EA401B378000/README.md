@@ -1,6 +1,6 @@
 # 天使のプレゼント マール王国物語
 
-**Title ID:** `0100EA401B378000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100EA401B378000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

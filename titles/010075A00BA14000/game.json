@@ -4,6 +4,7 @@
  "publisher": "RebellionInteract",
  "released": "20191001",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6888027D61CF603D",

@@ -4,6 +4,7 @@
  "publisher": "Kongregate",
  "released": "20191126",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "324EB3403DD14441",

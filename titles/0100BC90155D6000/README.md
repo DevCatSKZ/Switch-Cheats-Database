@@ -1,6 +1,6 @@
 # Armed Emeth
 
-**Title ID:** `0100BC90155D6000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BC90155D6000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Hidden Achievement",
  "released": "20201020",
  "regions": "AU/EU/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "923A91015F81B947",

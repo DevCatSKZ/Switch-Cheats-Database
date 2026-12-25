@@ -4,6 +4,7 @@
  "publisher": "Idea Factory",
  "released": "20220419",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FB827BF029E0778A",

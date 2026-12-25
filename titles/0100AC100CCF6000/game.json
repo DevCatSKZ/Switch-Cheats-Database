@@ -4,6 +4,7 @@
  "publisher": "PolarityFlow,",
  "released": "20190815",
  "regions": "AU/EU/HK/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2AD1DB30685B030E",

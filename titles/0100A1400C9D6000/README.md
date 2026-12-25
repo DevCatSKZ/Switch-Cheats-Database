@@ -1,6 +1,6 @@
 # デーモンクリスタル
 
-**Title ID:** `0100A1400C9D6000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100A1400C9D6000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

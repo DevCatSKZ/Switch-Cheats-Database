@@ -1,6 +1,6 @@
 # Asterix & Obelix XXXL : The Ram From Hibernia
 
-**Title ID:** `01001F3018880000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001F3018880000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

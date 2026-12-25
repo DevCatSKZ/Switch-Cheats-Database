@@ -4,6 +4,7 @@
  "publisher": "GaijinDistribution",
  "released": "20190514",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AACC3E192951142C",

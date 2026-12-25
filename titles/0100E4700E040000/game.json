@@ -4,6 +4,7 @@
  "publisher": "YFC games",
  "released": "20190530",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0DBA20EEDD60D347",

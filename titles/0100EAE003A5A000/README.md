@@ -1,6 +1,6 @@
 # ファイアーエムブレム無双
 
-**Title ID:** `0100EAE003A5A000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100EAE003A5A000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

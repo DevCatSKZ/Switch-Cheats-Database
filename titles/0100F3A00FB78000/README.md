@@ -1,6 +1,6 @@
 # Mononoke Slashdown
 
-**Title ID:** `0100F3A00FB78000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F3A00FB78000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

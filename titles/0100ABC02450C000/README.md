@@ -1,6 +1,6 @@
 # BEFORE I GO
 
-**Title ID:** `0100ABC02450C000` · **Publisher:** J's Labratory · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100ABC02450C000` · **Publisher:** J's Labratory · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

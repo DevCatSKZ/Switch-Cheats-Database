@@ -1,6 +1,6 @@
 # DEAD OR SCHOOL
 
-**Title ID:** `0100E7100C52C000` · **Publisher:** ナナフシ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E7100C52C000` · **Publisher:** ナナフシ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

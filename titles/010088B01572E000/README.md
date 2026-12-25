@@ -1,6 +1,6 @@
 # Commandos 3 - HD Remaster
 
-**Title ID:** `010088B01572E000` · **Publisher:** KalypsoMediaGroup · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010088B01572E000` · **Publisher:** KalypsoMediaGroup · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

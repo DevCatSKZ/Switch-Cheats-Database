@@ -1,6 +1,6 @@
 # Atelier Marie Remake: The Alchemist of Salburg
 
-**Title ID:** `0100EAE019904000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EAE019904000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

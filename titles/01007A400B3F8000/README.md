@@ -1,6 +1,6 @@
 # Anima: Gate of Memories - The Nameless Chronicles
 
-**Title ID:** `01007A400B3F8000` · **Publisher:** Anima Game Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007A400B3F8000` · **Publisher:** Anima Game Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

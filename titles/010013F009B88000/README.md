@@ -1,6 +1,6 @@
 # Xeno Crisis
 
-**Title ID:** `010013F009B88000` · **Publisher:** Bitmap Bureau · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010013F009B88000` · **Publisher:** Bitmap Bureau · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

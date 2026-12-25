@@ -4,6 +4,7 @@
  "publisher": "Tino Games",
  "released": "20210121",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "320BCB5AE7A26F17",

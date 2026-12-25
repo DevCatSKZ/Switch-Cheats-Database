@@ -1,6 +1,6 @@
 # Space Tail: Every Journey Leads Home
 
-**Title ID:** `0100C37019BC2000` · **Publisher:** RedDeer.Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C37019BC2000` · **Publisher:** RedDeer.Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

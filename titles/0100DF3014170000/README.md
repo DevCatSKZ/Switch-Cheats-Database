@@ -1,6 +1,6 @@
 # Danganronpa S: Ultimate Summer Camp
 
-**Title ID:** `0100DF3014170000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DF3014170000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

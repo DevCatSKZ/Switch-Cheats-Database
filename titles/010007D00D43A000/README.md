@@ -1,6 +1,6 @@
 # Serious Sam Collection
 
-**Title ID:** `010007D00D43A000` · **Publisher:** Devolver Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010007D00D43A000` · **Publisher:** Devolver Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

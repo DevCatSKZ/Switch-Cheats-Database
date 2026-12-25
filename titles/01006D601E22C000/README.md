@@ -1,6 +1,6 @@
 # SaGa Emerald Beyond DEMO
 
-**Title ID:** `01006D601E22C000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01006D601E22C000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

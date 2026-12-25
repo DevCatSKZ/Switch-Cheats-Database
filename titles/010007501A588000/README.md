@@ -1,6 +1,6 @@
 # TRON: Identity
 
-**Title ID:** `010007501A588000` · **Publisher:** Bithell Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010007501A588000` · **Publisher:** Bithell Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

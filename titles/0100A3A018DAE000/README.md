@@ -1,6 +1,6 @@
 # HunterX: code name T
 
-**Title ID:** `0100A3A018DAE000` · **Publisher:** ORANGE POPCORN · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A3A018DAE000` · **Publisher:** ORANGE POPCORN · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Redout 2
 
-**Title ID:** `0100664016D5C000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100664016D5C000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

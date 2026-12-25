@@ -1,6 +1,6 @@
 # CARRION
 
-**Title ID:** `0100B1600E9AE000` · **Publisher:** Devolver Digital · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1600E9AE000` · **Publisher:** Devolver Digital · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

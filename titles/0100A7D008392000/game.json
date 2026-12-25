@@ -4,6 +4,7 @@
  "publisher": "KOMODO",
  "released": "20181206",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B5CD63F318862A41",

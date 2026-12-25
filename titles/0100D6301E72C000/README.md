@@ -1,6 +1,6 @@
 # Monster Panic
 
-**Title ID:** `0100D6301E72C000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D6301E72C000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

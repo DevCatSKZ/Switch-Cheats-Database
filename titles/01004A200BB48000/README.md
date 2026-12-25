@@ -1,6 +1,6 @@
 # Arcade Archives OMEGA FIGHTER
 
-**Title ID:** `01004A200BB48000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004A200BB48000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

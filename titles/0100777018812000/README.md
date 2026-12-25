@@ -1,6 +1,6 @@
 # Marmoset
 
-**Title ID:** `0100777018812000` · **Publisher:** Nerd Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100777018812000` · **Publisher:** Nerd Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

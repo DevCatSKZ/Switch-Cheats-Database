@@ -1,6 +1,6 @@
 # クトゥルフ神話RPG 血塗られた天女伝説
 
-**Title ID:** `0100A3B017568000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100A3B017568000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

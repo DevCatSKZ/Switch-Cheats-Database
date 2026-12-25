@@ -1,6 +1,6 @@
 # GUNDAM BATTLE ALLIANCE (HK) Demo
 
-**Title ID:** `01001FD01856A000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `01001FD01856A000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

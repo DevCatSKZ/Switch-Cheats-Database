@@ -1,6 +1,6 @@
 # Amoeba Battle - Microscopic RTS Action
 
-**Title ID:** `010041D00DEB2000` · **Publisher:** Grab · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010041D00DEB2000` · **Publisher:** Grab · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

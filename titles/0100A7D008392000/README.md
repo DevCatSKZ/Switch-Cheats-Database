@@ -1,6 +1,6 @@
 # Rival Megagun
 
-**Title ID:** `0100A7D008392000` · **Publisher:** KOMODO · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A7D008392000` · **Publisher:** KOMODO · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

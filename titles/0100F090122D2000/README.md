@@ -1,6 +1,6 @@
 # Ring of Pain
 
-**Title ID:** `0100F090122D2000` · **Publisher:** Humble Games . · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F090122D2000` · **Publisher:** Humble Games . · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

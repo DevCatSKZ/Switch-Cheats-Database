@@ -4,6 +4,7 @@
  "publisher": "TyGAMES",
  "released": "20191107",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D51712A8CEDE1542",

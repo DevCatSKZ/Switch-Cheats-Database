@@ -1,6 +1,6 @@
 # Eternights
 
-**Title ID:** `010018F01E0A0000` · **Publisher:** Studio Sai · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010018F01E0A0000` · **Publisher:** Studio Sai · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

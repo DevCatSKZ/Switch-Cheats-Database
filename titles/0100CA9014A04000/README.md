@@ -1,6 +1,6 @@
 # .hack//G.U. Last Recode
 
-**Title ID:** `0100CA9014A04000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CA9014A04000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

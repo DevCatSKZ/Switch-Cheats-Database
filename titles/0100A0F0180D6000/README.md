@@ -1,6 +1,6 @@
 # Shattered: Tale of the Forgotten King
 
-**Title ID:** `0100A0F0180D6000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A0F0180D6000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

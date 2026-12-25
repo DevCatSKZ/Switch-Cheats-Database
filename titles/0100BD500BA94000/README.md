@@ -1,6 +1,6 @@
 # Sphinx and the Cursed Mummy
 
-**Title ID:** `0100BD500BA94000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD500BA94000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

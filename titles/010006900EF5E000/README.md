@@ -1,6 +1,6 @@
 # Pacific Wings
 
-**Title ID:** `010006900EF5E000` · **Publisher:** Sprakelsoft · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010006900EF5E000` · **Publisher:** Sprakelsoft · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

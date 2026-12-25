@@ -1,6 +1,6 @@
 # Andro Dunos 2
 
-**Title ID:** `0100719017488000` · **Publisher:** MAXIMUM ENT FRANCE · **Region:** AU/EU/HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100719017488000` · **Publisher:** MAXIMUM ENT FRANCE · **Region:** AU/EU/HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

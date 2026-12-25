@@ -4,6 +4,7 @@
  "publisher": "Whippoorwill",
  "released": "20200818",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "871A5F971B929D4E",

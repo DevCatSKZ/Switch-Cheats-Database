@@ -1,6 +1,6 @@
 # L.A. Noire
 
-**Title ID:** `0100830004FB6000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100830004FB6000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

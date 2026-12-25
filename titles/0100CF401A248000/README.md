@@ -1,6 +1,6 @@
 # SOULVARS
 
-**Title ID:** `0100CF401A248000` · **Publisher:** SHUEISHA GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CF401A248000` · **Publisher:** SHUEISHA GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Sifu
 
-**Title ID:** `01007B5017A12000` · **Publisher:** SLOCLAP · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007B5017A12000` · **Publisher:** SLOCLAP · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Dark Deity 2
 
-**Title ID:** `01009DE023B88000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009DE023B88000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

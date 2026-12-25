@@ -1,6 +1,6 @@
 # Lair of the Clockwork God
 
-**Title ID:** `01008280119B2000` · **Publisher:** Ant Workshop · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008280119B2000` · **Publisher:** Ant Workshop · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

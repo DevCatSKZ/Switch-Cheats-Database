@@ -1,6 +1,6 @@
 # Devious Dungeon 2 (デヴィアス・ダンジョン2)
 
-**Title ID:** `0100FD600DFDC000` · **Publisher:** eastasiasoft · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100FD600DFDC000` · **Publisher:** eastasiasoft · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Furi
 
-**Title ID:** `01009D3008D20000` · **Publisher:** The Game Bakers · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009D3008D20000` · **Publisher:** The Game Bakers · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

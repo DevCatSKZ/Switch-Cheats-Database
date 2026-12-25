@@ -1,6 +1,6 @@
 # Beholgar
 
-**Title ID:** `0100B590181BE000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B590181BE000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

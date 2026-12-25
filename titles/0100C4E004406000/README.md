@@ -1,6 +1,6 @@
 # Adventure Time: Pirates of the Enchiridion
 
-**Title ID:** `0100C4E004406000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C4E004406000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

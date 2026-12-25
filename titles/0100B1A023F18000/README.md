@@ -1,6 +1,6 @@
 # Sands of Aura
 
-**Title ID:** `0100B1A023F18000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1A023F18000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

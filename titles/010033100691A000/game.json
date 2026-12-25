@@ -4,6 +4,7 @@
  "publisher": "Devespresso Games",
  "released": "20171221",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AC20F6432B5CA44B",

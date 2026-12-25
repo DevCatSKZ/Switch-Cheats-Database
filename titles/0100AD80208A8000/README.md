@@ -1,6 +1,8 @@
 # Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2
 
-**Title ID:** `0100AD80208A8000` · **Publisher:** SEGA · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD80208A8000` · **Publisher:** SEGA · **Region:** AU/EU/HK/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

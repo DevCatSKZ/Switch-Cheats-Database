@@ -1,6 +1,6 @@
 # Shieldmaiden: Remix Edition
 
-**Title ID:** `01005C0016188000` · **Publisher:** Nuuvem · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005C0016188000` · **Publisher:** Nuuvem · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

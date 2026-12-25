@@ -1,6 +1,6 @@
 # Miles & Kilo
 
-**Title ID:** `01004B7009F00000` · **Publisher:** Four Horses · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004B7009F00000` · **Publisher:** Four Horses · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

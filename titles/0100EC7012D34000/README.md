@@ -1,6 +1,6 @@
 # Inside Grass: A little adventure
 
-**Title ID:** `0100EC7012D34000` · **Publisher:** PrimeBit Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EC7012D34000` · **Publisher:** PrimeBit Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

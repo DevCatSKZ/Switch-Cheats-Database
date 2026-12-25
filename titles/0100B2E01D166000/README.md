@@ -1,6 +1,6 @@
 # Tales of Graces f Remastered
 
-**Title ID:** `0100B2E01D166000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100B2E01D166000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

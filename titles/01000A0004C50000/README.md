@@ -1,6 +1,6 @@
 # FLASHBACK™
 
-**Title ID:** `01000A0004C50000` · **Publisher:** Microids · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000A0004C50000` · **Publisher:** Microids · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

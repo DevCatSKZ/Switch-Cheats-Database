@@ -4,6 +4,7 @@
  "publisher": "MoonGlass",
  "released": "20210121",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BD89832DCE35BD0B",

@@ -4,6 +4,7 @@
  "publisher": "11 bit studios",
  "released": "20191120",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FE06D69D28F8E34C",

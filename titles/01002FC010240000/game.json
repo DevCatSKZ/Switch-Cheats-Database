@@ -4,6 +4,7 @@
  "publisher": "Thomas Happ Games",
  "released": "20210811",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "219522748B02D4A9",

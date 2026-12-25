@@ -1,6 +1,6 @@
 # BraveDungeon -The Meaning of Justice-
 
-**Title ID:** `010068A00DAFC000` · **Publisher:** INSIDE SYSTEM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010068A00DAFC000` · **Publisher:** INSIDE SYSTEM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

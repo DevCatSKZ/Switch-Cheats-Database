@@ -1,6 +1,6 @@
 # Kirby’s Return to Dream Land Deluxe
 
-**Title ID:** `01006B601380E000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006B601380E000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Sky Force Reloaded
 
-**Title ID:** `01006FE005B6E000` · **Publisher:** Infinite Dreams · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006FE005B6E000` · **Publisher:** Infinite Dreams · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

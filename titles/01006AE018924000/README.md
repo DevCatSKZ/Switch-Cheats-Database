@@ -1,6 +1,6 @@
 # Kokoro Clover Season1
 
-**Title ID:** `01006AE018924000` · **Publisher:** Gotcha Gotcha Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006AE018924000` · **Publisher:** Gotcha Gotcha Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

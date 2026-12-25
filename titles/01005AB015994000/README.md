@@ -1,6 +1,6 @@
 # 小林さんちのメイドラゴン 炸裂!!ちょろゴン☆ブレス
 
-**Title ID:** `01005AB015994000` · **Publisher:** ブシロード · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01005AB015994000` · **Publisher:** ブシロード · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

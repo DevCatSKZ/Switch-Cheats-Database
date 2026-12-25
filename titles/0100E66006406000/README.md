@@ -1,6 +1,6 @@
 # OCTOPATH TRAVELER
 
-**Title ID:** `0100E66006406000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E66006406000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

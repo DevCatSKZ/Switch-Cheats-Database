@@ -4,6 +4,7 @@
  "publisher": "Klabater",
  "released": "20240125",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8D76136B77706EA1",

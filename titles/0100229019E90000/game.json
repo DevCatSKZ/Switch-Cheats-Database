@@ -4,6 +4,7 @@
  "publisher": "D-pad Studio",
  "released": "20241205",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4D1FEDF34719B5C3",

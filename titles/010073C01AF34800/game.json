@@ -4,6 +4,7 @@
  "publisher": "PlayStation Publishing",
  "released": "20241114",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C6F56735E3837278",

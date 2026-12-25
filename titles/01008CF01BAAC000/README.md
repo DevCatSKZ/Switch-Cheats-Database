@@ -1,6 +1,6 @@
 # The Legend of Zelda: Echoes of Wisdom
 
-**Title ID:** `01008CF01BAAC000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008CF01BAAC000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Shovel Knight Dig
 
-**Title ID:** `0100B62017E68000` · **Publisher:** Yacht Club Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B62017E68000` · **Publisher:** Yacht Club Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

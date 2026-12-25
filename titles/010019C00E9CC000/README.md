@@ -1,6 +1,6 @@
 # 《巫師 3：狂獵》－完全版
 
-**Title ID:** `010019C00E9CC000` · **Publisher:** CD PROJEKT · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `010019C00E9CC000` · **Publisher:** CD PROJEKT · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

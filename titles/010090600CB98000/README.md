@@ -1,6 +1,6 @@
 # Ninja Village
 
-**Title ID:** `010090600CB98000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010090600CB98000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,8 @@
 # Kyoto Xanadu
 
-**Title ID:** `0100C520268DE000` · **Publisher:** 日本ファルコム · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100C520268DE000` · **Publisher:** 日本ファルコム · **Region:** JP
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

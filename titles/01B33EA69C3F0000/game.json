@@ -4,6 +4,7 @@
  "publisher": "Electronic Arts (fan port)",
  "released": "20041115",
  "regions": "Homebrew",
+ "console": "Switch",
  "builds": [
   {
    "id": "43A8B344FDB2C8B3",

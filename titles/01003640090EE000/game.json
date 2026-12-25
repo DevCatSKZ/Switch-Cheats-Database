@@ -4,6 +4,7 @@
  "publisher": "カプコン",
  "released": "20180524",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "7A0202BA840A6E72",

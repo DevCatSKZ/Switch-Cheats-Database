@@ -1,6 +1,6 @@
 # Big Rumble Boxing: Creed Champions
 
-**Title ID:** `0100CCC0153F6000` · **Publisher:** Survios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100CCC0153F6000` · **Publisher:** Survios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

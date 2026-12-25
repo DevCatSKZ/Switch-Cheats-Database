@@ -4,6 +4,7 @@
  "publisher": "isTom Games",
  "released": "20190712",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7816E740DC2E9A0B",

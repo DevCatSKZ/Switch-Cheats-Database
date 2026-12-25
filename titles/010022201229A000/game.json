@@ -4,6 +4,7 @@
  "publisher": "バンダイナムコエンターテインメント",
  "released": "20211028",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "8606D491B3218EDB",

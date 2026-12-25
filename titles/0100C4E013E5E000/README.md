@@ -1,6 +1,6 @@
 # Ni no Kuni II: Revenant Kingdom All in One Edition (JP)
 
-**Title ID:** `0100C4E013E5E000` · **Publisher:** レベルファイブ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100C4E013E5E000` · **Publisher:** レベルファイブ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

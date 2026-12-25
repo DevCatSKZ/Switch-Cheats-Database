@@ -1,6 +1,6 @@
 # Shinobi Spirits S: Legend of Heroes
 
-**Title ID:** `0100B0300E8B6000` · **Publisher:** TOMCREATE · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B0300E8B6000` · **Publisher:** TOMCREATE · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

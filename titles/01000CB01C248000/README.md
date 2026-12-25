@@ -1,6 +1,6 @@
 # Laika: Aged Through Blood
 
-**Title ID:** `01000CB01C248000` · **Publisher:** Headup Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01000CB01C248000` · **Publisher:** Headup Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

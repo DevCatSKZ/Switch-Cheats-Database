@@ -4,6 +4,7 @@
  "publisher": "ThinkingStars",
  "released": "20220901",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4C62556988DC9342",

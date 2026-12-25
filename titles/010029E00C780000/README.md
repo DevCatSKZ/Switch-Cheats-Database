@@ -1,6 +1,6 @@
 # Azure Saga: Pathfinder DELUXE Edition
 
-**Title ID:** `010029E00C780000` · **Publisher:** MassHive Media · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010029E00C780000` · **Publisher:** MassHive Media · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

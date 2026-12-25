@@ -1,6 +1,6 @@
 # Slots of Poker at Aces Casino
 
-**Title ID:** `0100023012640000` · **Publisher:** Digital Game Group · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100023012640000` · **Publisher:** Digital Game Group · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

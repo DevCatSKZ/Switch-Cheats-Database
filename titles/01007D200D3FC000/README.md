@@ -1,6 +1,6 @@
 # Arcade Archives ICE CLIMBER
 
-**Title ID:** `01007D200D3FC000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007D200D3FC000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

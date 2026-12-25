@@ -1,6 +1,6 @@
 # Bloody Zombies
 
-**Title ID:** `0100875008000000` · **Publisher:** nDreams · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100875008000000` · **Publisher:** nDreams · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

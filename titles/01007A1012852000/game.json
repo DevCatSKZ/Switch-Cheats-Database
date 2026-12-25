@@ -4,6 +4,7 @@
  "publisher": "Thalamus Digital",
  "released": "20200817",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E1AF419E99B26042",

@@ -1,6 +1,6 @@
 # WrestleQuest
 
-**Title ID:** `010070F017872000` · **Publisher:** Skybound Games · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010070F017872000` · **Publisher:** Skybound Games · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "CLAP HANZ",
  "released": "20220913",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "32C307CDDB535E66",

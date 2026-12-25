@@ -4,6 +4,7 @@
  "publisher": "NEXON",
  "released": "20230420",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "03840C116AAD67BA",

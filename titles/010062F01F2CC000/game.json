@@ -4,6 +4,7 @@
  "publisher": "Hooded Horse",
  "released": "20250626",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "99AFEE8180CE93D8",

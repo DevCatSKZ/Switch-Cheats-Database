@@ -4,6 +4,7 @@
  "publisher": "Bigmode",
  "released": "20240509",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3E2796CCEFB617CB",

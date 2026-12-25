@@ -1,6 +1,6 @@
 # 怒首領蜂最大往生
 
-**Title ID:** `01008E201F66C000` · **Publisher:** Live Wire · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008E201F66C000` · **Publisher:** Live Wire · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

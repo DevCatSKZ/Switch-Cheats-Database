@@ -1,6 +1,6 @@
 # ゼルダ無双 ハイラルオールスターズ DX
 
-**Title ID:** `01002AB007FD2000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01002AB007FD2000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

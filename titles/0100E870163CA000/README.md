@@ -1,6 +1,6 @@
 # Batman: Arkham Asylum
 
-**Title ID:** `0100E870163CA000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E870163CA000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

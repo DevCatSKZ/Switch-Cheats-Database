@@ -1,6 +1,6 @@
 # Paradise Killer
 
-**Title ID:** `01007FB010DC8000` · **Publisher:** Fellow Traveller · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007FB010DC8000` · **Publisher:** Fellow Traveller · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

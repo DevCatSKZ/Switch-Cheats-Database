@@ -1,6 +1,6 @@
 # New Super Mario Bros. U Deluxe
 
-**Title ID:** `0100EA80032EA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EA80032EA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

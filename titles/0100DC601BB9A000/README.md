@@ -1,6 +1,6 @@
 # Tales of Xillia Remastered
 
-**Title ID:** `0100DC601BB9A000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100DC601BB9A000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

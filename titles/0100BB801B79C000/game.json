@@ -4,6 +4,7 @@
  "publisher": "Firestoke",
  "released": "20240523",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "96C6B9C2240EBD4D",

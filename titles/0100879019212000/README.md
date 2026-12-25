@@ -1,6 +1,6 @@
 # Clunky Hero
 
-**Title ID:** `0100879019212000` · **Publisher:** chaosmonger studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100879019212000` · **Publisher:** chaosmonger studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

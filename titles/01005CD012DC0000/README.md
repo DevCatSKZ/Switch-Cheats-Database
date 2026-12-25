@@ -1,6 +1,6 @@
 # Perky Little Things
 
-**Title ID:** `01005CD012DC0000` · **Publisher:** Sometimes You · **Region:** EU
+**Console:** Nintendo Switch · **Title ID:** `01005CD012DC0000` · **Publisher:** Sometimes You · **Region:** EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

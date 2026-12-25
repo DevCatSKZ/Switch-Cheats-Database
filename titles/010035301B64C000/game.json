@@ -4,6 +4,7 @@
  "publisher": "Cledman Games",
  "released": "20230921",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0B49741A5080F1D2",

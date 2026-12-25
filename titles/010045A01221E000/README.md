@@ -1,6 +1,6 @@
 # Pew Paw
 
-**Title ID:** `010045A01221E000` · **Publisher:** Drageus Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010045A01221E000` · **Publisher:** Drageus Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

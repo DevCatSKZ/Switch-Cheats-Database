@@ -1,6 +1,6 @@
 # Kingdom Rush Vengeance
 
-**Title ID:** `010013E02116C000` · **Publisher:** Ironhide Game Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010013E02116C000` · **Publisher:** Ironhide Game Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Brace Yourself Games",
  "released": "20180201",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B238FA943D2A300D",

@@ -1,6 +1,6 @@
 # Tangledeep
 
-**Title ID:** `010048F007ADE000` · **Publisher:** Impact Gameworks · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010048F007ADE000` · **Publisher:** Impact Gameworks · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

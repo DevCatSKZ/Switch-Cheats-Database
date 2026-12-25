@@ -4,6 +4,7 @@
  "publisher": "WB Games",
  "released": "20231201",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FEAE83DC9E9FB34C",

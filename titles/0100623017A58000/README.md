@@ -1,6 +1,6 @@
 # Alan Wake Remastered
 
-**Title ID:** `0100623017A58000` · **Publisher:** Epic Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100623017A58000` · **Publisher:** Epic Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

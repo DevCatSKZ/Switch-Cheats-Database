@@ -1,6 +1,8 @@
 # Red Dead Redemption
 
-**Title ID:** `01007820196A6000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007820196A6000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/HK/KR/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

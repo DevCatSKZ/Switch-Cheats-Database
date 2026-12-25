@@ -1,6 +1,6 @@
 # Rack N Ruin
 
-**Title ID:** `0100B8100C54A000` · **Publisher:** Secret Item Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B8100C54A000` · **Publisher:** Secret Item Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

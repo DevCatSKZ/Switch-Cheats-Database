@@ -1,6 +1,6 @@
 # Aragami 2 (Asia)
 
-**Title ID:** `0100021019A18000` · **Publisher:** H2 INTERACTIVE · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100021019A18000` · **Publisher:** H2 INTERACTIVE · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

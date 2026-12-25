@@ -1,6 +1,6 @@
 # South Park™: The Fractured but Whole™ - Standard Edition
 
-**Title ID:** `01008F2005154000` · **Publisher:** Ubisoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008F2005154000` · **Publisher:** Ubisoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

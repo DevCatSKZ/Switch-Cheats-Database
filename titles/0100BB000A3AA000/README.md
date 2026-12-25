@@ -1,6 +1,6 @@
 # Sniper Elite V2 Remastered
 
-**Title ID:** `0100BB000A3AA000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BB000A3AA000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

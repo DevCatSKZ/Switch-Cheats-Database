@@ -1,6 +1,6 @@
 # ACA NEOGEO GAROU: MARK OF THE WOLVES
 
-**Title ID:** `0100CB2001DB8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100CB2001DB8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

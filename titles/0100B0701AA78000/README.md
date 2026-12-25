@@ -1,6 +1,6 @@
 # Fate Samurai Remnant (Asia)
 
-**Title ID:** `0100B0701AA78000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100B0701AA78000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

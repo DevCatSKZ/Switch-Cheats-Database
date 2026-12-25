@@ -4,6 +4,7 @@
  "publisher": "Rogue Games",
  "released": "20230216",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8072ABFF51FA1156",

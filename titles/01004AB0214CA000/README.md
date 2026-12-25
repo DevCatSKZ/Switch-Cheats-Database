@@ -1,6 +1,6 @@
 # Wukong Sun: Black Legend
 
-**Title ID:** `01004AB0214CA000` · **Publisher:** globalgamestudio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004AB0214CA000` · **Publisher:** globalgamestudio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

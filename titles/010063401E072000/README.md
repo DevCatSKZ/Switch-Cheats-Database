@@ -1,6 +1,6 @@
 # Spy Guy Hidden Objects
 
-**Title ID:** `010063401E072000` · **Publisher:** Trefl S.A · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010063401E072000` · **Publisher:** Trefl S.A · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

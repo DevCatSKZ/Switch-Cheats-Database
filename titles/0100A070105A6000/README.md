@@ -1,6 +1,6 @@
 # Arcade Archives GRADIUS
 
-**Title ID:** `0100A070105A6000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A070105A6000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Wetory
 
-**Title ID:** `01005EE01C12C000` · **Publisher:** Gravity · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005EE01C12C000` · **Publisher:** Gravity · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

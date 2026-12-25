@@ -1,6 +1,6 @@
 # Outbreak: Epidemic
 
-**Title ID:** `0100C850130FE000` · **Publisher:** Dead Drop Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C850130FE000` · **Publisher:** Dead Drop Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

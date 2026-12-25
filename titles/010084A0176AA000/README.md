@@ -1,6 +1,6 @@
 # Etrian Odyssey III HD
 
-**Title ID:** `010084A0176AA000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010084A0176AA000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

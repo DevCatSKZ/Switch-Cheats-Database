@@ -1,6 +1,6 @@
 # QUAKE
 
-**Title ID:** `0100BA5012E54000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BA5012E54000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

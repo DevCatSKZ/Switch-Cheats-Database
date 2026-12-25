@@ -4,6 +4,7 @@
  "publisher": "First Break Labs",
  "released": "20251020",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DFC52F5BD9E4FF8F",

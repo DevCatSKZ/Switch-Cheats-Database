@@ -1,6 +1,6 @@
 # Ruvato : Original Complex
 
-**Title ID:** `01007690147D8000` · **Publisher:** DAEWON MEDIA · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007690147D8000` · **Publisher:** DAEWON MEDIA · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

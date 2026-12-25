@@ -1,6 +1,6 @@
 # Bug Fables: The Everlasting Sapling
 
-**Title ID:** `010051A00E99E000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010051A00E99E000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Gas Station: Highway Services
 
-**Title ID:** `010032D012602000` · **Publisher:** BoomHits · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010032D012602000` · **Publisher:** BoomHits · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

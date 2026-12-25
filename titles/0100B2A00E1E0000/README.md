@@ -1,6 +1,6 @@
 # Super Monkey Ball: Banana Blitz HD
 
-**Title ID:** `0100B2A00E1E0000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B2A00E1E0000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

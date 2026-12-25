@@ -4,6 +4,7 @@
  "publisher": "Floating Island Games",
  "released": "20200507",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ABA1020691A6D248",

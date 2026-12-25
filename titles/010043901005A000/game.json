@@ -4,6 +4,7 @@
  "publisher": "Pixbits",
  "released": "20200402",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D06812E9F4D77318",

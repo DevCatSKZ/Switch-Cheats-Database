@@ -1,6 +1,6 @@
 # Toziuha Night: Order of the Alchemists
 
-**Title ID:** `010029001C71A000` · **Publisher:** TuanisApps · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010029001C71A000` · **Publisher:** TuanisApps · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

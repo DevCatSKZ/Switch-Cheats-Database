@@ -4,6 +4,7 @@
  "publisher": "Tiny Warrior Games",
  "released": "20240411",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EFF067E363CA9431",

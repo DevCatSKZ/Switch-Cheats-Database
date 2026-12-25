@@ -4,6 +4,7 @@
  "publisher": "VenomizedArt",
  "released": "20231110",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5A490D18E57E4E8A",

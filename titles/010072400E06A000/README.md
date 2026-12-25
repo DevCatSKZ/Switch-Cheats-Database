@@ -1,6 +1,6 @@
 # Asdivine Kamura
 
-**Title ID:** `010072400E06A000` · **Publisher:** KEMCO
+**Console:** Nintendo Switch · **Title ID:** `010072400E06A000` · **Publisher:** KEMCO
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

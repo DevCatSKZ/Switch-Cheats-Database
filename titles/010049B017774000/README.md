@@ -1,6 +1,6 @@
 # DRAGON QUEST TREASURES
 
-**Title ID:** `010049B017774000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010049B017774000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

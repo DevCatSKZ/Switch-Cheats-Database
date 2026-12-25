@@ -1,6 +1,6 @@
 # Into the Dead 2
 
-**Title ID:** `01000F700DECE000` · **Publisher:** Versus Evil · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000F700DECE000` · **Publisher:** Versus Evil · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

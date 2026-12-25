@@ -1,6 +1,6 @@
 # Neko Navy Daydream Edition
 
-**Title ID:** `0100E5500B020800` · **Publisher:** Fruitbat Factory · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E5500B020800` · **Publisher:** Fruitbat Factory · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

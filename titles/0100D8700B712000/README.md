@@ -1,6 +1,6 @@
 # Modern Combat Blackout
 
-**Title ID:** `0100D8700B712000` · **Publisher:** Gameloft · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D8700B712000` · **Publisher:** Gameloft · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

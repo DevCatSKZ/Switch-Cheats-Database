@@ -1,6 +1,6 @@
 # 零 ～月蝕的假面～
 
-**Title ID:** `010091B01A438000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `010091B01A438000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

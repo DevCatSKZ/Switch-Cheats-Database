@@ -4,6 +4,7 @@
  "publisher": "Aksys Games",
  "released": "20230921",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "945A92FC45D08E25",

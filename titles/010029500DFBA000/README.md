@@ -1,6 +1,6 @@
 # Everdark Tower
 
-**Title ID:** `010029500DFBA000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010029500DFBA000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

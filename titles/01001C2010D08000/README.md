@@ -1,6 +1,6 @@
 # They Bleed Pixels
 
-**Title ID:** `01001C2010D08000` · **Publisher:** Spooky Squid Games Incorporated · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001C2010D08000` · **Publisher:** Spooky Squid Games Incorporated · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

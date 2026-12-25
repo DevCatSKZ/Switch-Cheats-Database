@@ -4,6 +4,7 @@
  "publisher": "OPNeon Games",
  "released": "20260915",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0158D831EFDB0880",

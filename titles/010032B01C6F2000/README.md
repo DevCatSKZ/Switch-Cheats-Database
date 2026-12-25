@@ -1,6 +1,6 @@
 # DreadOut 2
 
-**Title ID:** `010032B01C6F2000` · **Publisher:** SOFT SOURCE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010032B01C6F2000` · **Publisher:** SOFT SOURCE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

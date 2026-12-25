@@ -4,6 +4,7 @@
  "publisher": "NetEase Games",
  "released": "20250417",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A165770A4B1ACB7D",

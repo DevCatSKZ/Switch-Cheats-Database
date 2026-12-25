@@ -1,6 +1,6 @@
 # Rogue Legacy
 
-**Title ID:** `010056500AD50000` · **Publisher:** Cellar Door Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010056500AD50000` · **Publisher:** Cellar Door Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

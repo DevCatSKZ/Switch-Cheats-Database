@@ -1,6 +1,6 @@
 # SAMURAI WARRIORS 5 \[DLC 800\]
 
-**Title ID:** `0100B28014132800` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B28014132800` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

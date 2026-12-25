@@ -4,6 +4,7 @@
  "publisher": "Limited Run Games",
  "released": "20240801",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "85333A19D9A362C0",

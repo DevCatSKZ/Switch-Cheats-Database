@@ -4,6 +4,7 @@
  "publisher": "Batterystaple",
  "released": "20180710",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "77B806340F2AF13B",

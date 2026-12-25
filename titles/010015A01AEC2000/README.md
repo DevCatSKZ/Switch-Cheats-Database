@@ -1,6 +1,6 @@
 # Flightpath: Adventures in Venaris
 
-**Title ID:** `010015A01AEC2000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010015A01AEC2000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

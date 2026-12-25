@@ -1,6 +1,6 @@
 # Hokko Life
 
-**Title ID:** `010022A016250000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010022A016250000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

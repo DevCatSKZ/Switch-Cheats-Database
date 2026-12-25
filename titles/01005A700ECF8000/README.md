@@ -1,6 +1,6 @@
 # Sunless Sea: Zubmariner Edition
 
-**Title ID:** `01005A700ECF8000` · **Publisher:** Failbetter Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005A700ECF8000` · **Publisher:** Failbetter Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

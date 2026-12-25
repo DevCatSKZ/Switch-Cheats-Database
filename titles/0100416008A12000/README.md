@@ -1,6 +1,6 @@
 # Onimusha: Warlords
 
-**Title ID:** `0100416008A12000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100416008A12000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

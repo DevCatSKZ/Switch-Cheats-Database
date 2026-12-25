@@ -1,6 +1,6 @@
 # Might & Magic - Clash of Heroes : Definitive Edition
 
-**Title ID:** `0100B2C0175C2000` · **Publisher:** Dotemu · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B2C0175C2000` · **Publisher:** Dotemu · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

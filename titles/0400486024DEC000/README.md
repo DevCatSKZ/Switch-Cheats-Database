@@ -1,6 +1,6 @@
 # The Legend of Zelda: Ocarina of Time
 
-**Title ID:** `0400486024DEC000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch 2 · **Title ID:** `0400486024DEC000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

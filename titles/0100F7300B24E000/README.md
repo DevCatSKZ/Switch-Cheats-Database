@@ -1,6 +1,6 @@
 # SEGA® Mega Drive Classics™
 
-**Title ID:** `0100F7300B24E000` · **Publisher:** SEGA · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100F7300B24E000` · **Publisher:** SEGA · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

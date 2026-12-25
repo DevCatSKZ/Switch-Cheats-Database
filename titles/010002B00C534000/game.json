@@ -4,6 +4,7 @@
  "publisher": "Curve Digital",
  "released": "20190523",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "375A0E11B2397340",

@@ -1,6 +1,6 @@
 # TheLastSalvageSquad
 
-**Title ID:** `01009FF0247F4000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009FF0247F4000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

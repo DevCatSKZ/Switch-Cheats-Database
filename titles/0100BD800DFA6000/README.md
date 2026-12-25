@@ -1,6 +1,6 @@
 # GREEDROID
 
-**Title ID:** `0100BD800DFA6000` · **Publisher:** PLiCy · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD800DFA6000` · **Publisher:** PLiCy · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

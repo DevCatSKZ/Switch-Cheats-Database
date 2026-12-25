@@ -1,6 +1,6 @@
 # The Phantom
 
-**Title ID:** `010013A01CE90000` · **Publisher:** Art Of Play · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010013A01CE90000` · **Publisher:** Art Of Play · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

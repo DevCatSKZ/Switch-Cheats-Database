@@ -1,6 +1,6 @@
 # Hellboy Web of Wyrd
 
-**Title ID:** `010066A019BAA000` · **Publisher:** Good Shepherd · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010066A019BAA000` · **Publisher:** Good Shepherd · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

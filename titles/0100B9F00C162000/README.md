@@ -1,6 +1,6 @@
 # Space Blaze
 
-**Title ID:** `0100B9F00C162000` · **Publisher:** UIG Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B9F00C162000` · **Publisher:** UIG Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

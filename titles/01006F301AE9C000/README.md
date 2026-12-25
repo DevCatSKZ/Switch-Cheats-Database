@@ -1,6 +1,6 @@
 # Grounded
 
-**Title ID:** `01006F301AE9C000` · **Publisher:** Microsoft Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006F301AE9C000` · **Publisher:** Microsoft Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

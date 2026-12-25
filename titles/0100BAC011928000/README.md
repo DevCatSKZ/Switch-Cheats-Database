@@ -1,6 +1,6 @@
 # Deadly Premonition 2: A Blessing In Disguise
 
-**Title ID:** `0100BAC011928000` · **Publisher:** Thunderful Games · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BAC011928000` · **Publisher:** Thunderful Games · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

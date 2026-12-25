@@ -1,6 +1,6 @@
 # Demon's Tier+
 
-**Title ID:** `0100161011458000` · **Publisher:** COWCAT · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100161011458000` · **Publisher:** COWCAT · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

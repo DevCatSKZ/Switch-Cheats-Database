@@ -4,6 +4,7 @@
  "publisher": "MAGES.",
  "released": "20220908",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "A811C097210060DB",

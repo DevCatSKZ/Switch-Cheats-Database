@@ -4,6 +4,7 @@
  "publisher": "Coquibyte Games",
  "released": "20240321",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ACA9B1D2613EA359",

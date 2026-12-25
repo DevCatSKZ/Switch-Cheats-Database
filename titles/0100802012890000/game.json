@@ -4,6 +4,7 @@
  "publisher": "Nuuvem",
  "released": "20210708",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F20687CC1EACD0E2",

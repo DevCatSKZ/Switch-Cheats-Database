@@ -1,6 +1,6 @@
 # LABYRINTH OF THE DEMON KING
 
-**Title ID:** `010071F0228CA000` · **Publisher:** Top Hat Studios · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010071F0228CA000` · **Publisher:** Top Hat Studios · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

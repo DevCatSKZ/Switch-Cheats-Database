@@ -1,6 +1,6 @@
 # Bloomtown: A Different Story
 
-**Title ID:** `0100AF401C8E4000` · **Publisher:** Twin Sails · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AF401C8E4000` · **Publisher:** Twin Sails · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

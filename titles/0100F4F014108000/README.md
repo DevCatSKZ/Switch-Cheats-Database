@@ -1,6 +1,6 @@
 # Mythic Ocean
 
-**Title ID:** `0100F4F014108000` · **Publisher:** Nakana.io · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F4F014108000` · **Publisher:** Nakana.io · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

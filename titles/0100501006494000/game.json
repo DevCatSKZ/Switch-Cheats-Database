@@ -4,6 +4,7 @@
  "publisher": "Digerati",
  "released": "20180322",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1FB8F9E571155F4E",

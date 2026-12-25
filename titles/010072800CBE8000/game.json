@@ -4,6 +4,7 @@
  "publisher": "The Irregular Corporation",
  "released": "20190813",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DD95D1A6EC0ADF42",

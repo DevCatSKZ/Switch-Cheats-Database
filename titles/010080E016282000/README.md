@@ -1,6 +1,6 @@
 # ASTRONEER (JP)
 
-**Title ID:** `010080E016282000` · **Publisher:** PLAYISM · **Region:** JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010080E016282000` · **Publisher:** PLAYISM · **Region:** JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

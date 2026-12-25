@@ -4,6 +4,7 @@
  "publisher": "MisterMorrisGames",
  "released": "20220909",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7043957168D38C49",

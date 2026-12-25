@@ -1,6 +1,6 @@
 # Bloodless
 
-**Title ID:** `010068901FB04000` · **Publisher:** Point N' Sheep · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010068901FB04000` · **Publisher:** Point N' Sheep · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

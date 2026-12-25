@@ -1,6 +1,6 @@
 # Ice Age Scrat's Nutty Adventure!
 
-**Title ID:** `01004E5007E92000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004E5007E92000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

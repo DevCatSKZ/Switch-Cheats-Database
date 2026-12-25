@@ -1,6 +1,6 @@
 # StormEdge
 
-**Title ID:** `010093001DFF2000` · **Publisher:** HYPETRAIN DIGITAL · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010093001DFF2000` · **Publisher:** HYPETRAIN DIGITAL · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

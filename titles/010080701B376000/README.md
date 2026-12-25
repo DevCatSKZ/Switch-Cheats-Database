@@ -1,6 +1,6 @@
 # リトルプリンセス マール王国の人形姫２
 
-**Title ID:** `010080701B376000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010080701B376000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

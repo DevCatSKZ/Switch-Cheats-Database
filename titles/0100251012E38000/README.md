@@ -1,6 +1,6 @@
 # Journey of the Broken Circle
 
-**Title ID:** `0100251012E38000` · **Publisher:** Nakana.io · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100251012E38000` · **Publisher:** Nakana.io · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

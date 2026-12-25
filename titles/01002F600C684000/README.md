@@ -1,6 +1,6 @@
 # Fight of Gods
 
-**Title ID:** `01002F600C684000` · **Publisher:** Digital Crafter · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002F600C684000` · **Publisher:** Digital Crafter · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

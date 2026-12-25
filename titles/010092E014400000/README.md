@@ -1,6 +1,6 @@
 # Acalesia
 
-**Title ID:** `010092E014400000` · **Publisher:** Victory Road · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010092E014400000` · **Publisher:** Victory Road · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

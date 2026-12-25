@@ -1,6 +1,6 @@
 # PAC-MAN WORLD 2 Re-PAC
 
-**Title ID:** `010065A01CFB6000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010065A01CFB6000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

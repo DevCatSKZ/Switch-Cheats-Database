@@ -1,6 +1,6 @@
 # Light Fairytale Episode 1
 
-**Title ID:** `0100558017FD8000` · **Publisher:** neko.works · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100558017FD8000` · **Publisher:** neko.works · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

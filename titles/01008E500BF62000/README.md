@@ -1,6 +1,6 @@
 # MagiCat
 
-**Title ID:** `01008E500BF62000` · **Publisher:** Toge Productions · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008E500BF62000` · **Publisher:** Toge Productions · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

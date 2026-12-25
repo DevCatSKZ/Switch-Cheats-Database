@@ -1,6 +1,6 @@
 # El Shaddai ASCENSION OF THE METATRON HD Remaster
 
-**Title ID:** `010019201938A000` · **Publisher:** crim · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010019201938A000` · **Publisher:** crim · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

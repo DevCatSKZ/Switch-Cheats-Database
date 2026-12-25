@@ -4,6 +4,7 @@
  "publisher": "Impact Gameworks",
  "released": "20190131",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AB6322343406634A",

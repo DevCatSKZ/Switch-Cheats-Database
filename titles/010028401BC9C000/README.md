@@ -1,6 +1,6 @@
 # Otoko Cross: Pretty Boys Breakup!
 
-**Title ID:** `010028401BC9C000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010028401BC9C000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

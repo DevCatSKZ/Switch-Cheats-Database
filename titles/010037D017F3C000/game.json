@@ -4,6 +4,7 @@
  "publisher": "BILIBILI HK",
  "released": "20230720",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EF06902B96845D0D",

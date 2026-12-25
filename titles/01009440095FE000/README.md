@@ -1,6 +1,6 @@
 # Pode
 
-**Title ID:** `01009440095FE000` · **Publisher:** Henchman&Goon · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009440095FE000` · **Publisher:** Henchman&Goon · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

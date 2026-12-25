@@ -1,6 +1,6 @@
 # Arcade Archives PHELIOS
 
-**Title ID:** `01009C9019DB6000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009C9019DB6000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

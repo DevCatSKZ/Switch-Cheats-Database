@@ -4,6 +4,7 @@
  "publisher": "Awesome Games",
  "released": "20261030",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7962A26B5EAA9252",

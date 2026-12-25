@@ -4,6 +4,7 @@
  "publisher": "GODSPEED GAMES",
  "released": "20200907",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "494799A88D1CD64D",

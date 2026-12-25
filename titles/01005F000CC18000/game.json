@@ -4,6 +4,7 @@
  "publisher": "Alliance",
  "released": "20190404",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "528F3262A75E4EA8",

@@ -4,6 +4,7 @@
  "publisher": "Happy Player",
  "released": "20260326",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C835FB7FCBFCF8DC",

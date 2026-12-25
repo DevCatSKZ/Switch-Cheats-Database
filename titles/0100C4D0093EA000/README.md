@@ -1,6 +1,6 @@
 # Battle Princess Madelyn
 
-**Title ID:** `0100C4D0093EA000` · **Publisher:** Causal Bit Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C4D0093EA000` · **Publisher:** Causal Bit Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

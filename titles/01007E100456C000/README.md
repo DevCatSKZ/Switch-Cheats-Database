@@ -1,6 +1,6 @@
 # Guacamelee! 2
 
-**Title ID:** `01007E100456C000` · **Publisher:** DrinkBox Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007E100456C000` · **Publisher:** DrinkBox Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

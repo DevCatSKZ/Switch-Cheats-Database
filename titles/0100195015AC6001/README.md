@@ -1,6 +1,6 @@
 # Prinny 1•2: Exploded and Reloaded Update
 
-**Title ID:** `0100195015AC6001` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100195015AC6001` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

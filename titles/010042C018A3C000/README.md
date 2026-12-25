@@ -1,6 +1,6 @@
 # Active DBG: Brave's Rage
 
-**Title ID:** `010042C018A3C000` · **Publisher:** Astrolabe Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010042C018A3C000` · **Publisher:** Astrolabe Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Nuclear Gladiators 3000
 
-**Title ID:** `01009FA024E6A000` · **Publisher:** REDDEER.GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009FA024E6A000` · **Publisher:** REDDEER.GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

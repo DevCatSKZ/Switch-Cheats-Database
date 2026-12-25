@@ -1,6 +1,6 @@
 # Has-Been Heroes
 
-**Title ID:** `0100E29001298000` · **Publisher:** GameTrust Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E29001298000` · **Publisher:** GameTrust Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

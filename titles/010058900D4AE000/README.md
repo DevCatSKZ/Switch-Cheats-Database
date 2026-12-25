@@ -1,6 +1,6 @@
 # 12 Labours of Hercules
 
-**Title ID:** `010058900D4AE000` · **Publisher:** JetDogs · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010058900D4AE000` · **Publisher:** JetDogs · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

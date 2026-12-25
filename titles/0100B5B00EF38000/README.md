@@ -1,6 +1,6 @@
 # Elden: Path of the Forgotten
 
-**Title ID:** `0100B5B00EF38000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B5B00EF38000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

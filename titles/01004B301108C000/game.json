@@ -4,6 +4,7 @@
  "publisher": "7 Raven Studios",
  "released": "20200319",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "50221310D086A129",

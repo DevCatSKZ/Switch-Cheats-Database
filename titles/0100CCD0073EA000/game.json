@@ -4,6 +4,7 @@
  "publisher": "GUNGHOONLINE",
  "released": "20200624",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D4911813945BA5CC",

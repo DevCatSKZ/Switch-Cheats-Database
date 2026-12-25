@@ -1,6 +1,6 @@
 # Ricky Recharge
 
-**Title ID:** `0100DB701F67A000` · **Publisher:** Silesia Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DB701F67A000` · **Publisher:** Silesia Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

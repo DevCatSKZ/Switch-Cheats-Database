@@ -1,6 +1,6 @@
 # Space Adventure Cobra - The Awakening
 
-**Title ID:** `01002B801B7D2000` · **Publisher:** Microids · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002B801B7D2000` · **Publisher:** Microids · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

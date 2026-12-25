@@ -1,6 +1,6 @@
 # 성검전설3 TRIALS of MANA (한국어판)
 
-**Title ID:** `0100E2D00FE90000` · **Publisher:** Square Enix · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100E2D00FE90000` · **Publisher:** Square Enix · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

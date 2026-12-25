@@ -1,6 +1,6 @@
 # The Legend of Heroes: Trails of Cold Steel IV
 
-**Title ID:** `0100D3C010DE8000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D3C010DE8000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

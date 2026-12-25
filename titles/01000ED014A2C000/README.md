@@ -1,6 +1,6 @@
 # Retro Machina
 
-**Title ID:** `01000ED014A2C000` · **Publisher:** Supergg.com · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000ED014A2C000` · **Publisher:** Supergg.com · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Fight of Animals \[DLC 550\]
 
-**Title ID:** `010047E010B3E550` · **Publisher:** Digital Crafter · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010047E010B3E550` · **Publisher:** Digital Crafter · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

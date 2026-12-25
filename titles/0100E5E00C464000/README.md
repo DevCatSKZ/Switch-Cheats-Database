@@ -1,6 +1,6 @@
 # SUPER DRAGON BALL HEROES WORLD MISSION
 
-**Title ID:** `0100E5E00C464000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100E5E00C464000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

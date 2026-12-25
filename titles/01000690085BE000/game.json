@@ -4,6 +4,7 @@
  "publisher": "CottonGame",
  "released": "20180301",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "992D2DF3EC0D134A",

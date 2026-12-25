@@ -1,6 +1,6 @@
 # RISKY CHRONICLES and the curse of destiny
 
-**Title ID:** `010023401DCAE000` · **Publisher:** Consulog · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010023401DCAE000` · **Publisher:** Consulog · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

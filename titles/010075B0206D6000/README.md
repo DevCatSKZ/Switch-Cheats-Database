@@ -1,6 +1,6 @@
 # Two Strikes
 
-**Title ID:** `010075B0206D6000` · **Publisher:** Entalto Publishing · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010075B0206D6000` · **Publisher:** Entalto Publishing · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

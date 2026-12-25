@@ -4,6 +4,7 @@
  "publisher": "Lucid Dreams Studio",
  "released": "20201030",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6426EB51F081AA45",

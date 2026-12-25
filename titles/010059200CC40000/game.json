@@ -4,6 +4,7 @@
  "publisher": "Flox Studios",
  "released": "20200320",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5A12F43732856844",

@@ -1,6 +1,6 @@
 # Hopping Girl Kohane EX
 
-**Title ID:** `0100D2B018F5C000` · **Publisher:** D-O · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D2B018F5C000` · **Publisher:** D-O · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

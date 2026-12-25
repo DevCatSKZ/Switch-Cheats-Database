@@ -1,6 +1,6 @@
 # Funko Fusion
 
-**Title ID:** `010058F01DF8C000` · **Publisher:** 10:10 Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010058F01DF8C000` · **Publisher:** 10:10 Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

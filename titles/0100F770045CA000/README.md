@@ -1,6 +1,6 @@
 # Time Recoil
 
-**Title ID:** `0100F770045CA000` · **Publisher:** 10tons · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F770045CA000` · **Publisher:** 10tons · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

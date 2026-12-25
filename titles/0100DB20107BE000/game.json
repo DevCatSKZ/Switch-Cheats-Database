@@ -4,6 +4,7 @@
  "publisher": "BBG Entertainment",
  "released": "20200227",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3AC8A3DB96D5D843",

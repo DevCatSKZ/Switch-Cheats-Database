@@ -1,6 +1,6 @@
 # Asdivine Dios
 
-**Title ID:** `010054B00D4A2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010054B00D4A2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

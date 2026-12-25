@@ -1,6 +1,6 @@
 # UNDER DEFEAT
 
-**Title ID:** `010022F01EACA000` · **Publisher:** シティコネクション · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010022F01EACA000` · **Publisher:** シティコネクション · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

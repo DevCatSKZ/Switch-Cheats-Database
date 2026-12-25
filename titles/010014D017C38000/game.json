@@ -4,6 +4,7 @@
  "publisher": "Behemoth Entertainment",
  "released": "20230413",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "17C0A0E68DFD834F",

@@ -1,6 +1,6 @@
 # Candleman
 
-**Title ID:** `010034400CB5E000` · **Publisher:** Candleman Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010034400CB5E000` · **Publisher:** Candleman Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # KINGDOM HEARTS Melody of Memory
 
-**Title ID:** `0100B42011EF6000` · **Publisher:** Square Enix · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100B42011EF6000` · **Publisher:** Square Enix · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

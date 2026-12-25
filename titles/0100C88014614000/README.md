@@ -1,6 +1,6 @@
 # Dark Water: Slime Invader
 
-**Title ID:** `0100C88014614000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C88014614000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

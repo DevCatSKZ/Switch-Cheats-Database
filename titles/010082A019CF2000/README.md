@@ -1,6 +1,6 @@
 # Swordbreaker: Origins
 
-**Title ID:** `010082A019CF2000` · **Publisher:** Sometimes You · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010082A019CF2000` · **Publisher:** Sometimes You · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

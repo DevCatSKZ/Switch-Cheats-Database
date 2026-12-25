@@ -4,6 +4,7 @@
  "publisher": "Hinterland Studio",
  "released": "20200917",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9B4979A234077441",

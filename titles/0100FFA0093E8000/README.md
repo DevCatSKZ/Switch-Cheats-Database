@@ -1,6 +1,6 @@
 # FIFA 19
 
-**Title ID:** `0100FFA0093E8000` · **Publisher:** Electronic Arts · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100FFA0093E8000` · **Publisher:** Electronic Arts · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

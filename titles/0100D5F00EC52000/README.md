@@ -1,6 +1,6 @@
 # Kairobotica
 
-**Title ID:** `0100D5F00EC52000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D5F00EC52000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

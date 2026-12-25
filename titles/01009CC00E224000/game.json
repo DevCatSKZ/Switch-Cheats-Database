@@ -4,6 +4,7 @@
  "publisher": "NEXUS",
  "released": "20190619",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0379AC316B16FBC1",

@@ -1,6 +1,6 @@
 # Ghost Blade HD
 
-**Title ID:** `010063200C588000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010063200C588000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

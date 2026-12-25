@@ -1,6 +1,6 @@
 # Dragon Star Varnir (EU)
 
-**Title ID:** `0100A8B014930000` · **Publisher:** Idea Factory · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100A8B014930000` · **Publisher:** Idea Factory · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # この素晴らしい世界に祝福を！～呪いの遺物と惑いし冒険者たち～
 
-**Title ID:** `010048F0179E6000` · **Publisher:** エンターグラム · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010048F0179E6000` · **Publisher:** エンターグラム · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

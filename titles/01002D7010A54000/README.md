@@ -1,6 +1,6 @@
 # 聖塔神記 トリニティトリガー
 
-**Title ID:** `01002D7010A54000` · **Publisher:** フリュー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002D7010A54000` · **Publisher:** フリュー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

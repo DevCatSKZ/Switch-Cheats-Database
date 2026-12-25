@@ -1,6 +1,6 @@
 # Wild Guns™ Reloaded
 
-**Title ID:** `0100CFC00A1D8000` · **Publisher:** Natsume Inc. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CFC00A1D8000` · **Publisher:** Natsume Inc. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

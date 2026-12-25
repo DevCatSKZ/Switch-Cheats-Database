@@ -1,6 +1,6 @@
 # Digimon World -NEXT 0RDER- (Asia)
 
-**Title ID:** `0100DE2015522000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100DE2015522000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

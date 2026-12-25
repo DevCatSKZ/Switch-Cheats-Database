@@ -4,6 +4,7 @@
  "publisher": "KONAMI",
  "released": "20190820",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CDC49702EE3DF923",

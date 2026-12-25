@@ -1,6 +1,6 @@
 # DORAEMON STORY OF SEASONS
 
-**Title ID:** `010073700E412000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010073700E412000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

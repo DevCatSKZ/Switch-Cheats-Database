@@ -4,6 +4,7 @@
  "publisher": "Nintendo",
  "released": "20200605",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FAD4615A54DCC997",

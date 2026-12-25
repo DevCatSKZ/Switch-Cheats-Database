@@ -1,6 +1,6 @@
 # ARK: Survival Evolved
 
-**Title ID:** `0100D4A00B284000` · **Publisher:** Snail Games USA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4A00B284000` · **Publisher:** Snail Games USA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

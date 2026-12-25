@@ -4,6 +4,7 @@
  "publisher": "Private Division",
  "released": "20200605",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "761CD556AB357C87",

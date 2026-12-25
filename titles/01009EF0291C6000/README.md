@@ -1,6 +1,6 @@
 # Tome of the Damned
 
-**Title ID:** `01009EF0291C6000` · **Publisher:** GazeGames Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009EF0291C6000` · **Publisher:** GazeGames Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

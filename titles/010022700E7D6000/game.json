@@ -4,6 +4,7 @@
  "publisher": "Assemble Entertainment",
  "released": "20190818",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CE59C773211A1A49",

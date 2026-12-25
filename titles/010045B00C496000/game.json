@@ -4,6 +4,7 @@
  "publisher": "Pikii",
  "released": "20200924",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "5DB69691DDC47B45",

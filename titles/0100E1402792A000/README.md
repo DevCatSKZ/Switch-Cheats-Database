@@ -1,6 +1,6 @@
 # Verho - Curse of Faces
 
-**Title ID:** `0100E1402792A000` · **Publisher:** CobraTekku Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E1402792A000` · **Publisher:** CobraTekku Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

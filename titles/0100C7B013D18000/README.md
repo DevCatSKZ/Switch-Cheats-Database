@@ -1,6 +1,6 @@
 # Earth Defense Force 4.1: The Shadow of New Despair (JP)
 
-**Title ID:** `0100C7B013D18000` · **Publisher:** ディースリー・パブリッシャー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100C7B013D18000` · **Publisher:** ディースリー・パブリッシャー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

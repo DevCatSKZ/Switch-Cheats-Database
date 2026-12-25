@@ -1,6 +1,6 @@
 # Spinch
 
-**Title ID:** `010076D0122A8000` · **Publisher:** Akupara Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010076D0122A8000` · **Publisher:** Akupara Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

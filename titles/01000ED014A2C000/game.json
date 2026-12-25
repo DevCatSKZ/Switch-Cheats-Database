@@ -4,6 +4,7 @@
  "publisher": "Supergg.com",
  "released": "20210512",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0854BA405CD1554F",

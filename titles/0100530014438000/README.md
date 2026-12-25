@@ -1,6 +1,6 @@
 # Mary Skelter Finale
 
-**Title ID:** `0100530014438000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100530014438000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Wako Factory",
  "released": "20220601",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E8D73CF2E8D25B66",

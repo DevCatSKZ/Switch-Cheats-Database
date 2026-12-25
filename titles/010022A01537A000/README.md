@@ -1,6 +1,6 @@
 # In My Shadow
 
-**Title ID:** `010022A01537A000` · **Publisher:** OverGamez · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010022A01537A000` · **Publisher:** OverGamez · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

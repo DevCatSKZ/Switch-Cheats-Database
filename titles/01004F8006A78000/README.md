@@ -1,6 +1,6 @@
 # Super Meat Boy
 
-**Title ID:** `01004F8006A78000` · **Publisher:** BlitWorks · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004F8006A78000` · **Publisher:** BlitWorks · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

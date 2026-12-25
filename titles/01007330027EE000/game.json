@@ -4,6 +4,7 @@
  "publisher": "CAPCOM",
  "released": "20170526",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8726F5E816B001B2",

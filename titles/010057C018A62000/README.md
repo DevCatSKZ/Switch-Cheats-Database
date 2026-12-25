@@ -1,6 +1,6 @@
 # Anyaroth: The Queen's Tyranny
 
-**Title ID:** `010057C018A62000` · **Publisher:** Firenut · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010057C018A62000` · **Publisher:** Firenut · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

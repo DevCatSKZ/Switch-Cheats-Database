@@ -1,6 +1,6 @@
 # Is It Wrong to Try to Pick Up Girls in a Dungeon? Fullland of Water and Light
 
-**Title ID:** `0100C1D01F5C8000` · **Publisher:** Bushiroad · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C1D01F5C8000` · **Publisher:** Bushiroad · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

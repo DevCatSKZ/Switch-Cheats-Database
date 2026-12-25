@@ -1,6 +1,6 @@
 # Call Of Sentinels
 
-**Title ID:** `0100DC2020C50000` · **Publisher:** OverGamez · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DC2020C50000` · **Publisher:** OverGamez · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

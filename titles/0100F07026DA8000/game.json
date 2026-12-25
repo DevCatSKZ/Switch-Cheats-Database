@@ -4,6 +4,7 @@
  "publisher": "Atari",
  "released": "20260924",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A1BA532E6151E8A5",

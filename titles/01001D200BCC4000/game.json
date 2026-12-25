@@ -4,6 +4,7 @@
  "publisher": "Humble Games .",
  "released": "20190730",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B3F0E741DBE41BF5",

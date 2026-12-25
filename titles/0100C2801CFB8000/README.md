@@ -1,6 +1,6 @@
 # PAC-MAN WORLD 2 Re-PAC
 
-**Title ID:** `0100C2801CFB8000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C2801CFB8000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

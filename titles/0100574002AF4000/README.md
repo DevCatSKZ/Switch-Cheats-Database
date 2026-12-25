@@ -1,6 +1,6 @@
 # ONE PIECE Unlimited World Red Deluxe Edition
 
-**Title ID:** `0100574002AF4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100574002AF4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

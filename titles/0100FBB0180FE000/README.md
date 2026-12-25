@@ -1,6 +1,6 @@
 # Blossom Tales II: The Minotaur Prince
 
-**Title ID:** `0100FBB0180FE000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FBB0180FE000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

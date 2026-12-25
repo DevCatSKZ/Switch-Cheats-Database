@@ -1,6 +1,6 @@
 # SDガンダム ジージェネレーション クロスレイズ プレミアムGサウンドエディション
 
-**Title ID:** `010022900D3EC000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010022900D3EC000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

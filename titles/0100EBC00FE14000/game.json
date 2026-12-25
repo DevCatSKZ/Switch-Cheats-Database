@@ -4,6 +4,7 @@
  "publisher": "Game Mill",
  "released": "20201006",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "567F6B4A4D3FEA08",

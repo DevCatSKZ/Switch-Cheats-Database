@@ -4,6 +4,7 @@
  "publisher": "Dynamic Zero",
  "released": "20230331",
  "regions": "AU/EU/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3B3B5BDB05211183",

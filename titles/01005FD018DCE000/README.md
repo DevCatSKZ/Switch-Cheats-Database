@@ -1,6 +1,6 @@
 # Arcade Archives CHAMPION WRESTLER
 
-**Title ID:** `01005FD018DCE000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005FD018DCE000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

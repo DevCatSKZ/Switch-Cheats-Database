@@ -1,6 +1,6 @@
 # Primal Planet
 
-**Title ID:** `010083A02515A000` · **Publisher:** Pretty Soon · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010083A02515A000` · **Publisher:** Pretty Soon · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

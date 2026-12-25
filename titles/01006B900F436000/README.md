@@ -1,6 +1,6 @@
 # ことばのパズル もじぴったんアンコール
 
-**Title ID:** `01006B900F436000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01006B900F436000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

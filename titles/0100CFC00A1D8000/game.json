@@ -4,6 +4,7 @@
  "publisher": "Natsume Inc.",
  "released": "20180417",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CE3E20FBAD467949",

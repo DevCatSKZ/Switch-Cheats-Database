@@ -1,6 +1,8 @@
 # STORY OF SEASONS: Grand Bazaar
 
-**Title ID:** `010056901ED1A000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010056901ED1A000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # WRC 9 The Official Game
 
-**Title ID:** `01001A0011798000` · **Publisher:** Nacon · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01001A0011798000` · **Publisher:** Nacon · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

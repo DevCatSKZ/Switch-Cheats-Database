@@ -1,6 +1,6 @@
 # Rune Factory 5: Limited Edition (retail only)
 
-**Title ID:** `0100CDC013238000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100CDC013238000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

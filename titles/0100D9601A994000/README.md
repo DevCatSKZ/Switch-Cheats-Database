@@ -1,6 +1,6 @@
 # ONE PIECE ODYSSEY Deluxe Edition
 
-**Title ID:** `0100D9601A994000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D9601A994000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

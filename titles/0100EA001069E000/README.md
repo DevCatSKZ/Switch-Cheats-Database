@@ -1,6 +1,6 @@
 # Gates Of Hell
 
-**Title ID:** `0100EA001069E000` · **Publisher:** Super Icon · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EA001069E000` · **Publisher:** Super Icon · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

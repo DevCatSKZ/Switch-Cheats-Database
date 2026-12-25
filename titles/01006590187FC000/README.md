@@ -1,6 +1,6 @@
 # DARK MINUTE: Kira's Adventure
 
-**Title ID:** `01006590187FC000` · **Publisher:** Feardemic · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006590187FC000` · **Publisher:** Feardemic · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

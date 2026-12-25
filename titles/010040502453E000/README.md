@@ -1,6 +1,6 @@
 # Vampire Crawlers
 
-**Title ID:** `010040502453E000` · **Publisher:** poncle · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010040502453E000` · **Publisher:** poncle · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

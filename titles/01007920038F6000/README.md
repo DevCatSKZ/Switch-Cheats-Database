@@ -1,6 +1,6 @@
 # ACA NEOGEO MAGICIAN LORD
 
-**Title ID:** `01007920038F6000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007920038F6000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

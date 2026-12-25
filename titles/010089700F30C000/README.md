@@ -1,6 +1,6 @@
 # Valfaris
 
-**Title ID:** `010089700F30C000` · **Publisher:** Silver Lining · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010089700F30C000` · **Publisher:** Silver Lining · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

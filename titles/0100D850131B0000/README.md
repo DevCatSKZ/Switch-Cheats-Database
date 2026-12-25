@@ -1,6 +1,6 @@
 # Touhou Luna Nights
 
-**Title ID:** `0100D850131B0000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D850131B0000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Dungeon Core
 
-**Title ID:** `0100A3101A4E6000` · **Publisher:** Talismanic · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A3101A4E6000` · **Publisher:** Talismanic · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

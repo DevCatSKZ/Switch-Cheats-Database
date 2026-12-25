@@ -4,6 +4,7 @@
  "publisher": "United Label",
  "released": "20210729",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2F726D926695A220",

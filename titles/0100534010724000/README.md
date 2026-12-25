@@ -1,6 +1,6 @@
 # GALAK-Z: The Void: Deluxe Edition
 
-**Title ID:** `0100534010724000` · **Publisher:** Golem Entertainment · **Region:** EU
+**Console:** Nintendo Switch · **Title ID:** `0100534010724000` · **Publisher:** Golem Entertainment · **Region:** EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

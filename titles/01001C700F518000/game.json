@@ -4,6 +4,7 @@
  "publisher": "Direlight",
  "released": "20200407",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "12A99F6002FD464E",

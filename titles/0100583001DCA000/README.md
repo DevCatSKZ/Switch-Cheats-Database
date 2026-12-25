@@ -1,6 +1,6 @@
 # ACA NeoGeo: The King of Fighters '99
 
-**Title ID:** `0100583001DCA000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100583001DCA000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

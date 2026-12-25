@@ -1,6 +1,6 @@
 # Neptunia: Sisters VS Sisters
 
-**Title ID:** `0100A9001C042000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100A9001C042000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

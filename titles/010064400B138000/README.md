@@ -1,6 +1,6 @@
 # V-Rally 4
 
-**Title ID:** `010064400B138000` · **Publisher:** Nacon · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010064400B138000` · **Publisher:** Nacon · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

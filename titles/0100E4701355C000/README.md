@@ -1,6 +1,6 @@
 # Sword of the Necromancer
 
-**Title ID:** `0100E4701355C000` · **Publisher:** Grimorio of Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4701355C000` · **Publisher:** Grimorio of Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

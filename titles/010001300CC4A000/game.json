@@ -4,6 +4,7 @@
  "publisher": "Magic Design Studios",
  "released": "20190123",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FD5C98D408ECCD4C",

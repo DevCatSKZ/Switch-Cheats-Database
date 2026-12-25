@@ -1,6 +1,6 @@
 # 海腹川背 BaZooKa!
 
-**Title ID:** `010093A01095E000` · **Publisher:** サクセス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010093A01095E000` · **Publisher:** サクセス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

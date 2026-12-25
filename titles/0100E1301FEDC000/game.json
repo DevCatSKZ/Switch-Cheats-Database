@@ -4,6 +4,7 @@
  "publisher": "Clear River Games",
  "released": "20250206",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1CC6E9FA89FF25A9",

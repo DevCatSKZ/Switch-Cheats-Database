@@ -1,6 +1,6 @@
 # 鷹の爪VSハエの羽団
 
-**Title ID:** `01003D100EAF4000` · **Publisher:** MoonGlass · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01003D100EAF4000` · **Publisher:** MoonGlass · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

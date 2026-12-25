@@ -1,6 +1,6 @@
 # Revenant Saga
 
-**Title ID:** `0100AA2006510000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA2006510000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

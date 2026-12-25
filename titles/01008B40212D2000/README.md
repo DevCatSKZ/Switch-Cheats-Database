@@ -1,6 +1,6 @@
 # KAMiBAKO - Mythology of Cube -
 
-**Title ID:** `01008B40212D2000` · **Publisher:** Gravity · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008B40212D2000` · **Publisher:** Gravity · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

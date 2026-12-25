@@ -4,6 +4,7 @@
  "publisher": "Original Fire Games",
  "released": "20230621",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "93C7C51DE4983904",

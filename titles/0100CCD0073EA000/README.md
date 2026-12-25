@@ -1,6 +1,6 @@
 # Ninjala
 
-**Title ID:** `0100CCD0073EA000` · **Publisher:** GUNGHOONLINE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CCD0073EA000` · **Publisher:** GUNGHOONLINE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

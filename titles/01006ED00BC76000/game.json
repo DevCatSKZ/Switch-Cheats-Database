@@ -4,6 +4,7 @@
  "publisher": "KOEI TECMO AMERICA",
  "released": "20190326",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "61CDD17992865CF4",

@@ -4,6 +4,7 @@
  "publisher": "Gelato Games",
  "released": "20250213",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "668145EA9D1C92A2",

@@ -1,6 +1,6 @@
 # 黄泉ヲ裂ク華(Retail Only)
 
-**Title ID:** `0100E640118C4000` · **Publisher:** エクスペリエンス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E640118C4000` · **Publisher:** エクスペリエンス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

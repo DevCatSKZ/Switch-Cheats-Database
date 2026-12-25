@@ -1,6 +1,6 @@
 # Johnny Turbo's Arcade: Night Slashers
 
-**Title ID:** `0100F7300C90E000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F7300C90E000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

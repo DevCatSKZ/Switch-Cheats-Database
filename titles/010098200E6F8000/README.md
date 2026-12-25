@@ -1,6 +1,6 @@
 # STAR OCEAN -First Departure R-
 
-**Title ID:** `010098200E6F8000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010098200E6F8000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

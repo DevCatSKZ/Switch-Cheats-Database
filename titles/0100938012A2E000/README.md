@@ -1,6 +1,6 @@
 # Arcade Archives Gemini Wing
 
-**Title ID:** `0100938012A2E000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100938012A2E000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

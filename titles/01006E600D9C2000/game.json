@@ -4,6 +4,7 @@
  "publisher": "XGen Studios",
  "released": "20190425",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "71CEAD463A463746",

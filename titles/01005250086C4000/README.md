@@ -1,6 +1,6 @@
 # Mega Man X Legacy Collection 2
 
-**Title ID:** `01005250086C4000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005250086C4000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

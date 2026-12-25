@@ -4,6 +4,7 @@
  "publisher": "Alda Games",
  "released": "20221021",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C344D05E28A9063C",

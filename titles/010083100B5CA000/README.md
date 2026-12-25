@@ -1,6 +1,6 @@
 # Sky Force Anniversary
 
-**Title ID:** `010083100B5CA000` · **Publisher:** Infinite Dreams · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010083100B5CA000` · **Publisher:** Infinite Dreams · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

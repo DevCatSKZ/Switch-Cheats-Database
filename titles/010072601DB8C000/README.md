@@ -1,6 +1,6 @@
 # Shadow of the Ninja - Reborn
 
-**Title ID:** `010072601DB8C000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010072601DB8C000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

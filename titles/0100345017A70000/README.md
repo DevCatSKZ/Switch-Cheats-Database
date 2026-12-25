@@ -1,6 +1,6 @@
 # Vanaris Tactics
 
-**Title ID:** `0100345017A70000` · **Publisher:** Toge Productions · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100345017A70000` · **Publisher:** Toge Productions · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Tunche
 
-**Title ID:** `01006F00139DA000` · **Publisher:** HYPETRAIN DIGITAL · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006F00139DA000` · **Publisher:** HYPETRAIN DIGITAL · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Alex Kidd in Miracle World DX
 
-**Title ID:** `010025D01221A000` · **Publisher:** Max Ent Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010025D01221A000` · **Publisher:** Max Ent Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

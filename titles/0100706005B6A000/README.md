@@ -1,6 +1,6 @@
 # Anima: Gate of Memories
 
-**Title ID:** `0100706005B6A000` · **Publisher:** Anima Game Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100706005B6A000` · **Publisher:** Anima Game Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

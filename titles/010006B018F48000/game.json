@@ -4,6 +4,7 @@
  "publisher": "Beamdog",
  "released": "20230912",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F6673B1867314301",

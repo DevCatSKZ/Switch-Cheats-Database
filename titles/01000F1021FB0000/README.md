@@ -1,6 +1,6 @@
 # DRAGON QUEST MONSTERS: The Withered World
 
-**Title ID:** `01000F1021FB0000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000F1021FB0000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

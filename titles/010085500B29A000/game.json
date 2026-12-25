@@ -4,6 +4,7 @@
  "publisher": "Awesome Games",
  "released": "20190405",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8E0F8D1AB9A89843",

@@ -4,6 +4,7 @@
  "publisher": "Valorware",
  "released": "20201006",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4785B3800D07FB41",

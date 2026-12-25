@@ -4,6 +4,7 @@
  "publisher": "Marvelous Europe",
  "released": "20230905",
  "regions": "AU/EU",
+ "console": "Switch",
  "builds": [
   {
    "id": "C2CFBA98AB20C0D7",

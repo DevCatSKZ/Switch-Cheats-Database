@@ -1,9 +1,10 @@
 {
  "id": "010089C00DA6A000",
- "name": "ONE PIECE 海賊無双4 Nintendo Switch 2 Edition",
+ "name": "ONE PIECE 海賊無双4",
  "publisher": "バンダイナムコエンターテインメント",
- "released": "20251120",
+ "released": "20200326",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "20AFAC2934B74A51",

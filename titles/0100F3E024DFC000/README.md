@@ -1,6 +1,8 @@
 # Another Eden Begins
 
-**Title ID:** `0100F3E024DFC000` · **Publisher:** WRIGHT FLYER STUDIOS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F3E024DFC000` · **Publisher:** WRIGHT FLYER STUDIOS · **Region:** AU/EU/HK/JP/KR/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

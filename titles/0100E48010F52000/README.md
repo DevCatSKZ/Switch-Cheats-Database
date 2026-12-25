@@ -1,6 +1,6 @@
 # グノーシア
 
-**Title ID:** `0100E48010F52000` · **Publisher:** プチデポット · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E48010F52000` · **Publisher:** プチデポット · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

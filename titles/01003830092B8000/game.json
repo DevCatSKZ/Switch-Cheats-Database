@@ -4,6 +4,7 @@
  "publisher": "HandyGames",
  "released": "20180928",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BEA2CB7D4B453556",

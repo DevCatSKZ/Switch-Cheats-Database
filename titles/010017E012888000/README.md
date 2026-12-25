@@ -1,6 +1,6 @@
 # Wallachia: Reign of Dracula
 
-**Title ID:** `010017E012888000` · **Publisher:** PixelHeart · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010017E012888000` · **Publisher:** PixelHeart · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

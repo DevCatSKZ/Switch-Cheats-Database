@@ -4,6 +4,7 @@
  "publisher": "River Running Games",
  "released": "20240112",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4B5C9F19A2FC266A",

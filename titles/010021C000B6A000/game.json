@@ -4,6 +4,7 @@
  "publisher": "Nicalis",
  "released": "20170317",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B6E5BDB9DC12E1D1",

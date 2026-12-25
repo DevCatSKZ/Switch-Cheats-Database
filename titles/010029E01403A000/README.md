@@ -1,6 +1,6 @@
 # Disney Magical World 2: Enchanted Edition
 
-**Title ID:** `010029E01403A000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010029E01403A000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

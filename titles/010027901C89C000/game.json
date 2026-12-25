@@ -4,6 +4,7 @@
  "publisher": "Sunblink",
  "released": "20250130",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "16B2539026E94030",

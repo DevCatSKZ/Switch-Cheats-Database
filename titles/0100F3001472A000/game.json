@@ -4,6 +4,7 @@
  "publisher": "メビウス",
  "released": "20210729",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "75789D9D7DB1C04C",

@@ -1,6 +1,6 @@
 # Scott Pilgrim vs. The World™: The Game – Complete Edition
 
-**Title ID:** `0100394011C30000` · **Publisher:** Ubisoft · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100394011C30000` · **Publisher:** Ubisoft · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

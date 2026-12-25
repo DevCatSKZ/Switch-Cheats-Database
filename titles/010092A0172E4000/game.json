@@ -4,6 +4,7 @@
  "publisher": "Electronic Arts",
  "released": "20221104",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C4067E8CB3258656",

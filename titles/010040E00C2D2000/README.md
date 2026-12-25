@@ -1,6 +1,6 @@
 # Marenian Tavern Story: Patty and the Hungry God
 
-**Title ID:** `010040E00C2D2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010040E00C2D2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

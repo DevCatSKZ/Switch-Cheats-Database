@@ -1,6 +1,6 @@
 # Roulette at Aces Casino
 
-**Title ID:** `01005D3012322000` · **Publisher:** Digital Game Group · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005D3012322000` · **Publisher:** Digital Game Group · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

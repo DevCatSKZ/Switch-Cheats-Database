@@ -1,6 +1,6 @@
 # SEGA AGES Sonic The Hedgehog 2
 
-**Title ID:** `01000D200C614000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000D200C614000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Wolfenstein II®: The New Colossus™
 
-**Title ID:** `01009040091E0000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01009040091E0000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

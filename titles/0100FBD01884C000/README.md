@@ -1,6 +1,6 @@
 # AKIBA'S TRIP2 ディレクターズカット
 
-**Title ID:** `0100FBD01884C000` · **Publisher:** アクワイア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100FBD01884C000` · **Publisher:** アクワイア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

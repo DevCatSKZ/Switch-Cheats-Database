@@ -1,6 +1,6 @@
 # MONKEY BARRELS
 
-**Title ID:** `0100FBD00ED24000` · **Publisher:** Good-Feel · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100FBD00ED24000` · **Publisher:** Good-Feel · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

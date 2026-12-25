@@ -1,6 +1,6 @@
 # Hollow Cocoon
 
-**Title ID:** `010083201F234000` · **Publisher:** Regista · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010083201F234000` · **Publisher:** Regista · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

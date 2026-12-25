@@ -1,6 +1,6 @@
 # Trash Punk
 
-**Title ID:** `01008D801D9E6000` · **Publisher:** Baltoro Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008D801D9E6000` · **Publisher:** Baltoro Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

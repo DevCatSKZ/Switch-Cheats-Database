@@ -4,6 +4,7 @@
  "publisher": "Aggro Crab Games",
  "released": "20240425",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E4F2410588417D4A",

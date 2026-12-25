@@ -1,6 +1,6 @@
 # One Girl Army
 
-**Title ID:** `0100D7C01115E000` · **Publisher:** Phoenixx · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D7C01115E000` · **Publisher:** Phoenixx · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

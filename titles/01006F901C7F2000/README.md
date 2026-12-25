@@ -1,6 +1,6 @@
 # Choo-Choo Charles
 
-**Title ID:** `01006F901C7F2000` · **Publisher:** Two Star Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006F901C7F2000` · **Publisher:** Two Star Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

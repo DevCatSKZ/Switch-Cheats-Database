@@ -1,6 +1,6 @@
 # AEW: Fight Forever
 
-**Title ID:** `0100BD10190C0000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD10190C0000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

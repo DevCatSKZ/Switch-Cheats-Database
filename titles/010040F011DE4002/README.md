@@ -1,6 +1,6 @@
 # Devious Dungeon Collection Update
 
-**Title ID:** `010040F011DE4002` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010040F011DE4002` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Rockman X Anniversary Collection
 
-**Title ID:** `010012B0086C0000` · **Publisher:** カプコン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010012B0086C0000` · **Publisher:** カプコン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

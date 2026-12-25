@@ -1,6 +1,6 @@
 # Max And The Book Of Chaos
 
-**Title ID:** `0100A8C011F26000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A8C011F26000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

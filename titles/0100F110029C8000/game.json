@@ -4,6 +4,7 @@
  "publisher": "Playtonic Friends",
  "released": "20171214",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "743C88F0F1C33DBB",

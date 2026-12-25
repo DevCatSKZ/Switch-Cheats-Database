@@ -4,6 +4,7 @@
  "publisher": "Fabraz",
  "released": "20200130",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8CA43E408D847247",

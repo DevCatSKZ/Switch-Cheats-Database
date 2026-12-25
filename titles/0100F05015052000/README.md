@@ -1,6 +1,6 @@
 # Rise of the Third Power
 
-**Title ID:** `0100F05015052000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F05015052000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 牧場物語 Welcome！ワンダフルライフ
 
-**Title ID:** `0100936018EB4000` · **Publisher:** マーベラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100936018EB4000` · **Publisher:** マーベラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

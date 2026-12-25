@@ -1,6 +1,6 @@
 # Life is Strange 2
 
-**Title ID:** `0100FD101186C000` · **Publisher:** Square Enix Europe LTD · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FD101186C000` · **Publisher:** Square Enix Europe LTD · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

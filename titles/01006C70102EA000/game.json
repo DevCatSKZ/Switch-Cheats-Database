@@ -4,6 +4,7 @@
  "publisher": "FIVE12 GAMES",
  "released": "20200124",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5540DB46DBE1C7A6",

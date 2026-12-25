@@ -1,6 +1,6 @@
 # Castle of Heart
 
-**Title ID:** `01003C100445C000` · **Publisher:** 7Levels · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003C100445C000` · **Publisher:** 7Levels · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

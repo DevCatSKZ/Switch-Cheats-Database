@@ -1,6 +1,6 @@
 # The Great Ace Attorney Chronicles
 
-**Title ID:** `010036E00FB20000` · **Publisher:** CAPCOM · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010036E00FB20000` · **Publisher:** CAPCOM · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

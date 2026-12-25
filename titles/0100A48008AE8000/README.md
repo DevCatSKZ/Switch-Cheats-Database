@@ -1,6 +1,6 @@
 # Bleed 2
 
-**Title ID:** `0100A48008AE8000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A48008AE8000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

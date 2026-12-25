@@ -1,6 +1,6 @@
 # Devil Engine
 
-**Title ID:** `010031B00CF66000` · **Publisher:** Poppy Works · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010031B00CF66000` · **Publisher:** Poppy Works · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

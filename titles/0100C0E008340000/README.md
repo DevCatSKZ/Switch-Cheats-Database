@@ -1,6 +1,6 @@
 # Samurai Aces III: Sengoku Cannon for Nintendo Switch™
 
-**Title ID:** `0100C0E008340000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C0E008340000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

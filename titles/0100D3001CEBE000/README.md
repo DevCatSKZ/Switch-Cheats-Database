@@ -1,6 +1,6 @@
 # Ikki Unite
 
-**Title ID:** `0100D3001CEBE000` · **Publisher:** SUNSOFT · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D3001CEBE000` · **Publisher:** SUNSOFT · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # LEGO® Harry Potter™ Collection
 
-**Title ID:** `010052A00B5D2000` · **Publisher:** WB Games · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010052A00B5D2000` · **Publisher:** WB Games · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

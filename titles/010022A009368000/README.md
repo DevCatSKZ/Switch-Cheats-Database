@@ -1,6 +1,6 @@
 # Voxel Shot for Nintendo Switch（ボクセルショット）
 
-**Title ID:** `010022A009368000` · **Publisher:** SAT-BOX · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010022A009368000` · **Publisher:** SAT-BOX · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

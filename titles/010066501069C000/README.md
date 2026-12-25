@@ -1,6 +1,6 @@
 # SAMURAI SHODOWN
 
-**Title ID:** `010066501069C000` · **Publisher:** PLAION · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `010066501069C000` · **Publisher:** PLAION · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

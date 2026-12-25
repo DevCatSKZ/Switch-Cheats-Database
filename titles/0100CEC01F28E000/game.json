@@ -4,6 +4,7 @@
  "publisher": "Sadi Makes Games",
  "released": "20240525",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7BAB90C1D4103503",

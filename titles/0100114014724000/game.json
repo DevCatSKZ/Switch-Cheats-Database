@@ -4,6 +4,7 @@
  "publisher": "Chucklefish",
  "released": "20210527",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4620F3BB04D55348",

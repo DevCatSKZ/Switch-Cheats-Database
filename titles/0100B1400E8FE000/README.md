@@ -1,6 +1,6 @@
 # Sakuna: Of Rice and Ruin
 
-**Title ID:** `0100B1400E8FE000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100B1400E8FE000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

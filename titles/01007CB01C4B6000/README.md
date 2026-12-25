@@ -1,6 +1,6 @@
 # 超次次元ゲイム ネプテューヌRe;Birth1
 
-**Title ID:** `01007CB01C4B6000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007CB01C4B6000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

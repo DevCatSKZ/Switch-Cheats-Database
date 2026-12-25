@@ -4,6 +4,7 @@
  "publisher": "Fulqrum Publishing",
  "released": "20190510",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "06A06F7F844B3048",

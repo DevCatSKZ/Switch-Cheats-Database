@@ -1,6 +1,6 @@
 # Doomsday Hunters
 
-**Title ID:** `0100A2C00E916000` · **Publisher:** Gameplay First · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A2C00E916000` · **Publisher:** Gameplay First · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

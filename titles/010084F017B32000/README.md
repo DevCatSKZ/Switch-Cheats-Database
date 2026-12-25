@@ -1,6 +1,6 @@
 # The Dark Pictures Anthology: Little Hope
 
-**Title ID:** `010084F017B32000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010084F017B32000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

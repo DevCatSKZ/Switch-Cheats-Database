@@ -1,6 +1,6 @@
 # Eastward
 
-**Title ID:** `010071B00F63A000` · **Publisher:** Chucklefish · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010071B00F63A000` · **Publisher:** Chucklefish · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

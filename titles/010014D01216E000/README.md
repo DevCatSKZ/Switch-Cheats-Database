@@ -1,6 +1,6 @@
 # ルーンファクトリー５
 
-**Title ID:** `010014D01216E000` · **Publisher:** マーベラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010014D01216E000` · **Publisher:** マーベラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

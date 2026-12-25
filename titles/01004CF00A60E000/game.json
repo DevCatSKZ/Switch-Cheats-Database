@@ -4,6 +4,7 @@
  "publisher": "FraxelGames",
  "released": "20180428",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6C8970071EF11148",

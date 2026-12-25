@@ -1,6 +1,6 @@
 # Crash Dummy
 
-**Title ID:** `010046600BD0E000` · **Publisher:** Funbox Media · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010046600BD0E000` · **Publisher:** Funbox Media · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

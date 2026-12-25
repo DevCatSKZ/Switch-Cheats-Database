@@ -1,6 +1,6 @@
 # Bloodstained: Curse of the Moon 2
 
-**Title ID:** `01004680124E6000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004680124E6000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

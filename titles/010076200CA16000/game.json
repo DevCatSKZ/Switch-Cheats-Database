@@ -4,6 +4,7 @@
  "publisher": "mebius.",
  "released": "20190620",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3E85B413D006E7F4",

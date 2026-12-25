@@ -4,6 +4,7 @@
  "publisher": "Passion Republic Games",
  "released": "20230803",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E250BE553747FF31",

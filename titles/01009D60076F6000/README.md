@@ -1,6 +1,6 @@
 # Enter the Gungeon
 
-**Title ID:** `01009D60076F6000` · **Publisher:** Devolver Digital · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009D60076F6000` · **Publisher:** Devolver Digital · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

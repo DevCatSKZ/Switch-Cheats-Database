@@ -1,6 +1,6 @@
 # MachiKnights -Blood bagos-
 
-**Title ID:** `0100F2400D434000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2400D434000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

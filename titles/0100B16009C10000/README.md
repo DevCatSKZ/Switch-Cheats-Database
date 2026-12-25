@@ -1,6 +1,6 @@
 # SINNER: Sacrifice for Redemption
 
-**Title ID:** `0100B16009C10000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B16009C10000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # SNACK WORLD: THE DUNGEON CRAWL — GOLD
 
-**Title ID:** `010010400D46A000` · **Publisher:** LEVEL5 · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010010400D46A000` · **Publisher:** LEVEL5 · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

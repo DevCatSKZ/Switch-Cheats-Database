@@ -1,6 +1,6 @@
 # OMG Zombies!
 
-**Title ID:** `01006DB00D970000` · **Publisher:** Ghostlight · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006DB00D970000` · **Publisher:** Ghostlight · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

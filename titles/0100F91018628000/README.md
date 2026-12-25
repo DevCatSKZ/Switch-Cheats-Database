@@ -1,6 +1,6 @@
 # TY the Tasmanian Tiger® 4: Bush Rescue Returns™
 
-**Title ID:** `0100F91018628000` · **Publisher:** Krome Studios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F91018628000` · **Publisher:** Krome Studios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # New Star Manager
 
-**Title ID:** `010082900C5FA000` · **Publisher:** FiveAcesPublishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010082900C5FA000` · **Publisher:** FiveAcesPublishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

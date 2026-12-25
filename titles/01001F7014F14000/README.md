@@ -1,6 +1,6 @@
 # TOKOYO: The Tower of Perpetuity
 
-**Title ID:** `01001F7014F14000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001F7014F14000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

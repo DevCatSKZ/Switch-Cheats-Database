@@ -4,6 +4,7 @@
  "publisher": "Talismanic",
  "released": "20230302",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D020A51E502B056F",

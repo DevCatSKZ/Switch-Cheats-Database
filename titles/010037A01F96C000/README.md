@@ -1,6 +1,6 @@
 # Shadows of the Damned: Hella Remastered
 
-**Title ID:** `010037A01F96C000` · **Publisher:** Grasshopper Manufacture · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010037A01F96C000` · **Publisher:** Grasshopper Manufacture · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

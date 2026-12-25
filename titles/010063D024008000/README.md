@@ -1,6 +1,6 @@
 # LumenTale: Memories of Trey
 
-**Title ID:** `010063D024008000` · **Publisher:** Team17 · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010063D024008000` · **Publisher:** Team17 · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

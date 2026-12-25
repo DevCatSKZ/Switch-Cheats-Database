@@ -4,6 +4,7 @@
  "publisher": "SteelArtsSoftware",
  "released": "20210204",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6867B68D25D91F55",

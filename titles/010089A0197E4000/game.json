@@ -4,6 +4,7 @@
  "publisher": "poncle",
  "released": "20230817",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "35530D55FAB389EF",

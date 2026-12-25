@@ -1,6 +1,6 @@
 # 真・女神転生Ⅲ NOCTURNE HD REMASTER
 
-**Title ID:** `010045800ED1E000` · **Publisher:** アトラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010045800ED1E000` · **Publisher:** アトラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

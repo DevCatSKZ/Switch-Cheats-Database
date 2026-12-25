@@ -1,6 +1,6 @@
 # Heaven Dust
 
-**Title ID:** `010059100D928000` · **Publisher:** indienova · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010059100D928000` · **Publisher:** indienova · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 드래곤볼 Z 카카로트 + 새로운 각성 편
 
-**Title ID:** `0100FD70134FA000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100FD70134FA000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "BonusXP",
  "released": "20200204",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "01744DBED078494C",

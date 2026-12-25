@@ -1,6 +1,6 @@
 # Fall Guys
 
-**Title ID:** `0100C3C015738000` · **Publisher:** Epic Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C3C015738000` · **Publisher:** Epic Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Empire of Sin
 
-**Title ID:** `010058600E530000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010058600E530000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

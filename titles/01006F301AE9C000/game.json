@@ -4,6 +4,7 @@
  "publisher": "Microsoft Studios",
  "released": "20240416",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F50C38B64DE532F7",

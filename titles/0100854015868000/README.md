@@ -1,6 +1,6 @@
 # STAR WARS™: Knights of the Old Republic™
 
-**Title ID:** `0100854015868000` · **Publisher:** Aspyr · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100854015868000` · **Publisher:** Aspyr · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

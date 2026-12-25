@@ -1,6 +1,6 @@
 # Captain Toad™: Treasure Tracker
 
-**Title ID:** `01009BF0072D4000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009BF0072D4000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

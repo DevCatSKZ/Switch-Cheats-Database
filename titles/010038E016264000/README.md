@@ -1,6 +1,6 @@
 # Mega Man Battle Network Legacy Collection Vol.1
 
-**Title ID:** `010038E016264000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010038E016264000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

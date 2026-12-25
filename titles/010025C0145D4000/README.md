@@ -1,6 +1,6 @@
 # GUNDAM BREAKER 4
 
-**Title ID:** `010025C0145D4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010025C0145D4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

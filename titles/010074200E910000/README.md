@@ -1,6 +1,6 @@
 # Super Street: Racer
 
-**Title ID:** `010074200E910000` · **Publisher:** Funbox Media · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010074200E910000` · **Publisher:** Funbox Media · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

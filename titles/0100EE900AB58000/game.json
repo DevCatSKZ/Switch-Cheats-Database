@@ -4,6 +4,7 @@
  "publisher": "アークシステムワークス",
  "released": "20190207",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "1C1F052D10A63EEF",

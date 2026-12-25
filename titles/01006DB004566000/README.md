@@ -1,6 +1,6 @@
 # Caveman Warriors
 
-**Title ID:** `01006DB004566000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006DB004566000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

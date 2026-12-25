@@ -4,6 +4,7 @@
  "publisher": "Eugene Lazebny",
  "released": "20190801",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C1E79C256BDF6E41",

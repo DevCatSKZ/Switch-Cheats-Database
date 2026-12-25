@@ -4,6 +4,7 @@
  "publisher": "Raw Fury",
  "released": "20181211",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "25EBB33C64652D39",

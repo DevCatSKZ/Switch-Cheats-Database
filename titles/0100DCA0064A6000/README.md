@@ -1,6 +1,6 @@
 # Luigi’s Mansion™ 3
 
-**Title ID:** `0100DCA0064A6000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DCA0064A6000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

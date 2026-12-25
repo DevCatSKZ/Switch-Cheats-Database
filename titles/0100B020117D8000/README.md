@@ -1,6 +1,6 @@
 # ライザのアトリエ２ ～失われた伝承と秘密の妖精～
 
-**Title ID:** `0100B020117D8000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100B020117D8000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

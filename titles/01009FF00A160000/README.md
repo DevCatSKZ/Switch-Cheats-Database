@@ -1,6 +1,6 @@
 # Toy Stunt Bike: Tiptop's Trials
 
-**Title ID:** `01009FF00A160000` · **Publisher:** Wobbly Tooth · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009FF00A160000` · **Publisher:** Wobbly Tooth · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

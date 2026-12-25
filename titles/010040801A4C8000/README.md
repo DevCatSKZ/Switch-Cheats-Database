@@ -1,6 +1,6 @@
 # Blasphemous 2
 
-**Title ID:** `010040801A4C8000` · **Publisher:** Team17 · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010040801A4C8000` · **Publisher:** Team17 · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

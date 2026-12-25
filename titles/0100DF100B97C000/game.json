@@ -4,6 +4,7 @@
  "publisher": "EXOR Studios",
  "released": "20190221",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B0D911BC4C9A3760",

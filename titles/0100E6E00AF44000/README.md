@@ -1,6 +1,6 @@
 # Octogeddon
 
-**Title ID:** `0100E6E00AF44000` · **Publisher:** All Yes Good · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E6E00AF44000` · **Publisher:** All Yes Good · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

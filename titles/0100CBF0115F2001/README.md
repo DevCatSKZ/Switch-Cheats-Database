@@ -1,6 +1,6 @@
 # Slain / Valfaris Big Sugar Bundle
 
-**Title ID:** `0100CBF0115F2001` · **Publisher:** Silver Lining Interactive
+**Console:** Nintendo Switch · **Title ID:** `0100CBF0115F2001` · **Publisher:** Silver Lining Interactive
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

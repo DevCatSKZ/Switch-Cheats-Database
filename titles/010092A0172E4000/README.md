@@ -1,6 +1,6 @@
 # It Takes Two
 
-**Title ID:** `010092A0172E4000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010092A0172E4000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

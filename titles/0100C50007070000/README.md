@@ -1,6 +1,6 @@
 # Ginger: Beyond the Crystal
 
-**Title ID:** `0100C50007070000` · **Publisher:** Badland Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C50007070000` · **Publisher:** Badland Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

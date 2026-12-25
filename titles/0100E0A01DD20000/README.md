@@ -1,6 +1,6 @@
 # Beyond Good & Evil - 20th Anniversary Edition
 
-**Title ID:** `0100E0A01DD20000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E0A01DD20000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

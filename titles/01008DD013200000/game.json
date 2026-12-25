@@ -4,6 +4,7 @@
  "publisher": "iam8bit",
  "released": "20200917",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "11C33C7C2DBD3C54",

@@ -4,6 +4,7 @@
  "publisher": "Ludosity",
  "released": "20200319",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B375F9C4583E074B",

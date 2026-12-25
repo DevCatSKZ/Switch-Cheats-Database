@@ -4,6 +4,7 @@
  "publisher": "X.D. Network",
  "released": "20180531",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "684A8D1AEBEB7845",

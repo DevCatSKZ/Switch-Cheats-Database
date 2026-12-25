@@ -4,6 +4,7 @@
  "publisher": "Blingame",
  "released": "20220825",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E0C62608B361B344",

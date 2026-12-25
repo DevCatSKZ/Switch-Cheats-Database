@@ -4,6 +4,7 @@
  "publisher": "Tozai Games",
  "released": "20181128",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A9BAB930855CED47",

@@ -1,6 +1,6 @@
 # Shadow Blade: Reload
 
-**Title ID:** `0100D5500DA94000` · **Publisher:** Dead Mage · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D5500DA94000` · **Publisher:** Dead Mage · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

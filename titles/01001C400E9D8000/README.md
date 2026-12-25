@@ -1,6 +1,6 @@
 # ペルソナ５ スクランブル ザ ファントム ストライカーズ
 
-**Title ID:** `01001C400E9D8000` · **Publisher:** アトラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01001C400E9D8000` · **Publisher:** アトラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

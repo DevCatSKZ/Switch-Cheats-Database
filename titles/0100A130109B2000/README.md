@@ -1,6 +1,6 @@
 # Summer in Mara
 
-**Title ID:** `0100A130109B2000` · **Publisher:** CHIBIG · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A130109B2000` · **Publisher:** CHIBIG · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

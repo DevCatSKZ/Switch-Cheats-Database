@@ -1,6 +1,6 @@
 # ソードアート・オンライン -ホロウ・リアリゼーション- DELUXE EDITION
 
-**Title ID:** `0100A1100B70E000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100A1100B70E000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

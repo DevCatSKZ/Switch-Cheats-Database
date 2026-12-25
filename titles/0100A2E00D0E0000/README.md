@@ -1,6 +1,6 @@
 # Alien Cruise
 
-**Title ID:** `0100A2E00D0E0000` · **Publisher:** CottonGame · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A2E00D0E0000` · **Publisher:** CottonGame · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

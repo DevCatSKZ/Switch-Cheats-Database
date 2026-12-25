@@ -4,6 +4,7 @@
  "publisher": "Clouded Leopard Entertainment",
  "released": "20230420",
  "regions": "HK/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "AA55D3B417DF098B",

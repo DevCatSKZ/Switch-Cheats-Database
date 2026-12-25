@@ -1,6 +1,6 @@
 # Chernobylite Complete Edition
 
-**Title ID:** `01000AB01F9C0000` · **Publisher:** Untold Tales · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000AB01F9C0000` · **Publisher:** Untold Tales · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

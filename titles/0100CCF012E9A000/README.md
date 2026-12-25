@@ -1,6 +1,6 @@
 # ENDER LILIES: Quietus of the Knights
 
-**Title ID:** `0100CCF012E9A000` · **Publisher:** Binary Haze Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CCF012E9A000` · **Publisher:** Binary Haze Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

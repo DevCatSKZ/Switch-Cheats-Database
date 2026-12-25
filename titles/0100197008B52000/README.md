@@ -1,6 +1,6 @@
 # GRIDD: Retroenhanced
 
-**Title ID:** `0100197008B52000` · **Publisher:** Antab Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100197008B52000` · **Publisher:** Antab Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

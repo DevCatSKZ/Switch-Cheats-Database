@@ -1,6 +1,6 @@
 # 妖怪学園Y ～ワイワイ学園生活～
 
-**Title ID:** `010051D010FC2000` · **Publisher:** レベルファイブ · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `010051D010FC2000` · **Publisher:** レベルファイブ · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

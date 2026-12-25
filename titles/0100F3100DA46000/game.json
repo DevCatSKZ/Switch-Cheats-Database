@@ -4,6 +4,7 @@
  "publisher": "セガ",
  "released": "20200213",
  "regions": "HK/JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "CADFCD07E6596093",

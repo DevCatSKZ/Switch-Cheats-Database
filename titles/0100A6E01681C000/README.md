@@ -1,6 +1,6 @@
 # METAL DOGS
 
-**Title ID:** `0100A6E01681C000` · **Publisher:** 24Frame · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A6E01681C000` · **Publisher:** 24Frame · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

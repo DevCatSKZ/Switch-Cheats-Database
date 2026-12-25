@@ -4,6 +4,7 @@
  "publisher": "indie.io",
  "released": "20231109",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DE80092DADF600A2",

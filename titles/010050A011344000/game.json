@@ -4,6 +4,7 @@
  "publisher": "FRONTIER",
  "released": "20201103",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B0708A7BE9D178D9",

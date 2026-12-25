@@ -1,6 +1,6 @@
 # DRAGON QUEST MONSTERS: The Dark Prince (DEMO)
 
-**Title ID:** `010058E01AC2C000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010058E01AC2C000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

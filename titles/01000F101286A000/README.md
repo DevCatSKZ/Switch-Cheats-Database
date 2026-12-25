@@ -1,6 +1,6 @@
 # WE ARE DOOMED
 
-**Title ID:** `01000F101286A000` · **Publisher:** Vertex Pop Inc. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000F101286A000` · **Publisher:** Vertex Pop Inc. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

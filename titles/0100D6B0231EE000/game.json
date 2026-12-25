@@ -4,6 +4,7 @@
  "publisher": "Lemport",
  "released": "20250624",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "092719A3E0957AEE",

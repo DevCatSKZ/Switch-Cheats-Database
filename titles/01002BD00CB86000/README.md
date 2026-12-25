@@ -1,6 +1,6 @@
 # Panty Party
 
-**Title ID:** `01002BD00CB86000` · **Publisher:** COSEN · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002BD00CB86000` · **Publisher:** COSEN · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

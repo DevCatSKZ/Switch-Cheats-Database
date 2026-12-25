@@ -4,6 +4,7 @@
  "publisher": "Devolver Digital",
  "released": "20230913",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C60C39AD9799263C",

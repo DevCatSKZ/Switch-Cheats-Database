@@ -1,6 +1,6 @@
 # Everdeep Aurora
 
-**Title ID:** `010058E0224C2000` · **Publisher:** Ysbryd Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010058E0224C2000` · **Publisher:** Ysbryd Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

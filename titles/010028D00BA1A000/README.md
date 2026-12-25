@@ -1,6 +1,6 @@
 # The Sinking City
 
-**Title ID:** `010028D00BA1A000` · **Publisher:** Frogwares · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010028D00BA1A000` · **Publisher:** Frogwares · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Tribute Games",
  "released": "20180309",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6CB9AA4D4E880356",

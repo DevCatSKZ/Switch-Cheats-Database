@@ -4,6 +4,7 @@
  "publisher": "Gameforge 4D",
  "released": "20230803",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "89CA3A7E7E01A908",

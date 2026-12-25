@@ -4,6 +4,7 @@
  "publisher": "Art Games Studio",
  "released": "20210211",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "81C77252A08B20AA",

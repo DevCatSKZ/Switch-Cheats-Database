@@ -1,6 +1,6 @@
 # Redeemer: Enhanced Edition
 
-**Title ID:** `01000D100DCF8000` · **Publisher:** PLAION · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000D100DCF8000` · **Publisher:** PLAION · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

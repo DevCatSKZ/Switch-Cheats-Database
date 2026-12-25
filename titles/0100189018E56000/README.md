@@ -1,6 +1,6 @@
 # GrimGrimoire OnceMore
 
-**Title ID:** `0100189018E56000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100189018E56000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

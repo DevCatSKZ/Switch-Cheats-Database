@@ -1,6 +1,6 @@
 # GRIME
 
-**Title ID:** `0100F300169B6000` · **Publisher:** Akupara Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F300169B6000` · **Publisher:** Akupara Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

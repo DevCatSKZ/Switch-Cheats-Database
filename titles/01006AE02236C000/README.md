@@ -1,6 +1,6 @@
 # Double Dragon Revive
 
-**Title ID:** `01006AE02236C000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006AE02236C000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

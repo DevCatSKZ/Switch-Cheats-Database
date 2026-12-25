@@ -1,6 +1,6 @@
 # The Touryst
 
-**Title ID:** `0100C3300D8C4000` · **Publisher:** Shin’en Multimedia · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C3300D8C4000` · **Publisher:** Shin’en Multimedia · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

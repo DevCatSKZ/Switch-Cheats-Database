@@ -1,6 +1,6 @@
 # Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants
 
-**Title ID:** `0100C7601CDAC000` · **Publisher:** Game Mill · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C7601CDAC000` · **Publisher:** Game Mill · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

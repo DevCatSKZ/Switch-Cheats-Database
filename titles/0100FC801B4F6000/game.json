@@ -4,6 +4,7 @@
  "publisher": "AnelaGamesStudio",
  "released": "20230518",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EAC55455D8592EAF",

@@ -1,6 +1,6 @@
 # Ys VIII: Lacrimosa of DANA
 
-**Title ID:** `01007F200B0C0000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007F200B0C0000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

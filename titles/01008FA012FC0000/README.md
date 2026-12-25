@@ -1,6 +1,6 @@
 # Crystal Ortha
 
-**Title ID:** `01008FA012FC0000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008FA012FC0000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

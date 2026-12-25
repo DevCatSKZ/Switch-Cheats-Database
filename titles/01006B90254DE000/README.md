@@ -1,6 +1,6 @@
 # Dunkirk - The Forgotten Soldier
 
-**Title ID:** `01006B90254DE000` · **Publisher:** GAME NACIONAL · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006B90254DE000` · **Publisher:** GAME NACIONAL · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

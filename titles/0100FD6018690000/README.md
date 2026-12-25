@@ -1,6 +1,6 @@
 # Astronite
 
-**Title ID:** `0100FD6018690000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FD6018690000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

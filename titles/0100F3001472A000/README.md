@@ -1,6 +1,6 @@
 # スサノオ～日本神話RPG～
 
-**Title ID:** `0100F3001472A000` · **Publisher:** メビウス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100F3001472A000` · **Publisher:** メビウス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

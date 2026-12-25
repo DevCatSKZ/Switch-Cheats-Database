@@ -1,6 +1,6 @@
 # 妖怪ウォッチ4++(Retail only)
 
-**Title ID:** `010086C00AF7C000` · **Publisher:** レベルファイブ · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `010086C00AF7C000` · **Publisher:** レベルファイブ · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "CyberConnect2",
  "released": "20210728",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "915A86B4D6A5EACD",

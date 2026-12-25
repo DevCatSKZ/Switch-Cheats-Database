@@ -4,6 +4,7 @@
  "publisher": "Stray Fawn",
  "released": "20200903",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "34A500AA3FAFFF47",

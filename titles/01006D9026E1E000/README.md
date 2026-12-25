@@ -1,6 +1,6 @@
 # Croc 2 Kingdom of Gobbos
 
-**Title ID:** `01006D9026E1E000` · **Publisher:** Argonaut Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006D9026E1E000` · **Publisher:** Argonaut Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

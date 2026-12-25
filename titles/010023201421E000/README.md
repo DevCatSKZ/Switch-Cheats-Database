@@ -1,6 +1,6 @@
 # Atelier Firis: The Alchemist and the Mysterious Journey DX
 
-**Title ID:** `010023201421E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010023201421E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

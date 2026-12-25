@@ -1,6 +1,6 @@
 # Concept Destruction
 
-**Title ID:** `0100971011224000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100971011224000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

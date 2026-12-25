@@ -4,6 +4,7 @@
  "publisher": "V Publishing",
  "released": "20251120",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BC18BFC4C64571A9",

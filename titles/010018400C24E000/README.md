@@ -1,6 +1,6 @@
 # Seven Knights -Time Wanderer-
 
-**Title ID:** `010018400C24E000` · **Publisher:** Netmarble Corporation · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010018400C24E000` · **Publisher:** Netmarble Corporation · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

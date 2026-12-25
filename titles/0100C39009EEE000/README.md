@@ -1,6 +1,6 @@
 # 와일드 건즈 리로디드
 
-**Title ID:** `0100C39009EEE000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100C39009EEE000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

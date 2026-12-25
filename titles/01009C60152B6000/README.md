@@ -1,6 +1,6 @@
 # ANIMUS: Revenant
 
-**Title ID:** `01009C60152B6000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009C60152B6000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

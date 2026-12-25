@@ -1,6 +1,6 @@
 # Cecconoid
 
-**Title ID:** `01007A1012852000` · **Publisher:** Thalamus Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007A1012852000` · **Publisher:** Thalamus Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

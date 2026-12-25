@@ -1,6 +1,6 @@
 # Dark Quest 4
 
-**Title ID:** `0100BFD0234FC000` · **Publisher:** Brain Seal Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BFD0234FC000` · **Publisher:** Brain Seal Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

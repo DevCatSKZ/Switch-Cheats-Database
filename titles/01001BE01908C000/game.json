@@ -4,6 +4,7 @@
  "publisher": "Milestone",
  "released": "20231019",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EBD417A7EB6B5486",

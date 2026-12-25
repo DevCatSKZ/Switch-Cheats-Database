@@ -1,6 +1,6 @@
 # Violet Wisteria
 
-**Title ID:** `0100D9A01D760000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D9A01D760000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

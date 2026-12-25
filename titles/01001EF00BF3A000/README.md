@@ -1,6 +1,6 @@
 # Trouserheart
 
-**Title ID:** `01001EF00BF3A000` · **Publisher:** Kyy Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001EF00BF3A000` · **Publisher:** Kyy Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

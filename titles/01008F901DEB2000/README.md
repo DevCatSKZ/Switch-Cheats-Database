@@ -1,6 +1,6 @@
 # 4 The Elements
 
-**Title ID:** `01008F901DEB2000` · **Publisher:** Mito Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008F901DEB2000` · **Publisher:** Mito Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

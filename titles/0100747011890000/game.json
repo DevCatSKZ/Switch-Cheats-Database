@@ -4,6 +4,7 @@
  "publisher": "Numskull Games",
  "released": "20210429",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "47841761051E4741",

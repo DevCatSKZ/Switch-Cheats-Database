@@ -1,6 +1,6 @@
 # Snow Bros. Wonderland
 
-**Title ID:** `0100A0A01D520000` · **Publisher:** TATSUJIN · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100A0A01D520000` · **Publisher:** TATSUJIN · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

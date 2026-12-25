@@ -1,6 +1,6 @@
 # NieR:Automata The End of YoRHa Edition
 
-**Title ID:** `0100B8E016F76000` · **Publisher:** Square Enix · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100B8E016F76000` · **Publisher:** Square Enix · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

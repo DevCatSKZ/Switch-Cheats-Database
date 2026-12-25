@@ -1,6 +1,6 @@
 # Super Phantom Cat: Remake
 
-**Title ID:** `0100C9A00D124000` · **Publisher:** VEEWO GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C9A00D124000` · **Publisher:** VEEWO GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

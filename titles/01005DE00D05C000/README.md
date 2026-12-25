@@ -1,6 +1,6 @@
 # EA SPORTS™ FIFA 20 Nintendo Switch™ Legacy Edition
 
-**Title ID:** `01005DE00D05C000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005DE00D05C000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

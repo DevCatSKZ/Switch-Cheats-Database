@@ -1,6 +1,6 @@
 # Spirit Arena
 
-**Title ID:** `010001B01398C000` · **Publisher:** JanduSoft · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010001B01398C000` · **Publisher:** JanduSoft · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

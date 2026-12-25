@@ -1,6 +1,6 @@
 # Windbound
 
-**Title ID:** `010044000F7F2000` · **Publisher:** PLAION · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010044000F7F2000` · **Publisher:** PLAION · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

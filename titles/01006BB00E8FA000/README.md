@@ -1,6 +1,6 @@
 # BurgerTime Party!
 
-**Title ID:** `01006BB00E8FA000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01006BB00E8FA000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

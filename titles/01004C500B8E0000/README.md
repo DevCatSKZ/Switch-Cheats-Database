@@ -1,6 +1,6 @@
 # Monkey King: Master of the Clouds
 
-**Title ID:** `01004C500B8E0000` · **Publisher:** UFO Interactive · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01004C500B8E0000` · **Publisher:** UFO Interactive · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

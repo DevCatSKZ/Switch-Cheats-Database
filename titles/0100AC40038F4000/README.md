@@ -1,6 +1,6 @@
 # ACA NEOGEO AERO FIGHTERS 2
 
-**Title ID:** `0100AC40038F4000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100AC40038F4000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

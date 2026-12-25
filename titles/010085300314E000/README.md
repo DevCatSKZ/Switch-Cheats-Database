@@ -1,6 +1,6 @@
 # KAMIKO
 
-**Title ID:** `010085300314E000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010085300314E000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

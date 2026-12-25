@@ -1,6 +1,6 @@
 # River City Melee Mach!!
 
-**Title ID:** `0100B2100767C000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B2100767C000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

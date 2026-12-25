@@ -1,6 +1,6 @@
 # Bullets & Brains
 
-**Title ID:** `01006F0020DDE000` · **Publisher:** No Gravity Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006F0020DDE000` · **Publisher:** No Gravity Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Pinball FX
 
-**Title ID:** `0100DA70186D4000` · **Publisher:** Zen Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA70186D4000` · **Publisher:** Zen Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

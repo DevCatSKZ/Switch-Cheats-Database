@@ -1,6 +1,8 @@
 # BALL x PIT
 
-**Title ID:** `010086A022444000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010086A022444000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

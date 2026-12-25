@@ -1,6 +1,6 @@
 # Hand of Fate 2
 
-**Title ID:** `01003620068EA000` · **Publisher:** DefiantDevelopment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003620068EA000` · **Publisher:** DefiantDevelopment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

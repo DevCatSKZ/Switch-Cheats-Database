@@ -1,6 +1,6 @@
 # Dusk Diver 2
 
-**Title ID:** `01003980174BC000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01003980174BC000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

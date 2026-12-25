@@ -1,6 +1,6 @@
 # Totally Accurate Battle Simulator
 
-**Title ID:** `0100BCF017122000` · **Publisher:** Landfall Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BCF017122000` · **Publisher:** Landfall Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

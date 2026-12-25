@@ -4,6 +4,7 @@
  "publisher": "8-4",
  "released": "20180918",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "24DB41FCD513D080",

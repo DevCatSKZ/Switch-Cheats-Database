@@ -1,6 +1,6 @@
 # Twin Blades of the Three Kingdoms
 
-**Title ID:** `0100F5A017FE8000` · **Publisher:** UNICO · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F5A017FE8000` · **Publisher:** UNICO · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

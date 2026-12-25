@@ -1,6 +1,6 @@
 # MARVEL ULTIMATE ALLIANCE 3: The Black Order
 
-**Title ID:** `010060700AC50000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010060700AC50000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

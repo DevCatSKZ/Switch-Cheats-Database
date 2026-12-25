@@ -1,6 +1,6 @@
 # Unto The End
 
-**Title ID:** `0100E49013190000` · **Publisher:** Big Sugar · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E49013190000` · **Publisher:** Big Sugar · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Ori and the Blind Forest: Definitive Edition
 
-**Title ID:** `010061D00DB74000` · **Publisher:** Microsoft Studios · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010061D00DB74000` · **Publisher:** Microsoft Studios · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

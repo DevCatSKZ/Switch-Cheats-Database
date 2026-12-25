@@ -1,6 +1,6 @@
 # 3000th Duel
 
-**Title ID:** `0100FB5010D2E000` · **Publisher:** Neopopcorn · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FB5010D2E000` · **Publisher:** Neopopcorn · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

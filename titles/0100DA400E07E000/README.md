@@ -1,6 +1,6 @@
 # Radiation City
 
-**Title ID:** `0100DA400E07E000` · **Publisher:** Atypical Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA400E07E000` · **Publisher:** Atypical Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

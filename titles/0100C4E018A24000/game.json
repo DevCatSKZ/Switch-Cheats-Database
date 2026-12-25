@@ -4,6 +4,7 @@
  "publisher": "Forever Entertainment",
  "released": "20231005",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FA425936F5294B73",

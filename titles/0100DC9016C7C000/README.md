@@ -1,6 +1,6 @@
 # Touken Ranbu Warriors
 
-**Title ID:** `0100DC9016C7C000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DC9016C7C000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

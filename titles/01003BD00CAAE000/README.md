@@ -1,6 +1,6 @@
 # Wolfenstein: Youngblood
 
-**Title ID:** `01003BD00CAAE000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003BD00CAAE000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

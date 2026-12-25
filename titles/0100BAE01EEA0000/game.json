@@ -4,6 +4,7 @@
  "publisher": "FURYU Corporation",
  "released": "20250827",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "56CB246F5724B3CC",

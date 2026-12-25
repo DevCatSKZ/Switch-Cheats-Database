@@ -1,6 +1,6 @@
 # Glowpop
 
-**Title ID:** `0100074020D62000` · **Publisher:** Punnu Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100074020D62000` · **Publisher:** Punnu Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

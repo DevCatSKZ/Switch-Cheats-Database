@@ -4,6 +4,7 @@
  "publisher": "Flyhigh Works",
  "released": "20180607",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E33E4CD60710AC4D",

@@ -1,6 +1,6 @@
 # This War of Mine: Complete Edition
 
-**Title ID:** `0100A8700BC2A000` · **Publisher:** 11 bit studios · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A8700BC2A000` · **Publisher:** 11 bit studios · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

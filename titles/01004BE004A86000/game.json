@@ -4,6 +4,7 @@
  "publisher": "Atooi",
  "released": "20171214",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DC7EBF2D74AE270D",

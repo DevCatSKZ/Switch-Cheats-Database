@@ -1,6 +1,6 @@
 # Mercenaries Blaze: Dawn of the Twin Dragons
 
-**Title ID:** `0100A790133FC000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A790133FC000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

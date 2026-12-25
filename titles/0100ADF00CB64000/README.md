@@ -1,6 +1,6 @@
 # Snow Battle Princess Sayuki
 
-**Title ID:** `0100ADF00CB64000` · **Publisher:** Ninja Games Japan · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ADF00CB64000` · **Publisher:** Ninja Games Japan · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Atelier Lulua \~The Scion of Arland\~
 
-**Title ID:** `0100B1400CD50000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1400CD50000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

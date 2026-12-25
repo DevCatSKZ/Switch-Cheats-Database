@@ -1,6 +1,6 @@
 # Yet Another Zombie Survivors
 
-**Title ID:** `01007CC01F1EE000` · **Publisher:** Awesome Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007CC01F1EE000` · **Publisher:** Awesome Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

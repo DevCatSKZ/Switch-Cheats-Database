@@ -1,6 +1,6 @@
 # Persona 5 Tactica
 
-**Title ID:** `010087701B092000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010087701B092000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

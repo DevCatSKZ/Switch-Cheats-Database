@@ -1,6 +1,6 @@
 # Skul: The Hero Slayer
 
-**Title ID:** `0100ACF013E9A000` · **Publisher:** NEOWIZ · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100ACF013E9A000` · **Publisher:** NEOWIZ · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

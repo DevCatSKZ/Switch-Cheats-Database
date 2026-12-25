@@ -1,6 +1,6 @@
 # CHRONO CROSS: THE RADICAL DREAMERS EDITION
 
-**Title ID:** `0100AC20128AC001` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AC20128AC001` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Slaughter: The Lost Outpost
 
-**Title ID:** `010072801D190000` · **Publisher:** VenomizedArt · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010072801D190000` · **Publisher:** VenomizedArt · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

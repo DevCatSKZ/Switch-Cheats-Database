@@ -1,6 +1,6 @@
 # King's Bounty II
 
-**Title ID:** `010026F013B3A000` · **Publisher:** PLAION · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010026F013B3A000` · **Publisher:** PLAION · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

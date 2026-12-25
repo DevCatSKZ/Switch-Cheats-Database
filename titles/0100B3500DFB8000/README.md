@@ -1,6 +1,6 @@
 # Archlion Saga
 
-**Title ID:** `0100B3500DFB8000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B3500DFB8000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Unknown Worlds Entertainment",
  "released": "20210514",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5B050C55B8264040",

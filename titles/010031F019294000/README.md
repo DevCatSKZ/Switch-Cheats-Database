@@ -1,6 +1,6 @@
 # Super Monkey Ball Banana Rumble
 
-**Title ID:** `010031F019294000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010031F019294000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

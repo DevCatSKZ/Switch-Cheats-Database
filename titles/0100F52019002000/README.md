@@ -1,6 +1,6 @@
 # Towa and the Guardians of the Sacred Tree
 
-**Title ID:** `0100F52019002000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F52019002000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

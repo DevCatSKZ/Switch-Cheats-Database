@@ -1,6 +1,6 @@
 # Kao the Kangaroo
 
-**Title ID:** `010078C01769A000` · **Publisher:** Tate Multimedia · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010078C01769A000` · **Publisher:** Tate Multimedia · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

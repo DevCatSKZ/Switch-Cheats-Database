@@ -1,6 +1,6 @@
 # Danmaku Unlimited 3
 
-**Title ID:** `0100417007F78000` · **Publisher:** Doragon · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100417007F78000` · **Publisher:** Doragon · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

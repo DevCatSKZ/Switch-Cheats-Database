@@ -1,6 +1,6 @@
 # Rhythm of the Gods
 
-**Title ID:** `010081D0100F0000` · **Publisher:** Nellyvision · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010081D0100F0000` · **Publisher:** Nellyvision · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

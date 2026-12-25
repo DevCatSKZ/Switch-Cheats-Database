@@ -4,6 +4,7 @@
  "publisher": "GPC Games",
  "released": "20210304",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6A57EC49B5438344",

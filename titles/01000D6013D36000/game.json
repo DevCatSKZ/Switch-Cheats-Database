@@ -4,6 +4,7 @@
  "publisher": "SuperPowerUpGames",
  "released": "20210212",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3D46F1C57C982E45",

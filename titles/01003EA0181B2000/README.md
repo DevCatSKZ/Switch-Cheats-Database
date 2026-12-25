@@ -1,6 +1,6 @@
 # Bot Gaiden
 
-**Title ID:** `01003EA0181B2000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003EA0181B2000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

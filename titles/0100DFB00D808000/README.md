@@ -1,6 +1,6 @@
 # Dandy Dungeon -Legend of Brave Yamada
 
-**Title ID:** `0100DFB00D808000` · **Publisher:** Onion Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100DFB00D808000` · **Publisher:** Onion Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

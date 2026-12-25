@@ -1,6 +1,6 @@
 # 미궁전설
 
-**Title ID:** `0100718017572000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100718017572000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

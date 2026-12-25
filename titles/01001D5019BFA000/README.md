@@ -1,6 +1,6 @@
 # Xposed Switched
 
-**Title ID:** `01001D5019BFA000` · **Publisher:** Mass Creation · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001D5019BFA000` · **Publisher:** Mass Creation · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

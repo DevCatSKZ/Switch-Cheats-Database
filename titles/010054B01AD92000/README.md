@@ -1,6 +1,6 @@
 # 유니콘 오버로드(Unicorn Overlord)
 
-**Title ID:** `010054B01AD92000` · **Publisher:** SEGA · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010054B01AD92000` · **Publisher:** SEGA · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

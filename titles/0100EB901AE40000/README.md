@@ -1,6 +1,6 @@
 # Chronicles of 2 Heroes: Amaterasu's Wrath
 
-**Title ID:** `0100EB901AE40000` · **Publisher:** Catness Game · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB901AE40000` · **Publisher:** Catness Game · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

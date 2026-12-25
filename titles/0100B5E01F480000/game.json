@@ -4,6 +4,7 @@
  "publisher": "Game Lab",
  "released": "20240521",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E9FDF38AE89D4265",

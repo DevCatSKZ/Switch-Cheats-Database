@@ -1,6 +1,6 @@
 # DRAGON QUEST VII Reimagined
 
-**Title ID:** `0100A9D01C446000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A9D01C446000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

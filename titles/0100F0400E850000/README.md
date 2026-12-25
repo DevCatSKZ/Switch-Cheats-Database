@@ -1,6 +1,6 @@
 # Metro: Last Light Redux
 
-**Title ID:** `0100F0400E850000` · **Publisher:** PLAION · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F0400E850000` · **Publisher:** PLAION · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

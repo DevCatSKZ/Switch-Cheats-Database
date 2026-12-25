@@ -1,6 +1,6 @@
 # EARTHLOCK
 
-**Title ID:** `01006E50042EA000` · **Publisher:** Snowcastle Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006E50042EA000` · **Publisher:** Snowcastle Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

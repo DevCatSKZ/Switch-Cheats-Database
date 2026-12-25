@@ -4,6 +4,7 @@
  "publisher": "DYA GAMES",
  "released": "20211014",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "10A4A3005C5A0534",

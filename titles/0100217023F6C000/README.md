@@ -1,6 +1,6 @@
 # Well Dweller
 
-**Title ID:** `0100217023F6C000` · **Publisher:** Top Hat Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100217023F6C000` · **Publisher:** Top Hat Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

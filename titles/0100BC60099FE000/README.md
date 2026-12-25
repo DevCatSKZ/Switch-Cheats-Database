@@ -1,6 +1,6 @@
 # Iconoclasts
 
-**Title ID:** `0100BC60099FE000` · **Publisher:** Bifrost Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BC60099FE000` · **Publisher:** Bifrost Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

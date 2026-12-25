@@ -1,6 +1,6 @@
 # Super Bomberman R
 
-**Title ID:** `01007AD00013E000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007AD00013E000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

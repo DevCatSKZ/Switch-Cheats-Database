@@ -1,6 +1,6 @@
 # Cresteaju（クレスティーユ）
 
-**Title ID:** `0100AF400DFA4000` · **Publisher:** PLiCy · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100AF400DFA4000` · **Publisher:** PLiCy · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

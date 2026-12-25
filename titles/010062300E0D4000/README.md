@@ -1,6 +1,6 @@
 # 少女地獄のドクムス〆
 
-**Title ID:** `010062300E0D4000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010062300E0D4000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

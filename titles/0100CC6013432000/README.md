@@ -1,6 +1,6 @@
 # Embr
 
-**Title ID:** `0100CC6013432000` · **Publisher:** Curve Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CC6013432000` · **Publisher:** Curve Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Lone Ruin
 
-**Title ID:** `0100B6D016EE6000` · **Publisher:** Super Rare Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B6D016EE6000` · **Publisher:** Super Rare Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

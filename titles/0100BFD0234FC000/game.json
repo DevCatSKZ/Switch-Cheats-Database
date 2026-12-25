@@ -4,6 +4,7 @@
  "publisher": "Brain Seal Entertainment",
  "released": "20251105",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CDCE5BC55AB45BD2",

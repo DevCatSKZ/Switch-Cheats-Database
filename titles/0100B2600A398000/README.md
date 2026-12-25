@@ -1,6 +1,6 @@
 # TENGAI for Nintendo Switch
 
-**Title ID:** `0100B2600A398000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B2600A398000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Rest in Pieces
 
-**Title ID:** `01004A600EB3E000` · **Publisher:** Itatake · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004A600EB3E000` · **Publisher:** Itatake · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

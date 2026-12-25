@@ -1,6 +1,6 @@
 # Nintendo 64™ – Nintendo Classics
 
-**Title ID:** `0100C9A00ECE6000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C9A00ECE6000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

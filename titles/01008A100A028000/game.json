@@ -4,6 +4,7 @@
  "publisher": "astragon",
  "released": "20180517",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "280589B597ABE848",

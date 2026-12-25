@@ -1,6 +1,6 @@
 # Bright Memory: Infinite Gold Edition
 
-**Title ID:** `01001A9018560000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001A9018560000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

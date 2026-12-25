@@ -1,6 +1,6 @@
 # Minecraft Dungeons
 
-**Title ID:** `01006C100EC08000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006C100EC08000` · **Publisher:** Mojang · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

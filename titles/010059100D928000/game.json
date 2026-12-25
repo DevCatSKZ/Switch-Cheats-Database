@@ -4,6 +4,7 @@
  "publisher": "indienova",
  "released": "20200227",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "188CF8540B981749",

@@ -1,6 +1,6 @@
 # Trinity Trigger
 
-**Title ID:** `010002A01998E000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `010002A01998E000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

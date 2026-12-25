@@ -4,6 +4,7 @@
  "publisher": "Halva Studio",
  "released": "20240314",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "51FCAB1F4B802366",

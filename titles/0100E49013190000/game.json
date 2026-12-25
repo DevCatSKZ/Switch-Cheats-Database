@@ -4,6 +4,7 @@
  "publisher": "Big Sugar",
  "released": "20201217",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B122A99E438C394C",

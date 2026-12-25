@@ -1,6 +1,6 @@
 # Mercenaries Saga Chronicles
 
-**Title ID:** `0100273008FBC000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100273008FBC000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

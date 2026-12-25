@@ -1,6 +1,6 @@
 # Goat Simulator 3
 
-**Title ID:** `01001CC01B2D4000` · **Publisher:** Coffee Stain · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001CC01B2D4000` · **Publisher:** Coffee Stain · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

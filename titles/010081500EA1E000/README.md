@@ -1,6 +1,6 @@
 # Asterix & Obelix XXL 3 - The Crystal Menhir
 
-**Title ID:** `010081500EA1E000` · **Publisher:** Microids · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010081500EA1E000` · **Publisher:** Microids · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

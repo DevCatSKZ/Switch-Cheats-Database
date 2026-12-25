@@ -4,6 +4,7 @@
  "publisher": "Game Museum",
  "released": "20201112",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4C7871760FA6A44C",

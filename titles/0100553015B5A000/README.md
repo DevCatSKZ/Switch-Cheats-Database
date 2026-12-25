@@ -1,6 +1,6 @@
 # 限界凸旗 セブンパイレーツ H
 
-**Title ID:** `0100553015B5A000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100553015B5A000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

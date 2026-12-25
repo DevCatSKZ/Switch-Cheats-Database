@@ -1,6 +1,6 @@
 # Kaze and the Wild Masks
 
-**Title ID:** `010038B00F142000` · **Publisher:** Soedesco · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010038B00F142000` · **Publisher:** Soedesco · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # The Persistence
 
-**Title ID:** `010050101127C000` · **Publisher:** Firesprite · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010050101127C000` · **Publisher:** Firesprite · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

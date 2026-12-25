@@ -1,6 +1,6 @@
 # Cat Quest II
 
-**Title ID:** `01008BE00E968000` · **Publisher:** Kepler Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008BE00E968000` · **Publisher:** Kepler Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

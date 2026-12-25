@@ -1,6 +1,6 @@
 # Caveman Chuck
 
-**Title ID:** `010080C00AC3C000` · **Publisher:** PrimeBit Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010080C00AC3C000` · **Publisher:** PrimeBit Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

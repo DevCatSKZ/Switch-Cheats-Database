@@ -1,6 +1,6 @@
 # Moving Out 2
 
-**Title ID:** `010065D018172000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010065D018172000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

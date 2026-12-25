@@ -1,6 +1,6 @@
 # Escape from the Pharaoh's Tomb
 
-**Title ID:** `010081D01F65E000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010081D01F65E000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

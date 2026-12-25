@@ -1,6 +1,6 @@
 # Demon Sword: Incubus
 
-**Title ID:** `0100E56019450000` · **Publisher:** Sanuk · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E56019450000` · **Publisher:** Sanuk · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

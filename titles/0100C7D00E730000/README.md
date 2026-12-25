@@ -1,6 +1,6 @@
 # Fight'N Rage
 
-**Title ID:** `0100C7D00E730000` · **Publisher:** BlitWorks · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C7D00E730000` · **Publisher:** BlitWorks · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

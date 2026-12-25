@@ -1,6 +1,6 @@
 # Reverie: Sweet As Edition
 
-**Title ID:** `01008FF00B8FA000` · **Publisher:** Rainbite · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008FF00B8FA000` · **Publisher:** Rainbite · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

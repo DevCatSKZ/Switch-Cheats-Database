@@ -1,6 +1,6 @@
 # Apploval
 
-**Title ID:** `0100FC801B4F6000` · **Publisher:** AnelaGamesStudio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FC801B4F6000` · **Publisher:** AnelaGamesStudio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

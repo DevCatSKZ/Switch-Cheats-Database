@@ -1,6 +1,6 @@
 # Robonauts ロボノーツ (JP)
 
-**Title ID:** `010042900A8CC000` · **Publisher:** QubicGames · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010042900A8CC000` · **Publisher:** QubicGames · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

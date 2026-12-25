@@ -1,6 +1,6 @@
 # Hauntii
 
-**Title ID:** `0100BB801B79C000` · **Publisher:** Firestoke · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BB801B79C000` · **Publisher:** Firestoke · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

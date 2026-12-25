@@ -1,6 +1,6 @@
 # XELAN FORCE
 
-**Title ID:** `010044401D8F4000` · **Publisher:** PiXEL · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010044401D8F4000` · **Publisher:** PiXEL · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Shantae: Half- Genie Hero Ultimate Edition (JP)
 
-**Title ID:** `01002AF009470000` · **Publisher:** オーイズミ・アミュージオ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002AF009470000` · **Publisher:** オーイズミ・アミュージオ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

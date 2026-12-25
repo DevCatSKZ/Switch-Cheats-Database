@@ -1,6 +1,6 @@
 # Curse of the Dead Gods
 
-**Title ID:** `0100D4A0118EA000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4A0118EA000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

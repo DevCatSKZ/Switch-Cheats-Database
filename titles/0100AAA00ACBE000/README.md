@@ -1,6 +1,6 @@
 # Risk of Rain
 
-**Title ID:** `0100AAA00ACBE000` · **Publisher:** Gearbox Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AAA00ACBE000` · **Publisher:** Gearbox Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

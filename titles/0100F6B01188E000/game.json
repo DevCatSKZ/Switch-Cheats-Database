@@ -4,6 +4,7 @@
  "publisher": "HandyGames",
  "released": "20201001",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9B7A1E12C165644E",

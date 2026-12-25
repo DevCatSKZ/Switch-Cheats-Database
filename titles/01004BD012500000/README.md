@@ -1,6 +1,6 @@
 # モンスターファーム２
 
-**Title ID:** `01004BD012500000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01004BD012500000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

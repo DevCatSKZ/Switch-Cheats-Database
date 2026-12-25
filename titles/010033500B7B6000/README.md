@@ -1,6 +1,6 @@
 # Darkwood
 
-**Title ID:** `010033500B7B6000` · **Publisher:** Crunching Koalas · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010033500B7B6000` · **Publisher:** Crunching Koalas · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

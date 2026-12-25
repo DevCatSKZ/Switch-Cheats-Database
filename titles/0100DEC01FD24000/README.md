@@ -1,6 +1,6 @@
 # Aura of Worlds
 
-**Title ID:** `0100DEC01FD24000` · **Publisher:** Hidden Trap · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DEC01FD24000` · **Publisher:** Hidden Trap · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

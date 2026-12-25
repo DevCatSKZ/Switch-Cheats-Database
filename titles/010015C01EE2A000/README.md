@@ -1,6 +1,6 @@
 # Mezmeratu
 
-**Title ID:** `010015C01EE2A000` · **Publisher:** Phantom Publishing · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010015C01EE2A000` · **Publisher:** Phantom Publishing · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

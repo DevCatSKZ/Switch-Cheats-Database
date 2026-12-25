@@ -1,6 +1,6 @@
 # World to the West
 
-**Title ID:** `01000E30042F2000` · **Publisher:** Rain · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000E30042F2000` · **Publisher:** Rain · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

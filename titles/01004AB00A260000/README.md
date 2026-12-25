@@ -1,6 +1,6 @@
 # DARK SOULS™: REMASTERED
 
-**Title ID:** `01004AB00A260000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004AB00A260000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

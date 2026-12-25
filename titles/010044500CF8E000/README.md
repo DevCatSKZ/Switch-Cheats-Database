@@ -1,6 +1,6 @@
 # Hellblade: Senua's Sacrifice
 
-**Title ID:** `010044500CF8E000` · **Publisher:** Ninja Theory · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010044500CF8E000` · **Publisher:** Ninja Theory · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

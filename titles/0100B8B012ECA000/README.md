@@ -1,6 +1,6 @@
 # S.N.I.P.E.R. - Hunter Scope
 
-**Title ID:** `0100B8B012ECA000` · **Publisher:** Baltoro Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B8B012ECA000` · **Publisher:** Baltoro Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

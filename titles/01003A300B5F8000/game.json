@@ -4,6 +4,7 @@
  "publisher": "SAT-BOX",
  "released": "20180713",
  "regions": "HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C022F11A85E1AA4E",

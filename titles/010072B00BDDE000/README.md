@@ -1,6 +1,6 @@
 # Narcos: Rise of the Cartels
 
-**Title ID:** `010072B00BDDE000` · **Publisher:** Curve Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010072B00BDDE000` · **Publisher:** Curve Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

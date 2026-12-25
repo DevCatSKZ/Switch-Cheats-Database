@@ -1,6 +1,6 @@
 # Cosmic Star Heroine
 
-**Title ID:** `010067C00A776000` · **Publisher:** Limited Run Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010067C00A776000` · **Publisher:** Limited Run Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

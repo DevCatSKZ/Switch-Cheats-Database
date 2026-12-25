@@ -4,6 +4,7 @@
  "publisher": "SQUARE ENIX",
  "released": "20231102",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D214BA64D902AEDA",

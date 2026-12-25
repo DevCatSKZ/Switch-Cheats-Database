@@ -4,6 +4,7 @@
  "publisher": "サンソフト",
  "released": "20240229",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "76C878B6AFE786A9",

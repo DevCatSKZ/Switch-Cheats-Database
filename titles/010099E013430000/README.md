@@ -1,6 +1,6 @@
 # Void Source
 
-**Title ID:** `010099E013430000` · **Publisher:** TERNOX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010099E013430000` · **Publisher:** TERNOX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

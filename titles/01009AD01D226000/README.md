@@ -1,6 +1,6 @@
 # Starward Rogue
 
-**Title ID:** `01009AD01D226000` · **Publisher:** Klabater · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009AD01D226000` · **Publisher:** Klabater · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

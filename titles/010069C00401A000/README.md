@@ -1,6 +1,6 @@
 # RIVE: Ultimate Edition
 
-**Title ID:** `010069C00401A000` · **Publisher:** Two Tribes Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010069C00401A000` · **Publisher:** Two Tribes Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

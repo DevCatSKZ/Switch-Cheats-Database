@@ -1,6 +1,6 @@
 # Anime Girls: Sun of a Beach
 
-**Title ID:** `0100C6801E0FA000` · **Publisher:** Halva Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C6801E0FA000` · **Publisher:** Halva Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

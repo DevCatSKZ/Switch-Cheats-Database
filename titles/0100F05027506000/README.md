@@ -1,6 +1,6 @@
 # Dracamar
 
-**Title ID:** `0100F05027506000` · **Publisher:** Petoons Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F05027506000` · **Publisher:** Petoons Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

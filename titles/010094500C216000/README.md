@@ -1,6 +1,6 @@
 # Mercenaries Wings: The False Phoenix
 
-**Title ID:** `010094500C216000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010094500C216000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

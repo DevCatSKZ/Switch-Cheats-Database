@@ -1,6 +1,6 @@
 # Syder Reloaded
 
-**Title ID:** `0100A2500E232000` · **Publisher:** STUDIO EVIL · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A2500E232000` · **Publisher:** STUDIO EVIL · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Ninja Kiwi",
  "released": "20180613",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A514B9687031515D",

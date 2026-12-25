@@ -1,6 +1,6 @@
 # STAR OCEAN First Departure R
 
-**Title ID:** `0100EBF00E702000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EBF00E702000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

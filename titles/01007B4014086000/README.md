@@ -1,6 +1,6 @@
 # 룬 팩토리 5
 
-**Title ID:** `01007B4014086000` · **Publisher:** SEGA · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01007B4014086000` · **Publisher:** SEGA · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

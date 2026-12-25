@@ -1,6 +1,6 @@
 # ALPHA
 
-**Title ID:** `01000A800B998000` · **Publisher:** KANAME · **Region:** JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000A800B998000` · **Publisher:** KANAME · **Region:** JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # The Princess Guide
 
-**Title ID:** `0100E6A00B960000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E6A00B960000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

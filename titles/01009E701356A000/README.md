@@ -1,6 +1,6 @@
 # Destroy All Humans!
 
-**Title ID:** `01009E701356A000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009E701356A000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

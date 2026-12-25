@@ -4,6 +4,7 @@
  "publisher": "Limitless",
  "released": "20250313",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "769F21BB2405DB89",

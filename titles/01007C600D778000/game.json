@@ -4,6 +4,7 @@
  "publisher": "Flight School Studio",
  "released": "20190906",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4329F538F6A82A49",

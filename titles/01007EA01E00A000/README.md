@@ -1,6 +1,6 @@
 # Yars Rising
 
-**Title ID:** `01007EA01E00A000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007EA01E00A000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

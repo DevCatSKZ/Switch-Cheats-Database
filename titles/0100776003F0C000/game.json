@@ -4,6 +4,7 @@
  "publisher": "Blowfish Studios",
  "released": "20171102",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A757CC723F059240",

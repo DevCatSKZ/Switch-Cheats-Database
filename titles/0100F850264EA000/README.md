@@ -1,6 +1,6 @@
 # River City Saga: Journey to the West
 
-**Title ID:** `0100F850264EA000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F850264EA000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "RandomSpin Games",
  "released": "20230518",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BEB7DBC76531771E",

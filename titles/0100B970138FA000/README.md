@@ -1,6 +1,6 @@
 # Curse of the Sea Rats
 
-**Title ID:** `0100B970138FA000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B970138FA000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

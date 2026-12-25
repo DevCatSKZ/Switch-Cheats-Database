@@ -4,6 +4,7 @@
  "publisher": "PLAYISM",
  "released": "20220421",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "20F6DC74F8FB9601",

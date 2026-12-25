@@ -1,6 +1,6 @@
 # Little Kitty, Big City
 
-**Title ID:** `01000A4019FA2000` · **Publisher:** Double Dagger Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000A4019FA2000` · **Publisher:** Double Dagger Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # SteamWorld Heist II
 
-**Title ID:** `010089C01E9CA000` · **Publisher:** Thunderful · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010089C01E9CA000` · **Publisher:** Thunderful · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

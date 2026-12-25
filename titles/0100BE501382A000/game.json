@@ -4,6 +4,7 @@
  "publisher": "JKM Corp",
  "released": "20210114",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A12EF68286EE36A1",

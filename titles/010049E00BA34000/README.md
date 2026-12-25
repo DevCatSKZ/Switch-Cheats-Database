@@ -1,6 +1,6 @@
 # Townsmen - A Kingdom Rebuilt
 
-**Title ID:** `010049E00BA34000` · **Publisher:** HandyGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010049E00BA34000` · **Publisher:** HandyGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

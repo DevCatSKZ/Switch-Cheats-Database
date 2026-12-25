@@ -1,6 +1,6 @@
 # Dark Blood Reborn -ダークブラッド・リボーン-
 
-**Title ID:** `0100F7701778A000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100F7701778A000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

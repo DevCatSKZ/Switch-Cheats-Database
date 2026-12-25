@@ -1,6 +1,6 @@
 # The Dark Pictures Anthology: Man Of Medan
 
-**Title ID:** `0100711017B30000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100711017B30000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Attu Games",
  "released": "20200220",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7C02CA59F9D3F54A",

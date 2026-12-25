@@ -4,6 +4,7 @@
  "publisher": "2P Games",
  "released": "20200812",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1D054498CF18F143",

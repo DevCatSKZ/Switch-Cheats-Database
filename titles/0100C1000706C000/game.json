@@ -4,6 +4,7 @@
  "publisher": "FDG Entertainment",
  "released": "20171221",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "05F6F8467F81D8D0",

@@ -1,6 +1,6 @@
 # Chronos: Before the Ashes
 
-**Title ID:** `010006800E13A000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010006800E13A000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

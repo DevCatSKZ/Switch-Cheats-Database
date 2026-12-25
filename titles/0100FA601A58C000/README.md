@@ -1,6 +1,6 @@
 # Black Skylands
 
-**Title ID:** `0100FA601A58C000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FA601A58C000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

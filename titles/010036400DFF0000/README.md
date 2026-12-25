@@ -1,6 +1,6 @@
 # Ghost 1.0 plus Unepic Collection
 
-**Title ID:** `010036400DFF0000` · **Publisher:** unepic fran · **Region:** CN
+**Console:** Nintendo Switch · **Title ID:** `010036400DFF0000` · **Publisher:** unepic fran · **Region:** CN
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

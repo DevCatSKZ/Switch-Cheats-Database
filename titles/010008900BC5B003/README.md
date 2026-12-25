@@ -1,6 +1,6 @@
 # DYSMANTLE: Pets & Dungeons
 
-**Title ID:** `010008900BC5B003` · **Publisher:** 10tons · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010008900BC5B003` · **Publisher:** 10tons · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

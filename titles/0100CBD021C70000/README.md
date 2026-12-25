@@ -1,6 +1,6 @@
 # Gal Guardians: Servants of the Dark
 
-**Title ID:** `0100CBD021C70000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CBD021C70000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

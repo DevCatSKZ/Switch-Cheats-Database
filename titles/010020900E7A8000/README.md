@@ -1,6 +1,6 @@
 # Rush Rally 3
 
-**Title ID:** `010020900E7A8000` · **Publisher:** Brownmonster · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010020900E7A8000` · **Publisher:** Brownmonster · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

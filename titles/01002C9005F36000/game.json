@@ -4,6 +4,7 @@
  "publisher": "U-PLAY Online",
  "released": "20181120",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3BD313A3E57DD24C",

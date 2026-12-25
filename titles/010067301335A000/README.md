@@ -1,6 +1,6 @@
 # GigaBash
 
-**Title ID:** `010067301335A000` · **Publisher:** Passion Republic Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010067301335A000` · **Publisher:** Passion Republic Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

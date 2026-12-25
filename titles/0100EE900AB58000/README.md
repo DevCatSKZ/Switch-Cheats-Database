@@ -1,6 +1,6 @@
 # BLAZBLUE CENTRALFICTION Special Edition
 
-**Title ID:** `0100EE900AB58000` · **Publisher:** アークシステムワークス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100EE900AB58000` · **Publisher:** アークシステムワークス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

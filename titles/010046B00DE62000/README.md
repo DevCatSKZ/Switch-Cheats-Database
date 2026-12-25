@@ -1,6 +1,6 @@
 # Skullgirls 2nd Encore
 
-**Title ID:** `010046B00DE62000` · **Publisher:** Autumn Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010046B00DE62000` · **Publisher:** Autumn Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

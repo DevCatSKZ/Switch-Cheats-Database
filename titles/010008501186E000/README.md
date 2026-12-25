@@ -1,6 +1,6 @@
 # Life is Strange: Before the Storm Remastered
 
-**Title ID:** `010008501186E000` · **Publisher:** Square Enix Europe LTD · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010008501186E000` · **Publisher:** Square Enix Europe LTD · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

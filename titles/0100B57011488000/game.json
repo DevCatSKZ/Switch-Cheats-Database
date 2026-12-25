@@ -4,6 +4,7 @@
  "publisher": "GangoGames",
  "released": "20220513",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C920E632A1B1160F",

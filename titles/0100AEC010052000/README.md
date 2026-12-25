@@ -1,6 +1,6 @@
 # Biolab Wars
 
-**Title ID:** `0100AEC010052000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AEC010052000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 백영웅전 Eiyuden Chronicle: Hundred Heroes
 
-**Title ID:** `01004DF01DD2A000` · **Publisher:** JUSTDAN · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01004DF01DD2A000` · **Publisher:** JUSTDAN · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

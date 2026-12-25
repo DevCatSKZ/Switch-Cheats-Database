@@ -1,6 +1,6 @@
 # CONSCRIPT
 
-**Title ID:** `0100DB001E3E8000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DB001E3E8000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

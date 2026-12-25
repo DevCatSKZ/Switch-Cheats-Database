@@ -4,6 +4,7 @@
  "publisher": "ACQUIRE",
  "released": "20240522",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "46501937D8F49F98",

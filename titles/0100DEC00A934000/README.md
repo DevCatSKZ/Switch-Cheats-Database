@@ -1,6 +1,6 @@
 # Trine 3: The Artifacts of Power
 
-**Title ID:** `0100DEC00A934000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DEC00A934000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

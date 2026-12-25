@@ -1,6 +1,6 @@
 # Trine 5: A Clockwork Conspiracy
 
-**Title ID:** `0100E2701A888000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E2701A888000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

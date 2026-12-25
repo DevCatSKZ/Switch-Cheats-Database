@@ -1,6 +1,6 @@
 # QuitToday
 
-**Title ID:** `01009FE01BEA6000` · **Publisher:** JUSTDAN · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009FE01BEA6000` · **Publisher:** JUSTDAN · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

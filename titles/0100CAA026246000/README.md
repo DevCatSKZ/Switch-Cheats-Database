@@ -1,6 +1,6 @@
 # Warhammer Survivors
 
-**Title ID:** `0100CAA026246000` · **Publisher:** Auroch Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CAA026246000` · **Publisher:** Auroch Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

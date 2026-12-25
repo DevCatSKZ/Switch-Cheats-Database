@@ -1,6 +1,6 @@
 # Maid of Salvation
 
-**Title ID:** `01002AA026586000` · **Publisher:** ORANGE POPCORN · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002AA026586000` · **Publisher:** ORANGE POPCORN · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

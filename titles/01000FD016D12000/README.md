@@ -1,6 +1,6 @@
 # EGGLIA Rebirth
 
-**Title ID:** `01000FD016D12000` · **Publisher:** Brownies · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000FD016D12000` · **Publisher:** Brownies · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

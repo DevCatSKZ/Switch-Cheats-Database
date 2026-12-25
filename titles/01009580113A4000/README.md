@@ -1,6 +1,6 @@
 # Satazius NEXT
 
-**Title ID:** `01009580113A4000` · **Publisher:** PixelHeart · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009580113A4000` · **Publisher:** PixelHeart · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

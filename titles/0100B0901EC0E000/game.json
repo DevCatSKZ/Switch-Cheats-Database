@@ -4,6 +4,7 @@
  "publisher": "TROOOZE",
  "released": "20240509",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6D43951EC594605D",

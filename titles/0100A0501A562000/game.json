@@ -4,6 +4,7 @@
  "publisher": "Firenut",
  "released": "20240425",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5B598A17FF42F3A9",

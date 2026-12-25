@@ -1,6 +1,6 @@
 # MO:Astray
 
-**Title ID:** `010011300F74C000` · **Publisher:** ＲＡＹＡＲＫ · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010011300F74C000` · **Publisher:** ＲＡＹＡＲＫ · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

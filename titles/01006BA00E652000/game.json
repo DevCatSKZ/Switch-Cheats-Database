@@ -4,6 +4,7 @@
  "publisher": "VD-DEV",
  "released": "20190722",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "25E86D4AF2490D40",

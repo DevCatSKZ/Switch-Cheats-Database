@@ -1,6 +1,6 @@
 # Noobs Want To Live
 
-**Title ID:** `010091901BE24000` · **Publisher:** Lightning Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010091901BE24000` · **Publisher:** Lightning Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

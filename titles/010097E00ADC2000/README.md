@@ -1,6 +1,6 @@
 # Feral Fury
 
-**Title ID:** `010097E00ADC2000` · **Publisher:** Skandivania · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010097E00ADC2000` · **Publisher:** Skandivania · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

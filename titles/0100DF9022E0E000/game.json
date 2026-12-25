@@ -4,6 +4,7 @@
  "publisher": "YABAI.GAMES",
  "released": "20250502",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F7A9E93C88BE92B3",

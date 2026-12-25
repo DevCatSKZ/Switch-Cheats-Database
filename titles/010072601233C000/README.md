@@ -1,6 +1,6 @@
 # Adventures of Chris
 
-**Title ID:** `010072601233C000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010072601233C000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

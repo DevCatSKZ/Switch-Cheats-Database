@@ -1,6 +1,6 @@
 # Roots of Pacha
 
-**Title ID:** `010091801BF70000` · **Publisher:** Soda Den · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010091801BF70000` · **Publisher:** Soda Den · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

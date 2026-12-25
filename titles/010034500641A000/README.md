@@ -1,6 +1,6 @@
 # Attack on Titan 2
 
-**Title ID:** `010034500641A000` · **Publisher:** KOEI TECMO AMERICA · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010034500641A000` · **Publisher:** KOEI TECMO AMERICA · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

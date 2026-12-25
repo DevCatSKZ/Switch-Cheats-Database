@@ -1,6 +1,6 @@
 # UFO Robot Grendizer - The Feast of the Wolves
 
-**Title ID:** `0100F1601EF78000` · **Publisher:** Microids · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F1601EF78000` · **Publisher:** Microids · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

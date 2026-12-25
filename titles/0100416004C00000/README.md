@@ -1,6 +1,6 @@
 # DOOM
 
-**Title ID:** `0100416004C00000` · **Publisher:** Bethesda · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100416004C00000` · **Publisher:** Bethesda · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

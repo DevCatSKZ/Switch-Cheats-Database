@@ -1,6 +1,6 @@
 # Hitman: Blood Money — Reprisal
 
-**Title ID:** `010083A018262000` · **Publisher:** Feral Interactive · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010083A018262000` · **Publisher:** Feral Interactive · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

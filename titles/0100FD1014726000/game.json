@@ -4,6 +4,7 @@
  "publisher": "Interplay",
  "released": "20210520",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D0B3501DC634C120",

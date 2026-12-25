@@ -1,6 +1,6 @@
 # Transiruby
 
-**Title ID:** `0100A86014332000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A86014332000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

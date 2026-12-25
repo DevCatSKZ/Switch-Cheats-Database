@@ -1,6 +1,6 @@
 # Risk of Rain 2
 
-**Title ID:** `010076D00E4BA000` · **Publisher:** Gearbox Publishing · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010076D00E4BA000` · **Publisher:** Gearbox Publishing · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

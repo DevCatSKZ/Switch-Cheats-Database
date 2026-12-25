@@ -1,6 +1,6 @@
 # Bounty Battle
 
-**Title ID:** `0100E1200DC1A000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E1200DC1A000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # ANNO: Mutationem
 
-**Title ID:** `0100846018258000` · **Publisher:** ThinkingStars · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100846018258000` · **Publisher:** ThinkingStars · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

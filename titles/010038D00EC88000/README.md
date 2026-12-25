@@ -1,6 +1,6 @@
 # Grand Brix Shooter
 
-**Title ID:** `010038D00EC88000` · **Publisher:** Intragames · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010038D00EC88000` · **Publisher:** Intragames · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

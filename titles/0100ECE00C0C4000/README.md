@@ -1,6 +1,6 @@
 # Fury Unleashed
 
-**Title ID:** `0100ECE00C0C4000` · **Publisher:** Awesome Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ECE00C0C4000` · **Publisher:** Awesome Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

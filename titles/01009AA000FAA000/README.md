@@ -1,6 +1,6 @@
 # Sonic Mania
 
-**Title ID:** `01009AA000FAA000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009AA000FAA000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

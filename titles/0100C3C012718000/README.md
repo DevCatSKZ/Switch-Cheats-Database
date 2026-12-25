@@ -1,6 +1,6 @@
 # Grand Theft Auto III – The Definitive Edition
 
-**Title ID:** `0100C3C012718000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C3C012718000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

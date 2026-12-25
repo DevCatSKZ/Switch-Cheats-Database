@@ -4,6 +4,7 @@
  "publisher": "SEGA",
  "released": "20190110",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4449CEB401F9D642",

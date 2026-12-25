@@ -4,6 +4,7 @@
  "publisher": "Trinity Team",
  "released": "20180724",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5A9DC352AAF1F548",

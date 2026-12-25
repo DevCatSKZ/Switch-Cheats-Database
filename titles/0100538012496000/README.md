@@ -1,6 +1,6 @@
 # Grindstone
 
-**Title ID:** `0100538012496000` · **Publisher:** CAPY · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100538012496000` · **Publisher:** CAPY · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

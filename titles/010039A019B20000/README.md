@@ -1,6 +1,6 @@
 # Sunwards
 
-**Title ID:** `010039A019B20000` · **Publisher:** xiaoxiao · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010039A019B20000` · **Publisher:** xiaoxiao · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

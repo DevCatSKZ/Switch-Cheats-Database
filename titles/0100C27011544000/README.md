@@ -1,6 +1,6 @@
 # The Last Kids on Earth and the Staff of Doom
 
-**Title ID:** `0100C27011544000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C27011544000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

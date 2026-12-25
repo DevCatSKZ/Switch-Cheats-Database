@@ -1,6 +1,6 @@
 # Fight of Steel: Infinity Warrior
 
-**Title ID:** `010021901966C000` · **Publisher:** Digital Crafter · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010021901966C000` · **Publisher:** Digital Crafter · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Salt and Sanctuary
 
-**Title ID:** `0100D250083B4000` · **Publisher:** Ska Studios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D250083B4000` · **Publisher:** Ska Studios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

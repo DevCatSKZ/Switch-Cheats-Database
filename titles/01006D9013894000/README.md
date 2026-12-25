@@ -1,6 +1,6 @@
 # Monster Train First Class
 
-**Title ID:** `01006D9013894000` · **Publisher:** Good Shepherd · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006D9013894000` · **Publisher:** Good Shepherd · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

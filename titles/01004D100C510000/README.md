@@ -1,6 +1,6 @@
 # \#KILLALLZOMBIES
 
-**Title ID:** `01004D100C510000` · **Publisher:** Fortell Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004D100C510000` · **Publisher:** Fortell Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

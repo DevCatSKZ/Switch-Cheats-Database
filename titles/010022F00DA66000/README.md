@@ -1,6 +1,6 @@
 # Yooka-Laylee and the Impossible Lair
 
-**Title ID:** `010022F00DA66000` · **Publisher:** Team17 · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010022F00DA66000` · **Publisher:** Team17 · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

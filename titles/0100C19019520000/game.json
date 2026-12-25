@@ -4,6 +4,7 @@
  "publisher": "Erlano",
  "released": "20230126",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1C43F399ECA70B44",

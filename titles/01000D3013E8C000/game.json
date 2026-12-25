@@ -4,6 +4,7 @@
  "publisher": "Tilting Point",
  "released": "20210429",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6EC1A152AD773A4B",

@@ -1,6 +1,6 @@
 # AstroWings: Space War
 
-**Title ID:** `0100DF401249C000` · **Publisher:** Toward · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DF401249C000` · **Publisher:** Toward · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

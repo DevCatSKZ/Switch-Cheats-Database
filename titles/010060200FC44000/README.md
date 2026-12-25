@@ -1,6 +1,6 @@
 # Family Feud®
 
-**Title ID:** `010060200FC44000` · **Publisher:** Ubisoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010060200FC44000` · **Publisher:** Ubisoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

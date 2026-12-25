@@ -1,6 +1,6 @@
 # Darius Burst Another Chronicle EX+ (JP)
 
-**Title ID:** `010015800F93C000` · **Publisher:** タイトー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010015800F93C000` · **Publisher:** タイトー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

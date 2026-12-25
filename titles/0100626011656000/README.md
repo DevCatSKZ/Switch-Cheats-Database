@@ -1,6 +1,6 @@
 # The Outer Worlds
 
-**Title ID:** `0100626011656000` · **Publisher:** Private Division · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100626011656000` · **Publisher:** Private Division · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

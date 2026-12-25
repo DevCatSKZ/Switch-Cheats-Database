@@ -4,6 +4,7 @@
  "publisher": "Mastiff",
  "released": "20200915",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "89996C4EED1F7A45",

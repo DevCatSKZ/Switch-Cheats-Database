@@ -4,6 +4,7 @@
  "publisher": "Vitei Backroom",
  "released": "20210212",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EAD94E2DCFCC990C",

@@ -4,6 +4,7 @@
  "publisher": "ピクセル",
  "released": "20220519",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "690F8CC19CFC6D25",

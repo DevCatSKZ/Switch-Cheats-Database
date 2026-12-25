@@ -1,6 +1,6 @@
 # Ben 10: Power Trip!
 
-**Title ID:** `01009CD00E3AA000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009CD00E3AA000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

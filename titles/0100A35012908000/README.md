@@ -1,6 +1,6 @@
 # THE LAST BLADE: Beyond the Destiny
 
-**Title ID:** `0100A35012908000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A35012908000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

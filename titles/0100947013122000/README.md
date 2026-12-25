@@ -1,6 +1,6 @@
 # Ruined King: A League of Legends Story™
 
-**Title ID:** `0100947013122000` · **Publisher:** Riot Forge · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100947013122000` · **Publisher:** Riot Forge · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

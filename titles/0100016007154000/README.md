@@ -1,6 +1,6 @@
 # Antiquia Lost
 
-**Title ID:** `0100016007154000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100016007154000` · **Publisher:** KEMCO · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

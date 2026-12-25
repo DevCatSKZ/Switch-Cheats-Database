@@ -1,6 +1,6 @@
 # マクロス -Shooting Insight-
 
-**Title ID:** `01001C601B8D8000` · **Publisher:** ブシロード · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01001C601B8D8000` · **Publisher:** ブシロード · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

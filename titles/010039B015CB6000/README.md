@@ -1,6 +1,6 @@
 # Eiyuden Chronicle: Rising
 
-**Title ID:** `010039B015CB6000` · **Publisher:** 505 Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010039B015CB6000` · **Publisher:** 505 Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

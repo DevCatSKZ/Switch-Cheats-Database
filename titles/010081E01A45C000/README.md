@@ -1,6 +1,6 @@
 # Bang-On Balls: Chronicles
 
-**Title ID:** `010081E01A45C000` · **Publisher:** Untold Tales · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010081E01A45C000` · **Publisher:** Untold Tales · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

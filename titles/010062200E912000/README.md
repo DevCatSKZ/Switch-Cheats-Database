@@ -1,6 +1,6 @@
 # Narita Boy
 
-**Title ID:** `010062200E912000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010062200E912000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

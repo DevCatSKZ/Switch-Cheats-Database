@@ -1,6 +1,6 @@
 # Bloody Bunny, The Game
 
-**Title ID:** `0100E510143EC000` · **Publisher:** QuantumPeaks · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E510143EC000` · **Publisher:** QuantumPeaks · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

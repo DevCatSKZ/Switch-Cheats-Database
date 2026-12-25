@@ -1,6 +1,6 @@
 # Speedway Bundle Stock & Truck
 
-**Title ID:** `01000D6013D36000` · **Publisher:** SuperPowerUpGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000D6013D36000` · **Publisher:** SuperPowerUpGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

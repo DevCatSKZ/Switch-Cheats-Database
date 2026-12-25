@@ -1,6 +1,6 @@
 # ROMANCE OF THE THREE KINGDOMS 8 REMAKE
 
-**Title ID:** `0100C2A01A730000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C2A01A730000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

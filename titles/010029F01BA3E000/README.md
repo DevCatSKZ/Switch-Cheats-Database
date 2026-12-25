@@ -1,6 +1,6 @@
 # Xuan Yuan Sword 7
 
-**Title ID:** `010029F01BA3E000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010029F01BA3E000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

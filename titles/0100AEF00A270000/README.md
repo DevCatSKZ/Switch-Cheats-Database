@@ -1,6 +1,6 @@
 # Cast of the Seven Godsends
 
-**Title ID:** `0100AEF00A270000` · **Publisher:** Silver Lining · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AEF00A270000` · **Publisher:** Silver Lining · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

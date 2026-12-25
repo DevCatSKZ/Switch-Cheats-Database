@@ -4,6 +4,7 @@
  "publisher": "PLAION",
  "released": "20210930",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "7084BDA5918C68C4",

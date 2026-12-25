@@ -1,6 +1,6 @@
 # Petit Petit Petit
 
-**Title ID:** `01003F901A0CA000` · **Publisher:** MOSS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003F901A0CA000` · **Publisher:** MOSS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

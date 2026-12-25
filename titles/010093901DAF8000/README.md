@@ -1,6 +1,6 @@
 # The Last Shot
 
-**Title ID:** `010093901DAF8000` · **Publisher:** Sometimes You · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010093901DAF8000` · **Publisher:** Sometimes You · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

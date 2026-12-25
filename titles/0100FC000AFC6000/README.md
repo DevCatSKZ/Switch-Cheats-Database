@@ -1,6 +1,6 @@
 # ACA NEOGEO 3 COUNT BOUT
 
-**Title ID:** `0100FC000AFC6000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100FC000AFC6000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

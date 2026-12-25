@@ -1,6 +1,6 @@
 # Reflex Unit 2
 
-**Title ID:** `010014901201E000` · **Publisher:** ROBOSARU Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010014901201E000` · **Publisher:** ROBOSARU Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

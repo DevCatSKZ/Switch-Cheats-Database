@@ -1,6 +1,6 @@
 # Hyper Light Drifter - Special Edition
 
-**Title ID:** `01003B200B372000` · **Publisher:** Abylight · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01003B200B372000` · **Publisher:** Abylight · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

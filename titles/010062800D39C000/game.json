@@ -4,6 +4,7 @@
  "publisher": "THQ Nordic",
  "released": "20200623",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "28240EE1884416AE",

@@ -1,6 +1,6 @@
 # Red Colony
 
-**Title ID:** `0100ED90137C6000` · **Publisher:** RunicCodes · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ED90137C6000` · **Publisher:** RunicCodes · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

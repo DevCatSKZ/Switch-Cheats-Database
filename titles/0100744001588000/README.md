@@ -1,6 +1,6 @@
 # Cars 3: Driven to Win
 
-**Title ID:** `0100744001588000` · **Publisher:** WB Games · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100744001588000` · **Publisher:** WB Games · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

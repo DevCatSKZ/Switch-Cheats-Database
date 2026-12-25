@@ -1,6 +1,6 @@
 # Dragon Quest III: and into the Legend (JP)
 
-**Title ID:** `01002A800E490000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002A800E490000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

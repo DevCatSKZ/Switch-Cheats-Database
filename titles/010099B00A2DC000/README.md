@@ -1,6 +1,6 @@
 # Dragon Blaze for Nintendo Switch
 
-**Title ID:** `010099B00A2DC000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010099B00A2DC000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

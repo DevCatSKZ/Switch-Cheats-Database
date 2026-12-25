@@ -1,6 +1,6 @@
 # Ziggurat
 
-**Title ID:** `0100CD500E706000` · **Publisher:** Milkstone Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CD500E706000` · **Publisher:** Milkstone Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

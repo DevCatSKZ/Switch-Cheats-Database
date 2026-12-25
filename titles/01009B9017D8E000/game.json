@@ -4,6 +4,7 @@
  "publisher": "Yooreka Studio",
  "released": "20220714",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "195F719B92A2C447",

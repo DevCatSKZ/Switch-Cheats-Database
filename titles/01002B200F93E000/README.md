@@ -1,6 +1,6 @@
 # G Darius HD (JP)
 
-**Title ID:** `01002B200F93E000` · **Publisher:** タイトー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002B200F93E000` · **Publisher:** タイトー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

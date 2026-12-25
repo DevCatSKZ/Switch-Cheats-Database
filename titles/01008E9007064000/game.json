@@ -4,6 +4,7 @@
  "publisher": "althi",
  "released": "20180315",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "28E19D6F448E5046",

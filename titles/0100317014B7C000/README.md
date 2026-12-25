@@ -1,6 +1,6 @@
 # Bomb Rush Cyberfunk
 
-**Title ID:** `0100317014B7C000` · **Publisher:** Team Reptile · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100317014B7C000` · **Publisher:** Team Reptile · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

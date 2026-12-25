@@ -4,6 +4,7 @@
  "publisher": "Phoenix Labs",
  "released": "20230908",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "044367B7FB3E5E29",

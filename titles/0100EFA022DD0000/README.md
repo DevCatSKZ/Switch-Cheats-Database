@@ -1,6 +1,6 @@
 # Parry Nightmare
 
-**Title ID:** `0100EFA022DD0000` · **Publisher:** Phoenixx · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EFA022DD0000` · **Publisher:** Phoenixx · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

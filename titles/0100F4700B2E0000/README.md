@@ -1,6 +1,6 @@
 # Moonlighter
 
-**Title ID:** `0100F4700B2E0000` · **Publisher:** 11 bit studios · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F4700B2E0000` · **Publisher:** 11 bit studios · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

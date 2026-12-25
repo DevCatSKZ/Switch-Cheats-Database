@@ -1,6 +1,6 @@
 # Ice Station Z
 
-**Title ID:** `0100954014718000` · **Publisher:** Wobbly Tooth · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100954014718000` · **Publisher:** Wobbly Tooth · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

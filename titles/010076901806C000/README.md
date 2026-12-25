@@ -1,6 +1,6 @@
 # Ship of Fools
 
-**Title ID:** `010076901806C000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010076901806C000` · **Publisher:** Team17 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

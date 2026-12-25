@@ -1,6 +1,6 @@
 # Cuisineer
 
-**Title ID:** `010087E01FCD6000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010087E01FCD6000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

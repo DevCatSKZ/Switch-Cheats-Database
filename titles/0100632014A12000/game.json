@@ -4,6 +4,7 @@
  "publisher": "Piotr Skalski",
  "released": "20210402",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "32EDE94479396CE1",

@@ -1,6 +1,6 @@
 # THE KING OF FIGHTERS XIII GLOBAL MATCH
 
-**Title ID:** `0100DC701A388000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DC701A388000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

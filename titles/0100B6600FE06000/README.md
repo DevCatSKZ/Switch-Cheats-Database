@@ -1,6 +1,6 @@
 # Down to Hell
 
-**Title ID:** `0100B6600FE06000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B6600FE06000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

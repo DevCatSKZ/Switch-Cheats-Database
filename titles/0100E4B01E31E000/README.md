@@ -1,6 +1,6 @@
 # Söldner-X: Himmelsstürmer
 
-**Title ID:** `0100E4B01E31E000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4B01E31E000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

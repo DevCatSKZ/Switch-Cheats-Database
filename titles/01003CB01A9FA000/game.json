@@ -4,6 +4,7 @@
  "publisher": "Selecta Play",
  "released": "20230707",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "22302493F3653B3A",

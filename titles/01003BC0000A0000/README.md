@@ -1,6 +1,6 @@
 # Splatoon™ 2
 
-**Title ID:** `01003BC0000A0000` · **Publisher:** Nintendo · **Region:** AU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003BC0000A0000` · **Publisher:** Nintendo · **Region:** AU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

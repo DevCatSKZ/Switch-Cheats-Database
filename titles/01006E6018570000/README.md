@@ -1,6 +1,6 @@
 # Adventure Academia: The Fractured Continent
 
-**Title ID:** `01006E6018570000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006E6018570000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

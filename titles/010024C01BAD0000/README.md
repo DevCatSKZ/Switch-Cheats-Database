@@ -1,6 +1,6 @@
 # Berserk Boy
 
-**Title ID:** `010024C01BAD0000` · **Publisher:** BERSERKBOY GAMES · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010024C01BAD0000` · **Publisher:** BERSERKBOY GAMES · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

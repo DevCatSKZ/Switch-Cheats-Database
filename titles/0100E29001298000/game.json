@@ -4,6 +4,7 @@
  "publisher": "GameTrust Games",
  "released": "20170328",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "14A906483411B74E",

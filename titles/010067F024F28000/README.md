@@ -1,6 +1,6 @@
 # 空之軌跡 the 1st 體驗版
 
-**Title ID:** `010067F024F28000` · **Publisher:** Clouded Leopard Entertainment · **Region:** CN
+**Console:** Nintendo Switch · **Title ID:** `010067F024F28000` · **Publisher:** Clouded Leopard Entertainment · **Region:** CN
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

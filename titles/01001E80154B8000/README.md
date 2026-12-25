@@ -1,6 +1,6 @@
 # Lumione
 
-**Title ID:** `01001E80154B8000` · **Publisher:** PERFECT WORLD GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001E80154B8000` · **Publisher:** PERFECT WORLD GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Something Classic",
  "released": "20260512",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "46BE119E47C60DFB",

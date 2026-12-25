@@ -4,6 +4,7 @@
  "publisher": "Milkstone Studios",
  "released": "20190201",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3AF310C7483C404E",

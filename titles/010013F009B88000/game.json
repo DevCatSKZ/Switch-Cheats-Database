@@ -4,6 +4,7 @@
  "publisher": "Bitmap Bureau",
  "released": "20191028",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2AD00F3D29D8674F",

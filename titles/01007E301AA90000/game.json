@@ -4,6 +4,7 @@
  "publisher": "LEVEL5",
  "released": "20261209",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CFEB7D84B13A6AB5",

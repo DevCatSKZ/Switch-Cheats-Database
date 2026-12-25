@@ -4,6 +4,7 @@
  "publisher": "DrinkBox Studios",
  "released": "20181210",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FBE5462B68407E75",

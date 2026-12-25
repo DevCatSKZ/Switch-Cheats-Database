@@ -4,6 +4,7 @@
  "publisher": "Maddy Makes Games",
  "released": "20180125",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9382989AF9636A1E",

@@ -1,6 +1,6 @@
 # Agent Intercept
 
-**Title ID:** `0100B80013C1C000` · **Publisher:** PikPok · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B80013C1C000` · **Publisher:** PikPok · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

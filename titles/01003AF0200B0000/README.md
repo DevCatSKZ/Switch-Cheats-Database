@@ -1,6 +1,8 @@
 # Rune Factory: Guardians of Azuma
 
-**Title ID:** `01003AF0200B0000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01003AF0200B0000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

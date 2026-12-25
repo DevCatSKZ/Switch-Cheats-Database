@@ -1,6 +1,6 @@
 # 究極タイガーヘリ -TOAPLAN ARCADE GARAGE-(Retail Only)
 
-**Title ID:** `01002650114B4000` · **Publisher:** エムツー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002650114B4000` · **Publisher:** エムツー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

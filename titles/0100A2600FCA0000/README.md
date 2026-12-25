@@ -1,6 +1,6 @@
 # Island Saver
 
-**Title ID:** `0100A2600FCA0000` · **Publisher:** National Westminster Bank · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A2600FCA0000` · **Publisher:** National Westminster Bank · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Chorus Worldwide Games",
  "released": "20191205",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E844D4D06BCEB070",

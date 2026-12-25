@@ -1,6 +1,6 @@
 # Grit and Valor - 1949
 
-**Title ID:** `01006DC020A08000` · **Publisher:** Megabit Publishing · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006DC020A08000` · **Publisher:** Megabit Publishing · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

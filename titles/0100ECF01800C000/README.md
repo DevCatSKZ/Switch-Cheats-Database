@@ -1,6 +1,6 @@
 # Easy Come Easy Golf
 
-**Title ID:** `0100ECF01800C000` · **Publisher:** CLAP HANZ · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100ECF01800C000` · **Publisher:** CLAP HANZ · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

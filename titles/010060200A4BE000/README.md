@@ -1,6 +1,6 @@
 # Brawlout
 
-**Title ID:** `010060200A4BE000` · **Publisher:** Angry Mob Games · **Region:** EU
+**Console:** Nintendo Switch · **Title ID:** `010060200A4BE000` · **Publisher:** Angry Mob Games · **Region:** EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

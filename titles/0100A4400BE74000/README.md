@@ -1,6 +1,6 @@
 # The LEGO Movie 2 Videogame
 
-**Title ID:** `0100A4400BE74000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A4400BE74000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # DRAGON QUEST BUILDERS Revive Alefgard! (JP)
 
-**Title ID:** `01007B5002F56000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007B5002F56000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

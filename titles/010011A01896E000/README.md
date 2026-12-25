@@ -1,6 +1,6 @@
 # Sky Oceans: Wings for Hire
 
-**Title ID:** `010011A01896E000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010011A01896E000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Crashlands
 
-**Title ID:** `010027100BD16000` · **Publisher:** Butterscotch · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010027100BD16000` · **Publisher:** Butterscotch · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

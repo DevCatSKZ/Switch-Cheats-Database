@@ -1,6 +1,6 @@
 # Darius Cozmic Collection Arcade
 
-**Title ID:** `01001D20105C0000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001D20105C0000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

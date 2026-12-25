@@ -1,6 +1,6 @@
 # War-Torn Dreams
 
-**Title ID:** `0100563011B4A000` · **Publisher:** Playstige Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100563011B4A000` · **Publisher:** Playstige Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

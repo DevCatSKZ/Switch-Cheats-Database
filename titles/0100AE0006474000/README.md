@@ -1,6 +1,6 @@
 # Stern Pinball Arcade
 
-**Title ID:** `0100AE0006474000` · **Publisher:** FarSight Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AE0006474000` · **Publisher:** FarSight Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

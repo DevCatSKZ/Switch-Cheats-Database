@@ -1,6 +1,6 @@
 # Caravan SandWitch
 
-**Title ID:** `0100D5801E904000` · **Publisher:** Plug In Digital · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D5801E904000` · **Publisher:** Plug In Digital · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

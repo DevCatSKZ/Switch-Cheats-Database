@@ -1,6 +1,6 @@
 # Godstrike
 
-**Title ID:** `0100FA50138A6000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FA50138A6000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Game Boy™ Advance – Nintendo Classics
 
-**Title ID:** `010012F017576000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010012F017576000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

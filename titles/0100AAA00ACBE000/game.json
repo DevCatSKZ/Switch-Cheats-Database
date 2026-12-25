@@ -4,6 +4,7 @@
  "publisher": "Gearbox Publishing",
  "released": "20180920",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "33595A329F26E3C6",

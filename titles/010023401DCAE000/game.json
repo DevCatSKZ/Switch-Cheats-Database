@@ -4,6 +4,7 @@
  "publisher": "Consulog",
  "released": "20240420",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C99C37FE8F7091DA",

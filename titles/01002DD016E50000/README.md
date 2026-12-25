@@ -1,6 +1,6 @@
 # Capcom Fighting Collection
 
-**Title ID:** `01002DD016E50000` · **Publisher:** CAPCOM · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01002DD016E50000` · **Publisher:** CAPCOM · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

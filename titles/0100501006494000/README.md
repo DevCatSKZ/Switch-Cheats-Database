@@ -1,6 +1,6 @@
 # Slayaway Camp: Butcher's Cut
 
-**Title ID:** `0100501006494000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100501006494000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

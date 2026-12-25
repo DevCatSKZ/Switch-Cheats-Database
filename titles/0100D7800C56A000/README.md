@@ -1,6 +1,6 @@
 # 不思議の幻想郷 -ロータスラビリンス-
 
-**Title ID:** `0100D7800C56A000` · **Publisher:** Phoenixx · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100D7800C56A000` · **Publisher:** Phoenixx · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

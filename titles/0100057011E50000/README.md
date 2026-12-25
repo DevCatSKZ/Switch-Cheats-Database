@@ -1,6 +1,6 @@
 # Zengeon
 
-**Title ID:** `0100057011E50000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100057011E50000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

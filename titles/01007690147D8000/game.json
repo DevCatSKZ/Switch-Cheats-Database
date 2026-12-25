@@ -4,6 +4,7 @@
  "publisher": "DAEWON MEDIA",
  "released": "20210707",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B37F668E6958BA44",

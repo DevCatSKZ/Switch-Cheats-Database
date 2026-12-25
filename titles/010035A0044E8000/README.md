@@ -1,6 +1,6 @@
 # JYDGE
 
-**Title ID:** `010035A0044E8000` · **Publisher:** 10tons · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010035A0044E8000` · **Publisher:** 10tons · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

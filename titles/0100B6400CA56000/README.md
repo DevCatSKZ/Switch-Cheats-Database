@@ -1,6 +1,6 @@
 # DAEMON X MACHINA™
 
-**Title ID:** `0100B6400CA56000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B6400CA56000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

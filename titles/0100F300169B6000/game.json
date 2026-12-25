@@ -4,6 +4,7 @@
  "publisher": "Akupara Games",
  "released": "20240125",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "30D54FEC2708DFA8",

@@ -1,6 +1,6 @@
 # KINGDOM HEARTS - HD 1.5+2.5 ReMIX -
 
-**Title ID:** `010090C022978001` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010090C022978001` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Strikers 1945 III
 
-**Title ID:** `0100D8200D4E2000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D8200D4E2000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

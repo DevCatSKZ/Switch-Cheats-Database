@@ -4,6 +4,7 @@
  "publisher": "Mossmouth",
  "released": "20210826",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A5A0BEA13AD893FE",

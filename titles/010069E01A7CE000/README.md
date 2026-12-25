@@ -1,6 +1,6 @@
 # サスペクツルーム ～警視庁門前署取調班～
 
-**Title ID:** `010069E01A7CE000` · **Publisher:** オレンジ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010069E01A7CE000` · **Publisher:** オレンジ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

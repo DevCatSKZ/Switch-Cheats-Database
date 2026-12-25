@@ -4,6 +4,7 @@
  "publisher": "BERSERKBOY GAMES",
  "released": "20240306",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FDE0220429908914",

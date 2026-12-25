@@ -1,6 +1,6 @@
 # Knightin'+
 
-**Title ID:** `01005F8010D98000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005F8010D98000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

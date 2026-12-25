@@ -1,6 +1,6 @@
 # Bubble Bobble 4 Friends: The Baron is Back!
 
-**Title ID:** `010010900F7B4000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010010900F7B4000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

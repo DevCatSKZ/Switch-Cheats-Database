@@ -1,6 +1,6 @@
 # Etrian Odyssey HD
 
-**Title ID:** `01008970176A6000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008970176A6000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

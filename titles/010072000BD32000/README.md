@@ -1,6 +1,6 @@
 # WORLD OF FINAL FANTASY MAXIMA
 
-**Title ID:** `010072000BD32000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010072000BD32000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

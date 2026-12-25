@@ -1,6 +1,6 @@
 # デモンキルデモン ～黄泉１９８４～
 
-**Title ID:** `01006E3025144000` · **Publisher:** エクスペリエンス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01006E3025144000` · **Publisher:** エクスペリエンス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

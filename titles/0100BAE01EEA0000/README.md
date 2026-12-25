@@ -1,6 +1,6 @@
 # VARLET
 
-**Title ID:** `0100BAE01EEA0000` · **Publisher:** FURYU Corporation · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BAE01EEA0000` · **Publisher:** FURYU Corporation · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

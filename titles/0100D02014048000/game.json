@@ -4,6 +4,7 @@
  "publisher": "ARIKA",
  "released": "20210520",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7A4C24DD63B1D96F",

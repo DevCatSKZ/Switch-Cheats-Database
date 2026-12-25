@@ -4,6 +4,7 @@
  "publisher": "Grimwood Team",
  "released": "20220408",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "884A6CE95B263EA3",

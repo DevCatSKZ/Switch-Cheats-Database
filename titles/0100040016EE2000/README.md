@@ -1,6 +1,6 @@
 # BPM: Bullets Per Minute
 
-**Title ID:** `0100040016EE2000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100040016EE2000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

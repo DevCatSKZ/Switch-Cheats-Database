@@ -4,6 +4,7 @@
  "publisher": "Frozenbyte",
  "released": "20171205",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F7893E37FC10C803",

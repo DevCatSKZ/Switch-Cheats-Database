@@ -4,6 +4,7 @@
  "publisher": "ROCKSTAR GAMES",
  "released": "20171114",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "40F973CE3B5EC8D7",

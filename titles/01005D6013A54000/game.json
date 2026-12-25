@@ -4,6 +4,7 @@
  "publisher": "First Press Games",
  "released": "20230921",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EE2977B0ADC57B44",

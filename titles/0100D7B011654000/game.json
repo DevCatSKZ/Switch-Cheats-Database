@@ -4,6 +4,7 @@
  "publisher": "Finish Line Games",
  "released": "20200804",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1265F75EC9D5C2F9",

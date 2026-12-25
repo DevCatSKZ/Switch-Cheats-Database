@@ -1,6 +1,6 @@
 # ドラゴンクエストXI 過ぎ去りし時を求めて S(Retail Only)
 
-**Title ID:** `010054A0085CA000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010054A0085CA000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

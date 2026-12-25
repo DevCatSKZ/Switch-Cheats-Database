@@ -4,6 +4,7 @@
  "publisher": "CobraTekku Games",
  "released": "20260730",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A59441C82FE72733",

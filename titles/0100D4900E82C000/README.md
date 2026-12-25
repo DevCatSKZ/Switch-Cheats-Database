@@ -1,6 +1,6 @@
 # Metro 2033 Redux
 
-**Title ID:** `0100D4900E82C000` · **Publisher:** PLAION · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4900E82C000` · **Publisher:** PLAION · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

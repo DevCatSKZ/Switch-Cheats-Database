@@ -4,6 +4,7 @@
  "publisher": "PLiCy",
  "released": "20210201",
  "regions": "AU/EU/HK/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F47C51DB0EE9F98A",

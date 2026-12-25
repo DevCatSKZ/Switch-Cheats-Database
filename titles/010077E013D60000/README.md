@@ -1,6 +1,6 @@
 # Loot Hero DX
 
-**Title ID:** `010077E013D60000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010077E013D60000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

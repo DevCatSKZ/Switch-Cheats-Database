@@ -1,6 +1,6 @@
 # Pocket Stables
 
-**Title ID:** `01008D400E1BA000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008D400E1BA000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

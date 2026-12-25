@@ -1,6 +1,6 @@
 # M.A.C.E. Space Shooter
 
-**Title ID:** `0100F02005D1E000` · **Publisher:** EntwicklerX · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F02005D1E000` · **Publisher:** EntwicklerX · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

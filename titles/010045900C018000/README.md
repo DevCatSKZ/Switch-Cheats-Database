@@ -1,6 +1,6 @@
 # レミロア～少女と異世界と魔導書～
 
-**Title ID:** `010045900C018000` · **Publisher:** Pikii · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010045900C018000` · **Publisher:** Pikii · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

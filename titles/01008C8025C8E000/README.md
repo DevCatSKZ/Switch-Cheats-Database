@@ -1,6 +1,8 @@
 # Moonlight Peaks
 
-**Title ID:** `01008C8025C8E000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01008C8025C8E000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

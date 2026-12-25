@@ -1,6 +1,6 @@
 # Mugen Souls Z
 
-**Title ID:** `0100A8401AEF4000` · **Publisher:** eastasiasoft · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A8401AEF4000` · **Publisher:** eastasiasoft · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

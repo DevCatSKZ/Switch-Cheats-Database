@@ -1,6 +1,6 @@
 # Mandragora: Whispers of the Witch Tree
 
-**Title ID:** `0100B2002330E000` · **Publisher:** Beep · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100B2002330E000` · **Publisher:** Beep · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

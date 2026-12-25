@@ -1,6 +1,6 @@
 # Nights of Azure 2: Bride of the New Moon
 
-**Title ID:** `0100628004BCE000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100628004BCE000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

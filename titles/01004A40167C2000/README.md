@@ -1,6 +1,6 @@
 # 奇々怪界 黒マントの謎
 
-**Title ID:** `01004A40167C2000` · **Publisher:** ナツメアタリ · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01004A40167C2000` · **Publisher:** ナツメアタリ · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

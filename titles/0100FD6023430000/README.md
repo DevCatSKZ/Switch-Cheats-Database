@@ -1,6 +1,6 @@
 # Pokémon Blattgrüne Edition
 
-**Title ID:** `0100FD6023430000` · **Publisher:** Nintendo · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100FD6023430000` · **Publisher:** Nintendo · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # WiZmans World Re;Try
 
-**Title ID:** `01009370231D2000` · **Publisher:** Clear River Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009370231D2000` · **Publisher:** Clear River Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

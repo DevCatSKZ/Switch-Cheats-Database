@@ -1,6 +1,6 @@
 # Prinny Presents NIS Classics Volume 1: Phantom Brave / Soul Nomad & the World Eaters Update
 
-**Title ID:** `01001FA01451C002` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001FA01451C002` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Rune Factory 3 Special (JP)
 
-**Title ID:** `01001EF017BE6000` · **Publisher:** マーベラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01001EF017BE6000` · **Publisher:** マーベラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

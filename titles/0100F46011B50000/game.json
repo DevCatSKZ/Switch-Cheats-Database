@@ -4,6 +4,7 @@
  "publisher": "Microids",
  "released": "20201022",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AD1D1E92D1BD38D5",

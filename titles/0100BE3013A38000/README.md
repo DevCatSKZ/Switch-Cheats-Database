@@ -1,6 +1,6 @@
 # Landflix Odyssey
 
-**Title ID:** `0100BE3013A38000` · **Publisher:** Fantastico Studio · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BE3013A38000` · **Publisher:** Fantastico Studio · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

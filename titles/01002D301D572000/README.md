@@ -1,6 +1,6 @@
 # Ufouria 2: The Saga
 
-**Title ID:** `01002D301D572000` · **Publisher:** サンソフト · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01002D301D572000` · **Publisher:** サンソフト · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

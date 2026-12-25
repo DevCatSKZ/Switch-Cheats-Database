@@ -1,6 +1,6 @@
 # アーケードアーカイブス マーベルランド
 
-**Title ID:** `0100B67018B98000` · **Publisher:** ハムスター · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100B67018B98000` · **Publisher:** ハムスター · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Monster Hunter Generations Ultimate™
 
-**Title ID:** `0100770008DD8000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100770008DD8000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

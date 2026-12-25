@@ -1,6 +1,6 @@
 # Tropico 6 - Nintendo Switch™ Edition
 
-**Title ID:** `0100FBE0113CC000` · **Publisher:** KalypsoMediaGroup · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FBE0113CC000` · **Publisher:** KalypsoMediaGroup · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

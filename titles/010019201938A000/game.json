@@ -4,6 +4,7 @@
  "publisher": "crim",
  "released": "20240428",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "733351E6BD1FCEAD",

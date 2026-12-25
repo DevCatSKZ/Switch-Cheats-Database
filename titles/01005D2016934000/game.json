@@ -4,6 +4,7 @@
  "publisher": "IllFonic",
  "released": "20231019",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0515F2089A2FC744",

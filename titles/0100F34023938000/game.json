@@ -4,6 +4,7 @@
  "publisher": "Take IT Studio!",
  "released": "20250612",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "511BC60C29430DF6",

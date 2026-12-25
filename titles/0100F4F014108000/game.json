@@ -4,6 +4,7 @@
  "publisher": "Nakana.io",
  "released": "20210702",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2284DFB25F387719",

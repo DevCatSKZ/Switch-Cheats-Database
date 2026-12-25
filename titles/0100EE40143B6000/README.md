@@ -1,6 +1,6 @@
 # ファイアーエムブレム無双 風花雪月
 
-**Title ID:** `0100EE40143B6000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100EE40143B6000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

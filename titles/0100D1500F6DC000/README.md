@@ -1,6 +1,6 @@
 # The Incredible Adventures of Super Panda
 
-**Title ID:** `0100D1500F6DC000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D1500F6DC000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

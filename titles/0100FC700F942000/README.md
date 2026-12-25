@@ -1,6 +1,6 @@
 # Megabyte Punch
 
-**Title ID:** `0100FC700F942000` · **Publisher:** Team Reptile · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100FC700F942000` · **Publisher:** Team Reptile · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

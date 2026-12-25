@@ -1,6 +1,6 @@
 # Crash Bandicoot™ 4: It’s About Time
 
-**Title ID:** `010073401175E000` · **Publisher:** Activision · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010073401175E000` · **Publisher:** Activision · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

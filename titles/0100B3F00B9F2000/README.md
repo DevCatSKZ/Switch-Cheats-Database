@@ -1,6 +1,6 @@
 # Johnny Turbo's Arcade: Fighter's History
 
-**Title ID:** `0100B3F00B9F2000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B3F00B9F2000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

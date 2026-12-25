@@ -1,6 +1,6 @@
 # GALAK-Z: The Void: Deluxe Edition
 
-**Title ID:** `010091D00BF9E000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010091D00BF9E000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

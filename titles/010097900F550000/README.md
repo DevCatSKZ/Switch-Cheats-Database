@@ -1,6 +1,6 @@
 # Young Souls
 
-**Title ID:** `010097900F550000` · **Publisher:** The Arcade Crew · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010097900F550000` · **Publisher:** The Arcade Crew · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

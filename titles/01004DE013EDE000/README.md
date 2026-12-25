@@ -1,6 +1,6 @@
 # Youtubers Life 2
 
-**Title ID:** `01004DE013EDE000` · **Publisher:** Raiser Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004DE013EDE000` · **Publisher:** Raiser Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

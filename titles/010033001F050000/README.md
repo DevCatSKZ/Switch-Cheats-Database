@@ -1,6 +1,6 @@
 # Ys vs. Trails in the Sky: Alternative Saga
 
-**Title ID:** `010033001F050000` · **Publisher:** refint/games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010033001F050000` · **Publisher:** refint/games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

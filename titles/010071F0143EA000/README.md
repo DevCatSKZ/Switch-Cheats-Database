@@ -1,6 +1,6 @@
 # Fire Emblem Warriors: Three Hopes
 
-**Title ID:** `010071F0143EA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010071F0143EA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

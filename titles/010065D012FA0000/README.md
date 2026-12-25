@@ -1,6 +1,6 @@
 # Azur Lane: Crosswave
 
-**Title ID:** `010065D012FA0000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010065D012FA0000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

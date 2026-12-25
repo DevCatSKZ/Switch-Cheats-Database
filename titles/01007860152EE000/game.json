@@ -4,6 +4,7 @@
  "publisher": "BatFields",
  "released": "20211118",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "630AB427CB952E4D",

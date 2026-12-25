@@ -1,6 +1,6 @@
 # ONI : Road to be the Mightiest Oni
 
-**Title ID:** `0100E26019422000` · **Publisher:** Clouded Leopard Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E26019422000` · **Publisher:** Clouded Leopard Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

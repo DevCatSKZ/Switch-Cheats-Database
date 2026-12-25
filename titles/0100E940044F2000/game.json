@@ -4,6 +4,7 @@
  "publisher": "Serenity Forge",
  "released": "20200716",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2745FD4AFF073F4E",

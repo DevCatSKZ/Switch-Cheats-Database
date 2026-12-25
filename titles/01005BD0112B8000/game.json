@@ -4,6 +4,7 @@
  "publisher": "Dolores Ent.",
  "released": "20200430",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2010FABDB517F74E",

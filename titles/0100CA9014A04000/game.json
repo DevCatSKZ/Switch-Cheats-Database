@@ -4,6 +4,7 @@
  "publisher": "BANDAI NAMCO Entertainment",
  "released": "20220311",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "18455A3B2AE872D7",

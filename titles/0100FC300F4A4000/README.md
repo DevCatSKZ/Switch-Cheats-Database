@@ -1,6 +1,6 @@
 # Fly Punch Boom!
 
-**Title ID:** `0100FC300F4A4000` · **Publisher:** Jollypunch Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FC300F4A4000` · **Publisher:** Jollypunch Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

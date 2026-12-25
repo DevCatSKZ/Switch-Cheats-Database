@@ -1,6 +1,6 @@
 # Railway Empire - Nintendo Switch™ Edition
 
-**Title ID:** `01002EE00DC02000` · **Publisher:** KalypsoMediaGroup · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002EE00DC02000` · **Publisher:** KalypsoMediaGroup · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

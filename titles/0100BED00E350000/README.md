@@ -1,6 +1,6 @@
 # Panty Party
 
-**Title ID:** `0100BED00E350000` · **Publisher:** COSEN · **Region:** CN
+**Console:** Nintendo Switch · **Title ID:** `0100BED00E350000` · **Publisher:** COSEN · **Region:** CN
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

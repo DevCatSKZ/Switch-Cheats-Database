@@ -1,6 +1,6 @@
 # Off The Road Unleashed
 
-**Title ID:** `010045C0112F8000` · **Publisher:** Dogbyte Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010045C0112F8000` · **Publisher:** Dogbyte Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

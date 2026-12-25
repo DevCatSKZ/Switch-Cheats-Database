@@ -1,6 +1,6 @@
 # SUPER BOMBERMAN R 2
 
-**Title ID:** `0100B87017D94000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B87017D94000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

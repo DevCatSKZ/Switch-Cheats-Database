@@ -4,6 +4,7 @@
  "publisher": "Hello Games",
  "released": "20221007",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "157FA464786A74D2",

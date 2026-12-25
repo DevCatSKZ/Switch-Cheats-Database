@@ -1,6 +1,6 @@
 # Fitness Boxing
 
-**Title ID:** `0100E7300AAD4000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E7300AAD4000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

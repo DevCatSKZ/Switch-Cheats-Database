@@ -1,6 +1,6 @@
 # DragonFangZ - The Rose & Dungeon of Time
 
-**Title ID:** `0100DA0006F50000` · **Publisher:** toydea · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA0006F50000` · **Publisher:** toydea · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

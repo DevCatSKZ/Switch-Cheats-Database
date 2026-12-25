@@ -1,6 +1,6 @@
 # DC's Justice League: Cosmic Chaos
 
-**Title ID:** `0100157015DD8000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100157015DD8000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

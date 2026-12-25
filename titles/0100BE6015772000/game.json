@@ -4,6 +4,7 @@
  "publisher": "Dotemu",
  "released": "20241105",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "86ECA4BAADA4506F",

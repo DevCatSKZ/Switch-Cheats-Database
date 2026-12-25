@@ -1,6 +1,6 @@
 # SteamWorld Dig 2
 
-**Title ID:** `0100CA9002322000` · **Publisher:** Thunderful · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CA9002322000` · **Publisher:** Thunderful · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Ghostrunner
 
-**Title ID:** `010090F012916000` · **Publisher:** 505 Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010090F012916000` · **Publisher:** 505 Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

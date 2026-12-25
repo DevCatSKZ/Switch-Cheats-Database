@@ -4,6 +4,7 @@
  "publisher": "Survios",
  "released": "20210903",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "995105D3E4E6C234",

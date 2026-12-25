@@ -4,6 +4,7 @@
  "publisher": "Phantom Publishing",
  "released": "20240531",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "443A5A12BBE809B5",

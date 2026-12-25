@@ -1,6 +1,6 @@
 # Against the Storm
 
-**Title ID:** `010062F01F2CC000` · **Publisher:** Hooded Horse · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010062F01F2CC000` · **Publisher:** Hooded Horse · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

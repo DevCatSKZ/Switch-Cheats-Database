@@ -1,6 +1,6 @@
 # Long Live The Queen
 
-**Title ID:** `01003D1018736000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01003D1018736000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # GladMort
 
-**Title ID:** `01004A1020A60000` · **Publisher:** PixelHeart · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004A1020A60000` · **Publisher:** PixelHeart · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

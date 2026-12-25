@@ -4,6 +4,7 @@
  "publisher": "Drageus Games",
  "released": "20200605",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "863C6D1966C8217F",

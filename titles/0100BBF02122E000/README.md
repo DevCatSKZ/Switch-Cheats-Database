@@ -1,6 +1,6 @@
 # Shotgun Cop Man
 
-**Title ID:** `0100BBF02122E000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BBF02122E000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

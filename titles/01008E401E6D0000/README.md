@@ -1,6 +1,6 @@
 # The Smurfs – Dreams
 
-**Title ID:** `01008E401E6D0000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008E401E6D0000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

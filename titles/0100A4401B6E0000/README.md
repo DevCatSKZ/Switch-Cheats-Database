@@ -1,6 +1,6 @@
 # Earthen Dragon
 
-**Title ID:** `0100A4401B6E0000` · **Publisher:** Origamihero Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A4401B6E0000` · **Publisher:** Origamihero Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

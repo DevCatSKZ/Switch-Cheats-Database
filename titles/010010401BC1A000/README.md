@@ -1,6 +1,6 @@
 # Double Dragon Gaiden : Rise of the Dragons
 
-**Title ID:** `010010401BC1A000` · **Publisher:** Joystick IP · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `010010401BC1A000` · **Publisher:** Joystick IP · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

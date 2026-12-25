@@ -1,6 +1,6 @@
 # Ori and the Will of the Wisps
 
-**Title ID:** `01008DD013200000` · **Publisher:** iam8bit · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008DD013200000` · **Publisher:** iam8bit · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

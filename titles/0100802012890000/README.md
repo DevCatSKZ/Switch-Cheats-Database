@@ -1,6 +1,6 @@
 # Songs for a Hero: Definitive Edition
 
-**Title ID:** `0100802012890000` · **Publisher:** Nuuvem · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100802012890000` · **Publisher:** Nuuvem · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

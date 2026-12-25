@@ -1,6 +1,6 @@
 # Amazing Princess Sarah
 
-**Title ID:** `01006720150DA000` · **Publisher:** Haruneko Entertainment · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006720150DA000` · **Publisher:** Haruneko Entertainment · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

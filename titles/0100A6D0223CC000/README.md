@@ -1,6 +1,6 @@
 # Star Overdrive DEMO
 
-**Title ID:** `0100A6D0223CC000` · **Publisher:** Plug In Digital
+**Console:** Nintendo Switch · **Title ID:** `0100A6D0223CC000` · **Publisher:** Plug In Digital
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Terracotta
 
-**Title ID:** `010042F01686C000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010042F01686C000` · **Publisher:** indie.io · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

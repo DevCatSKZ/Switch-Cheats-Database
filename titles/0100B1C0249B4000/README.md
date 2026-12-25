@@ -1,6 +1,6 @@
 # Frostpunk
 
-**Title ID:** `0100B1C0249B4000` · **Publisher:** 11 bit studios · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1C0249B4000` · **Publisher:** 11 bit studios · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Kitfox Games",
  "released": "20171026",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5E4BC2F68FD39749",

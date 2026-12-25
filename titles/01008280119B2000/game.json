@@ -4,6 +4,7 @@
  "publisher": "Ant Workshop",
  "released": "20200904",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A438AAA96812FE44",

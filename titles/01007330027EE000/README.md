@@ -1,6 +1,6 @@
 # Ultra Street Fighter® II: The Final Challengers
 
-**Title ID:** `01007330027EE000` · **Publisher:** CAPCOM · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01007330027EE000` · **Publisher:** CAPCOM · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

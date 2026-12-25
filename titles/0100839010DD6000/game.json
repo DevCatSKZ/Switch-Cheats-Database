@@ -4,6 +4,7 @@
  "publisher": "Sabec",
  "released": "20200416",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "197659F4AD54EA4B",

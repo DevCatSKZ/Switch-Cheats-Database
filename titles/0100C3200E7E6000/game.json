@@ -4,6 +4,7 @@
  "publisher": "Warcave",
  "released": "20210325",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AC35C0188EE353D0",

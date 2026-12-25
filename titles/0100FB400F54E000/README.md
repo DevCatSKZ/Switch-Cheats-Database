@@ -1,6 +1,6 @@
 # スーパー・ストリート: Racer
 
-**Title ID:** `0100FB400F54E000` · **Publisher:** ケムコ · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100FB400F54E000` · **Publisher:** ケムコ · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Japanese Rural Life Adventure
 
-**Title ID:** `0100ECB027316000` · **Publisher:** G-MODE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100ECB027316000` · **Publisher:** G-MODE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

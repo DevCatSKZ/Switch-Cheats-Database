@@ -1,6 +1,6 @@
 # Torchlight III
 
-**Title ID:** `010075400DDB8000` · **Publisher:** Arc Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010075400DDB8000` · **Publisher:** Arc Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

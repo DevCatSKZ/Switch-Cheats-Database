@@ -1,6 +1,6 @@
 # KinnikuNeko: SUPER MUSCLE CAT
 
-**Title ID:** `0100CFE01FA3A000` · **Publisher:** Mameshiba Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CFE01FA3A000` · **Publisher:** Mameshiba Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

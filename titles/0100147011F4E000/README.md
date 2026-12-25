@@ -1,6 +1,6 @@
 # Hill Climbing Mania
 
-**Title ID:** `0100147011F4E000` · **Publisher:** 11Sheep · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100147011F4E000` · **Publisher:** 11Sheep · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

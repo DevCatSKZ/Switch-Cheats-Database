@@ -1,6 +1,6 @@
 # Shadowrun: Dragonfall - Director's Cut
 
-**Title ID:** `01008310154C4000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008310154C4000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

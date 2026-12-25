@@ -1,6 +1,6 @@
 # Blades of Time
 
-**Title ID:** `0100CFA00CC74000` · **Publisher:** GaijinDistribution · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CFA00CC74000` · **Publisher:** GaijinDistribution · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

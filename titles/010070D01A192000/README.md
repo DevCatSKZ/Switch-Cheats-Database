@@ -1,6 +1,6 @@
 # Ys Memoire: The Oath in Felghana (JP)
 
-**Title ID:** `010070D01A192000` · **Publisher:** 日本ファルコム · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010070D01A192000` · **Publisher:** 日本ファルコム · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

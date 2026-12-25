@@ -1,6 +1,6 @@
 # Neon White
 
-**Title ID:** `0100B9201406A000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B9201406A000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

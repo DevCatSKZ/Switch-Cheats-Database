@@ -1,6 +1,6 @@
 # Wizards Owl: Magic Delivery
 
-**Title ID:** `01009770201DE000` · **Publisher:** SUCCESS GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009770201DE000` · **Publisher:** SUCCESS GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

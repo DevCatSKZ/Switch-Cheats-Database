@@ -1,6 +1,6 @@
 # Tinykin
 
-**Title ID:** `0100A73016576000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A73016576000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

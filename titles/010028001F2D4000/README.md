@@ -1,6 +1,6 @@
 # Beneath Oresa
 
-**Title ID:** `010028001F2D4000` · **Publisher:** Goblinz Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010028001F2D4000` · **Publisher:** Goblinz Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

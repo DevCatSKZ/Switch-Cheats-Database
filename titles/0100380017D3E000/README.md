@@ -1,6 +1,6 @@
 # DNF Duel: Who's Next
 
-**Title ID:** `0100380017D3E000` · **Publisher:** NEXON · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100380017D3E000` · **Publisher:** NEXON · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

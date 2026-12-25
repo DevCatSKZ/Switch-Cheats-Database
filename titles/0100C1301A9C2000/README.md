@@ -1,6 +1,6 @@
 # METAL GEAR SOLID - Master Collection Version
 
-**Title ID:** `0100C1301A9C2000` · **Publisher:** KONAMI · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100C1301A9C2000` · **Publisher:** KONAMI · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

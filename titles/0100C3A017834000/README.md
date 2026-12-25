@@ -1,6 +1,6 @@
 # Prodeus
 
-**Title ID:** `0100C3A017834000` · **Publisher:** Humble Games . · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C3A017834000` · **Publisher:** Humble Games . · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Fearmonium
 
-**Title ID:** `0100F5501CE12000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F5501CE12000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

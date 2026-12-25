@@ -4,6 +4,7 @@
  "publisher": "Joshua Janik",
  "released": "20230301",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F42EE9CDC4F4416A",

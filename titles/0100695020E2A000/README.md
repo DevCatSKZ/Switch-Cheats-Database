@@ -1,6 +1,6 @@
 # Rusty Rabbit Demo
 
-**Title ID:** `0100695020E2A000` · **Publisher:** NITRO PLUS · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100695020E2A000` · **Publisher:** NITRO PLUS · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

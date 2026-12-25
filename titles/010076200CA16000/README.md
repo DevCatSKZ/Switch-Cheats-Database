@@ -1,6 +1,6 @@
 # Rolling Gunner
 
-**Title ID:** `010076200CA16000` · **Publisher:** mebius. · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010076200CA16000` · **Publisher:** mebius. · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

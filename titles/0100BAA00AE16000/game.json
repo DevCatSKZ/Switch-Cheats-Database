@@ -4,6 +4,7 @@
  "publisher": "Robot Riot",
  "released": "20190329",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8B36F764EB350C41",

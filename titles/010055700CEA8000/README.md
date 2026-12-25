@@ -1,6 +1,6 @@
 # SDガンダム ジージェネレーション クロスレイズ プラチナムエディション(Retail Only)
 
-**Title ID:** `010055700CEA8000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010055700CEA8000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

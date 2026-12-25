@@ -1,6 +1,6 @@
 # Ultra Kaiju Monster Rancher
 
-**Title ID:** `01008E0019388000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01008E0019388000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

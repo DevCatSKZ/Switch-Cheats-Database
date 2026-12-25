@@ -4,6 +4,7 @@
  "publisher": "Vitalii Kaminskyi",
  "released": "20251128",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6AB29DB24F8681F9",

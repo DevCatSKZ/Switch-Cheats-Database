@@ -1,6 +1,6 @@
 # Mother Russia Bleeds
 
-**Title ID:** `0100D9C00AA52000` · **Publisher:** Devolver Digital · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D9C00AA52000` · **Publisher:** Devolver Digital · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

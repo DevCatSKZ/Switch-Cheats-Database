@@ -4,6 +4,7 @@
  "publisher": "DANGEN Entertainment",
  "released": "20210603",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "288BF9BA0877DC40",

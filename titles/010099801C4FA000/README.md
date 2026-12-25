@@ -1,6 +1,6 @@
 # METAL GEAR SOLID: Peace Walker - Master Collection Version
 
-**Title ID:** `010099801C4FA000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010099801C4FA000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # World War Z
 
-**Title ID:** `010099F013898000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010099F013898000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

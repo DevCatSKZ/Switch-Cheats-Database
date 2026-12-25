@@ -1,6 +1,6 @@
 # Infinite Links
 
-**Title ID:** `0100BD7017CA2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD7017CA2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

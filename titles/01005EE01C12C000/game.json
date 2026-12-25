@@ -4,6 +4,7 @@
  "publisher": "Gravity",
  "released": "20231026",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "662AEB56A9F4794C",

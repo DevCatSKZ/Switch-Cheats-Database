@@ -1,6 +1,6 @@
 # Sacred Stones
 
-**Title ID:** `01005CE00F970000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005CE00F970000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

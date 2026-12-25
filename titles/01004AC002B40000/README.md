@@ -1,6 +1,6 @@
 # ACA NeoGeo: Art of Fighting 3
 
-**Title ID:** `01004AC002B40000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004AC002B40000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

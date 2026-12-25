@@ -1,6 +1,6 @@
 # メガトン級ムサシX（クロス）
 
-**Title ID:** `0100571018A70000` · **Publisher:** レベルファイブ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100571018A70000` · **Publisher:** レベルファイブ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

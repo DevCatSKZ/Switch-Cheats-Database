@@ -1,6 +1,6 @@
 # Black Future '88
 
-**Title ID:** `010049000B69E000` · **Publisher:** Good Shepherd · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010049000B69E000` · **Publisher:** Good Shepherd · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

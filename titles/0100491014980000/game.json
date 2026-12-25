@@ -4,6 +4,7 @@
  "publisher": "Silver Lining",
  "released": "20211007",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EB736D27F0BBF7CF",

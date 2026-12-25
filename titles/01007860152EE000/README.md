@@ -1,6 +1,6 @@
 # Dead Effect 2
 
-**Title ID:** `01007860152EE000` · **Publisher:** BatFields · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007860152EE000` · **Publisher:** BatFields · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

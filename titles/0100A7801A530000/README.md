@@ -1,6 +1,6 @@
 # Disgaea 7: Vows of the Virtueless
 
-**Title ID:** `0100A7801A530000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A7801A530000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

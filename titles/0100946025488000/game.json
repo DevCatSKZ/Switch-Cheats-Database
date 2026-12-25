@@ -4,6 +4,7 @@
  "publisher": "Cyber Monkey Studios",
  "released": "20260227",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "368CBB55306E8541",

@@ -1,6 +1,6 @@
 # Bit Dungeon+ (JP)
 
-**Title ID:** `01004770079BA000` · **Publisher:** 賈船 · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01004770079BA000` · **Publisher:** 賈船 · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

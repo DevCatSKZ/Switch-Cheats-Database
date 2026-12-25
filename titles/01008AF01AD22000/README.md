@@ -1,6 +1,6 @@
 # SpongeBob SquarePants™: The Patrick Star Game
 
-**Title ID:** `01008AF01AD22000` · **Publisher:** Outright Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008AF01AD22000` · **Publisher:** Outright Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

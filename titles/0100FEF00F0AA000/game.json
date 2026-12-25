@@ -4,6 +4,7 @@
  "publisher": "Atypical Games",
  "released": "20200123",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7725C643B39658F4",

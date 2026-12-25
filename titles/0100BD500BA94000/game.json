@@ -4,6 +4,7 @@
  "publisher": "THQ Nordic",
  "released": "20190129",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B73BF75FEB33ABC5",

@@ -1,6 +1,6 @@
 # Beauties Unveiled 2
 
-**Title ID:** `0100CD101E672000` · **Publisher:** Somequest · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100CD101E672000` · **Publisher:** Somequest · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

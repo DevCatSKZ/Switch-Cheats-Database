@@ -1,6 +1,6 @@
 # Fear Effect Sedna
 
-**Title ID:** `01005AC0068F6000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005AC0068F6000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

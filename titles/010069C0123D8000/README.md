@@ -1,6 +1,6 @@
 # Zoids Wild Blast Unleashed
 
-**Title ID:** `010069C0123D8000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010069C0123D8000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

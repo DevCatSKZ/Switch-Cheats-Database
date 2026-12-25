@@ -1,6 +1,6 @@
 # HARVESTELLA (Asia)
 
-**Title ID:** `0100EDD018032000` · **Publisher:** Square Enix · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100EDD018032000` · **Publisher:** Square Enix · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

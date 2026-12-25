@@ -1,6 +1,6 @@
 # Heroes of Loot
 
-**Title ID:** `010091E01330C000` · **Publisher:** Orange Pixel · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010091E01330C000` · **Publisher:** Orange Pixel · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

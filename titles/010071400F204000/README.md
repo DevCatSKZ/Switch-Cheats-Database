@@ -1,6 +1,6 @@
 # No More Heroes 2: Desperate Struggle
 
-**Title ID:** `010071400F204000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010071400F204000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

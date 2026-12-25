@@ -1,6 +1,6 @@
 # Heroland
 
-**Title ID:** `0100E1E00EF30000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100E1E00EF30000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

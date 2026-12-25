@@ -1,6 +1,6 @@
 # Elrentaros Wanderings
 
-**Title ID:** `01005FE01E170000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005FE01E170000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

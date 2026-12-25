@@ -1,6 +1,6 @@
 # R-Type Tactics I • II Cosmos
 
-**Title ID:** `01003A8019D74000` · **Publisher:** グランゼーラ · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `01003A8019D74000` · **Publisher:** グランゼーラ · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

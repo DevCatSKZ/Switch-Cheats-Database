@@ -4,6 +4,7 @@
  "publisher": "Fatbot Games",
  "released": "20210322",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "480B952AD15D7B4B",

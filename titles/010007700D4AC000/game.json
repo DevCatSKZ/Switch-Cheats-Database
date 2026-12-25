@@ -4,6 +4,7 @@
  "publisher": "Stingbot Games",
  "released": "20190807",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "47834DD89CC22747",

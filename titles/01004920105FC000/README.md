@@ -1,6 +1,6 @@
 # KonoSuba: God's Blessing on this Wonderful World! Labyrinth of Hope and the Gathering Adventurers Plus (JP)
 
-**Title ID:** `01004920105FC000` · **Publisher:** エンターグラム · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01004920105FC000` · **Publisher:** エンターグラム · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Battle Axe
 
-**Title ID:** `0100747011890000` · **Publisher:** Numskull Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100747011890000` · **Publisher:** Numskull Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

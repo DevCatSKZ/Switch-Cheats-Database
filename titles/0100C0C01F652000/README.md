@@ -1,6 +1,6 @@
 # Massi
 
-**Title ID:** `0100C0C01F652000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C0C01F652000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

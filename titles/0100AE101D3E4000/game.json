@@ -4,6 +4,7 @@
  "publisher": "ライドオンジャパン",
  "released": "20231221",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "381EC011EC77CF29",

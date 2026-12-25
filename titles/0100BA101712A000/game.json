@@ -4,6 +4,7 @@
  "publisher": "Glumberland",
  "released": "20220901",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B379E2545C068B65",

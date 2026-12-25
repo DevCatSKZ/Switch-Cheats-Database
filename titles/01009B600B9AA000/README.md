@@ -1,6 +1,6 @@
 # カードファイト!! ヴァンガード エクス
 
-**Title ID:** `01009B600B9AA000` · **Publisher:** フリュー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01009B600B9AA000` · **Publisher:** フリュー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

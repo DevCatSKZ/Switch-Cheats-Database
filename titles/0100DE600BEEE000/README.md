@@ -1,6 +1,6 @@
 # SAINTS ROW®: THE THIRD™ - THE FULL PACKAGE
 
-**Title ID:** `0100DE600BEEE000` · **Publisher:** PLAION · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DE600BEEE000` · **Publisher:** PLAION · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

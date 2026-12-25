@@ -4,6 +4,7 @@
  "publisher": "HAMSTER",
  "released": "20170914",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FE6ADBF2941B2D54",

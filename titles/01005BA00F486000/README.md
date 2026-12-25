@@ -1,6 +1,6 @@
 # クレヨンしんちゃん 『オラと博士の夏休み』 ～おわらない七日間の旅～
 
-**Title ID:** `01005BA00F486000` · **Publisher:** ネオス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01005BA00F486000` · **Publisher:** ネオス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

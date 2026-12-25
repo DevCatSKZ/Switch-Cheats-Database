@@ -1,6 +1,6 @@
 # The Lara Croft Collection
 
-**Title ID:** `010079C017F5E000` · **Publisher:** Feral Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010079C017F5E000` · **Publisher:** Feral Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

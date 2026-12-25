@@ -1,6 +1,6 @@
 # サイバーシャドウ
 
-**Title ID:** `0100C1F0141AA000` · **Publisher:** インティ・クリエイツ · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100C1F0141AA000` · **Publisher:** インティ・クリエイツ · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Never Alone: Arctic Collection
 
-**Title ID:** `0100A6B01712C000` · **Publisher:** E-line Media · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A6B01712C000` · **Publisher:** E-line Media · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

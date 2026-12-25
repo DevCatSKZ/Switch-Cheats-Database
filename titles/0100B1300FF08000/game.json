@@ -4,6 +4,7 @@
  "publisher": "PlatinumGames",
  "released": "20200519",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6F043B70DE8F5893",

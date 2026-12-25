@@ -1,6 +1,6 @@
 # ガレリアの地下迷宮と魔女ノ旅団
 
-**Title ID:** `01007010157B4000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007010157B4000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

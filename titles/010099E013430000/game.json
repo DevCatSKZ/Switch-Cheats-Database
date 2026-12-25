@@ -4,6 +4,7 @@
  "publisher": "TERNOX",
  "released": "20201228",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6D59180E4C70F068",

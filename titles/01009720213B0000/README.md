@@ -1,6 +1,6 @@
 # CAPTAIN TSUBASA 2: WORLD FIGHTERS
 
-**Title ID:** `01009720213B0000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009720213B0000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

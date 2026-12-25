@@ -1,6 +1,6 @@
 # Mega Man Zero/ZX Legacy Collection
 
-**Title ID:** `010025C00D410000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010025C00D410000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

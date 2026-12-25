@@ -4,6 +4,7 @@
  "publisher": "Flynns Arcade",
  "released": "20240321",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A1CBBD49F4246BA3",

@@ -1,6 +1,6 @@
 # NINJA KAMUI: SHINOBI ORIGINS
 
-**Title ID:** `0100ECA01904C000` · **Publisher:** Rainmaker Productions · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100ECA01904C000` · **Publisher:** Rainmaker Productions · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

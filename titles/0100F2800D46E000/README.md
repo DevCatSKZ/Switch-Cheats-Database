@@ -1,6 +1,6 @@
 # Snack World: The Dungeon Crawl – Gold (EU)
 
-**Title ID:** `0100F2800D46E000` · **Publisher:** LEVEL5 · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100F2800D46E000` · **Publisher:** LEVEL5 · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

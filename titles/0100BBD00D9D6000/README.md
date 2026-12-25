@@ -1,6 +1,6 @@
 # The Pyraplex
 
-**Title ID:** `0100BBD00D9D6000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BBD00D9D6000` · **Publisher:** Kairosoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

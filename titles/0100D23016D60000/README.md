@@ -1,6 +1,6 @@
 # A Fox and His Robot
 
-**Title ID:** `0100D23016D60000` · **Publisher:** Joshua Janik · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D23016D60000` · **Publisher:** Joshua Janik · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

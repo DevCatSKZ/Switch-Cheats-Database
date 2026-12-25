@@ -1,6 +1,6 @@
 # Arcade Archives Cosmo Police Galivan
 
-**Title ID:** `010071C00982C000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010071C00982C000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

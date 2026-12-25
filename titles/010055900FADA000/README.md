@@ -1,6 +1,6 @@
 # Bloo Kid 2
 
-**Title ID:** `010055900FADA000` · **Publisher:** winterworks · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010055900FADA000` · **Publisher:** winterworks · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

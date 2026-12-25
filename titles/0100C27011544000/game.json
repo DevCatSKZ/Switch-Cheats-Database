@@ -4,6 +4,7 @@
  "publisher": "Outright Games",
  "released": "20210604",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "562F197C579E7A45",

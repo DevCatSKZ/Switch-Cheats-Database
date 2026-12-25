@@ -1,6 +1,6 @@
 # Brawlout
 
-**Title ID:** `01001FD0040F4000` · **Publisher:** Angry Mob Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001FD0040F4000` · **Publisher:** Angry Mob Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

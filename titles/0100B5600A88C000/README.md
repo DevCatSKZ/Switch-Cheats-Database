@@ -1,6 +1,6 @@
 # WHIP! WHIP!
 
-**Title ID:** `0100B5600A88C000` · **Publisher:** Alpha-Unit · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B5600A88C000` · **Publisher:** Alpha-Unit · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

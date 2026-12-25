@@ -1,6 +1,6 @@
 # Operation Wolf Returns: First Mission
 
-**Title ID:** `010035301766A000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010035301766A000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

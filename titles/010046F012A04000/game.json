@@ -4,6 +4,7 @@
  "publisher": "Coconut Island Games",
  "released": "20200820",
  "regions": "AU/EU/HK/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A0B9997A5D7CA848",

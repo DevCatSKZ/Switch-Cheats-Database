@@ -1,6 +1,6 @@
 # The Company Man
 
-**Title ID:** `010060E015FF2000` · **Publisher:** Leoful · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010060E015FF2000` · **Publisher:** Leoful · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

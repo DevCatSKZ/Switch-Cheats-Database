@@ -1,6 +1,6 @@
 # The Story Goes On
 
-**Title ID:** `01007FA00DA22000` · **Publisher:** Scarecrow Arts · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007FA00DA22000` · **Publisher:** Scarecrow Arts · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Through the Nightmares
 
-**Title ID:** `0100F3C021D42000` · **Publisher:** Pingle Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F3C021D42000` · **Publisher:** Pingle Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

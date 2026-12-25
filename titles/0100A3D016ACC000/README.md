@@ -1,6 +1,6 @@
 # Valis: The Fantasm Soldier Collection
 
-**Title ID:** `0100A3D016ACC000` · **Publisher:** Edia · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A3D016ACC000` · **Publisher:** Edia · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

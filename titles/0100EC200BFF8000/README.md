@@ -1,6 +1,6 @@
 # Gunlord X
 
-**Title ID:** `0100EC200BFF8000` · **Publisher:** NGDEV · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EC200BFF8000` · **Publisher:** NGDEV · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

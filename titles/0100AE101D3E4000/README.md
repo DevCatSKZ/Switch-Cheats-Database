@@ -1,6 +1,6 @@
 # 不思議の国の冒険酒場
 
-**Title ID:** `0100AE101D3E4000` · **Publisher:** ライドオンジャパン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100AE101D3E4000` · **Publisher:** ライドオンジャパン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

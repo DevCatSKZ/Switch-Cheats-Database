@@ -1,6 +1,6 @@
 # Fairy Fencer F™: Advent Dark Force
 
-**Title ID:** `010002300C632000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010002300C632000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

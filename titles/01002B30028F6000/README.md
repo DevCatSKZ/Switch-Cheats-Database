@@ -1,6 +1,6 @@
 # Celeste
 
-**Title ID:** `01002B30028F6000` · **Publisher:** Maddy Makes Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002B30028F6000` · **Publisher:** Maddy Makes Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

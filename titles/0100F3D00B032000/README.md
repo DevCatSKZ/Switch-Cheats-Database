@@ -1,6 +1,6 @@
 # GOD WARS The Complete Legend
 
-**Title ID:** `0100F3D00B032000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F3D00B032000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

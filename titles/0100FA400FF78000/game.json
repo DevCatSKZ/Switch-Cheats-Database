@@ -4,6 +4,7 @@
  "publisher": "Glass Bottom Games",
  "released": "20210916",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9E95A4957F16B841",

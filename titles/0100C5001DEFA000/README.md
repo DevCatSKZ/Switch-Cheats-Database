@@ -1,6 +1,6 @@
 # Replik Survivors
 
-**Title ID:** `0100C5001DEFA000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C5001DEFA000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

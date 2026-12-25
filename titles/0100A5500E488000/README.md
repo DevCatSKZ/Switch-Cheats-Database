@@ -1,6 +1,6 @@
 # Dragon Quest (JP)
 
-**Title ID:** `0100A5500E488000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100A5500E488000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Crysis Remastered
 
-**Title ID:** `0100E66010ADE000` · **Publisher:** Crytek · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E66010ADE000` · **Publisher:** Crytek · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

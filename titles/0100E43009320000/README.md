@@ -1,6 +1,6 @@
 # Zoids Wild: King of Blast (JP)
 
-**Title ID:** `0100E43009320000` · **Publisher:** タカラトミー · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100E43009320000` · **Publisher:** タカラトミー · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

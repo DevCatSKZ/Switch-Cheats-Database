@@ -1,6 +1,6 @@
 # Shadows of Adam
 
-**Title ID:** `0100AD700CBBE000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD700CBBE000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

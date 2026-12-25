@@ -1,6 +1,6 @@
 # 블레이즈 유니온 -STORY TO REACH THE FUTURE -
 
-**Title ID:** `01009A701DAB0000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01009A701DAB0000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

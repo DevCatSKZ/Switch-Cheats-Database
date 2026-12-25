@@ -1,6 +1,6 @@
 # MIO: Memories In Orbit
 
-**Title ID:** `01000A001E978000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000A001E978000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

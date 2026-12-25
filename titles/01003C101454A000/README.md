@@ -1,6 +1,6 @@
 # 遊戯王ラッシュデュエル 最強バトルロイヤル!!
 
-**Title ID:** `01003C101454A000` · **Publisher:** KONAMI · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01003C101454A000` · **Publisher:** KONAMI · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

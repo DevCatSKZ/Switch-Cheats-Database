@@ -4,6 +4,7 @@
  "publisher": "Tripwire Interactive",
  "released": "20210525",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E8418C6B4BDCC1EE",

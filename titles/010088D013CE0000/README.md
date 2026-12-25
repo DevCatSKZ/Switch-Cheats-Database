@@ -1,6 +1,6 @@
 # Vaporum Lockdown
 
-**Title ID:** `010088D013CE0000` · **Publisher:** Fatbot Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010088D013CE0000` · **Publisher:** Fatbot Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

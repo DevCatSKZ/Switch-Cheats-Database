@@ -4,6 +4,7 @@
  "publisher": "WB Games",
  "released": "20180713",
  "regions": "AU/EU/HK/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "414D247F3FD8084E",

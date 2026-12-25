@@ -1,6 +1,6 @@
 # Flynn: Son of Crimson
 
-**Title ID:** `01005F2014B80000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005F2014B80000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

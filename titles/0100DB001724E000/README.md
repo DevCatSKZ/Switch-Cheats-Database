@@ -1,6 +1,6 @@
 # Monster Hunter Rise: Sunbreak
 
-**Title ID:** `0100DB001724E000` · **Publisher:** CAPCOM · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DB001724E000` · **Publisher:** CAPCOM · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

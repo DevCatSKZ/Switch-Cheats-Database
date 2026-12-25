@@ -1,6 +1,6 @@
 # The Elder Scrolls V: Skyrim®
 
-**Title ID:** `01000A10041EA000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000A10041EA000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

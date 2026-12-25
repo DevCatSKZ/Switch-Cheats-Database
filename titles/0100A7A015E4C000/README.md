@@ -1,6 +1,6 @@
 # Touhou Genso Wanderer -Lotus Labyrinth R-
 
-**Title ID:** `0100A7A015E4C000` · **Publisher:** Phoenixx · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A7A015E4C000` · **Publisher:** Phoenixx · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

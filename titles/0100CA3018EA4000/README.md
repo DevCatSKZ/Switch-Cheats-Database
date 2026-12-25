@@ -1,6 +1,6 @@
 # Undungeon
 
-**Title ID:** `0100CA3018EA4000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CA3018EA4000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

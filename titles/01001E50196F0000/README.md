@@ -1,6 +1,6 @@
 # Tristia: Legacy
 
-**Title ID:** `01001E50196F0000` · **Publisher:** 工画堂スタジオ · **Region:** JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01001E50196F0000` · **Publisher:** 工画堂スタジオ · **Region:** JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

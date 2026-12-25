@@ -1,6 +1,6 @@
 # FullBlast (JP)
 
-**Title ID:** `010036A00B290000` · **Publisher:** eastasiasoft · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `010036A00B290000` · **Publisher:** eastasiasoft · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

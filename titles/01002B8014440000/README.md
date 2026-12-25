@@ -1,6 +1,6 @@
 # Tales of Symphonia Remastered (JP)
 
-**Title ID:** `01002B8014440000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002B8014440000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "SNK",
  "released": "20240618",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "95EEB05346887CC6",

@@ -1,6 +1,6 @@
 # Devil May Cry
 
-**Title ID:** `0100E8000D5B8000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E8000D5B8000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

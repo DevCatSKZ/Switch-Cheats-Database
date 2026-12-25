@@ -1,6 +1,6 @@
 # Trine Enchanted Edition
 
-**Title ID:** `0100D9000A930000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D9000A930000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

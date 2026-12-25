@@ -1,6 +1,6 @@
 # NINJA GAIDEN Σ
 
-**Title ID:** `0100E2F014F46000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E2F014F46000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

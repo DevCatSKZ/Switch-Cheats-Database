@@ -1,6 +1,6 @@
 # Waifu Discovered 2: Medieval Fantasy
 
-**Title ID:** `01006420153D4000` · **Publisher:** eastasiasoft · **Region:** AU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01006420153D4000` · **Publisher:** eastasiasoft · **Region:** AU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # River City Saga: Three Kingdoms
 
-**Title ID:** `01005E101705C000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01005E101705C000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

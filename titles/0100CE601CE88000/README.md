@@ -1,6 +1,6 @@
 # Rainbow Cotton
 
-**Title ID:** `0100CE601CE88000` · **Publisher:** ININ Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100CE601CE88000` · **Publisher:** ININ Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

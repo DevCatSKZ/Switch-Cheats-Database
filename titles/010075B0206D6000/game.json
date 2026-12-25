@@ -4,6 +4,7 @@
  "publisher": "Entalto Publishing",
  "released": "20250523",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "813DA9998F02DA75",

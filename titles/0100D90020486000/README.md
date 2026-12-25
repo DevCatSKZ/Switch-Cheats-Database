@@ -1,6 +1,6 @@
 # Dog Man: Mission Impawsible
 
-**Title ID:** `0100D90020486000` · **Publisher:** Mindscape · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D90020486000` · **Publisher:** Mindscape · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

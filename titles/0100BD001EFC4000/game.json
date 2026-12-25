@@ -4,6 +4,7 @@
  "publisher": "VRCFORGE STUDIOS",
  "released": "20240831",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AD8C995C744F2801",

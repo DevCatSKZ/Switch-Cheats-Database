@@ -4,6 +4,7 @@
  "publisher": "Snowcastle Games",
  "released": "20180308",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D75DBE0C21357141",

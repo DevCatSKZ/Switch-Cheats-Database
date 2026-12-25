@@ -4,6 +4,7 @@
  "publisher": "Four Fats",
  "released": "20210325",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "206C185E2F5A9A2E",

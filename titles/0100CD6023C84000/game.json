@@ -4,6 +4,7 @@
  "publisher": "Dark Point Games",
  "released": "20251029",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "163585C5E3885A04",

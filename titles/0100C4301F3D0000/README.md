@@ -1,6 +1,6 @@
 # DEEP SHINONOME Yin-Yang Maiden
 
-**Title ID:** `0100C4301F3D0000` · **Publisher:** KADOKAWA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C4301F3D0000` · **Publisher:** KADOKAWA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

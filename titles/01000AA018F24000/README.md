@@ -1,6 +1,6 @@
 # SANABI
 
-**Title ID:** `01000AA018F24000` · **Publisher:** NEOWIZ · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000AA018F24000` · **Publisher:** NEOWIZ · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

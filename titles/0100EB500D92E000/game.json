@@ -4,6 +4,7 @@
  "publisher": "TAITO",
  "released": "20191114",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CFB78C2488245FF6",

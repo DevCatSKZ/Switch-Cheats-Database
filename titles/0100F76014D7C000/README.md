@@ -1,6 +1,6 @@
 # Blast Brigade vs. the Evil Legion of Dr. Cread
 
-**Title ID:** `0100F76014D7C000` · **Publisher:** MY.GAMES · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F76014D7C000` · **Publisher:** MY.GAMES · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

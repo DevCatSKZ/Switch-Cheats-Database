@@ -1,6 +1,6 @@
 # 超特盛ミラクルプライス 不思議の幻想郷TOD -RELOADED- 【追加コンテンツ全部入り!?】(Retail Only)
 
-**Title ID:** `010033500944A000` · **Publisher:** Phoenixx · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010033500944A000` · **Publisher:** Phoenixx · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

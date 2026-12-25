@@ -1,6 +1,6 @@
 # DEAD OR SCHOOL
 
-**Title ID:** `0100A5000F7AA000` · **Publisher:** Marvelous Europe · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A5000F7AA000` · **Publisher:** Marvelous Europe · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

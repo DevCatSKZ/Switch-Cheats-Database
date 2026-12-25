@@ -1,6 +1,6 @@
 # Forgive Me Father 2
 
-**Title ID:** `01006AB022E70000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006AB022E70000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

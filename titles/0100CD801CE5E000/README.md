@@ -1,6 +1,6 @@
 # Balatro
 
-**Title ID:** `0100CD801CE5E000` · **Publisher:** Playstack · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CD801CE5E000` · **Publisher:** Playstack · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

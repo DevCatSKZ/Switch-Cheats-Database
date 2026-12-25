@@ -1,6 +1,6 @@
 # Revenant Dogma
 
-**Title ID:** `0100BE400BEC8000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BE400BEC8000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

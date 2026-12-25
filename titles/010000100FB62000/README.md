@@ -1,6 +1,6 @@
 # Willy Jetman: Astromonkey's Revenge
 
-**Title ID:** `010000100FB62000` · **Publisher:** Badland Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010000100FB62000` · **Publisher:** Badland Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

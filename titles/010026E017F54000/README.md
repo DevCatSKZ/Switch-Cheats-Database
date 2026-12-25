@@ -1,6 +1,6 @@
 # REMOTE LIFE
 
-**Title ID:** `010026E017F54000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010026E017F54000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

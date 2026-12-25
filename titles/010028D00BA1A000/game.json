@@ -4,6 +4,7 @@
  "publisher": "Frogwares",
  "released": "20190912",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "85E49C169A8B988A",

@@ -1,6 +1,6 @@
 # DOOM 64
 
-**Title ID:** `01005D700E742000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005D700E742000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

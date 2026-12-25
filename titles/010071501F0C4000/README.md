@@ -1,6 +1,6 @@
 # Hatch Tales: A Heroic Hookshot Adventure
 
-**Title ID:** `010071501F0C4000` · **Publisher:** Limited Run Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010071501F0C4000` · **Publisher:** Limited Run Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

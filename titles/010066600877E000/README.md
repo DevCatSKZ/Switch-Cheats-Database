@@ -1,6 +1,6 @@
 # ACA NEOGEO ART OF FIGHTING 2
 
-**Title ID:** `010066600877E000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010066600877E000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

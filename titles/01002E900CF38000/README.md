@@ -1,6 +1,6 @@
 # Maid of Sker
 
-**Title ID:** `01002E900CF38000` · **Publisher:** Wales Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002E900CF38000` · **Publisher:** Wales Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

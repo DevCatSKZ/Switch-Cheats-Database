@@ -1,6 +1,6 @@
 # Castlevania: Belmont's Curse
 
-**Title ID:** `0100BA4026E94000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BA4026E94000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

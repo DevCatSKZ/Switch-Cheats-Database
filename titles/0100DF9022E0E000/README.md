@@ -1,6 +1,6 @@
 # CybeRage
 
-**Title ID:** `0100DF9022E0E000` · **Publisher:** YABAI.GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DF9022E0E000` · **Publisher:** YABAI.GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

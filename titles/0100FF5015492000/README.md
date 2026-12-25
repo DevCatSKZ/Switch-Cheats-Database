@@ -1,6 +1,6 @@
 # Demon Turf
 
-**Title ID:** `0100FF5015492000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FF5015492000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

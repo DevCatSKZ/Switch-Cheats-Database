@@ -4,6 +4,7 @@
  "publisher": "Wales Interactive",
  "released": "20250515",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2E324D8DEC2E8CAA",

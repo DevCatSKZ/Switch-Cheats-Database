@@ -4,6 +4,7 @@
  "publisher": "Green Sauce Games",
  "released": "20230105",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A1C395F26A0144F7",

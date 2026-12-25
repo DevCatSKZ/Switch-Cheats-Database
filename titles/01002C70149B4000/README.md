@@ -1,6 +1,6 @@
 # Mayhem Brawler
 
-**Title ID:** `01002C70149B4000` · **Publisher:** HERO CONCEPT · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002C70149B4000` · **Publisher:** HERO CONCEPT · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

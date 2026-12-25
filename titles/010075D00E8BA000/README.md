@@ -1,6 +1,6 @@
 # Alien: Isolation
 
-**Title ID:** `010075D00E8BA000` · **Publisher:** SEGA EUR · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010075D00E8BA000` · **Publisher:** SEGA EUR · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

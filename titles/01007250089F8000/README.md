@@ -1,6 +1,6 @@
 # LoveR Kiss（ラヴアール キス）
 
-**Title ID:** `01007250089F8000` · **Publisher:** ドラガミゲームス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007250089F8000` · **Publisher:** ドラガミゲームス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

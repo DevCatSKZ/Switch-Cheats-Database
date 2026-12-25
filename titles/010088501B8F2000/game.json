@@ -4,6 +4,7 @@
  "publisher": "Kepler Interactive",
  "released": "20240808",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A51ED5E6540C4921",

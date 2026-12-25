@@ -1,6 +1,6 @@
 # Pixel Devil and the Broken Cartridge
 
-**Title ID:** `010011300D52A000` · **Publisher:** Black Sun Game Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010011300D52A000` · **Publisher:** Black Sun Game Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

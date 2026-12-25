@@ -4,6 +4,7 @@
  "publisher": "Clouded Leopard Entertainment",
  "released": "20240523",
  "regions": "HK/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "BF4B1C838026081B",

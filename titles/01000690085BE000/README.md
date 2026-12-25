@@ -1,6 +1,6 @@
 # Little Triangle
 
-**Title ID:** `01000690085BE000` · **Publisher:** CottonGame · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000690085BE000` · **Publisher:** CottonGame · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

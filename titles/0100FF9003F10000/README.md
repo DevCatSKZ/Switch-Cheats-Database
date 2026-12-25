@@ -1,6 +1,6 @@
 # Splasher
 
-**Title ID:** `0100FF9003F10000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FF9003F10000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

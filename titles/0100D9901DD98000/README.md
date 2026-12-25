@@ -1,6 +1,6 @@
 # Spark The Electric Jester 3
 
-**Title ID:** `0100D9901DD98000` · **Publisher:** FreakZone Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D9901DD98000` · **Publisher:** FreakZone Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

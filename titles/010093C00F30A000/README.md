@@ -1,6 +1,6 @@
 # Eldest Souls
 
-**Title ID:** `010093C00F30A000` · **Publisher:** United Label · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010093C00F30A000` · **Publisher:** United Label · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Panzer Paladin
 
-**Title ID:** `01004AE0108E0000` · **Publisher:** Tribute Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004AE0108E0000` · **Publisher:** Tribute Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

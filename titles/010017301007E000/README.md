@@ -1,6 +1,6 @@
 # 牧場物語 オリーブタウンと希望の大地
 
-**Title ID:** `010017301007E000` · **Publisher:** マーベラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010017301007E000` · **Publisher:** マーベラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

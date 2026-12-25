@@ -1,6 +1,6 @@
 # クトゥルフ神話RPG 瘴気の海に眠る少女
 
-**Title ID:** `0100F0C01510A000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100F0C01510A000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

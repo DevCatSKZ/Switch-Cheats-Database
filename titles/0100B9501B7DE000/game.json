@@ -4,6 +4,7 @@
  "publisher": "Luna's Tail Creative",
  "released": "20230727",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A1CC011D984F2167",

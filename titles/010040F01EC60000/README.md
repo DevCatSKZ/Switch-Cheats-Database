@@ -1,6 +1,6 @@
 # Aggelos 2
 
-**Title ID:** `010040F01EC60000` · **Publisher:** PQube · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010040F01EC60000` · **Publisher:** PQube · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

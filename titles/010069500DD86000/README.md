@@ -1,6 +1,6 @@
 # Destiny Connect: Tick-Tock Travelers
 
-**Title ID:** `010069500DD86000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010069500DD86000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

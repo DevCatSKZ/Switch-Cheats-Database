@@ -1,6 +1,6 @@
 # LA MULANA 2
 
-**Title ID:** `0100E5D00F4AE002` · **Publisher:** NIS America · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100E5D00F4AE002` · **Publisher:** NIS America · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

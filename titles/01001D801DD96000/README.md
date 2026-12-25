@@ -1,6 +1,6 @@
 # Zombiewood: Survival Shooter
 
-**Title ID:** `01001D801DD96000` · **Publisher:** Gameloft · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001D801DD96000` · **Publisher:** Gameloft · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

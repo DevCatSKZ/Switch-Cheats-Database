@@ -1,6 +1,6 @@
 # メタルマックスゼノ リボーン
 
-**Title ID:** `0100E8F00F6BE000` · **Publisher:** クラウディッドレパードエンタテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E8F00F6BE000` · **Publisher:** クラウディッドレパードエンタテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Saber Interactive Incorporated",
  "released": "20220719",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7BB82A75CC91FBA5",

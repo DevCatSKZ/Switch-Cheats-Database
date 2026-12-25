@@ -1,6 +1,6 @@
 # ASTLIBRA Revision
 
-**Title ID:** `0100F8D01A06E000` · **Publisher:** WhisperGames · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F8D01A06E000` · **Publisher:** WhisperGames · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

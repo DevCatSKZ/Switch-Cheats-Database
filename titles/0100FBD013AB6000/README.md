@@ -1,6 +1,6 @@
 # SnowRunner
 
-**Title ID:** `0100FBD013AB6000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FBD013AB6000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

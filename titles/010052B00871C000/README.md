@@ -1,6 +1,6 @@
 # ACA NEOGEO SAMURAI SHODOWN II
 
-**Title ID:** `010052B00871C000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010052B00871C000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

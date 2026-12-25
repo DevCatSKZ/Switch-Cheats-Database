@@ -1,6 +1,6 @@
 # Oddmar
 
-**Title ID:** `01001F100FA04000` · **Publisher:** Mobge · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001F100FA04000` · **Publisher:** Mobge · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

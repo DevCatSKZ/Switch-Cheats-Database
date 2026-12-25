@@ -4,6 +4,7 @@
  "publisher": "Squanch Games",
  "released": "20250506",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "950FB0C3D58D6A7B",

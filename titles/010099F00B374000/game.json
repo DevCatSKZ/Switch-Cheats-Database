@@ -4,6 +4,7 @@
  "publisher": "Abylight",
  "released": "20181115",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "24F8968E4D6A169A",

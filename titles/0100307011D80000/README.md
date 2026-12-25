@@ -1,6 +1,6 @@
 # 魔界戦記ディスガイア６
 
-**Title ID:** `0100307011D80000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100307011D80000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

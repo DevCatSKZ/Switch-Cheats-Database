@@ -1,6 +1,6 @@
 # Scott Pilgrim EX
 
-**Title ID:** `0100D59022590000` · **Publisher:** Tribute Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D59022590000` · **Publisher:** Tribute Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

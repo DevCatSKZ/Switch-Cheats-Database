@@ -1,6 +1,6 @@
 # Raiden V: Director's Cut
 
-**Title ID:** `01002B000D97E000` · **Publisher:** UFO Interactive · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002B000D97E000` · **Publisher:** UFO Interactive · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

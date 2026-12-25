@@ -4,6 +4,7 @@
  "publisher": "CD PROJEKT",
  "released": "20191015",
  "regions": null,
+ "console": "Switch",
  "builds": [
   {
    "id": "D27FD8A515077F34",

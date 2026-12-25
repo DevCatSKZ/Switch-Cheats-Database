@@ -1,6 +1,6 @@
 # Muse Dash
 
-**Title ID:** `01008E200C5C2000` · **Publisher:** hasuhasu · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008E200C5C2000` · **Publisher:** hasuhasu · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

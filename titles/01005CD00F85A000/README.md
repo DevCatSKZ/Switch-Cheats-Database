@@ -1,6 +1,6 @@
 # Underhero
 
-**Title ID:** `01005CD00F85A000` · **Publisher:** Paper Castle · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005CD00F85A000` · **Publisher:** Paper Castle · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

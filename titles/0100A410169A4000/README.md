@@ -1,6 +1,6 @@
 # Tales of Symphonia Remastered
 
-**Title ID:** `0100A410169A4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A410169A4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

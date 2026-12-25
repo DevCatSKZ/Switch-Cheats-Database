@@ -1,6 +1,6 @@
 # Secrets of Magic 2 - Witches & Wizards
 
-**Title ID:** `01000C100CFD8000` · **Publisher:** Joindots · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000C100CFD8000` · **Publisher:** Joindots · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

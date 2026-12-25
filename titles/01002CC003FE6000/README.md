@@ -1,6 +1,6 @@
 # Starlink: Battle for Atlas™ Digital Edition
 
-**Title ID:** `01002CC003FE6000` · **Publisher:** Ubisoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002CC003FE6000` · **Publisher:** Ubisoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

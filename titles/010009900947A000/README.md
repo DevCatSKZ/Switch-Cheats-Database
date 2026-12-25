@@ -1,6 +1,6 @@
 # Atelier Lydie & Suelle \~The Alchemists and the Mysterious Paintings\~
 
-**Title ID:** `010009900947A000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010009900947A000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

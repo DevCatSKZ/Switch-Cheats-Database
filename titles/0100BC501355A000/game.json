@@ -4,6 +4,7 @@
  "publisher": "スクウェア・エニックス",
  "released": "20210318",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "72556BDF87FF54EA",

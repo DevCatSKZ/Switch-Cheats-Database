@@ -1,6 +1,6 @@
 # The Colonists (Asia)
 
-**Title ID:** `0100506016586000` · **Publisher:** Leoful · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100506016586000` · **Publisher:** Leoful · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

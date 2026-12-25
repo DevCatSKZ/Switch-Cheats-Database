@@ -1,6 +1,6 @@
 # Defenders of Ekron - Definitive Edition
 
-**Title ID:** `01008BB00F824000` · **Publisher:** Chorus Worldwide Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008BB00F824000` · **Publisher:** Chorus Worldwide Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

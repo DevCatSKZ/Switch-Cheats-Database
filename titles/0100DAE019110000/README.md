@@ -1,6 +1,6 @@
 # FATAL FRAME: Mask of the Lunar Eclipse
 
-**Title ID:** `0100DAE019110000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DAE019110000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

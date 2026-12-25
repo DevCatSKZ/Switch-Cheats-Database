@@ -4,6 +4,7 @@
  "publisher": "RED ART GAMES",
  "released": "20220211",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "611F8DAED643A82D",

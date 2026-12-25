@@ -1,6 +1,6 @@
 # Cat Quest III
 
-**Title ID:** `010088501B8F2000` · **Publisher:** Kepler Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010088501B8F2000` · **Publisher:** Kepler Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

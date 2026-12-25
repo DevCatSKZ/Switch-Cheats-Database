@@ -1,6 +1,6 @@
 # Resident Evil 5
 
-**Title ID:** `010018100CD46000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010018100CD46000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # LEGRAND LEGACY: Tale of the Fatebounds
 
-**Title ID:** `0100E7500BF84000` · **Publisher:** SEMISOFT · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E7500BF84000` · **Publisher:** SEMISOFT · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Ara Fell: Enhanced Edition
 
-**Title ID:** `010080B0115BA000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010080B0115BA000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

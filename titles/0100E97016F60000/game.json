@@ -4,6 +4,7 @@
  "publisher": "11 bit studios",
  "released": "20220803",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4FB83BAB154A2B56",

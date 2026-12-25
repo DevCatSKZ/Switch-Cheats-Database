@@ -1,6 +1,6 @@
 # トリッキーS
 
-**Title ID:** `01007AF011732000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007AF011732000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

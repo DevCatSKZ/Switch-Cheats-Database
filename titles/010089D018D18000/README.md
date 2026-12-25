@@ -1,6 +1,6 @@
 # みんな大好き塊魂アンコール＋ 王様プチメモリー
 
-**Title ID:** `010089D018D18000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010089D018D18000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

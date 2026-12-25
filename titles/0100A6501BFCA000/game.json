@@ -4,6 +4,7 @@
  "publisher": "Akaoni Studio",
  "released": "20230914",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "75FBAE1CEF23ED48",

@@ -1,6 +1,6 @@
 # KIBORG
 
-**Title ID:** `0100AFE01EC6C000` · **Publisher:** Sobaka Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AFE01EC6C000` · **Publisher:** Sobaka Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

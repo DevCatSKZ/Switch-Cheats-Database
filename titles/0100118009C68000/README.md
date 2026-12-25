@@ -1,6 +1,6 @@
 # Figment
 
-**Title ID:** `0100118009C68000` · **Publisher:** Bedtime Digital · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100118009C68000` · **Publisher:** Bedtime Digital · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

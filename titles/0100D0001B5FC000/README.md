@@ -1,6 +1,6 @@
 # Onigo Hunter
 
-**Title ID:** `0100D0001B5FC000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D0001B5FC000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

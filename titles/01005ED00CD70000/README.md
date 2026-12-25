@@ -1,6 +1,6 @@
 # Door Kickers: Action Squad
 
-**Title ID:** `01005ED00CD70000` · **Publisher:** Killhouse Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01005ED00CD70000` · **Publisher:** Killhouse Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

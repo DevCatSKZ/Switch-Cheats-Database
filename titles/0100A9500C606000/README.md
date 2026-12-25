@@ -1,6 +1,6 @@
 # Ghoulboy
 
-**Title ID:** `0100A9500C606000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A9500C606000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

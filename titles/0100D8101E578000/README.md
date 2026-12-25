@@ -1,6 +1,6 @@
 # The Glass Staircase
 
-**Title ID:** `0100D8101E578000` · **Publisher:** Puppet Combo · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D8101E578000` · **Publisher:** Puppet Combo · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

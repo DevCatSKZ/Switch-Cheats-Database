@@ -1,6 +1,6 @@
 # Up Cliff Drive
 
-**Title ID:** `0100D86012928000` · **Publisher:** 11Sheep · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100D86012928000` · **Publisher:** 11Sheep · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

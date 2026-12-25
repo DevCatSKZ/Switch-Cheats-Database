@@ -1,6 +1,6 @@
 # Circus Electrique
 
-**Title ID:** `0100ABF015DCE000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ABF015DCE000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

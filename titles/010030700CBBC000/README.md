@@ -1,6 +1,6 @@
 # The friends of Ringo Ishikawa
 
-**Title ID:** `010030700CBBC000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010030700CBBC000` · **Publisher:** CIRCLE Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

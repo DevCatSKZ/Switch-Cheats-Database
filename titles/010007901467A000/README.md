@@ -1,6 +1,6 @@
 # The Last Friend
 
-**Title ID:** `010007901467A000` · **Publisher:** Skystone Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010007901467A000` · **Publisher:** Skystone Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

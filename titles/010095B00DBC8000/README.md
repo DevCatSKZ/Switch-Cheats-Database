@@ -1,6 +1,6 @@
 # Venture Kid
 
-**Title ID:** `010095B00DBC8000` · **Publisher:** FDG Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010095B00DBC8000` · **Publisher:** FDG Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

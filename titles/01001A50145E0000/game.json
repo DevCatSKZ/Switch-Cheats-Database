@@ -4,6 +4,7 @@
  "publisher": "Prison Games",
  "released": "20210319",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "811FB7885B2D7247",

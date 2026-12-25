@@ -1,6 +1,6 @@
 # Bullet Soul -Infinite Burst-
 
-**Title ID:** `0100643017FC4000` · **Publisher:** MAGES. · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100643017FC4000` · **Publisher:** MAGES. · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

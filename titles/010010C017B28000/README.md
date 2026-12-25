@@ -1,6 +1,6 @@
 # Demon Turf: Neon Splash
 
-**Title ID:** `010010C017B28000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010010C017B28000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

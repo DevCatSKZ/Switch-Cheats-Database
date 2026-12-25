@@ -1,6 +1,6 @@
 # Croc's World 3
 
-**Title ID:** `010025200FC54000` · **Publisher:** Sprakelsoft · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010025200FC54000` · **Publisher:** Sprakelsoft · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

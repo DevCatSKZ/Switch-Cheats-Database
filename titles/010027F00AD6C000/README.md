@@ -1,6 +1,6 @@
 # SNK HEROINES Tag Team Frenzy
 
-**Title ID:** `010027F00AD6C000` · **Publisher:** NIS America · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010027F00AD6C000` · **Publisher:** NIS America · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

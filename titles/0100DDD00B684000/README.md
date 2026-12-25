@@ -1,6 +1,6 @@
 # 中華大仙
 
-**Title ID:** `0100DDD00B684000` · **Publisher:** ジョイフルテーブル · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100DDD00B684000` · **Publisher:** ジョイフルテーブル · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

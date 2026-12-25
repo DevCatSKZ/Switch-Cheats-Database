@@ -4,6 +4,7 @@
  "publisher": "SONKA",
  "released": "20180420",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "45D613AEBD45AF46",

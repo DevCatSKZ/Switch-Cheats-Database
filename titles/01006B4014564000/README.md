@@ -1,6 +1,6 @@
 # Aztech Forgotten Gods
 
-**Title ID:** `01006B4014564000` · **Publisher:** Lienzo · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006B4014564000` · **Publisher:** Lienzo · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

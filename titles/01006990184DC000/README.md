@@ -1,6 +1,6 @@
 # Samba de Amigo : Party Central
 
-**Title ID:** `01006990184DC000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006990184DC000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

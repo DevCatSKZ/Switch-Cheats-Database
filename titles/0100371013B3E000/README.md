@@ -1,6 +1,6 @@
 # Shadowrun Returns
 
-**Title ID:** `0100371013B3E000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100371013B3E000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

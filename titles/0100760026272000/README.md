@@ -1,6 +1,6 @@
 # Legacy of Kain: Defiance Remastered
 
-**Title ID:** `0100760026272000` · **Publisher:** Crystal Dynamics · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100760026272000` · **Publisher:** Crystal Dynamics · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

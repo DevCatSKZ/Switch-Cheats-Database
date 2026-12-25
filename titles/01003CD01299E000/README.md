@@ -1,6 +1,6 @@
 # RiMS Racing
 
-**Title ID:** `01003CD01299E000` · **Publisher:** Nacon · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01003CD01299E000` · **Publisher:** Nacon · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

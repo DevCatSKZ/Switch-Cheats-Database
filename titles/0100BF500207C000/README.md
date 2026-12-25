@@ -1,6 +1,6 @@
 # Bloodstained: Ritual of the Night
 
-**Title ID:** `0100BF500207C000` · **Publisher:** 505 Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BF500207C000` · **Publisher:** 505 Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

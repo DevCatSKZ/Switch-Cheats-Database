@@ -1,6 +1,6 @@
 # Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil
 
-**Title ID:** `01007680281C2000` · **Publisher:** Alliance Arts · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007680281C2000` · **Publisher:** Alliance Arts · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

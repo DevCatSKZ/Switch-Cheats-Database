@@ -4,6 +4,7 @@
  "publisher": "Higgs Games",
  "released": "20220414",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EB0019A05E18403D",

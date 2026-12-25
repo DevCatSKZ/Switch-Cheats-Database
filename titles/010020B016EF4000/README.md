@@ -1,6 +1,6 @@
 # CONV/RGENCE: A League of Legends Story™
 
-**Title ID:** `010020B016EF4000` · **Publisher:** Riot Forge · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010020B016EF4000` · **Publisher:** Riot Forge · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

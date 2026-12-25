@@ -4,6 +4,7 @@
  "publisher": "10tons",
  "released": "20171109",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "13C5B59EA899762F",

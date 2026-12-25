@@ -4,6 +4,7 @@
  "publisher": "Lillymo Games",
  "released": "20190926",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6BC96AB409D90D32",

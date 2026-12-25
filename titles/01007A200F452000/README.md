@@ -1,6 +1,6 @@
 # Book of Demons
 
-**Title ID:** `01007A200F452000` · **Publisher:** 505 Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007A200F452000` · **Publisher:** 505 Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

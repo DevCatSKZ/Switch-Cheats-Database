@@ -1,6 +1,6 @@
 # Catherine: Full Body
 
-**Title ID:** `0100BF00112C0000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BF00112C0000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "ThroughLine Games",
  "released": "20230213",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "60798EAF949E504C",

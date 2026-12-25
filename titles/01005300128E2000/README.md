@@ -1,6 +1,6 @@
 # Karma Knight
 
-**Title ID:** `01005300128E2000` · **Publisher:** UltramarineSoft · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005300128E2000` · **Publisher:** UltramarineSoft · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

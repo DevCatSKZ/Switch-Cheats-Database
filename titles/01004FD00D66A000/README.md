@@ -1,6 +1,6 @@
 # Caladrius Blaze
 
-**Title ID:** `01004FD00D66A000` · **Publisher:** H2 INTERACTIVE · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004FD00D66A000` · **Publisher:** H2 INTERACTIVE · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

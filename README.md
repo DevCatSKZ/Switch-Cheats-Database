@@ -2,8 +2,66 @@
 
 **3,579 games · 6,071 builds · 148,025 cheats** (updated 2026-12-25)
 
-Cheat codes for Nintendo Switch games: every game on its own page, every build as its own
-file, and ready-made packages.
+Cheat codes for Nintendo Switch and Nintendo Switch 2 games: every game on its own page, every
+build as its own file, and ready-made packages for each console and emulator.
+
+- **Switch 1:** 3,574 games · 6,066 builds · 147,949 cheats
+- **Switch 2:** 5 games · 5 builds · 76 cheats
+
+[Packages](#packages) · [Switch 2 games](#switch-2-games) · [All games](#games) · [For programs](#for-programs)
+
+## Packages
+
+| For | Switch 1 + 2 | Switch 1 only | Switch 2 only | Unpack into |
+|---|---|---|---|---|
+| **Atmosphère**, also for EdiZon SE | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/atmosphere-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-atmosphere-cheats.zip) | – | root of the SD card |
+| **Breeze** | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/breeze-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-breeze-cheats.zip) | – | root of the SD card |
+| **Switch 2 with kaiHEN** (cheat modules such as KaiCheat) | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/kaihen-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-kaihen-cheats.zip) | [Switch 2](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch2-kaihen-cheats.zip) | root of the SD card |
+| **Emulators**: Eden, Citron, Suyu, Sudachi, Torzu, Yuzu; for Switch 2 games Lichii | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-emulator-cheats.zip) | [Switch 2](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch2-emulator-cheats.zip) | data folder of the emulator (the one with `load/`) |
+| **Ryujinx**, Ryubing, Kenji-NX, MeloNX | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/ryujinx-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-ryujinx-cheats.zip) | – | data folder of Ryujinx (the one with `mods/`) |
+
+Atmosphère, Breeze and Ryujinx have no package with Switch 2 games only, because they do not run Switch 2 games.
+
+- **Pick one column and one row.** The packages of a row hold the same files, only for other games.
+- A cheat only works with exactly the game version (build ID) it was made for.
+
+### Switch 1
+
+- **Atmosphère or Breeze: you only need one of the two.** Atmosphère loads its cheats when
+  the game starts, in Breeze you load them yourself with **Load Cheats from file**.
+- Atmosphère switches all cheats on by default. To start with everything off, set
+  `dmnt_cheats_enabled_by_default = u8!0x0` under `[atmosphere]` in
+  `atmosphere/config/system_settings.ini`.
+- Atmosphère reads at most 127 cheats per file and 256 code words per cheat. For
+  bigger files the Atmosphère package holds the first 127, the Breeze package all of them.
+- Breeze finds the files by title ID: turn on **Settings > Use titleid** in Breeze.
+- EdiZon SE and other tools that use Atmosphère's cheats work with the Atmosphère files.
+
+### Switch 2
+
+- Switch 1 games need the same cheats on the Switch 2 as on the Switch 1.
+- A Switch 2 Edition needs its own cheats, those of the Switch 1 version do not fit.
+- The package holds cheat files only. The cheat module has to be set up for each game; KaiCheat
+  reads at most 256 cheats per file.
+- The Switch 2 packages follow the folders these tools document. They have not been tested on a
+  console or in a Switch 2 emulator yet; please open an issue if something does not work.
+
+### Emulators
+
+- In Ryujinx, turn on the cheats you want in the cheat window of the game. If a game has
+  `Master Code` or a similar entry there, turn it on as well.
+
+## Switch 2 games
+
+| Game | Builds | Cheats |
+|---|---:|---:|
+| [Fast Fusion](titles/040041E0212AE000/README.md) | 1 | 2 |
+| [Hyrule Warriors: Age of Imprisonment](titles/04003F40232DE000/README.md) | 1 | 7 |
+| [Pokémon Pokopia](titles/0400A3A01EE4C000/README.md) | 1 | 11 |
+| [The Legend of Zelda: Ocarina of Time](titles/0400486024DEC000/README.md) | 1 | 47 |
+| [Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition](titles/0400FF500E34A001/README.md) | 1 | 9 |
+
+Few cheats for Switch 2 games are public so far. Their title IDs start with `04`.
 
 ## Games
 
@@ -27,29 +85,6 @@ file, and ready-made packages.
 | [DRAGON BALL Z : KAKAROT + A NEW POWER AWAKENS SET](titles/010051C0134F8000/README.md) | 14 | 1,083 |
 | [CRISIS CORE –FINAL FANTASY VII– REUNION](titles/01004BC0166CC000/README.md) | 5 | 1,021 |
 
-## All-in-one packages
-
-| Package | For | Unpack into |
-|---|---|---|
-| [atmosphere-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/atmosphere-cheats.zip) | Switch: Atmosphère, also for EdiZon SE | root of the SD card (contains `atmosphere/`) |
-| [breeze-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/breeze-cheats.zip) | Switch: Breeze | root of the SD card (contains `switch/`) |
-| [emulator-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-cheats.zip) | Eden, Citron, Suyu, Sudachi, Torzu, Yuzu | data folder of the emulator (contains `load/`) |
-| [ryujinx-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/ryujinx-cheats.zip) | Ryujinx, Ryubing, Kenji-NX, MeloNX | data folder of Ryujinx (contains `mods/contents/`) |
-| [database.db](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/database.db) | SQLite database for programs | |
-
-- **Atmosphère or Breeze: you only need one of the two packages.** Atmosphère loads its cheats when
-  the game starts, in Breeze you load them yourself with **Load Cheats from file**.
-- Atmosphère switches all cheats on by default. To start with everything off, set
-  `dmnt_cheats_enabled_by_default = u8!0x0` under `[atmosphere]` in
-  `atmosphere/config/system_settings.ini`.
-- Atmosphère reads at most 127 cheats per file and 256 code words per cheat. For
-  bigger files the Atmosphère package holds the first 127, the Breeze package all of them.
-- Breeze finds the files by title ID: turn on **Settings > Use titleid** in Breeze.
-- EdiZon SE and other tools that use Atmosphère's cheats work with the Atmosphère files.
-- In Ryujinx, turn on the cheats you want in the cheat window of the game. If a game has
-  `Master Code` or a similar entry there, turn it on as well.
-- A cheat only works with exactly the game version (build ID) it was made for.
-
 ## For programs
 
 No login needed.
@@ -58,9 +93,11 @@ No login needed.
 All games   https://raw.githubusercontent.com/DevCatSKZ/Switch-Cheats-Database/main/index.json
 One game    https://raw.githubusercontent.com/DevCatSKZ/Switch-Cheats-Database/main/titles/<TITLE_ID>/game.json
 One build   https://raw.githubusercontent.com/DevCatSKZ/Switch-Cheats-Database/main/titles/<TITLE_ID>/cheats/<BUILD_ID>.txt
+Database    https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/database.db
 ```
 
 IDs are 16 characters in capitals. `game.json` holds version, credits and cheat names per build.
+`console` is `Switch` or `Switch 2`.
 
 ## Credits
 

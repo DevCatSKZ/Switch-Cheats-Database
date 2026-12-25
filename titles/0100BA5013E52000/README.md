@@ -1,6 +1,6 @@
 # The Falconeer: Warrior Edition
 
-**Title ID:** `0100BA5013E52000` · **Publisher:** Wired Productions · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100BA5013E52000` · **Publisher:** Wired Productions · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

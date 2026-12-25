@@ -1,6 +1,6 @@
 # Cave Story+
 
-**Title ID:** `01000D9007C28000` · **Publisher:** Pikii · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01000D9007C28000` · **Publisher:** Pikii · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

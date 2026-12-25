@@ -1,6 +1,6 @@
 # DELTARUNE Chapter 1&2
 
-**Title ID:** `010023800D64A000` · **Publisher:** 8-4 · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010023800D64A000` · **Publisher:** 8-4 · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

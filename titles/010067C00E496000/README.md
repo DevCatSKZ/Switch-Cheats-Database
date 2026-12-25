@@ -1,6 +1,6 @@
 # DOUBLE DRAGON
 
-**Title ID:** `010067C00E496000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010067C00E496000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

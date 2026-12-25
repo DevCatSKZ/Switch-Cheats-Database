@@ -1,6 +1,6 @@
 # イースX -NORDICS-
 
-**Title ID:** `0100CC401A16C000` · **Publisher:** 日本ファルコム · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100CC401A16C000` · **Publisher:** 日本ファルコム · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 英雄傳說 黎之軌跡 for Nintendo Switch
 
-**Title ID:** `0100F8A01D068000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `0100F8A01D068000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

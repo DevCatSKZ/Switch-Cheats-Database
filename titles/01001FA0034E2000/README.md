@@ -1,6 +1,6 @@
 # Dark Witch Music Episode: Rudymical
 
-**Title ID:** `01001FA0034E2000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001FA0034E2000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

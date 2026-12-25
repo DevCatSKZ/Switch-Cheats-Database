@@ -1,6 +1,6 @@
 # Super Meat Boy Forever
 
-**Title ID:** `01009C200D60E000` · **Publisher:** Team Meat · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009C200D60E000` · **Publisher:** Team Meat · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

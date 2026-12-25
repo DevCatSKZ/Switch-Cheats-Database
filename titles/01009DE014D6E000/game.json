@@ -4,6 +4,7 @@
  "publisher": "HIKE",
  "released": "20210916",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0E8F4C919CF90AA2",

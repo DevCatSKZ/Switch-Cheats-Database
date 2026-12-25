@@ -4,6 +4,7 @@
  "publisher": "JetDogs",
  "released": "20190324",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "94DE01F0651171F3",

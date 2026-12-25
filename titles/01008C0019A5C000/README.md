@@ -1,6 +1,6 @@
 # BROK the InvestiGator
 
-**Title ID:** `01008C0019A5C000` · **Publisher:** COWCAT · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008C0019A5C000` · **Publisher:** COWCAT · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

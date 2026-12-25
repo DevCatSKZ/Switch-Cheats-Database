@@ -1,6 +1,6 @@
 # Figment 2: Creed Valley
 
-**Title ID:** `010098A016888000` · **Publisher:** Bedtime Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010098A016888000` · **Publisher:** Bedtime Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

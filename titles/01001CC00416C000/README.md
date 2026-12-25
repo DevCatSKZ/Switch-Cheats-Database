@@ -1,6 +1,6 @@
 # Rogue Trooper Redux
 
-**Title ID:** `01001CC00416C000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001CC00416C000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

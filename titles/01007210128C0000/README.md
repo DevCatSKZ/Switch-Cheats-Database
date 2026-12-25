@@ -1,6 +1,6 @@
 # Astro Aqua Kitty
 
-**Title ID:** `01007210128C0000` · **Publisher:** Tikipod · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007210128C0000` · **Publisher:** Tikipod · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

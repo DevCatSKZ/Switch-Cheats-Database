@@ -1,6 +1,6 @@
 # Firegirl: Hack 'n Splash Rescue DX
 
-**Title ID:** `0100DAF016D48000` · **Publisher:** Thunderful · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DAF016D48000` · **Publisher:** Thunderful · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

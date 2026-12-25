@@ -1,6 +1,6 @@
 # Dementium: The Ward
 
-**Title ID:** `010038B01D2CA000` · **Publisher:** Atooi · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010038B01D2CA000` · **Publisher:** Atooi · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Mark of the Ninja: Remastered
 
-**Title ID:** `01009A700A538000` · **Publisher:** Klei Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009A700A538000` · **Publisher:** Klei Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

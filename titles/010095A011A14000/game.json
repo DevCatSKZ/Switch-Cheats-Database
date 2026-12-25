@@ -4,6 +4,7 @@
  "publisher": "Assemble Entertainment",
  "released": "20200827",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "18591DD841CC6A44",

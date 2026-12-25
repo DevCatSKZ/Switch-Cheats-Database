@@ -1,6 +1,6 @@
 # The Bard's Tale ARPG: Remastered and Resnarkled
 
-**Title ID:** `0100CD500DDAE000` · **Publisher:** inXile Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CD500DDAE000` · **Publisher:** inXile Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

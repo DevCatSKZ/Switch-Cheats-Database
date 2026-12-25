@@ -4,6 +4,7 @@
  "publisher": "UIG Entertainment",
  "released": "20191205",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5E127D37C8317A47",

@@ -4,6 +4,7 @@
  "publisher": "Binary Haze Interactive",
  "released": "20230222",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "955DF07AA5F4497B",

@@ -1,6 +1,6 @@
 # Never Grave: The Witch and The Curse
 
-**Title ID:** `0100D03021920000` · **Publisher:** Pocketpair · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D03021920000` · **Publisher:** Pocketpair · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

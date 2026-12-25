@@ -1,6 +1,6 @@
 # Child of Light® Ultimate Edition
 
-**Title ID:** `01007D000AD8A000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007D000AD8A000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Thunderful",
  "released": "20171228",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8AEBD36F3700963B",

@@ -1,6 +1,6 @@
 # Master Detective Archives: RAIN CODE (JP)
 
-**Title ID:** `0100F4401940A000` · **Publisher:** スパイク・チュンソフト · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100F4401940A000` · **Publisher:** スパイク・チュンソフト · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Happinet Corporation",
  "released": "20200625",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F5A2730610E29849",

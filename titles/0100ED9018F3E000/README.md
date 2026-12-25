@@ -1,6 +1,6 @@
 # Eiyuden Chronicle: Hundred Heroes
 
-**Title ID:** `0100ED9018F3E000` · **Publisher:** 505 Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ED9018F3E000` · **Publisher:** 505 Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

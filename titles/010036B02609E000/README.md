@@ -1,6 +1,6 @@
 # Pit Panic
 
-**Title ID:** `010036B02609E000` · **Publisher:** Flying Rat Studio · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010036B02609E000` · **Publisher:** Flying Rat Studio · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

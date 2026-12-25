@@ -4,6 +4,7 @@
  "publisher": "Crunching Koalas",
  "released": "20230207",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "43F6688604013F39",

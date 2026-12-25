@@ -4,6 +4,7 @@
  "publisher": "Beep",
  "released": "20240905",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "8021F22E7A401A3E",

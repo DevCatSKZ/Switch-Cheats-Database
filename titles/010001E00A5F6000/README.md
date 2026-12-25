@@ -1,6 +1,6 @@
 # AngerForce: Reloaded for Nintendo Switch
 
-**Title ID:** `010001E00A5F6000` · **Publisher:** indienova · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010001E00A5F6000` · **Publisher:** indienova · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

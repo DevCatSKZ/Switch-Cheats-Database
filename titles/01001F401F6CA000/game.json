@@ -4,6 +4,7 @@
  "publisher": "The MIX Games",
  "released": "20240910",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0E2063003976C8B4",

@@ -1,6 +1,6 @@
 # 超新時空ゲイム ネプテューヌ∞(アンリミテッド)
 
-**Title ID:** `01005A901EE3E000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01005A901EE3E000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

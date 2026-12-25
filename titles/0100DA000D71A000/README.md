@@ -1,6 +1,6 @@
 # Straimium Immortaly
 
-**Title ID:** `0100DA000D71A000` · **Publisher:** Digerati · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA000D71A000` · **Publisher:** Digerati · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

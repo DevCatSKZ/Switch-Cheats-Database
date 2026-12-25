@@ -1,6 +1,6 @@
 # Pool Pro GOLD
 
-**Title ID:** `010070B01260C000` · **Publisher:** No Gravity Games · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010070B01260C000` · **Publisher:** No Gravity Games · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

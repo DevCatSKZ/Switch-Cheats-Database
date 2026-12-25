@@ -4,6 +4,7 @@
  "publisher": "Akira Sugihara",
  "released": "20230119",
  "regions": "JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C3B4FBD6A558669C",

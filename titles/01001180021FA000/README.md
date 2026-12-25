@@ -1,6 +1,6 @@
 # Shovel Knight: Specter of Torment
 
-**Title ID:** `01001180021FA000` · **Publisher:** Yacht Club Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001180021FA000` · **Publisher:** Yacht Club Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

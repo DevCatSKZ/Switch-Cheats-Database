@@ -4,6 +4,7 @@
  "publisher": "toydea",
  "released": "20171226",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0090CBFF9230C84F",

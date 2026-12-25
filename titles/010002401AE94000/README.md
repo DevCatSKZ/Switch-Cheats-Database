@@ -1,6 +1,6 @@
 # Tiny Thor
 
-**Title ID:** `010002401AE94000` · **Publisher:** Gameforge 4D · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010002401AE94000` · **Publisher:** Gameforge 4D · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

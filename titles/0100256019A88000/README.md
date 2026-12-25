@@ -1,6 +1,6 @@
 # Arcane Vale
 
-**Title ID:** `0100256019A88000` · **Publisher:** Dynamic Zero · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100256019A88000` · **Publisher:** Dynamic Zero · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

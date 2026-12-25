@@ -1,6 +1,6 @@
 # Valentina
 
-**Title ID:** `0100A59012070000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A59012070000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

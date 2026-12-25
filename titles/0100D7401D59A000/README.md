@@ -1,6 +1,6 @@
 # Discounty
 
-**Title ID:** `0100D7401D59A000` · **Publisher:** PQube · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D7401D59A000` · **Publisher:** PQube · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

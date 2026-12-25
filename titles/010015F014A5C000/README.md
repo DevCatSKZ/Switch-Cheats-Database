@@ -1,6 +1,6 @@
 # Rise Eterna
 
-**Title ID:** `010015F014A5C000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010015F014A5C000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

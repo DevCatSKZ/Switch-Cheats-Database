@@ -1,6 +1,6 @@
 # Farm Together
 
-**Title ID:** `010086B00BB50000` · **Publisher:** Milkstone Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010086B00BB50000` · **Publisher:** Milkstone Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

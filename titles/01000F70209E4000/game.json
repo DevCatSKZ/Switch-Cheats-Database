@@ -4,6 +4,7 @@
  "publisher": "Revulo Games",
  "released": "20241011",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "43C02489330D1AD1",

@@ -1,6 +1,6 @@
 # Traditional Tactics Ne+
 
-**Title ID:** `010008C01010A000` · **Publisher:** Daidai · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010008C01010A000` · **Publisher:** Daidai · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

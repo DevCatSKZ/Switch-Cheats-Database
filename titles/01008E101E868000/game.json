@@ -4,6 +4,7 @@
  "publisher": "Console Labs",
  "released": "20240716",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7DA00BF2776CA5E4",

@@ -1,6 +1,6 @@
 # Mad Bullets
 
-**Title ID:** `01008F000E908000` · **Publisher:** isTom Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008F000E908000` · **Publisher:** isTom Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

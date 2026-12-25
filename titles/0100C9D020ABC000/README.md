@@ -1,6 +1,6 @@
 # Eden Survivors
 
-**Title ID:** `0100C9D020ABC000` · **Publisher:** Aeternum Game Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C9D020ABC000` · **Publisher:** Aeternum Game Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

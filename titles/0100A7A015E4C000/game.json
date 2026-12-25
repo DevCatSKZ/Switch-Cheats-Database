@@ -4,6 +4,7 @@
  "publisher": "Phoenixx",
  "released": "20210930",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7546A496EBC6DCBC",

@@ -1,6 +1,6 @@
 # Skelethrone: The Chronicles of Ericona
 
-**Title ID:** `0100E3401EC1E000` · **Publisher:** Valkyrie Initiative · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E3401EC1E000` · **Publisher:** Valkyrie Initiative · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

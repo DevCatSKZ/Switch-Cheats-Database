@@ -4,6 +4,7 @@
  "publisher": "System Era Softworks",
  "released": "20220113",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "828E3F510E5075E6",

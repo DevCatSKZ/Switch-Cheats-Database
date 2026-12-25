@@ -1,6 +1,6 @@
 # ANIMAL WELL
 
-**Title ID:** `010020D01AD24000` · **Publisher:** Bigmode · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010020D01AD24000` · **Publisher:** Bigmode · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

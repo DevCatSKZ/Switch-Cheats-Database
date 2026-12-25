@@ -1,6 +1,6 @@
 # スターバイツ
 
-**Title ID:** `0100FC4023392000` · **Publisher:** ハピネット · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100FC4023392000` · **Publisher:** ハピネット · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

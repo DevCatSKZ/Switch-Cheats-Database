@@ -4,6 +4,7 @@
  "publisher": "Household Games",
  "released": "20190411",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C2DAC77C25BB7944",

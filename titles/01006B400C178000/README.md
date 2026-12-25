@@ -1,6 +1,6 @@
 # Blacksea Odyssey
 
-**Title ID:** `01006B400C178000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006B400C178000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

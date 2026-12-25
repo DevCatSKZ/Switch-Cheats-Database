@@ -1,6 +1,6 @@
 # Lords of Exile
 
-**Title ID:** `01009E401A372000` · **Publisher:** Plug In Digital · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009E401A372000` · **Publisher:** Plug In Digital · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

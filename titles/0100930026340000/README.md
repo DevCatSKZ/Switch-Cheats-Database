@@ -1,6 +1,6 @@
 # Jay and Silent Bob: Chronic Blunt Punch
 
-**Title ID:** `0100930026340000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100930026340000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

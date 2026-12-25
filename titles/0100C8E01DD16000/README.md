@@ -1,6 +1,6 @@
 # Europa
 
-**Title ID:** `0100C8E01DD16000` · **Publisher:** Future Friends Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C8E01DD16000` · **Publisher:** Future Friends Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

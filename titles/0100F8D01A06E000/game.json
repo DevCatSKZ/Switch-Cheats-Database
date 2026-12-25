@@ -4,6 +4,7 @@
  "publisher": "WhisperGames",
  "released": "20231116",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3887EA9C5969F3E1",

@@ -4,6 +4,7 @@
  "publisher": "MY.GAMES",
  "released": "20220413",
  "regions": "AU/EU/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "92980BD0EEE9A849",

@@ -4,6 +4,7 @@
  "publisher": "COSEN",
  "released": "20190425",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "828197C1DA25EA47",

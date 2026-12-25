@@ -1,6 +1,6 @@
 # Steel Assault
 
-**Title ID:** `01001C6014772000` · **Publisher:** Tribute Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001C6014772000` · **Publisher:** Tribute Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

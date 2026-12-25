@@ -4,6 +4,7 @@
  "publisher": "DefiantDevelopment",
  "released": "20180717",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B628EA55D8E98844",

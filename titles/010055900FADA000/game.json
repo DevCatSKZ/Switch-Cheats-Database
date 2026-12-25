@@ -4,6 +4,7 @@
  "publisher": "winterworks",
  "released": "20191118",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "81B7D2CA1A4BA899",

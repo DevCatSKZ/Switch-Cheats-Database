@@ -1,6 +1,6 @@
 # Love Esquire
 
-**Title ID:** `0100D600129A4000` · **Publisher:** Mama Morin · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100D600129A4000` · **Publisher:** Mama Morin · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

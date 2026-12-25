@@ -1,6 +1,6 @@
 # Northgard
 
-**Title ID:** `0100A9E00D97A000` · **Publisher:** Shiro Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A9E00D97A000` · **Publisher:** Shiro Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # ACA NEOGEO AERO FIGHTERS 3
 
-**Title ID:** `0100B91008780000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B91008780000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Day of the Shell
 
-**Title ID:** `01001D4023C60000` · **Publisher:** Entalto Publishing · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001D4023C60000` · **Publisher:** Entalto Publishing · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

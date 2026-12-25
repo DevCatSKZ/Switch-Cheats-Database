@@ -1,6 +1,6 @@
 # Insomnis
 
-**Title ID:** `01001CF0190C2000` · **Publisher:** MERIDIEM GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001CF0190C2000` · **Publisher:** MERIDIEM GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

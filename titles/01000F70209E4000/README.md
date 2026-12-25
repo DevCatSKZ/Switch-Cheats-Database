@@ -1,6 +1,6 @@
 # Casual Sport Series: Hockey
 
-**Title ID:** `01000F70209E4000` · **Publisher:** Revulo Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000F70209E4000` · **Publisher:** Revulo Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

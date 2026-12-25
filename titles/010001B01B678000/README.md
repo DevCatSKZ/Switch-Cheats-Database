@@ -1,6 +1,6 @@
 # 英雄伝説 黎の軌跡 for Nintendo Switch
 
-**Title ID:** `010001B01B678000` · **Publisher:** 日本ファルコム · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010001B01B678000` · **Publisher:** 日本ファルコム · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Elliot Quest
 
-**Title ID:** `0100128003A24000` · **Publisher:** PlayEveryWare · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100128003A24000` · **Publisher:** PlayEveryWare · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

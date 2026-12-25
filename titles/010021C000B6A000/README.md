@@ -1,6 +1,6 @@
 # The Binding of Isaac: Afterbirth+
 
-**Title ID:** `010021C000B6A000` · **Publisher:** Nicalis · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010021C000B6A000` · **Publisher:** Nicalis · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

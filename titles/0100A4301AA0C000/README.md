@@ -1,6 +1,6 @@
 # METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version
 
-**Title ID:** `0100A4301AA0C000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A4301AA0C000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

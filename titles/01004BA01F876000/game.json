@@ -4,6 +4,7 @@
  "publisher": "KOEI TECMO GAMES",
  "released": "20241212",
  "regions": "HK/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "264BB3F6D92FCFBB",

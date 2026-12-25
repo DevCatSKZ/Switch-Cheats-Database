@@ -4,6 +4,7 @@
  "publisher": "CFK",
  "released": "20251204",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "89009B7BAF9012E5",

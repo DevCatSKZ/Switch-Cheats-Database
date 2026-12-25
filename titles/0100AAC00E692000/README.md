@@ -1,6 +1,6 @@
 # Zenith
 
-**Title ID:** `0100AAC00E692000` · **Publisher:** Badland Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AAC00E692000` · **Publisher:** Badland Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

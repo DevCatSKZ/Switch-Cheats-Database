@@ -1,6 +1,6 @@
 # Stardust Galaxy Warriors: Stellar Climax
 
-**Title ID:** `01001B600BC32000` · **Publisher:** Aksys Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001B600BC32000` · **Publisher:** Aksys Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

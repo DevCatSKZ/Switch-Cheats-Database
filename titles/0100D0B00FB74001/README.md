@@ -1,6 +1,6 @@
 # XCOM 2
 
-**Title ID:** `0100D0B00FB74001` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D0B00FB74001` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Arcade Archives ORIUS
 
-**Title ID:** `0100752016C3C000` · **Publisher:** HAMSTER · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100752016C3C000` · **Publisher:** HAMSTER · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Phoenix Wright: Ace Attorney Trilogy
 
-**Title ID:** `0100CB000A142000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CB000A142000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

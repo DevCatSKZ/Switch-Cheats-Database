@@ -1,6 +1,6 @@
 # Oceanhorn 2: Knights of the Lost Realm
 
-**Title ID:** `01006CB010840000` · **Publisher:** FDG Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006CB010840000` · **Publisher:** FDG Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

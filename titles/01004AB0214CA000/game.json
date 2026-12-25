@@ -4,6 +4,7 @@
  "publisher": "globalgamestudio",
  "released": "20241226",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8FADA444FA64AC46",

@@ -4,6 +4,7 @@
  "publisher": "Wobbly Tooth",
  "released": "20211118",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "14F0C4AB904A3F47",

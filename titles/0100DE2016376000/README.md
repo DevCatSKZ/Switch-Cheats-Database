@@ -1,6 +1,6 @@
 # Wildfrost
 
-**Title ID:** `0100DE2016376000` · **Publisher:** Chucklefish · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DE2016376000` · **Publisher:** Chucklefish · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

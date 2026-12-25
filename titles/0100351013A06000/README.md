@@ -1,6 +1,6 @@
 # RED COLONY
 
-**Title ID:** `0100351013A06000` · **Publisher:** RunicCodes · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100351013A06000` · **Publisher:** RunicCodes · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

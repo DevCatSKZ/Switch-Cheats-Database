@@ -1,6 +1,6 @@
 # Dust: An Elysian Tail
 
-**Title ID:** `0100B6E00A420000` · **Publisher:** Humble Hearts · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B6E00A420000` · **Publisher:** Humble Hearts · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

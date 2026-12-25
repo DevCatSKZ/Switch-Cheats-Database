@@ -1,6 +1,6 @@
 # Axiom Verge 2
 
-**Title ID:** `01002FC010240000` · **Publisher:** Thomas Happ Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002FC010240000` · **Publisher:** Thomas Happ Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

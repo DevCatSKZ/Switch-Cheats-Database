@@ -1,6 +1,6 @@
 # Momodora: Reverie Under the Moonlight
 
-**Title ID:** `01004A400C320000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004A400C320000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

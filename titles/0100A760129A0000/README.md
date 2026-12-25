@@ -1,6 +1,6 @@
 # In rays of the Light
 
-**Title ID:** `0100A760129A0000` · **Publisher:** Sometimes You · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A760129A0000` · **Publisher:** Sometimes You · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

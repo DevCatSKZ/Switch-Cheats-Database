@@ -1,6 +1,6 @@
 # SMASHING THE BATTLE
 
-**Title ID:** `01002AA00C974000` · **Publisher:** PLATINUMROCKET · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002AA00C974000` · **Publisher:** PLATINUMROCKET · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "PixelHeart",
  "released": "20190221",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C32B8A1FDD88DCBE",

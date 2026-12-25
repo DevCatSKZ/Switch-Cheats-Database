@@ -1,6 +1,6 @@
 # Outward Definitive Edition
 
-**Title ID:** `0100AFB01AAF0000` · **Publisher:** PLAION · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AFB01AAF0000` · **Publisher:** PLAION · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

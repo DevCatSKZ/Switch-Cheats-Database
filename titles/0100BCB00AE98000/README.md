@@ -1,6 +1,6 @@
 # GUNBIRD2 for Nintendo Switch
 
-**Title ID:** `0100BCB00AE98000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BCB00AE98000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "HaemimontGames",
  "released": "20180828",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C66BDC9D71DF113F",

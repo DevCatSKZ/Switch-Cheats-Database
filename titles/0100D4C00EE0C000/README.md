@@ -1,6 +1,6 @@
 # Akuarium
 
-**Title ID:** `0100D4C00EE0C000` · **Publisher:** SC FAN STUDIO · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4C00EE0C000` · **Publisher:** SC FAN STUDIO · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

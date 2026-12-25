@@ -1,6 +1,6 @@
 # Super Pixel Racers
 
-**Title ID:** `0100F5100E9DE000` · **Publisher:** H2 INTERACTIVE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F5100E9DE000` · **Publisher:** H2 INTERACTIVE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

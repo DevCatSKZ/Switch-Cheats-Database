@@ -4,6 +4,7 @@
  "publisher": "Valkyrie Initiative",
  "released": "20240807",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "249DA9F78526A3BF",

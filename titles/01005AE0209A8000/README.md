@@ -1,6 +1,6 @@
 # WARRIORS: Abyss
 
-**Title ID:** `01005AE0209A8000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005AE0209A8000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

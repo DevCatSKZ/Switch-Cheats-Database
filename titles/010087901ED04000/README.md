@@ -1,6 +1,6 @@
 # なつもん！ ２０世紀の夏休み
 
-**Title ID:** `010087901ED04000` · **Publisher:** Spike Chunsoft · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `010087901ED04000` · **Publisher:** Spike Chunsoft · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

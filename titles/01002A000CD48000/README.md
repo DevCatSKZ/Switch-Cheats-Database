@@ -1,6 +1,6 @@
 # Resident Evil 6
 
-**Title ID:** `01002A000CD48000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002A000CD48000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

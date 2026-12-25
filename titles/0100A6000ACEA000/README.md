@@ -1,6 +1,6 @@
 # Punch Club
 
-**Title ID:** `0100A6000ACEA000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A6000ACEA000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

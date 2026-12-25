@@ -4,6 +4,7 @@
  "publisher": "Somequest",
  "released": "20240118",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E7017E228677B2D8",

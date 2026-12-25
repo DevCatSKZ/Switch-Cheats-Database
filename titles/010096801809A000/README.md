@@ -1,6 +1,6 @@
 # Ghost Song
 
-**Title ID:** `010096801809A000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010096801809A000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

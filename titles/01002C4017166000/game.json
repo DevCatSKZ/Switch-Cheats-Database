@@ -4,6 +4,7 @@
  "publisher": "tinyBuild Games",
  "released": "20230512",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F579F31660CF0897",

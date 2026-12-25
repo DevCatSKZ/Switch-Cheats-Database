@@ -1,6 +1,6 @@
 # Assassin’s Creed®: The Rebel Collection - Assassin’s Creed Rogue
 
-**Title ID:** `010044700DEB0001` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010044700DEB0001` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # The Legend of Heroes: Trails through Daybreak
 
-**Title ID:** `010040C01D248000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010040C01D248000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Spirit Hunters: Infinite Horde
 
-**Title ID:** `01009DF019B18000` · **Publisher:** subSilico · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009DF019B18000` · **Publisher:** subSilico · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

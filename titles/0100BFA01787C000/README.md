@@ -1,6 +1,6 @@
 # SNOW BROS. SPECIAL
 
-**Title ID:** `0100BFA01787C000` · **Publisher:** DAEWON MEDIA · **Region:** HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BFA01787C000` · **Publisher:** DAEWON MEDIA · **Region:** HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

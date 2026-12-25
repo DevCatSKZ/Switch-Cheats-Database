@@ -1,6 +1,6 @@
 # UnderMine
 
-**Title ID:** `01000B3012F3A000` · **Publisher:** Thorium Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000B3012F3A000` · **Publisher:** Thorium Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

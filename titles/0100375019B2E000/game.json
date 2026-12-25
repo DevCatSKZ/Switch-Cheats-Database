@@ -4,6 +4,7 @@
  "publisher": "Riot Forge",
  "released": "20230418",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "65DD0A8AC9E58CEB",

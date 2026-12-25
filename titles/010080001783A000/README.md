@@ -1,6 +1,6 @@
 # SD건담 배틀 얼라이언스
 
-**Title ID:** `010080001783A000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010080001783A000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

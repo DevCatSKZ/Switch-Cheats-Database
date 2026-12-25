@@ -1,6 +1,6 @@
 # Crystal Project Demo
 
-**Title ID:** `0100C5D01D8AC000` · **Publisher:** River Running Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C5D01D8AC000` · **Publisher:** River Running Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

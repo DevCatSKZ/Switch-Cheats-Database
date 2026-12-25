@@ -4,6 +4,7 @@
  "publisher": "Hörberg Productions",
  "released": "20190404",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "07EBE02BA4050BFC",

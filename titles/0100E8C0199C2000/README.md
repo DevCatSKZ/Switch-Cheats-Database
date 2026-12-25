@@ -1,6 +1,6 @@
 # Dokapon Kingdom Connect
 
-**Title ID:** `0100E8C0199C2000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100E8C0199C2000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

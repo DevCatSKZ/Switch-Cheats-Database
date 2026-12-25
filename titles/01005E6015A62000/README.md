@@ -1,6 +1,6 @@
 # Mindcell
 
-**Title ID:** `01005E6015A62000` · **Publisher:** VenomizedArt · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005E6015A62000` · **Publisher:** VenomizedArt · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

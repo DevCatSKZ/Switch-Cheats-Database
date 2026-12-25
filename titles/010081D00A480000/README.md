@@ -1,6 +1,6 @@
 # Ninja Striker!
 
-**Title ID:** `010081D00A480000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010081D00A480000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

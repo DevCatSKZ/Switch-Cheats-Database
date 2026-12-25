@@ -1,6 +1,6 @@
 # Cube Life: Island Survival
 
-**Title ID:** `0100519007636000` · **Publisher:** Cypronia · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100519007636000` · **Publisher:** Cypronia · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # サイヴァリア デルタ
 
-**Title ID:** `0100EC100A790000` · **Publisher:** シティコネクション · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100EC100A790000` · **Publisher:** シティコネクション · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

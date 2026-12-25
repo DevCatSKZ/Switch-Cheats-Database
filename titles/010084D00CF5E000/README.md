@@ -1,6 +1,6 @@
 # NARUTO SHIPPUDEN™: Ultimate Ninja® STORM 4 ROAD TO BORUTO
 
-**Title ID:** `010084D00CF5E000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010084D00CF5E000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "DANGEN Entertainment",
  "released": "20220210",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D25000FA1BD13D9B",

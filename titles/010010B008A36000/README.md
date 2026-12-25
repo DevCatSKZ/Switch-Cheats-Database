@@ -1,6 +1,6 @@
 # Arcade Archives Kid Niki Radical Ninja
 
-**Title ID:** `010010B008A36000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010010B008A36000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

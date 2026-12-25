@@ -1,6 +1,6 @@
 # バトルプリンセス マデリーン
 
-**Title ID:** `010094A00BEF8000` · **Publisher:** Causal Bit Games · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `010094A00BEF8000` · **Publisher:** Causal Bit Games · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

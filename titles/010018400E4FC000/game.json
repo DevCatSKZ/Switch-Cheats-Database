@@ -4,6 +4,7 @@
  "publisher": "KaleidoGames",
  "released": "20191024",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "51661056E0E8B01C",

@@ -4,6 +4,7 @@
  "publisher": "Bedtime Digital",
  "released": "20230309",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A2F9055621C76754",

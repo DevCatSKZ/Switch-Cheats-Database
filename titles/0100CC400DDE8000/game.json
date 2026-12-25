@@ -4,6 +4,7 @@
  "publisher": "Hi-Rez Studios",
  "released": "20190620",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1E1CC71638EAF1EA",

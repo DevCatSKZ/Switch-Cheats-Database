@@ -1,6 +1,6 @@
 # CRISIS CORE –FINAL FANTASY VII– REUNION DIGITAL DELUXE EDITION
 
-**Title ID:** `0100D09016C6A000` · **Publisher:** Square Enix · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100D09016C6A000` · **Publisher:** Square Enix · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

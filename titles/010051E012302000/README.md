@@ -1,6 +1,6 @@
 # 112th Seed
 
-**Title ID:** `010051E012302000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010051E012302000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "The Behemoth",
  "released": "20190917",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5E85F631BFA6930E",

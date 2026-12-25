@@ -1,6 +1,6 @@
 # Beast Breaker
 
-**Title ID:** `010042401436C000` · **Publisher:** Vodeo Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010042401436C000` · **Publisher:** Vodeo Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

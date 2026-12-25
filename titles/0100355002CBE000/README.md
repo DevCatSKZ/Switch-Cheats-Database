@@ -1,6 +1,6 @@
 # Johnny Turbo's Arcade Joe and Mac Caveman Ninja
 
-**Title ID:** `0100355002CBE000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100355002CBE000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

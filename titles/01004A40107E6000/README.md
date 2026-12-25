@@ -1,6 +1,6 @@
 # 이스 VIII -Lacrimosa of DANA-
 
-**Title ID:** `01004A40107E6000` · **Publisher:** NIHONICHI · **Region:** KR
+**Console:** Nintendo Switch · **Title ID:** `01004A40107E6000` · **Publisher:** NIHONICHI · **Region:** KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

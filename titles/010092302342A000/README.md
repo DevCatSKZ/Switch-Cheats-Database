@@ -1,6 +1,6 @@
 # Pokémon FireRed (Italian Version)
 
-**Title ID:** `010092302342A000` · **Publisher:** Nintendo · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `010092302342A000` · **Publisher:** Nintendo · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

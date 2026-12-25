@@ -4,6 +4,7 @@
  "publisher": "Evc Studio",
  "released": "20251222",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "651E6AED4F29B966",

@@ -1,6 +1,6 @@
 # Lost Ruins
 
-**Title ID:** `01008AD013A86000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008AD013A86000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

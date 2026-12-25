@@ -1,6 +1,6 @@
 # Feathery Ears
 
-**Title ID:** `01006C3011C56000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006C3011C56000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Playstige Interactive",
  "released": "20200430",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B05589F793720454",

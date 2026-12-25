@@ -1,6 +1,6 @@
 # American Fugitive
 
-**Title ID:** `010002B00C534000` · **Publisher:** Curve Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010002B00C534000` · **Publisher:** Curve Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Fernz Gate
 
-**Title ID:** `01006E800B7F2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006E800B7F2000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

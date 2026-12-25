@@ -1,6 +1,6 @@
 # Astral Flux
 
-**Title ID:** `0100AEE01FBD4000` · **Publisher:** Mindscape · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AEE01FBD4000` · **Publisher:** Mindscape · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Little Witch Nobeta
 
-**Title ID:** `01005FA019DC8000` · **Publisher:** Reef Entertainment · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01005FA019DC8000` · **Publisher:** Reef Entertainment · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

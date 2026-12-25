@@ -4,6 +4,7 @@
  "publisher": "Feral Interactive",
  "released": "20230629",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BD5CD5189BC90093",

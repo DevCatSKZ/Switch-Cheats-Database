@@ -4,6 +4,7 @@
  "publisher": "SPACEFARER GAMES",
  "released": "20220224",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5AD620F5346B1340",

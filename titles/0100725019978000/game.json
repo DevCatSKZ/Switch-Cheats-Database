@@ -4,6 +4,7 @@
  "publisher": "Sting",
  "released": "20230727",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "887BFD31AA935D78",

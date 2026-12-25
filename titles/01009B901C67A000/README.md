@@ -1,6 +1,6 @@
 # Warm Snow
 
-**Title ID:** `01009B901C67A000` · **Publisher:** Microids · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009B901C67A000` · **Publisher:** Microids · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

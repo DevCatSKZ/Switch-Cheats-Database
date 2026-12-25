@@ -1,6 +1,6 @@
 # Ufouria 2: The Saga
 
-**Title ID:** `010064701E116000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010064701E116000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

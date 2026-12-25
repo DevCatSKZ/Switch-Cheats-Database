@@ -1,6 +1,6 @@
 # Front Mission 3: Remake
 
-**Title ID:** `01007E6019872000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007E6019872000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

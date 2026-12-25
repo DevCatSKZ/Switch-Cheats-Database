@@ -1,6 +1,6 @@
 # Arcade Archives CRIME FIGHTERS
 
-**Title ID:** `01002620141B6000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002620141B6000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

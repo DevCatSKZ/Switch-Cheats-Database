@@ -1,6 +1,6 @@
 # Ghost Sweeper
 
-**Title ID:** `01004B301108C000` · **Publisher:** 7 Raven Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004B301108C000` · **Publisher:** 7 Raven Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

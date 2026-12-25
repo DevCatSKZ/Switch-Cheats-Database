@@ -1,6 +1,6 @@
 # Arcade Archives THE ASTYANAX!
 
-**Title ID:** `0100A7B01450C000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A7B01450C000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

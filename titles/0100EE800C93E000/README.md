@@ -1,6 +1,6 @@
 # BLAZBLUE CENTRALFICTION Special Edition
 
-**Title ID:** `0100EE800C93E000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100EE800C93E000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

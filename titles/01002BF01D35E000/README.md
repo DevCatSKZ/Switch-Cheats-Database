@@ -1,6 +1,6 @@
 # Shiren the Wanderer The Mystery Dungeon of Serpentcoil Island
 
-**Title ID:** `01002BF01D35E000` · **Publisher:** Spike Chunsoft US · **Region:** EU
+**Console:** Nintendo Switch · **Title ID:** `01002BF01D35E000` · **Publisher:** Spike Chunsoft US · **Region:** EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

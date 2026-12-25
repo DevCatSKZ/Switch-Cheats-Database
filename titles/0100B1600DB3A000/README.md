@@ -1,6 +1,6 @@
 # TINY METAL: FULL METAL RUMBLE
 
-**Title ID:** `0100B1600DB3A000` · **Publisher:** AREA 34 · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1600DB3A000` · **Publisher:** AREA 34 · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

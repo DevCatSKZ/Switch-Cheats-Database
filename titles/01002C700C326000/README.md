@@ -1,6 +1,6 @@
 # Riddled Corpses EX
 
-**Title ID:** `01002C700C326000` · **Publisher:** COWCAT · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002C700C326000` · **Publisher:** COWCAT · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Ninja Issen (忍者一閃) : The Scroll of Dimension
 
-**Title ID:** `010091001F492000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010091001F492000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

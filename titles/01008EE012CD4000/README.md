@@ -1,6 +1,6 @@
 # Legends of Ethernal
 
-**Title ID:** `01008EE012CD4000` · **Publisher:** Lucid Dreams Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008EE012CD4000` · **Publisher:** Lucid Dreams Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

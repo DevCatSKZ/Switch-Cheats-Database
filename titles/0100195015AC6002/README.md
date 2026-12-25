@@ -1,6 +1,6 @@
 # Monster Rancher 1 & 2 DX
 
-**Title ID:** `0100195015AC6002` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100195015AC6002` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

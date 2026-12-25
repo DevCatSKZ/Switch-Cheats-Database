@@ -1,6 +1,6 @@
 # Shu
 
-**Title ID:** `01001DE0076A4000` · **Publisher:** Coatsink Software · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001DE0076A4000` · **Publisher:** Coatsink Software · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

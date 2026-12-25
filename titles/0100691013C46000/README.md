@@ -1,6 +1,6 @@
 # ARIA CHRONICLE
 
-**Title ID:** `0100691013C46000` · **Publisher:** HIKE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100691013C46000` · **Publisher:** HIKE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

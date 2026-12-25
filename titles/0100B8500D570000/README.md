@@ -1,6 +1,6 @@
 # Moero Chronicle™ Hyper
 
-**Title ID:** `0100B8500D570000` · **Publisher:** Idea Factory · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B8500D570000` · **Publisher:** Idea Factory · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

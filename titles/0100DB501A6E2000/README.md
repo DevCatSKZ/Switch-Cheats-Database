@@ -1,6 +1,6 @@
 # ザー・レジェンド・オブ・グウェン
 
-**Title ID:** `0100DB501A6E2000` · **Publisher:** Flynns Arcade · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100DB501A6E2000` · **Publisher:** Flynns Arcade · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

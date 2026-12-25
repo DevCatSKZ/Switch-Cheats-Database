@@ -1,6 +1,6 @@
 # MindSeize
 
-**Title ID:** `0100B05012FB2000` · **Publisher:** First Press Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B05012FB2000` · **Publisher:** First Press Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

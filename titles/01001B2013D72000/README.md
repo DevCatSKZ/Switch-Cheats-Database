@@ -1,6 +1,6 @@
 # Evil Tonight
 
-**Title ID:** `01001B2013D72000` · **Publisher:** DYA GAMES · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001B2013D72000` · **Publisher:** DYA GAMES · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

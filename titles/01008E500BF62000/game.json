@@ -4,6 +4,7 @@
  "publisher": "Toge Productions",
  "released": "20180920",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "833D81CC2E69914C",

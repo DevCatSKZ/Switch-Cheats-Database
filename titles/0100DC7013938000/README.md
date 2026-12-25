@@ -1,6 +1,6 @@
 # NASCAR Heat Ultimate Edition+
 
-**Title ID:** `0100DC7013938000` · **Publisher:** Motorsport Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DC7013938000` · **Publisher:** Motorsport Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

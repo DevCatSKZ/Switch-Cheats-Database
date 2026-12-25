@@ -4,6 +4,7 @@
  "publisher": "Humble Games .",
  "released": "20210915",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0570324E7DC2D797",

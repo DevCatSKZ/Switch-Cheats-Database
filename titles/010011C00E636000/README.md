@@ -1,6 +1,6 @@
 # Dusk Diver 酉閃町 -ダスクダイバー ユウセンチョウ-
 
-**Title ID:** `010011C00E636000` · **Publisher:** JUSTDAN · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010011C00E636000` · **Publisher:** JUSTDAN · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "イントラゲームズ",
  "released": "20210909",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "7769608A9494E5DB",

@@ -4,6 +4,7 @@
  "publisher": "Good-Feel",
  "released": "20191107",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FE50C0F9760F4343",

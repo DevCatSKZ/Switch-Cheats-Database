@@ -1,6 +1,6 @@
 # ICEY
 
-**Title ID:** `0100BE9007E7E000` · **Publisher:** X.D. Network · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BE9007E7E000` · **Publisher:** X.D. Network · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

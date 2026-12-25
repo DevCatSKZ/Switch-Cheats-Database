@@ -1,6 +1,6 @@
 # Penny’s Big Breakaway
 
-**Title ID:** `0100CA901AA9C000` · **Publisher:** Private Division · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CA901AA9C000` · **Publisher:** Private Division · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

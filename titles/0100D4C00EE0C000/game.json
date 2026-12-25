@@ -4,6 +4,7 @@
  "publisher": "SC FAN STUDIO",
  "released": "20200206",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EAADEBF18FB06C4C",

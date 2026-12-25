@@ -1,6 +1,6 @@
 # ASTRONEER
 
-**Title ID:** `0100E63013E60000` · **Publisher:** System Era Softworks · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E63013E60000` · **Publisher:** System Era Softworks · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

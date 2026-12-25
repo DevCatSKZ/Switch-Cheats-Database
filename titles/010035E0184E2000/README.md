@@ -1,6 +1,6 @@
 # Gloomhaven
 
-**Title ID:** `010035E0184E2000` · **Publisher:** Twin Sails · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010035E0184E2000` · **Publisher:** Twin Sails · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

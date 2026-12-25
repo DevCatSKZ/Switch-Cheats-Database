@@ -1,6 +1,6 @@
 # Tears of Avia
 
-**Title ID:** `010076E0150CC000` · **Publisher:** PQube · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010076E0150CC000` · **Publisher:** PQube · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

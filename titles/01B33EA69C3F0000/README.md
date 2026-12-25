@@ -1,6 +1,6 @@
 # Need for Speed Underground 2 (Xbox Recomp Port)
 
-**Title ID:** `01B33EA69C3F0000` · **Publisher:** Electronic Arts (fan port) · **Region:** Homebrew
+**Console:** Nintendo Switch · **Title ID:** `01B33EA69C3F0000` · **Publisher:** Electronic Arts (fan port) · **Region:** Homebrew
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

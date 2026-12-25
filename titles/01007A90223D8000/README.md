@@ -1,6 +1,6 @@
 # Apple Knight 2
 
-**Title ID:** `01007A90223D8000` · **Publisher:** Limitless · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007A90223D8000` · **Publisher:** Limitless · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

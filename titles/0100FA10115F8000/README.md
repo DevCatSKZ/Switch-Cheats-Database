@@ -1,6 +1,6 @@
 # STAR WARS™ Republic Commando™
 
-**Title ID:** `0100FA10115F8000` · **Publisher:** Aspyr · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FA10115F8000` · **Publisher:** Aspyr · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

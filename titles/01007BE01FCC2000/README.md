@@ -1,6 +1,6 @@
 # Achilles: Legends Untold
 
-**Title ID:** `01007BE01FCC2000` · **Publisher:** Dark Point Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007BE01FCC2000` · **Publisher:** Dark Point Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

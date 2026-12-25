@@ -1,6 +1,6 @@
 # War Of Stealth - assassin
 
-**Title ID:** `01004FA01391A000` · **Publisher:** Elusor · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004FA01391A000` · **Publisher:** Elusor · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

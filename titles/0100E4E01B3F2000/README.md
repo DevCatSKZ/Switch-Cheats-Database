@@ -1,6 +1,6 @@
 # Alisa Developer's Cut
 
-**Title ID:** `0100E4E01B3F2000` · **Publisher:** Top Hat Studios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4E01B3F2000` · **Publisher:** Top Hat Studios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

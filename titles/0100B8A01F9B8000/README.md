@@ -1,6 +1,6 @@
 # Macross -Shooting Insight-
 
-**Title ID:** `0100B8A01F9B8000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B8A01F9B8000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

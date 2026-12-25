@@ -1,6 +1,6 @@
 # GoNNER
 
-**Title ID:** `01007C2002B3C000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007C2002B3C000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

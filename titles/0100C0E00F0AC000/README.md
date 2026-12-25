@@ -1,6 +1,6 @@
 # Double Dragon & Kunio-kun: Retro Brawler Bundle
 
-**Title ID:** `0100C0E00F0AC000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100C0E00F0AC000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

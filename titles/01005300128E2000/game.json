@@ -4,6 +4,7 @@
  "publisher": "UltramarineSoft",
  "released": "20201119",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6FC0BC9F5E5FE749",

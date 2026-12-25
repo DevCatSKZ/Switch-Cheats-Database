@@ -1,6 +1,6 @@
 # Rise of Fox Hero
 
-**Title ID:** `0100A27018ED0000` · **Publisher:** 2Awesome Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A27018ED0000` · **Publisher:** 2Awesome Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

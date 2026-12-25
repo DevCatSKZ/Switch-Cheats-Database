@@ -1,6 +1,6 @@
 # AI: THE SOMNIUM FILES
 
-**Title ID:** `010089B00D09C000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010089B00D09C000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

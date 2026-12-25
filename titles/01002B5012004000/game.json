@@ -4,6 +4,7 @@
  "publisher": "TicToc Games",
  "released": "20200910",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "27E9E9DD95465D4E",

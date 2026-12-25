@@ -4,6 +4,7 @@
  "publisher": "Witch Beam",
  "released": "20190308",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7AD47BA04885EB42",

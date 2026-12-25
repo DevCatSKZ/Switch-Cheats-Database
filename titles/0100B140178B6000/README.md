@@ -1,6 +1,6 @@
 # Risen
 
-**Title ID:** `0100B140178B6000` · **Publisher:** THQ Nordic · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B140178B6000` · **Publisher:** THQ Nordic · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

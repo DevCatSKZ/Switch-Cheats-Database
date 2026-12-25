@@ -1,6 +1,6 @@
 # Record of Lodoss War -Deedlit in Wonder Labyrinth-
 
-**Title ID:** `0100EF0015A9A000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EF0015A9A000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

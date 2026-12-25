@@ -1,6 +1,6 @@
 # Into the Restless Ruins
 
-**Title ID:** `0100DD8021B5E000` · **Publisher:** Wales Interactive · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DD8021B5E000` · **Publisher:** Wales Interactive · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

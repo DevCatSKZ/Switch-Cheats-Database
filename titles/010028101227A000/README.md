@@ -1,6 +1,6 @@
 # Meganoid
 
-**Title ID:** `010028101227A000` · **Publisher:** Orange Pixel · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010028101227A000` · **Publisher:** Orange Pixel · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

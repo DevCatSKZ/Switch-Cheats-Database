@@ -1,6 +1,6 @@
 # ACA NEOGEO NAM-1975
 
-**Title ID:** `0100A8C001DCE000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A8C001DCE000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

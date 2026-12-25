@@ -1,6 +1,6 @@
 # Call of Juarez: Gunslinger
 
-**Title ID:** `0100B4700BFC6000` · **Publisher:** Techland · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B4700BFC6000` · **Publisher:** Techland · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

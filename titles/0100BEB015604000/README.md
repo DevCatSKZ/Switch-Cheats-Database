@@ -1,6 +1,6 @@
 # FATAL FRAME: Maiden of Black Water
 
-**Title ID:** `0100BEB015604000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BEB015604000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

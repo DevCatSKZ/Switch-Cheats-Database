@@ -4,6 +4,7 @@
  "publisher": "Lemondo Games",
  "released": "20190530",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "13EF97853A0CAA46",

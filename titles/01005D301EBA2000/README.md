@@ -1,6 +1,6 @@
 # MULLET MADJACK
 
-**Title ID:** `01005D301EBA2000` · **Publisher:** Epopeia Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01005D301EBA2000` · **Publisher:** Epopeia Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

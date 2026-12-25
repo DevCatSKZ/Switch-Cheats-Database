@@ -1,6 +1,6 @@
 # Blacksmith of the Sand Kingdom
 
-**Title ID:** `010068E013450000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010068E013450000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

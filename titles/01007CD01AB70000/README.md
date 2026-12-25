@@ -1,6 +1,6 @@
 # Knight vs Giant : The Broken Excalibur
 
-**Title ID:** `01007CD01AB70000` · **Publisher:** PQube · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01007CD01AB70000` · **Publisher:** PQube · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

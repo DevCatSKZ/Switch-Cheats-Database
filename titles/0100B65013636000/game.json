@@ -4,6 +4,7 @@
  "publisher": "Eclipse Games",
  "released": "20220527",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "664244C1CBABE8B7",

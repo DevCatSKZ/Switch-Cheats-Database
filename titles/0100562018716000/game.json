@@ -4,6 +4,7 @@
  "publisher": "Sysiac Games",
  "released": "20221220",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6A907254EAE4594D",

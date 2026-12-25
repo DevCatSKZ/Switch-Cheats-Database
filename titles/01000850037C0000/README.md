@@ -1,6 +1,6 @@
 # The Count Lucanor
 
-**Title ID:** `01000850037C0000` · **Publisher:** Silver Lining · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000850037C0000` · **Publisher:** Silver Lining · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

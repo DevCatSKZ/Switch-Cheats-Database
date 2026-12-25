@@ -1,6 +1,6 @@
 # 伊蘇X -北境歷險-
 
-**Title ID:** `0100A0C01BED8000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `0100A0C01BED8000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

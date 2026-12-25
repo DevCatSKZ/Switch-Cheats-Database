@@ -4,6 +4,7 @@
  "publisher": "J's Labratory",
  "released": "20260413",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D0C2411A80E45FEF",

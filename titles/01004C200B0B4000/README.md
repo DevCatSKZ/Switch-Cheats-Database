@@ -1,6 +1,6 @@
 # Alwa's Awakening
 
-**Title ID:** `01004C200B0B4000` · **Publisher:** Elden Pixels · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004C200B0B4000` · **Publisher:** Elden Pixels · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

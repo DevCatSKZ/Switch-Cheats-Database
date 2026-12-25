@@ -1,6 +1,6 @@
 # 20 Minutes Till Dawn
 
-**Title ID:** `0100212019FB6000` · **Publisher:** indienova · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100212019FB6000` · **Publisher:** indienova · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

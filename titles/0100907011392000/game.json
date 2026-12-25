@@ -4,6 +4,7 @@
  "publisher": "Caracal Games",
  "released": "20200908",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B9843922AFFEFB4C",

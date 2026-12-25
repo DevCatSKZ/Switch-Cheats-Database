@@ -4,6 +4,7 @@
  "publisher": "ParadoxInteractive",
  "released": "20220621",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "32567E52F6FA7CE6",

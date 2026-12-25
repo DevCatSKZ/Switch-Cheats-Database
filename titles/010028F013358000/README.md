@@ -1,6 +1,6 @@
 # KAUIL’S TREASURE
 
-**Title ID:** `010028F013358000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010028F013358000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

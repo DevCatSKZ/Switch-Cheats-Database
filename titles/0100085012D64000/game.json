@@ -4,6 +4,7 @@
  "publisher": "Kodobur Yazilim",
  "released": "20200903",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9DA80CF7E4903EC4",

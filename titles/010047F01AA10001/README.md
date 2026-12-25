@@ -1,6 +1,6 @@
 # Metal Gear Solid 3: Snake Eater
 
-**Title ID:** `010047F01AA10001` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010047F01AA10001` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # The Explorer of Night
 
-**Title ID:** `0100308013768000` · **Publisher:** TERNOX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100308013768000` · **Publisher:** TERNOX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

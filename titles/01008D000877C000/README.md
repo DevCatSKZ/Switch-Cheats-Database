@@ -1,6 +1,6 @@
 # ACA NeoGeo: Sengoku 3
 
-**Title ID:** `01008D000877C000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008D000877C000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

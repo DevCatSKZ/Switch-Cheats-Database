@@ -1,6 +1,6 @@
 # Slasher: Origins
 
-**Title ID:** `0100623021594000` · **Publisher:** Wales Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100623021594000` · **Publisher:** Wales Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

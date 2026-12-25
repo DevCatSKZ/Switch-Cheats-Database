@@ -1,6 +1,6 @@
 # V.O.I.D.
 
-**Title ID:** `010040000D08E000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010040000D08E000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

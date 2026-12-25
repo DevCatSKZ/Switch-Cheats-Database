@@ -1,6 +1,6 @@
 # Hentai RPG: Isekai Journey
 
-**Title ID:** `010025A019C02000` · **Publisher:** Big Way · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `010025A019C02000` · **Publisher:** Big Way · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

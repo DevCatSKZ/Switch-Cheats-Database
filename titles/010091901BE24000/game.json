@@ -4,6 +4,7 @@
  "publisher": "Lightning Games",
  "released": "20240118",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3D519BA1C186269B",

@@ -4,6 +4,7 @@
  "publisher": "Game Source Entertainment",
  "released": "20201105",
  "regions": "HK/JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "D0FCD671804C1B42",

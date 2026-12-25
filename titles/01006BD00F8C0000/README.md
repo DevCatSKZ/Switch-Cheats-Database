@@ -1,6 +1,6 @@
 # ゲーム ドラえもん のび太の新恐竜
 
-**Title ID:** `01006BD00F8C0000` · **Publisher:** フリュー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01006BD00F8C0000` · **Publisher:** フリュー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

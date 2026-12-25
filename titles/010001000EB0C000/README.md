@@ -1,6 +1,6 @@
 # Circuit Superstars
 
-**Title ID:** `010001000EB0C000` · **Publisher:** Original Fire Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010001000EB0C000` · **Publisher:** Original Fire Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

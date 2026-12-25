@@ -1,6 +1,6 @@
 # TUNIC
 
-**Title ID:** `0100DA801624E000` · **Publisher:** Finji · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA801624E000` · **Publisher:** Finji · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

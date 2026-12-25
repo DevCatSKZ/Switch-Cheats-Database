@@ -1,6 +1,6 @@
 # Gungrave G.O.R.E Ultimate Enhanced Edition
 
-**Title ID:** `010088801B324000` · **Publisher:** IGGYMOB · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `010088801B324000` · **Publisher:** IGGYMOB · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

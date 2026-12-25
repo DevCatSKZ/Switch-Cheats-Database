@@ -1,6 +1,6 @@
 # Snow Bros. Nick & Tom Special
 
-**Title ID:** `0100CF2017D96000` · **Publisher:** Clear River Games · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100CF2017D96000` · **Publisher:** Clear River Games · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

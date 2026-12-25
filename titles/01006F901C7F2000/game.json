@@ -4,6 +4,7 @@
  "publisher": "Two Star Games",
  "released": "20240118",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "406F004D76F961F3",

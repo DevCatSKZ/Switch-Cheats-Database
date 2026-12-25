@@ -1,6 +1,6 @@
 # Jamestown+
 
-**Title ID:** `010000100C4B8000` · **Publisher:** Final Form Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010000100C4B8000` · **Publisher:** Final Form Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

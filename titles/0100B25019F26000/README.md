@@ -1,6 +1,6 @@
 # 超次元ゲイム ネプテューヌ Sisters vs Sisters
 
-**Title ID:** `0100B25019F26000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100B25019F26000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Bloodshed
 
-**Title ID:** `0100E54024086000` · **Publisher:** Headup Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E54024086000` · **Publisher:** Headup Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

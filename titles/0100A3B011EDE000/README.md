@@ -1,6 +1,6 @@
 # Battle Hunters
 
-**Title ID:** `0100A3B011EDE000` · **Publisher:** Phase Two Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A3B011EDE000` · **Publisher:** Phase Two Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

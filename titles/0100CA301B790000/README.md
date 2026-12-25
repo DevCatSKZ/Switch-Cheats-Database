@@ -1,6 +1,6 @@
 # Guns and Spurs 2
 
-**Title ID:** `0100CA301B790000` · **Publisher:** Soedesco · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CA301B790000` · **Publisher:** Soedesco · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

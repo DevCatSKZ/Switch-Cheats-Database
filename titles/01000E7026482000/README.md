@@ -1,6 +1,6 @@
 # Cryptical Path
 
-**Title ID:** `01000E7026482000` · **Publisher:** Alchemy Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000E7026482000` · **Publisher:** Alchemy Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

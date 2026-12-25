@@ -1,6 +1,6 @@
 # Old School Rally
 
-**Title ID:** `0100B9C0254D4000` · **Publisher:** Astrolabe Games · **Region:** EU
+**Console:** Nintendo Switch · **Title ID:** `0100B9C0254D4000` · **Publisher:** Astrolabe Games · **Region:** EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

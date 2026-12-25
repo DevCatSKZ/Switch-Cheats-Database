@@ -4,6 +4,7 @@
  "publisher": "Astrolabe Games",
  "released": "20220712",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "69EE5F71F187EAA9",

@@ -1,6 +1,6 @@
 # Celestian Tales
 
-**Title ID:** `01002DF01715C000` · **Publisher:** Digital Tribe Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002DF01715C000` · **Publisher:** Digital Tribe Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

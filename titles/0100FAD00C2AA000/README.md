@@ -1,6 +1,6 @@
 # Dungreed
 
-**Title ID:** `0100FAD00C2AA000` · **Publisher:** Nicalis · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FAD00C2AA000` · **Publisher:** Nicalis · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

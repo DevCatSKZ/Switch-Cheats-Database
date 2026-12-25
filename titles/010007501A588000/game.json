@@ -4,6 +4,7 @@
  "publisher": "Bithell Games",
  "released": "20230411",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0DA3F0F5C3C04A6C",

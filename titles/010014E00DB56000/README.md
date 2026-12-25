@@ -1,6 +1,6 @@
 # Digimon Story Cyber Sleuth: Complete Edition
 
-**Title ID:** `010014E00DB56000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010014E00DB56000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Azuran Tales: TRIALS
 
-**Title ID:** `0100C7D00DE24000` · **Publisher:** Tiny Trinket Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C7D00DE24000` · **Publisher:** Tiny Trinket Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

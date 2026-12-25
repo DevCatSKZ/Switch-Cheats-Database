@@ -1,6 +1,6 @@
 # Lila's Sky Ark
 
-**Title ID:** `01006C3017146000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006C3017146000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

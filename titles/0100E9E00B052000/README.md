@@ -1,6 +1,6 @@
 # Arcade Archives DONKEY KONG
 
-**Title ID:** `0100E9E00B052000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E9E00B052000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

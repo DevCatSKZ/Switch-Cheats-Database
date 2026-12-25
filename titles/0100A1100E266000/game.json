@@ -4,6 +4,7 @@
  "publisher": "Mirari",
  "released": "20260423",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AB58E00B5C6BB7AF",

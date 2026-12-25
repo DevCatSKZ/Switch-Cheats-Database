@@ -1,6 +1,8 @@
 # Xenoblade2 (ゼノブレイド2)
 
-**Title ID:** `0100F3400332C000` · **Publisher:** 任天堂 · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100F3400332C000` · **Publisher:** 任天堂 · **Region:** HK/JP
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

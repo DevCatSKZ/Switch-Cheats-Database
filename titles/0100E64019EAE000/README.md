@@ -1,6 +1,6 @@
 # Ugly
 
-**Title ID:** `0100E64019EAE000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E64019EAE000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

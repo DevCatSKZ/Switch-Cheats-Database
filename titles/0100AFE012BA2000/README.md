@@ -1,6 +1,6 @@
 # Sea of Solitude: The Director’s Cut
 
-**Title ID:** `0100AFE012BA2000` · **Publisher:** QUANTIC DREAM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AFE012BA2000` · **Publisher:** QUANTIC DREAM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

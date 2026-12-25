@@ -1,6 +1,6 @@
 # Borderlands 3 Ultimate Edition
 
-**Title ID:** `01009970122E4000` · **Publisher:** Take-Two Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009970122E4000` · **Publisher:** Take-Two Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

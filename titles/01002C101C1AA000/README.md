@@ -1,6 +1,6 @@
 # Expeditions: A MudRunner Game
 
-**Title ID:** `01002C101C1AA000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002C101C1AA000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

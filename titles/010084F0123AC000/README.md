@@ -1,6 +1,6 @@
 # Space Elite Force II
 
-**Title ID:** `010084F0123AC000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010084F0123AC000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

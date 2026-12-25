@@ -4,6 +4,7 @@
  "publisher": "Nitrome",
  "released": "20200409",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5D956D4949715A4E",

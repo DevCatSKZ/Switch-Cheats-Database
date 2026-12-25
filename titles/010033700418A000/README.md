@@ -1,6 +1,6 @@
 # Wulverblade
 
-**Title ID:** `010033700418A000` · **Publisher:** Fully Illustrated · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010033700418A000` · **Publisher:** Fully Illustrated · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

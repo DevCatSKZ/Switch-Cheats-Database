@@ -4,6 +4,7 @@
  "publisher": "Shiro Games",
  "released": "20190207",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B853770C72416F65",

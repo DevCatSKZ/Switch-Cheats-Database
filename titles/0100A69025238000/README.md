@@ -1,6 +1,6 @@
 # Take Me To The Dungeon!!
 
-**Title ID:** `0100A69025238000` · **Publisher:** Mango Council · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A69025238000` · **Publisher:** Mango Council · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

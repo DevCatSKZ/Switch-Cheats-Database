@@ -4,6 +4,7 @@
  "publisher": "Coffee Stain",
  "released": "20240827",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0DE3020411F4232B",

@@ -4,6 +4,7 @@
  "publisher": "Finji",
  "released": "20220927",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0909B4AC280D9D77",

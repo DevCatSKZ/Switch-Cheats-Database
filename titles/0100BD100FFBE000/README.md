@@ -1,6 +1,6 @@
 # STAR WARS™ Episode I Racer
 
-**Title ID:** `0100BD100FFBE000` · **Publisher:** Aspyr · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD100FFBE000` · **Publisher:** Aspyr · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

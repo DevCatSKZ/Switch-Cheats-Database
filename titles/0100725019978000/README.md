@@ -1,6 +1,6 @@
 # YGGDRA UNION \~WE'LL NEVER FIGHT ALONE\~
 
-**Title ID:** `0100725019978000` · **Publisher:** Sting · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100725019978000` · **Publisher:** Sting · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Gimmick! 2
 
-**Title ID:** `0100DC301F3F8000` · **Publisher:** Clear River Games · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DC301F3F8000` · **Publisher:** Clear River Games · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

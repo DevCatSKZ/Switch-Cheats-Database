@@ -1,6 +1,6 @@
 # Meteorfall: Krumit's Tale
 
-**Title ID:** `0100FF401F79E000` · **Publisher:** indienova · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FF401F79E000` · **Publisher:** indienova · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # SEGA AGES Sonic The Hedgehog
 
-**Title ID:** `010051F00AC5E000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010051F00AC5E000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

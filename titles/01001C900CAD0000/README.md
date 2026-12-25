@@ -1,6 +1,6 @@
 # Sword of The Guardian
 
-**Title ID:** `01001C900CAD0000` · **Publisher:** Billy Chan Studio · **Region:** AU
+**Console:** Nintendo Switch · **Title ID:** `01001C900CAD0000` · **Publisher:** Billy Chan Studio · **Region:** AU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

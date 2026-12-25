@@ -1,6 +1,6 @@
 # Keeper's Toll
 
-**Title ID:** `0100FFB01889E000` · **Publisher:** Stingbot Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FFB01889E000` · **Publisher:** Stingbot Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Travis Strikes Again: No More Heroes
 
-**Title ID:** `010011600C946000` · **Publisher:** Grasshopper Manufacture · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010011600C946000` · **Publisher:** Grasshopper Manufacture · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

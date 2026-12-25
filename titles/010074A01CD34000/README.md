@@ -1,6 +1,6 @@
 # TACTICAL BANDITS
 
-**Title ID:** `010074A01CD34000` · **Publisher:** Make Good Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010074A01CD34000` · **Publisher:** Make Good Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

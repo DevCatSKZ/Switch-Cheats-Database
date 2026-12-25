@@ -1,6 +1,6 @@
 # Wrack: Reclamation
 
-**Title ID:** `01002C10270EE000` · **Publisher:** REDDEER.GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002C10270EE000` · **Publisher:** REDDEER.GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

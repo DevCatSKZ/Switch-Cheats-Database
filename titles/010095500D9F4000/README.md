@@ -1,6 +1,6 @@
 # Quest Hunter
 
-**Title ID:** `010095500D9F4000` · **Publisher:** 2 Zombie Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010095500D9F4000` · **Publisher:** 2 Zombie Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

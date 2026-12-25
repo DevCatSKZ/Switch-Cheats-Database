@@ -1,6 +1,6 @@
 # Monument
 
-**Title ID:** `010091C013F6E000` · **Publisher:** Andrei Ivashentsev · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010091C013F6E000` · **Publisher:** Andrei Ivashentsev · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

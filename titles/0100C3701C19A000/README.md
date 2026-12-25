@@ -1,6 +1,6 @@
 # Rogue Glitch Ultra
 
-**Title ID:** `0100C3701C19A000` · **Publisher:** Rarebyte · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C3701C19A000` · **Publisher:** Rarebyte · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

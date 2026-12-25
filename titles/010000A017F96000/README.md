@@ -1,6 +1,6 @@
 # Gori: Cuddly Carnage
 
-**Title ID:** `010000A017F96000` · **Publisher:** Wired Productions · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010000A017F96000` · **Publisher:** Wired Productions · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

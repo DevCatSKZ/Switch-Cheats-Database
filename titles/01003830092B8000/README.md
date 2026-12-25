@@ -1,6 +1,6 @@
 # Giana Sisters: Twisted Dreams - Owltimate Edition
 
-**Title ID:** `01003830092B8000` · **Publisher:** HandyGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003830092B8000` · **Publisher:** HandyGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Lienzo",
  "released": "20220310",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "65EF4BC77B974E05",

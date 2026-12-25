@@ -1,6 +1,6 @@
 # Wildcat Gun Machine
 
-**Title ID:** `0100428015C6A000` · **Publisher:** Daedalic Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100428015C6A000` · **Publisher:** Daedalic Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

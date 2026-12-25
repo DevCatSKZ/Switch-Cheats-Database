@@ -1,6 +1,6 @@
 # Blasphemous
 
-**Title ID:** `0100698009C6E000` · **Publisher:** Team17 · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100698009C6E000` · **Publisher:** Team17 · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

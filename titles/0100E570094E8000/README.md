@@ -1,6 +1,6 @@
 # Owlboy
 
-**Title ID:** `0100E570094E8000` · **Publisher:** D-pad Studio · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E570094E8000` · **Publisher:** D-pad Studio · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

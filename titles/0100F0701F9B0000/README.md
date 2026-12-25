@@ -1,6 +1,6 @@
 # Lost In Random: The Eternal Die
 
-**Title ID:** `0100F0701F9B0000` · **Publisher:** Thunderful · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F0701F9B0000` · **Publisher:** Thunderful · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

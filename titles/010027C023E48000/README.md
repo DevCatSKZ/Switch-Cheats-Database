@@ -1,6 +1,6 @@
 # BAROQUE SHOOTING: REVERSED
 
-**Title ID:** `010027C023E48000` · **Publisher:** Sting · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010027C023E48000` · **Publisher:** Sting · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

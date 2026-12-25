@@ -1,6 +1,6 @@
 # THE Card: Poker, Texas hold 'em, Blackjack and Page One
 
-**Title ID:** `0100EB600AB5E000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB600AB5E000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

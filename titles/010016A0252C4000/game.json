@@ -4,6 +4,7 @@
  "publisher": "NAISU",
  "released": "20260528",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "19B3877DD7FF4AD4",

@@ -4,6 +4,7 @@
  "publisher": "Mameshiba Games",
  "released": "20250319",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "19CCA984F5273C85",

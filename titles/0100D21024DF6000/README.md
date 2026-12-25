@@ -1,6 +1,6 @@
 # KAZUMA KANEKO'S TSUKUYOMI
 
-**Title ID:** `0100D21024DF6000` · **Publisher:** COLOPL · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D21024DF6000` · **Publisher:** COLOPL · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

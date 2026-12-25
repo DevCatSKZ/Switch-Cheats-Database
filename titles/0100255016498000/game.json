@@ -4,6 +4,7 @@
  "publisher": "RebellionInteract",
  "released": "20220428",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "12024D08CCFD25EB",

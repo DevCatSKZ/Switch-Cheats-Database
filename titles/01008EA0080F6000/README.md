@@ -1,6 +1,6 @@
 # プロ野球 ファミスタ エボリューション
 
-**Title ID:** `01008EA0080F6000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01008EA0080F6000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

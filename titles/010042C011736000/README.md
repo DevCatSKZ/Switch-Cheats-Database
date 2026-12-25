@@ -1,6 +1,6 @@
 # 神獄塔 メアリスケルターFinale
 
-**Title ID:** `010042C011736000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010042C011736000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

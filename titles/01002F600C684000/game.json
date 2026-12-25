@@ -4,6 +4,7 @@
  "publisher": "Digital Crafter",
  "released": "20190118",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "35CEB2CB0D33364B",

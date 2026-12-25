@@ -1,6 +1,6 @@
 # MONSTER HUNTER RISE
 
-**Title ID:** `010093A01305C000` · **Publisher:** CAPCOM
+**Console:** Nintendo Switch · **Title ID:** `010093A01305C000` · **Publisher:** CAPCOM
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

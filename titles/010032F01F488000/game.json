@@ -4,6 +4,7 @@
  "publisher": "Grizzly Games",
  "released": "20241011",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0B39FAA162493779",

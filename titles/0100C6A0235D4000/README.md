@@ -1,6 +1,6 @@
 # Devil Jam
 
-**Title ID:** `0100C6A0235D4000` · **Publisher:** Rogueside · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C6A0235D4000` · **Publisher:** Rogueside · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

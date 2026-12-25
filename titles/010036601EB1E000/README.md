@@ -1,6 +1,6 @@
 # Mark of The Deep
 
-**Title ID:** `010036601EB1E000` · **Publisher:** Mad Mimic · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010036601EB1E000` · **Publisher:** Mad Mimic · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

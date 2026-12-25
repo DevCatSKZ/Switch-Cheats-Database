@@ -1,6 +1,6 @@
 # Ninja Gaiden 3: Razor's Edge
 
-**Title ID:** `01002AF014F4C000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002AF014F4C000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

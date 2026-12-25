@@ -1,6 +1,6 @@
 # ANIMUS
 
-**Title ID:** `010097600C322000` · **Publisher:** TROOOZE · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010097600C322000` · **Publisher:** TROOOZE · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

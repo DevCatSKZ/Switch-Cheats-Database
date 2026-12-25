@@ -1,6 +1,6 @@
 # Shadowverse: Champion's Battle
 
-**Title ID:** `01005880134C2000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01005880134C2000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Rainbow Skies
 
-**Title ID:** `0100581013900000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100581013900000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Volgarr the Viking
 
-**Title ID:** `0100B1A0066DC000` · **Publisher:** Crazy Viking · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1A0066DC000` · **Publisher:** Crazy Viking · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

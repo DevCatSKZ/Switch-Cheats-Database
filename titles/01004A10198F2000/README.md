@@ -1,6 +1,6 @@
 # Souls of Chronos
 
-**Title ID:** `01004A10198F2000` · **Publisher:** Astrolabe Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004A10198F2000` · **Publisher:** Astrolabe Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

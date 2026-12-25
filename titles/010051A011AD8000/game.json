@@ -4,6 +4,7 @@
  "publisher": "Bulbware",
  "released": "20200625",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A260850758DF224C",

@@ -1,6 +1,6 @@
 # Plants vs. Zombies: Battle for Neighborville™ Complete Edition
 
-**Title ID:** `0100C56010FD8000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C56010FD8000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

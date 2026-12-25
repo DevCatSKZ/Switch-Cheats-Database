@@ -4,6 +4,7 @@
  "publisher": "Pyxeralia",
  "released": "20240523",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7EE4A3B6A4A07BB1",

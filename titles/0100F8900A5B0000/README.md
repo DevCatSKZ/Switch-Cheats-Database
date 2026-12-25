@@ -1,6 +1,6 @@
 # The Way Remastered
 
-**Title ID:** `0100F8900A5B0000` · **Publisher:** SONKA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F8900A5B0000` · **Publisher:** SONKA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

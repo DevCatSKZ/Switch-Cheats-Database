@@ -1,6 +1,6 @@
 # A Place for the Unwilling
 
-**Title ID:** `0100A2E01082E000` · **Publisher:** Parallel Circles · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A2E01082E000` · **Publisher:** Parallel Circles · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

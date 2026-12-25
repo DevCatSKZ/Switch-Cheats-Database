@@ -1,6 +1,6 @@
 # Chinese Parents
 
-**Title ID:** `010046F012A04000` · **Publisher:** Coconut Island Games · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010046F012A04000` · **Publisher:** Coconut Island Games · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

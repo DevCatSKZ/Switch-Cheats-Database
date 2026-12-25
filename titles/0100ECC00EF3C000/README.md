@@ -1,6 +1,6 @@
 # Legend of the Skyfish
 
-**Title ID:** `0100ECC00EF3C000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ECC00EF3C000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

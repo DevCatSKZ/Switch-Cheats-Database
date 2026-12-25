@@ -1,6 +1,6 @@
 # 13 Sentinels: Aegis Rim
 
-**Title ID:** `01003FC01670C000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003FC01670C000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

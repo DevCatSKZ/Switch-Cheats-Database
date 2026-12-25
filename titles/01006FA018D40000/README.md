@@ -1,6 +1,6 @@
 # Infinity Strash: DRAGON QUEST The Adventure of Dai
 
-**Title ID:** `01006FA018D40000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006FA018D40000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

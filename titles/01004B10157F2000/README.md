@@ -1,6 +1,6 @@
 # Persona 5 Royal (Asia)
 
-**Title ID:** `01004B10157F2000` · **Publisher:** SEGA · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01004B10157F2000` · **Publisher:** SEGA · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

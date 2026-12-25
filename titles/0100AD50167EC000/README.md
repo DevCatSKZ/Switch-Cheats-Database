@@ -1,6 +1,6 @@
 # Pinball Jam
 
-**Title ID:** `0100AD50167EC000` · **Publisher:** SuperPowerUpGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD50167EC000` · **Publisher:** SuperPowerUpGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

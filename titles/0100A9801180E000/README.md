@@ -1,6 +1,6 @@
 # KAMEN RIDER memory of heroez Premium Sound Edition
 
-**Title ID:** `0100A9801180E000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100A9801180E000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

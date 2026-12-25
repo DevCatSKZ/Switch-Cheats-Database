@@ -1,6 +1,6 @@
 # SpongeBob: Krusty Cook-Off
 
-**Title ID:** `01000D3013E8C000` · **Publisher:** Tilting Point · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000D3013E8C000` · **Publisher:** Tilting Point · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

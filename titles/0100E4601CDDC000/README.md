@@ -1,6 +1,6 @@
 # MAID OF THE DEAD
 
-**Title ID:** `0100E4601CDDC000` · **Publisher:** qureate · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4601CDDC000` · **Publisher:** qureate · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

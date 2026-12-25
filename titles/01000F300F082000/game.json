@@ -4,6 +4,7 @@
  "publisher": "Hexage",
  "released": "20190926",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1780F95F2107A40C",

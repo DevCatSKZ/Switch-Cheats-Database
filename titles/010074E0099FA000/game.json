@@ -4,6 +4,7 @@
  "publisher": "Joindots",
  "released": "20180628",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "00A4A69C29C73B42",

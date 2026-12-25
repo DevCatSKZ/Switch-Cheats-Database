@@ -4,6 +4,7 @@
  "publisher": "Beam Team",
  "released": "20210831",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "61975B301708E44B",

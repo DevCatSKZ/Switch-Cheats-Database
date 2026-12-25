@@ -1,6 +1,6 @@
 # Ice Cream Surfer
 
-**Title ID:** `010053700A25A000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010053700A25A000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

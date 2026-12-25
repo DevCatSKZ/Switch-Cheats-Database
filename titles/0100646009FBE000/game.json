@@ -4,6 +4,7 @@
  "publisher": "Motion Twin",
  "released": "20180807",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E123F86E654CA1EF",

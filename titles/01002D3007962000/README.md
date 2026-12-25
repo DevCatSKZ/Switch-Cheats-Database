@@ -1,6 +1,6 @@
 # Sundered: Eldritch Edition
 
-**Title ID:** `01002D3007962000` · **Publisher:** Thunder Lotus Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002D3007962000` · **Publisher:** Thunder Lotus Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # REYNATIS
 
-**Title ID:** `0100C23018112000` · **Publisher:** フリュー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100C23018112000` · **Publisher:** フリュー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

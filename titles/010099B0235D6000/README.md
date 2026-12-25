@@ -1,6 +1,6 @@
 # 7th Domain ： Tree of Chaos
 
-**Title ID:** `010099B0235D6000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010099B0235D6000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

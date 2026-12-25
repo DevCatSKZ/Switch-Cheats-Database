@@ -1,6 +1,6 @@
 # Cat Girl Without Salad: Amuse-Bouche
 
-**Title ID:** `010076000C86E000` · **Publisher:** WayForward · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010076000C86E000` · **Publisher:** WayForward · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

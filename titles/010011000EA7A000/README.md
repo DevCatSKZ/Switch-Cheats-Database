@@ -1,6 +1,6 @@
 # BRIGANDINE The Legend of Runersia
 
-**Title ID:** `010011000EA7A000` · **Publisher:** Happinet Corporation · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010011000EA7A000` · **Publisher:** Happinet Corporation · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

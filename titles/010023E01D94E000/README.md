@@ -1,6 +1,6 @@
 # Beyond the Ice Palace 2
 
-**Title ID:** `010023E01D94E000` · **Publisher:** PQube · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010023E01D94E000` · **Publisher:** PQube · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

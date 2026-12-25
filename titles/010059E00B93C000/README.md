@@ -1,6 +1,6 @@
 # Forgotton Anne
 
-**Title ID:** `010059E00B93C000` · **Publisher:** ThroughLine Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010059E00B93C000` · **Publisher:** ThroughLine Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

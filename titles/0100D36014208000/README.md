@@ -1,6 +1,6 @@
 # Skautfold: Shrouded in Sanity
 
-**Title ID:** `0100D36014208000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D36014208000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

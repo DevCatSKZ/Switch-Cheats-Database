@@ -1,6 +1,6 @@
 # Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD-
 
-**Title ID:** `010040B0270A2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010040B0270A2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

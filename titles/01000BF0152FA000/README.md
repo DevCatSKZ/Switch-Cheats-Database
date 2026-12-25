@@ -1,6 +1,6 @@
 # Zombie Army 4: Dead War
 
-**Title ID:** `01000BF0152FA000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000BF0152FA000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

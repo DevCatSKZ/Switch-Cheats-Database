@@ -1,6 +1,6 @@
 # Spelunker HD Deluxe
 
-**Title ID:** `010042B015582000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010042B015582000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

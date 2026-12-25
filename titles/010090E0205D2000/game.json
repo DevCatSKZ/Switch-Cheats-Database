@@ -4,6 +4,7 @@
  "publisher": "Game*Spark Publishing",
  "released": "20250130",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "646F9A2692143DE7",

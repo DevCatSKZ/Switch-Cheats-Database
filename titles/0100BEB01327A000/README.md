@@ -1,6 +1,6 @@
 # Cathedral
 
-**Title ID:** `0100BEB01327A000` · **Publisher:** Elden Pixels · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BEB01327A000` · **Publisher:** Elden Pixels · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

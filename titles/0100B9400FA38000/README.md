@@ -1,6 +1,6 @@
 # ATOM RPG
 
-**Title ID:** `0100B9400FA38000` · **Publisher:** ATENT GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B9400FA38000` · **Publisher:** ATENT GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

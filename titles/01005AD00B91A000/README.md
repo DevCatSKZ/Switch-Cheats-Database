@@ -1,6 +1,6 @@
 # Never Give Up
 
-**Title ID:** `01005AD00B91A000` · **Publisher:** Armor Games Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005AD00B91A000` · **Publisher:** Armor Games Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

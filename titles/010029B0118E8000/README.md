@@ -1,6 +1,6 @@
 # Need for Speed™ Hot Pursuit Remastered
 
-**Title ID:** `010029B0118E8000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010029B0118E8000` · **Publisher:** Electronic Arts · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

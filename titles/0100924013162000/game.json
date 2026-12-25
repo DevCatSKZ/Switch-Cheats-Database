@@ -4,6 +4,7 @@
  "publisher": "Elushis",
  "released": "20201222",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AC81F731198BBA41",

@@ -1,6 +1,6 @@
 # DRAGON QUEST® XI S: Echoes of an Elusive Age – Definitive Edition
 
-**Title ID:** `010026800EA0A000` · **Publisher:** SQUARE ENIX
+**Console:** Nintendo Switch · **Title ID:** `010026800EA0A000` · **Publisher:** SQUARE ENIX
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Firework
 
-**Title ID:** `0100BA9012B36000` · **Publisher:** Fantastico Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BA9012B36000` · **Publisher:** Fantastico Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

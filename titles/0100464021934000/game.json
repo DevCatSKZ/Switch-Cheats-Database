@@ -4,6 +4,7 @@
  "publisher": "Purple Play",
  "released": "20250911",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C3333A84A10A6240",

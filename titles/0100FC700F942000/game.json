@@ -4,6 +4,7 @@
  "publisher": "Team Reptile",
  "released": "20200508",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "74E0C0485919C342",

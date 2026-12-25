@@ -4,6 +4,7 @@
  "publisher": "Kakao Games",
  "released": "20251009",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "74D88D884732A2E3",

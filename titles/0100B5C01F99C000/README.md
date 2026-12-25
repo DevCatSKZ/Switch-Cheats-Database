@@ -1,6 +1,6 @@
 # FATE: Reawakened
 
-**Title ID:** `0100B5C01F99C000` · **Publisher:** gamigo US · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B5C01F99C000` · **Publisher:** gamigo US · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

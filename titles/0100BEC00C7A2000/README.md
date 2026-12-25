@@ -1,6 +1,6 @@
 # Arcade Archives ATHENA
 
-**Title ID:** `0100BEC00C7A2000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BEC00C7A2000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

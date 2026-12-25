@@ -1,6 +1,6 @@
 # Kalanoro
 
-**Title ID:** `0100EB60202C8000` · **Publisher:** New Tales · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB60202C8000` · **Publisher:** New Tales · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

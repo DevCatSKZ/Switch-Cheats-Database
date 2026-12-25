@@ -1,6 +1,6 @@
 # F.I.S.T.: Forged In Shadow Torch (JP)
 
-**Title ID:** `01008EB017F3E000` · **Publisher:** Astrolabe Games · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01008EB017F3E000` · **Publisher:** Astrolabe Games · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

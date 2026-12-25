@@ -1,6 +1,6 @@
 # Devil May Cry 2
 
-**Title ID:** `01007CF00D5BA000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007CF00D5BA000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

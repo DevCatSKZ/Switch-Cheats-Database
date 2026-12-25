@@ -4,6 +4,7 @@
  "publisher": "Crystal Dynamics",
  "released": "20260331",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B57A73DD745CE134",

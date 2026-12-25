@@ -4,6 +4,7 @@
  "publisher": "Sobaka Studio",
  "released": "20251209",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "635E7DB24F2BCD32",

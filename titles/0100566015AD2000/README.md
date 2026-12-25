@@ -1,6 +1,6 @@
 # Arcade Archives GALAGA
 
-**Title ID:** `0100566015AD2000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100566015AD2000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

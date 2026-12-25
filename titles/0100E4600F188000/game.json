@@ -4,6 +4,7 @@
  "publisher": "Victory Road",
  "released": "20190923",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E85777DF5C90FA22",

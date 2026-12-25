@@ -1,6 +1,6 @@
 # Takotan
 
-**Title ID:** `0100761012B0C000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100761012B0C000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Soda Den",
  "released": "20231128",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4BD980379C105B5E",

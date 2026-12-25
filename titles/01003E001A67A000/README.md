@@ -1,6 +1,6 @@
 # 不思議のダンジョン 風来のシレン6 とぐろ島探検録
 
-**Title ID:** `01003E001A67A000` · **Publisher:** スパイク・チュンソフト · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `01003E001A67A000` · **Publisher:** スパイク・チュンソフト · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

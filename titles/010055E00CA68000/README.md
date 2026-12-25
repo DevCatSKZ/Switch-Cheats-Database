@@ -1,6 +1,6 @@
 # Trine 4: The Nightmare Prince
 
-**Title ID:** `010055E00CA68000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010055E00CA68000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

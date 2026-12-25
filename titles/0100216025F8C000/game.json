@@ -4,6 +4,7 @@
  "publisher": "Pdpartid@games",
  "released": "20260402",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0A48F84C66806A05",

@@ -4,6 +4,7 @@
  "publisher": "Marvelous (XSEED)",
  "released": "20240404",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3DFC12EC5BDDB68C",

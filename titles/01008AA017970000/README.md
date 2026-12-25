@@ -1,6 +1,6 @@
 # Ganryu 2
 
-**Title ID:** `01008AA017970000` · **Publisher:** MAXIMUM ENT FRANCE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008AA017970000` · **Publisher:** MAXIMUM ENT FRANCE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

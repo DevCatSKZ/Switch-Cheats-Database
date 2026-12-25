@@ -4,6 +4,7 @@
  "publisher": "Bethesda",
  "released": "20210819",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "24A0B446B6C8DAD2",

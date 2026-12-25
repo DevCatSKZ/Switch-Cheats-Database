@@ -1,6 +1,6 @@
 # The Captain
 
-**Title ID:** `0100562018716000` · **Publisher:** Sysiac Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100562018716000` · **Publisher:** Sysiac Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

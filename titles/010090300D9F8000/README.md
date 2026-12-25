@@ -1,6 +1,6 @@
 # デーモンクリスタル２ ナイザー
 
-**Title ID:** `010090300D9F8000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010090300D9F8000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

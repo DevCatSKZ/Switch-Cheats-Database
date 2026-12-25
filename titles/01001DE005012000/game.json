@@ -4,6 +4,7 @@
  "publisher": "Upfall Studios",
  "released": "20170914",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B01D8EA969DC1CCC",

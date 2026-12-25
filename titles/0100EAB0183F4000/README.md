@@ -1,6 +1,6 @@
 # Harvest Moon: The Winds of Anthos
 
-**Title ID:** `0100EAB0183F4000` · **Publisher:** Natsume Inc. · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EAB0183F4000` · **Publisher:** Natsume Inc. · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

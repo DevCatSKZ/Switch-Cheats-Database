@@ -1,6 +1,6 @@
 # Unbound: Worlds Apart
 
-**Title ID:** `0100C5A013B7A000` · **Publisher:** Alien Pixel Publishing · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C5A013B7A000` · **Publisher:** Alien Pixel Publishing · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

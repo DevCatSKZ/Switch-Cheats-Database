@@ -1,6 +1,6 @@
 # ファッションドリーマー
 
-**Title ID:** `0100E99019B3A000` · **Publisher:** マーベラス · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100E99019B3A000` · **Publisher:** マーベラス · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

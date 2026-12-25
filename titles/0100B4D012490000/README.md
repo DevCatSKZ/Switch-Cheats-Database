@@ -1,6 +1,6 @@
 # Garden Story
 
-**Title ID:** `0100B4D012490000` · **Publisher:** Rose City Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B4D012490000` · **Publisher:** Rose City Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

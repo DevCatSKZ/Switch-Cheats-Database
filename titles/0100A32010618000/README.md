@@ -1,6 +1,6 @@
 # Silent World
 
-**Title ID:** `0100A32010618000` · **Publisher:** CFK · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A32010618000` · **Publisher:** CFK · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

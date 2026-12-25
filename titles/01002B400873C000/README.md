@@ -1,6 +1,6 @@
 # Samurai Defender: Ninja Warfare
 
-**Title ID:** `01002B400873C000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002B400873C000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

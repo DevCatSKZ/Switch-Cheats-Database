@@ -4,6 +4,7 @@
  "publisher": "Trailmark Games",
  "released": "20260918",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CEC02F5688243D4C",

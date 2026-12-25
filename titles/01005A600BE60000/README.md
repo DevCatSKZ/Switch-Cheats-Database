@@ -1,6 +1,6 @@
 # Fall of Light: Darkest Edition
 
-**Title ID:** `01005A600BE60000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005A600BE60000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

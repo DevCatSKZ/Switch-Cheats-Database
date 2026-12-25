@@ -1,6 +1,6 @@
 # Alterity Experience
 
-**Title ID:** `010056F0186D0000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010056F0186D0000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

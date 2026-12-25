@@ -1,6 +1,6 @@
 # Resident Evil
 
-**Title ID:** `010050F00BC1A000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010050F00BC1A000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

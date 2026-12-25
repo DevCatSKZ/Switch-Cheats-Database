@@ -1,6 +1,6 @@
 # Lovecraft´s Untold Stories
 
-**Title ID:** `010041100CE7E000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010041100CE7E000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Fantastico Studio",
  "released": "20200911",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3885A17F2D28B1E7",

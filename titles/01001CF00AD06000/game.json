@@ -4,6 +4,7 @@
  "publisher": "Dispatch Games",
  "released": "20190711",
  "regions": "EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F89CC6C0AE94744C",

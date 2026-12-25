@@ -4,6 +4,7 @@
  "publisher": "ROBOSARU Games",
  "released": "20200917",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "139ABE52F6FA0748",

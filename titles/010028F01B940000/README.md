@@ -1,6 +1,6 @@
 # Pinball M
 
-**Title ID:** `010028F01B940000` · **Publisher:** Zen Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010028F01B940000` · **Publisher:** Zen Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

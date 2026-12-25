@@ -1,6 +1,6 @@
 # It came from space and ate our brains
 
-**Title ID:** `01002E501015A000` · **Publisher:** Untold Tales · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002E501015A000` · **Publisher:** Untold Tales · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

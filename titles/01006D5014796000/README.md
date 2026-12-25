@@ -1,6 +1,6 @@
 # EARTH DEFENSE FORCE: WORLD BROTHERS
 
-**Title ID:** `01006D5014796000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006D5014796000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

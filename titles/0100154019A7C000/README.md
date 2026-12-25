@@ -1,6 +1,6 @@
 # Mortal Shell
 
-**Title ID:** `0100154019A7C000` · **Publisher:** Playstack · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100154019A7C000` · **Publisher:** Playstack · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

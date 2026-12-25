@@ -1,6 +1,6 @@
 # Outlast 2
 
-**Title ID:** `0100DE70085E8000` · **Publisher:** Red Barrels · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DE70085E8000` · **Publisher:** Red Barrels · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

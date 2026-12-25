@@ -1,6 +1,6 @@
 # Fast Fusion
 
-**Title ID:** `040041E0212AE000` · **Publisher:** Shin’en Multimedia · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch 2 · **Title ID:** `040041E0212AE000` · **Publisher:** Shin’en Multimedia · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

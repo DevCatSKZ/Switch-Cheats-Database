@@ -1,6 +1,6 @@
 # Spelunky
 
-**Title ID:** `0100710013ABA000` · **Publisher:** Mossmouth · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100710013ABA000` · **Publisher:** Mossmouth · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

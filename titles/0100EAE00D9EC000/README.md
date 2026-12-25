@@ -1,6 +1,6 @@
 # Ghostbusters: The Video Game Remastered
 
-**Title ID:** `0100EAE00D9EC000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EAE00D9EC000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

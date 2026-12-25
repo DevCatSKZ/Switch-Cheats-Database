@@ -1,6 +1,6 @@
 # Earthion
 
-**Title ID:** `010039A02230E000` · **Publisher:** Limited Run Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010039A02230E000` · **Publisher:** Limited Run Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

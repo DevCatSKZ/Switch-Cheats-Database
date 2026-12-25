@@ -1,6 +1,6 @@
 # BZZZT
 
-**Title ID:** `010091201A3F2000` · **Publisher:** Cinemax · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010091201A3F2000` · **Publisher:** Cinemax · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

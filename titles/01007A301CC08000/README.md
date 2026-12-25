@@ -1,6 +1,6 @@
 # Bad Chicken
 
-**Title ID:** `01007A301CC08000` · **Publisher:** Coquibyte Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01007A301CC08000` · **Publisher:** Coquibyte Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

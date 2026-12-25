@@ -1,6 +1,6 @@
 # Blue Fire
 
-**Title ID:** `010073B010F6E000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010073B010F6E000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

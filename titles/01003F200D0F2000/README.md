@@ -1,6 +1,6 @@
 # Moto Rush GT
 
-**Title ID:** `01003F200D0F2000` · **Publisher:** Baltoro Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003F200D0F2000` · **Publisher:** Baltoro Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

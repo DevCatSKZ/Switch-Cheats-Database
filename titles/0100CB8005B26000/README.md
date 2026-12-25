@@ -1,6 +1,6 @@
 # DAEMON X MACHINA（デモンエクスマキナ）
 
-**Title ID:** `0100CB8005B26000` · **Publisher:** マーベラス · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100CB8005B26000` · **Publisher:** マーベラス · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

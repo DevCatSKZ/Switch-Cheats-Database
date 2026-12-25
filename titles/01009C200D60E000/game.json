@@ -4,6 +4,7 @@
  "publisher": "Team Meat",
  "released": "20201223",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EBB3AB15544F5DF7",

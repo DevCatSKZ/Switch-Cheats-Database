@@ -1,6 +1,6 @@
 # SNK GALS' FIGHTERS
 
-**Title ID:** `01007EE011116000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007EE011116000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

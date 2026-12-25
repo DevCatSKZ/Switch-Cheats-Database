@@ -1,6 +1,6 @@
 # HOT WHEELS UNLEASHED™ 2 - Turbocharged
 
-**Title ID:** `01001BE01908C000` · **Publisher:** Milestone · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001BE01908C000` · **Publisher:** Milestone · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

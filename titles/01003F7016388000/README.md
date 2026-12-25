@@ -1,6 +1,6 @@
 # Ato
 
-**Title ID:** `01003F7016388000` · **Publisher:** Tiny Warrior Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003F7016388000` · **Publisher:** Tiny Warrior Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

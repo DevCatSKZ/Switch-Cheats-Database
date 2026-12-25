@@ -4,6 +4,7 @@
  "publisher": "Aksys Games",
  "released": "20181129",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "69AA157D881DE641",

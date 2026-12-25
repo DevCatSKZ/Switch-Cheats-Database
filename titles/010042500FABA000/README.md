@@ -1,6 +1,6 @@
 # Ritual: Crown of Horns
 
-**Title ID:** `010042500FABA000` · **Publisher:** Feardemic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010042500FABA000` · **Publisher:** Feardemic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

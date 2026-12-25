@@ -1,6 +1,6 @@
 # Freedom Planet
 
-**Title ID:** `0100EB800B614000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB800B614000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

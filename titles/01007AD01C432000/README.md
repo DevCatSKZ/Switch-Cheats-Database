@@ -1,6 +1,6 @@
 # SNK VS. CAPCOM SVC CHAOS
 
-**Title ID:** `01007AD01C432000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007AD01C432000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

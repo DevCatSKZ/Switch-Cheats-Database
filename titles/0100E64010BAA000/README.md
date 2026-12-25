@@ -1,6 +1,6 @@
 # realMyst: Masterpiece Edition
 
-**Title ID:** `0100E64010BAA000` · **Publisher:** Cyan Worlds · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E64010BAA000` · **Publisher:** Cyan Worlds · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

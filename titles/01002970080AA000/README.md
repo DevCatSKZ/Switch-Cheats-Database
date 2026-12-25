@@ -1,6 +1,6 @@
 # Tennis In The Face
 
-**Title ID:** `01002970080AA000` · **Publisher:** 10tons · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002970080AA000` · **Publisher:** 10tons · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

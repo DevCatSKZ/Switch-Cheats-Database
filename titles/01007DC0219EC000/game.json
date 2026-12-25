@@ -4,6 +4,7 @@
  "publisher": "IndieArk",
  "released": "20251106",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4BC8E672AB936554",

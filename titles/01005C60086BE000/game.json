@@ -4,6 +4,7 @@
  "publisher": "CAPCOM",
  "released": "20180724",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EAD37D36ABD7C4C8",

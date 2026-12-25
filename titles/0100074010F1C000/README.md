@@ -1,6 +1,6 @@
 # 滅やばたにえん
 
-**Title ID:** `0100074010F1C000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100074010F1C000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

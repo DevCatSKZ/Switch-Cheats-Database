@@ -1,6 +1,6 @@
 # METAL SLUG ATTACK RELOADED
 
-**Title ID:** `010073401B8DE000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010073401B8DE000` · **Publisher:** SNK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

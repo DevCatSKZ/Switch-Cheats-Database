@@ -4,6 +4,7 @@
  "publisher": "Larian Studios",
  "released": "20190904",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4979B200D53BB282",

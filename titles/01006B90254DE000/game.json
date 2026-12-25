@@ -4,6 +4,7 @@
  "publisher": "GAME NACIONAL",
  "released": "20260110",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DB4CEE9F874DD0E0",

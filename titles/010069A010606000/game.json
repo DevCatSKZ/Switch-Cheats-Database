@@ -4,6 +4,7 @@
  "publisher": "Twin Sails",
  "released": "20210323",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3B60E2E7E6D1F348",

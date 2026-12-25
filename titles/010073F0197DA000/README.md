@@ -1,6 +1,6 @@
 # Redemption Reapers
 
-**Title ID:** `010073F0197DA000` · **Publisher:** Binary Haze Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010073F0197DA000` · **Publisher:** Binary Haze Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

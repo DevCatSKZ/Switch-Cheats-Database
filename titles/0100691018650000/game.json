@@ -4,6 +4,7 @@
  "publisher": "No Gravity Games",
  "released": "20221020",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F880175C155D7D58",

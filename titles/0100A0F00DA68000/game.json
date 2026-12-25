@@ -4,6 +4,7 @@
  "publisher": "Team17",
  "released": "20201208",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "65EEA5A401B6F042",

@@ -1,6 +1,6 @@
 # Outlast: Bundle of Terror
 
-**Title ID:** `01008D4007A1E000` · **Publisher:** Red Barrels · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008D4007A1E000` · **Publisher:** Red Barrels · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

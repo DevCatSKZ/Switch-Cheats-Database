@@ -4,6 +4,7 @@
  "publisher": "Feral Interactive",
  "released": "20231012",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F2C994AB5CA5A756",

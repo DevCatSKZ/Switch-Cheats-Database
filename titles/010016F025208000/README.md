@@ -1,6 +1,6 @@
 # Arashi Gaiden
 
-**Title ID:** `010016F025208000` · **Publisher:** NUNTIUS GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010016F025208000` · **Publisher:** NUNTIUS GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

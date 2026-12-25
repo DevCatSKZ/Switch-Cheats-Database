@@ -4,6 +4,7 @@
  "publisher": "Vector Unit",
  "released": "20210317",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C6EBE40F77DBCA62",

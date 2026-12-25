@@ -1,6 +1,6 @@
 # Missile Dancer
 
-**Title ID:** `0100CFA0138C8000` · **Publisher:** MoonGlass · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CFA0138C8000` · **Publisher:** MoonGlass · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

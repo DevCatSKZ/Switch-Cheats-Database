@@ -1,6 +1,6 @@
 # AM2R - Another Metroid 2 Remake
 
-**Title ID:** `05450B00BA020000` · **Publisher:** DoctorM64 (fan project) · **Region:** Homebrew
+**Console:** Nintendo Switch · **Title ID:** `05450B00BA020000` · **Publisher:** DoctorM64 (fan project) · **Region:** Homebrew
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

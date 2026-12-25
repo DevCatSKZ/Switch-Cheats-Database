@@ -1,6 +1,6 @@
 # ドラゴンズドグマ：ダークアリズン
 
-**Title ID:** `010057E00AC56000` · **Publisher:** カプコン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010057E00AC56000` · **Publisher:** カプコン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

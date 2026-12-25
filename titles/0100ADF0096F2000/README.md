@@ -1,6 +1,6 @@
 # Samurai Aces for Nintendo Switch
 
-**Title ID:** `0100ADF0096F2000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100ADF0096F2000` · **Publisher:** City Connection · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

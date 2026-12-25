@@ -1,6 +1,6 @@
 # Wizard of Legend 2
 
-**Title ID:** `01006BB0203CA000` · **Publisher:** Humble Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006BB0203CA000` · **Publisher:** Humble Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

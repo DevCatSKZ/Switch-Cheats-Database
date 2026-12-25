@@ -1,6 +1,6 @@
 # Fight Crab
 
-**Title ID:** `01006980127F0000` · **Publisher:** Mastiff · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006980127F0000` · **Publisher:** Mastiff · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

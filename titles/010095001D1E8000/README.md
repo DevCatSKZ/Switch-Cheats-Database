@@ -1,6 +1,6 @@
 # 雷電NOVA
 
-**Title ID:** `010095001D1E8000` · **Publisher:** モス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010095001D1E8000` · **Publisher:** モス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

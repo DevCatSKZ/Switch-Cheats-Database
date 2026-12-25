@@ -1,6 +1,6 @@
 # NeverAwake
 
-**Title ID:** `0100DA30189CA000` · **Publisher:** Phoenixx · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA30189CA000` · **Publisher:** Phoenixx · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,8 @@
 # Stardew Valley
 
-**Title ID:** `0100E65002BB8000` · **Publisher:** ConcernedApe · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E65002BB8000` · **Publisher:** ConcernedApe · **Region:** AU/EU/JP/KR/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

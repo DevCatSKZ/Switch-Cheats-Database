@@ -1,6 +1,6 @@
 # Golf vs Zombies
 
-**Title ID:** `010021101EDE8000` · **Publisher:** Untold Tales · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010021101EDE8000` · **Publisher:** Untold Tales · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # STAY COOL, KOBAYASHI-SAN!: A RIVER CITY RANSOM STORY
 
-**Title ID:** `0100B61009C60000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B61009C60000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

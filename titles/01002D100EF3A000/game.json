@@ -4,6 +4,7 @@
  "publisher": "Glass Heart Games",
  "released": "20201014",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B141C61C6036E247",

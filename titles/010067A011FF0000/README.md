@@ -1,6 +1,6 @@
 # Arcade Archives P-47
 
-**Title ID:** `010067A011FF0000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010067A011FF0000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Juicy Realm
 
-**Title ID:** `0100C7600F654000` · **Publisher:** SpaceCan · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C7600F654000` · **Publisher:** SpaceCan · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

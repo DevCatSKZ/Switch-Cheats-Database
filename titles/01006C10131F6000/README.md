@@ -1,6 +1,6 @@
 # Pumpkin Jack
 
-**Title ID:** `01006C10131F6000` · **Publisher:** Headup Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006C10131F6000` · **Publisher:** Headup Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

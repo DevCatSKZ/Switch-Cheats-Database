@@ -1,6 +1,6 @@
 # 飛翔鮫！鮫！鮫！ -TOAPLAN ARCADE GARAGE- (Retail Only)
 
-**Title ID:** `01005A0015A9C000` · **Publisher:** エムツー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01005A0015A9C000` · **Publisher:** エムツー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

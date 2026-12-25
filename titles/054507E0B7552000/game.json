@@ -4,6 +4,7 @@
  "publisher": "Nintendo (fan port)",
  "released": "19960623",
  "regions": "Homebrew",
+ "console": "Switch",
  "builds": [
   {
    "id": "4A7114C9560237CB",

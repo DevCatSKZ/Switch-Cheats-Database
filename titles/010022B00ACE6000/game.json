@@ -4,6 +4,7 @@
  "publisher": "Onion Games",
  "released": "20181018",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "59D3AEC4B3C1F9C6",

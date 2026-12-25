@@ -4,6 +4,7 @@
  "publisher": "Wired Productions",
  "released": "20210805",
  "regions": "AU/EU/HK/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "450F1E06CB093F4E",

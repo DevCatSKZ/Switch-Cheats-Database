@@ -1,6 +1,6 @@
 # Junk Jack
 
-**Title ID:** `010043901005A000` · **Publisher:** Pixbits · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010043901005A000` · **Publisher:** Pixbits · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

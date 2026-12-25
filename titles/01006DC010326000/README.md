@@ -1,6 +1,6 @@
 # BRAVELY DEFAULT™ II
 
-**Title ID:** `01006DC010326000` · **Publisher:** Nintendo · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006DC010326000` · **Publisher:** Nintendo · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

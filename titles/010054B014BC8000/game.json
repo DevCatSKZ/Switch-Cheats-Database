@@ -4,6 +4,7 @@
  "publisher": "レジスタ",
  "released": "20210506",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "EBE31096AB13ED43",

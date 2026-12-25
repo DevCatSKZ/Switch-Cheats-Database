@@ -1,6 +1,6 @@
 # Atelier Escha & Logy: Alchemists of the Dusk Sky DX
 
-**Title ID:** `0100E5600EE8E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E5600EE8E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

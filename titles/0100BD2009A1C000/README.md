@@ -1,6 +1,6 @@
 # Damsel
 
-**Title ID:** `0100BD2009A1C000` · **Publisher:** Screwtape Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD2009A1C000` · **Publisher:** Screwtape Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

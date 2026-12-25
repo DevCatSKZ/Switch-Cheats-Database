@@ -4,6 +4,7 @@
  "publisher": "Crytek",
  "released": "20200723",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "45CE2B6625A35771",

@@ -1,6 +1,6 @@
 # A Magical High School Girl
 
-**Title ID:** `01008DD006C52000` · **Publisher:** Sekai Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008DD006C52000` · **Publisher:** Sekai Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

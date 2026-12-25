@@ -1,6 +1,6 @@
 # Apple Slash 1
 
-**Title ID:** `01008E1012FE6000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008E1012FE6000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

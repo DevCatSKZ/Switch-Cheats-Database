@@ -4,6 +4,7 @@
  "publisher": "Raiser Games",
  "released": "20211019",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "013DC955B6C145CD",

@@ -4,6 +4,7 @@
  "publisher": "Marvelous (XSEED)",
  "released": "20170725",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "76EC789B99A25BA5",

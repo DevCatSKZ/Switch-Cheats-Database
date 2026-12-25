@@ -1,6 +1,6 @@
 # Inukari - Chase of Deception
 
-**Title ID:** `010082301754C000` · **Publisher:** REDDEER.GAMES · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010082301754C000` · **Publisher:** REDDEER.GAMES · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

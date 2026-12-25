@@ -1,6 +1,6 @@
 # スターレネゲード
 
-**Title ID:** `0100D050135B6000` · **Publisher:** DMM GAMES · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100D050135B6000` · **Publisher:** DMM GAMES · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

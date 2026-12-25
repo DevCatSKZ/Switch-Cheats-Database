@@ -1,6 +1,6 @@
 # ACA NEOGEO SAVAGE REIGN
 
-**Title ID:** `0100E5400AFC8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E5400AFC8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

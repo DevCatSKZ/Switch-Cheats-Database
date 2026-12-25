@@ -1,6 +1,6 @@
 # SEGA Genesis Classics
 
-**Title ID:** `0100A6300B250000` · **Publisher:** SEGA · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100A6300B250000` · **Publisher:** SEGA · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

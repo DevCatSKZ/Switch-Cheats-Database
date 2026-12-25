@@ -1,6 +1,6 @@
 # MARVEL Cosmic Invasion
 
-**Title ID:** `010059D020C26000` · **Publisher:** Dotemu · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010059D020C26000` · **Publisher:** Dotemu · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

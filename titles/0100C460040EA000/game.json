@@ -4,6 +4,7 @@
  "publisher": "Nacon",
  "released": "20180710",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "38D978866DA4E740",

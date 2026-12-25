@@ -1,6 +1,6 @@
 # Micro Pico Racers
 
-**Title ID:** `0100E5E012744000` · **Publisher:** Zerouno Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E5E012744000` · **Publisher:** Zerouno Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

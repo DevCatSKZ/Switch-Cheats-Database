@@ -1,6 +1,6 @@
 # No Straight Roads
 
-**Title ID:** `01009F3011004000` · **Publisher:** Fireshine Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009F3011004000` · **Publisher:** Fireshine Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

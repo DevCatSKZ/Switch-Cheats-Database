@@ -1,6 +1,6 @@
 # STAR WARS™: Battlefront Classic Collection
 
-**Title ID:** `010040701B948000` · **Publisher:** Aspyr · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010040701B948000` · **Publisher:** Aspyr · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

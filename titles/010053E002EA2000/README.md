@@ -1,6 +1,6 @@
 # Fate/EXTELLA: The Umbral Star
 
-**Title ID:** `010053E002EA2000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010053E002EA2000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Shiren the Wanderer: The Tower of Fortune and the Dice of Fate
 
-**Title ID:** `01007430122D0000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007430122D0000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "indie.io",
  "released": "20210805",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "949F9CDC8746F98D",

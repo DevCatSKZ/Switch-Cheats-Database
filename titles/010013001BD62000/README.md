@@ -1,6 +1,6 @@
 # Teenage Mutant Ninja Turtles: Mutants Unleashed
 
-**Title ID:** `010013001BD62000` · **Publisher:** Outright Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010013001BD62000` · **Publisher:** Outright Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

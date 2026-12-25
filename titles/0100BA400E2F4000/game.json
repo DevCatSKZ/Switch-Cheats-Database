@@ -2,8 +2,9 @@
  "id": "0100BA400E2F4000",
  "name": "ONE PIECE: PIRATE WARRIORS 4",
  "publisher": "BANDAI NAMCO Entertainment",
- "released": "20251121",
+ "released": "20200327",
  "regions": "AU/EU",
+ "console": "Switch",
  "builds": [
   {
    "id": "2E428280DEC8B8AA",

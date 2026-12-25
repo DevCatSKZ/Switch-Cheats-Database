@@ -1,6 +1,6 @@
 # Cresteaju
 
-**Title ID:** `01005C2013B00000` · **Publisher:** PLiCy · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01005C2013B00000` · **Publisher:** PLiCy · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 転生したらスライムだった件 テンペストストーリーズ
 
-**Title ID:** `01008BA01A3BE000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01008BA01A3BE000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

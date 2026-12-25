@@ -1,6 +1,6 @@
 # Kotodama: The 7 Mysteries of Fujisawa
 
-**Title ID:** `010046600CCA4000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010046600CCA4000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

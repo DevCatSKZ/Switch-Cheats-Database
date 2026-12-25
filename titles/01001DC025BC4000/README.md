@@ -1,6 +1,6 @@
 # Toy Story 3 Complete Edition
 
-**Title ID:** `01001DC025BC4000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001DC025BC4000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

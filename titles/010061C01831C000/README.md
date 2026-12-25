@@ -1,6 +1,6 @@
 # Gunbrella
 
-**Title ID:** `010061C01831C000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010061C01831C000` · **Publisher:** Devolver Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

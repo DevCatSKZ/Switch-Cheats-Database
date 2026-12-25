@@ -4,6 +4,7 @@
  "publisher": "THQ Nordic ジャパン",
  "released": "20201201",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "FA302AD3E2CCA94B",

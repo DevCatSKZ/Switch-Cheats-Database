@@ -1,6 +1,6 @@
 # Under Night In-Birth Exe:Late\[cl-r\]
 
-**Title ID:** `010038C00EC34000` · **Publisher:** Aksys Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010038C00EC34000` · **Publisher:** Aksys Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

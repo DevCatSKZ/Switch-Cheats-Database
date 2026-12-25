@@ -4,6 +4,7 @@
  "publisher": "HUP Games",
  "released": "20210204",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CAAB49AAB17E5044",

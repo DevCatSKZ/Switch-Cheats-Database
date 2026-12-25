@@ -1,6 +1,6 @@
 # GIGASWORD
 
-**Title ID:** `0100B2E021DC0000` · **Publisher:** Akupara Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B2E021DC0000` · **Publisher:** Akupara Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

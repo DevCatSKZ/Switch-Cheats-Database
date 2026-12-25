@@ -1,6 +1,6 @@
 # CHAOS CODE -NEW SIGN OF CATASTROPHE-
 
-**Title ID:** `01007600115CE000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007600115CE000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

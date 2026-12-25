@@ -4,6 +4,7 @@
  "publisher": "Crazy Panda",
  "released": "20190514",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F82F507FB0C82B4D",

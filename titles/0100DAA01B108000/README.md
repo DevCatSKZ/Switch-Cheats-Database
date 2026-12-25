@@ -1,6 +1,6 @@
 # One More Gate : A Wakfu Legend Complete Edition
 
-**Title ID:** `0100DAA01B108000` · **Publisher:** Ankama Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DAA01B108000` · **Publisher:** Ankama Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

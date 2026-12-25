@@ -1,6 +1,6 @@
 # XEODRIFTER(ゼオドリフター)
 
-**Title ID:** `0100CD500B2C6000` · **Publisher:** フライハイワークス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100CD500B2C6000` · **Publisher:** フライハイワークス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

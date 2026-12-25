@@ -1,6 +1,6 @@
 # Towaga: Among Shadows
 
-**Title ID:** `010062900E610000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010062900E610000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

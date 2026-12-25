@@ -1,6 +1,6 @@
 # Trinity Fusion
 
-**Title ID:** `0100DE201C212000` · **Publisher:** Angry Mob Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DE201C212000` · **Publisher:** Angry Mob Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

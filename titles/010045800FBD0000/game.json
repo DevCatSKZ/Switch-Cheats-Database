@@ -4,6 +4,7 @@
  "publisher": "Live Wire",
  "released": "20210615",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "50771111093285F8",

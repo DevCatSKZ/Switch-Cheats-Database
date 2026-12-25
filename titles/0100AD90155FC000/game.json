@@ -4,6 +4,7 @@
  "publisher": "Neon Doctrine",
  "released": "20211101",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0EDBC12F53AEB997",

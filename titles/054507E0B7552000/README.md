@@ -1,6 +1,6 @@
 # Super Mario 64 Port
 
-**Title ID:** `054507E0B7552000` · **Publisher:** Nintendo (fan port) · **Region:** Homebrew
+**Console:** Nintendo Switch · **Title ID:** `054507E0B7552000` · **Publisher:** Nintendo (fan port) · **Region:** Homebrew
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

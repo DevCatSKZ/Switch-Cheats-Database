@@ -4,6 +4,7 @@
  "publisher": "D-pad Studio",
  "released": null,
  "regions": "EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "24487B6E21E48EEC",

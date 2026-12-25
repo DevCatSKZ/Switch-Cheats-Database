@@ -1,6 +1,6 @@
 # Fisti-Fluffs
 
-**Title ID:** `0100B82012E86000` · **Publisher:** Rogue Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B82012E86000` · **Publisher:** Rogue Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

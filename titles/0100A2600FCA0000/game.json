@@ -4,6 +4,7 @@
  "publisher": "National Westminster Bank",
  "released": "20200513",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5DEB62B4085E8B45",

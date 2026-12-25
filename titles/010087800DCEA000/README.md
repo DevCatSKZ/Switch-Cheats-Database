@@ -1,6 +1,6 @@
 # WRC 8 FIA World Rally Championship
 
-**Title ID:** `010087800DCEA000` · **Publisher:** Nacon · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010087800DCEA000` · **Publisher:** Nacon · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

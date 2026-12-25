@@ -4,6 +4,7 @@
  "publisher": "Mindscape",
  "released": "20241031",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DCACF33E9B107665",

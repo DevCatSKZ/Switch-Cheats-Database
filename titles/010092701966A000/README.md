@@ -1,6 +1,6 @@
 # Little Witch Nobeta
 
-**Title ID:** `010092701966A000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010092701966A000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

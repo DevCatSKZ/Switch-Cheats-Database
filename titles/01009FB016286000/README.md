@@ -1,6 +1,6 @@
 # Sonic Origins
 
-**Title ID:** `01009FB016286000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009FB016286000` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

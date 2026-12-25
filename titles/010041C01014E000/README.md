@@ -1,6 +1,6 @@
 # Skybolt Zack
 
-**Title ID:** `010041C01014E000` · **Publisher:** TyGAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010041C01014E000` · **Publisher:** TyGAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

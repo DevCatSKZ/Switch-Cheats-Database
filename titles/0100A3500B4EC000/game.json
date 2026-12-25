@@ -4,6 +4,7 @@
  "publisher": "AlienPixelStudios",
  "released": "20200618",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DD522C070476294A",

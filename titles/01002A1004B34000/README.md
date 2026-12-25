@@ -1,6 +1,6 @@
 # Romancing SaGa 2 (JP)
 
-**Title ID:** `01002A1004B34000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002A1004B34000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

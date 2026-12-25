@@ -4,6 +4,7 @@
  "publisher": "Ultimate Games",
  "released": "20200622",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8729A8DF5ADF0646",

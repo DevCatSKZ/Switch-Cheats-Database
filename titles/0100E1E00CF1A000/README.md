@@ -1,6 +1,6 @@
 # Power Rangers: Battle for the Grid
 
-**Title ID:** `0100E1E00CF1A000` · **Publisher:** nWay · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E1E00CF1A000` · **Publisher:** nWay · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

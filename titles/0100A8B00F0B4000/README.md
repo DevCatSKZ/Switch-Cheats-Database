@@ -1,6 +1,6 @@
 # HYPERCHARGE Unboxed
 
-**Title ID:** `0100A8B00F0B4000` · **Publisher:** Digital Cybercherries · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A8B00F0B4000` · **Publisher:** Digital Cybercherries · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

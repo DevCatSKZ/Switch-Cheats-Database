@@ -1,6 +1,6 @@
 # Monster Girls and the Mysterious Adventure 2
 
-**Title ID:** `010059F019966000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010059F019966000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

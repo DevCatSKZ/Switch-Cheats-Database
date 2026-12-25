@@ -1,6 +1,6 @@
 # 超回転 寿司ストライカー The Way of Sushido
 
-**Title ID:** `0100A6200851E000` · **Publisher:** 任天堂 · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100A6200851E000` · **Publisher:** 任天堂 · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

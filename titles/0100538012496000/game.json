@@ -4,6 +4,7 @@
  "publisher": "CAPY",
  "released": "20201215",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "55F3E1211440FA49",

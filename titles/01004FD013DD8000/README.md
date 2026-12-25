@@ -1,6 +1,6 @@
 # Death end re;Quest
 
-**Title ID:** `01004FD013DD8000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01004FD013DD8000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

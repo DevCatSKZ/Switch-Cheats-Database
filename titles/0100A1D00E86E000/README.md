@@ -1,6 +1,6 @@
 # 魔界戦記ディスガイア４ Return
 
-**Title ID:** `0100A1D00E86E000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100A1D00E86E000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

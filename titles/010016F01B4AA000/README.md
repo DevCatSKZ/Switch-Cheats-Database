@@ -1,6 +1,6 @@
 # BAR ステラアビス
 
-**Title ID:** `010016F01B4AA000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010016F01B4AA000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

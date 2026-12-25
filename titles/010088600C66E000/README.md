@@ -1,6 +1,6 @@
 # Atelier Rorona \~The Alchemist of Arland\~ DX
 
-**Title ID:** `010088600C66E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010088600C66E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

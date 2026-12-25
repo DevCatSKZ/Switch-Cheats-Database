@@ -4,6 +4,7 @@
  "publisher": "モス",
  "released": "20230223",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "DA4F9AB45CFF5D11",

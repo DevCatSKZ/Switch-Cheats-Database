@@ -1,6 +1,6 @@
 # Vampire's Fall: Origins
 
-**Title ID:** `0100BD0012A68000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD0012A68000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

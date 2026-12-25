@@ -4,6 +4,7 @@
  "publisher": "Ninja Games Japan",
  "released": "20190328",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "24620F1B3F64D649",

@@ -4,6 +4,7 @@
  "publisher": "Focus Entertainment",
  "released": "20201210",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "553900942D6CF36D",

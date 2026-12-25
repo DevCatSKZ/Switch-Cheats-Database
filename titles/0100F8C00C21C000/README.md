@@ -1,6 +1,6 @@
 # Omega Strike
 
-**Title ID:** `0100F8C00C21C000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F8C00C21C000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

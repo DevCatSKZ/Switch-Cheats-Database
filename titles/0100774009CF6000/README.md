@@ -1,6 +1,6 @@
 # ONE PIECE: PIRATE WARRIORS 3 - Deluxe Edition
 
-**Title ID:** `0100774009CF6000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100774009CF6000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

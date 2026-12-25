@@ -4,6 +4,7 @@
  "publisher": "Headup Games",
  "released": "20240321",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "02F5547E2603338F",

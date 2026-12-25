@@ -1,6 +1,6 @@
 # Nightmare：The Lunatic
 
-**Title ID:** `01001F302542E000` · **Publisher:** CFK · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001F302542E000` · **Publisher:** CFK · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

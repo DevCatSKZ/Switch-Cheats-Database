@@ -1,6 +1,6 @@
 # Elementallis
 
-**Title ID:** `0100771025398000` · **Publisher:** Top Hat Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100771025398000` · **Publisher:** Top Hat Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

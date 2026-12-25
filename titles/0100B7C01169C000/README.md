@@ -1,6 +1,6 @@
 # The Coma 2: Vicious Sisters
 
-**Title ID:** `0100B7C01169C000` · **Publisher:** Headup Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B7C01169C000` · **Publisher:** Headup Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

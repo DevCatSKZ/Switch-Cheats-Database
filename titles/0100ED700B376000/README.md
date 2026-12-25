@@ -1,6 +1,6 @@
 # Cursed Castilla
 
-**Title ID:** `0100ED700B376000` · **Publisher:** Abylight · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100ED700B376000` · **Publisher:** Abylight · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

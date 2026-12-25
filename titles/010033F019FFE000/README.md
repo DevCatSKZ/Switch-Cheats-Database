@@ -1,6 +1,6 @@
 # Spirit of the Island
 
-**Title ID:** `010033F019FFE000` · **Publisher:** Plug In Digital · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010033F019FFE000` · **Publisher:** Plug In Digital · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

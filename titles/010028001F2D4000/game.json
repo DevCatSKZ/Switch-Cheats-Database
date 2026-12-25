@@ -4,6 +4,7 @@
  "publisher": "Goblinz Studio",
  "released": "20240912",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0544972F4F5ECBEE",

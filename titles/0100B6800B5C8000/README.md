@@ -1,6 +1,6 @@
 # Graveyard Keeper
 
-**Title ID:** `0100B6800B5C8000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B6800B5C8000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

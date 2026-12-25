@@ -4,6 +4,7 @@
  "publisher": "Dragami Games",
  "released": "20240912",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2727A7B623D82317",

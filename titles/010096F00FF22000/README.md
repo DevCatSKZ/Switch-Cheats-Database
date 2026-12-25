@@ -1,6 +1,6 @@
 # Borderlands 2
 
-**Title ID:** `010096F00FF22000` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010096F00FF22000` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Tristia: Restore
 
-**Title ID:** `0100926017E00000` · **Publisher:** 工画堂スタジオ · **Region:** JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100926017E00000` · **Publisher:** 工画堂スタジオ · **Region:** JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

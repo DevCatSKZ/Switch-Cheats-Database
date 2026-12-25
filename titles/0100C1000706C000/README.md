@@ -1,6 +1,6 @@
 # Blossom Tales: The Sleeping King
 
-**Title ID:** `0100C1000706C000` · **Publisher:** FDG Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C1000706C000` · **Publisher:** FDG Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

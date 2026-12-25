@@ -4,6 +4,7 @@
  "publisher": "ユービーアイソフト",
  "released": "20201203",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "305A12DD6B139A0A",

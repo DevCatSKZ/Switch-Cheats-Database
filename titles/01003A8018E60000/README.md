@@ -1,6 +1,6 @@
 # Moonrider: Vengeful Guardian: Moonrider (JP)
 
-**Title ID:** `01003A8018E60000` · **Publisher:** H2 INTERACTIVE · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01003A8018E60000` · **Publisher:** H2 INTERACTIVE · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

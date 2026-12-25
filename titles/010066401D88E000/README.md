@@ -1,6 +1,6 @@
 # INAZUMA ELEVEN: Victory Road Worldwide Beta Test Demo "Leave Your Inazuma Mark on the World!"
 
-**Title ID:** `010066401D88E000` · **Publisher:** LEVEL5 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010066401D88E000` · **Publisher:** LEVEL5 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

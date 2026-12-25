@@ -1,6 +1,6 @@
 # Arcade Archives TETRIS THE GRAND MASTER
 
-**Title ID:** `0100DFD016B7A000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DFD016B7A000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

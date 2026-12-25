@@ -1,6 +1,6 @@
 # Romancing SaGa 2
 
-**Title ID:** `01001F600829A000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001F600829A000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

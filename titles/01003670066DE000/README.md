@@ -1,6 +1,6 @@
 # 36 Fragments of Midnight
 
-**Title ID:** `01003670066DE000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003670066DE000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

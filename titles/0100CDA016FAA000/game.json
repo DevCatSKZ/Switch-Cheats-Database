@@ -4,6 +4,7 @@
  "publisher": "PQube",
  "released": "20220812",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "298D25F9E6102A4B",

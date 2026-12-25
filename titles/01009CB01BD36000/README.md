@@ -1,6 +1,6 @@
 # YOHANE THE PARHELION -BLAZE in the DEEPBLUE-
 
-**Title ID:** `01009CB01BD36000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009CB01BD36000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

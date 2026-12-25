@@ -1,6 +1,6 @@
 # Halloween Forever
 
-**Title ID:** `010057D013210000` · **Publisher:** Vitei Backroom · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010057D013210000` · **Publisher:** Vitei Backroom · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Nexomon
 
-**Title ID:** `01000BE0156B2000` · **Publisher:** PQube · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000BE0156B2000` · **Publisher:** PQube · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

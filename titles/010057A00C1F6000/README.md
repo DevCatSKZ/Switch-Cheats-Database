@@ -1,6 +1,6 @@
 # Astebreed
 
-**Title ID:** `010057A00C1F6000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010057A00C1F6000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

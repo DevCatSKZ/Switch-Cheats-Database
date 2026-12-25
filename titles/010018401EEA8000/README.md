@@ -1,6 +1,6 @@
 # WitchSpring R
 
-**Title ID:** `010018401EEA8000` · **Publisher:** KIWIWALKS · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010018401EEA8000` · **Publisher:** KIWIWALKS · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

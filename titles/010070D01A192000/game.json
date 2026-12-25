@@ -4,6 +4,7 @@
  "publisher": "日本ファルコム",
  "released": "20230427",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "5310B77281A7E5EF",

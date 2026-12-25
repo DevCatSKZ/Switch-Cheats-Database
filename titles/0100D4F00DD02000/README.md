@@ -1,6 +1,6 @@
 # DOOM II (Classic)
 
-**Title ID:** `0100D4F00DD02000` · **Publisher:** Bethesda · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4F00DD02000` · **Publisher:** Bethesda · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

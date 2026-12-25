@@ -1,6 +1,6 @@
 # X-Out: Resurfaced
 
-**Title ID:** `010048501F73E000` · **Publisher:** ININ Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010048501F73E000` · **Publisher:** ININ Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

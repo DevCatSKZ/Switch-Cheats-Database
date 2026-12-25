@@ -1,6 +1,6 @@
 # 海腹川背 Fresh!
 
-**Title ID:** `01007D600B70A000` · **Publisher:** サクセス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007D600B70A000` · **Publisher:** サクセス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

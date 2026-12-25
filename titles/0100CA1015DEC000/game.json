@@ -4,6 +4,7 @@
  "publisher": "Emberfish Games",
  "released": "20261125",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A047746E210A76D9",

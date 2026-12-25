@@ -1,6 +1,6 @@
 # Atelier Ryza 2: Lost Legends & the Secret Fairy DX
 
-**Title ID:** `01004D5023B32000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004D5023B32000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

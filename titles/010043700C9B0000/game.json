@@ -4,6 +4,7 @@
  "publisher": "Northplay",
  "released": "20181206",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3A0106E62D85BA84",

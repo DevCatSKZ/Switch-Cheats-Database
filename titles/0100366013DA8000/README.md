@@ -1,6 +1,6 @@
 # Gas Guzzlers Extreme
 
-**Title ID:** `0100366013DA8000` · **Publisher:** Funbox Media · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100366013DA8000` · **Publisher:** Funbox Media · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Mutant Year Zero: Road to Eden - Deluxe Edition
 
-**Title ID:** `0100E6B00DEA4000` · **Publisher:** Funcom Oslo · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E6B00DEA4000` · **Publisher:** Funcom Oslo · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

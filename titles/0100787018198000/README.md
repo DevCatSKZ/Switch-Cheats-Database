@@ -1,6 +1,6 @@
 # Aragami 2
 
-**Title ID:** `0100787018198000` · **Publisher:** Silver Lining · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100787018198000` · **Publisher:** Silver Lining · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

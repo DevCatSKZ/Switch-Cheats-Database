@@ -1,6 +1,6 @@
 # The Pedestrian Demo
 
-**Title ID:** `01009E201D726000` · **Publisher:** Skookum Arts · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009E201D726000` · **Publisher:** Skookum Arts · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

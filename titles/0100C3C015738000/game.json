@@ -4,6 +4,7 @@
  "publisher": "Epic Games",
  "released": "20220621",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2E80DF19EDC11145",

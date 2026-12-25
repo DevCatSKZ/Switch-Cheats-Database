@@ -1,6 +1,6 @@
 # MIGHTY GUNVOLT BURST
 
-**Title ID:** `01000E2003FA0000` · **Publisher:** Inti Creates · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000E2003FA0000` · **Publisher:** Inti Creates · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

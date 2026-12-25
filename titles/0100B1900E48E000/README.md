@@ -1,6 +1,6 @@
 # Dragon Quest II: Gods of the Evil Spirits (JP)
 
-**Title ID:** `0100B1900E48E000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100B1900E48E000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

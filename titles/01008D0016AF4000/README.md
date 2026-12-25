@@ -1,6 +1,6 @@
 # Neptunia X SENRAN KAGURA: Ninja Wars
 
-**Title ID:** `01008D0016AF4000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01008D0016AF4000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

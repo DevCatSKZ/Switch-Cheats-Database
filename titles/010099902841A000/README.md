@@ -1,6 +1,6 @@
 # BOMCAT
 
-**Title ID:** `010099902841A000` · **Publisher:** Regista · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010099902841A000` · **Publisher:** Regista · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

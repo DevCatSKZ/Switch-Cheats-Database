@@ -1,6 +1,6 @@
 # 9th Dawn III
 
-**Title ID:** `0100DB00117BA000` · **Publisher:** Valorware · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DB00117BA000` · **Publisher:** Valorware · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

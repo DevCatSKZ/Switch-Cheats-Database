@@ -1,6 +1,6 @@
 # 仮面ライダー クライマックススクランブル ジオウ
 
-**Title ID:** `0100BDC00A664000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100BDC00A664000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

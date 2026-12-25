@@ -1,6 +1,6 @@
 # Tails of Iron 2: Whiskers of Winter
 
-**Title ID:** `01002A701DB9E000` · **Publisher:** United Label · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002A701DB9E000` · **Publisher:** United Label · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

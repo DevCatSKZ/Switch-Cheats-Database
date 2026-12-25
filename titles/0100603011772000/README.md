@@ -1,6 +1,6 @@
 # Azur Lane: Crosswave (JP)
 
-**Title ID:** `0100603011772000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100603011772000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

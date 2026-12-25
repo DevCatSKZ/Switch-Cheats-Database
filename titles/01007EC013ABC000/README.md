@@ -1,6 +1,6 @@
 # Spelunky 2
 
-**Title ID:** `01007EC013ABC000` · **Publisher:** Mossmouth · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007EC013ABC000` · **Publisher:** Mossmouth · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

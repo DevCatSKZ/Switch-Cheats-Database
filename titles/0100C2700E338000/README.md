@@ -1,6 +1,6 @@
 # Heroland
 
-**Title ID:** `0100C2700E338000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100C2700E338000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

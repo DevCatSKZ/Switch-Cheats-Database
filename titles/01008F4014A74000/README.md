@@ -1,6 +1,6 @@
 # UnMetal
 
-**Title ID:** `01008F4014A74000` · **Publisher:** Versus Evil · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008F4014A74000` · **Publisher:** Versus Evil · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

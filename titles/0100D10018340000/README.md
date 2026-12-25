@@ -1,6 +1,6 @@
 # Vernal Edge
 
-**Title ID:** `0100D10018340000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D10018340000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

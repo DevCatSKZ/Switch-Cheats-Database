@@ -4,6 +4,7 @@
  "publisher": "Alien Pixel Publishing",
  "released": "20210728",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "719BE27194D137DF",

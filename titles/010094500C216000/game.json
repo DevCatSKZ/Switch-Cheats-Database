@@ -4,6 +4,7 @@
  "publisher": "CIRCLE Ent.",
  "released": "20181108",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FEA1E2AF77833E40",

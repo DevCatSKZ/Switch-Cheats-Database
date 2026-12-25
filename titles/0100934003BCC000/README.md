@@ -1,6 +1,6 @@
 # Guns, Gore and Cannoli
 
-**Title ID:** `0100934003BCC000` · **Publisher:** Rogueside · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100934003BCC000` · **Publisher:** Rogueside · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

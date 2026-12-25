@@ -1,6 +1,6 @@
 # Contract Killer
 
-**Title ID:** `010014D017C38000` · **Publisher:** Behemoth Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010014D017C38000` · **Publisher:** Behemoth Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

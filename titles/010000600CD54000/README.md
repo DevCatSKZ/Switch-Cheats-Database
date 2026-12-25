@@ -1,6 +1,6 @@
 # Rad Rodgers Radical Edition
 
-**Title ID:** `010000600CD54000` · **Publisher:** HandyGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010000600CD54000` · **Publisher:** HandyGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

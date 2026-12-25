@@ -1,6 +1,6 @@
 # Digimon World -NEXT 0RDER- INTERNATIONAL EDITION (JP)
 
-**Title ID:** `010057B014252000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010057B014252000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

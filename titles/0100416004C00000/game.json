@@ -4,6 +4,7 @@
  "publisher": "Bethesda",
  "released": "20171110",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C638A0730217792B",

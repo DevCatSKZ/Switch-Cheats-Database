@@ -1,6 +1,6 @@
 # Shaq Fu: A Legend Reborn
 
-**Title ID:** `0100769004584000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100769004584000` · **Publisher:** Saber Interactive Incorporated · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Lysfanga : The Time Shift Warrior
 
-**Title ID:** `0100ED601B876000` · **Publisher:** QUANTIC DREAM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100ED601B876000` · **Publisher:** QUANTIC DREAM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

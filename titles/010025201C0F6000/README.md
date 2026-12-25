@@ -1,6 +1,6 @@
 # New York Mysteries: Power of Art
 
-**Title ID:** `010025201C0F6000` · **Publisher:** FIVE-BN STUDIO · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010025201C0F6000` · **Publisher:** FIVE-BN STUDIO · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

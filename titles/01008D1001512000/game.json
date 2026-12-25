@@ -4,6 +4,7 @@
  "publisher": "WB Games",
  "released": "20170613",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6E191829548C2A41",

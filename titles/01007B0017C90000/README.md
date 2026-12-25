@@ -1,6 +1,6 @@
 # Morbid: The Lords of Ire
 
-**Title ID:** `01007B0017C90000` · **Publisher:** Max Ent Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007B0017C90000` · **Publisher:** Max Ent Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

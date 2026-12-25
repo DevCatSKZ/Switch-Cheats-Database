@@ -1,6 +1,6 @@
 # Eagle Island Twist
 
-**Title ID:** `010037400C7DA000` · **Publisher:** Screenwave Media · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010037400C7DA000` · **Publisher:** Screenwave Media · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

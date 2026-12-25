@@ -1,6 +1,6 @@
 # Battle of Elementals BURST (JP)
 
-**Title ID:** `0100F9E00ED30000` · **Publisher:** アムジー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100F9E00ED30000` · **Publisher:** アムジー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

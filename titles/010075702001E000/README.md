@@ -1,6 +1,6 @@
 # Road Defense: Outsiders
 
-**Title ID:** `010075702001E000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010075702001E000` · **Publisher:** QUByte Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

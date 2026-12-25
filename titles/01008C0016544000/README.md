@@ -1,6 +1,6 @@
 # Sea of Stars
 
-**Title ID:** `01008C0016544000` · **Publisher:** Sabotage Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008C0016544000` · **Publisher:** Sabotage Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

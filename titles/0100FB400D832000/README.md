@@ -1,6 +1,6 @@
 # KILL la KILL -IF
 
-**Title ID:** `0100FB400D832000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100FB400D832000` · **Publisher:** ARC SYSTEM WORKS · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

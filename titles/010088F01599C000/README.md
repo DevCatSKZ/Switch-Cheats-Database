@@ -1,6 +1,6 @@
 # DEADCRAFT
 
-**Title ID:** `010088F01599C000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010088F01599C000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

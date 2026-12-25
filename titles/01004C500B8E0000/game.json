@@ -4,6 +4,7 @@
  "publisher": "UFO Interactive",
  "released": "20180906",
  "regions": "AU/EU/HK/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "40961C0A47988049",

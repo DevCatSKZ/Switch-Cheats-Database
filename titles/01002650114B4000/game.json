@@ -4,6 +4,7 @@
  "publisher": "エムツー",
  "released": "20211028",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "95CCD8C368E39EA1",

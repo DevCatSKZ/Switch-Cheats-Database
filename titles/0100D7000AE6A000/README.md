@@ -1,6 +1,6 @@
 # Star Story: The Horizon
 
-**Title ID:** `0100D7000AE6A000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D7000AE6A000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

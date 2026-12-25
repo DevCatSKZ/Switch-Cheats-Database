@@ -1,6 +1,6 @@
 # The Legend of Dark Witch
 
-**Title ID:** `0100B1900F0B6000` · **Publisher:** INSIDE SYSTEM · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1900F0B6000` · **Publisher:** INSIDE SYSTEM · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

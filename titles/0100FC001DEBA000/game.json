@@ -4,6 +4,7 @@
  "publisher": "GOGAME CONSOLE PUBLISHER",
  "released": "20240201",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5D1C811B5392342C",

@@ -4,6 +4,7 @@
  "publisher": "UNICO",
  "released": "20220526",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "315BA17FD941C553",

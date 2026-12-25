@@ -1,6 +1,6 @@
 # 페르소나 5 스크램블 더 팬텀 스트라이커즈
 
-**Title ID:** `01009FE010876000` · **Publisher:** SEGA · **Region:** KR
+**Console:** Nintendo Switch · **Title ID:** `01009FE010876000` · **Publisher:** SEGA · **Region:** KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

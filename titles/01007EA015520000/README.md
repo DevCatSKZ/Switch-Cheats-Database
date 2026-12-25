@@ -1,6 +1,6 @@
 # Digimon World: Next Order
 
-**Title ID:** `01007EA015520000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01007EA015520000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

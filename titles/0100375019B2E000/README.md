@@ -1,6 +1,6 @@
 # The Mageseeker: A League of Legends Story™
 
-**Title ID:** `0100375019B2E000` · **Publisher:** Riot Forge · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100375019B2E000` · **Publisher:** Riot Forge · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

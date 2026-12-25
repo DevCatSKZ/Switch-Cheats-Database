@@ -1,6 +1,6 @@
 # Little Inferno
 
-**Title ID:** `0100B18001D8E000` · **Publisher:** Tomorrow Corporation · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B18001D8E000` · **Publisher:** Tomorrow Corporation · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

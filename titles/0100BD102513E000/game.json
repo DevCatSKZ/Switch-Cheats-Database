@@ -4,6 +4,7 @@
  "publisher": "KEMCO",
  "released": "20251127",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D9A3DF366BF0AEA9",

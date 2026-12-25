@@ -4,6 +4,7 @@
  "publisher": "Rain",
  "released": "20171207",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6290D08CEB02EA4D",

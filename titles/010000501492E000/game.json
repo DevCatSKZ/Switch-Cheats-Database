@@ -4,6 +4,7 @@
  "publisher": "Ignatios Productions",
  "released": "20230420",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C8A261F5EF9CCB88",

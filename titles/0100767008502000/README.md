@@ -1,6 +1,6 @@
 # FANTASY HERO ～unsigned legacy～
 
-**Title ID:** `0100767008502000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100767008502000` · **Publisher:** ARC SYSTEM WORKS · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

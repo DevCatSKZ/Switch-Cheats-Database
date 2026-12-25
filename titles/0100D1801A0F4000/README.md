@@ -1,6 +1,6 @@
 # Risk of Rain Returns
 
-**Title ID:** `0100D1801A0F4000` · **Publisher:** Gearbox Publishing · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D1801A0F4000` · **Publisher:** Gearbox Publishing · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

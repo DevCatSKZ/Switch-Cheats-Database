@@ -1,6 +1,6 @@
 # Azure Reflections
 
-**Title ID:** `01006FB00990E000` · **Publisher:** Phoenixx · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006FB00990E000` · **Publisher:** Phoenixx · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

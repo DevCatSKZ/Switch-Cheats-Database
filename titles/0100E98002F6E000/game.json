@@ -4,6 +4,7 @@
  "publisher": "VooFoo Studios",
  "released": "20171123",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0BCB64748910A69D",

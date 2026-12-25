@@ -4,6 +4,7 @@
  "publisher": "COWCAT",
  "released": "20251202",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "21C5FE92E5EB5DC8",

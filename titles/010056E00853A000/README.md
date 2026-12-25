@@ -1,6 +1,6 @@
 # A Hat in Time
 
-**Title ID:** `010056E00853A000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010056E00853A000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

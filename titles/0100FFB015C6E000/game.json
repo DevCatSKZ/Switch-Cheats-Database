@@ -4,6 +4,7 @@
  "publisher": "Last Dimension",
  "released": "20210909",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "93EB061008CD762B",

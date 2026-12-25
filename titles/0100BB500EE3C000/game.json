@@ -4,6 +4,7 @@
  "publisher": "Oddworld Inhabitants",
  "released": "20200514",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7FD2ABDD308A998E",

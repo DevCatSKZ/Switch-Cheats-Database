@@ -1,6 +1,6 @@
 # Underling Uprising
 
-**Title ID:** `010057901E9E6000` · **Publisher:** Abylight · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010057901E9E6000` · **Publisher:** Abylight · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

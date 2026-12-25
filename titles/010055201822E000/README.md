@@ -1,6 +1,6 @@
 # Wylde Flowers
 
-**Title ID:** `010055201822E000` · **Publisher:** Studio Drydock · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010055201822E000` · **Publisher:** Studio Drydock · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

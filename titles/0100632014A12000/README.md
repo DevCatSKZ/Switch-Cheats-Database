@@ -1,6 +1,6 @@
 # Castle Heroes
 
-**Title ID:** `0100632014A12000` · **Publisher:** Piotr Skalski · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100632014A12000` · **Publisher:** Piotr Skalski · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

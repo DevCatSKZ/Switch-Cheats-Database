@@ -4,6 +4,7 @@
  "publisher": "ChubbyPixel",
  "released": "20190725",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "524AD3A220A14A47",

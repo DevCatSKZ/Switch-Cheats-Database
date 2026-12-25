@@ -4,6 +4,7 @@
  "publisher": "Majesco Entertainment",
  "released": "20201221",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1B51B1EFA08A4948",

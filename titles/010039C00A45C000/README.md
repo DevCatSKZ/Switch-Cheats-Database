@@ -1,6 +1,6 @@
 # Operation Hardcore
 
-**Title ID:** `010039C00A45C000` · **Publisher:** Cosmocat Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010039C00A45C000` · **Publisher:** Cosmocat Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

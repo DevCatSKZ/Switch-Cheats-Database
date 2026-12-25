@@ -1,6 +1,6 @@
 # The Alliance Alive HD Remastered
 
-**Title ID:** `01003CF00DCFA000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003CF00DCFA000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

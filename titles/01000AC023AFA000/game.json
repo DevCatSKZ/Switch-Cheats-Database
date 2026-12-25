@@ -4,6 +4,7 @@
  "publisher": "Outerloop Games",
  "released": "20260414",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D87978EDACBCE01D",

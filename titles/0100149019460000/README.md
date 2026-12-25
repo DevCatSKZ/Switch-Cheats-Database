@@ -1,6 +1,6 @@
 # Master Detective Archives: RAIN CODE
 
-**Title ID:** `0100149019460000` · **Publisher:** Spike Chunsoft US · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100149019460000` · **Publisher:** Spike Chunsoft US · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

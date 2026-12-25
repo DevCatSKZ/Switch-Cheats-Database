@@ -1,6 +1,6 @@
 # Akiba's Trip 2: Director's Cut (Asia)
 
-**Title ID:** `0100ACB01A1B2000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100ACB01A1B2000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

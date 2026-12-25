@@ -1,6 +1,6 @@
 # Nexomon: Extinction
 
-**Title ID:** `01005A5011A44000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005A5011A44000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

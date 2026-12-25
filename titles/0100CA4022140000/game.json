@@ -4,6 +4,7 @@
  "publisher": "The Naked Dev",
  "released": "20250818",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0B845F32035C523B",

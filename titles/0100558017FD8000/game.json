@@ -4,6 +4,7 @@
  "publisher": "neko.works",
  "released": "20220428",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FBD60E9240C3F26D",

@@ -4,6 +4,7 @@
  "publisher": "STUDIO EVIL",
  "released": "20200313",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "899A1B60B0B44747",

@@ -4,6 +4,7 @@
  "publisher": "Ennui Studio",
  "released": "20190222",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8EB5B7C66FC82A42",

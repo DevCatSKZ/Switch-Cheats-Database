@@ -4,6 +4,7 @@
  "publisher": "Pocketpair",
  "released": "20260305",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C9E29556249C3100",

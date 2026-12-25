@@ -1,6 +1,6 @@
 # Creature in the Well
 
-**Title ID:** `01007C600D778000` · **Publisher:** Flight School Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007C600D778000` · **Publisher:** Flight School Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

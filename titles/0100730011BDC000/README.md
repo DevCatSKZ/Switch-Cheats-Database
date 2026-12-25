@@ -1,6 +1,6 @@
 # Bakugan: Champions of Vestroia
 
-**Title ID:** `0100730011BDC000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100730011BDC000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

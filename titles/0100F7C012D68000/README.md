@@ -1,6 +1,6 @@
 # Juiced!
 
-**Title ID:** `0100F7C012D68000` · **Publisher:** TimothyvanderHoeven · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F7C012D68000` · **Publisher:** TimothyvanderHoeven · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

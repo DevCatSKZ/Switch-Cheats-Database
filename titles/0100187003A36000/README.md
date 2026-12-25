@@ -1,6 +1,6 @@
 # Pokémon™: Let’s Go, Eevee!
 
-**Title ID:** `0100187003A36000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100187003A36000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

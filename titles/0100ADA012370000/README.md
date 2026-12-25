@@ -1,6 +1,6 @@
 # Shantae Risky's Revenge - Director's Cut
 
-**Title ID:** `0100ADA012370000` · **Publisher:** WayForward · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100ADA012370000` · **Publisher:** WayForward · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Pine
 
-**Title ID:** `01002BA00D662000` · **Publisher:** Kongregate · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002BA00D662000` · **Publisher:** Kongregate · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

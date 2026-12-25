@@ -1,6 +1,6 @@
 # Märchen Forest
 
-**Title ID:** `01001B2012D5E000` · **Publisher:** Clouded Leopard Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001B2012D5E000` · **Publisher:** Clouded Leopard Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

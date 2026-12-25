@@ -1,6 +1,6 @@
 # Megabonk Smash
 
-**Title ID:** `01001DC026698000` · **Publisher:** Evc Studio · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001DC026698000` · **Publisher:** Evc Studio · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

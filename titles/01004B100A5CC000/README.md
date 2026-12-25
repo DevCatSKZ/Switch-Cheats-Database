@@ -1,6 +1,6 @@
 # Hob: The Definitive Edition
 
-**Title ID:** `01004B100A5CC000` · **Publisher:** Arc Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004B100A5CC000` · **Publisher:** Arc Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

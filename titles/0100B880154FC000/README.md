@@ -1,6 +1,6 @@
 # ペルソナ５ ザ・ロイヤル
 
-**Title ID:** `0100B880154FC000` · **Publisher:** アトラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100B880154FC000` · **Publisher:** アトラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

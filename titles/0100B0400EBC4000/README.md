@@ -1,6 +1,6 @@
 # Cris Tales
 
-**Title ID:** `0100B0400EBC4000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B0400EBC4000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

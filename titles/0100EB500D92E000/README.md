@@ -1,6 +1,6 @@
 # GROOVE COASTER WAI WAI PARTY!!!!
 
-**Title ID:** `0100EB500D92E000` · **Publisher:** TAITO · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB500D92E000` · **Publisher:** TAITO · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

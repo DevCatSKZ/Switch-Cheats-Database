@@ -1,6 +1,6 @@
 # West of Dead
 
-**Title ID:** `0100C2C00D74E000` · **Publisher:** Raw Fury · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C2C00D74E000` · **Publisher:** Raw Fury · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

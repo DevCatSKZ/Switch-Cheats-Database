@@ -1,6 +1,6 @@
 # This is Fine : Maximum Cope
 
-**Title ID:** `01000BA024B56000` · **Publisher:** Numskull Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000BA024B56000` · **Publisher:** Numskull Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

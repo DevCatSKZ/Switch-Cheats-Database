@@ -1,6 +1,6 @@
 # Whacking Hell!
 
-**Title ID:** `010041301F1A8000` · **Publisher:** Sanuk Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010041301F1A8000` · **Publisher:** Sanuk Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

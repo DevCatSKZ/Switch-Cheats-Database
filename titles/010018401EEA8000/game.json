@@ -4,6 +4,7 @@
  "publisher": "KIWIWALKS",
  "released": "20240829",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5E3F71147A485112",

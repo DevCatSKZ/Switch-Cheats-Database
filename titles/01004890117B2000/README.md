@@ -1,6 +1,6 @@
 # A Short Hike
 
-**Title ID:** `01004890117B2000` · **Publisher:** Whippoorwill · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004890117B2000` · **Publisher:** Whippoorwill · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

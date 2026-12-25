@@ -1,6 +1,6 @@
 # Stranded Deep
 
-**Title ID:** `01004F4014C62000` · **Publisher:** Beam Team · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004F4014C62000` · **Publisher:** Beam Team · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

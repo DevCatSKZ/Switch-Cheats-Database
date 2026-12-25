@@ -1,6 +1,6 @@
 # HYPERWIRED
 
-**Title ID:** `0100DC50271C4000` · **Publisher:** Beep · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100DC50271C4000` · **Publisher:** Beep · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

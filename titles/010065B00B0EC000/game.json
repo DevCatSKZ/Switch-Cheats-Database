@@ -4,6 +4,7 @@
  "publisher": "Super Mega Team",
  "released": "20180927",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C212C43CBCE55E4D",

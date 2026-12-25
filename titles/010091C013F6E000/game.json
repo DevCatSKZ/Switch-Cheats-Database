@@ -4,6 +4,7 @@
  "publisher": "Andrei Ivashentsev",
  "released": "20210708",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "87A8E5BB5C72FE72",

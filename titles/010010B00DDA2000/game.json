@@ -4,6 +4,7 @@
  "publisher": "Nodding Heads Games",
  "released": "20200818",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8A39E660F956BB00",

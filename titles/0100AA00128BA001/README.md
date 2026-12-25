@@ -1,6 +1,6 @@
 # Saviors of Sapphire Wings & Stranger of Sword City Revisited Update
 
-**Title ID:** `0100AA00128BA001` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA00128BA001` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Inexistence Rebirth
 
-**Title ID:** `010001D014348000` · **Publisher:** Clickteam · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010001D014348000` · **Publisher:** Clickteam · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

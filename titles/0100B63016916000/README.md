@@ -1,6 +1,6 @@
 # My Time at Sandrock
 
-**Title ID:** `0100B63016916000` · **Publisher:** PM Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B63016916000` · **Publisher:** PM Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

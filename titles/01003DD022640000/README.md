@@ -1,6 +1,6 @@
 # Harvest Moon®: Home Sweet Home Special Edition
 
-**Title ID:** `01003DD022640000` · **Publisher:** Natsume Inc. · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003DD022640000` · **Publisher:** Natsume Inc. · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

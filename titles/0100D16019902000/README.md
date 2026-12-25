@@ -1,6 +1,6 @@
 # OCTOPATH TRAVELER II Prologue Demo
 
-**Title ID:** `0100D16019902000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D16019902000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

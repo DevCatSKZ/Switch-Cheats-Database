@@ -1,6 +1,6 @@
 # Fin and the Ancient Mystery
 
-**Title ID:** `0100C8200E942000` · **Publisher:** Silesia Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C8200E942000` · **Publisher:** Silesia Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

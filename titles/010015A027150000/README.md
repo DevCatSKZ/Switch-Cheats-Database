@@ -1,6 +1,6 @@
 # Another Eden Begins Demo
 
-**Title ID:** `010015A027150000` · **Publisher:** WRIGHT FLYER STUDIOS · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010015A027150000` · **Publisher:** WRIGHT FLYER STUDIOS · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

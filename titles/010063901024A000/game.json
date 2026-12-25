@@ -4,6 +4,7 @@
  "publisher": "Blowfish Studios",
  "released": "20200929",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FA012B0E290E8E44",

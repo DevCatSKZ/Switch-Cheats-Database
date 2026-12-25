@@ -1,6 +1,6 @@
 # Lucah: Born of a Dream
 
-**Title ID:** `0100AAA00DD4C000` · **Publisher:** Syndicate Atomic · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100AAA00DD4C000` · **Publisher:** Syndicate Atomic · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

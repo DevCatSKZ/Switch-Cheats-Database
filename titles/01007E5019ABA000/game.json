@@ -4,6 +4,7 @@
  "publisher": "inkle",
  "released": "20231205",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EA2FF41CF2409984",

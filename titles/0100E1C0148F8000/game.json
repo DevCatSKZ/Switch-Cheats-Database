@@ -4,6 +4,7 @@
  "publisher": "Greylock Games Studio",
  "released": "20220721",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "77C053D779EE97F6",

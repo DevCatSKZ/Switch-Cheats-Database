@@ -4,6 +4,7 @@
  "publisher": "Gearbox Publishing",
  "released": "20190830",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "32FC35DF1C50E1F1",

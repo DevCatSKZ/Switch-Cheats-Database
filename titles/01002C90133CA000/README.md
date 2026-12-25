@@ -1,6 +1,6 @@
 # Pixel Game Maker Series The Witch and The 66 Mushrooms
 
-**Title ID:** `01002C90133CA000` · **Publisher:** Gotcha Gotcha Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002C90133CA000` · **Publisher:** Gotcha Gotcha Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Rusty Rabbit
 
-**Title ID:** `010073301FA34000` · **Publisher:** NetEase Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010073301FA34000` · **Publisher:** NetEase Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

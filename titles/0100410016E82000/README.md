@@ -1,6 +1,6 @@
 # No Place for Bravery
 
-**Title ID:** `0100410016E82000` · **Publisher:** Ysbryd Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100410016E82000` · **Publisher:** Ysbryd Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

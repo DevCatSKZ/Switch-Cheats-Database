@@ -1,6 +1,6 @@
 # SONIC FORCES™
 
-**Title ID:** `01001270012B6000` · **Publisher:** SEGA · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01001270012B6000` · **Publisher:** SEGA · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

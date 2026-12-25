@@ -1,6 +1,6 @@
 # Operation STEEL
 
-**Title ID:** `010077B01EB74000` · **Publisher:** RAWRLAB Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010077B01EB74000` · **Publisher:** RAWRLAB Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Johnny Turbo's Arcade: Two Crude Dudes
 
-**Title ID:** `010080D002CC6000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010080D002CC6000` · **Publisher:** Golem Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Feardemic",
  "released": "20220630",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A869308E69CF3308",

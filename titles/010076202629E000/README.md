@@ -1,6 +1,6 @@
 # Dragon Loop
 
-**Title ID:** `010076202629E000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010076202629E000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

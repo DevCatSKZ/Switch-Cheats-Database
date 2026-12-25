@@ -4,6 +4,7 @@
  "publisher": "BlitWorks",
  "released": "20171214",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6EE12E07E6151A74",

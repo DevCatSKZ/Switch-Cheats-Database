@@ -1,6 +1,6 @@
 # Baten Kaitos I & II HD Remaster
 
-**Title ID:** `0100C07018CA6000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C07018CA6000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

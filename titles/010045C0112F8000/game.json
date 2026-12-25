@@ -4,6 +4,7 @@
  "publisher": "Dogbyte Games",
  "released": "20210826",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5E8316D212D6D7BD",

@@ -4,6 +4,7 @@
  "publisher": "Daedalic Entertainment",
  "released": "20220504",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ECCA4788A949FA49",

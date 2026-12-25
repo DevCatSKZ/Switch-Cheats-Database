@@ -1,6 +1,6 @@
 # That Time I Got Reincarnated as a Slime ISEKAI Chronicles
 
-**Title ID:** `010078C01A3C0000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010078C01A3C0000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # The Ninja Warriors Once Again (ザ・ニンジャウォーリアーズ ワンスアゲイン)
 
-**Title ID:** `010036200CF6A000` · **Publisher:** タイトー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010036200CF6A000` · **Publisher:** タイトー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

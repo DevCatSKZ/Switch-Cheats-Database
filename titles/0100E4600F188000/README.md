@@ -1,6 +1,6 @@
 # Oliver's Adventures in the Fairyland
 
-**Title ID:** `0100E4600F188000` · **Publisher:** Victory Road · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4600F188000` · **Publisher:** Victory Road · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

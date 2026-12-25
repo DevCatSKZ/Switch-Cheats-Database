@@ -1,6 +1,6 @@
 # The Mummy Demastered
 
-**Title ID:** `0100496004194000` · **Publisher:** WayForward · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100496004194000` · **Publisher:** WayForward · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

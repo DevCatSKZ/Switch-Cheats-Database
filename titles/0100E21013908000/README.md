@@ -1,6 +1,6 @@
 # RWBY: Grimm Eclipse - Definitive Edition
 
-**Title ID:** `0100E21013908000` · **Publisher:** Aspyr · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E21013908000` · **Publisher:** Aspyr · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

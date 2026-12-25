@@ -1,6 +1,6 @@
 # Savant - Ascent REMIX
 
-**Title ID:** `0100229019E90000` · **Publisher:** D-pad Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100229019E90000` · **Publisher:** D-pad Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

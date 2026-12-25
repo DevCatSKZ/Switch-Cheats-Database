@@ -1,6 +1,6 @@
 # The Bridge Curse: Road to Salvation
 
-**Title ID:** `01006BD019A78000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006BD019A78000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

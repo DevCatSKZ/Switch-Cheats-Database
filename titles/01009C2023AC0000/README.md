@@ -1,6 +1,6 @@
 # Teenage Mutant Ninja Turtles: Tactical Takedown
 
-**Title ID:** `01009C2023AC0000` · **Publisher:** Strange Scaffold · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009C2023AC0000` · **Publisher:** Strange Scaffold · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

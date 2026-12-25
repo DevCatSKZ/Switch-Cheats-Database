@@ -4,6 +4,7 @@
  "publisher": "D3PUBLISHER",
  "released": "20210930",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A354BE6DD8D06F46",

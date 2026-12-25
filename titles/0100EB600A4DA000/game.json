@@ -4,6 +4,7 @@
  "publisher": "Hitcents",
  "released": "20180426",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A67D7D431B0ABA41",

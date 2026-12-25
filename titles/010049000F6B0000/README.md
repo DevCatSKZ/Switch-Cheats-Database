@@ -1,6 +1,6 @@
 # Hyperspace Delivery Service
 
-**Title ID:** `010049000F6B0000` · **Publisher:** Zotnip Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010049000F6B0000` · **Publisher:** Zotnip Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

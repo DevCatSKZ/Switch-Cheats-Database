@@ -1,6 +1,6 @@
 # Atelier Resleriana: The Red Alchemist & the White Guardian
 
-**Title ID:** `0100B4E020CE2000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100B4E020CE2000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

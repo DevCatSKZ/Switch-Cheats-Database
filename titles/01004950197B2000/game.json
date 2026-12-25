@@ -4,6 +4,7 @@
  "publisher": "Marvelous (XSEED)",
  "released": "20230425",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "501AC89610199626",

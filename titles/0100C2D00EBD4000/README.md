@@ -1,6 +1,6 @@
 # 목장이야기 다시 만난 미네랄 타운의 친구들
 
-**Title ID:** `0100C2D00EBD4000` · **Publisher:** SEGA · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100C2D00EBD4000` · **Publisher:** SEGA · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Dragon Quest X Offline
 
-**Title ID:** `0100E2E0152E4000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E2E0152E4000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

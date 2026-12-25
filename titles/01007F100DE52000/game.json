@@ -4,6 +4,7 @@
  "publisher": "QubicGames",
  "released": "20190517",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "469A52D777C7104D",

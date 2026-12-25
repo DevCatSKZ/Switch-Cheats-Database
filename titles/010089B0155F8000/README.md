@@ -1,6 +1,6 @@
 # SMASHING THE BATTLE GHOST SOUL
 
-**Title ID:** `010089B0155F8000` · **Publisher:** PLATINUMROCKET · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010089B0155F8000` · **Publisher:** PLATINUMROCKET · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

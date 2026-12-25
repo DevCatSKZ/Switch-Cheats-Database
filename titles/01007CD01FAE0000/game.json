@@ -4,6 +4,7 @@
  "publisher": "Spike Chunsoft",
  "released": "20240903",
  "regions": "AU/EU/HK/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C7108BF4BEFD8FC0",

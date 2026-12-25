@@ -1,6 +1,6 @@
 # Perky Little Things (Uncensored Cartridge Version)
 
-**Title ID:** `0100386014952000` · **Publisher:** Sometimes You
+**Console:** Nintendo Switch · **Title ID:** `0100386014952000` · **Publisher:** Sometimes You
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

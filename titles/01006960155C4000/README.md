@@ -1,6 +1,6 @@
 # Dawn of the Monsters
 
-**Title ID:** `01006960155C4000` · **Publisher:** WayForward · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006960155C4000` · **Publisher:** WayForward · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

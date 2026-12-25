@@ -4,6 +4,7 @@
  "publisher": "TimothyvanderHoeven",
  "released": "20201008",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7AF131133CEC43FB",

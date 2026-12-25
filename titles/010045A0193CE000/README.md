@@ -1,6 +1,6 @@
 # Monster Menu The Scavenger's Cookbook
 
-**Title ID:** `010045A0193CE000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010045A0193CE000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

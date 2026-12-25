@@ -4,6 +4,7 @@
  "publisher": "Cypronia",
  "released": "20201226",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "711F2270BA94194E",

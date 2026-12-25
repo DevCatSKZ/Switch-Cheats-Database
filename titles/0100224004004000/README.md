@@ -1,6 +1,6 @@
 # Slain: Back From Hell
 
-**Title ID:** `0100224004004000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100224004004000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

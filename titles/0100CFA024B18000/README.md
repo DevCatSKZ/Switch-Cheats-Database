@@ -1,6 +1,6 @@
 # THE GOOD OLD DAYS
 
-**Title ID:** `0100CFA024B18000` · **Publisher:** Aksys Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100CFA024B18000` · **Publisher:** Aksys Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

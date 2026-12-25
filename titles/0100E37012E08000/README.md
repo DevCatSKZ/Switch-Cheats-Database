@@ -1,6 +1,6 @@
 # Onion Force
 
-**Title ID:** `0100E37012E08000` · **Publisher:** Thalamus Digital · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E37012E08000` · **Publisher:** Thalamus Digital · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "PlaySide",
  "released": "20241002",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5CF3E96CD7395216",

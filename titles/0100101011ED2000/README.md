@@ -1,6 +1,6 @@
 # 진·여신전생3 NOCTURNE HD REMASTER
 
-**Title ID:** `0100101011ED2000` · **Publisher:** SEGA · **Region:** KR
+**Console:** Nintendo Switch · **Title ID:** `0100101011ED2000` · **Publisher:** SEGA · **Region:** KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

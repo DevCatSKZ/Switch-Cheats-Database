@@ -1,6 +1,6 @@
 # ZUMIMAN
 
-**Title ID:** `0100C0D019F74000` · **Publisher:** Akira Sugihara · **Region:** JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C0D019F74000` · **Publisher:** Akira Sugihara · **Region:** JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

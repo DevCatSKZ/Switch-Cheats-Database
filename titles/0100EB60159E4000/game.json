@@ -4,6 +4,7 @@
  "publisher": "Aeternum Game Studios",
  "released": "20221104",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7B0A450883BA2321",

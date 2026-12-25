@@ -1,6 +1,6 @@
 # Realm of Ink
 
-**Title ID:** `0100DE3026A54000` · **Publisher:** 4Divinity · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DE3026A54000` · **Publisher:** 4Divinity · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

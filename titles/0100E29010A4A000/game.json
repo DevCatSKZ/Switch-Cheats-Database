@@ -4,6 +4,7 @@
  "publisher": "Zodiac Interactive",
  "released": "20200326",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BC8DF755D071CB48",

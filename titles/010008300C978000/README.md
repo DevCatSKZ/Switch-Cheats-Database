@@ -1,6 +1,6 @@
 # Arcade Archives IMAGE FIGHT
 
-**Title ID:** `010008300C978000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010008300C978000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

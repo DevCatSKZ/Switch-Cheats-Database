@@ -1,6 +1,6 @@
 # Bramble: The Mountain King
 
-**Title ID:** `0100E87017D0E000` · **Publisher:** Max Ent Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E87017D0E000` · **Publisher:** Max Ent Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

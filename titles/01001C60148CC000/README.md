@@ -1,6 +1,6 @@
 # Dragon Star Varnir
 
-**Title ID:** `01001C60148CC000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01001C60148CC000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

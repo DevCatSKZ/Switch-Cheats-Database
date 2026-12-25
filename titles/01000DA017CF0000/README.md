@@ -1,6 +1,6 @@
 # Fate/Samurai Remnant
 
-**Title ID:** `01000DA017CF0000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01000DA017CF0000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

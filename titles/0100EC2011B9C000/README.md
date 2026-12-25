@@ -1,6 +1,6 @@
 # Star Horizon
 
-**Title ID:** `0100EC2011B9C000` · **Publisher:** No Gravity Games · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100EC2011B9C000` · **Publisher:** No Gravity Games · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Retroware",
  "released": "20251120",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6B21A39BB43DA66B",

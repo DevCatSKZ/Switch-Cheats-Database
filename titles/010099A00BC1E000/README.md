@@ -1,6 +1,6 @@
 # resident evil 4
 
-**Title ID:** `010099A00BC1E000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010099A00BC1E000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "The Game Bakers",
  "released": "20180111",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "83FB796D7B625E42",

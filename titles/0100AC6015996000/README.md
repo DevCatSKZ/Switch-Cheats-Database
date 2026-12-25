@@ -1,6 +1,6 @@
 # Fight of Animals: Arena
 
-**Title ID:** `0100AC6015996000` · **Publisher:** JUSTDAN · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AC6015996000` · **Publisher:** JUSTDAN · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

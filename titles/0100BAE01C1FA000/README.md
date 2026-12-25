@@ -1,6 +1,6 @@
 # Aquarium Land
 
-**Title ID:** `0100BAE01C1FA000` · **Publisher:** QubicGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BAE01C1FA000` · **Publisher:** QubicGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

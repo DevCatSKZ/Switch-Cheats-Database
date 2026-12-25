@@ -1,6 +1,6 @@
 # Dark Devotion
 
-**Title ID:** `010083A00BF6C000` · **Publisher:** The Arcade Crew · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010083A00BF6C000` · **Publisher:** The Arcade Crew · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

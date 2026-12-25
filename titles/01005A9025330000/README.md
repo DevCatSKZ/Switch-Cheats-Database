@@ -1,6 +1,6 @@
 # HELL BLOOD: INFERNO RETRO SHOOTER
 
-**Title ID:** `01005A9025330000` · **Publisher:** Vitalii Kaminskyi · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005A9025330000` · **Publisher:** Vitalii Kaminskyi · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

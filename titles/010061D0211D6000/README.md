@@ -1,6 +1,6 @@
 # METAL SUITS: Counter-attack
 
-**Title ID:** `010061D0211D6000` · **Publisher:** Eggtart · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010061D0211D6000` · **Publisher:** Eggtart · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

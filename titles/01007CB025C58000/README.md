@@ -1,6 +1,6 @@
 # Volcano Princess
 
-**Title ID:** `01007CB025C58000` · **Publisher:** Colorful Palette · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007CB025C58000` · **Publisher:** Colorful Palette · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

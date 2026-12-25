@@ -1,6 +1,6 @@
 # Blood will be Spilled
 
-**Title ID:** `0100E060102AA000` · **Publisher:** Attu Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E060102AA000` · **Publisher:** Attu Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

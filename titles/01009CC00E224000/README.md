@@ -1,6 +1,6 @@
 # Blade II - The Return Of Evil
 
-**Title ID:** `01009CC00E224000` · **Publisher:** NEXUS · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009CC00E224000` · **Publisher:** NEXUS · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

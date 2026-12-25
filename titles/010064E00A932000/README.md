@@ -1,6 +1,6 @@
 # Trine 2: Complete Story
 
-**Title ID:** `010064E00A932000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010064E00A932000` · **Publisher:** Frozenbyte · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

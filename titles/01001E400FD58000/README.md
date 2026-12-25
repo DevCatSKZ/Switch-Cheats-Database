@@ -1,6 +1,6 @@
 # Cooking Simulator
 
-**Title ID:** `01001E400FD58000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001E400FD58000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # ACA NeoGeo: Samurai Shodown V Special
 
-**Title ID:** `010049F00AFE8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010049F00AFE8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Arcade Archives Atomic Robo-Kid
 
-**Title ID:** `0100426001DE4000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100426001DE4000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

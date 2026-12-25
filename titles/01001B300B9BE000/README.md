@@ -1,6 +1,6 @@
 # Diablo III: Eternal Collection
 
-**Title ID:** `01001B300B9BE000` · **Publisher:** Blizzard Entertainment · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001B300B9BE000` · **Publisher:** Blizzard Entertainment · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

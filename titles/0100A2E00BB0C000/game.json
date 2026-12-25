@@ -4,6 +4,7 @@
  "publisher": "Cleaversoft",
  "released": "20191203",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0C2192B8DDC2DD48",

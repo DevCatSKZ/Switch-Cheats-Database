@@ -1,6 +1,6 @@
 # Robotech: The Macross Saga HD Edition
 
-**Title ID:** `010060B0129CC000` · **Publisher:** GPC Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010060B0129CC000` · **Publisher:** GPC Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

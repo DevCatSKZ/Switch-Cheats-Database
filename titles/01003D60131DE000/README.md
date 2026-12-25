@@ -1,6 +1,6 @@
 # 迷宮伝説
 
-**Title ID:** `01003D60131DE000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01003D60131DE000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

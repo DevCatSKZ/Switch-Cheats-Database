@@ -1,6 +1,6 @@
 # Shing!
 
-**Title ID:** `01007C200FC64000` · **Publisher:** We Dig Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007C200FC64000` · **Publisher:** We Dig Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

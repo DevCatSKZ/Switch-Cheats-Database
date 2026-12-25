@@ -4,6 +4,7 @@
  "publisher": "Sanuk Games",
  "released": "20240627",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B66E88F1D2A38B3E",

@@ -1,6 +1,6 @@
 # FINAL FORMATION
 
-**Title ID:** `0100E2F020C1C000` · **Publisher:** City Connection · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E2F020C1C000` · **Publisher:** City Connection · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

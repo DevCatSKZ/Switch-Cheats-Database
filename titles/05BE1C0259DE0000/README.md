@@ -1,6 +1,6 @@
 # Grand Theft Auto: Vice City Native Port
 
-**Title ID:** `05BE1C0259DE0000` · **Publisher:** Rockstar Games (fan port) · **Region:** Homebrew
+**Console:** Nintendo Switch · **Title ID:** `05BE1C0259DE0000` · **Publisher:** Rockstar Games (fan port) · **Region:** Homebrew
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 牧場物語 再会のミネラルタウン
 
-**Title ID:** `01001D900D9AC000` · **Publisher:** マーベラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01001D900D9AC000` · **Publisher:** マーベラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

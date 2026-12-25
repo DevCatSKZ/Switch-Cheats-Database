@@ -1,6 +1,6 @@
 # アリス・ギア・アイギスCS ～コンチェルト オブ シミュラトリックス～
 
-**Title ID:** `0100685015A1A000` · **Publisher:** MAGES. · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100685015A1A000` · **Publisher:** MAGES. · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

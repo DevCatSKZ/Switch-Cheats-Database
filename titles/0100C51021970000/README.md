@@ -1,6 +1,6 @@
 # Guns of Fury
 
-**Title ID:** `0100C51021970000` · **Publisher:** Gelato Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C51021970000` · **Publisher:** Gelato Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

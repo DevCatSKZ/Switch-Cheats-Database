@@ -1,6 +1,6 @@
 # 슈퍼로봇대전 T
 
-**Title ID:** `01006C900CC60000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01006C900CC60000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

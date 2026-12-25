@@ -1,6 +1,6 @@
 # Arcade Archives SENJYO
 
-**Title ID:** `0100BF8019FEC000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BF8019FEC000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

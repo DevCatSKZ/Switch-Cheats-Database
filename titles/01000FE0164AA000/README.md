@@ -1,6 +1,6 @@
 # Maximus 2
 
-**Title ID:** `01000FE0164AA000` · **Publisher:** Four Fats · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01000FE0164AA000` · **Publisher:** Four Fats · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 진･여신전생5
 
-**Title ID:** `0100FB70133C0000` · **Publisher:** SEGA · **Region:** KR
+**Console:** Nintendo Switch · **Title ID:** `0100FB70133C0000` · **Publisher:** SEGA · **Region:** KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

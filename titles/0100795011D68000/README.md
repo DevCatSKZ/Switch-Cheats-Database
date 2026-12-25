@@ -1,6 +1,6 @@
 # Space Robinson
 
-**Title ID:** `0100795011D68000` · **Publisher:** Crytivo · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100795011D68000` · **Publisher:** Crytivo · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Hidden Trap",
  "released": "20240924",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "89AB3E24978F2543",

@@ -1,6 +1,6 @@
 # Shinobi Blade
 
-**Title ID:** `0100006013A4A000` · **Publisher:** Max Interactive Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100006013A4A000` · **Publisher:** Max Interactive Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Phantom Trigger
 
-**Title ID:** `0100C31005A50000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C31005A50000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

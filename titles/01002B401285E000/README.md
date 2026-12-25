@@ -1,6 +1,6 @@
 # Asterix & Obelix: Slap them All!
 
-**Title ID:** `01002B401285E000` · **Publisher:** Microids · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002B401285E000` · **Publisher:** Microids · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

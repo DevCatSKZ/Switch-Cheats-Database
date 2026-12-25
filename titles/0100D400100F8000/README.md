@@ -1,6 +1,6 @@
 # Tonight We Riot
 
-**Title ID:** `0100D400100F8000` · **Publisher:** Means Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D400100F8000` · **Publisher:** Means Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

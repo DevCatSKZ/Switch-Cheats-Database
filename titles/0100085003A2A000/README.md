@@ -1,6 +1,6 @@
 # Cartoon Network: Battle Crashers
 
-**Title ID:** `0100085003A2A000` · **Publisher:** Game Mill · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100085003A2A000` · **Publisher:** Game Mill · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

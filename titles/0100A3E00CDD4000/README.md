@@ -1,6 +1,6 @@
 # Alien Hominid Invasion
 
-**Title ID:** `0100A3E00CDD4000` · **Publisher:** The Behemoth · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A3E00CDD4000` · **Publisher:** The Behemoth · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

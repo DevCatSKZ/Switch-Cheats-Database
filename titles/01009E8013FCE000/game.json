@@ -4,6 +4,7 @@
  "publisher": "Orube Game Studio",
  "released": "20210419",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "53B9D027023E4D44",

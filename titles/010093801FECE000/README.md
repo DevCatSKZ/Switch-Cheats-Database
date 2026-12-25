@@ -1,6 +1,6 @@
 # Night Slashers: Remake
 
-**Title ID:** `010093801FECE000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010093801FECE000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

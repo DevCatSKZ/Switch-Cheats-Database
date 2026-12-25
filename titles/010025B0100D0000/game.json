@@ -4,6 +4,7 @@
  "publisher": "Sidebar Games",
  "released": "20221223",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "54274C14E7A05FAE",

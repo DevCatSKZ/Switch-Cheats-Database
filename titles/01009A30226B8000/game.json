@@ -4,6 +4,7 @@
  "publisher": "Moulin aux Bulles",
  "released": "20260508",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3A26B2CB66038C18",

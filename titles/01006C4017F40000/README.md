@@ -1,6 +1,6 @@
 # Eastern Exorcist
 
-**Title ID:** `01006C4017F40000` · **Publisher:** BILIBILI HK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006C4017F40000` · **Publisher:** BILIBILI HK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

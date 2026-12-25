@@ -4,6 +4,7 @@
  "publisher": "コーエーテクモゲームス",
  "released": "20230928",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "B3F271EF130A5338",

@@ -4,6 +4,7 @@
  "publisher": "Bliss Brain",
  "released": "20210528",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FF72D70018425549",

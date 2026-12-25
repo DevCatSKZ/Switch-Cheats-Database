@@ -1,6 +1,6 @@
 # Mario + Rabbids Kingdom Battle
 
-**Title ID:** `010067300059A000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010067300059A000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

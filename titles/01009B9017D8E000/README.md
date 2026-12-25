@@ -1,6 +1,6 @@
 # Pascal's Wager: Definitive Edition
 
-**Title ID:** `01009B9017D8E000` · **Publisher:** Yooreka Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009B9017D8E000` · **Publisher:** Yooreka Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

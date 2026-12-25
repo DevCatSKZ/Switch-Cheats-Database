@@ -1,6 +1,6 @@
 # Lone Fungus
 
-**Title ID:** `0100B490203C4000` · **Publisher:** Clickteam · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B490203C4000` · **Publisher:** Clickteam · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

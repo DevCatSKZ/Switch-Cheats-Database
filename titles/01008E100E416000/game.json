@@ -4,6 +4,7 @@
  "publisher": "Nightdive Studios",
  "released": "20220210",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B5F1F98B1822FE7F",

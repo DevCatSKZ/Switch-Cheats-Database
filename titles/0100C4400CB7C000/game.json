@@ -4,6 +4,7 @@
  "publisher": "セガ",
  "released": "20190314",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "80B750F7AB6A6D9B",

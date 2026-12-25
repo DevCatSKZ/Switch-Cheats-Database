@@ -1,6 +1,6 @@
 # ACA NEOGEO THE KING OF FIGHTERS '94
 
-**Title ID:** `0100EB2001DCC000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB2001DCC000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

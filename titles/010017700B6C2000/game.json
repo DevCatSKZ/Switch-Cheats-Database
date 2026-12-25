@@ -4,6 +4,7 @@
  "publisher": "Playful",
  "released": "20191108",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "14872049185C584C",

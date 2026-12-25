@@ -4,6 +4,7 @@
  "publisher": "Borealys Games",
  "released": "20190129",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DE32B7731B63FE48",

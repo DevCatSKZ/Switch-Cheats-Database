@@ -1,6 +1,6 @@
 # Tales of Shinobi Fantasy Magic Anime World Fight RPG Simulator
 
-**Title ID:** `0100C19019520000` · **Publisher:** Erlano · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C19019520000` · **Publisher:** Erlano · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

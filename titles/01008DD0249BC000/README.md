@@ -1,6 +1,6 @@
 # Neon Inferno
 
-**Title ID:** `01008DD0249BC000` · **Publisher:** Retroware · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008DD0249BC000` · **Publisher:** Retroware · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

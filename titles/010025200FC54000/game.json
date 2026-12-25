@@ -4,6 +4,7 @@
  "publisher": "Sprakelsoft",
  "released": "20191226",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "98F36C45C6C78AB6",

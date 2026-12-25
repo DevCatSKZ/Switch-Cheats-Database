@@ -4,6 +4,7 @@
  "publisher": "わくわくゲームズ",
  "released": "20200917",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "541EC1D423BC2D40",

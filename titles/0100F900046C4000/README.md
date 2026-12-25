@@ -1,6 +1,6 @@
 # Mercenary Kings: Reloaded Edition
 
-**Title ID:** `0100F900046C4000` · **Publisher:** Tribute Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F900046C4000` · **Publisher:** Tribute Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

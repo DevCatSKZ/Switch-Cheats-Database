@@ -1,6 +1,6 @@
 # Escape from Chernobyl
 
-**Title ID:** `0100FEF00F0AA000` · **Publisher:** Atypical Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FEF00F0AA000` · **Publisher:** Atypical Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

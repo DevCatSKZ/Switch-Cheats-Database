@@ -4,6 +4,7 @@
  "publisher": "GungHo America",
  "released": "20250919",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8963A531FA7F27A5",

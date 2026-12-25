@@ -1,6 +1,6 @@
 # Sailing Era
 
-**Title ID:** `010037D017F3C000` · **Publisher:** BILIBILI HK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010037D017F3C000` · **Publisher:** BILIBILI HK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

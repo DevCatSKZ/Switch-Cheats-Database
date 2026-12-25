@@ -4,6 +4,7 @@
  "publisher": "Crazy Viking",
  "released": "20171005",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A2AD2E750B402FAC",

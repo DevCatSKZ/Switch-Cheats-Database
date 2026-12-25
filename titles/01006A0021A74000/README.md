@@ -1,6 +1,6 @@
 # West Escape
 
-**Title ID:** `01006A0021A74000` · **Publisher:** QubicGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006A0021A74000` · **Publisher:** QubicGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

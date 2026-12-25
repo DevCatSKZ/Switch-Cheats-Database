@@ -4,6 +4,7 @@
  "publisher": "BoomHits",
  "released": "20210402",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AD575E1C5D3E414B",

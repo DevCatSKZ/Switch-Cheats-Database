@@ -1,6 +1,6 @@
 # The TakeOver
 
-**Title ID:** `0100CAE01021A000` · **Publisher:** Antonios Pelekanos · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100CAE01021A000` · **Publisher:** Antonios Pelekanos · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "DMM GAMES",
  "released": "20210428",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "19C0219A57C5E241",

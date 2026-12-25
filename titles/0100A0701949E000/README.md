@@ -1,6 +1,6 @@
 # Jitsu Squad
 
-**Title ID:** `0100A0701949E000` · **Publisher:** ININ Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A0701949E000` · **Publisher:** ININ Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

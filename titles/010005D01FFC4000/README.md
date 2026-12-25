@@ -1,6 +1,6 @@
 # LAPIN
 
-**Title ID:** `010005D01FFC4000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010005D01FFC4000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Bloons TD 5
 
-**Title ID:** `0100B8400A1C6000` · **Publisher:** Ninja Kiwi · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B8400A1C6000` · **Publisher:** Ninja Kiwi · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Neopopcorn",
  "released": "20200219",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0A555073F1F52645",

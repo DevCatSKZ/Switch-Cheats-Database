@@ -1,6 +1,6 @@
 # Tetris® Effect: Connected
 
-**Title ID:** `0100DE501433A000` · **Publisher:** Enhance · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DE501433A000` · **Publisher:** Enhance · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

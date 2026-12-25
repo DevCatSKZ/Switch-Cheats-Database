@@ -1,6 +1,6 @@
 # Earthfall: Alien Horde
 
-**Title ID:** `0100DFC00E472000` · **Publisher:** Nimble · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DFC00E472000` · **Publisher:** Nimble · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

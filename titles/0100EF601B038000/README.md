@@ -1,6 +1,6 @@
 # Drova
 
-**Title ID:** `0100EF601B038000` · **Publisher:** Deck 13 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EF601B038000` · **Publisher:** Deck 13 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

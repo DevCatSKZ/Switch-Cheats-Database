@@ -1,6 +1,6 @@
 # Graveyard Keeper 2
 
-**Title ID:** `0100005027A18000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100005027A18000` · **Publisher:** tinyBuild Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

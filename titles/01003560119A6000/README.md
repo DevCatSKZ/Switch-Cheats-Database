@@ -1,6 +1,6 @@
 # Mini Motor Racing X
 
-**Title ID:** `01003560119A6000` · **Publisher:** NextGen Reality · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003560119A6000` · **Publisher:** NextGen Reality · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

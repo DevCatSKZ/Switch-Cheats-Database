@@ -1,6 +1,6 @@
 # Outpost Delta
 
-**Title ID:** `0100CCF00F5BC000` · **Publisher:** Hidden Achievement · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CCF00F5BC000` · **Publisher:** Hidden Achievement · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

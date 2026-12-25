@@ -1,6 +1,6 @@
 # Megadimension Neptunia VII
 
-**Title ID:** `010006F011220000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010006F011220000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

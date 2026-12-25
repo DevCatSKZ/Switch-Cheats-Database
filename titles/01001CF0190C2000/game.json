@@ -4,6 +4,7 @@
  "publisher": "MERIDIEM GAMES",
  "released": "20221027",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4C6727375D877B90",

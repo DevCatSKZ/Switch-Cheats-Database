@@ -1,6 +1,6 @@
 # Green Hell
 
-**Title ID:** `0100453012FEA000` · **Publisher:** Forever Entertainment · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100453012FEA000` · **Publisher:** Forever Entertainment · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

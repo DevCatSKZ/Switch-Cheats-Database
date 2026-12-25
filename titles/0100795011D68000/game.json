@@ -4,6 +4,7 @@
  "publisher": "Crytivo",
  "released": "20200910",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2BDBDEED272BB826",

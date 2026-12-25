@@ -1,6 +1,6 @@
 # NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS
 
-**Title ID:** `0100D2D0190A4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100D2D0190A4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

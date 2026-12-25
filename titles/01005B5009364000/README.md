@@ -1,6 +1,6 @@
 # Xeodrifter
 
-**Title ID:** `01005B5009364000` · **Publisher:** Atooi · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005B5009364000` · **Publisher:** Atooi · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

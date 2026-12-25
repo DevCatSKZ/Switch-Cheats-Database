@@ -1,6 +1,6 @@
 # Wings of Endless
 
-**Title ID:** `010018B022CCC000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010018B022CCC000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

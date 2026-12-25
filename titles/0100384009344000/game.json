@@ -4,6 +4,7 @@
  "publisher": "Eclipse Games",
  "released": "20180302",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F8C08AD2CDA26A46",

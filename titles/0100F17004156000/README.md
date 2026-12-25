@@ -1,6 +1,6 @@
 # Retro City Rampage DX
 
-**Title ID:** `0100F17004156000` · **Publisher:** Vblank Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F17004156000` · **Publisher:** Vblank Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

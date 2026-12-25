@@ -1,6 +1,6 @@
 # Skellboy
 
-**Title ID:** `01008CA00CF34000` · **Publisher:** Fabraz · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008CA00CF34000` · **Publisher:** Fabraz · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

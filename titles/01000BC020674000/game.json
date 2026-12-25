@@ -4,6 +4,7 @@
  "publisher": "Winking",
  "released": "20260520",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D4194F5E7394E499",

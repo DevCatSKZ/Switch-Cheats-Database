@@ -4,6 +4,7 @@
  "publisher": "Dead Mage",
  "released": "20190403",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E03782D850353F40",

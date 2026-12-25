@@ -4,6 +4,7 @@
  "publisher": "Ankama Games",
  "released": "20240521",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D292CFAE2F8B7F37",

@@ -1,6 +1,6 @@
 # ILA: A Frosty Glide
 
-**Title ID:** `010013E0230B6000` · **Publisher:** First Break Labs · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010013E0230B6000` · **Publisher:** First Break Labs · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

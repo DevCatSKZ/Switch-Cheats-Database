@@ -1,6 +1,6 @@
 # Shikhondo - Soul Eater
 
-**Title ID:** `010061400A990000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010061400A990000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

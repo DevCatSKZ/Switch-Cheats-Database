@@ -1,6 +1,6 @@
 # Ariana and the Elder Codex
 
-**Title ID:** `0100A09025938000` · **Publisher:** Idea Factory · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100A09025938000` · **Publisher:** Idea Factory · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

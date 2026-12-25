@@ -1,6 +1,6 @@
 # ルーンファクトリー４スペシャル
 
-**Title ID:** `010027100C79A000` · **Publisher:** マーベラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010027100C79A000` · **Publisher:** マーベラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

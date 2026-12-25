@@ -1,6 +1,6 @@
 # Koa and the Five Pirates of Mara
 
-**Title ID:** `0100C57019BA2000` · **Publisher:** CHIBIG · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C57019BA2000` · **Publisher:** CHIBIG · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

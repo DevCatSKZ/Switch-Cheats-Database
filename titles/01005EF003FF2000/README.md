@@ -1,6 +1,6 @@
 # Kingdom Two Crowns
 
-**Title ID:** `01005EF003FF2000` · **Publisher:** Raw Fury · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005EF003FF2000` · **Publisher:** Raw Fury · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

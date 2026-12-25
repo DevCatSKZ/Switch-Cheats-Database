@@ -4,6 +4,7 @@
  "publisher": "sugar star",
  "released": "20231223",
  "regions": "HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D836C194066412AE",

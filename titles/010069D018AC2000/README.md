@@ -1,6 +1,6 @@
 # HunterX
 
-**Title ID:** `010069D018AC2000` · **Publisher:** ORANGE POPCORN · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010069D018AC2000` · **Publisher:** ORANGE POPCORN · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

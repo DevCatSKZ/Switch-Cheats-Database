@@ -1,6 +1,6 @@
 # LA MULANA 1
 
-**Title ID:** `0100E5D00F4AE001` · **Publisher:** NIS America, Inc. · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100E5D00F4AE001` · **Publisher:** NIS America, Inc. · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

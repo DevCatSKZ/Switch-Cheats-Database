@@ -1,6 +1,6 @@
 # TY the Tasmanian Tiger® 2: Bush Rescue™ HD
 
-**Title ID:** `0100BC701417A000` · **Publisher:** Krome Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BC701417A000` · **Publisher:** Krome Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

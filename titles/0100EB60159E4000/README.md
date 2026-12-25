@@ -1,6 +1,6 @@
 # Aeterna Noctis
 
-**Title ID:** `0100EB60159E4000` · **Publisher:** Aeternum Game Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB60159E4000` · **Publisher:** Aeternum Game Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

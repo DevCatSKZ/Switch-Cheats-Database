@@ -1,6 +1,6 @@
 # Shadowrun: Hong Kong - Extended Edition
 
-**Title ID:** `0100C610154CA000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C610154CA000` · **Publisher:** ParadoxInteractive · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

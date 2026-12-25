@@ -1,6 +1,6 @@
 # Valkyria Chronicles 4
 
-**Title ID:** `01005C600AC68000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005C600AC68000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

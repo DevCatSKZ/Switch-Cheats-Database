@@ -4,6 +4,7 @@
  "publisher": "Arcade Distillery",
  "released": "20201203",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B4889E2FACBA7E5C",

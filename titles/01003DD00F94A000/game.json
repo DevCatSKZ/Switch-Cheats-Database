@@ -4,6 +4,7 @@
  "publisher": "BEEP",
  "released": "20210225",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "6743A37FCE1E9BE4",

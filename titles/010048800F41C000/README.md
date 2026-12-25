@@ -1,6 +1,6 @@
 # One Step From Eden
 
-**Title ID:** `010048800F41C000` · **Publisher:** Humble Games . · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010048800F41C000` · **Publisher:** Humble Games . · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

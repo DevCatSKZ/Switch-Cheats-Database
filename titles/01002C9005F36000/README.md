@@ -1,6 +1,6 @@
 # Youtubers Life OMG Edition
 
-**Title ID:** `01002C9005F36000` · **Publisher:** U-PLAY Online · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002C9005F36000` · **Publisher:** U-PLAY Online · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

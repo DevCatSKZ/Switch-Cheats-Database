@@ -1,6 +1,6 @@
 # Vortex Attack EX
 
-**Title ID:** `010018400E4FC000` · **Publisher:** KaleidoGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010018400E4FC000` · **Publisher:** KaleidoGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

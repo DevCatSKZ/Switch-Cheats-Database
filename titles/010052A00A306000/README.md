@@ -1,6 +1,6 @@
 # ACA NeoGeo: Ninja Combat
 
-**Title ID:** `010052A00A306000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010052A00A306000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

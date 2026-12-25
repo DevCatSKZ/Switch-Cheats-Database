@@ -1,6 +1,6 @@
 # Koumajou Remilia Ⅱ: Stranger's Requiem
 
-**Title ID:** `010037601CE4C000` · **Publisher:** CFK · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010037601CE4C000` · **Publisher:** CFK · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

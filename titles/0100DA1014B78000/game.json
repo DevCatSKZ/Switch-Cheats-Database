@@ -4,6 +4,7 @@
  "publisher": "AwekTeam",
  "released": "20220908",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "095B0D3F9B1FBD3E",

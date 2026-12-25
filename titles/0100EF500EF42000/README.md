@@ -1,6 +1,6 @@
 # Jack Axe
 
-**Title ID:** `0100EF500EF42000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EF500EF42000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

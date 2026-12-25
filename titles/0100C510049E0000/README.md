@@ -1,6 +1,6 @@
 # Penny-Punching Princess
 
-**Title ID:** `0100C510049E0000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C510049E0000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

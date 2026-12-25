@@ -4,6 +4,7 @@
  "publisher": "Dotemu",
  "released": null,
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "D2B0D0B0A6045847",

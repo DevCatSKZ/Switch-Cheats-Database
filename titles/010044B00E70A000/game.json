@@ -4,6 +4,7 @@
  "publisher": "Big Blue Bubble",
  "released": "20201013",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FBAF2DBE9F2F6546",

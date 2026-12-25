@@ -1,6 +1,6 @@
 # Moonstone Island
 
-**Title ID:** `010069B01B18E000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010069B01B18E000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

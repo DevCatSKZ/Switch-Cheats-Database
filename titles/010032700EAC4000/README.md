@@ -1,6 +1,6 @@
 # WarriOrb
 
-**Title ID:** `010032700EAC4000` · **Publisher:** Not Yet · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010032700EAC4000` · **Publisher:** Not Yet · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

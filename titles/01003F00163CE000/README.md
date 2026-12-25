@@ -1,6 +1,6 @@
 # Batman: Arkham City
 
-**Title ID:** `01003F00163CE000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003F00163CE000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "QUByte Interactive",
  "released": "20200825",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "622DD70E54D2084A",

@@ -1,6 +1,6 @@
 # DORAEMON STORY OF SEASONS: Friends of the Great Kingdom
 
-**Title ID:** `01008EE0177A8000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008EE0177A8000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

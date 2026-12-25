@@ -1,6 +1,6 @@
 # Attack of the Karens
 
-**Title ID:** `01008AF01E2C6000` · **Publisher:** Flynns Arcade · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008AF01E2C6000` · **Publisher:** Flynns Arcade · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

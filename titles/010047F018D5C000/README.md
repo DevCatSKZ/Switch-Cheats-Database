@@ -1,6 +1,6 @@
 # The Library of Babel
 
-**Title ID:** `010047F018D5C000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010047F018D5C000` · **Publisher:** Neon Doctrine · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

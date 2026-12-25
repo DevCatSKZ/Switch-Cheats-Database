@@ -1,6 +1,6 @@
 # Gunbrick: Reloaded
 
-**Title ID:** `01008DF00B78E000` · **Publisher:** Nitrome · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008DF00B78E000` · **Publisher:** Nitrome · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

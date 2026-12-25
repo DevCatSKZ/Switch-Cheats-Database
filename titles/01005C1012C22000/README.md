@@ -1,6 +1,6 @@
 # Jet Set Knights
 
-**Title ID:** `01005C1012C22000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005C1012C22000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

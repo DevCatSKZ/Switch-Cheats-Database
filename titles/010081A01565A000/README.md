@@ -1,6 +1,6 @@
 # パックマンワールド リ・パック
 
-**Title ID:** `010081A01565A000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010081A01565A000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

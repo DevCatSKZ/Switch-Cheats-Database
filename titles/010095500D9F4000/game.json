@@ -4,6 +4,7 @@
  "publisher": "2 Zombie Games",
  "released": "20190712",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "672682D615771C45",

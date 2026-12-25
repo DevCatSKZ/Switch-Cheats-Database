@@ -4,6 +4,7 @@
  "publisher": "Nightdive Studios",
  "released": "20190318",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "526E5262CFF9ABA4",

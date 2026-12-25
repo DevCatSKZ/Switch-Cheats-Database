@@ -4,6 +4,7 @@
  "publisher": "ESTACION PI",
  "released": "20191121",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "52B45AB71E411B4D",

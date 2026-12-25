@@ -1,6 +1,6 @@
 # Revita
 
-**Title ID:** `010063E014AFC000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010063E014AFC000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

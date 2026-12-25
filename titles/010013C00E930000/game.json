@@ -4,6 +4,7 @@
  "publisher": "Team Cherry",
  "released": "20250904",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "965EAB9CEB8EB867",

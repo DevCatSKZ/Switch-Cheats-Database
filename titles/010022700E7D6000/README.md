@@ -1,6 +1,6 @@
 # FAR: Lone Sails
 
-**Title ID:** `010022700E7D6000` · **Publisher:** Assemble Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010022700E7D6000` · **Publisher:** Assemble Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

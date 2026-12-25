@@ -1,6 +1,6 @@
 # Shin chan: Shiro and the Coal Town
 
-**Title ID:** `010049901D704000` · **Publisher:** neos · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010049901D704000` · **Publisher:** neos · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

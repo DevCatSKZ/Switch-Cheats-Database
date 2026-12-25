@@ -1,6 +1,6 @@
 # Last Command
 
-**Title ID:** `010022F01A016000` · **Publisher:** Winking · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010022F01A016000` · **Publisher:** Winking · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Arcade Archives BUBBLE BOBBLE
 
-**Title ID:** `0100A77019FBA000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A77019FBA000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

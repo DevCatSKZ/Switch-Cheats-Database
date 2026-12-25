@@ -1,6 +1,6 @@
 # Descenders
 
-**Title ID:** `0100D4600D0E4000` · **Publisher:** No More Robots · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4600D0E4000` · **Publisher:** No More Robots · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

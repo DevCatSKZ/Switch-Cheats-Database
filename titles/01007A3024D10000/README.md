@@ -1,6 +1,6 @@
 # THE HOUSE OF THE DEAD 2: Remake
 
-**Title ID:** `01007A3024D10000` · **Publisher:** Forever Entertainment · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007A3024D10000` · **Publisher:** Forever Entertainment · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Brick Bat Crazy
 
-**Title ID:** `0100FB30148EE000` · **Publisher:** IndieRevo · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100FB30148EE000` · **Publisher:** IndieRevo · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # FINAL FANTASY VIII Remastered
 
-**Title ID:** `01008B900DC0A000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008B900DC0A000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

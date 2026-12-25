@@ -1,6 +1,6 @@
 # Dreaming Sarah
 
-**Title ID:** `010048F012C24000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010048F012C24000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

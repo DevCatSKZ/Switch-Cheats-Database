@@ -1,6 +1,6 @@
 # Doll Explorer
 
-**Title ID:** `0100EB601D77C000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB601D77C000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

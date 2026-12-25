@@ -1,6 +1,6 @@
 # Nadir: A Grimdark Deck Builder
 
-**Title ID:** `01005CB0182D2000` · **Publisher:** Crunching Koalas · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005CB0182D2000` · **Publisher:** Crunching Koalas · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

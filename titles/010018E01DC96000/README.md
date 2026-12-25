@@ -1,6 +1,6 @@
 # Downfall
 
-**Title ID:** `010018E01DC96000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010018E01DC96000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

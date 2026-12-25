@@ -1,6 +1,6 @@
 # Arcade Archives Tatakae! Big Fighter
 
-**Title ID:** `0100EB401F95C000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB401F95C000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

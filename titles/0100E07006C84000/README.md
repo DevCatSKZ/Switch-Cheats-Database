@@ -1,6 +1,6 @@
 # Earth Atlantis
 
-**Title ID:** `0100E07006C84000` · **Publisher:** Headup Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E07006C84000` · **Publisher:** Headup Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

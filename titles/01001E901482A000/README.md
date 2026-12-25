@@ -1,6 +1,6 @@
 # Street Racing: Tokyo Rush
 
-**Title ID:** `01001E901482A000` · **Publisher:** BoomHits · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001E901482A000` · **Publisher:** BoomHits · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Sanuk",
  "released": "20230608",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C1E41218F156B191",

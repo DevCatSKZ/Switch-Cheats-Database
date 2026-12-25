@@ -1,6 +1,6 @@
 # Crysis 3 Remastered
 
-**Title ID:** `0100CD3010AE2000` · **Publisher:** Crytek · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CD3010AE2000` · **Publisher:** Crytek · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

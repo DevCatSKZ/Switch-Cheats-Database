@@ -1,6 +1,6 @@
 # Shieldwall Chronicles: Swords of the North
 
-**Title ID:** `0100C7E01442C000` · **Publisher:** Silesia Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C7E01442C000` · **Publisher:** Silesia Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

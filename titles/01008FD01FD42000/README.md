@@ -1,6 +1,6 @@
 # Onimusha 2: Samurai's Destiny
 
-**Title ID:** `01008FD01FD42000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008FD01FD42000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "gamigo US",
  "released": "20250312",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4474303673D3B2E0",

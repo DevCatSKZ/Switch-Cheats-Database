@@ -1,6 +1,6 @@
 # Grood
 
-**Title ID:** `01005240121F2000` · **Publisher:** Drageus Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005240121F2000` · **Publisher:** Drageus Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

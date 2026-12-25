@@ -4,6 +4,7 @@
  "publisher": "34BigThings",
  "released": "20210122",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "606F37176B3DD269",

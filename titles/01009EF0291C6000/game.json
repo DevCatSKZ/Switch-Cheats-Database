@@ -4,6 +4,7 @@
  "publisher": "GazeGames Interactive",
  "released": "20260730",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AA6FF21A098B7A91",

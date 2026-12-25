@@ -4,6 +4,7 @@
  "publisher": "Featherweight Games",
  "released": "20261015",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2A303783D368DF8A",

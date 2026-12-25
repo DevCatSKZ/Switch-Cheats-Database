@@ -1,6 +1,6 @@
 # Ninja or Die: Shadow of the Sun
 
-**Title ID:** `010029D01AC4C000` · **Publisher:** Marvelous Europe · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010029D01AC4C000` · **Publisher:** Marvelous Europe · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

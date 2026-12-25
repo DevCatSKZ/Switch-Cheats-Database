@@ -1,6 +1,6 @@
 # Going Under
 
-**Title ID:** `01004D501113C000` · **Publisher:** Team17 · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004D501113C000` · **Publisher:** Team17 · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # A Long Journey to an Uncertain End
 
-**Title ID:** `0100186016478000` · **Publisher:** Crispy Creative · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100186016478000` · **Publisher:** Crispy Creative · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

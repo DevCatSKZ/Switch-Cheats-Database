@@ -1,6 +1,6 @@
 # Ikaruga
 
-**Title ID:** `01009F20086A0000` · **Publisher:** Nicalis · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009F20086A0000` · **Publisher:** Nicalis · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

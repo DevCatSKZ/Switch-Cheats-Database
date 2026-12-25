@@ -1,6 +1,6 @@
 # ピカちんキット ゲームでピラメキ大作戦！
 
-**Title ID:** `01009C100A8AA000` · **Publisher:** フリュー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01009C100A8AA000` · **Publisher:** フリュー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

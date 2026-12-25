@@ -4,6 +4,7 @@
  "publisher": "Argonaut Games",
  "released": "20261029",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B5201EB3D57D5931",

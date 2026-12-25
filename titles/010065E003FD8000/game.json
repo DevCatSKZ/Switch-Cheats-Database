@@ -4,6 +4,7 @@
  "publisher": "Microids",
  "released": "20171121",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CD94FCB8CC23B24A",

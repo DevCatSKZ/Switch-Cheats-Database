@@ -4,6 +4,7 @@
  "publisher": "11Sheep",
  "released": "20200724",
  "regions": "AU/EU/HK/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2D3C44AD39AAFD46",

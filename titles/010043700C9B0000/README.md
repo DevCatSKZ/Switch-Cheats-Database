@@ -1,6 +1,6 @@
 # Conduct TOGETHER!
 
-**Title ID:** `010043700C9B0000` · **Publisher:** Northplay · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010043700C9B0000` · **Publisher:** Northplay · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

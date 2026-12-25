@@ -1,6 +1,6 @@
 # Horizon Chase Turbo
 
-**Title ID:** `01009EA00B714000` · **Publisher:** AQUIRIS · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009EA00B714000` · **Publisher:** AQUIRIS · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

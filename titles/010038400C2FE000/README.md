@@ -1,6 +1,6 @@
 # TY the Tasmanian Tiger® HD
 
-**Title ID:** `010038400C2FE000` · **Publisher:** Krome Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010038400C2FE000` · **Publisher:** Krome Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

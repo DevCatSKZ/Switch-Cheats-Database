@@ -1,6 +1,6 @@
 # Arcade Archives GRADIUS II
 
-**Title ID:** `0100721012F9C000` · **Publisher:** HAMSTER · **Region:** HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100721012F9C000` · **Publisher:** HAMSTER · **Region:** HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

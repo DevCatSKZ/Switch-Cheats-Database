@@ -1,6 +1,6 @@
 # Headland
 
-**Title ID:** `0100A8F0165F2000` · **Publisher:** Northplay · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A8F0165F2000` · **Publisher:** Northplay · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

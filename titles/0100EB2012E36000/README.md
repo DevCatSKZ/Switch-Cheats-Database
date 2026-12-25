@@ -1,6 +1,6 @@
 # Wonder Boy Asha in Monster World
 
-**Title ID:** `0100EB2012E36000` · **Publisher:** Bliss Brain · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB2012E36000` · **Publisher:** Bliss Brain · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

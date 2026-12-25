@@ -1,6 +1,6 @@
 # void\* tRrLM2(); //ボイド・テラリウム２
 
-**Title ID:** `010078D0175EE000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010078D0175EE000` · **Publisher:** 日本一ソフトウェア · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

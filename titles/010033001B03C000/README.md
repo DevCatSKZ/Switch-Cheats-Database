@@ -1,6 +1,6 @@
 # The Wonderful One: After School Hero
 
-**Title ID:** `010033001B03C000` · **Publisher:** PlatinumGames · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010033001B03C000` · **Publisher:** PlatinumGames · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

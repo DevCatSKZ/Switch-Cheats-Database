@@ -1,6 +1,6 @@
 # Super Monkey Ball Banana Mania
 
-**Title ID:** `010001701248C000` · **Publisher:** SEGA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010001701248C000` · **Publisher:** SEGA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

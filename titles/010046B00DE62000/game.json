@@ -4,6 +4,7 @@
  "publisher": "Autumn Games",
  "released": "20191022",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AC3B5F9D54899EC6",

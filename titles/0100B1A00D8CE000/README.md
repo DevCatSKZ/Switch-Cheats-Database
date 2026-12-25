@@ -1,6 +1,6 @@
 # DOOM® Eternal
 
-**Title ID:** `0100B1A00D8CE000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1A00D8CE000` · **Publisher:** Bethesda · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

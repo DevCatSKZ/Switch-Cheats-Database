@@ -1,6 +1,6 @@
 # Slay the Spire
 
-**Title ID:** `010026300BA4A000` · **Publisher:** Humble Games . · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010026300BA4A000` · **Publisher:** Humble Games . · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

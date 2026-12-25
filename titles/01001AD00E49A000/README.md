@@ -1,6 +1,6 @@
 # DOUBLE DRAGON Ⅲ: The Sacred Stones
 
-**Title ID:** `01001AD00E49A000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001AD00E49A000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

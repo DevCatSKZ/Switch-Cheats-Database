@@ -1,6 +1,6 @@
 # Sandream
 
-**Title ID:** `0100172019E30000` · **Publisher:** BluSped Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100172019E30000` · **Publisher:** BluSped Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

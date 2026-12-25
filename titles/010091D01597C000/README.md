@@ -1,6 +1,6 @@
 # Arkanoid - Eternal Battle
 
-**Title ID:** `010091D01597C000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010091D01597C000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # ACA NeoGeo: Blazing Star
 
-**Title ID:** `0100DFC003398000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100DFC003398000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 라이자의 아틀리에3 \~종극의 연금술사와 비밀의 열쇠\~
 
-**Title ID:** `010078E01894A000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010078E01894A000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

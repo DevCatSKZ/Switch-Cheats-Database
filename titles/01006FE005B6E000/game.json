@@ -4,6 +4,7 @@
  "publisher": "Infinite Dreams",
  "released": "20180201",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F35D3DF7CC780649",

@@ -1,6 +1,6 @@
 # STORY OF SEASONS: A Wonderful Life (EU)
 
-**Title ID:** `0100F940192A0000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100F940192A0000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

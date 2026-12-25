@@ -4,6 +4,7 @@
  "publisher": "Super Evil Mega",
  "released": "20240717",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6DEBBD9328F78814",

@@ -1,6 +1,6 @@
 # Sydney Hunter and the Curse of the Mayan
 
-**Title ID:** `010007300C482000` · **Publisher:** CollectorVision Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010007300C482000` · **Publisher:** CollectorVision Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

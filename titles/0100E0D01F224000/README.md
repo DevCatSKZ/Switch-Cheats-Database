@@ -1,6 +1,6 @@
 # Tales of Berseria Remastered
 
-**Title ID:** `0100E0D01F224000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E0D01F224000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

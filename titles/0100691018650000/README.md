@@ -1,6 +1,6 @@
 # One True Hero
 
-**Title ID:** `0100691018650000` · **Publisher:** No Gravity Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100691018650000` · **Publisher:** No Gravity Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

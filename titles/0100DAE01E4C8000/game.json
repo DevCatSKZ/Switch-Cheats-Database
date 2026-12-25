@@ -1,9 +1,10 @@
 {
  "id": "0100DAE01E4C8000",
- "name": "牧場物語 Let’s！風のグランドバザール Nintendo Switch 2 Edition",
+ "name": "牧場物語 Let’s！風のグランドバザール",
  "publisher": "マーベラス",
  "released": "20250828",
  "regions": "HK/JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "2EF3BB19EAC3B0A5",

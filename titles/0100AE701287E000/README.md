@@ -1,6 +1,6 @@
 # Space Grunts
 
-**Title ID:** `0100AE701287E000` · **Publisher:** Orange Pixel · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AE701287E000` · **Publisher:** Orange Pixel · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Witcheye
 
-**Title ID:** `0100BD4011FFE000` · **Publisher:** Devolver Digital · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD4011FFE000` · **Publisher:** Devolver Digital · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

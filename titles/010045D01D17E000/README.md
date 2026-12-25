@@ -1,6 +1,6 @@
 # TEVI
 
-**Title ID:** `010045D01D17E000` · **Publisher:** PM Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010045D01D17E000` · **Publisher:** PM Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

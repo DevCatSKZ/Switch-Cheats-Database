@@ -4,6 +4,7 @@
  "publisher": "Anima Game Studio",
  "released": "20180629",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5A76A682EFA30847",

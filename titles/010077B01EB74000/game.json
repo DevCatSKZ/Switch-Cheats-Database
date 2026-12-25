@@ -4,6 +4,7 @@
  "publisher": "RAWRLAB Games",
  "released": "20240620",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FFEF7F144855B42E",

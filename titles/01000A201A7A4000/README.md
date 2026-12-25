@@ -1,6 +1,6 @@
 # ゴブリンスレイヤー -ANOTHER ADVENTURER- NIGHTMARE FEAST
 
-**Title ID:** `01000A201A7A4000` · **Publisher:** ブシロード · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01000A201A7A4000` · **Publisher:** ブシロード · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

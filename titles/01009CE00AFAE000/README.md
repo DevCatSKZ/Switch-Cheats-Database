@@ -1,6 +1,6 @@
 # ACA NEOGEO METAL SLUG 4
 
-**Title ID:** `01009CE00AFAE000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01009CE00AFAE000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

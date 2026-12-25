@@ -1,6 +1,6 @@
 # Chronos: Before the Ashes（クロノス：ビフォー ジ アッシュ）
 
-**Title ID:** `010076B01196C000` · **Publisher:** THQ Nordic ジャパン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010076B01196C000` · **Publisher:** THQ Nordic ジャパン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

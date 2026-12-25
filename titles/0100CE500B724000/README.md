@@ -1,6 +1,6 @@
 # ホッピングガールこはね ジャンピングキングダム -黒兎の姫-
 
-**Title ID:** `0100CE500B724000` · **Publisher:** ディー・オー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100CE500B724000` · **Publisher:** ディー・オー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

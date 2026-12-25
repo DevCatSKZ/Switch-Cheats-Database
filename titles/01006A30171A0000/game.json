@@ -4,6 +4,7 @@
  "publisher": "Rose City Games",
  "released": "20221219",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "54DC897A78AA4375",

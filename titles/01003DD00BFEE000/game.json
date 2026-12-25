@@ -4,6 +4,7 @@
  "publisher": "Blindflug Studios",
  "released": "20190131",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "803F74B0BC347D44",

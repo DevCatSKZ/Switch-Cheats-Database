@@ -1,6 +1,6 @@
 # Morkull Ragast's Rage
 
-**Title ID:** `0100A1301EECC000` · **Publisher:** Selecta Play · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100A1301EECC000` · **Publisher:** Selecta Play · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

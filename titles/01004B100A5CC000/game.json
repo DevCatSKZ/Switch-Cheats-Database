@@ -4,6 +4,7 @@
  "publisher": "Arc Games",
  "released": "20190404",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4E7978E35F9D7490",

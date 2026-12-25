@@ -1,6 +1,6 @@
 # Faerie Afterlight
 
-**Title ID:** `0100C5B01BB32000` · **Publisher:** Mastiff · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C5B01BB32000` · **Publisher:** Mastiff · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

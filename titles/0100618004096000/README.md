@@ -1,6 +1,6 @@
 # Robonauts
 
-**Title ID:** `0100618004096000` · **Publisher:** QubicGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100618004096000` · **Publisher:** QubicGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

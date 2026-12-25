@@ -1,6 +1,6 @@
 # KUNAI
 
-**Title ID:** `010035A00DF62000` · **Publisher:** The Arcade Crew · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010035A00DF62000` · **Publisher:** The Arcade Crew · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

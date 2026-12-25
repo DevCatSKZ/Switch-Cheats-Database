@@ -1,6 +1,6 @@
 # YEAH! YOU WANT "THOSE GAMES," RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM!
 
-**Title ID:** `01000CF01A990000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000CF01A990000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

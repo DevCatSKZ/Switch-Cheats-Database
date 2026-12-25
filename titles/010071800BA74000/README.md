@@ -1,6 +1,6 @@
 # Aragami: Shadow Edition
 
-**Title ID:** `010071800BA74000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010071800BA74000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

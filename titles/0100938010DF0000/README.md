@@ -1,6 +1,6 @@
 # コットンロックンロール -SUPERLATIVE NIGHT DREAMS-
 
-**Title ID:** `0100938010DF0000` · **Publisher:** サクセス · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100938010DF0000` · **Publisher:** サクセス · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

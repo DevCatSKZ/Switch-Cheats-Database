@@ -1,6 +1,6 @@
 # SWORD ART ONLINE: FATAL BULLET Complete Edition \[DLC 800\]
 
-**Title ID:** `01005DF00DC26800` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005DF00DC26800` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

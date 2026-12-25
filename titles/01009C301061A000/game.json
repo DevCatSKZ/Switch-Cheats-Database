@@ -4,6 +4,7 @@
  "publisher": "Big Way",
  "released": "20200717",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "17D0CA29336DD042",

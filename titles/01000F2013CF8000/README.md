@@ -1,6 +1,6 @@
 # The Lost Cube
 
-**Title ID:** `01000F2013CF8000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000F2013CF8000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

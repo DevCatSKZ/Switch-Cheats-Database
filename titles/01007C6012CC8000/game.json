@@ -4,6 +4,7 @@
  "publisher": "Mojang",
  "released": "20230418",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E4853E9FF148FDD9",

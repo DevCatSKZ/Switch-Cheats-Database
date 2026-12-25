@@ -4,6 +4,7 @@
  "publisher": "ORANGE POPCORN",
  "released": "20240207",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "060C6B8E479702CD",

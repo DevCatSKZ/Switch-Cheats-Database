@@ -1,6 +1,6 @@
 # Vambrace: Cold Soul
 
-**Title ID:** `01000E000DD40000` · **Publisher:** Headup Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000E000DD40000` · **Publisher:** Headup Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

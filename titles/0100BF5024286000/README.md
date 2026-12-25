@@ -1,6 +1,6 @@
 # Deathless. The Hero Quest
 
-**Title ID:** `0100BF5024286000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BF5024286000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

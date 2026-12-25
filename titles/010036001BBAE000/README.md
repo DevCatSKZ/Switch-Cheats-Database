@@ -1,6 +1,6 @@
 # Vostok 2061
 
-**Title ID:** `010036001BBAE000` · **Publisher:** Big Way · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010036001BBAE000` · **Publisher:** Big Way · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

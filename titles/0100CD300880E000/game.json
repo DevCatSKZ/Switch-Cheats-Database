@@ -4,6 +4,7 @@
  "publisher": "FarSight Studios",
  "released": "20180511",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FADC5BB443B6D715",

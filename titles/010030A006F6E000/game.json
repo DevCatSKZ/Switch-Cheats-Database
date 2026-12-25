@@ -4,6 +4,7 @@
  "publisher": "Bishop Games",
  "released": "20180426",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D4801982FD785F42",

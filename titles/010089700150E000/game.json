@@ -4,6 +4,7 @@
  "publisher": "Inti Creates",
  "released": "20190131",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "185A67621D9B8D61",

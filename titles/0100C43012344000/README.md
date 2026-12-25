@@ -1,6 +1,6 @@
 # Beach Buggy Racing 2: Island Adventure
 
-**Title ID:** `0100C43012344000` · **Publisher:** Vector Unit · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C43012344000` · **Publisher:** Vector Unit · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

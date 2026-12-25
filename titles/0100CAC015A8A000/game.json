@@ -4,6 +4,7 @@
  "publisher": "eastasiasoft",
  "released": "20210922",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C0CFAEA6A0BD3942",

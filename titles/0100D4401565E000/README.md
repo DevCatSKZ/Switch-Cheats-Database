@@ -1,6 +1,6 @@
 # PAC-MAN WORLD Re-PAC
 
-**Title ID:** `0100D4401565E000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4401565E000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

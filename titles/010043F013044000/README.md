@@ -1,6 +1,6 @@
 # Dariusburst: Another Chronicle EX+
 
-**Title ID:** `010043F013044000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010043F013044000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

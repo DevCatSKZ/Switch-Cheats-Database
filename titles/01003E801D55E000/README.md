@@ -1,6 +1,6 @@
 # BUNNY GARDEN
 
-**Title ID:** `01003E801D55E000` · **Publisher:** qureate · **Region:** JP/US
+**Console:** Nintendo Switch · **Title ID:** `01003E801D55E000` · **Publisher:** qureate · **Region:** JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

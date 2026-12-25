@@ -1,6 +1,6 @@
 # Strange Brigade
 
-**Title ID:** `01001DC012E7E000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001DC012E7E000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

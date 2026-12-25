@@ -1,6 +1,6 @@
 # Thronefall
 
-**Title ID:** `010032F01F488000` · **Publisher:** Grizzly Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010032F01F488000` · **Publisher:** Grizzly Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

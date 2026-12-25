@@ -1,6 +1,6 @@
 # Undertale
 
-**Title ID:** `010080B00AD66000` · **Publisher:** 8-4 · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010080B00AD66000` · **Publisher:** 8-4 · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

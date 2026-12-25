@@ -4,6 +4,7 @@
  "publisher": "FIVE-BN STUDIO",
  "released": "20230720",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7503C0916E511CBC",

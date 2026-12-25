@@ -1,6 +1,6 @@
 # South Park™: The Stick of Truth™
 
-**Title ID:** `010095300B6A4000` · **Publisher:** Ubisoft · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010095300B6A4000` · **Publisher:** Ubisoft · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

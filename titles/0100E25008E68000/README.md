@@ -1,6 +1,6 @@
 # My Time at Portia
 
-**Title ID:** `0100E25008E68000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E25008E68000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

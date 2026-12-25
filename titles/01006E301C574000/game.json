@@ -4,6 +4,7 @@
  "publisher": "Afil Games",
  "released": "20240711",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5C4143CDF7C32775",

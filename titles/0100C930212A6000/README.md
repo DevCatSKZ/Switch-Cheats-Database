@@ -1,6 +1,6 @@
 # Anne's Zombie Odyssey
 
-**Title ID:** `0100C930212A6000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C930212A6000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

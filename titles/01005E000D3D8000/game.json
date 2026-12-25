@@ -4,6 +4,7 @@
  "publisher": "PLAYISM",
  "released": "20190627",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "C22C6B213D9F9C40",

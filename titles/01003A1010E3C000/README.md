@@ -1,6 +1,6 @@
 # BE-A Walker
 
-**Title ID:** `01003A1010E3C000` · **Publisher:** SONKA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003A1010E3C000` · **Publisher:** SONKA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

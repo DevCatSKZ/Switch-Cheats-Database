@@ -4,6 +4,7 @@
  "publisher": "カプコン",
  "released": "20210326",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "D2FD97779381FB9A",

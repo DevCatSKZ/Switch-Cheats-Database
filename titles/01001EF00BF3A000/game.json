@@ -4,6 +4,7 @@
  "publisher": "Kyy Games",
  "released": "20181004",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1DFD2B4FE2198E4A",

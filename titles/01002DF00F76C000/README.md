@@ -1,6 +1,6 @@
 # SAMURAI SHODOWN
 
-**Title ID:** `01002DF00F76C000` · **Publisher:** SNK · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01002DF00F76C000` · **Publisher:** SNK · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

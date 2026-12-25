@@ -1,6 +1,6 @@
 # Bleach: Brave Souls
 
-**Title ID:** `010024C01C730000` · **Publisher:** KLab · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010024C01C730000` · **Publisher:** KLab · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

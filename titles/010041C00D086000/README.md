@@ -1,6 +1,6 @@
 # Ion Fury
 
-**Title ID:** `010041C00D086000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010041C00D086000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

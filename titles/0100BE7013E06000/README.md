@@ -1,6 +1,6 @@
 # Ni no Kuni™ II: Revenant Kingdom PRINCE'S EDITION
 
-**Title ID:** `0100BE7013E06000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BE7013E06000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

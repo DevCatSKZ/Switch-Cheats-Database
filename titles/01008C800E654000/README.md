@@ -1,6 +1,6 @@
 # Gunvolt Chronicles: Luminous Avenger iX
 
-**Title ID:** `01008C800E654000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008C800E654000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

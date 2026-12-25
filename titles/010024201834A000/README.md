@@ -1,6 +1,6 @@
 # THEATRHYTHM FINAL BAR LINE
 
-**Title ID:** `010024201834A000` · **Publisher:** Square Enix · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010024201834A000` · **Publisher:** Square Enix · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

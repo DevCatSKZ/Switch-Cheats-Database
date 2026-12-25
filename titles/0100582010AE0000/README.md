@@ -1,6 +1,6 @@
 # Crysis 2 Remastered
 
-**Title ID:** `0100582010AE0000` · **Publisher:** Crytek · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100582010AE0000` · **Publisher:** Crytek · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

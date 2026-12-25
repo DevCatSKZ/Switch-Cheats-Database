@@ -1,6 +1,6 @@
 # Barbarian Saga: The Beastmaster
 
-**Title ID:** `01002AD01BEB0000` · **Publisher:** Selecta Play · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002AD01BEB0000` · **Publisher:** Selecta Play · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

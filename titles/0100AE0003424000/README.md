@@ -1,6 +1,6 @@
 # Shantae: Half-Genie Hero
 
-**Title ID:** `0100AE0003424000` · **Publisher:** WayForward · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AE0003424000` · **Publisher:** WayForward · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

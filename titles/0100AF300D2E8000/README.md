@@ -1,6 +1,6 @@
 # Arcade Archives TIME PILOT
 
-**Title ID:** `0100AF300D2E8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100AF300D2E8000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

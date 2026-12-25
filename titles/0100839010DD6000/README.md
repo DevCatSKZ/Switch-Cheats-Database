@@ -1,6 +1,6 @@
 # Sniper
 
-**Title ID:** `0100839010DD6000` · **Publisher:** Sabec · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100839010DD6000` · **Publisher:** Sabec · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

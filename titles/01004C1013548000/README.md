@@ -1,6 +1,6 @@
 # Apple Knight
 
-**Title ID:** `01004C1013548000` · **Publisher:** Limitless · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004C1013548000` · **Publisher:** Limitless · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

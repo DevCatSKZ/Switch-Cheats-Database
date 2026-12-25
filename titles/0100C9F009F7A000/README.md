@@ -1,6 +1,6 @@
 # Xenoblade Chronicles 2: Torna \~ The Golden Country
 
-**Title ID:** `0100C9F009F7A000` · **Publisher:** Nintendo · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100C9F009F7A000` · **Publisher:** Nintendo · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

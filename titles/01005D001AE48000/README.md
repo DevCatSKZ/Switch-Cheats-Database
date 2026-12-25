@@ -1,6 +1,6 @@
 # Double Dragon Gaiden: Rise of the Dragons
 
-**Title ID:** `01005D001AE48000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005D001AE48000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

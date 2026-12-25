@@ -1,6 +1,6 @@
 # Harvest Moon®: One World
 
-**Title ID:** `010016B010FDE000` · **Publisher:** Natsume Inc. · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010016B010FDE000` · **Publisher:** Natsume Inc. · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

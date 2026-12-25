@@ -4,6 +4,7 @@
  "publisher": "WayForward",
  "released": "20180320",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1AE49F909F236EF2",

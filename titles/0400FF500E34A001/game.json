@@ -2,8 +2,9 @@
  "id": "0400FF500E34A001",
  "name": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
  "publisher": "Nintendo",
- "released": null,
+ "released": "20260609",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch 2",
  "builds": [
   {
    "id": "BB7B2F62784F5FAA",

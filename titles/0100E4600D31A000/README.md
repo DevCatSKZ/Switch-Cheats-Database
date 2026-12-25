@@ -1,6 +1,6 @@
 # Mechstermination Force
 
-**Title ID:** `0100E4600D31A000` · **Publisher:** Hörberg Productions · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4600D31A000` · **Publisher:** Hörberg Productions · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

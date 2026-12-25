@@ -4,6 +4,7 @@
  "publisher": "Orange Pixel",
  "released": "20201005",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0EB2CDC7CF560B04",

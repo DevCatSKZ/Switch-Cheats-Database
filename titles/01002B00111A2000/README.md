@@ -1,6 +1,6 @@
 # Hyrule Warriors: Age of Calamity
 
-**Title ID:** `01002B00111A2000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002B00111A2000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

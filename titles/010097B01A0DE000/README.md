@@ -1,6 +1,6 @@
 # Haunted Zombie Slaughter
 
-**Title ID:** `010097B01A0DE000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010097B01A0DE000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # SpongeBob SquarePants: Titans of the Tide
 
-**Title ID:** `0100A0902789A000` · **Publisher:** THQ Nordic · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A0902789A000` · **Publisher:** THQ Nordic · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

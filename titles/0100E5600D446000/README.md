@@ -1,6 +1,6 @@
 # Ni no Kuni: Wrath of the White Witch
 
-**Title ID:** `0100E5600D446000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E5600D446000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

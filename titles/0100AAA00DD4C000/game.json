@@ -4,6 +4,7 @@
  "publisher": "Syndicate Atomic",
  "released": "20190703",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "504D86D833937A40",

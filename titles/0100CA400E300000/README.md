@@ -1,6 +1,6 @@
 # スーパーロボット大戦Ｖ
 
-**Title ID:** `0100CA400E300000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100CA400E300000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

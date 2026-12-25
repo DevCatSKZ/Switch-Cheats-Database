@@ -1,6 +1,6 @@
 # Labyrinth of the Witch
 
-**Title ID:** `010022D0089AE000` · **Publisher:** ORANGE CUBE · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010022D0089AE000` · **Publisher:** ORANGE CUBE · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

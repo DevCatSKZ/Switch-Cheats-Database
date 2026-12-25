@@ -4,6 +4,7 @@
  "publisher": "Sometimes You",
  "released": "20191217",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BDE75D1F4547014C",

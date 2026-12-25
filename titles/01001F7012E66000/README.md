@@ -1,6 +1,6 @@
 # G-Mode Archives 17: Flyhight Cloudia 3 (JP)
 
-**Title ID:** `01001F7012E66000` · **Publisher:** ジー・モード · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01001F7012E66000` · **Publisher:** ジー・モード · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Sparklite
 
-**Title ID:** `01007ED00C032000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007ED00C032000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

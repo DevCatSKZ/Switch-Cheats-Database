@@ -4,6 +4,7 @@
  "publisher": "Henchman&Goon",
  "released": "20180621",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1022C3CEA1E0F546",

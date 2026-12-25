@@ -1,6 +1,6 @@
 # Rune Factory 4 Special
 
-**Title ID:** `010051D00E3A4000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010051D00E3A4000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

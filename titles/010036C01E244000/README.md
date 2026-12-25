@@ -1,6 +1,6 @@
 # Selfloss
 
-**Title ID:** `010036C01E244000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010036C01E244000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

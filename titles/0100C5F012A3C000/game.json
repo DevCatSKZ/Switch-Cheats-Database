@@ -4,6 +4,7 @@
  "publisher": "Toplitz Productions",
  "released": "20201124",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E80D3CC1C0BAC34C",

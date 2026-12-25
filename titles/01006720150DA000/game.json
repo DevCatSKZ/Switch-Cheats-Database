@@ -4,6 +4,7 @@
  "publisher": "Haruneko Entertainment",
  "released": "20211112",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E266127F36B0F24C",

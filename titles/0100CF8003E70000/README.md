@@ -1,6 +1,6 @@
 # Harvest Moon®: Light of Hope Special Edition
 
-**Title ID:** `0100CF8003E70000` · **Publisher:** Natsume Inc. · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100CF8003E70000` · **Publisher:** Natsume Inc. · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

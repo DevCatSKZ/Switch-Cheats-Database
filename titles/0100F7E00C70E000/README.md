@@ -1,6 +1,6 @@
 # Hogwarts Legacy
 
-**Title ID:** `0100F7E00C70E000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F7E00C70E000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

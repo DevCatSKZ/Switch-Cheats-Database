@@ -1,6 +1,6 @@
 # Life is Strange: True Colors™
 
-**Title ID:** `0100500012AB4000` · **Publisher:** Square Enix Europe LTD · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100500012AB4000` · **Publisher:** Square Enix Europe LTD · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

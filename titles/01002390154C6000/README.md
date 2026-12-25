@@ -1,6 +1,6 @@
 # Flame Dragon Sacred Fist Xiaomei (JP)
 
-**Title ID:** `01002390154C6000` · **Publisher:** ピクセル · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002390154C6000` · **Publisher:** ピクセル · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

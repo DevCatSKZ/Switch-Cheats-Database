@@ -1,6 +1,6 @@
 # Aeon Must Die!
 
-**Title ID:** `01000B600F918000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000B600F918000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

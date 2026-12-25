@@ -1,6 +1,6 @@
 # Chinese Parents（チャイニーズペアレンツ）
 
-**Title ID:** `01002A0012A0A000` · **Publisher:** PLAYISM · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002A0012A0A000` · **Publisher:** PLAYISM · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

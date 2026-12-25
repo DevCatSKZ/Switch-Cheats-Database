@@ -1,6 +1,6 @@
 # EXSTETRA
 
-**Title ID:** `0100D8F0281B6000` · **Publisher:** FURYU Corporation · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D8F0281B6000` · **Publisher:** FURYU Corporation · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

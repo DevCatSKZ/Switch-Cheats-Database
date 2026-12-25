@@ -4,6 +4,7 @@
  "publisher": "AMC Games",
  "released": "20260416",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AFE27BDB9B2BE2CE",

@@ -1,6 +1,6 @@
 # Reigns: Game of Thrones
 
-**Title ID:** `010028B00CBD0000` · **Publisher:** Devolver Digital · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010028B00CBD0000` · **Publisher:** Devolver Digital · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

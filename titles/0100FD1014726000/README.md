@@ -1,6 +1,6 @@
 # Baldur's Gate: Dark Alliance
 
-**Title ID:** `0100FD1014726000` · **Publisher:** Interplay · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FD1014726000` · **Publisher:** Interplay · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

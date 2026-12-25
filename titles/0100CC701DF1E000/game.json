@@ -4,6 +4,7 @@
  "publisher": "Noodlecake",
  "released": "20250417",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ECA68D19825E344F",

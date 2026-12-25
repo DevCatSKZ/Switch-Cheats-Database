@@ -1,6 +1,6 @@
 # LEGO® Voyagers
 
-**Title ID:** `01005B901F8EE000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005B901F8EE000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

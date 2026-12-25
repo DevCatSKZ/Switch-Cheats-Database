@@ -4,6 +4,7 @@
  "publisher": "Final Form Games",
  "released": "20191212",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "46CB824811FFF864",

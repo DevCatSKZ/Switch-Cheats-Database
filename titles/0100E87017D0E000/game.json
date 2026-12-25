@@ -4,6 +4,7 @@
  "publisher": "Max Ent Games",
  "released": "20230427",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ACF3FF125C2A3E68",

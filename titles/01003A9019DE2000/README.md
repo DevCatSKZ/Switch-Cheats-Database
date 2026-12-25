@@ -1,6 +1,6 @@
 # Wathitdew Record™ Game Studio BATTLEFIELD
 
-**Title ID:** `01003A9019DE2000` · **Publisher:** Elushis · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01003A9019DE2000` · **Publisher:** Elushis · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

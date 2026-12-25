@@ -4,6 +4,7 @@
  "publisher": "TEQUILAWORKS",
  "released": "20240314",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4584432786F462DB",

@@ -1,6 +1,6 @@
 # GIGA WRECKER ALT.
 
-**Title ID:** `0100A4900EDDE000` · **Publisher:** Thunderful Games · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100A4900EDDE000` · **Publisher:** Thunderful Games · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

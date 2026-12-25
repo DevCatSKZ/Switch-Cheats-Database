@@ -4,6 +4,7 @@
  "publisher": "STP WORKS",
  "released": "20220303",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8061F16D8D8FCB47",

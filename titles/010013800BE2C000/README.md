@@ -1,6 +1,6 @@
 # Magic Scroll Tactics (JP)
 
-**Title ID:** `010013800BE2C000` · **Publisher:** メディアスケープ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010013800BE2C000` · **Publisher:** メディアスケープ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # RollerCoaster Tycoon 3 Complete Edition
 
-**Title ID:** `01004900113F8000` · **Publisher:** Atari · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004900113F8000` · **Publisher:** Atari · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

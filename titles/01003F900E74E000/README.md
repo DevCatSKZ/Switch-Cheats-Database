@@ -1,6 +1,6 @@
 # Evan's Remains
 
-**Title ID:** `01003F900E74E000` · **Publisher:** Whitethorn Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003F900E74E000` · **Publisher:** Whitethorn Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

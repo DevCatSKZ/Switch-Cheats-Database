@@ -4,6 +4,7 @@
  "publisher": "Secret.Games",
  "released": "20240111",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "55872648A0FFCF71",

@@ -1,6 +1,6 @@
 # Mighty Goose
 
-**Title ID:** `0100AD701344C000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD701344C000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

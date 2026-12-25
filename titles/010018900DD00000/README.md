@@ -1,6 +1,6 @@
 # DOOM (1993)
 
-**Title ID:** `010018900DD00000` · **Publisher:** Bethesda · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010018900DD00000` · **Publisher:** Bethesda · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

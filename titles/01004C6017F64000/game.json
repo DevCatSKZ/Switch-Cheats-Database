@@ -4,6 +4,7 @@
  "publisher": "Disney Electronic Content",
  "released": "20231019",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "049974621FC5CE3D",

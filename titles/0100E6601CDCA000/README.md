@@ -1,6 +1,6 @@
 # Riviera: The Promised Land
 
-**Title ID:** `0100E6601CDCA000` · **Publisher:** スティング · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E6601CDCA000` · **Publisher:** スティング · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Yaga
 
-**Title ID:** `01006FB00DB02000` · **Publisher:** Versus Evil · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006FB00DB02000` · **Publisher:** Versus Evil · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

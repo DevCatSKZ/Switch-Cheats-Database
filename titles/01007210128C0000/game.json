@@ -4,6 +4,7 @@
  "publisher": "Tikipod",
  "released": "20210408",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B5F6DE166AD55D7E",

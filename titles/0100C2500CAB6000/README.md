@@ -1,6 +1,6 @@
 # Ary and the Secret of Seasons
 
-**Title ID:** `0100C2500CAB6000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C2500CAB6000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

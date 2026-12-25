@@ -1,6 +1,6 @@
 # Deadly Days
 
-**Title ID:** `010095A011A14000` · **Publisher:** Assemble Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010095A011A14000` · **Publisher:** Assemble Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Playstack",
  "released": "20240220",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A00BBCCABA55555E",

@@ -1,6 +1,6 @@
 # Night Swarm
 
-**Title ID:** `010016A0252C4000` · **Publisher:** NAISU · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010016A0252C4000` · **Publisher:** NAISU · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

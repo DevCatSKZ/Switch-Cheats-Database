@@ -1,6 +1,6 @@
 # Dead Estate
 
-**Title ID:** `01009DC017B4E000` · **Publisher:** 2 Left Thumbs · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009DC017B4E000` · **Publisher:** 2 Left Thumbs · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

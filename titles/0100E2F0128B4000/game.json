@@ -4,6 +4,7 @@
  "publisher": "Mango Protocol",
  "released": "20210128",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AC6FC4429263DB45",

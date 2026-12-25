@@ -1,6 +1,6 @@
 # Sherlock Holmes: The Devil’s Daughter
 
-**Title ID:** `010020F014DBE000` · **Publisher:** Frogwares · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010020F014DBE000` · **Publisher:** Frogwares · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 忍者ハヤテ HDリマスター タイトー LDゲームコレクション
 
-**Title ID:** `010049F019E06000` · **Publisher:** タイトー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010049F019E06000` · **Publisher:** タイトー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

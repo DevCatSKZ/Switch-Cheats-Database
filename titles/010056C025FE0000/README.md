@@ -1,6 +1,6 @@
 # Shardpunk
 
-**Title ID:** `010056C025FE0000` · **Publisher:** Retrovibe · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010056C025FE0000` · **Publisher:** Retrovibe · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

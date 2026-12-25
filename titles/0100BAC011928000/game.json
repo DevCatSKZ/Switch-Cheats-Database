@@ -4,6 +4,7 @@
  "publisher": "Thunderful Games",
  "released": "20200710",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "06B98C7A18749045",

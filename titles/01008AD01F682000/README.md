@@ -1,6 +1,6 @@
 # Ultros
 
-**Title ID:** `01008AD01F682000` · **Publisher:** Kepler Interactive · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008AD01F682000` · **Publisher:** Kepler Interactive · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

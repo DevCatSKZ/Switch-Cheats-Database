@@ -4,6 +4,7 @@
  "publisher": "Ghostlight",
  "released": "20190326",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4291F2AE3B78C2DE",

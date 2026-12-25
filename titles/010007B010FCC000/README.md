@@ -1,6 +1,6 @@
 # Sniper Elite 4
 
-**Title ID:** `010007B010FCC000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010007B010FCC000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

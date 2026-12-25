@@ -1,6 +1,6 @@
 # Lethal League Blaze
 
-**Title ID:** `01003AB00983C000` · **Publisher:** Team Reptile · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003AB00983C000` · **Publisher:** Team Reptile · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "CORECELL",
  "released": "20191011",
  "regions": "US",
+ "console": "Switch",
  "builds": [
   {
    "id": "921240AC4565CA44",

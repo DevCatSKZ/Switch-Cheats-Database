@@ -4,6 +4,7 @@
  "publisher": "MY.GAMES",
  "released": "20241015",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EBDE239CB7780F58",

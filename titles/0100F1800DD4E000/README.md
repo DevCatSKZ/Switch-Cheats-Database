@@ -1,6 +1,6 @@
 # Devious Dungeon 2
 
-**Title ID:** `0100F1800DD4E000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F1800DD4E000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Spooky's Jump Scare Mansion: HD Renovation
 
-**Title ID:** `0100E44019620000` · **Publisher:** Albino Moose Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E44019620000` · **Publisher:** Albino Moose Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

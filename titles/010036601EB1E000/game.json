@@ -4,6 +4,7 @@
  "publisher": "Mad Mimic",
  "released": "20250124",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EE76FAE8ECC4A13E",

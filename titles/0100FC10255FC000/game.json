@@ -4,6 +4,7 @@
  "publisher": "EpiXR Games",
  "released": "20260226",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C97BDAA42B9410D3",

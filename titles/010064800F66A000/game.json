@@ -4,6 +4,7 @@
  "publisher": "2K",
  "released": "20200529",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1C37C3673E0E4E7A",

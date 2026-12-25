@@ -4,6 +4,7 @@
  "publisher": "Mediascape",
  "released": "20220928",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CD285F66D73ED5D4",

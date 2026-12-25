@@ -1,6 +1,6 @@
 # IMPLOSION
 
-**Title ID:** `0100737003190000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100737003190000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

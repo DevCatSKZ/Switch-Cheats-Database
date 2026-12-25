@@ -1,6 +1,6 @@
 # Mary Skelter Finale (EU)
 
-**Title ID:** `0100419014456000` · **Publisher:** Reef Entertainment · **Region:** EU
+**Console:** Nintendo Switch · **Title ID:** `0100419014456000` · **Publisher:** Reef Entertainment · **Region:** EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,8 @@
 # SUPER BOMBERMAN COLLECTION
 
-**Title ID:** `01002D4023E52000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002D4023E52000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/JP/KR/US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

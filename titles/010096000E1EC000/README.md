@@ -1,6 +1,6 @@
 # ライザのアトリエ ～常闇の女王と秘密の隠れ家～
 
-**Title ID:** `010096000E1EC000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010096000E1EC000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

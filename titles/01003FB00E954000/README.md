@@ -1,6 +1,6 @@
 # Arcade Archives Yie Ar KUNG-FU
 
-**Title ID:** `01003FB00E954000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01003FB00E954000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

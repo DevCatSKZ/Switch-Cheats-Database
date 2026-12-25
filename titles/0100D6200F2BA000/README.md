@@ -1,6 +1,6 @@
 # Ghosts 'n Goblins Resurrection
 
-**Title ID:** `0100D6200F2BA000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D6200F2BA000` · **Publisher:** CAPCOM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

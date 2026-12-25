@@ -1,6 +1,6 @@
 # New Super Lucky's Tale
 
-**Title ID:** `010017700B6C2000` · **Publisher:** Playful · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010017700B6C2000` · **Publisher:** Playful · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

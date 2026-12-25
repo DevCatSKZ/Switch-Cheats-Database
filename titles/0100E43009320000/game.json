@@ -4,6 +4,7 @@
  "publisher": "タカラトミー",
  "released": "20190228",
  "regions": "HK/JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "BCC92811606BD64F",

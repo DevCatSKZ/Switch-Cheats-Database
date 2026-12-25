@@ -1,6 +1,6 @@
 # 1001 Ultimate Mahjong ™ 2
 
-**Title ID:** `010063E00BBDC000` · **Publisher:** NAWIA GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010063E00BBDC000` · **Publisher:** NAWIA GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

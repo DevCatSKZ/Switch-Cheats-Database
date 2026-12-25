@@ -1,6 +1,6 @@
 # Hakoniwa Explorer Plus
 
-**Title ID:** `0100618010D76000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100618010D76000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

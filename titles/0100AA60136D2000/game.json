@@ -4,6 +4,7 @@
  "publisher": "Milestone",
  "released": "20210930",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F73C6504D378C38B",

@@ -4,6 +4,7 @@
  "publisher": "Snail Games USA",
  "released": "20221109",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "876C479825C037B1",

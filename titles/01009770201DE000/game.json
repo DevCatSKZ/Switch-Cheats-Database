@@ -4,6 +4,7 @@
  "publisher": "SUCCESS GAMES",
  "released": "20241011",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3A254903D2C2024A",

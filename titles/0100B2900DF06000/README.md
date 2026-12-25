@@ -1,6 +1,6 @@
 # UNDER NIGHT IN-BIRTH Exe:Late\[cl-r\]
 
-**Title ID:** `0100B2900DF06000` · **Publisher:** PQube · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100B2900DF06000` · **Publisher:** PQube · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

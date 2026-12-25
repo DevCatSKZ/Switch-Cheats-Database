@@ -1,6 +1,6 @@
 # Nickelodeon Extreme Tennis: Next!
 
-**Title ID:** `0100AA0026346000` · **Publisher:** Gameloft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA0026346000` · **Publisher:** Gameloft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

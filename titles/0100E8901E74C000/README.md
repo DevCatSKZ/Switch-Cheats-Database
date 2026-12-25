@@ -1,6 +1,6 @@
 # Tokyo Xanadu eX+
 
-**Title ID:** `0100E8901E74C000` · **Publisher:** Aksys Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100E8901E74C000` · **Publisher:** Aksys Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

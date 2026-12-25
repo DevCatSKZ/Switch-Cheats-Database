@@ -4,6 +4,7 @@
  "publisher": "Catness Game",
  "released": "20230526",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F34B5D7275D81E47",

@@ -1,6 +1,6 @@
 # SELFY COLLECTION The dream fashion stylist!
 
-**Title ID:** `010044700FB46000` · **Publisher:** cocone · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010044700FB46000` · **Publisher:** cocone · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

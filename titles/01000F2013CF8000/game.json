@@ -4,6 +4,7 @@
  "publisher": "JanduSoft",
  "released": "20210225",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7D646A32A37BF945",

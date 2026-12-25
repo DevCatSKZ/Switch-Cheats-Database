@@ -1,6 +1,6 @@
 # Rugrats: Adventures in Gameland
 
-**Title ID:** `01001F401F6CA000` · **Publisher:** The MIX Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001F401F6CA000` · **Publisher:** The MIX Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

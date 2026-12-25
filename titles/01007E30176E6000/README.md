@@ -1,6 +1,6 @@
 # Samurai Bringer
 
-**Title ID:** `01007E30176E6000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007E30176E6000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

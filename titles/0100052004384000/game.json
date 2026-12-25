@@ -4,6 +4,7 @@
  "publisher": "Thomas Happ Games",
  "released": "20171005",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "25C24171344C071D",

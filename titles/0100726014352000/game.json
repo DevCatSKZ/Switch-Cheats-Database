@@ -4,6 +4,7 @@
  "publisher": "Blizzard Entertainment",
  "released": "20210923",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0CE8C34C8208A872",

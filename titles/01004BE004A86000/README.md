@@ -1,6 +1,6 @@
 # Mutant Mudds Collection
 
-**Title ID:** `01004BE004A86000` · **Publisher:** Atooi · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004BE004A86000` · **Publisher:** Atooi · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

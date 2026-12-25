@@ -1,6 +1,6 @@
 # FAIRY TAIL: DUNGEONS
 
-**Title ID:** `01009A902207A000` · **Publisher:** KODANSHA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009A902207A000` · **Publisher:** KODANSHA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Solar Ash
 
-**Title ID:** `010083501AB36000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010083501AB36000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

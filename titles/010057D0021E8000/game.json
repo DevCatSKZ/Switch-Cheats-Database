@@ -4,6 +4,7 @@
  "publisher": "Yacht Club Games",
  "released": "20170303",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1FE2563D9B1FF9B4",

@@ -1,6 +1,6 @@
 # SONIC FORCES™ Digital Bonus Edition
 
-**Title ID:** `0100111004460000` · **Publisher:** SEGA · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100111004460000` · **Publisher:** SEGA · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

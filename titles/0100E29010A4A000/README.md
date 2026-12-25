@@ -1,6 +1,6 @@
 # Wanba Warriors
 
-**Title ID:** `0100E29010A4A000` · **Publisher:** Zodiac Interactive · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E29010A4A000` · **Publisher:** Zodiac Interactive · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

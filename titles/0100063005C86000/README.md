@@ -1,6 +1,6 @@
 # Phantom Breaker: Battle Grounds Overdrive
 
-**Title ID:** `0100063005C86000` · **Publisher:** MAGES. · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100063005C86000` · **Publisher:** MAGES. · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

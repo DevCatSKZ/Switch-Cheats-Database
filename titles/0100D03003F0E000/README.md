@@ -1,6 +1,6 @@
 # Nine Parchments
 
-**Title ID:** `0100D03003F0E000` · **Publisher:** Frozenbyte · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D03003F0E000` · **Publisher:** Frozenbyte · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

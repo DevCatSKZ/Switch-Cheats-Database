@@ -1,6 +1,6 @@
 # Prince of Persia: The Lost Crown DEMO
 
-**Title ID:** `0100EF101D0EE000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EF101D0EE000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

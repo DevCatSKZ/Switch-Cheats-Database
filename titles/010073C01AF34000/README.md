@@ -1,6 +1,6 @@
 # LEGO® Horizon Adventures™
 
-**Title ID:** `010073C01AF34000` · **Publisher:** PlayStation Publishing · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010073C01AF34000` · **Publisher:** PlayStation Publishing · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

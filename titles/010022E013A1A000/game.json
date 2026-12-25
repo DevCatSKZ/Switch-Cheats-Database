@@ -4,6 +4,7 @@
  "publisher": "PM Studios",
  "released": "20210824",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1A9DF794AC0099F3",

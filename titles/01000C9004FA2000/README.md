@@ -1,6 +1,6 @@
 # ACA NeoGeo: Robo Army
 
-**Title ID:** `01000C9004FA2000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000C9004FA2000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

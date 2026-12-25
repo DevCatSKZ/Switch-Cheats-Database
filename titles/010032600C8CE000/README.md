@@ -1,6 +1,6 @@
 # Goat Simulator: The GOATY
 
-**Title ID:** `010032600C8CE000` · **Publisher:** Coffee Stain · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010032600C8CE000` · **Publisher:** Coffee Stain · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

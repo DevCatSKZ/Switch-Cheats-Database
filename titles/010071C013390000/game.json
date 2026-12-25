@@ -4,6 +4,7 @@
  "publisher": "KOEI TECMO AMERICA",
  "released": "20211109",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D8278814BC44E5D3",

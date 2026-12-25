@@ -4,6 +4,7 @@
  "publisher": "KLab",
  "released": "20240711",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8BECF8B1CDBE7035",

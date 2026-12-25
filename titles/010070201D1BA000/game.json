@@ -4,6 +4,7 @@
  "publisher": "Fireshine Games",
  "released": "20241017",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "82349360C21DD101",

@@ -1,6 +1,6 @@
 # Riverbond
 
-**Title ID:** `010087200289A000` · **Publisher:** Cococucumber · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010087200289A000` · **Publisher:** Cococucumber · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Pokken Tournament DX
 
-**Title ID:** `0100B3F000BE2000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B3F000BE2000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

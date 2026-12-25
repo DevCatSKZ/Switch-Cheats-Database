@@ -4,6 +4,7 @@
  "publisher": "EntwicklerX",
  "released": "20181115",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "21CC83CF5A6C67AE",

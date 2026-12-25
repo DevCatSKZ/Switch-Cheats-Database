@@ -1,6 +1,6 @@
 # Batbarian: Testament of the Primordials
 
-**Title ID:** `01005F3012748000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005F3012748000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

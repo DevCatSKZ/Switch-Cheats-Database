@@ -1,6 +1,6 @@
 # 雷電Ⅳ×MIKADO remix
 
-**Title ID:** `01005CD013116000` · **Publisher:** モス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01005CD013116000` · **Publisher:** モス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

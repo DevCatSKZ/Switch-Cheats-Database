@@ -1,6 +1,6 @@
 # Monster destroyer
 
-**Title ID:** `01004CC018D22000` · **Publisher:** Elusor · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004CC018D22000` · **Publisher:** Elusor · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Eden Genesis
 
-**Title ID:** `0100D9D01D4B2000` · **Publisher:** Aeternum Game Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D9D01D4B2000` · **Publisher:** Aeternum Game Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

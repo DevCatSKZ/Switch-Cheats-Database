@@ -4,6 +4,7 @@
  "publisher": "Punnu Games",
  "released": "20250307",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6A07B0DD4C412BDD",

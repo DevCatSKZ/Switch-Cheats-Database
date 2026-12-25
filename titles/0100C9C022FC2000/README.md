@@ -1,6 +1,6 @@
 # Fast & Furious: Arcade Edition
 
-**Title ID:** `0100C9C022FC2000` · **Publisher:** Game Mill · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C9C022FC2000` · **Publisher:** Game Mill · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

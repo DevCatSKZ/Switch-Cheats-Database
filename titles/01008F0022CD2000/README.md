@@ -1,6 +1,6 @@
 # Kentum
 
-**Title ID:** `01008F0022CD2000` · **Publisher:** V Publishing · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008F0022CD2000` · **Publisher:** V Publishing · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

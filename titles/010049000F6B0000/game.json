@@ -4,6 +4,7 @@
  "publisher": "Zotnip Games",
  "released": "20200324",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DBE0AB47C73D874A",

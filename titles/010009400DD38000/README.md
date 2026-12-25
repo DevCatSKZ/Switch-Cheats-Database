@@ -1,6 +1,6 @@
 # 룬 팩토리 4 스페셜
 
-**Title ID:** `010009400DD38000` · **Publisher:** SEGA · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010009400DD38000` · **Publisher:** SEGA · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

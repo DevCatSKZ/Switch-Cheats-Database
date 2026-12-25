@@ -1,6 +1,6 @@
 # Dust & Neon
 
-**Title ID:** `01007A5018178000` · **Publisher:** Rogue Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007A5018178000` · **Publisher:** Rogue Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

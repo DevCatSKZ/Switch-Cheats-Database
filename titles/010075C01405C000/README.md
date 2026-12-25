@@ -1,6 +1,6 @@
 # Conway: Disappearance at Dahlia View
 
-**Title ID:** `010075C01405C000` · **Publisher:** Fireshine Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010075C01405C000` · **Publisher:** Fireshine Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

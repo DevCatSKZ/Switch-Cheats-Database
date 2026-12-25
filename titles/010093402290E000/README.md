@@ -1,6 +1,6 @@
 # Ogu and the Secret Forest
 
-**Title ID:** `010093402290E000` · **Publisher:** SHINSEGAE I&C · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010093402290E000` · **Publisher:** SHINSEGAE I&C · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

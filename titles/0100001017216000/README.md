@@ -1,6 +1,6 @@
 # Labyrinth of Galleria: The Moon Society
 
-**Title ID:** `0100001017216000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100001017216000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

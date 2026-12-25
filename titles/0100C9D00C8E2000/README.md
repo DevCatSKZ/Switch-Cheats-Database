@@ -1,6 +1,6 @@
 # GhoulBoy (グールボーイ)
 
-**Title ID:** `0100C9D00C8E2000` · **Publisher:** eastasiasoft · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100C9D00C8E2000` · **Publisher:** eastasiasoft · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

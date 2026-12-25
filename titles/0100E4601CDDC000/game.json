@@ -4,6 +4,7 @@
  "publisher": "qureate",
  "released": "20240215",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A49A06662341B3F8",

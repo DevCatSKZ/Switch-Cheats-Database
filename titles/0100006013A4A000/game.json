@@ -4,6 +4,7 @@
  "publisher": "Max Interactive Studio",
  "released": "20210119",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "020C7008B8751C4D",

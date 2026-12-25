@@ -1,6 +1,6 @@
 # Niche - a genetics survival game
 
-**Title ID:** `01000EC010BF4000` · **Publisher:** Stray Fawn · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000EC010BF4000` · **Publisher:** Stray Fawn · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Kero Blaster
 
-**Title ID:** `0100DA200A09A000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA200A09A000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

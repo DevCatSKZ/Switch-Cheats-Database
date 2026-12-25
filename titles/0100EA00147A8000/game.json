@@ -4,6 +4,7 @@
  "publisher": "Brownmonster",
  "released": "20210819",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1AA82ED09C36CE28",

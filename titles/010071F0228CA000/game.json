@@ -4,6 +4,7 @@
  "publisher": "Top Hat Studios",
  "released": "20250513",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DE26B43C3D21B3A3",

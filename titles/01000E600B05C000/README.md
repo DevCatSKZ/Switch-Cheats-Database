@@ -1,6 +1,6 @@
 # 魔界戰記DISGAEA Refine
 
-**Title ID:** `01000E600B05C000` · **Publisher:** SEGA · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `01000E600B05C000` · **Publisher:** SEGA · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

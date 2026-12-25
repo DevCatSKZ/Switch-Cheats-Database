@@ -1,6 +1,6 @@
 # BEYBLADE X XONE
 
-**Title ID:** `0100E2301FB1E000` · **Publisher:** FURYU Corporation · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E2301FB1E000` · **Publisher:** FURYU Corporation · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

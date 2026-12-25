@@ -4,6 +4,7 @@
  "publisher": "Grey Box",
  "released": "20171114",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B426F56F027E8231",

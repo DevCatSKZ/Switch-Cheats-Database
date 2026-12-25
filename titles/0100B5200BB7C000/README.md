@@ -1,6 +1,6 @@
 # ToeJam & Earl: Back in the Groove!
 
-**Title ID:** `0100B5200BB7C000` · **Publisher:** HumaNature Studios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B5200BB7C000` · **Publisher:** HumaNature Studios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

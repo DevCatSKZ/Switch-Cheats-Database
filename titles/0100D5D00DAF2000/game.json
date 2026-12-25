@@ -4,6 +4,7 @@
  "publisher": "Brain Seal Entertainment",
  "released": "20191127",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8E66D62EF6A31E46",

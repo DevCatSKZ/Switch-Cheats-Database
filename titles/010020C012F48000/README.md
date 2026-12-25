@@ -1,6 +1,6 @@
 # Rising Hell
 
-**Title ID:** `010020C012F48000` · **Publisher:** Chorus Worldwide Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010020C012F48000` · **Publisher:** Chorus Worldwide Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Arcade Archives Shanghai III
 
-**Title ID:** `01003A4001DD4000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01003A4001DD4000` · **Publisher:** HAMSTER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

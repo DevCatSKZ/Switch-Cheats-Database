@@ -1,6 +1,6 @@
 # Trouble Witches Final!
 
-**Title ID:** `0100D06018DCA000` · **Publisher:** ロケットエンジン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100D06018DCA000` · **Publisher:** ロケットエンジン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

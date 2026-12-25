@@ -1,6 +1,6 @@
 # Wizardry: The Five Ordeals
 
-**Title ID:** `010090E0205D2000` · **Publisher:** Game\*Spark Publishing · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010090E0205D2000` · **Publisher:** Game\*Spark Publishing · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

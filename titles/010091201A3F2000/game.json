@@ -4,6 +4,7 @@
  "publisher": "Cinemax",
  "released": "20240919",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0D0B32EF782E2B68",

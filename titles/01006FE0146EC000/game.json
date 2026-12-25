@@ -4,6 +4,7 @@
  "publisher": "ESDigital Games",
  "released": "20230505",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D9A0DAA12C2B4B2D",

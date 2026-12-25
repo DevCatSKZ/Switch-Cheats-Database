@@ -1,6 +1,6 @@
 # Summer Sweetheart
 
-**Title ID:** `01004E500DB9E000` · **Publisher:** Funalter Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004E500DB9E000` · **Publisher:** Funalter Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

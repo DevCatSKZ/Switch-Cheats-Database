@@ -1,6 +1,6 @@
 # Simonas Requiem
 
-**Title ID:** `0100E8C019B36000` · **Publisher:** Team Simona · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E8C019B36000` · **Publisher:** Team Simona · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

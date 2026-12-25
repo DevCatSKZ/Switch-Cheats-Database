@@ -1,6 +1,6 @@
 # 魔物娘と不思議な冒険～力の宝珠と帰還の塔～
 
-**Title ID:** `01007550129B2000` · **Publisher:** わくわくゲームズ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01007550129B2000` · **Publisher:** わくわくゲームズ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

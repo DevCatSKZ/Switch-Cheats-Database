@@ -4,6 +4,7 @@
  "publisher": "QUANTIC DREAM",
  "released": "20210304",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1D327B699C913A47",

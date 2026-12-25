@@ -1,6 +1,6 @@
 # The Bug Butcher (ザ・バグ・ブッチャー)
 
-**Title ID:** `0100CA900B6BA000` · **Publisher:** eastasiasoft · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `0100CA900B6BA000` · **Publisher:** eastasiasoft · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

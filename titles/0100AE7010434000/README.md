@@ -1,6 +1,6 @@
 # Beyond Enemy Lines - Remastered Edition
 
-**Title ID:** `0100AE7010434000` · **Publisher:** Polygon Art · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AE7010434000` · **Publisher:** Polygon Art · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

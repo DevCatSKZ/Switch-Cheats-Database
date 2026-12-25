@@ -1,6 +1,6 @@
 # Wonder Blade
 
-**Title ID:** `010037A00F5E2000` · **Publisher:** East2west Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010037A00F5E2000` · **Publisher:** East2west Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Wombat Brawler",
  "released": "20251218",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "37E2DA99C79E9BAD",

@@ -1,6 +1,6 @@
 # Hero of Fate
 
-**Title ID:** `010082501DAF2000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010082501DAF2000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

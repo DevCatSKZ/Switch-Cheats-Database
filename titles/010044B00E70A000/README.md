@@ -1,6 +1,6 @@
 # Foregone
 
-**Title ID:** `010044B00E70A000` · **Publisher:** Big Blue Bubble · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010044B00E70A000` · **Publisher:** Big Blue Bubble · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

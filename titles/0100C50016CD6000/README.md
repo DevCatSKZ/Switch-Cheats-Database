@@ -1,6 +1,6 @@
 # MistWorld the after2
 
-**Title ID:** `0100C50016CD6000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100C50016CD6000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

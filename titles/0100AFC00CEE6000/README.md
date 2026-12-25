@@ -1,6 +1,6 @@
 # ダンジョンに出会いを求めるのは間違っているだろうかインフィニト・コンバーテ
 
-**Title ID:** `0100AFC00CEE6000` · **Publisher:** MAGES. · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100AFC00CEE6000` · **Publisher:** MAGES. · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

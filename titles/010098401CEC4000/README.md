@@ -1,6 +1,6 @@
 # TEVI
 
-**Title ID:** `010098401CEC4000` · **Publisher:** Neverland Entertainment · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010098401CEC4000` · **Publisher:** Neverland Entertainment · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

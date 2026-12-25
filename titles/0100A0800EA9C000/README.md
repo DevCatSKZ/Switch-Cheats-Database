@@ -1,6 +1,6 @@
 # Bite the Bullet
 
-**Title ID:** `0100A0800EA9C000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A0800EA9C000` · **Publisher:** Graffiti Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

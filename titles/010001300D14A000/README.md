@@ -1,6 +1,6 @@
 # Castle Crashers Remastered
 
-**Title ID:** `010001300D14A000` · **Publisher:** The Behemoth · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010001300D14A000` · **Publisher:** The Behemoth · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

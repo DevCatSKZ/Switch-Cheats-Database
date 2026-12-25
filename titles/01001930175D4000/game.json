@@ -4,6 +4,7 @@
  "publisher": "Walaber Entertainment",
  "released": "20221208",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "349733674F10BFB2",

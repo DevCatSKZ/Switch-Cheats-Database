@@ -4,6 +4,7 @@
  "publisher": "Stormind Games",
  "released": "20201013",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B999BD4C357F1BE3",

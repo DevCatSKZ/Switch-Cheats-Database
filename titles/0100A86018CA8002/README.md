@@ -1,6 +1,6 @@
 # Baten Kaitos II HD Remaster (Asia)
 
-**Title ID:** `0100A86018CA8002` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `0100A86018CA8002` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

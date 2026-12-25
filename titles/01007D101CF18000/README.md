@@ -1,6 +1,6 @@
 # Edge of Sanity
 
-**Title ID:** `01007D101CF18000` · **Publisher:** Daedalic Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007D101CF18000` · **Publisher:** Daedalic Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

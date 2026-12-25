@@ -4,6 +4,7 @@
  "publisher": "Zen Studios",
  "released": "20200331",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1ED621DD90BCD575",

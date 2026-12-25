@@ -1,6 +1,6 @@
 # Time on Frog Island
 
-**Title ID:** `01005F10162CA000` · **Publisher:** Silver Lining · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005F10162CA000` · **Publisher:** Silver Lining · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

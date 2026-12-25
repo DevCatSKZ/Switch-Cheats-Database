@@ -4,6 +4,7 @@
  "publisher": "Super Icon",
  "released": "20200507",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B662A47BDEA4DC4C",

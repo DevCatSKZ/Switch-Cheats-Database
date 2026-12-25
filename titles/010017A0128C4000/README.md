@@ -1,6 +1,6 @@
 # JoJo's Bizarre Adventure: All-Star Battle R
 
-**Title ID:** `010017A0128C4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010017A0128C4000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Take-Two Interactive",
  "released": "20210323",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "818C98B885460561",

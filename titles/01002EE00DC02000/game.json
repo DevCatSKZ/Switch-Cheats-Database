@@ -4,6 +4,7 @@
  "publisher": "KalypsoMediaGroup",
  "released": "20200619",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "126D0DE908B959FE",

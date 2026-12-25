@@ -1,6 +1,6 @@
 # KINGDOM HEARTS Melody of Memory
 
-**Title ID:** `01005D2011EA8000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01005D2011EA8000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

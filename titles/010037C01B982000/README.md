@@ -1,6 +1,6 @@
 # Xuan Yuan Sword: Mists Beyond the Mountains
 
-**Title ID:** `010037C01B982000` · **Publisher:** eastasiasoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010037C01B982000` · **Publisher:** eastasiasoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

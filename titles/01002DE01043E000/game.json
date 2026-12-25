@@ -4,6 +4,7 @@
  "publisher": "Skybox Labs",
  "released": "20200313",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7ACA9116672A7795",

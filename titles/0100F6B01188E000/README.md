@@ -1,6 +1,6 @@
 # Little Big Workshop
 
-**Title ID:** `0100F6B01188E000` · **Publisher:** HandyGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F6B01188E000` · **Publisher:** HandyGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

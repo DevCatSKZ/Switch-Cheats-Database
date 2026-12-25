@@ -4,6 +4,7 @@
  "publisher": "Thunder Sparrow",
  "released": "20210118",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "67FCF2133C80E746",

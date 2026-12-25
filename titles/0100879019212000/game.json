@@ -4,6 +4,7 @@
  "publisher": "chaosmonger studio",
  "released": "20230125",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "050847C027473AE3",

@@ -4,6 +4,7 @@
  "publisher": "Ysbryd Games",
  "released": "20220922",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FF82E119649917BF",

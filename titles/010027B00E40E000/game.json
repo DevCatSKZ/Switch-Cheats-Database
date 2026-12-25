@@ -4,6 +4,7 @@
  "publisher": "Annapurna Interactive",
  "released": "20191209",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "663E05AB067861EC",

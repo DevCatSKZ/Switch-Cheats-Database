@@ -4,6 +4,7 @@
  "publisher": "Strange Scaffold",
  "released": "20250814",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D3FFD17D086EDC2B",

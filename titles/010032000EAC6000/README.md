@@ -1,6 +1,6 @@
 # Neon Drive
 
-**Title ID:** `010032000EAC6000` · **Publisher:** Fraoula · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010032000EAC6000` · **Publisher:** Fraoula · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

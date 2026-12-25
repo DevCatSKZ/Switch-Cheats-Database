@@ -1,6 +1,6 @@
 # ZIC: Zombies in City
 
-**Title ID:** `010049E017598000` · **Publisher:** Megame · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010049E017598000` · **Publisher:** Megame · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Mary Skelter 2
 
-**Title ID:** `01003DE00C95E000` · **Publisher:** Idea Factory · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003DE00C95E000` · **Publisher:** Idea Factory · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

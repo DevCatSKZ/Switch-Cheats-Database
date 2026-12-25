@@ -1,6 +1,6 @@
 # Forgive Me Father
 
-**Title ID:** `0100A2A01A026000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A2A01A026000` · **Publisher:** Fulqrum Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

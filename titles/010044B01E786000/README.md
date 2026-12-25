@@ -1,6 +1,6 @@
 # Big Helmet Heroes
 
-**Title ID:** `010044B01E786000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010044B01E786000` · **Publisher:** Plug In Digital · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

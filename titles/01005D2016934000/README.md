@@ -1,6 +1,6 @@
 # Ghostbusters: Spirits Unleashed Ecto Edition
 
-**Title ID:** `01005D2016934000` · **Publisher:** IllFonic · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005D2016934000` · **Publisher:** IllFonic · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Counter Crossline: Crime War
 
-**Title ID:** `010041E01949A000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010041E01949A000` · **Publisher:** TROOOZE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

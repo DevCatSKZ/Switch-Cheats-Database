@@ -1,6 +1,6 @@
 # METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version
 
-**Title ID:** `010089601C4F6000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010089601C4F6000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

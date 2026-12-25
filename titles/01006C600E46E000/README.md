@@ -1,6 +1,6 @@
 # Samurai Jack: Battle Through Time
 
-**Title ID:** `01006C600E46E000` · **Publisher:** Adult Swim Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006C600E46E000` · **Publisher:** Adult Swim Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

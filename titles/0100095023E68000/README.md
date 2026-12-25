@@ -1,6 +1,6 @@
 # Wildkeepers Rising
 
-**Title ID:** `0100095023E68000` · **Publisher:** Lioncode Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100095023E68000` · **Publisher:** Lioncode Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

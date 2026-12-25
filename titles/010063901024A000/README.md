@@ -1,6 +1,6 @@
 # Projection: First Light
 
-**Title ID:** `010063901024A000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010063901024A000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

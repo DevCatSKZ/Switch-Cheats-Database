@@ -4,6 +4,7 @@
  "publisher": "Enhance",
  "released": "20211008",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "02E64F62153C1F00",

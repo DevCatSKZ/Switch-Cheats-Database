@@ -1,6 +1,6 @@
 # void tRrLM(); //Void Terrarium
 
-**Title ID:** `0100FF7010E7E000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FF7010E7E000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

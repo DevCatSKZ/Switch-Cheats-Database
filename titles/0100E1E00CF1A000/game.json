@@ -4,6 +4,7 @@
  "publisher": "nWay",
  "released": "20190326",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CF6726CDEC67C44F",

@@ -1,6 +1,6 @@
 # Illusion of L'Phalcia
 
-**Title ID:** `01000B700EC22000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000B700EC22000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

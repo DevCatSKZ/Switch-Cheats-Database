@@ -1,6 +1,6 @@
 # 真・女神轉生Ⅴ
 
-**Title ID:** `010038D0133C2000` · **Publisher:** SEGA · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `010038D0133C2000` · **Publisher:** SEGA · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

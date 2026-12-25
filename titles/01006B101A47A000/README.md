@@ -1,6 +1,6 @@
 # The Legend of Steel Empire
 
-**Title ID:** `01006B101A47A000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006B101A47A000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

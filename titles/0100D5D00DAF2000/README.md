@@ -1,6 +1,6 @@
 # Story of a Gladiator
 
-**Title ID:** `0100D5D00DAF2000` · **Publisher:** Brain Seal Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D5D00DAF2000` · **Publisher:** Brain Seal Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

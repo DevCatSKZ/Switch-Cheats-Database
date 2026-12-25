@@ -4,6 +4,7 @@
  "publisher": "OverGamez",
  "released": "20210925",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3C3403E4FD99C440",

@@ -1,6 +1,6 @@
 # Guilty Gear -Strive- Nintendo Switch Edition
 
-**Title ID:** `0100AB401F136000` · **Publisher:** ARC SYSTEM WORKS · **Region:** JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AB401F136000` · **Publisher:** ARC SYSTEM WORKS · **Region:** JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

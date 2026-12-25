@@ -1,6 +1,6 @@
 # Jets'n'Guns
 
-**Title ID:** `010026200FF36000` · **Publisher:** Rake in Grass · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010026200FF36000` · **Publisher:** Rake in Grass · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

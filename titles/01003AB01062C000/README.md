@@ -1,6 +1,6 @@
 # Shaolin vs Wutang
 
-**Title ID:** `01003AB01062C000` · **Publisher:** GODSPEED GAMES · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01003AB01062C000` · **Publisher:** GODSPEED GAMES · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

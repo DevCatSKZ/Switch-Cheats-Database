@@ -4,6 +4,7 @@
  "publisher": "BeXide",
  "released": "20240222",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C43F5128E8E666AC",

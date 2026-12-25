@@ -4,6 +4,7 @@
  "publisher": "Make Good Games",
  "released": "20240725",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ED9DF7F2A227854F",

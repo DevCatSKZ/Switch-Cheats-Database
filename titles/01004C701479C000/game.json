@@ -4,6 +4,7 @@
  "publisher": "101XP",
  "released": "20221020",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "688B6CCFE599004E",

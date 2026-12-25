@@ -1,6 +1,6 @@
 # Chronicles of the Wolf
 
-**Title ID:** `01009A5021534000` · **Publisher:** PQube · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009A5021534000` · **Publisher:** PQube · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

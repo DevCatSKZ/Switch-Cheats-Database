@@ -4,6 +4,7 @@
  "publisher": "Point N' Sheep",
  "released": "20241010",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0534D52EA5E45628",

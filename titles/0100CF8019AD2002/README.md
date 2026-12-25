@@ -1,6 +1,6 @@
 # Rhapsody: Marl Kingdom Chronicles
 
-**Title ID:** `0100CF8019AD2002` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CF8019AD2002` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Coatsink Software",
  "released": "20231121",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6ADCA0D07D5CA458",

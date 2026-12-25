@@ -4,6 +4,7 @@
  "publisher": "GZOE",
  "released": "20261119",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "172821E7C748F5FA",

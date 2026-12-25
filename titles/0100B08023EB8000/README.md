@@ -1,6 +1,6 @@
 # The NameLess: Slay Dragon
 
-**Title ID:** `0100B08023EB8000` · **Publisher:** WhisperGames · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B08023EB8000` · **Publisher:** WhisperGames · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

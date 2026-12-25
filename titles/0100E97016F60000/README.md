@@ -1,6 +1,6 @@
 # South of the Circle
 
-**Title ID:** `0100E97016F60000` · **Publisher:** 11 bit studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E97016F60000` · **Publisher:** 11 bit studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

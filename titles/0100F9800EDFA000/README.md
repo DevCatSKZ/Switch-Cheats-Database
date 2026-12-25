@@ -1,6 +1,6 @@
 # KATANA KAMI: A Way of the Samurai Story
 
-**Title ID:** `0100F9800EDFA000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F9800EDFA000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

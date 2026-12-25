@@ -4,6 +4,7 @@
  "publisher": "Super Villain Games",
  "released": "20210305",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B99305304DF99C41",

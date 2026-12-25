@@ -1,6 +1,6 @@
 # LUNAR Remastered Collection
 
-**Title ID:** `0100DCD01E9EE000` · **Publisher:** GungHo America · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100DCD01E9EE000` · **Publisher:** GungHo America · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

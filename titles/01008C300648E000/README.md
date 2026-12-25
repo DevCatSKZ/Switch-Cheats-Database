@@ -1,6 +1,6 @@
 # Letter Quest Remastered
 
-**Title ID:** `01008C300648E000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008C300648E000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

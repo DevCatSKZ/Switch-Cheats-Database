@@ -1,6 +1,6 @@
 # Blade Assault
 
-**Title ID:** `0100EA1018A2E000` · **Publisher:** PM Studios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100EA1018A2E000` · **Publisher:** PM Studios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

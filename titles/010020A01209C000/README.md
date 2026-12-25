@@ -1,6 +1,6 @@
 # El Hijo - A Wild West Tale
 
-**Title ID:** `010020A01209C000` · **Publisher:** HandyGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010020A01209C000` · **Publisher:** HandyGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

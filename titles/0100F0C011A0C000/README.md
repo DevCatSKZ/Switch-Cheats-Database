@@ -1,6 +1,6 @@
 # Captain Sabertooth and the Magic Diamond
 
-**Title ID:** `0100F0C011A0C000` · **Publisher:** Ravn Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F0C011A0C000` · **Publisher:** Ravn Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

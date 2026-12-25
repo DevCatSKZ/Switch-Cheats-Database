@@ -1,6 +1,6 @@
 # Space Revenge
 
-**Title ID:** `0100E0D014C4C000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E0D014C4C000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

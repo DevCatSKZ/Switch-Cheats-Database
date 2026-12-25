@@ -1,6 +1,6 @@
 # No More Heroes 3
 
-**Title ID:** `01007C600EB42000` · **Publisher:** Grasshopper Manufacture · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007C600EB42000` · **Publisher:** Grasshopper Manufacture · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

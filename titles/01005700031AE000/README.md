@@ -1,6 +1,6 @@
 # Disgaea 5 Complete
 
-**Title ID:** `01005700031AE000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005700031AE000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

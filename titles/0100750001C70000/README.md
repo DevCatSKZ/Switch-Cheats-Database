@@ -1,6 +1,6 @@
 # Duck Game
 
-**Title ID:** `0100750001C70000` · **Publisher:** LANDON J PODBIELSKI · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100750001C70000` · **Publisher:** LANDON J PODBIELSKI · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

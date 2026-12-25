@@ -1,6 +1,6 @@
 # While the Iron's Hot
 
-**Title ID:** `010075E01C1B4000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010075E01C1B4000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

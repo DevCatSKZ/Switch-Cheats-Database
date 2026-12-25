@@ -1,6 +1,6 @@
 # PixelJunk™ Monsters 2
 
-**Title ID:** `0100E4D00A690000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4D00A690000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

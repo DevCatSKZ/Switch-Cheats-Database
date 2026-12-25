@@ -1,6 +1,6 @@
 # Cruis n Blast
 
-**Title ID:** `0100B41013C82000` · **Publisher:** Raw Thrills · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B41013C82000` · **Publisher:** Raw Thrills · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

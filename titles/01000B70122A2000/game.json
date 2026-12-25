@@ -4,6 +4,7 @@
  "publisher": "Fireshine Games",
  "released": "20210128",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5CFDD9F0DAF0308E",

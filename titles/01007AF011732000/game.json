@@ -4,6 +4,7 @@
  "publisher": "レジスタ",
  "released": "20200702",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "FCB101343C2E1845",

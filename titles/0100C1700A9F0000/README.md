@@ -1,6 +1,6 @@
 # Streets of Red - Devil's Dare Deluxe
 
-**Title ID:** `0100C1700A9F0000` · **Publisher:** Secret Base · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C1700A9F0000` · **Publisher:** Secret Base · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

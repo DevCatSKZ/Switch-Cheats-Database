@@ -4,6 +4,7 @@
  "publisher": "NextGen Reality",
  "released": "20200917",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "489A7372C2FD7948",

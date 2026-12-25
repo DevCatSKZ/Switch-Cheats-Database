@@ -4,6 +4,7 @@
  "publisher": "Behaviour Interactive",
  "released": "20190924",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "348F18A8850B1E15",

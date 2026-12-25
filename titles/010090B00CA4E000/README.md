@@ -1,6 +1,6 @@
 # キャプテン翼 RISE OF NEW CHAMPIONS
 
-**Title ID:** `010090B00CA4E000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `010090B00CA4E000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Lunar Ray Games",
  "released": "20190604",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "95947700181F5C61",

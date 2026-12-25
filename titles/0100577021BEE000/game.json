@@ -4,6 +4,7 @@
  "publisher": "Gametry",
  "released": "20250214",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E966F391535B4144",

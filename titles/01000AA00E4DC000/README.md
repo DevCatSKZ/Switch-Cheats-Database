@@ -1,6 +1,6 @@
 # スチームワールドクエスト
 
-**Title ID:** `01000AA00E4DC000` · **Publisher:** Thunderful · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01000AA00E4DC000` · **Publisher:** Thunderful · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

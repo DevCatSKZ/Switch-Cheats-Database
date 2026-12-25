@@ -4,6 +4,7 @@
  "publisher": "Eggtart",
  "released": "20250213",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B71884EF9E7AEBDF",

@@ -1,6 +1,6 @@
 # Realm Royale Reforged
 
-**Title ID:** `0100CC400DDE8000` · **Publisher:** Hi-Rez Studios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100CC400DDE8000` · **Publisher:** Hi-Rez Studios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Ninja Five-O
 
-**Title ID:** `01006E5019C4C000` · **Publisher:** KONAMI · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006E5019C4C000` · **Publisher:** KONAMI · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

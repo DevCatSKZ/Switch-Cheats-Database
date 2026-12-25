@@ -4,6 +4,7 @@
  "publisher": "Jesper Erlandsen",
  "released": "20201103",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5971FEAA4EE83249",

@@ -1,6 +1,6 @@
 # Radical Rabbit Stew
 
-**Title ID:** `0100C8B00D2BE000` · **Publisher:** Pugstorm · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C8B00D2BE000` · **Publisher:** Pugstorm · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

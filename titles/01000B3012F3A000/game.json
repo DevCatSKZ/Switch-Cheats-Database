@@ -4,6 +4,7 @@
  "publisher": "Thorium Entertainment",
  "released": "20210211",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "72C59093E64EAB49",

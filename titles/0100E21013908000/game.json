@@ -4,6 +4,7 @@
  "publisher": "Aspyr",
  "released": "20210513",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "443720D367E15543",

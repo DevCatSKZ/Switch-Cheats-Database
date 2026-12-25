@@ -1,6 +1,6 @@
 # Zombo Buster Advance
 
-**Title ID:** `0100BC5014D68000` · **Publisher:** Silesia Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BC5014D68000` · **Publisher:** Silesia Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

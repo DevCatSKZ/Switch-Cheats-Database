@@ -4,6 +4,7 @@
  "publisher": "StudioMDHR",
  "released": "20190418",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D02CD50295124A48",

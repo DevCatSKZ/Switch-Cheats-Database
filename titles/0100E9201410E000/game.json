@@ -4,6 +4,7 @@
  "publisher": "pixel games",
  "released": "20210303",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "23B711B95E9F4C78",

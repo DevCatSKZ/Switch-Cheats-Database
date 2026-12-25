@@ -1,6 +1,6 @@
 # World of One
 
-**Title ID:** `0100EBA0144C0000` · **Publisher:** Grimwood Team · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EBA0144C0000` · **Publisher:** Grimwood Team · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

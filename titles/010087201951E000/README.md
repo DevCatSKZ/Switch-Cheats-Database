@@ -1,6 +1,6 @@
 # Afterthought
 
-**Title ID:** `010087201951E000` · **Publisher:** Studio Moondowner · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010087201951E000` · **Publisher:** Studio Moondowner · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Bit Dungeon Plus
 
-**Title ID:** `0100C6E0047C8000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C6E0047C8000` · **Publisher:** Dolores Ent. · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

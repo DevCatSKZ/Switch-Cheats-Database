@@ -1,6 +1,6 @@
 # Farming Camp
 
-**Title ID:** `0100CE4026B60000` · **Publisher:** Soedesco · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100CE4026B60000` · **Publisher:** Soedesco · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

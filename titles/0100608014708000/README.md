@@ -1,6 +1,6 @@
 # Dandy Ace
 
-**Title ID:** `0100608014708000` · **Publisher:** NEOWIZ · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100608014708000` · **Publisher:** NEOWIZ · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

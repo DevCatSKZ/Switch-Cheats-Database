@@ -1,6 +1,6 @@
 # Nintendo World Championships: NES Edition
 
-**Title ID:** `0100AD10185F8000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD10185F8000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

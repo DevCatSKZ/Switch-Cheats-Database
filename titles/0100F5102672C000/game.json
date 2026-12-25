@@ -4,6 +4,7 @@
  "publisher": "Kwalee",
  "released": "20260519",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2418047EB2F58DB9",

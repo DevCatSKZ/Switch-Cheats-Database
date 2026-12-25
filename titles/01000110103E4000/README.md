@@ -1,6 +1,6 @@
 # RICO: London
 
-**Title ID:** `01000110103E4000` · **Publisher:** Numskull Games · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01000110103E4000` · **Publisher:** Numskull Games · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

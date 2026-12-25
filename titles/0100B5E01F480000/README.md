@@ -1,6 +1,6 @@
 # Conjured Through Death
 
-**Title ID:** `0100B5E01F480000` · **Publisher:** Game Lab · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B5E01F480000` · **Publisher:** Game Lab · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

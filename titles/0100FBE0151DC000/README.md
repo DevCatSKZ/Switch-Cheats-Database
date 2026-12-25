@@ -1,6 +1,6 @@
 # THE Card Battle: Eternal Destiny
 
-**Title ID:** `0100FBE0151DC000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100FBE0151DC000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

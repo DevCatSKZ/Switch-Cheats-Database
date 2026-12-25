@@ -1,6 +1,6 @@
 # Dusk Diver 2
 
-**Title ID:** `01008AF016240000` · **Publisher:** JUSTDAN · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01008AF016240000` · **Publisher:** JUSTDAN · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

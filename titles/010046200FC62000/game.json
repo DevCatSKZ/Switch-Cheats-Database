@@ -4,6 +4,7 @@
  "publisher": "Ironhide Game Studio",
  "released": "20200227",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B1C0E2F9DBF2ADFB",

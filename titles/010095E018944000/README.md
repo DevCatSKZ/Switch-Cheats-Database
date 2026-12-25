@@ -1,6 +1,6 @@
 # Atelier Ryza 3: Alchemist of the End & the Secret Key
 
-**Title ID:** `010095E018944000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010095E018944000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

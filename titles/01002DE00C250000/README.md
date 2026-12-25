@@ -1,6 +1,6 @@
 # Children of Morta
 
-**Title ID:** `01002DE00C250000` · **Publisher:** 11 bit studios · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002DE00C250000` · **Publisher:** 11 bit studios · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

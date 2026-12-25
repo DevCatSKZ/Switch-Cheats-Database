@@ -1,6 +1,6 @@
 # Capcom Beat 'Em Up Bundle
 
-**Title ID:** `01005D200B530000` · **Publisher:** CAPCOM · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01005D200B530000` · **Publisher:** CAPCOM · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

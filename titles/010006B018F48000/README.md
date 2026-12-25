@@ -1,6 +1,6 @@
 # MythForce
 
-**Title ID:** `010006B018F48000` · **Publisher:** Beamdog · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010006B018F48000` · **Publisher:** Beamdog · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

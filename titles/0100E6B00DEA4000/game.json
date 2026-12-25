@@ -4,6 +4,7 @@
  "publisher": "Funcom Oslo",
  "released": "20190730",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B1B728101DD359DA",

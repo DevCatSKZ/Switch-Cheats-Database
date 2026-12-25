@@ -1,6 +1,6 @@
 # A Robot Named Fight
 
-**Title ID:** `0100EB600A4DA000` · **Publisher:** Hitcents · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EB600A4DA000` · **Publisher:** Hitcents · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

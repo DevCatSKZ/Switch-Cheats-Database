@@ -4,6 +4,7 @@
  "publisher": "BoomHits",
  "released": "20200710",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EE18A97637D15740",

@@ -1,6 +1,6 @@
 # Disco Elysium - The Final Cut
 
-**Title ID:** `01006C5015E84000` · **Publisher:** ZA/UM · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006C5015E84000` · **Publisher:** ZA/UM · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

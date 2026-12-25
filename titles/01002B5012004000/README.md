@@ -1,6 +1,6 @@
 # Adventures of Pip
 
-**Title ID:** `01002B5012004000` · **Publisher:** TicToc Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01002B5012004000` · **Publisher:** TicToc Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

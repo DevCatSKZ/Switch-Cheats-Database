@@ -1,6 +1,6 @@
 # Braveland Trilogy
 
-**Title ID:** `0100A5B00D3D2000` · **Publisher:** Ellada Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100A5B00D3D2000` · **Publisher:** Ellada Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

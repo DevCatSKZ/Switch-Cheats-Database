@@ -1,6 +1,6 @@
 # Conjurer Andy’s Repeatable Dungeon
 
-**Title ID:** `0100C8500CBC4000` · **Publisher:** FIREBRAND GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C8500CBC4000` · **Publisher:** FIREBRAND GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

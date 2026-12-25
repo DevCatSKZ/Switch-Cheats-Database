@@ -1,6 +1,6 @@
 # アライアンス・アライブ HDリマスター
 
-**Title ID:** `010083A00B2DA000` · **Publisher:** フリュー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010083A00B2DA000` · **Publisher:** フリュー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

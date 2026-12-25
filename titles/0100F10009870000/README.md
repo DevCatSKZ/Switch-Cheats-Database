@@ -1,6 +1,6 @@
 # 大神 絶景版
 
-**Title ID:** `0100F10009870000` · **Publisher:** カプコン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100F10009870000` · **Publisher:** カプコン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

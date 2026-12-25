@@ -1,6 +1,6 @@
 # Gekido Kintaro's Revenge
 
-**Title ID:** `010052A00942A000` · **Publisher:** Naps Team · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010052A00942A000` · **Publisher:** Naps Team · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

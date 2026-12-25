@@ -1,6 +1,6 @@
 # Cat Warrior
 
-**Title ID:** `0100CEC01F28E000` · **Publisher:** Sadi Makes Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100CEC01F28E000` · **Publisher:** Sadi Makes Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

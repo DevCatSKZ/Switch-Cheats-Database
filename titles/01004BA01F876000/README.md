@@ -1,6 +1,6 @@
 # FAIRY TAIL２
 
-**Title ID:** `01004BA01F876000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01004BA01F876000` · **Publisher:** KOEI TECMO GAMES · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

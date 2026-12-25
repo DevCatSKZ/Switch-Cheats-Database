@@ -1,6 +1,6 @@
 # Chroma Squad
 
-**Title ID:** `010012E00EA66000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010012E00EA66000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

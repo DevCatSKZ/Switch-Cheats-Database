@@ -1,6 +1,6 @@
 # Bubsy: Paws on Fire!
 
-**Title ID:** `0100DBE00C554000` · **Publisher:** Atari · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DBE00C554000` · **Publisher:** Atari · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Hentai Girls Panic
 
-**Title ID:** `01000BD01E5EE000` · **Publisher:** 17Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000BD01E5EE000` · **Publisher:** 17Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

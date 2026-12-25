@@ -1,6 +1,6 @@
 # Freedom Planet 2
 
-**Title ID:** `01009A301B6D8000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009A301B6D8000` · **Publisher:** Marvelous (XSEED) · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

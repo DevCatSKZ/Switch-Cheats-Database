@@ -4,6 +4,7 @@
  "publisher": "Cellar Door Games",
  "released": "20181106",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C4B40301FB00E359",

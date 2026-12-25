@@ -1,6 +1,6 @@
 # Unepic
 
-**Title ID:** `01008F80049C6000` · **Publisher:** unepic fran · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008F80049C6000` · **Publisher:** unepic fran · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

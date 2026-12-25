@@ -4,6 +4,7 @@
  "publisher": "Mommys Best Games",
  "released": "20210318",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "48C172D0E2F4BE42",

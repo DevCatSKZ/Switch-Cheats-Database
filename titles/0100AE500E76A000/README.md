@@ -1,6 +1,6 @@
 # AeternoBlade II: Infinity
 
-**Title ID:** `0100AE500E76A000` · **Publisher:** CORECELL · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100AE500E76A000` · **Publisher:** CORECELL · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

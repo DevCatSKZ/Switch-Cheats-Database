@@ -4,6 +4,7 @@
  "publisher": "Poppy Works",
  "released": "20190221",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BB1817C904CD13FE",

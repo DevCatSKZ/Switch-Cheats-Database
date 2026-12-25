@@ -1,6 +1,6 @@
 # The Forbidden Arts
 
-**Title ID:** `010007700D4AC000` · **Publisher:** Stingbot Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010007700D4AC000` · **Publisher:** Stingbot Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

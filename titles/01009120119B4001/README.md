@@ -1,6 +1,6 @@
 # Deathsmiles I・II Update
 
-**Title ID:** `01009120119B4001` · **Publisher:** City Connection · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01009120119B4001` · **Publisher:** City Connection · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

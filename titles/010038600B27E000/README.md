@@ -1,6 +1,6 @@
 # Bastion
 
-**Title ID:** `010038600B27E000` · **Publisher:** Supergiant Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010038600B27E000` · **Publisher:** Supergiant Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

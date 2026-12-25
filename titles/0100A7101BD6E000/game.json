@@ -4,6 +4,7 @@
  "publisher": "Super Rare Games",
  "released": "20240926",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "38D6FF36D476CFCF",

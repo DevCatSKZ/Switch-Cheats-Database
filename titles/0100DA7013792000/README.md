@@ -1,6 +1,6 @@
 # Grey Skies: A War of the Worlds Story
 
-**Title ID:** `0100DA7013792000` · **Publisher:** SteelArtsSoftware · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA7013792000` · **Publisher:** SteelArtsSoftware · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

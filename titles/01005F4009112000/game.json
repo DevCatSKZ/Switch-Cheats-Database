@@ -4,6 +4,7 @@
  "publisher": "Badland Publishing",
  "released": "20180116",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "023D9CE57D7FF64B",

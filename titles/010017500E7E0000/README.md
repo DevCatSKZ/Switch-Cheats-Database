@@ -1,6 +1,6 @@
 # Whipseey and the Lost Atlas
 
-**Title ID:** `010017500E7E0000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010017500E7E0000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

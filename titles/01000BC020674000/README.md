@@ -1,6 +1,6 @@
 # Heroine Anthem Zero 2 : Scalescars Oath
 
-**Title ID:** `01000BC020674000` · **Publisher:** Winking · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000BC020674000` · **Publisher:** Winking · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

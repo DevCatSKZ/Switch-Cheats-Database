@@ -1,6 +1,6 @@
 # Azure Striker GUNVOLT 3
 
-**Title ID:** `01004E90149AA000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004E90149AA000` · **Publisher:** Inti Creates · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

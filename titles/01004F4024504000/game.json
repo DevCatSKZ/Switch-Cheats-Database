@@ -4,6 +4,7 @@
  "publisher": "neos",
  "released": "20260716",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DD94D8957BCB4F0B",

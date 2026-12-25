@@ -1,6 +1,6 @@
 # EARTH DEFENSE FORCE: WORLD BROTHERS 2
 
-**Title ID:** `010083A01D456000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010083A01D456000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

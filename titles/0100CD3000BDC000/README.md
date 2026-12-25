@@ -1,6 +1,6 @@
 # ドラゴンクエストヒーローズI・II for Nintendo Switch
 
-**Title ID:** `0100CD3000BDC000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100CD3000BDC000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

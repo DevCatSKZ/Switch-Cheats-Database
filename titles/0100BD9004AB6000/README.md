@@ -1,6 +1,6 @@
 # Kingdom: New Lands
 
-**Title ID:** `0100BD9004AB6000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100BD9004AB6000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

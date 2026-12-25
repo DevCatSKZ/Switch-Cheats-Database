@@ -4,6 +4,7 @@
  "publisher": "refint/games",
  "released": "20251010",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ED3194E1728594DB",

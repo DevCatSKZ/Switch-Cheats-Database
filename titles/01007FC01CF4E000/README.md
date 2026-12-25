@@ -1,6 +1,6 @@
 # BLADE CHIMERA
 
-**Title ID:** `01007FC01CF4E000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01007FC01CF4E000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

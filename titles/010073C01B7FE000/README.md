@@ -1,6 +1,6 @@
 # The Smurfs 2 - The Prisoner of the Green Stone
 
-**Title ID:** `010073C01B7FE000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010073C01B7FE000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

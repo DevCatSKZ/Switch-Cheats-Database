@@ -1,6 +1,6 @@
 # The Thing: Remastered
 
-**Title ID:** `0100D4E01E49E000` · **Publisher:** Nightdive Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4E01E49E000` · **Publisher:** Nightdive Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

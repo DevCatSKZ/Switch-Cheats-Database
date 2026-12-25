@@ -1,6 +1,6 @@
 # FINAL FANTASY X/X-2 HD Remaster (JP)
 
-**Title ID:** `0100FE500D0CA000` · **Publisher:** BANDAI NAMCO Entertainment Asia · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100FE500D0CA000` · **Publisher:** BANDAI NAMCO Entertainment Asia · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

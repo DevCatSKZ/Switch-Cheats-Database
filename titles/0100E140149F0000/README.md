@@ -1,6 +1,6 @@
 # Adventure Field 4
 
-**Title ID:** `0100E140149F0000` · **Publisher:** Elushis · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E140149F0000` · **Publisher:** Elushis · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "BeautiFun Games",
  "released": "20180503",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BBF8EB91E352E244",

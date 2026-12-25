@@ -1,6 +1,6 @@
 # Croc's World 4
 
-**Title ID:** `01006B301DF0A000` · **Publisher:** Sprakelsoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006B301DF0A000` · **Publisher:** Sprakelsoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

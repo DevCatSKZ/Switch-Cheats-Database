@@ -4,6 +4,7 @@
  "publisher": "505 Games",
  "released": "20201207",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "AF2AF618C7CF574D",

@@ -4,6 +4,7 @@
  "publisher": "MP2 Games",
  "released": "20231114",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F57F70A8D9D0CD00",

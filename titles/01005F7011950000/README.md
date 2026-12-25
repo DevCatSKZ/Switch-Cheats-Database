@@ -1,6 +1,6 @@
 # ScourgeBringer
 
-**Title ID:** `01005F7011950000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005F7011950000` · **Publisher:** Plug In Digital · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

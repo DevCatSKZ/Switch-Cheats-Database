@@ -4,6 +4,7 @@
  "publisher": "Phiphen Games LLC",
  "released": "20250626",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9810773F69369BAD",

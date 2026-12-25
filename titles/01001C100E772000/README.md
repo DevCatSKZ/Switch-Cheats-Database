@@ -1,6 +1,6 @@
 # LEGO® Jurassic World
 
-**Title ID:** `01001C100E772000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001C100E772000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

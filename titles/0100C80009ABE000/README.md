@@ -1,6 +1,6 @@
 # JackQuest: The Tale of the Sword
 
-**Title ID:** `0100C80009ABE000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C80009ABE000` · **Publisher:** Blowfish Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

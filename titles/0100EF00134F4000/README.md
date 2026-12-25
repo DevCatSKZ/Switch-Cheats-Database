@@ -1,6 +1,6 @@
 # ドラゴンボールZ KAKAROT スペシャルエディション
 
-**Title ID:** `0100EF00134F4000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100EF00134F4000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

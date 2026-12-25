@@ -1,6 +1,6 @@
 # Victor Vran Overkill Edition
 
-**Title ID:** `0100E81007A06000` · **Publisher:** HaemimontGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E81007A06000` · **Publisher:** HaemimontGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

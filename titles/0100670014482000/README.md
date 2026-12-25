@@ -1,6 +1,6 @@
 # ASSASSIN’S CREED®: THE EZIO COLLECTION
 
-**Title ID:** `0100670014482000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100670014482000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

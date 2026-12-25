@@ -1,6 +1,6 @@
 # Greedland
 
-**Title ID:** `0100963024A40000` · **Publisher:** Gamersky Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100963024A40000` · **Publisher:** Gamersky Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

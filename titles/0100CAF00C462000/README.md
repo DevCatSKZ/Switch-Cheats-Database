@@ -1,6 +1,6 @@
 # SUPER DRAGON BALL HEROES WORLD MISSION
 
-**Title ID:** `0100CAF00C462000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100CAF00C462000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

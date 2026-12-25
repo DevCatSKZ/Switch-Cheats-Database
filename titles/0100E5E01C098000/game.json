@@ -4,6 +4,7 @@
  "publisher": "Red Hook Studios",
  "released": "20240715",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F255EFC83DE7B07D",

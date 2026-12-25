@@ -1,6 +1,6 @@
 # The Legend of Heroes: Trails into Reverie
 
-**Title ID:** `01008CB0156BC000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008CB0156BC000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

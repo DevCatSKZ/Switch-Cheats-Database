@@ -1,6 +1,6 @@
 # Vampire Survivors
 
-**Title ID:** `010089A0197E4000` · **Publisher:** poncle · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010089A0197E4000` · **Publisher:** poncle · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

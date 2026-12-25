@@ -1,6 +1,6 @@
 # Monster Slayers
 
-**Title ID:** `0100D1700C732000` · **Publisher:** Digerati · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D1700C732000` · **Publisher:** Digerati · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

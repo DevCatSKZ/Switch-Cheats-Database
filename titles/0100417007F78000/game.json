@@ -4,6 +4,7 @@
  "publisher": "Doragon",
  "released": "20180313",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "35177D3968ACA808",

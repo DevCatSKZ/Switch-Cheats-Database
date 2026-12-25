@@ -4,6 +4,7 @@
  "publisher": "Games Farm",
  "released": "20190503",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "63B9577D6F33E149",

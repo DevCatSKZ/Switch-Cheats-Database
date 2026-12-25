@@ -1,6 +1,6 @@
 # Son of a Witch
 
-**Title ID:** `0100AD000B9AC000` · **Publisher:** Bigosaur · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100AD000B9AC000` · **Publisher:** Bigosaur · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

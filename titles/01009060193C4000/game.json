@@ -4,6 +4,7 @@
  "publisher": "Steel Wool Games",
  "released": "20230419",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D7E9732CA22D597F",

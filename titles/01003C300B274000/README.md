@@ -1,6 +1,6 @@
 # ふたりで！にゃんこ大戦争
 
-**Title ID:** `01003C300B274000` · **Publisher:** ポノス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01003C300B274000` · **Publisher:** ポノス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

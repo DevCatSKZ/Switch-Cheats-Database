@@ -1,6 +1,6 @@
 # LEGO® DC Super-Villains
 
-**Title ID:** `010070D009FEC000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010070D009FEC000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # SWORD ART ONLINE Fractured Daydream
 
-**Title ID:** `0100478018A0E000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100478018A0E000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

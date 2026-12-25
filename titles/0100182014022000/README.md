@@ -1,6 +1,6 @@
 # Grand Theft Auto: Vice City – The Definitive Edition
 
-**Title ID:** `0100182014022000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100182014022000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Etrian Odyssey II HD (Asia)
 
-**Title ID:** `0100680017FE4000` · **Publisher:** SEGA · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100680017FE4000` · **Publisher:** SEGA · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

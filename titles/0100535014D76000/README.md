@@ -1,6 +1,6 @@
 # Little Noah: Scion of Paradise
 
-**Title ID:** `0100535014D76000` · **Publisher:** Cygames · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100535014D76000` · **Publisher:** Cygames · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

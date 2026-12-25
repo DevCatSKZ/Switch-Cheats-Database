@@ -4,6 +4,7 @@
  "publisher": "City Connection",
  "released": "20180329",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F11440ABC24DEB09",

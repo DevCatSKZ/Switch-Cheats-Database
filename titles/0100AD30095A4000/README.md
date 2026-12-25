@@ -1,6 +1,6 @@
 # Atomicrops
 
-**Title ID:** `0100AD30095A4000` · **Publisher:** Raw Fury · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD30095A4000` · **Publisher:** Raw Fury · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

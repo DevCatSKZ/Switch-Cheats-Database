@@ -1,6 +1,6 @@
 # One Dog Story
 
-**Title ID:** `01009C301061A000` · **Publisher:** Big Way · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009C301061A000` · **Publisher:** Big Way · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Neoverse Trinity Edition
 
-**Title ID:** `01001A201331E000` · **Publisher:** Tino Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001A201331E000` · **Publisher:** Tino Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

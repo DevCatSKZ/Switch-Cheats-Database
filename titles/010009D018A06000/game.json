@@ -4,6 +4,7 @@
  "publisher": "バンダイナムコエンターテインメント",
  "released": "20241003",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "1A6C27F8DCFE45CB",

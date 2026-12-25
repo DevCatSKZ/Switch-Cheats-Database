@@ -1,6 +1,6 @@
 # モンスターファーム
 
-**Title ID:** `0100E9900ED74000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E9900ED74000` · **Publisher:** コーエーテクモゲームス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

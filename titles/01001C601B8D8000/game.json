@@ -4,6 +4,7 @@
  "publisher": "ブシロード",
  "released": "20240314",
  "regions": "JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "8280E0827135CCD1",

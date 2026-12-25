@@ -4,6 +4,7 @@
  "publisher": "任天堂",
  "released": "20180608",
  "regions": "HK/JP",
+ "console": "Switch",
  "builds": [
   {
    "id": "51AA4BBCEE874768",

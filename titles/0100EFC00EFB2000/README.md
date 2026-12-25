@@ -1,6 +1,6 @@
 # Dragon Quest
 
-**Title ID:** `0100EFC00EFB2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EFC00EFB2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

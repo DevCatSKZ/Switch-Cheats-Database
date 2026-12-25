@@ -1,6 +1,6 @@
 # WorldNeverland - Elnea Kingdom
 
-**Title ID:** `01008E9007064000` · **Publisher:** althi · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01008E9007064000` · **Publisher:** althi · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

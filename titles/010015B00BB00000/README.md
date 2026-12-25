@@ -1,6 +1,6 @@
 # Table Top Racing: World Tour - Nitro Edition
 
-**Title ID:** `010015B00BB00000` · **Publisher:** Greenlight Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010015B00BB00000` · **Publisher:** Greenlight Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

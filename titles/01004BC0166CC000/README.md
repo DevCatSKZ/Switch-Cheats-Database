@@ -1,6 +1,6 @@
 # CRISIS CORE –FINAL FANTASY VII– REUNION
 
-**Title ID:** `01004BC0166CC000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01004BC0166CC000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

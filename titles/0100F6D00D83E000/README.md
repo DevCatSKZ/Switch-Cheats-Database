@@ -1,6 +1,6 @@
 # SteamWorld Quest: Hand of Gilgamech
 
-**Title ID:** `0100F6D00D83E000` · **Publisher:** Thunderful · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F6D00D83E000` · **Publisher:** Thunderful · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

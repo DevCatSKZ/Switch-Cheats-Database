@@ -4,6 +4,7 @@
  "publisher": "Supergiant Games",
  "released": "20181101",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "7ED6B28290C61CBE",

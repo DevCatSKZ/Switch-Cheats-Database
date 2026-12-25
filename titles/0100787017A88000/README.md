@@ -1,6 +1,6 @@
 # Moonscars
 
-**Title ID:** `0100787017A88000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100787017A88000` · **Publisher:** Humble Games . · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

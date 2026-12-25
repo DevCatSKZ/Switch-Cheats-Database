@@ -4,6 +4,7 @@
  "publisher": "Mediascape",
  "released": "20190925",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "80CC35A1C9DA4FB5",

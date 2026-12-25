@@ -4,6 +4,7 @@
  "publisher": "Ratalaika Games",
  "released": "20191129",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4E2B065027E78663",

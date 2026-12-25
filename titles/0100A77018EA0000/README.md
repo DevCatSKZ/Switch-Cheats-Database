@@ -1,6 +1,6 @@
 # DRAGON QUEST MONSTERS: The Dark Prince
 
-**Title ID:** `0100A77018EA0000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A77018EA0000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

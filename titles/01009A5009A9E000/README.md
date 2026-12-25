@@ -1,6 +1,6 @@
 # Shining Resonance Refrain
 
-**Title ID:** `01009A5009A9E000` · **Publisher:** SEGA USA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009A5009A9E000` · **Publisher:** SEGA USA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # SD건담 지 제네레이션 제네시스 for Nintendo Switch
 
-**Title ID:** `0100CEE0140CE000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** KR
+**Console:** Nintendo Switch · **Title ID:** `0100CEE0140CE000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Visualnoveler",
  "released": "20220113",
  "regions": "AU/EU/HK/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A74E51D7713EB94F",

@@ -4,6 +4,7 @@
  "publisher": "NUNTIUS GAMES",
  "released": "20260611",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B617B4257091116E",

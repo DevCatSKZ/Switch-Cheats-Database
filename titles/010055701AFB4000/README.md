@@ -1,6 +1,6 @@
 # Air Twister
 
-**Title ID:** `010055701AFB4000` · **Publisher:** ININ Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010055701AFB4000` · **Publisher:** ININ Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

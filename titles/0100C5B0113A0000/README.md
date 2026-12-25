@@ -1,6 +1,6 @@
 # Armed 7 DX
 
-**Title ID:** `0100C5B0113A0000` · **Publisher:** PixelHeart · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C5B0113A0000` · **Publisher:** PixelHeart · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

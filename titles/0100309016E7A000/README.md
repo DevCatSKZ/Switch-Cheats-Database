@@ -1,6 +1,6 @@
 # Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles
 
-**Title ID:** `0100309016E7A000` · **Publisher:** SEGA · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100309016E7A000` · **Publisher:** SEGA · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

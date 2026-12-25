@@ -1,6 +1,6 @@
 # LA-MULANA 2 (ラ・ムラーナ 2)
 
-**Title ID:** `01005E000D3D8000` · **Publisher:** PLAYISM · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01005E000D3D8000` · **Publisher:** PLAYISM · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

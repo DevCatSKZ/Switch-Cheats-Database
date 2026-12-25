@@ -1,6 +1,6 @@
 # Pretty Girls Klondike Solitaire PLUS
 
-**Title ID:** `0100F8E01D61A000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F8E01D61A000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

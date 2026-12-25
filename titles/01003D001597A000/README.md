@@ -1,6 +1,6 @@
 # HOT WHEELS UNLEASHED™
 
-**Title ID:** `01003D001597A000` · **Publisher:** PLAION · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01003D001597A000` · **Publisher:** PLAION · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

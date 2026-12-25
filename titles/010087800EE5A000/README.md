@@ -1,6 +1,6 @@
 # Hopping girl KOHANE Jumping Kingdom: Princess of the Black Rabbit
 
-**Title ID:** `010087800EE5A000` · **Publisher:** D-O · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010087800EE5A000` · **Publisher:** D-O · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

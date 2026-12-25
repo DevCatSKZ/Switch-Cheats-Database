@@ -1,6 +1,6 @@
 # Just Dance® 2019
 
-**Title ID:** `010075600AE96000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010075600AE96000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

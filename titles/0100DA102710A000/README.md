@@ -1,6 +1,6 @@
 # I am Your Beast
 
-**Title ID:** `0100DA102710A000` · **Publisher:** Strange Scaffold · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA102710A000` · **Publisher:** Strange Scaffold · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

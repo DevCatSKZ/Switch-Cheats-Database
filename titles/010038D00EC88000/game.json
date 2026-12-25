@@ -4,6 +4,7 @@
  "publisher": "Intragames",
  "released": "20190829",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "233EF0208ADFEF4F",

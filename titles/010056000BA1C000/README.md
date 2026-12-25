@@ -1,6 +1,6 @@
 # Fobia
 
-**Title ID:** `010056000BA1C000` · **Publisher:** Eugene Lazebny · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010056000BA1C000` · **Publisher:** Eugene Lazebny · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

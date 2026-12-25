@@ -4,6 +4,7 @@
  "publisher": "Dead Drop Studios",
  "released": "20201203",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BC36FEAB084D9B4A",

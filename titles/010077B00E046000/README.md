@@ -1,6 +1,6 @@
 # Spyro™ Reignited Trilogy
 
-**Title ID:** `010077B00E046000` · **Publisher:** Activision · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010077B00E046000` · **Publisher:** Activision · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

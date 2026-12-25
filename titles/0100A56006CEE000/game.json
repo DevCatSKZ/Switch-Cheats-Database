@@ -4,6 +4,7 @@
  "publisher": "Manufacture 43",
  "released": "20190724",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "93301EE57E1E4A4E",

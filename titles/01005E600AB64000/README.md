@@ -1,6 +1,6 @@
 # Disease -Hidden Object-
 
-**Title ID:** `01005E600AB64000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01005E600AB64000` · **Publisher:** D3PUBLISHER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

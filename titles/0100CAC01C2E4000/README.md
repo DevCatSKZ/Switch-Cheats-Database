@@ -1,6 +1,6 @@
 # Mighty Morphin Power Rangers: Rita's Rewind
 
-**Title ID:** `0100CAC01C2E4000` · **Publisher:** Digital Eclipse · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100CAC01C2E4000` · **Publisher:** Digital Eclipse · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

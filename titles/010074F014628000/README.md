@@ -1,6 +1,6 @@
 # MARSUPILAMI - HOOBADVENTURE
 
-**Title ID:** `010074F014628000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010074F014628000` · **Publisher:** Microids · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # BANCHOU TACTICS
 
-**Title ID:** `0100E6401D1D0000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E6401D1D0000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

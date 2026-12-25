@@ -1,6 +1,6 @@
 # FINAL FANTASY RESONANCE
 
-**Title ID:** `0100606026F12000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100606026F12000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

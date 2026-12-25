@@ -1,6 +1,6 @@
 # Tyr : Chains of Valhalla
 
-**Title ID:** `01003B200C6CA000` · **Publisher:** Ennui Studio · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01003B200C6CA000` · **Publisher:** Ennui Studio · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

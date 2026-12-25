@@ -4,6 +4,7 @@
  "publisher": "Abylight",
  "released": "20260514",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0285EDA5021DECA1",

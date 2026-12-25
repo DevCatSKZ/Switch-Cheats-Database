@@ -1,6 +1,6 @@
 # Akane
 
-**Title ID:** `01007F100DE52000` · **Publisher:** QubicGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007F100DE52000` · **Publisher:** QubicGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

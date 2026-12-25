@@ -4,6 +4,7 @@
  "publisher": "Zerouno Games",
  "released": "20200924",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "9889BEA1EAA23C42",

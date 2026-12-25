@@ -4,6 +4,7 @@
  "publisher": "The Arcade Crew",
  "released": "20190711",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "318F9F225A532857",

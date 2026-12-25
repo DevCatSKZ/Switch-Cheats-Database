@@ -4,6 +4,7 @@
  "publisher": "Devolver Digital",
  "released": "20190411",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "ECF24A58A58EFC40",

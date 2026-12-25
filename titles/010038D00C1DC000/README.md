@@ -1,6 +1,6 @@
 # Double Cross
 
-**Title ID:** `010038D00C1DC000` · **Publisher:** Headup Games · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `010038D00C1DC000` · **Publisher:** Headup Games · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

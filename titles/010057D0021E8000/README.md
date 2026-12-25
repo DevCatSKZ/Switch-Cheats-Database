@@ -1,6 +1,6 @@
 # Shovel Knight: Treasure Trove
 
-**Title ID:** `010057D0021E8000` · **Publisher:** Yacht Club Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010057D0021E8000` · **Publisher:** Yacht Club Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

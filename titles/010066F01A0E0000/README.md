@@ -1,6 +1,6 @@
 # Cassette Beasts
 
-**Title ID:** `010066F01A0E0000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010066F01A0E0000` · **Publisher:** Raw Fury · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

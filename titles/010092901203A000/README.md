@@ -1,6 +1,6 @@
 # Escape From Tethys
 
-**Title ID:** `010092901203A000` · **Publisher:** Sometimes You · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `010092901203A000` · **Publisher:** Sometimes You · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

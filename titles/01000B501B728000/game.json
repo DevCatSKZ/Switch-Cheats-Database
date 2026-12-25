@@ -4,6 +4,7 @@
  "publisher": "Playtonic Friends",
  "released": "20240910",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5F8B4522E29FDB31",

@@ -4,6 +4,7 @@
  "publisher": "Greenlight Games",
  "released": "20190501",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2ACB02A77B0DC448",

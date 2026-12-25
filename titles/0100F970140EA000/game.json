@@ -4,6 +4,7 @@
  "publisher": "KADOKAWA",
  "released": "20220616",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6956C0CAAF39A04F",

@@ -1,6 +1,6 @@
 # Pixel Game Maker Series RUMBLE DRAGON
 
-**Title ID:** `010012F017608000` · **Publisher:** Gotcha Gotcha Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010012F017608000` · **Publisher:** Gotcha Gotcha Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

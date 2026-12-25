@@ -1,6 +1,6 @@
 # Team Sonic Racing
 
-**Title ID:** `010092B0091D0000` · **Publisher:** SEGA · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010092B0091D0000` · **Publisher:** SEGA · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

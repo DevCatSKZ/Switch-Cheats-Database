@@ -1,6 +1,6 @@
 # 马力欧卡丁车8 豪华版
 
-**Title ID:** `010075100E8EC000` · **Publisher:** Nintendo · **Region:** CN
+**Console:** Nintendo Switch · **Title ID:** `010075100E8EC000` · **Publisher:** Nintendo · **Region:** CN
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

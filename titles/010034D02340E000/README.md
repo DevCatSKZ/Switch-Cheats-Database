@@ -1,6 +1,6 @@
 # Pokémon Leaf Green (English Version)
 
-**Title ID:** `010034D02340E000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010034D02340E000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

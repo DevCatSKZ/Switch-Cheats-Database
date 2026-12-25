@@ -4,6 +4,7 @@
  "publisher": "inXile Entertainment",
  "released": "20200617",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "CD98CC2621A30F51",

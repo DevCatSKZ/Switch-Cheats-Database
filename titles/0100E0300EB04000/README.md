@@ -1,6 +1,6 @@
 # Woodle Tree 2: Deluxe
 
-**Title ID:** `0100E0300EB04000` · **Publisher:** ChubbyPixel · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E0300EB04000` · **Publisher:** ChubbyPixel · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

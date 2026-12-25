@@ -1,6 +1,6 @@
 # STAR WARS™: The Force Unleashed™
 
-**Title ID:** `0100153014544000` · **Publisher:** Aspyr · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100153014544000` · **Publisher:** Aspyr · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

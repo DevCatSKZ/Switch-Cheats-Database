@@ -4,6 +4,7 @@
  "publisher": "Aspyr",
  "released": "20240801",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "04A6430CEA81941B",

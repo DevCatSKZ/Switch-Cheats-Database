@@ -1,6 +1,6 @@
 # Pillars of Eternity: Complete Edition
 
-**Title ID:** `0100D6200E130000` · **Publisher:** Microsoft Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D6200E130000` · **Publisher:** Microsoft Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

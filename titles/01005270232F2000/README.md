@@ -1,6 +1,6 @@
 # OCTOPATH TRAVELER 0
 
-**Title ID:** `01005270232F2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01005270232F2000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

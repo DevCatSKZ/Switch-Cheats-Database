@@ -4,6 +4,7 @@
  "publisher": "Edia",
  "released": "20220210",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F0E71BF7EB56937B",

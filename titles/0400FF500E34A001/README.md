@@ -1,6 +1,8 @@
 # Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition
 
-**Title ID:** `0400FF500E34A001` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch 2 · **Title ID:** `0400FF500E34A001` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+
+> This is the Switch 2 Edition. The cheats of the Switch 1 version do not fit it. [Cheats for that version](../0100FF500E34A000/README.md).
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

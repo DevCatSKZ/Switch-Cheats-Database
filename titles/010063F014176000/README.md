@@ -1,6 +1,6 @@
 # Danganronpa V3: Killing Harmony Anniversary Edition
 
-**Title ID:** `010063F014176000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010063F014176000` · **Publisher:** Spike Chunsoft US · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

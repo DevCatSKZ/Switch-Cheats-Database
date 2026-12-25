@@ -1,6 +1,6 @@
 # Oddworld: Munch's Oddysee
 
-**Title ID:** `0100BB500EE3C000` · **Publisher:** Oddworld Inhabitants · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BB500EE3C000` · **Publisher:** Oddworld Inhabitants · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

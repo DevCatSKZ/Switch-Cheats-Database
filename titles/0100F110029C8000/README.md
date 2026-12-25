@@ -1,6 +1,6 @@
 # Yooka-Laylee
 
-**Title ID:** `0100F110029C8000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F110029C8000` · **Publisher:** Playtonic Friends · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "404 Games",
  "released": "20240906",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C027F1D72A5D4C63",

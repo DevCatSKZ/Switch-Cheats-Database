@@ -1,6 +1,6 @@
 # Atelier Sophie: The Alchemist of the Mysterious Book DX
 
-**Title ID:** `0100D8701421C000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D8701421C000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

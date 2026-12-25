@@ -1,6 +1,6 @@
 # Hoa
 
-**Title ID:** `010022E013A1A000` · **Publisher:** PM Studios · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010022E013A1A000` · **Publisher:** PM Studios · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

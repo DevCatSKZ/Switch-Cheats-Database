@@ -1,6 +1,6 @@
 # SEGA AGES Wonder Boy: Monster Land
 
-**Title ID:** `01001E700AC60000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001E700AC60000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

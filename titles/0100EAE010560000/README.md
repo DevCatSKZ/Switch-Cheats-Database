@@ -1,6 +1,6 @@
 # Captain Tsubasa: Rise of New Champions
 
-**Title ID:** `0100EAE010560000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100EAE010560000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

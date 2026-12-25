@@ -1,6 +1,6 @@
 # 둘이서! 냥코 대전쟁(Retail Only)
 
-**Title ID:** `01001E50141BC000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `01001E50141BC000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

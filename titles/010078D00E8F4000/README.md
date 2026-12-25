@@ -1,6 +1,6 @@
 # Stranded Sails - Explorers of the Cursed Islands
 
-**Title ID:** `010078D00E8F4000` · **Publisher:** Rokaplay · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010078D00E8F4000` · **Publisher:** Rokaplay · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

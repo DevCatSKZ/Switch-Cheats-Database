@@ -4,6 +4,7 @@
  "publisher": "Dan Fornace",
  "released": "20200924",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8865505EBB80A0AC",

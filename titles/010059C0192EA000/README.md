@@ -1,6 +1,6 @@
 # The Bounty Huntress
 
-**Title ID:** `010059C0192EA000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010059C0192EA000` · **Publisher:** Ratalaika Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

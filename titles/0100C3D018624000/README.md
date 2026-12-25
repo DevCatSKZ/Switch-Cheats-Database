@@ -1,6 +1,6 @@
 # Quartet
 
-**Title ID:** `0100C3D018624000` · **Publisher:** Something Classic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C3D018624000` · **Publisher:** Something Classic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

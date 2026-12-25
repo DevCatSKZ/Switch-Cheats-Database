@@ -4,6 +4,7 @@
  "publisher": "Vlambeer",
  "released": "20190320",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "920C5E25051824EC",

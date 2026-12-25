@@ -4,6 +4,7 @@
  "publisher": "Daidai",
  "released": "20201217",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "70FBEC50F87B5A80",

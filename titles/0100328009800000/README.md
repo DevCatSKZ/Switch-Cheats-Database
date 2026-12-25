@@ -1,6 +1,6 @@
 # Arcade Archives EXCITEBIKE
 
-**Title ID:** `0100328009800000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100328009800000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

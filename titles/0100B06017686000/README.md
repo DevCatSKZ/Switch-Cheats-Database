@@ -1,6 +1,6 @@
 # Unsouled
 
-**Title ID:** `0100B06017686000` · **Publisher:** NEOWIZ · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B06017686000` · **Publisher:** NEOWIZ · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

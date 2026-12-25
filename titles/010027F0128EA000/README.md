@@ -1,6 +1,6 @@
 # Who Wants to Be a Millionaire?
 
-**Title ID:** `010027F0128EA000` · **Publisher:** Microids · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010027F0128EA000` · **Publisher:** Microids · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

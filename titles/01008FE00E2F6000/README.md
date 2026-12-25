@@ -1,6 +1,8 @@
 # ONE PIECE: PIRATE WARRIORS 4
 
-**Title ID:** `01008FE00E2F6000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01008FE00E2F6000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+
+> This game also has a Nintendo Switch 2 Edition. The cheats on this page are for the Switch 1 version and do not fit it.
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

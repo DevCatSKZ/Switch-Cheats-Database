@@ -4,6 +4,7 @@
  "publisher": "Supergonk",
  "released": "20221201",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "613A885E8F37A1C7",

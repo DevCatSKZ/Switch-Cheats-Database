@@ -1,6 +1,6 @@
 # Wizard Hunter: The End of the Magic World
 
-**Title ID:** `010000E01CCDE000` · **Publisher:** Red Fables · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010000E01CCDE000` · **Publisher:** Red Fables · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

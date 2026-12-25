@@ -4,6 +4,7 @@
  "publisher": "CD PROJEKT",
  "released": "20210128",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B151A224A429F9A7",

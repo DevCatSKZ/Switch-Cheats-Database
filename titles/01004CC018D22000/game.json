@@ -4,6 +4,7 @@
  "publisher": "Elusor",
  "released": "20220806",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D84505496AA9A670",

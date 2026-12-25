@@ -4,6 +4,7 @@
  "publisher": "Cyber Rhino Studios",
  "released": "20200820",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "DF8DDC222B04C24D",

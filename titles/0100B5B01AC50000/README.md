@@ -1,6 +1,6 @@
 # Lucky Tower Ultimate
 
-**Title ID:** `0100B5B01AC50000` · **Publisher:** AMC Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B5B01AC50000` · **Publisher:** AMC Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

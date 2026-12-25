@@ -1,6 +1,6 @@
 # スチームワールドディグ２
 
-**Title ID:** `01004120081AC000` · **Publisher:** Thunderful · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01004120081AC000` · **Publisher:** Thunderful · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

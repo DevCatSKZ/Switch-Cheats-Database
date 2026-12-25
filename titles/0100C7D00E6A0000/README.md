@@ -1,6 +1,6 @@
 # Arc of Alchemist
 
-**Title ID:** `0100C7D00E6A0000` · **Publisher:** Idea Factory · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100C7D00E6A0000` · **Publisher:** Idea Factory · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

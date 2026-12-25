@@ -1,6 +1,6 @@
 # 神次次元ゲイム ネプテューヌRe;Birth3 V CENTURY
 
-**Title ID:** `0100FE301C4BC000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100FE301C4BC000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

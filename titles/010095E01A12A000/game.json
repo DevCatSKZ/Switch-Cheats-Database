@@ -4,6 +4,7 @@
  "publisher": "Maximum Entertainment",
  "released": "20230425",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EACF2312BDA9682A",

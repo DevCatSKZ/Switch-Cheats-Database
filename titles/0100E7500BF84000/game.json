@@ -4,6 +4,7 @@
  "publisher": "SEMISOFT",
  "released": "20190124",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EC34FB71507C2B42",

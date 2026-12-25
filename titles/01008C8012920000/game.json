@@ -4,6 +4,7 @@
  "publisher": "Techland",
  "released": "20211019",
  "regions": "AU/EU/HK/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8C93B930348C9787",

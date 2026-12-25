@@ -4,6 +4,7 @@
  "publisher": "Gamirror Games",
  "released": "20260416",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3885A17F2D28B1E7",

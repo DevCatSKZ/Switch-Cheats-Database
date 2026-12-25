@@ -1,6 +1,6 @@
 # Little Witch in the Woods
 
-**Title ID:** `010057D02461E000` · **Publisher:** SUNNY SIDE UP · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010057D02461E000` · **Publisher:** SUNNY SIDE UP · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

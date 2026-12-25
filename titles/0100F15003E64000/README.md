@@ -1,6 +1,6 @@
 # Fire Emblem Warriors
 
-**Title ID:** `0100F15003E64000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F15003E64000` · **Publisher:** Nintendo · **Region:** AU/EU/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

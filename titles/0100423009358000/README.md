@@ -1,6 +1,6 @@
 # Death Road to Canada
 
-**Title ID:** `0100423009358000` · **Publisher:** Ukiyo Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100423009358000` · **Publisher:** Ukiyo Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

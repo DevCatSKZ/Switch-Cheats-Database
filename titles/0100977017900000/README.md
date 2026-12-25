@@ -1,6 +1,6 @@
 # The Walking Zombie 2
 
-**Title ID:** `0100977017900000` · **Publisher:** Alda Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100977017900000` · **Publisher:** Alda Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "ChiliDog Interactive",
  "released": "20230804",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "EC14FEBF0E9A8BFB",

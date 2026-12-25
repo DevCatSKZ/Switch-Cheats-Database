@@ -4,6 +4,7 @@
  "publisher": "Yogscast Games",
  "released": "20190110",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "37974C170346D3E6",

@@ -4,6 +4,7 @@
  "publisher": "Red Fables",
  "released": "20231228",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "612542B328FC6C1B",

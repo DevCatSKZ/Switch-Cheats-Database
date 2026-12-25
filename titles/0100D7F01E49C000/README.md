@@ -1,6 +1,6 @@
 # Tomba! Special Edition
 
-**Title ID:** `0100D7F01E49C000` · **Publisher:** Limited Run Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D7F01E49C000` · **Publisher:** Limited Run Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

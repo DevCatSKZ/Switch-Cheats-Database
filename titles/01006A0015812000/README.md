@@ -1,6 +1,6 @@
 # Death's Gambit: Afterlife
 
-**Title ID:** `01006A0015812000` · **Publisher:** Serenity Forge · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006A0015812000` · **Publisher:** Serenity Forge · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

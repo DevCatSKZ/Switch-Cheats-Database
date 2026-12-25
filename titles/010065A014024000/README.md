@@ -1,6 +1,6 @@
 # Grand Theft Auto: San Andreas – The Definitive Edition
 
-**Title ID:** `010065A014024000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010065A014024000` · **Publisher:** ROCKSTAR GAMES · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

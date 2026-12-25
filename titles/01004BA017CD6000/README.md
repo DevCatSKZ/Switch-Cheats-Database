@@ -1,6 +1,6 @@
 # Biomutant
 
-**Title ID:** `01004BA017CD6000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004BA017CD6000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

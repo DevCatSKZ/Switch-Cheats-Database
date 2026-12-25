@@ -1,6 +1,6 @@
 # Blackmoor 2
 
-**Title ID:** `0100A0A00E660000` · **Publisher:** Four Fats · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `0100A0A00E660000` · **Publisher:** Four Fats · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

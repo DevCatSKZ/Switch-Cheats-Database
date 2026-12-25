@@ -1,6 +1,6 @@
 # Salt and Sacrifice
 
-**Title ID:** `0100D43013A90000` · **Publisher:** Devoured Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D43013A90000` · **Publisher:** Devoured Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Cadence of Hyrule: Crypt of the NecroDancer Featuring The Legend of Zelda
 
-**Title ID:** `01000B900D8B0000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01000B900D8B0000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

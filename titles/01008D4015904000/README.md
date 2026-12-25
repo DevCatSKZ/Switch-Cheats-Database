@@ -1,6 +1,6 @@
 # Ultra Age
 
-**Title ID:** `01008D4015904000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008D4015904000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

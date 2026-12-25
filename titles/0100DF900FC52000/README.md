@@ -1,6 +1,6 @@
 # Tiny Gladiators
 
-**Title ID:** `0100DF900FC52000` · **Publisher:** BoomBit Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DF900FC52000` · **Publisher:** BoomBit Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

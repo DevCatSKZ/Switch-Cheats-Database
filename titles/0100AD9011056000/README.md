@@ -1,6 +1,6 @@
 # One Way Heroics Plus
 
-**Title ID:** `0100AD9011056000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100AD9011056000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

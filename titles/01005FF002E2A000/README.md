@@ -1,6 +1,6 @@
 # Rayman® Legends Definitive Edition
 
-**Title ID:** `01005FF002E2A000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005FF002E2A000` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

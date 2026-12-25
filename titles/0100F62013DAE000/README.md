@@ -1,6 +1,6 @@
 # FINALSWORD DefinitiveEdition
 
-**Title ID:** `0100F62013DAE000` · **Publisher:** HUP Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F62013DAE000` · **Publisher:** HUP Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

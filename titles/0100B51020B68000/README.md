@@ -1,6 +1,6 @@
 # Terminator 2D: NO FATE
 
-**Title ID:** `0100B51020B68000` · **Publisher:** Reef Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B51020B68000` · **Publisher:** Reef Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Ancient Weapon Holly
 
-**Title ID:** `0100F7201D1B0000` · **Publisher:** ACQUIRE · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F7201D1B0000` · **Publisher:** ACQUIRE · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

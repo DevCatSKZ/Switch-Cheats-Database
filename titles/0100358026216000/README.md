@@ -1,6 +1,6 @@
 # 凶乱マカイズム
 
-**Title ID:** `0100358026216000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100358026216000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

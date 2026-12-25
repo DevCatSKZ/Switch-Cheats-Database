@@ -1,6 +1,6 @@
 # Vaccine
 
-**Title ID:** `01009E2003FE2000` · **Publisher:** RAINYFROG · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009E2003FE2000` · **Publisher:** RAINYFROG · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

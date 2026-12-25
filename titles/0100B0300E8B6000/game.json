@@ -4,6 +4,7 @@
  "publisher": "TOMCREATE",
  "released": "20190801",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3E251D14861E7B4D",

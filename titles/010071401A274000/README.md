@@ -1,6 +1,6 @@
 # Astrea: Six-Sided Oracles
 
-**Title ID:** `010071401A274000` · **Publisher:** Akupara Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010071401A274000` · **Publisher:** Akupara Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Grab",
  "released": "20200303",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "FAC657E2A78DA428",

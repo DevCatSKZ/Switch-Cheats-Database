@@ -1,6 +1,6 @@
 # Pathway
 
-**Title ID:** `0100114014724000` · **Publisher:** Chucklefish · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100114014724000` · **Publisher:** Chucklefish · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

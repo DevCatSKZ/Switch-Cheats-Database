@@ -1,6 +1,6 @@
 # Nihilumbra
 
-**Title ID:** `0100AA0008736000` · **Publisher:** BeautiFun Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA0008736000` · **Publisher:** BeautiFun Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Gameloft",
  "released": "20190214",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C56E6F514FADC5C5",

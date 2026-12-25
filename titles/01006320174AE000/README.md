@@ -1,6 +1,6 @@
 # Mato Anomalies
 
-**Title ID:** `01006320174AE000` · **Publisher:** PLAION · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01006320174AE000` · **Publisher:** PLAION · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

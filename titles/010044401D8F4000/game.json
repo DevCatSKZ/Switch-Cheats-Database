@@ -4,6 +4,7 @@
  "publisher": "PiXEL",
  "released": "20240229",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E1C377AD4E43DEC7",

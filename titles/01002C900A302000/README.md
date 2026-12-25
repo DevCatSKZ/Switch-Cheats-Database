@@ -1,6 +1,6 @@
 # ACA NEOGEO RIDING HERO
 
-**Title ID:** `01002C900A302000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002C900A302000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

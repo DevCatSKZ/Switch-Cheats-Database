@@ -4,6 +4,7 @@
  "publisher": "Mass Creation",
  "released": "20230120",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B3D9968A24489C72",

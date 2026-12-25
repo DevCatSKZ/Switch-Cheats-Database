@@ -1,6 +1,6 @@
 # LASTFIGHT
 
-**Title ID:** `01009E100BDD6000` · **Publisher:** Joindots · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009E100BDD6000` · **Publisher:** Joindots · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

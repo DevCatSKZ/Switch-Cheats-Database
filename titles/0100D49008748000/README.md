@@ -1,6 +1,6 @@
 # Joe Dever's Lone Wolf
 
-**Title ID:** `0100D49008748000` · **Publisher:** Forge Reply · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D49008748000` · **Publisher:** Forge Reply · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

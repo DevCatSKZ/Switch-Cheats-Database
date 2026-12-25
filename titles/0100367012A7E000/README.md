@@ -1,6 +1,6 @@
 # Iron Meat
 
-**Title ID:** `0100367012A7E000` · **Publisher:** Screenwave Media · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100367012A7E000` · **Publisher:** Screenwave Media · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # GREEN The Life Algorithm
 
-**Title ID:** `0100DFE00F002000` · **Publisher:** ESTACION PI · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100DFE00F002000` · **Publisher:** ESTACION PI · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

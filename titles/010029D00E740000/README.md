@@ -1,6 +1,6 @@
 # DOOM 3
 
-**Title ID:** `010029D00E740000` · **Publisher:** Bethesda · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010029D00E740000` · **Publisher:** Bethesda · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

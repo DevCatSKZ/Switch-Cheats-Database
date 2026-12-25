@@ -1,6 +1,6 @@
 # Tomb Raider IV-VI Remastered
 
-**Title ID:** `0100BC101C896000` · **Publisher:** Aspyr · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BC101C896000` · **Publisher:** Aspyr · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

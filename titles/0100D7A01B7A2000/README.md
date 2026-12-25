@@ -1,6 +1,6 @@
 # STAR WARS™: Bounty Hunter™
 
-**Title ID:** `0100D7A01B7A2000` · **Publisher:** Aspyr · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D7A01B7A2000` · **Publisher:** Aspyr · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

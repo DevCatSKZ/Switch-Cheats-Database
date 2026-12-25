@@ -1,6 +1,6 @@
 # Hell is Other Demons
 
-**Title ID:** `0100E4300C278000` · **Publisher:** Cuddle Monster · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100E4300C278000` · **Publisher:** Cuddle Monster · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

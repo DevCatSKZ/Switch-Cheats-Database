@@ -1,6 +1,6 @@
 # Sniper Elite 3 Ultimate Edition
 
-**Title ID:** `010075A00BA14000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010075A00BA14000` · **Publisher:** RebellionInteract · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

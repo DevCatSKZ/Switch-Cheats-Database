@@ -1,6 +1,6 @@
 # The Good Life
 
-**Title ID:** `0100B1B015ABA000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100B1B015ABA000` · **Publisher:** PLAYISM · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

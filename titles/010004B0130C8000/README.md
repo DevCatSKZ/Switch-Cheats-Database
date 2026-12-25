@@ -1,6 +1,6 @@
 # Turrican Flashback
 
-**Title ID:** `010004B0130C8000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010004B0130C8000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

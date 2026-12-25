@@ -1,6 +1,6 @@
 # Gunslugs
 
-**Title ID:** `01008050130EE000` · **Publisher:** Orange Pixel · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008050130EE000` · **Publisher:** Orange Pixel · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

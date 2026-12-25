@@ -1,6 +1,6 @@
 # Paint the Town Red
 
-**Title ID:** `010026E013EFC000` · **Publisher:** South East Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010026E013EFC000` · **Publisher:** South East Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

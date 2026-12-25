@@ -1,6 +1,6 @@
 # Mon-Yu
 
-**Title ID:** `010037101A4CE000` · **Publisher:** Aksys Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010037101A4CE000` · **Publisher:** Aksys Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

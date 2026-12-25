@@ -1,6 +1,6 @@
 # The Pathless
 
-**Title ID:** `0100D5501522C000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D5501522C000` · **Publisher:** Annapurna Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

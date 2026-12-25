@@ -1,6 +1,6 @@
 # イモータルズ フィニクス ライジング
 
-**Title ID:** `01006E60131B6000` · **Publisher:** ユービーアイソフト · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `01006E60131B6000` · **Publisher:** ユービーアイソフト · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

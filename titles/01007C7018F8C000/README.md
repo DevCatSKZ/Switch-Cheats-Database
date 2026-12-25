@@ -1,6 +1,6 @@
 # Die After Sunset
 
-**Title ID:** `01007C7018F8C000` · **Publisher:** PQube · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007C7018F8C000` · **Publisher:** PQube · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

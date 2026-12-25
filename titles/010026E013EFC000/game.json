@@ -4,6 +4,7 @@
  "publisher": "South East Games",
  "released": "20210729",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A9AF6300AADEF1D1",

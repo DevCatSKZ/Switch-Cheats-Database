@@ -1,6 +1,6 @@
 # Apex Heroines
 
-**Title ID:** `01004C301D956000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004C301D956000` · **Publisher:** Happy Player · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

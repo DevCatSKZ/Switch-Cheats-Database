@@ -1,6 +1,6 @@
 # Omen of Sorrow
 
-**Title ID:** `0100409016490000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100409016490000` · **Publisher:** eastasiasoft · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

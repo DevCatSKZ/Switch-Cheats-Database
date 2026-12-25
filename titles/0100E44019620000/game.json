@@ -4,6 +4,7 @@
  "publisher": "Albino Moose Games",
  "released": "20221013",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "794F6058F954AB49",

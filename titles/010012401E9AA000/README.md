@@ -1,6 +1,6 @@
 # C.A.R.D.S. RPG: The Misty Battlefield Demo
 
-**Title ID:** `010012401E9AA000` · **Publisher:** ACQUIRE · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010012401E9AA000` · **Publisher:** ACQUIRE · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

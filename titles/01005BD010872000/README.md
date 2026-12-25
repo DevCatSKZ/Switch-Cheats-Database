@@ -1,6 +1,6 @@
 # 女神異聞錄５ 亂戰：魅影攻手
 
-**Title ID:** `01005BD010872000` · **Publisher:** SEGA · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `01005BD010872000` · **Publisher:** SEGA · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

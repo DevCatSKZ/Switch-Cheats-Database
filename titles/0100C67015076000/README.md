@@ -1,6 +1,6 @@
 # Legend of Keepers: Career of a Dungeon Manager
 
-**Title ID:** `0100C67015076000` · **Publisher:** Goblinz Studio · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C67015076000` · **Publisher:** Goblinz Studio · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

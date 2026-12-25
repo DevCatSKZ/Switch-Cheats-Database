@@ -1,6 +1,6 @@
 # PEACH BALL 閃乱カグラ
 
-**Title ID:** `010082500350E000` · **Publisher:** マーベラス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010082500350E000` · **Publisher:** マーベラス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

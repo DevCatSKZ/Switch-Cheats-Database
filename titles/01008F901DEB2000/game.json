@@ -4,6 +4,7 @@
  "publisher": "Mito Games",
  "released": "20240718",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "C9DC591BB42760A2",

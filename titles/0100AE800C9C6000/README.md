@@ -1,6 +1,6 @@
 # Yoshi’s Crafted World™ Demo
 
-**Title ID:** `0100AE800C9C6000` · **Publisher:** Nintendo · **Region:** EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100AE800C9C6000` · **Publisher:** Nintendo · **Region:** EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

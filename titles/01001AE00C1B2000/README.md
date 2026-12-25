@@ -1,6 +1,6 @@
 # NBA 2K Playgrounds 2
 
-**Title ID:** `01001AE00C1B2000` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001AE00C1B2000` · **Publisher:** 2K · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # The Knights of the Cross
 
-**Title ID:** `0100BAF0259CC000` · **Publisher:** LongYou Game · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100BAF0259CC000` · **Publisher:** LongYou Game · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

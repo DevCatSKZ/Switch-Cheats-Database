@@ -1,6 +1,6 @@
 # Assassin's Creed II - Audio Package (French, Spanish, German, Italian, Russian, Japanese)
 
-**Title ID:** `0100670014483003` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100670014483003` · **Publisher:** Ubisoft · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

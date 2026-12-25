@@ -1,6 +1,6 @@
 # Tad the Lost Explorer. Craziest and Madness Edition
 
-**Title ID:** `01003CB01A9FA000` · **Publisher:** Selecta Play · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003CB01A9FA000` · **Publisher:** Selecta Play · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

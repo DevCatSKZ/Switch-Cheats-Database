@@ -4,6 +4,7 @@
  "publisher": "Butterscotch",
  "released": "20181108",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E0CD6EFF3A1A3D5A",

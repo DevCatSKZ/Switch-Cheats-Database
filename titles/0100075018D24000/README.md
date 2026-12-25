@@ -1,6 +1,6 @@
 # 아바마마와 돌아온 데굴데굴\~쫀득쫀득\~ 괴혼
 
-**Title ID:** `0100075018D24000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `0100075018D24000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

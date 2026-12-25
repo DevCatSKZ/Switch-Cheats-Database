@@ -1,6 +1,6 @@
 # Explosionade DX
 
-**Title ID:** `0100410012112000` · **Publisher:** Mommys Best Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100410012112000` · **Publisher:** Mommys Best Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

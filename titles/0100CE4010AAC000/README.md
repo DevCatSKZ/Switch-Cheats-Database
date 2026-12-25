@@ -1,6 +1,6 @@
 # FINAL FANTASY® CRYSTAL CHRONICLES™ Remastered Edition
 
-**Title ID:** `0100CE4010AAC000` · **Publisher:** SQUARE ENIX · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100CE4010AAC000` · **Publisher:** SQUARE ENIX · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

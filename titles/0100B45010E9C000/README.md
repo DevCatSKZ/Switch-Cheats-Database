@@ -1,6 +1,6 @@
 # Smelter
 
-**Title ID:** `0100B45010E9C000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B45010E9C000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Worldless
 
-**Title ID:** `01005B801A82E000` · **Publisher:** Coatsink Software · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005B801A82E000` · **Publisher:** Coatsink Software · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

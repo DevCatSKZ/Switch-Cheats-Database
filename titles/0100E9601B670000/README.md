@@ -1,6 +1,6 @@
 # Slasher - Sword RPG Impact Simulator
 
-**Title ID:** `0100E9601B670000` · **Publisher:** GOGAME CONSOLE PUBLISHER · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100E9601B670000` · **Publisher:** GOGAME CONSOLE PUBLISHER · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

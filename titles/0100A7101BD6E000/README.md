@@ -1,6 +1,6 @@
 # Go Mecha Ball
 
-**Title ID:** `0100A7101BD6E000` · **Publisher:** Super Rare Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100A7101BD6E000` · **Publisher:** Super Rare Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

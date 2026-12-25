@@ -1,6 +1,6 @@
 # Lonely Mountains: Downhill
 
-**Title ID:** `0100A0C00E0DE000` · **Publisher:** Megagon Industries · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A0C00E0DE000` · **Publisher:** Megagon Industries · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

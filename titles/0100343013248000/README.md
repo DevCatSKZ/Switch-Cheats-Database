@@ -1,6 +1,6 @@
 # Nubarron: The adventure of an unlucky gnome
 
-**Title ID:** `0100343013248000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100343013248000` · **Publisher:** Ultimate Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

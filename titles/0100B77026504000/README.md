@@ -1,6 +1,6 @@
 # DUNGEON RAZE
 
-**Title ID:** `0100B77026504000` · **Publisher:** Phoenixx · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100B77026504000` · **Publisher:** Phoenixx · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

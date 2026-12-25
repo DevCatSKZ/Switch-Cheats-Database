@@ -4,6 +4,7 @@
  "publisher": "Sabotage Studio",
  "released": "20230829",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A98AED47B317106C",

@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! RUSH DUEL: Dawn of the Battle Royale!!
 
-**Title ID:** `0100261015BE2000` · **Publisher:** KONAMI · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100261015BE2000` · **Publisher:** KONAMI · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

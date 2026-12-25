@@ -1,6 +1,6 @@
 # Astalon: Tears of the Earth
 
-**Title ID:** `01004A2013ACE000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004A2013ACE000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

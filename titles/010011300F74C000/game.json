@@ -4,6 +4,7 @@
  "publisher": "ＲＡＹＡＲＫ",
  "released": "20200910",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6C3210E6DB52484A",

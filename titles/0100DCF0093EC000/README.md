@@ -1,6 +1,6 @@
 # Everspace™ - Stellar Edition
 
-**Title ID:** `0100DCF0093EC000` · **Publisher:** ROCKFISH Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100DCF0093EC000` · **Publisher:** ROCKFISH Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

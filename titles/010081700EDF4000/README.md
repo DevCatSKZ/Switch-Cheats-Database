@@ -1,6 +1,6 @@
 # WWE 2K Battlegrounds
 
-**Title ID:** `010081700EDF4000` · **Publisher:** Take-Two Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010081700EDF4000` · **Publisher:** Take-Two Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

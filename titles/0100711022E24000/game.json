@@ -4,6 +4,7 @@
  "publisher": "Dreamhaven",
  "released": "20250912",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BCEB97447A39F9FE",

@@ -1,6 +1,6 @@
 # Tcheco in the Castle of Lucio
 
-**Title ID:** `0100F43011E5A000` · **Publisher:** Fantastico Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F43011E5A000` · **Publisher:** Fantastico Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

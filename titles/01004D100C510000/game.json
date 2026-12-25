@@ -4,6 +4,7 @@
  "publisher": "Fortell Games",
  "released": "20190124",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "88ADD2CC1A8DDB4E",

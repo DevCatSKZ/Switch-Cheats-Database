@@ -4,6 +4,7 @@
  "publisher": "Regista",
  "released": "20190411",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "46EFCAE09E6C9747",

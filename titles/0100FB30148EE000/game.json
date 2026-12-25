@@ -4,6 +4,7 @@
  "publisher": "IndieRevo",
  "released": "20210402",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "8D380BC25F935C2E",

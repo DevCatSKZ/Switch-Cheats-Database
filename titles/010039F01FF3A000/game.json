@@ -4,6 +4,7 @@
  "publisher": "Seaven Studio",
  "released": "20260303",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E527AD413FD4F6F1",

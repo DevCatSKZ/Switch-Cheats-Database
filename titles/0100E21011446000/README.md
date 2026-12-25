@@ -1,6 +1,6 @@
 # Monster Hunter Stories 2: Wings of Ruin
 
-**Title ID:** `0100E21011446000` · **Publisher:** CAPCOM · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E21011446000` · **Publisher:** CAPCOM · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

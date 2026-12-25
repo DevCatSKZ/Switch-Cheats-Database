@@ -1,6 +1,6 @@
 # ACA NeoGeo: World Heroes 2 Jet
 
-**Title ID:** `01006C3004FAE000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006C3004FAE000` · **Publisher:** HAMSTER · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

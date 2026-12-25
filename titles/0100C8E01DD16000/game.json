@@ -4,6 +4,7 @@
  "publisher": "Future Friends Games",
  "released": "20241011",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3F2E96A4396944A1",

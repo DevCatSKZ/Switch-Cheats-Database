@@ -1,6 +1,6 @@
 # Digimon World: Next Order (EU)
 
-**Title ID:** `0100F00014254000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100F00014254000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

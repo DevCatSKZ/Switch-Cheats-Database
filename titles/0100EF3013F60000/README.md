@@ -1,6 +1,6 @@
 # Tails Of Iron
 
-**Title ID:** `0100EF3013F60000` · **Publisher:** United Label · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100EF3013F60000` · **Publisher:** United Label · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

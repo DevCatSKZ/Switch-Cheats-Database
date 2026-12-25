@@ -1,6 +1,6 @@
 # STORY OF SEASONS: Friends of Mineral Town
 
-**Title ID:** `0100AA000EEB2000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `0100AA000EEB2000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

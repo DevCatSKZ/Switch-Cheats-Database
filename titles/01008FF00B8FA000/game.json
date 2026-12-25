@@ -4,6 +4,7 @@
  "publisher": "Rainbite",
  "released": "20190207",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6945855DD2799048",

@@ -1,6 +1,6 @@
 # DRAGON QUEST III: The Seeds of Salvation
 
-**Title ID:** `010015600EFB6000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010015600EFB6000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

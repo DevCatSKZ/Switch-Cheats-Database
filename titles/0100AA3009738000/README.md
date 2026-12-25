@@ -1,6 +1,6 @@
 # Feudal Alloy
 
-**Title ID:** `0100AA3009738000` · **Publisher:** Attu Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100AA3009738000` · **Publisher:** Attu Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

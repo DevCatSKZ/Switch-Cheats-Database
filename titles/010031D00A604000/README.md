@@ -1,6 +1,6 @@
 # Songbringer
 
-**Title ID:** `010031D00A604000` · **Publisher:** Double Eleven · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010031D00A604000` · **Publisher:** Double Eleven · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

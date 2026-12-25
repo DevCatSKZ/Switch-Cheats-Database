@@ -1,6 +1,6 @@
 # Jett Rider
 
-**Title ID:** `01003F001C57C000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01003F001C57C000` · **Publisher:** JanduSoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

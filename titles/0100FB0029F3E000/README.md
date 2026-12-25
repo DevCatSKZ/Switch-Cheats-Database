@@ -1,6 +1,6 @@
 # Shikhondo: BluePieta
 
-**Title ID:** `0100FB0029F3E000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FB0029F3E000` · **Publisher:** CFK · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

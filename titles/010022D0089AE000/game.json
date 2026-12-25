@@ -4,6 +4,7 @@
  "publisher": "ORANGE CUBE",
  "released": "20191114",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5FC92359462FAD47",

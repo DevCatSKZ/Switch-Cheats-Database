@@ -4,6 +4,7 @@
  "publisher": "System 3 Software",
  "released": "20171109",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A028E4F0C384A83C",

@@ -1,6 +1,6 @@
 # Bat Boy
 
-**Title ID:** `01008A7018472000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01008A7018472000` · **Publisher:** DANGEN Entertainment · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

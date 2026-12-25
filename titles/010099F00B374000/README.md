@@ -1,6 +1,6 @@
 # Super Hydorah
 
-**Title ID:** `010099F00B374000` · **Publisher:** Abylight · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010099F00B374000` · **Publisher:** Abylight · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

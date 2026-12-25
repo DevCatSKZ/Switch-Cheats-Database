@@ -1,6 +1,6 @@
 # Aces of the Luftwaffe - Squadron
 
-**Title ID:** `0100B28003440000` · **Publisher:** HandyGames · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B28003440000` · **Publisher:** HandyGames · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

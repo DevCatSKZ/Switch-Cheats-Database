@@ -1,6 +1,6 @@
 # SuperEpic: The Entertainment War
 
-**Title ID:** `0100630010252000` · **Publisher:** Undercoders · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100630010252000` · **Publisher:** Undercoders · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Duke Nukem 3D: 20th Anniversary World Tour
 
-**Title ID:** `01007EF00CB88000` · **Publisher:** Gearbox Publishing · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01007EF00CB88000` · **Publisher:** Gearbox Publishing · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

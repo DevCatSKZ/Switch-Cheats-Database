@@ -1,6 +1,6 @@
 # MageQuit
 
-**Title ID:** `0100F9C012142000` · **Publisher:** Bowlcut Studios · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100F9C012142000` · **Publisher:** Bowlcut Studios · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

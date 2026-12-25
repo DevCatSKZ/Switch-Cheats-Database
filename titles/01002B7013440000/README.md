@@ -1,6 +1,6 @@
 # New Tales from the Borderlands
 
-**Title ID:** `01002B7013440000` · **Publisher:** Take-Two Interactive · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01002B7013440000` · **Publisher:** Take-Two Interactive · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

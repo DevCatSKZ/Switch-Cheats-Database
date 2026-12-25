@@ -4,6 +4,7 @@
  "publisher": "Killhouse Games",
  "released": "20191028",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1D3380EE5CC8DC3A",

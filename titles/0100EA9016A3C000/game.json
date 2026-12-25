@@ -4,6 +4,7 @@
  "publisher": "SOFT SOURCE",
  "released": "20220317",
  "regions": "HK/JP/KR",
+ "console": "Switch",
  "builds": [
   {
    "id": "41650C1E9023A44B",

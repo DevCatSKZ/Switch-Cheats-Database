@@ -1,6 +1,6 @@
 # GENSEISUIKODEN PLUS
 
-**Title ID:** `010051301BEC8000` · **Publisher:** DAEWON MEDIA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010051301BEC8000` · **Publisher:** DAEWON MEDIA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

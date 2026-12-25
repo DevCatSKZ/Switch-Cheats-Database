@@ -1,6 +1,6 @@
 # The Legend of Heroes: Trails beyond the Horizon
 
-**Title ID:** `01007B102141A000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007B102141A000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

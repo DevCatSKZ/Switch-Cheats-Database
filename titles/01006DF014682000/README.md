@@ -1,6 +1,6 @@
 # In Sound Mind
 
-**Title ID:** `01006DF014682000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006DF014682000` · **Publisher:** Maximum Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

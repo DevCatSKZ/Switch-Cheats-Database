@@ -1,6 +1,6 @@
 # Monster Jam Steel Titans
 
-**Title ID:** `010095C00F354000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010095C00F354000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

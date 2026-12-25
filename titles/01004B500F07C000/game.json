@@ -4,6 +4,7 @@
  "publisher": "Polygon Art",
  "released": "20201125",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E8785F78D8D42B74",

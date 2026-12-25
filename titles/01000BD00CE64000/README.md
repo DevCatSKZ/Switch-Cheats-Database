@@ -1,6 +1,6 @@
 # VAMPYR
 
-**Title ID:** `01000BD00CE64000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01000BD00CE64000` · **Publisher:** Focus Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

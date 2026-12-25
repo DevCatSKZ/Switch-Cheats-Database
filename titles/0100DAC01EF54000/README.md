@@ -1,6 +1,6 @@
 # Ninja Shadow Quest
 
-**Title ID:** `0100DAC01EF54000` · **Publisher:** SimulaMaker · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DAC01EF54000` · **Publisher:** SimulaMaker · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

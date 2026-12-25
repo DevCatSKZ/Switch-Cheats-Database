@@ -1,6 +1,6 @@
 # Atelier Totori \~The Adventurer of Arland\~ DX
 
-**Title ID:** `01009BC00C6F6000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01009BC00C6F6000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

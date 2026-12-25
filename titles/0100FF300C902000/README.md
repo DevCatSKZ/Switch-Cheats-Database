@@ -1,6 +1,6 @@
 # Remothered: Tormented Fathers
 
-**Title ID:** `0100FF300C902000` · **Publisher:** Darril Arts · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FF300C902000` · **Publisher:** Darril Arts · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

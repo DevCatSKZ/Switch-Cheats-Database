@@ -1,6 +1,6 @@
 # LEGO® Marvel™ Super Heroes
 
-**Title ID:** `01006F600FFC8000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006F600FFC8000` · **Publisher:** WB Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

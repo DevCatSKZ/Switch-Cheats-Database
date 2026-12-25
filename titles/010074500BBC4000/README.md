@@ -1,6 +1,6 @@
 # Bendy and the Ink Machine
 
-**Title ID:** `010074500BBC4000` · **Publisher:** Joey Drew Studios · **Region:** JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010074500BBC4000` · **Publisher:** Joey Drew Studios · **Region:** JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

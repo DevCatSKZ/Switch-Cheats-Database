@@ -1,6 +1,6 @@
 # Panzer Dragoon: Remake
 
-**Title ID:** `0100C6A00E94A000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C6A00E94A000` · **Publisher:** Forever Entertainment · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

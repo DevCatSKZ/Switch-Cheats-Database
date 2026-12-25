@@ -4,6 +4,7 @@
  "publisher": "Trailmark Games",
  "released": "20261023",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "0C5EF7EA8F559A29",

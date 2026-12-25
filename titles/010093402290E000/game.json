@@ -4,6 +4,7 @@
  "publisher": "SHINSEGAE I&C",
  "released": "20250429",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2E896B0659095DC4",

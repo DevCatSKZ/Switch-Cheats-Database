@@ -1,6 +1,6 @@
 # Severed Steel
 
-**Title ID:** `0100E1C0148F8000` · **Publisher:** Greylock Games Studio · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E1C0148F8000` · **Publisher:** Greylock Games Studio · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

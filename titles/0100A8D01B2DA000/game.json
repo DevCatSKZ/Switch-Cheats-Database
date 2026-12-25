@@ -4,6 +4,7 @@
  "publisher": "Turnfollow",
  "released": "20240430",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "5C2E3855D3AF728A",

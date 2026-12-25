@@ -1,6 +1,6 @@
 # Chenso Club
 
-**Title ID:** `0100276018002000` · **Publisher:** Aurora Punks · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100276018002000` · **Publisher:** Aurora Punks · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Bit Kid",
  "released": "20181011",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A2358A849B896320",

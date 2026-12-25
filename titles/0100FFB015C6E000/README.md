@@ -1,6 +1,6 @@
 # Mystik Belle Enchanted Edition
 
-**Title ID:** `0100FFB015C6E000` · **Publisher:** Last Dimension · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FFB015C6E000` · **Publisher:** Last Dimension · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

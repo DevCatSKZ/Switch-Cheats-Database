@@ -1,6 +1,6 @@
 # Redout: Space Assault
 
-**Title ID:** `0100326010B98000` · **Publisher:** 34BigThings · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100326010B98000` · **Publisher:** 34BigThings · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

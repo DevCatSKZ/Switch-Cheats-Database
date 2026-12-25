@@ -1,6 +1,6 @@
 # ONINAKI
 
-**Title ID:** `01001AF00CE54000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01001AF00CE54000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

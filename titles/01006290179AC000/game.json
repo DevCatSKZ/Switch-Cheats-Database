@@ -4,6 +4,7 @@
  "publisher": "Odencat",
  "released": "20230302",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "BA9A4C46E424D676",

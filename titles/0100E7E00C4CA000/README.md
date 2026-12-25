@@ -1,6 +1,6 @@
 # Bombing Busters
 
-**Title ID:** `0100E7E00C4CA000` · **Publisher:** Sanuk Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E7E00C4CA000` · **Publisher:** Sanuk Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

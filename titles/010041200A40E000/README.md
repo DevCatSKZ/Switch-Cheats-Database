@@ -1,6 +1,6 @@
 # Wonder Boy: The Dragon's Trap
 
-**Title ID:** `010041200A40E000` · **Publisher:** Dotemu · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010041200A40E000` · **Publisher:** Dotemu · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

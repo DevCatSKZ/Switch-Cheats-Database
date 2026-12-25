@@ -1,6 +1,6 @@
 # STORY OF SEASONS: A Wonderful Life
 
-**Title ID:** `010076801929A000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `010076801929A000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

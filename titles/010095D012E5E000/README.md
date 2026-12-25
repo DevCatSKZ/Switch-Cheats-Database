@@ -1,6 +1,6 @@
 # Dynasty Warriors 9 Empires
 
-**Title ID:** `010095D012E5E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010095D012E5E000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

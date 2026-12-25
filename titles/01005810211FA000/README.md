@@ -1,6 +1,6 @@
 # Snezhinka
 
-**Title ID:** `01005810211FA000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005810211FA000` · **Publisher:** PLAYISM · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

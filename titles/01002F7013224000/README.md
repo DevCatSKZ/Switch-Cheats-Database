@@ -1,6 +1,6 @@
 # Rune Factory 5
 
-**Title ID:** `01002F7013224000` · **Publisher:** Marvelous (XSEED) · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01002F7013224000` · **Publisher:** Marvelous (XSEED) · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Immortals Fenyx Rising™
 
-**Title ID:** `01004A600EC0A000` · **Publisher:** Ubisoft · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01004A600EC0A000` · **Publisher:** Ubisoft · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

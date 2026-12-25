@@ -1,6 +1,6 @@
 # Alchemic Dungeons DX
 
-**Title ID:** `01000E800CC26000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000E800CC26000` · **Publisher:** Flyhigh Works · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

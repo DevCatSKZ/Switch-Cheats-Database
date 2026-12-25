@@ -1,6 +1,6 @@
 # ドラゴンクエストビルダーズ２ 破壊神シドーとからっぽの島
 
-**Title ID:** `010050000705E000` · **Publisher:** スクウェア・エニックス · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010050000705E000` · **Publisher:** スクウェア・エニックス · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

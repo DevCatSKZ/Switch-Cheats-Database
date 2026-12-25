@@ -1,6 +1,6 @@
 # Tower Princess
 
-**Title ID:** `0100DA1014B78000` · **Publisher:** AwekTeam · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100DA1014B78000` · **Publisher:** AwekTeam · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

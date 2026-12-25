@@ -1,6 +1,6 @@
 # DRAGON QUEST II: Luminaries of the Legendary Line
 
-**Title ID:** `010062200EFB4000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010062200EFB4000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Nelke & the Legendary Alchemists \~Ateliers of the New World\~
 
-**Title ID:** `01006ED00BC76000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006ED00BC76000` · **Publisher:** KOEI TECMO AMERICA · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

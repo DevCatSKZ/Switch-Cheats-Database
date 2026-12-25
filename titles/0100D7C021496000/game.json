@@ -4,6 +4,7 @@
  "publisher": "GRAVITY GAME ARISE",
  "released": "20250327",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "23E85FEDEC96439C",

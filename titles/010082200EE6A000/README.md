@@ -1,6 +1,6 @@
 # 在地下城尋求邂逅是否搞錯了什麼 無限・戰鬥
 
-**Title ID:** `010082200EE6A000` · **Publisher:** MAGES. · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `010082200EE6A000` · **Publisher:** MAGES. · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

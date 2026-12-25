@@ -1,6 +1,6 @@
 # Hades
 
-**Title ID:** `0100535012974000` · **Publisher:** Supergiant Games · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100535012974000` · **Publisher:** Supergiant Games · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

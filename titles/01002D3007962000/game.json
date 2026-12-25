@@ -4,6 +4,7 @@
  "publisher": "Thunder Lotus Games",
  "released": "20181221",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A2DFD07E5EB5F743",

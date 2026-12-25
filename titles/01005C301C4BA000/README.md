@@ -1,6 +1,6 @@
 # 超次次元ゲイム ネプテューヌRe;Birth2 SISTERS GENERATION
 
-**Title ID:** `01005C301C4BA000` · **Publisher:** アイディアファクトリー · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01005C301C4BA000` · **Publisher:** アイディアファクトリー · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

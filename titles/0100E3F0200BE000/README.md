@@ -1,6 +1,6 @@
 # Trio Adventures
 
-**Title ID:** `0100E3F0200BE000` · **Publisher:** GAME NACIONAL · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100E3F0200BE000` · **Publisher:** GAME NACIONAL · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

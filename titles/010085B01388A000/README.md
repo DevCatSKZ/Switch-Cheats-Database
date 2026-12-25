@@ -1,6 +1,6 @@
 # The Legend of Heroes Ao no Kiseki: Kai (JP)
 
-**Title ID:** `010085B01388A000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010085B01388A000` · **Publisher:** Clouded Leopard Entertainment · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Bum Simulator
 
-**Title ID:** `01008E101E868000` · **Publisher:** Console Labs · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01008E101E868000` · **Publisher:** Console Labs · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Streets of Rage 4
 
-**Title ID:** `0100EC9010258000` · **Publisher:** Dotemu · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100EC9010258000` · **Publisher:** Dotemu · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

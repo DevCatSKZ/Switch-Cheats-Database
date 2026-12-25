@@ -1,6 +1,6 @@
 # Space Invaders Forever
 
-**Title ID:** `0100F0C012C10000` · **Publisher:** ININ Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F0C012C10000` · **Publisher:** ININ Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

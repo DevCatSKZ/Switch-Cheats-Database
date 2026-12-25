@@ -1,6 +1,6 @@
 # LEGO® The Incredibles
 
-**Title ID:** `0100A01006E00000` · **Publisher:** WB Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100A01006E00000` · **Publisher:** WB Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

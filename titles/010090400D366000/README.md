@@ -1,6 +1,6 @@
 # Torchlight II
 
-**Title ID:** `010090400D366000` · **Publisher:** Arc Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010090400D366000` · **Publisher:** Arc Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

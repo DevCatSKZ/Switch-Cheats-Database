@@ -1,6 +1,6 @@
 # Legacy of Kain: Ascendance
 
-**Title ID:** `010031D026BD0000` · **Publisher:** Crystal Dynamics · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010031D026BD0000` · **Publisher:** Crystal Dynamics · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

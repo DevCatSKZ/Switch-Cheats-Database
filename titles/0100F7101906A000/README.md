@@ -1,6 +1,6 @@
 # The Last Spell
 
-**Title ID:** `0100F7101906A000` · **Publisher:** Nacon · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100F7101906A000` · **Publisher:** Nacon · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

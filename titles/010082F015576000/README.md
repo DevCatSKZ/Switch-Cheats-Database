@@ -1,6 +1,6 @@
 # 零 ～濡鴉ノ巫女～
 
-**Title ID:** `010082F015576000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `010082F015576000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

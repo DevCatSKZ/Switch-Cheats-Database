@@ -1,6 +1,6 @@
 # Poopdie - Chapter One
 
-**Title ID:** `010051A011AD8000` · **Publisher:** Bulbware · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010051A011AD8000` · **Publisher:** Bulbware · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

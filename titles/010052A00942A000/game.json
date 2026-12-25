@@ -4,6 +4,7 @@
  "publisher": "Naps Team",
  "released": "20180322",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "100289938EC87946",

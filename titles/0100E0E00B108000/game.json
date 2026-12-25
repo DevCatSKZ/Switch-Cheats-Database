@@ -4,6 +4,7 @@
  "publisher": "Blue Isle Studios",
  "released": "20190307",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F7F2F0F27C154C49",

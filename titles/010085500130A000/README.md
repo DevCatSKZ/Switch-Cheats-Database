@@ -1,6 +1,6 @@
 # LEGO® CITY Undercover
 
-**Title ID:** `010085500130A000` · **Publisher:** WB Games · **Region:** AU/EU/HK
+**Console:** Nintendo Switch · **Title ID:** `010085500130A000` · **Publisher:** WB Games · **Region:** AU/EU/HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

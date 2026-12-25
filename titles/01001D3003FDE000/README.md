@@ -1,6 +1,6 @@
 # Indivisible
 
-**Title ID:** `01001D3003FDE000` · **Publisher:** 505 Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001D3003FDE000` · **Publisher:** 505 Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

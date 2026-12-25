@@ -1,6 +1,6 @@
 # Sonic Generations
 
-**Title ID:** `01005EA01C0FC001` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01005EA01C0FC001` · **Publisher:** SEGA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

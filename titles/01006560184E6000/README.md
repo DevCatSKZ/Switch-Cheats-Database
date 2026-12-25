@@ -1,6 +1,6 @@
 # Mortal Kombat™ 1
 
-**Title ID:** `01006560184E6000` · **Publisher:** WB Games · **Region:** AU/EU/HK/US
+**Console:** Nintendo Switch · **Title ID:** `01006560184E6000` · **Publisher:** WB Games · **Region:** AU/EU/HK/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

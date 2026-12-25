@@ -1,6 +1,6 @@
 # Harpoon Shooter! Nozomi
 
-**Title ID:** `01002AF01A9D4000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01002AF01A9D4000` · **Publisher:** Waku Waku Games · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

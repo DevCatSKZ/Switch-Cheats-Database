@@ -1,6 +1,6 @@
 # SEGA AGES Out Run
 
-**Title ID:** `0100D4D00AC62000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D4D00AC62000` · **Publisher:** SEGA · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

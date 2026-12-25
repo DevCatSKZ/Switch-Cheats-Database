@@ -1,6 +1,6 @@
 # \#Funtime
 
-**Title ID:** `01001E500F7FC000` · **Publisher:** The Quantum Astrophysicists Guild · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `01001E500F7FC000` · **Publisher:** The Quantum Astrophysicists Guild · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

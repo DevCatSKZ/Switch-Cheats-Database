@@ -1,6 +1,6 @@
 # Nightmare Boy: The New Horizons of Reigns of Dreams, a Metroidvania journey with little rusty nightmares, the empire of knight final boss
 
-**Title ID:** `01005F4009112000` · **Publisher:** Badland Publishing · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01005F4009112000` · **Publisher:** Badland Publishing · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

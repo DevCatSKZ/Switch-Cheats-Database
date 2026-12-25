@@ -1,6 +1,6 @@
 # 戦場のヴァルキュリア４ 新価格版
 
-**Title ID:** `0100C11009378000` · **Publisher:** セガ · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `0100C11009378000` · **Publisher:** セガ · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

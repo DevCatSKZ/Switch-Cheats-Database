@@ -1,6 +1,6 @@
 # Collapsed
 
-**Title ID:** `01004F1012716000` · **Publisher:** OverGamez · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01004F1012716000` · **Publisher:** OverGamez · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

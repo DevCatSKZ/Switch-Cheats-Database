@@ -1,6 +1,6 @@
 # METAL GEAR SOLID 3: Snake Eater - Master Collection Version
 
-**Title ID:** `010047F01AA10000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010047F01AA10000` · **Publisher:** KONAMI · **Region:** AU/EU/HK/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

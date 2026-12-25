@@ -1,6 +1,6 @@
 # ダングリード
 
-**Title ID:** `010045B00C496000` · **Publisher:** Pikii · **Region:** HK/JP/KR
+**Console:** Nintendo Switch · **Title ID:** `010045B00C496000` · **Publisher:** Pikii · **Region:** HK/JP/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -4,6 +4,7 @@
  "publisher": "Good Shepherd",
  "released": "20191121",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "2580871E693BF04D",

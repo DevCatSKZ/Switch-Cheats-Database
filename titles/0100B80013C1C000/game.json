@@ -4,6 +4,7 @@
  "publisher": "PikPok",
  "released": "20220330",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A475D0073EA170B0",

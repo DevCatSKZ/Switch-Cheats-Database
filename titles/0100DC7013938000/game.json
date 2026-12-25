@@ -4,6 +4,7 @@
  "publisher": "Motorsport Games",
  "released": "20211119",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E0E11E95C0DE34D3",

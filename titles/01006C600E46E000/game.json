@@ -4,6 +4,7 @@
  "publisher": "Adult Swim Games",
  "released": "20200821",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6D5DB3434CCF63F2",

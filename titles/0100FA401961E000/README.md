@@ -1,6 +1,6 @@
 # Disney Illusion Island
 
-**Title ID:** `0100FA401961E000` · **Publisher:** Disney Electronic Content · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100FA401961E000` · **Publisher:** Disney Electronic Content · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

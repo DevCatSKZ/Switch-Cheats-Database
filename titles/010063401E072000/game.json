@@ -4,6 +4,7 @@
  "publisher": "Trefl S.A",
  "released": "20240405",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "762CBD02AE267C66",

@@ -4,6 +4,7 @@
  "publisher": "Silesia Games",
  "released": "20240926",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D39F0B6D71F277DF",

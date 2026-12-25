@@ -1,6 +1,6 @@
 # Psyvariar Delta
 
-**Title ID:** `01001CF00AD06000` · **Publisher:** Dispatch Games · **Region:** EU/US
+**Console:** Nintendo Switch · **Title ID:** `01001CF00AD06000` · **Publisher:** Dispatch Games · **Region:** EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

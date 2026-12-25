@@ -1,6 +1,6 @@
 # The Legend of Legacy HD Remastered レジェンド オブ レガシー HDリマスター
 
-**Title ID:** `010085501C1E8000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
+**Console:** Nintendo Switch · **Title ID:** `010085501C1E8000` · **Publisher:** ARC SYSTEM WORKS · **Region:** HK/KR
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

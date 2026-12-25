@@ -1,6 +1,6 @@
 # Kwaidan ～Azuma manor story～
 
-**Title ID:** `0100894011F62000` · **Publisher:** RAINYFROG · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100894011F62000` · **Publisher:** RAINYFROG · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

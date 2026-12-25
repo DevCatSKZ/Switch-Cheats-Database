@@ -1,6 +1,6 @@
 # ロックマン クラシックス コレクション 2
 
-**Title ID:** `01003640090EE000` · **Publisher:** カプコン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01003640090EE000` · **Publisher:** カプコン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

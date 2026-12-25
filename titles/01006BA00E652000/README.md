@@ -1,6 +1,6 @@
 # Rise: Race The Future
 
-**Title ID:** `01006BA00E652000` · **Publisher:** VD-DEV · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01006BA00E652000` · **Publisher:** VD-DEV · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

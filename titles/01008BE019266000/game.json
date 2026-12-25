@@ -4,6 +4,7 @@
  "publisher": "Midnight Works",
  "released": "20220922",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "E10CEB2C751F5183",

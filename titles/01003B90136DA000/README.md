@@ -1,6 +1,6 @@
 # Shadowverse: Champion's Battle (EU)
 
-**Title ID:** `01003B90136DA000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
+**Console:** Nintendo Switch · **Title ID:** `01003B90136DA000` · **Publisher:** Marvelous Europe · **Region:** AU/EU
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

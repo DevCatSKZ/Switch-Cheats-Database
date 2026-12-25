@@ -4,6 +4,7 @@
  "publisher": "Versus Evil",
  "released": "20210928",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B7FF059E225348DF",

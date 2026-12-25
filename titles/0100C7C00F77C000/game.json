@@ -4,6 +4,7 @@
  "publisher": "Doomster Entertainment",
  "released": "20200316",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "89DDB76DC0CCA744",

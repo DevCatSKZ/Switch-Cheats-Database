@@ -4,6 +4,7 @@
  "publisher": "Nimble",
  "released": "20191029",
  "regions": "AU/EU/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "448C08A9533F3CAD",

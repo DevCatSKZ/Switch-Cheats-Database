@@ -4,6 +4,7 @@
  "publisher": "Baltoro Games",
  "released": "20190419",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "D9417A4323518E47",

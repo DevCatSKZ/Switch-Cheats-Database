@@ -1,6 +1,6 @@
 # Ice Cream Surfer (JP)
 
-**Title ID:** `010014200BD02000` · **Publisher:** スターサイン · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010014200BD02000` · **Publisher:** スターサイン · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 信長の野望･新生 with パワーアップキット
 
-**Title ID:** `01007AB012872000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
+**Console:** Nintendo Switch · **Title ID:** `01007AB012872000` · **Publisher:** コーエーテクモゲームス · **Region:** HK/JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

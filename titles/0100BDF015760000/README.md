@@ -1,6 +1,6 @@
 # Avatar The Last Airbender: Quest for Balance
 
-**Title ID:** `0100BDF015760000` · **Publisher:** Game Mill · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100BDF015760000` · **Publisher:** Game Mill · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

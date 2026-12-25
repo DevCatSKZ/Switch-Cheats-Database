@@ -1,6 +1,6 @@
 # Yasha: Legends of the Demon Blade
 
-**Title ID:** `010009C01DDDA000` · **Publisher:** Game Source Entertainment · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `010009C01DDDA000` · **Publisher:** Game Source Entertainment · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

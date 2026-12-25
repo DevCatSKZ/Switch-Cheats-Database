@@ -1,6 +1,6 @@
 # Operencia: The Stolen Sun
 
-**Title ID:** `01006CF00CFA4000` · **Publisher:** Zen Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01006CF00CFA4000` · **Publisher:** Zen Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

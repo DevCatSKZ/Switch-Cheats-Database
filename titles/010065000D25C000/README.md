@@ -1,6 +1,6 @@
 # Clan N
 
-**Title ID:** `010065000D25C000` · **Publisher:** Creamative · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010065000D25C000` · **Publisher:** Creamative · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

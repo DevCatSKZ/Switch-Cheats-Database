@@ -1,6 +1,6 @@
 # Doug Hates His Job
 
-**Title ID:** `0100A14013B1E000` · **Publisher:** Super Villain Games · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100A14013B1E000` · **Publisher:** Super Villain Games · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

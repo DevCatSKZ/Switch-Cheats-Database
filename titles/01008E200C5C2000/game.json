@@ -4,6 +4,7 @@
  "publisher": "hasuhasu",
  "released": "20190620",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "F0A41E3FA690C049",

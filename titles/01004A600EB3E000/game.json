@@ -4,6 +4,7 @@
  "publisher": "Itatake",
  "released": "20190913",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "56C0212550AEE846",

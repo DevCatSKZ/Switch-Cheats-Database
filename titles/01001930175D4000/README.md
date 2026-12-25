@@ -1,6 +1,6 @@
 # JellyCar Worlds
 
-**Title ID:** `01001930175D4000` · **Publisher:** Walaber Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001930175D4000` · **Publisher:** Walaber Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # 実況パワフルプロ野球
 
-**Title ID:** `0100E9C00BF28000` · **Publisher:** KONAMI · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100E9C00BF28000` · **Publisher:** KONAMI · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Bandle Tale: A League of Legends Story
 
-**Title ID:** `010052B01BEC0000` · **Publisher:** Riot Forge · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010052B01BEC0000` · **Publisher:** Riot Forge · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

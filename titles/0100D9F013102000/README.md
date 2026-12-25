@@ -1,6 +1,6 @@
 # Outbreak Lost Hope
 
-**Title ID:** `0100D9F013102000` · **Publisher:** Dead Drop Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100D9F013102000` · **Publisher:** Dead Drop Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

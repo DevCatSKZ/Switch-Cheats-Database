@@ -4,6 +4,7 @@
  "publisher": "Bowlcut Studios",
  "released": "20210923",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "21CBB4A941C5FE49",

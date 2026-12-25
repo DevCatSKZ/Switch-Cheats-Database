@@ -1,6 +1,6 @@
 # Star of Providence
 
-**Title ID:** `010077001CCE8000` · **Publisher:** Bigmode · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010077001CCE8000` · **Publisher:** Bigmode · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

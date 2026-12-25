@@ -1,6 +1,6 @@
 # Touhou Shoujo Tale of Beautiful Memories
 
-**Title ID:** `010056201862C000` · **Publisher:** Mediascape · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010056201862C000` · **Publisher:** Mediascape · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

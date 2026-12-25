@@ -1,6 +1,6 @@
 # Nikoderiko: The Magical World
 
-**Title ID:** `01009FA01FF6C000` · **Publisher:** MY.GAMES · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01009FA01FF6C000` · **Publisher:** MY.GAMES · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

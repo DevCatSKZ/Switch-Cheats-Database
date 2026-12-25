@@ -1,6 +1,6 @@
 # Masarada Town Story
 
-**Title ID:** `010048901A5B8000` · **Publisher:** sugar star · **Region:** HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010048901A5B8000` · **Publisher:** sugar star · **Region:** HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

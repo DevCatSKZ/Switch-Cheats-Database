@@ -4,6 +4,7 @@
  "publisher": "CollectorVision Games",
  "released": "20190912",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "1D9B0B8D64487D43",

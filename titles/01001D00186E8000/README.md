@@ -1,6 +1,6 @@
 # Astor: Blade of the Monolith
 
-**Title ID:** `01001D00186E8000` · **Publisher:** Versus Evil · **Region:** AU/EU/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `01001D00186E8000` · **Publisher:** Versus Evil · **Region:** AU/EU/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Hentai Number Place
 
-**Title ID:** `01002C801DCE2000` · **Publisher:** Secret.Games · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002C801DCE2000` · **Publisher:** Secret.Games · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

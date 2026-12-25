@@ -1,6 +1,6 @@
 # Tin & Kuna
 
-**Title ID:** `0100F7C010AF6000` · **Publisher:** Aksys Games · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100F7C010AF6000` · **Publisher:** Aksys Games · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

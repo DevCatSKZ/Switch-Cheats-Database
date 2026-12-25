@@ -1,6 +1,6 @@
 # R-Type Delta: HD Boosted
 
-**Title ID:** `0100B3B02459E000` · **Publisher:** Clear River Games · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B3B02459E000` · **Publisher:** Clear River Games · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

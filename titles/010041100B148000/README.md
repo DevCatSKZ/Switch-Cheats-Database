@@ -1,6 +1,6 @@
 # Pinstripe!
 
-**Title ID:** `010041100B148000` · **Publisher:** Serenity Forge · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010041100B148000` · **Publisher:** Serenity Forge · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # The Flame In The Flood: Complete Edition
 
-**Title ID:** `0100C38004DCC000` · **Publisher:** CD PROJEKT · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C38004DCC000` · **Publisher:** CD PROJEKT · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

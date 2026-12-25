@@ -1,6 +1,6 @@
 # Chained Echoes
 
-**Title ID:** `0100C510166F0000` · **Publisher:** Deck 13 · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100C510166F0000` · **Publisher:** Deck 13 · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

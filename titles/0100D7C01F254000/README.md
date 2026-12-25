@@ -1,6 +1,6 @@
 # Dragon Quest 1-2 HD-2D Remake
 
-**Title ID:** `0100D7C01F254000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D7C01F254000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

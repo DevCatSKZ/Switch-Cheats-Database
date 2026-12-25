@@ -1,6 +1,6 @@
 # FIGHTING EX LAYER ANOTHER DASH
 
-**Title ID:** `0100D02014048000` · **Publisher:** ARIKA · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100D02014048000` · **Publisher:** ARIKA · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

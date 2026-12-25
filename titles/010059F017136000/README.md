@@ -1,6 +1,6 @@
 # Lovelydoll/Wildmachine
 
-**Title ID:** `010059F017136000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010059F017136000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

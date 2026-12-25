@@ -1,6 +1,6 @@
 # Banner of the Maid
 
-**Title ID:** `010013C010C5C000` · **Publisher:** 2P Games · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010013C010C5C000` · **Publisher:** 2P Games · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

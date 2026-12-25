@@ -1,6 +1,6 @@
 # Diablo® II: Resurrected™
 
-**Title ID:** `0100726014352000` · **Publisher:** Blizzard Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `0100726014352000` · **Publisher:** Blizzard Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Darksiders Genesis
 
-**Title ID:** `0100F2300D4BA000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100F2300D4BA000` · **Publisher:** THQ Nordic · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

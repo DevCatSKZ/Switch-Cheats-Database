@@ -1,6 +1,6 @@
 # A Highland Song
 
-**Title ID:** `01007E5019ABA000` · **Publisher:** inkle · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `01007E5019ABA000` · **Publisher:** inkle · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

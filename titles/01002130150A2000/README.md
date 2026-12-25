@@ -1,6 +1,6 @@
 # Demon Crystal 4 (JP)
 
-**Title ID:** `01002130150A2000` · **Publisher:** レジスタ · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `01002130150A2000` · **Publisher:** レジスタ · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

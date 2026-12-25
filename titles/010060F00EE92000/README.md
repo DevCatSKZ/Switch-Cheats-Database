@@ -1,6 +1,6 @@
 # KAMEN RIDER memory of heroez
 
-**Title ID:** `010060F00EE92000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `010060F00EE92000` · **Publisher:** バンダイナムコエンターテインメント · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

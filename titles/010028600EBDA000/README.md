@@ -1,6 +1,6 @@
 # Super Mario™ 3D World + Bowser’s Fury
 
-**Title ID:** `010028600EBDA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010028600EBDA000` · **Publisher:** Nintendo · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # ザ・ハウス・オブ・ザ・デッド：リメイク
 
-**Title ID:** `0100B3A017864000` · **Publisher:** Forever Entertainment · **Region:** JP
+**Console:** Nintendo Switch · **Title ID:** `0100B3A017864000` · **Publisher:** Forever Entertainment · **Region:** JP
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

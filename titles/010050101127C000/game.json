@@ -4,6 +4,7 @@
  "publisher": "Firesprite",
  "released": "20200521",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "4D1C7699D3FE0E32",

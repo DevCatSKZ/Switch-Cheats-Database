@@ -1,6 +1,6 @@
 # Farm Frenzy: Refreshed
 
-**Title ID:** `0100FD90152F2000` · **Publisher:** ChiliDog Interactive · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100FD90152F2000` · **Publisher:** ChiliDog Interactive · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

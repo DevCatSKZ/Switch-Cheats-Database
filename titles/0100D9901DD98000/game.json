@@ -4,6 +4,7 @@
  "publisher": "FreakZone Games",
  "released": "20240725",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "3329DC0B822F3C48",

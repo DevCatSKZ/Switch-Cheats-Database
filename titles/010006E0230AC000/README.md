@@ -1,6 +1,6 @@
 # Tales of Eternia Remastered
 
-**Title ID:** `010006E0230AC000` · **Publisher:** Bandai Namco Entertainment · **Region:** AU/EU/HK/JP/KR/US
+**Console:** Nintendo Switch · **Title ID:** `010006E0230AC000` · **Publisher:** Bandai Namco Entertainment · **Region:** AU/EU/HK/JP/KR/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

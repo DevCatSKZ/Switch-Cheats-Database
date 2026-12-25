@@ -1,6 +1,6 @@
 # Goken
 
-**Title ID:** `0100126006EF0000` · **Publisher:** GIANTY · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100126006EF0000` · **Publisher:** GIANTY · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

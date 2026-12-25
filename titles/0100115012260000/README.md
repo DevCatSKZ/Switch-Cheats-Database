@@ -1,6 +1,6 @@
 # SWORD ART ONLINE Alicization Lycoris
 
-**Title ID:** `0100115012260000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
+**Console:** Nintendo Switch · **Title ID:** `0100115012260000` · **Publisher:** BANDAI NAMCO Entertainment · **Region:** US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

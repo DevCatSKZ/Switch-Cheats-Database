@@ -4,6 +4,7 @@
  "publisher": "Rogueside",
  "released": "20221020",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "A27E18072EC0CFB9",

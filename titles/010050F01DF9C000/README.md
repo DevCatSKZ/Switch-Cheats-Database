@@ -1,6 +1,6 @@
 # REYNATIS
 
-**Title ID:** `010050F01DF9C000` · **Publisher:** NIS America · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010050F01DF9C000` · **Publisher:** NIS America · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

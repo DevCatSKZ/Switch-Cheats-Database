@@ -1,6 +1,6 @@
 # Citizens Unite!: Earth x Space
 
-**Title ID:** `0100D9C012900000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
+**Console:** Nintendo Switch · **Title ID:** `0100D9C012900000` · **Publisher:** KEMCO · **Region:** AU/EU/HK/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

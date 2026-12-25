@@ -1,6 +1,6 @@
 # TamarakTrail
 
-**Title ID:** `010004D017F72000` · **Publisher:** Versus Evil · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010004D017F72000` · **Publisher:** Versus Evil · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Morbid: The Seven Acolytes
 
-**Title ID:** `010040E00F642000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010040E00F642000` · **Publisher:** Silver Lining · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

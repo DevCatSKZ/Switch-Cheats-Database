@@ -4,6 +4,7 @@
  "publisher": "AQUIRIS",
  "released": "20181128",
  "regions": "AU/EU/JP/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "819E5FAED7CB2E4C",

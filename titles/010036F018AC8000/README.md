@@ -1,6 +1,6 @@
 # Nuclear Blaze
 
-**Title ID:** `010036F018AC8000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `010036F018AC8000` · **Publisher:** RED ART GAMES · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

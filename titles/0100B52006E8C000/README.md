@@ -1,6 +1,6 @@
 # Tiny Troopers Joint Ops XL
 
-**Title ID:** `0100B52006E8C000` · **Publisher:** Wired Productions · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100B52006E8C000` · **Publisher:** Wired Productions · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

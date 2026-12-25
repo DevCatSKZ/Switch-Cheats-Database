@@ -4,6 +4,7 @@
  "publisher": "Ellada Games",
  "released": "20190307",
  "regions": "AU/EU/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "438D108A71CC054F",

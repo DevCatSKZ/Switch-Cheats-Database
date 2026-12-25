@@ -1,6 +1,6 @@
 # Old Coin Pusher Friends
 
-**Title ID:** `010061F01734C000` · **Publisher:** STP WORKS · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010061F01734C000` · **Publisher:** STP WORKS · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

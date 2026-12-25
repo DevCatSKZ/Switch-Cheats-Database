@@ -4,6 +4,7 @@
  "publisher": "3goo",
  "released": "20221207",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "6DB781A57AB0DCF6",

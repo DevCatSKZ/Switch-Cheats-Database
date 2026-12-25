@@ -1,6 +1,6 @@
 # 真・女神轉生Ⅲ NOCTURNE HD REMASTER
 
-**Title ID:** `010010D011ED0000` · **Publisher:** SEGA · **Region:** HK
+**Console:** Nintendo Switch · **Title ID:** `010010D011ED0000` · **Publisher:** SEGA · **Region:** HK
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

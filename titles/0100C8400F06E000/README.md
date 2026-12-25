@@ -1,6 +1,6 @@
 # Skater XL
 
-**Title ID:** `0100C8400F06E000` · **Publisher:** Easy Day Studios · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100C8400F06E000` · **Publisher:** Easy Day Studios · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

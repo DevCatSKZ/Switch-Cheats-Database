@@ -1,6 +1,6 @@
 # Romancing SaGa 2: Revenge of the Seven Demo
 
-**Title ID:** `010014901E71E000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `010014901E71E000` · **Publisher:** SQUARE ENIX · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

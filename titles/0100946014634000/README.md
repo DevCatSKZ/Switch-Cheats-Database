@@ -1,6 +1,6 @@
 # Alchemist Adventure
 
-**Title ID:** `0100946014634000` · **Publisher:** Supergg.com · **Region:** AU/EU/US
+**Console:** Nintendo Switch · **Title ID:** `0100946014634000` · **Publisher:** Supergg.com · **Region:** AU/EU/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|

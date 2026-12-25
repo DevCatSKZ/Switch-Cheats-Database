@@ -4,6 +4,7 @@
  "publisher": "E-line Media",
  "released": "20220224",
  "regions": "AU/EU/HK/JP/KR/US",
+ "console": "Switch",
  "builds": [
   {
    "id": "B489970C5C8E79A7",

@@ -1,6 +1,6 @@
 # Immortal Redneck
 
-**Title ID:** `01000F400435A000` · **Publisher:** CremaGames · **Region:** AU/EU/JP/US
+**Console:** Nintendo Switch · **Title ID:** `01000F400435A000` · **Publisher:** CremaGames · **Region:** AU/EU/JP/US
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
