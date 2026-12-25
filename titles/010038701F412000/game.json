@@ -6,8 +6,20 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "03802B9F8E7DC2D8",
+   "id": "2EFD050BA143CC73",
    "version": "0.22.23",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "  moon jump",
+    "hp full and ohk",
+    "no hp full",
+    "no ohk"
+   ]
+  },
+  {
+   "id": "03802B9F8E7DC2D8",
+   "version": "0.22.19e",
    "cheats": 7,
    "credits": null,
    "names": [
@@ -18,18 +30,6 @@
     "For info",
     "moon jump pointer that only work for a while",
     "end"
-   ]
-  },
-  {
-   "id": "2EFD050BA143CC73",
-   "version": "0.22.23",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "  moon jump",
-    "hp full and ohk",
-    "no hp full",
-    "no ohk"
    ]
   }
  ]

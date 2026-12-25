@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `F1BB173FC40702F6` | 1.1.8 | 18 | [cheats/F1BB173FC40702F6.txt](cheats/F1BB173FC40702F6.txt) |
-| `E0E9890EC746DBD1` | 1.1.5 | 17 | [cheats/E0E9890EC746DBD1.txt](cheats/E0E9890EC746DBD1.txt) |
+| `E0E9890EC746DBD1` | 1.0.5A | 17 | [cheats/E0E9890EC746DBD1.txt](cheats/E0E9890EC746DBD1.txt) |
 | `1946E89F1DE5D84A` | 1.0.0 | 5 | [cheats/1946E89F1DE5D84A.txt](cheats/1946E89F1DE5D84A.txt) |
 | `5A63C557FF5C5646` | ? | 10 | [cheats/5A63C557FF5C5646.txt](cheats/5A63C557FF5C5646.txt) |
 | `961499295D4FF91A` | ? | 14 | [cheats/961499295D4FF91A.txt](cheats/961499295D4FF91A.txt) |
@@ -37,7 +37,7 @@
 
 </details>
 
-## E0E9890EC746DBD1 (v1.1.5)
+## E0E9890EC746DBD1 (v1.0.5A)
 
 <details><summary>17 cheats</summary>
 
