@@ -32,8 +32,8 @@ file, and ready-made packages.
 | Package | For | Unpack into |
 |---|---|---|
 | [switch-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch-cheats.zip) | Switch: Atmosphère and Breeze | root of the SD card |
-| [emulator-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-cheats.zip) | Eden, Suyu, Sudachi, Torzu, Yuzu | data folder of the emulator (contains `load/`) |
-| [ryujinx-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/ryujinx-cheats.zip) | Ryujinx, Ryubing | data folder of Ryujinx (contains `mods/contents/`) |
+| [emulator-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-cheats.zip) | Eden, Citron, Suyu, Sudachi, Torzu, Yuzu | data folder of the emulator (contains `load/`) |
+| [ryujinx-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/ryujinx-cheats.zip) | Ryujinx, Ryubing, Kenji-NX, MeloNX | data folder of Ryujinx (contains `mods/contents/`) |
 | [database.db](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/database.db) | SQLite database for programs | |
 
 - Atmosphère switches all cheats on by default. To start with everything off, set
@@ -41,6 +41,10 @@ file, and ready-made packages.
   `atmosphere/config/system_settings.ini`.
 - Atmosphère reads at most 127 cheats per file and 256 code words per cheat. For
   bigger files the package holds the first 127 for Atmosphère and all of them for Breeze.
+- Breeze finds the files by title ID: turn on **Settings > Use titleid** in Breeze.
+- EdiZon SE and other tools that use Atmosphère's cheats work with the Atmosphère files.
+- In Ryujinx, turn on the cheats you want in the cheat window of the game. If a game has
+  `Master Code` or a similar entry there, turn it on as well.
 - A cheat only works with exactly the game version (build ID) it was made for.
 
 ## For programs
