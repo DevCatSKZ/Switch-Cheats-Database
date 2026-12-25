@@ -8,22 +8,25 @@ build as its own file, and ready-made packages for each console and emulator.
 - **Switch 1:** 3,574 games · 6,066 builds · 147,949 cheats
 - **Switch 2:** 5 games · 5 builds · 76 cheats
 
-[Packages](#packages) · [Switch 2 games](#switch-2-games) · [All games](#games) · [For programs](#for-programs)
+[Download](#download) · [Tips](#tips) · [Switch 2 games](#switch-2-games) · [All games](#games) · [For programs](#for-programs)
 
-## Packages
+## Download
 
-| For | Switch 1 + 2 | Switch 1 only | Switch 2 only | Unpack into |
-|---|---|---|---|---|
-| **Atmosphère**, also for EdiZon SE | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/atmosphere-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-atmosphere-cheats.zip) | – | root of the SD card |
-| **Breeze** | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/breeze-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-breeze-cheats.zip) | – | root of the SD card |
-| **Switch 2 with kaiHEN** (cheat modules such as KaiCheat) | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/kaihen-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-kaihen-cheats.zip) | [Switch 2](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch2-kaihen-cheats.zip) | root of the SD card |
-| **Emulators**: Eden, Citron, Suyu, Sudachi, Torzu, Yuzu; for Switch 2 games Lichii | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-emulator-cheats.zip) | [Switch 2](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch2-emulator-cheats.zip) | data folder of the emulator (the one with `load/`) |
-| **Ryujinx**, Ryubing, Kenji-NX, MeloNX | [all games](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/ryujinx-cheats.zip) | [Switch 1](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-ryujinx-cheats.zip) | – | data folder of Ryujinx (the one with `mods/`) |
+**Find your device in the table. You need only that one file.**
 
-Atmosphère, Breeze and Ryujinx have no package with Switch 2 games only, because they do not run Switch 2 games.
+| Your device | Download | Games in it | Unpack into |
+|---|---|---|---|
+| **Switch 1** with Atmosphère or EdiZon SE | [switch1-atmosphere.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-atmosphere.zip) | Switch 1 | SD card |
+| **Switch 1** with Breeze | [switch1-breeze.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch1-breeze.zip) | Switch 1 | SD card |
+| **Switch 2** with kaiHEN, everything in one | [switch2-kaihen-all-in-one.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch2-kaihen-all-in-one.zip) | Switch 1 + Switch 2 | SD card |
+| **Switch 2** with kaiHEN, without the Switch 1 games | [switch2-kaihen-only-switch2-games.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch2-kaihen-only-switch2-games.zip) | Switch 2 | SD card |
+| **PC / phone:** Eden, Citron, Suyu, Sudachi, Torzu, Yuzu | [emulator-eden-citron-yuzu.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-eden-citron-yuzu.zip) | Switch 1 | data folder of the emulator (the one with `load`) |
+| **PC / phone:** Ryujinx, Ryubing, Kenji-NX, MeloNX | [emulator-ryujinx.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-ryujinx.zip) | Switch 1 | data folder of Ryujinx (the one with `mods`) |
+| **PC:** Lichii (Switch 2 emulator) | [emulator-lichii-switch2.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-lichii-switch2.zip) | Switch 2 | data folder of the emulator (the one with `load`) |
 
-- **Pick one column and one row.** The packages of a row hold the same files, only for other games.
-- A cheat only works with exactly the game version (build ID) it was made for.
+A cheat only works with exactly the game version (build ID) it was made for.
+
+## Tips
 
 ### Switch 1
 
@@ -39,7 +42,8 @@ Atmosphère, Breeze and Ryujinx have no package with Switch 2 games only, becaus
 
 ### Switch 2
 
-- Switch 1 games need the same cheats on the Switch 2 as on the Switch 1.
+- Switch 1 games need the same cheats on the Switch 2 as on the Switch 1. That is why the
+  all-in-one package holds the games of both consoles.
 - A Switch 2 Edition needs its own cheats, those of the Switch 1 version do not fit.
 - The package holds cheat files only. The cheat module has to be set up for each game; KaiCheat
   reads at most 256 cheats per file.
