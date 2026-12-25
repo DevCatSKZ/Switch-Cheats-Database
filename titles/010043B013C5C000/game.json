@@ -6,26 +6,8 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "59FDEC2DF3DFFE4A",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "Default 60 FPS",
-    "30 FPS",
-    "360p Overall Resolution",
-    "480p Overall Resolution",
-    "540p Overall Resolution",
-    "612p Overall Resolution",
-    "720p Overall Resolution (Handheld's Default)",
-    "810p Overall Resolution",
-    "900p Overall Resolution",
-    "1080p Overall Resolution (Docked's Default)"
-   ]
-  },
-  {
    "id": "6A3E02D91948EC42",
-   "version": null,
+   "version": "1.01",
    "cheats": 50,
    "credits": null,
    "names": [
@@ -79,6 +61,24 @@
     "Instant Max Groove - off",
     "Max Groove at Battle Start - off",
     "Max Drop Rate - off"
+   ]
+  },
+  {
+   "id": "59FDEC2DF3DFFE4A",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Default 60 FPS",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
    ]
   },
   {

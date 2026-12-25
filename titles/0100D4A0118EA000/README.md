@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `DB285A63A090884F` | 1.0.0.5 | 2 | [cheats/DB285A63A090884F.txt](cheats/DB285A63A090884F.txt) |
-| `BE248FA714078251` | ? | 2 | [cheats/BE248FA714078251.txt](cheats/BE248FA714078251.txt) |
+| `BE248FA714078251` | 1.0.0.3 | 2 | [cheats/BE248FA714078251.txt](cheats/BE248FA714078251.txt) |
 
 [← All games](../../README.md)
 
@@ -18,7 +18,7 @@
 
 </details>
 
-## BE248FA714078251
+## BE248FA714078251 (v1.0.0.3)
 
 <details><summary>2 cheats</summary>
 

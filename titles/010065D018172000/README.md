@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `9B24D80EADD244A0` | 1.2.999 | 5 | [cheats/9B24D80EADD244A0.txt](cheats/9B24D80EADD244A0.txt) |
-| `ABE660DAD08E32AA` | 1.2.999 | 2 | [cheats/ABE660DAD08E32AA.txt](cheats/ABE660DAD08E32AA.txt) |
+| `ABE660DAD08E32AA` | 1.2.280 | 2 | [cheats/ABE660DAD08E32AA.txt](cheats/ABE660DAD08E32AA.txt) |
 
 [← All games](../../README.md)
 
@@ -21,7 +21,7 @@
 
 </details>
 
-## ABE660DAD08E32AA (v1.2.999)
+## ABE660DAD08E32AA (v1.2.280)
 
 <details><summary>2 cheats</summary>
 

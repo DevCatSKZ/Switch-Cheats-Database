@@ -11,18 +11,18 @@
 | `93D7DE7F4CABC22C` | 1.21.01 | 17 | [cheats/93D7DE7F4CABC22C.txt](cheats/93D7DE7F4CABC22C.txt) |
 | `EFC72B9D33E7E355` | 1.20.01 | 23 | [cheats/EFC72B9D33E7E355.txt](cheats/EFC72B9D33E7E355.txt) |
 | `FF91EEDA841180D5` | 1.17.01 | 16 | [cheats/FF91EEDA841180D5.txt](cheats/FF91EEDA841180D5.txt) |
-| `0D0E5AAB66AD6795` | ? | 45 | [cheats/0D0E5AAB66AD6795.txt](cheats/0D0E5AAB66AD6795.txt) |
-| `0F4992D359C3B6DD` | ? | 11 | [cheats/0F4992D359C3B6DD.txt](cheats/0F4992D359C3B6DD.txt) |
+| `5D6D051AEA5D556D` | 1.16.01 | 49 | [cheats/5D6D051AEA5D556D.txt](cheats/5D6D051AEA5D556D.txt) |
+| `F89026442C938F06` | 1.15.01 | 45 | [cheats/F89026442C938F06.txt](cheats/F89026442C938F06.txt) |
+| `0D0E5AAB66AD6795` | 1.14.01 | 45 | [cheats/0D0E5AAB66AD6795.txt](cheats/0D0E5AAB66AD6795.txt) |
+| `0F4992D359C3B6DD` | 1.13.02 | 11 | [cheats/0F4992D359C3B6DD.txt](cheats/0F4992D359C3B6DD.txt) |
 | `15F6AFFE27BC79DC` | ? | 11 | [cheats/15F6AFFE27BC79DC.txt](cheats/15F6AFFE27BC79DC.txt) |
 | `3549519A39128DBB` | ? | 3 | [cheats/3549519A39128DBB.txt](cheats/3549519A39128DBB.txt) |
 | `4D72B9DFB2BED591` | ? | 11 | [cheats/4D72B9DFB2BED591.txt](cheats/4D72B9DFB2BED591.txt) |
 | `54C53BF518BEF0ED` | ? | 11 | [cheats/54C53BF518BEF0ED.txt](cheats/54C53BF518BEF0ED.txt) |
 | `5691DED1329C2CF7` | ? | 11 | [cheats/5691DED1329C2CF7.txt](cheats/5691DED1329C2CF7.txt) |
-| `5D6D051AEA5D556D` | ? | 49 | [cheats/5D6D051AEA5D556D.txt](cheats/5D6D051AEA5D556D.txt) |
 | `7C8F736193F9A137` | ? | 3 | [cheats/7C8F736193F9A137.txt](cheats/7C8F736193F9A137.txt) |
 | `867B51C287259559` | ? | 11 | [cheats/867B51C287259559.txt](cheats/867B51C287259559.txt) |
 | `B7D0269DEAFF0BAD` | ? | 3 | [cheats/B7D0269DEAFF0BAD.txt](cheats/B7D0269DEAFF0BAD.txt) |
-| `F89026442C938F06` | ? | 45 | [cheats/F89026442C938F06.txt](cheats/F89026442C938F06.txt) |
 | `FFD194436F8D3D2D` | ? | 11 | [cheats/FFD194436F8D3D2D.txt](cheats/FFD194436F8D3D2D.txt) |
 
 [← All games](../../README.md)
@@ -219,7 +219,115 @@ Credits: Leonel
 
 </details>
 
-## 0D0E5AAB66AD6795
+## 5D6D051AEA5D556D (v1.16.01)
+
+<details><summary>49 cheats</summary>
+
+- 01\# Inf Ki
+- 02\# Inf Health
+- 03\# Inf Stamina
+- 04\# Damage mutiplier
+- 05\# Preset 1
+- 06\# Preset 2
+- 07\# Preset 3
+- 08\# Max Zeni and TP
+- 09\# Level 99
+- 10\# 100,000,000 Total EXP
+- 11\# 9,999 Attribute Points
+- 12\# 100 Max All Attributes
+- 13\# Krillin Masters Max
+- 14\# Tien Masters Max
+- 15\# Yamcha Masters Max
+- 16\# Piccolo Masters Max
+- 17\# Raditz Masters Max
+- 18\# Gohan (kid) Masters Max
+- 19\# Nappa Masters Max
+- 20\# Vegeta Masters Max
+- 21\# Zarbon Masters Max
+- 22\# Dodoria Masters Max
+- 23\# Captain Ginyu Masters Max
+- 24\# Frieza Masters Max
+- 25\# Android 18 Masters Max
+- 26\# Cell (perfect) Masters Max
+- 27\# Lord Slug Masters Max
+- 28\# Majin Buu Masters Max
+- 29\# Hercule Masters Max
+- 30\# Gohan & Videl Masters Max
+- 31\# Gotenks Masters Max
+- 32\# Turles Masters Max
+- 33\# Broly Masters Max
+- 34\# God of Destruction Beerus Masters Max
+- 35\# Pan Masters Max
+- 36\# Jaco Masters Max
+- 37\# Goku Masters Max
+- 38\# Whis Masters Max
+- 39\# Cooler (Final Form) Masters Max
+- 40\# Androaid 16 Masters Max
+- 41\# Gohan (future) Masters Max
+- 42\# Bardock Masters Max
+- 43\# Hit Masters Max
+- 44\# Bojack Masters Max
+- 45\# Zamasu Masters Max
+- 60 FPS
+- 30 FPS For Use In Battle
+- 30 FPS For Use When Exploring
+- FPS Toggle
+
+</details>
+
+## F89026442C938F06 (v1.15.01)
+
+<details><summary>45 cheats</summary>
+
+- 01\# Inf Ki
+- 02\# Inf Health
+- 03\# Inf Stamina
+- 04\# Damage mutiplier
+- 05\# Preset 1
+- 06\# Preset 2
+- 07\# Preset 3
+- 08\# Max Zeni and TP
+- 09\# Level 99
+- 10\# 100,000,000 Total EXP
+- 11\# 9,999 Attribute Points
+- 12\# 100 Max All Attributes
+- 13\# Krillin Masters Max
+- 14\# Tien Masters Max
+- 15\# Yamcha Masters Max
+- 16\# Piccolo Masters Max
+- 17\# Raditz Masters Max
+- 18\# Gohan (kid) Masters Max
+- 19\# Nappa Masters Max
+- 20\# Vegeta Masters Max
+- 21\# Zarbon Masters Max
+- 22\# Dodoria Masters Max
+- 23\# Captain Ginyu Masters Max
+- 24\# Frieza Masters Max
+- 25\# Android 18 Masters Max
+- 26\# Cell (perfect) Masters Max
+- 27\# Lord Slug Masters Max
+- 28\# Majin Buu Masters Max
+- 29\# Hercule Masters Max
+- 30\# Gohan & Videl Masters Max
+- 31\# Gotenks Masters Max
+- 32\# Turles Masters Max
+- 33\# Broly Masters Max
+- 34\# God of Destruction Beerus Masters Max
+- 35\# Pan Masters Max
+- 36\# Jaco Masters Max
+- 37\# Goku Masters Max
+- 38\# Whis Masters Max
+- 39\# Cooler (Final Form) Masters Max
+- 40\# Androaid 16 Masters Max
+- 41\# Gohan (future) Masters Max
+- 42\# Bardock Masters Max
+- 43\# Hit Masters Max
+- 44\# Bojack Masters Max
+- 45\# Zamasu Masters Max
+
+</details>
+
+## 0D0E5AAB66AD6795 (v1.14.01)
 
 Credits: patjenova
 
@@ -273,7 +381,7 @@ Credits: patjenova
 
 </details>
 
-## 0F4992D359C3B6DD
+## 0F4992D359C3B6DD (v1.13.02)
 
 Credits: merlin55
 
@@ -379,62 +487,6 @@ Credits: Leonel
 
 </details>
 
-## 5D6D051AEA5D556D
-
-<details><summary>49 cheats</summary>
-
-- 01\# Inf Ki
-- 02\# Inf Health
-- 03\# Inf Stamina
-- 04\# Damage mutiplier
-- 05\# Preset 1
-- 06\# Preset 2
-- 07\# Preset 3
-- 08\# Max Zeni and TP
-- 09\# Level 99
-- 10\# 100,000,000 Total EXP
-- 11\# 9,999 Attribute Points
-- 12\# 100 Max All Attributes
-- 13\# Krillin Masters Max
-- 14\# Tien Masters Max
-- 15\# Yamcha Masters Max
-- 16\# Piccolo Masters Max
-- 17\# Raditz Masters Max
-- 18\# Gohan (kid) Masters Max
-- 19\# Nappa Masters Max
-- 20\# Vegeta Masters Max
-- 21\# Zarbon Masters Max
-- 22\# Dodoria Masters Max
-- 23\# Captain Ginyu Masters Max
-- 24\# Frieza Masters Max
-- 25\# Android 18 Masters Max
-- 26\# Cell (perfect) Masters Max
-- 27\# Lord Slug Masters Max
-- 28\# Majin Buu Masters Max
-- 29\# Hercule Masters Max
-- 30\# Gohan & Videl Masters Max
-- 31\# Gotenks Masters Max
-- 32\# Turles Masters Max
-- 33\# Broly Masters Max
-- 34\# God of Destruction Beerus Masters Max
-- 35\# Pan Masters Max
-- 36\# Jaco Masters Max
-- 37\# Goku Masters Max
-- 38\# Whis Masters Max
-- 39\# Cooler (Final Form) Masters Max
-- 40\# Androaid 16 Masters Max
-- 41\# Gohan (future) Masters Max
-- 42\# Bardock Masters Max
-- 43\# Hit Masters Max
-- 44\# Bojack Masters Max
-- 45\# Zamasu Masters Max
-- 60 FPS
-- 30 FPS For Use In Battle
-- 30 FPS For Use When Exploring
-- FPS Toggle
-
-</details>
-
 ## 7C8F736193F9A137
 
 <details><summary>3 cheats</summary>
@@ -470,58 +522,6 @@ Credits: Leonel
 - 60 FPS
 - 30 FPS
 - FPS Toggle
-
-</details>
-
-## F89026442C938F06
-
-<details><summary>45 cheats</summary>
-
-- 01\# Inf Ki
-- 02\# Inf Health
-- 03\# Inf Stamina
-- 04\# Damage mutiplier
-- 05\# Preset 1
-- 06\# Preset 2
-- 07\# Preset 3
-- 08\# Max Zeni and TP
-- 09\# Level 99
-- 10\# 100,000,000 Total EXP
-- 11\# 9,999 Attribute Points
-- 12\# 100 Max All Attributes
-- 13\# Krillin Masters Max
-- 14\# Tien Masters Max
-- 15\# Yamcha Masters Max
-- 16\# Piccolo Masters Max
-- 17\# Raditz Masters Max
-- 18\# Gohan (kid) Masters Max
-- 19\# Nappa Masters Max
-- 20\# Vegeta Masters Max
-- 21\# Zarbon Masters Max
-- 22\# Dodoria Masters Max
-- 23\# Captain Ginyu Masters Max
-- 24\# Frieza Masters Max
-- 25\# Android 18 Masters Max
-- 26\# Cell (perfect) Masters Max
-- 27\# Lord Slug Masters Max
-- 28\# Majin Buu Masters Max
-- 29\# Hercule Masters Max
-- 30\# Gohan & Videl Masters Max
-- 31\# Gotenks Masters Max
-- 32\# Turles Masters Max
-- 33\# Broly Masters Max
-- 34\# God of Destruction Beerus Masters Max
-- 35\# Pan Masters Max
-- 36\# Jaco Masters Max
-- 37\# Goku Masters Max
-- 38\# Whis Masters Max
-- 39\# Cooler (Final Form) Masters Max
-- 40\# Androaid 16 Masters Max
-- 41\# Gohan (future) Masters Max
-- 42\# Bardock Masters Max
-- 43\# Hit Masters Max
-- 44\# Bojack Masters Max
-- 45\# Zamasu Masters Max
 
 </details>
 

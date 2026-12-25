@@ -25,26 +25,8 @@
    ]
   },
   {
-   "id": "09B0D1846CC99974",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "P1 Infinite HP v100",
-    "P1 Infinite Super",
-    "P2 Infinite HP",
-    "P2 Infinite Super",
-    "P3 Infinite HP",
-    "P3 Infinite Super",
-    "P4 Infinite HP",
-    "P4 Infinite Super",
-    "99999 Coins",
-    "99999 money"
-   ]
-  },
-  {
    "id": "FBE5462B68407E75",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 14,
    "credits": null,
    "names": [
@@ -61,6 +43,24 @@
     "Timer at 20 secs",
     "Timer at 49 secs",
     "Infinite Jump B button",
+    "99999 money"
+   ]
+  },
+  {
+   "id": "09B0D1846CC99974",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "P1 Infinite HP v100",
+    "P1 Infinite Super",
+    "P2 Infinite HP",
+    "P2 Infinite Super",
+    "P3 Infinite HP",
+    "P3 Infinite Super",
+    "P4 Infinite HP",
+    "P4 Infinite Super",
+    "99999 Coins",
     "99999 money"
    ]
   }

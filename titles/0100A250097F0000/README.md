@@ -7,19 +7,19 @@
 | `7A06910A203E80B2` | 1.3.0 | 2 | [cheats/7A06910A203E80B2.txt](cheats/7A06910A203E80B2.txt) |
 | `46C8BA904C2F37CB` | 1.2.0 | 10 | [cheats/46C8BA904C2F37CB.txt](cheats/46C8BA904C2F37CB.txt) |
 | `EF3A27C7A00FB584` | 1.1.0 | 39 | [cheats/EF3A27C7A00FB584.txt](cheats/EF3A27C7A00FB584.txt) |
+| `9B710D5867004CF8` | 01.25 | 12 | [cheats/9B710D5867004CF8.txt](cheats/9B710D5867004CF8.txt) |
+| `CE094B2B58E4D0C8` | 01.19 | 10 | [cheats/CE094B2B58E4D0C8.txt](cheats/CE094B2B58E4D0C8.txt) |
+| `E6C3FE55AD27891E` | 01.17 | 2 | [cheats/E6C3FE55AD27891E.txt](cheats/E6C3FE55AD27891E.txt) |
+| `949F85FCF0608A26` | 01.15 | 10 | [cheats/949F85FCF0608A26.txt](cheats/949F85FCF0608A26.txt) |
 | `09F4184ABFB6F667` | ? | 34 | [cheats/09F4184ABFB6F667.txt](cheats/09F4184ABFB6F667.txt) |
 | `15E7EDEE9F387CB6` | ? | 94 | [cheats/15E7EDEE9F387CB6.txt](cheats/15E7EDEE9F387CB6.txt) |
 | `39ADB54619956C8E` | ? | 8 | [cheats/39ADB54619956C8E.txt](cheats/39ADB54619956C8E.txt) |
 | `70DF9FBFF6E78F49` | ? | 12 | [cheats/70DF9FBFF6E78F49.txt](cheats/70DF9FBFF6E78F49.txt) |
 | `810A82B5C6FB347F` | ? | 10 | [cheats/810A82B5C6FB347F.txt](cheats/810A82B5C6FB347F.txt) |
-| `949F85FCF0608A26` | ? | 10 | [cheats/949F85FCF0608A26.txt](cheats/949F85FCF0608A26.txt) |
-| `9B710D5867004CF8` | ? | 12 | [cheats/9B710D5867004CF8.txt](cheats/9B710D5867004CF8.txt) |
 | `B3F2295C66E60D22` | ? | 110 | [cheats/B3F2295C66E60D22.txt](cheats/B3F2295C66E60D22.txt) |
 | `B8498ED0166A71C9` | ? | 132 | [cheats/B8498ED0166A71C9.txt](cheats/B8498ED0166A71C9.txt) |
 | `CD53729B7AE2D794` | ? | 39 | [cheats/CD53729B7AE2D794.txt](cheats/CD53729B7AE2D794.txt) |
-| `CE094B2B58E4D0C8` | ? | 10 | [cheats/CE094B2B58E4D0C8.txt](cheats/CE094B2B58E4D0C8.txt) |
 | `E1B2D4B711D6A248` | ? | 78 | [cheats/E1B2D4B711D6A248.txt](cheats/E1B2D4B711D6A248.txt) |
-| `E6C3FE55AD27891E` | ? | 2 | [cheats/E6C3FE55AD27891E.txt](cheats/E6C3FE55AD27891E.txt) |
 
 [← All games](../../README.md)
 
@@ -92,6 +92,70 @@
 - Krillin - Level 100
 - Goku (SSGSS) - Unlocked
 - Gotenks - Unlocked
+
+</details>
+
+## 9B710D5867004CF8 (v01.25)
+
+<details><summary>12 cheats</summary>
+
+- Mastercode
+- 01\# Change Money Max
+- 02\# Change Z Coin Max
+- 03\# Inf HP
+- 04\# Inf Sparking
+- 05\# 1P Inf Energy
+- 06\# 2P no Move
+- 07\# 1P Support no CD
+- 08\# Inf Time
+- 09\# Inf Round
+- 10\# Get EXP Lv Max
+- Mastercode
+
+</details>
+
+## CE094B2B58E4D0C8 (v01.19)
+
+Credits: patjenova
+
+<details><summary>10 cheats</summary>
+
+- Change Money Max
+- Change Z Coin Max
+- Inf HP
+- Inf Sparking
+- 1P Inf Energy
+- 2P no Move
+- 1P Support no CD
+- Inf Time
+- Inf Round
+- Get EXP Lv Max
+
+</details>
+
+## E6C3FE55AD27891E (v01.17)
+
+<details><summary>2 cheats</summary>
+
+- Change Money Max
+- Change Z Coin Max
+
+</details>
+
+## 949F85FCF0608A26 (v01.15)
+
+<details><summary>10 cheats</summary>
+
+- Change Money Max
+- Change Z Coin Max
+- Inf HP
+- 1P Inf Energy
+- Inf Round
+- 2P no Move
+- 1P Support no CD
+- Inf Time
+- Inf Sparking
+- Get EXP Lv Max
 
 </details>
 
@@ -289,42 +353,6 @@ Credits: Patjenova version 1.22
 - Inf Time
 - Inf Round
 - Get EXP Lv Max
-
-</details>
-
-## 949F85FCF0608A26
-
-<details><summary>10 cheats</summary>
-
-- Change Money Max
-- Change Z Coin Max
-- Inf HP
-- 1P Inf Energy
-- Inf Round
-- 2P no Move
-- 1P Support no CD
-- Inf Time
-- Inf Sparking
-- Get EXP Lv Max
-
-</details>
-
-## 9B710D5867004CF8
-
-<details><summary>12 cheats</summary>
-
-- Mastercode
-- 01\# Change Money Max
-- 02\# Change Z Coin Max
-- 03\# Inf HP
-- 04\# Inf Sparking
-- 05\# 1P Inf Energy
-- 06\# 2P no Move
-- 07\# 1P Support no CD
-- 08\# Inf Time
-- 09\# Inf Round
-- 10\# Get EXP Lv Max
-- Mastercode
 
 </details>
 
@@ -632,25 +660,6 @@ Credits: @Eiffel and @patjenova, @GBATemp
 
 </details>
 
-## CE094B2B58E4D0C8
-
-Credits: patjenova
-
-<details><summary>10 cheats</summary>
-
-- Change Money Max
-- Change Z Coin Max
-- Inf HP
-- Inf Sparking
-- 1P Inf Energy
-- 2P no Move
-- 1P Support no CD
-- Inf Time
-- Inf Round
-- Get EXP Lv Max
-
-</details>
-
 ## E1B2D4B711D6A248
 
 <details><summary>78 cheats</summary>
@@ -733,14 +742,5 @@ Credits: patjenova
 - MAX GFX QUALITY
 - MIN GFX QUALITY
 - DEFAULT GFX QUALITY
-
-</details>
-
-## E6C3FE55AD27891E
-
-<details><summary>2 cheats</summary>
-
-- Change Money Max
-- Change Z Coin Max
 
 </details>

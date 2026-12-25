@@ -5,11 +5,11 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C0F144F5139F542E` | 2.5.1 | 41 | [cheats/C0F144F5139F542E.txt](cheats/C0F144F5139F542E.txt) |
-| `1250E446D020C4CA` | ? | 11 | [cheats/1250E446D020C4CA.txt](cheats/1250E446D020C4CA.txt) |
-| `368CDF823B83A54B` | ? | 6 | [cheats/368CDF823B83A54B.txt](cheats/368CDF823B83A54B.txt) |
-| `769CE69FD09F7EC6` | ? | 32 | [cheats/769CE69FD09F7EC6.txt](cheats/769CE69FD09F7EC6.txt) |
-| `9ED444678B20813A` | ? | 17 | [cheats/9ED444678B20813A.txt](cheats/9ED444678B20813A.txt) |
-| `F43BDC91FC97E529` | ? | 1 | [cheats/F43BDC91FC97E529.txt](cheats/F43BDC91FC97E529.txt) |
+| `1250E446D020C4CA` | 2.5.0 | 11 | [cheats/1250E446D020C4CA.txt](cheats/1250E446D020C4CA.txt) |
+| `368CDF823B83A54B` | 2.4.1 | 6 | [cheats/368CDF823B83A54B.txt](cheats/368CDF823B83A54B.txt) |
+| `F43BDC91FC97E529` | 2.2.0 | 1 | [cheats/F43BDC91FC97E529.txt](cheats/F43BDC91FC97E529.txt) |
+| `769CE69FD09F7EC6` | 2.0.0 | 32 | [cheats/769CE69FD09F7EC6.txt](cheats/769CE69FD09F7EC6.txt) |
+| `9ED444678B20813A` | 1.4.0 | 17 | [cheats/9ED444678B20813A.txt](cheats/9ED444678B20813A.txt) |
 
 [← All games](../../README.md)
 
@@ -63,7 +63,7 @@ Credits: Mike35
 
 </details>
 
-## 1250E446D020C4CA
+## 1250E446D020C4CA (v2.5.0)
 
 Credits: Gamerjin
 
@@ -83,7 +83,7 @@ Credits: Gamerjin
 
 </details>
 
-## 368CDF823B83A54B
+## 368CDF823B83A54B (v2.4.1)
 
 <details><summary>6 cheats</summary>
 
@@ -96,7 +96,17 @@ Credits: Gamerjin
 
 </details>
 
-## 769CE69FD09F7EC6
+## F43BDC91FC97E529 (v2.2.0)
+
+Credits: Zero\_Chan2003
+
+<details><summary>1 cheats</summary>
+
+- Inf Money
+
+</details>
+
+## 769CE69FD09F7EC6 (v2.0.0)
 
 <details><summary>32 cheats</summary>
 
@@ -135,7 +145,7 @@ Credits: Gamerjin
 
 </details>
 
-## 9ED444678B20813A
+## 9ED444678B20813A (v1.4.0)
 
 Credits: donnydjarum
 
@@ -158,15 +168,5 @@ Credits: donnydjarum
 - NPC OP MAX
 - NPC ST MAX
 - ST For 11th hour skill don't use with ST MAX
-
-</details>
-
-## F43BDC91FC97E529
-
-Credits: Zero\_Chan2003
-
-<details><summary>1 cheats</summary>
-
-- Inf Money
 
 </details>

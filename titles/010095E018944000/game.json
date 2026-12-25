@@ -6,6 +6,32 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "F459E3F8B833718B",
+   "version": "1.6.0",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "SP",
+    "Container Quality 999",
+    "Container All Elements +1",
+    "1st Item Basket ID",
+    "Item Level 1",
+    "1st Item Basket Trait Value 99",
+    "Trait",
+    "1st Item Basket Super Trait",
+    "1st Item Basket Effects",
+    "2nd item basket id",
+    "3rd item basket id",
+    "4th item basket id",
+    "5th item basket id",
+    "6th item basket id",
+    "7th item basket id",
+    "8th item basket id",
+    "9th item basket id",
+    "10th item basket id"
+   ]
+  },
+  {
    "id": "AC81CFEFED83D01D",
    "version": "1.2.1",
    "cheats": 110,
@@ -124,35 +150,8 @@
    ]
   },
   {
-   "id": "D68D6C485C8D8170",
-   "version": "1.2.1",
-   "cheats": 19,
-   "credits": null,
-   "names": [
-    "ap",
-    " get pointer",
-    "Item ID",
-    "Item type",
-    "Quality",
-    "Item Lv",
-    "Element Value+",
-    "All Element",
-    "Trait Value 1",
-    "Trait Value 2",
-    "Trait Value 3",
-    "Trait 1",
-    "Trait 2",
-    "Trait 3",
-    "Super Trait",
-    "Effect 1",
-    "Effect 2",
-    "Effect 3",
-    "Effect 4"
-   ]
-  },
-  {
    "id": "DF98B16B3447AE34",
-   "version": null,
+   "version": "1.1.0",
    "cheats": 88,
    "credits": null,
    "names": [
@@ -247,6 +246,33 @@
    ]
   },
   {
+   "id": "D68D6C485C8D8170",
+   "version": "1.0.0",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "ap",
+    " get pointer",
+    "Item ID",
+    "Item type",
+    "Quality",
+    "Item Lv",
+    "Element Value+",
+    "All Element",
+    "Trait Value 1",
+    "Trait Value 2",
+    "Trait Value 3",
+    "Trait 1",
+    "Trait 2",
+    "Trait 3",
+    "Super Trait",
+    "Effect 1",
+    "Effect 2",
+    "Effect 3",
+    "Effect 4"
+   ]
+  },
+  {
    "id": "DFC29A07512E727D",
    "version": null,
    "cheats": 31,
@@ -283,32 +309,6 @@
     "Tool collection volume increased by 4 times",
     "Tool collection volume improvement effect is turned off",
     "Game speed R+A to increase/+B to restore"
-   ]
-  },
-  {
-   "id": "F459E3F8B833718B",
-   "version": null,
-   "cheats": 18,
-   "credits": null,
-   "names": [
-    "SP",
-    "Container Quality 999",
-    "Container All Elements +1",
-    "1st Item Basket ID",
-    "Item Level 1",
-    "1st Item Basket Trait Value 99",
-    "Trait",
-    "1st Item Basket Super Trait",
-    "1st Item Basket Effects",
-    "2nd item basket id",
-    "3rd item basket id",
-    "4th item basket id",
-    "5th item basket id",
-    "6th item basket id",
-    "7th item basket id",
-    "8th item basket id",
-    "9th item basket id",
-    "10th item basket id"
    ]
   }
  ]

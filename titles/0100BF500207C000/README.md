@@ -5,16 +5,16 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `461B14E505AB9555` | 1.60 | 22 | [cheats/461B14E505AB9555.txt](cheats/461B14E505AB9555.txt) |
-| `084119FA8D16AC7D` | ? | 5 | [cheats/084119FA8D16AC7D.txt](cheats/084119FA8D16AC7D.txt) |
-| `10B88DB440A80087` | ? | 7 | [cheats/10B88DB440A80087.txt](cheats/10B88DB440A80087.txt) |
+| `2A4D573019380105` | 1.21 | 8 | [cheats/2A4D573019380105.txt](cheats/2A4D573019380105.txt) |
+| `10B88DB440A80087` | 1.20 | 7 | [cheats/10B88DB440A80087.txt](cheats/10B88DB440A80087.txt) |
+| `BF2258D318ED0B07` | 1.17 | 27 | [cheats/BF2258D318ED0B07.txt](cheats/BF2258D318ED0B07.txt) |
+| `084119FA8D16AC7D` | 1.10 | 5 | [cheats/084119FA8D16AC7D.txt](cheats/084119FA8D16AC7D.txt) |
+| `3801F5E8E152C2C2` | 1.01 | 30 | [cheats/3801F5E8E152C2C2.txt](cheats/3801F5E8E152C2C2.txt) |
 | `12E0B62494B22F62` | ? | 95 | [cheats/12E0B62494B22F62.txt](cheats/12E0B62494B22F62.txt) |
 | `1A6DFB0842D3E0D4` | ? | 9 | [cheats/1A6DFB0842D3E0D4.txt](cheats/1A6DFB0842D3E0D4.txt) |
-| `2A4D573019380105` | ? | 8 | [cheats/2A4D573019380105.txt](cheats/2A4D573019380105.txt) |
-| `3801F5E8E152C2C2` | ? | 30 | [cheats/3801F5E8E152C2C2.txt](cheats/3801F5E8E152C2C2.txt) |
 | `3AE4129599C87E87` | ? | 3 | [cheats/3AE4129599C87E87.txt](cheats/3AE4129599C87E87.txt) |
 | `86F6EB39DC3576F2` | ? | 4 | [cheats/86F6EB39DC3576F2.txt](cheats/86F6EB39DC3576F2.txt) |
 | `A736FE15B0BBAEEC` | ? | 19 | [cheats/A736FE15B0BBAEEC.txt](cheats/A736FE15B0BBAEEC.txt) |
-| `BF2258D318ED0B07` | ? | 27 | [cheats/BF2258D318ED0B07.txt](cheats/BF2258D318ED0B07.txt) |
 | `E380EB35262B4F9C` | ? | 21 | [cheats/E380EB35262B4F9C.txt](cheats/E380EB35262B4F9C.txt) |
 
 [← All games](../../README.md)
@@ -50,7 +50,70 @@ Credits: Zzpong
 
 </details>
 
-## 084119FA8D16AC7D
+## 2A4D573019380105 (v1.21)
+
+<details><summary>8 cheats</summary>
+
+- Infinite HP
+- Infinite MP
+- 9999999 EXP lv99
+- 9999999 GP
+- Inf. items - ON
+- Inf. items - OFF
+- 60 FPS
+- Default 30 FPS
+
+</details>
+
+## 10B88DB440A80087 (v1.20)
+
+<details><summary>7 cheats</summary>
+
+- Infinite HP
+- Infinite MP
+- 9999999 EXP lv99
+- 9999999 GP
+- Low Play Time
+- First potion slot - in order of acquisition
+- 2nd potion slot - in order of acquisition add 78 to offset for 3rd etc
+
+</details>
+
+## BF2258D318ED0B07 (v1.17)
+
+<details><summary>27 cheats</summary>
+
+- Unlimited HP - HACK
+- Unlimited HP - RESTORE
+- Unlimited MP - HACK
+- Unlimited MP - RESTORE
+- Unlimited items - HACK
+- Unlimited items - RESTORE
+- Unlimited money - HACK
+- Unlimited money - RESTORE
+- Infinite Jump - HACK
+- Infinite Jump - RESTORE
+- Infinite HP
+- Infinite MP
+- 99999 Damage
+- 9999999 EXP lv99
+- 2x Speed
+- 2x Jump High
+- 9999 Max HP
+- 9999 Max MP
+- 999 STR
+- 999 INT
+- 999 CON
+- 999 VIT
+- 999 LUCK
+- 100 Resistance
+- Infinite Jump - HACK
+- Infinite Jump - RESTORE
+- 9999999 EXP LV99
+
+</details>
+
+## 084119FA8D16AC7D (v1.10)
 
 <details><summary>5 cheats</summary>
 
@@ -62,17 +125,42 @@ Credits: Zzpong
 
 </details>
 
-## 10B88DB440A80087
+## 3801F5E8E152C2C2 (v1.01)
 
-<details><summary>7 cheats</summary>
+Credits: kio akira
 
-- Infinite HP
+<details><summary>30 cheats</summary>
+
+- Infinite HP v101
 - Infinite MP
+- Inf Items
+- Max Item after Obtaining
+- Technique Max after Obtaining
+- 99999 Damage
 - 9999999 EXP lv99
 - 9999999 GP
 - Low Play Time
-- First potion slot - in order of acquisition
-- 2nd potion slot - in order of acquisition add 78 to offset for 3rd etc
+- 2x Speed
+- 2x Jump High
+- 9999 Max HP
+- 9999 Max MP
+- 999 STR
+- 999 INT
+- 999 CON
+- 999 VIT
+- 999 LUCK
+- 100 Resistance
+- Infinite Double Jump after Unlocked Ability
+- Infinite Jump
+- Weapon Attack Speed Rate
+- All Kill Missions Can Be Submitted
+- All Kill Missions Completed and closed
+- All Quests Available
+- All Quests Completed and closed
+- Able to craft anything without materials
+- Able to craft anything without materials completed
+- Full Crafting List
+- Full Crafting List Completed
 
 </details>
 
@@ -198,60 +286,6 @@ Credits: Teddybear
 
 </details>
 
-## 2A4D573019380105
-
-<details><summary>8 cheats</summary>
-
-- Infinite HP
-- Infinite MP
-- 9999999 EXP lv99
-- 9999999 GP
-- Inf. items - ON
-- Inf. items - OFF
-- 60 FPS
-- Default 30 FPS
-
-</details>
-
-## 3801F5E8E152C2C2
-
-Credits: kio akira
-
-<details><summary>30 cheats</summary>
-
-- Infinite HP v101
-- Infinite MP
-- Inf Items
-- Max Item after Obtaining
-- Technique Max after Obtaining
-- 99999 Damage
-- 9999999 EXP lv99
-- 9999999 GP
-- Low Play Time
-- 2x Speed
-- 2x Jump High
-- 9999 Max HP
-- 9999 Max MP
-- 999 STR
-- 999 INT
-- 999 CON
-- 999 VIT
-- 999 LUCK
-- 100 Resistance
-- Infinite Double Jump after Unlocked Ability
-- Infinite Jump
-- Weapon Attack Speed Rate
-- All Kill Missions Can Be Submitted
-- All Kill Missions Completed and closed
-- All Quests Available
-- All Quests Completed and closed
-- Able to craft anything without materials
-- Able to craft anything without materials completed
-- Full Crafting List
-- Full Crafting List Completed
-
-</details>
-
 ## 3AE4129599C87E87
 
 Credits: Rendes
@@ -302,40 +336,6 @@ Credits: Djchubby
 - Unlimited HP
 - Unlimited MP
 - Unlimited items use
-
-</details>
-
-## BF2258D318ED0B07
-
-<details><summary>27 cheats</summary>
-
-- Unlimited HP - HACK
-- Unlimited HP - RESTORE
-- Unlimited MP - HACK
-- Unlimited MP - RESTORE
-- Unlimited items - HACK
-- Unlimited items - RESTORE
-- Unlimited money - HACK
-- Unlimited money - RESTORE
-- Infinite Jump - HACK
-- Infinite Jump - RESTORE
-- Infinite HP
-- Infinite MP
-- 99999 Damage
-- 9999999 EXP lv99
-- 2x Speed
-- 2x Jump High
-- 9999 Max HP
-- 9999 Max MP
-- 999 STR
-- 999 INT
-- 999 CON
-- 999 VIT
-- 999 LUCK
-- 100 Resistance
-- Infinite Jump - HACK
-- Infinite Jump - RESTORE
-- 9999999 EXP LV99
 
 </details>
 

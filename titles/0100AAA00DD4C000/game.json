@@ -6,20 +6,8 @@
  "regions": "US",
  "builds": [
   {
-   "id": "03DFFE48B573CA48",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Inf HP",
-    "Inf SP",
-    "Inf Stamina",
-    "Speed Up"
-   ]
-  },
-  {
    "id": "504D86D833937A40",
-   "version": null,
+   "version": "1.0.6",
    "cheats": 6,
    "credits": null,
    "names": [
@@ -29,6 +17,18 @@
     "Health",
     "Charge",
     "Stamina"
+   ]
+  },
+  {
+   "id": "03DFFE48B573CA48",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf SP",
+    "Inf Stamina",
+    "Speed Up"
    ]
   }
  ]

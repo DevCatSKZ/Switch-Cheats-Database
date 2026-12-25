@@ -31,21 +31,8 @@
    ]
   },
   {
-   "id": "21A35D07D6E6C2F0",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Trial to Full",
-    "Inf Ammo",
-    "Inf Health Player - not sister",
-    "No Damage - both players",
-    "Coins 9999999"
-   ]
-  },
-  {
    "id": "88C0CD2F98B39F8B",
-   "version": null,
+   "version": "1.4",
    "cheats": 5,
    "credits": null,
    "names": [
@@ -58,7 +45,7 @@
   },
   {
    "id": "C8FDF722E6BACFFA",
-   "version": null,
+   "version": "1.3",
    "cheats": 8,
    "credits": "Crédit DaBlackDeath et Patjenova",
    "names": [
@@ -70,6 +57,19 @@
     "Munitions Inf",
     "05 # Inf Health Player - not sister",
     "Essai complet NON VOTÉ"
+   ]
+  },
+  {
+   "id": "21A35D07D6E6C2F0",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Trial to Full",
+    "Inf Ammo",
+    "Inf Health Player - not sister",
+    "No Damage - both players",
+    "Coins 9999999"
    ]
   }
  ]

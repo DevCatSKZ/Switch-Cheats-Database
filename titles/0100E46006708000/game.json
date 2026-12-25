@@ -43,8 +43,28 @@
    ]
   },
   {
+   "id": "877A4236C64B0E4E",
+   "version": "1.0.7",
+   "cheats": 12,
+   "credits": "patjkenova",
+   "names": [
+    "01# Infinite Mana",
+    "02# Infinite Ammo",
+    "03# Infinite Oxygen",
+    "04# Max Crafting Range 30 tiles",
+    "05# High Build Range",
+    "06# Add item with ZL",
+    "07# No contact",
+    "08# debuff immunity",
+    "09# One Hit Kill",
+    "10# tile Instant break",
+    "10# Inf Jump",
+    "11# Invincible"
+   ]
+  },
+  {
    "id": "0A22A4322335834D",
-   "version": null,
+   "version": "1.0.6",
    "cheats": 15,
    "credits": null,
    "names": [
@@ -66,46 +86,8 @@
    ]
   },
   {
-   "id": "626BB5F459D720E5",
-   "version": null,
-   "cheats": 10,
-   "credits": "Reddit",
-   "names": [
-    "max item on split",
-    "max item on split off",
-    "god mode",
-    "god mode off",
-    "ohk",
-    "ohk off",
-    "max flight",
-    "max flight off",
-    "99 summon",
-    "99 summon off"
-   ]
-  },
-  {
-   "id": "877A4236C64B0E4E",
-   "version": null,
-   "cheats": 12,
-   "credits": "patjkenova",
-   "names": [
-    "01# Infinite Mana",
-    "02# Infinite Ammo",
-    "03# Infinite Oxygen",
-    "04# Max Crafting Range 30 tiles",
-    "05# High Build Range",
-    "06# Add item with ZL",
-    "07# No contact",
-    "08# debuff immunity",
-    "09# One Hit Kill",
-    "10# tile Instant break",
-    "10# Inf Jump",
-    "11# Invincible"
-   ]
-  },
-  {
    "id": "A85426058506934F",
-   "version": null,
+   "version": "1.0.5",
    "cheats": 27,
    "credits": "Patjenova version 1.0.5",
    "names": [
@@ -136,6 +118,24 @@
     "13# Inf Oxygen",
     "14# Inf Heart",
     "15# Inf Mana"
+   ]
+  },
+  {
+   "id": "626BB5F459D720E5",
+   "version": null,
+   "cheats": 10,
+   "credits": "Reddit",
+   "names": [
+    "max item on split",
+    "max item on split off",
+    "god mode",
+    "god mode off",
+    "ohk",
+    "ohk off",
+    "max flight",
+    "max flight off",
+    "99 summon",
+    "99 summon off"
    ]
   }
  ]

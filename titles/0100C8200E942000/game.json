@@ -6,6 +6,19 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "EB87BF4D8C40564A",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Max Status Point",
+    "Inf MP",
+    "Moon Jump",
+    "Inf HP",
+    "Walk Through Walls (Hold ZL)"
+   ]
+  },
+  {
    "id": "DC8170C81CB4F142",
    "version": null,
    "cheats": 5,
@@ -16,19 +29,6 @@
     "Use Bottle/Immortal to get x99",
     "Free Upgrade",
     "Free Upgrade + Set Points to 0"
-   ]
-  },
-  {
-   "id": "EB87BF4D8C40564A",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Max Status Point",
-    "Inf MP",
-    "Moon Jump",
-    "Inf HP",
-    "Walk Through Walls (Hold ZL)"
    ]
   }
  ]

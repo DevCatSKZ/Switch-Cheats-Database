@@ -6,8 +6,8 @@
 |---|---|---:|---|
 | `FA48B344ED72F24D` | 1.0.7 | 20 | [cheats/FA48B344ED72F24D.txt](cheats/FA48B344ED72F24D.txt) |
 | `F69D419BCF791019` | 1.0.6 | 7 | [cheats/F69D419BCF791019.txt](cheats/F69D419BCF791019.txt) |
-| `5B3112FD2C83E1AC` | ? | 14 | [cheats/5B3112FD2C83E1AC.txt](cheats/5B3112FD2C83E1AC.txt) |
-| `816BFB8A2F5B5916` | ? | 18 | [cheats/816BFB8A2F5B5916.txt](cheats/816BFB8A2F5B5916.txt) |
+| `5B3112FD2C83E1AC` | 1.0.4 | 14 | [cheats/5B3112FD2C83E1AC.txt](cheats/5B3112FD2C83E1AC.txt) |
+| `816BFB8A2F5B5916` | 1.0.2 | 18 | [cheats/816BFB8A2F5B5916.txt](cheats/816BFB8A2F5B5916.txt) |
 
 [← All games](../../README.md)
 
@@ -54,7 +54,7 @@ Credits: Kingdoms of Amalur: Re-Reckoning 1.0.7 TID: 0100EF50132BE000 BID: FA48B
 
 </details>
 
-## 5B3112FD2C83E1AC
+## 5B3112FD2C83E1AC (v1.0.4)
 
 <details><summary>14 cheats</summary>
 
@@ -75,7 +75,7 @@ Credits: Kingdoms of Amalur: Re-Reckoning 1.0.7 TID: 0100EF50132BE000 BID: FA48B
 
 </details>
 
-## 816BFB8A2F5B5916
+## 816BFB8A2F5B5916 (v1.0.2)
 
 Credits: xtatu
 

@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `899A1B60B0B44747` | ? | 6 | [cheats/899A1B60B0B44747.txt](cheats/899A1B60B0B44747.txt) |
+| `899A1B60B0B44747` | 1.0.1 | 6 | [cheats/899A1B60B0B44747.txt](cheats/899A1B60B0B44747.txt) |
 | `FB9B6960F530944D` | ? | 3 | [cheats/FB9B6960F530944D.txt](cheats/FB9B6960F530944D.txt) |
 
 [← All games](../../README.md)
 
-## 899A1B60B0B44747
+## 899A1B60B0B44747 (v1.0.1)
 
 <details><summary>6 cheats</summary>
 

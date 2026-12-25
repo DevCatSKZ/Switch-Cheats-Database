@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D8F700A70F7DF4F2` | ? | 11 | [cheats/D8F700A70F7DF4F2.txt](cheats/D8F700A70F7DF4F2.txt) |
+| `D8F700A70F7DF4F2` | 1.0.2 | 11 | [cheats/D8F700A70F7DF4F2.txt](cheats/D8F700A70F7DF4F2.txt) |
 
 [← All games](../../README.md)
 
-## D8F700A70F7DF4F2
+## D8F700A70F7DF4F2 (v1.0.2)
 
 <details><summary>11 cheats</summary>
 

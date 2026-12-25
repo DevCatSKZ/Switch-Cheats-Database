@@ -30,6 +30,23 @@
    ]
   },
   {
+   "id": "A85C59AEDF83E5C9",
+   "version": "3.0.0",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "#01# Player Infinite Super",
+    "#02# CPU No Super",
+    "#03# Player never KO",
+    "#04# CPU 1-Hit KO",
+    "#02# Big Tennis Ball",
+    "#03# Hard Service Return and Special Shots",
+    "#05# Top Down View Reset",
+    "#01# Top Down View",
+    "#04# Cool Visual Effects"
+   ]
+  },
+  {
    "id": "A9B238505A969318",
    "version": "1.9.0",
    "cheats": 4,
@@ -95,23 +112,6 @@
    "names": [
     "Player Infinite Super",
     "Player Full Energy Opponent Zero Energy"
-   ]
-  },
-  {
-   "id": "A85C59AEDF83E5C9",
-   "version": null,
-   "cheats": 9,
-   "credits": null,
-   "names": [
-    "#01# Player Infinite Super",
-    "#02# CPU No Super",
-    "#03# Player never KO",
-    "#04# CPU 1-Hit KO",
-    "#02# Big Tennis Ball",
-    "#03# Hard Service Return and Special Shots",
-    "#05# Top Down View Reset",
-    "#01# Top Down View",
-    "#04# Cool Visual Effects"
    ]
   }
  ]

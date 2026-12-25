@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `7541670DE3A49D9F` | ? | 9 | [cheats/7541670DE3A49D9F.txt](cheats/7541670DE3A49D9F.txt) |
+| `7541670DE3A49D9F` | 1.0.1 | 9 | [cheats/7541670DE3A49D9F.txt](cheats/7541670DE3A49D9F.txt) |
 
 [← All games](../../README.md)
 
-## 7541670DE3A49D9F
+## 7541670DE3A49D9F (v1.0.1)
 
 <details><summary>9 cheats</summary>
 

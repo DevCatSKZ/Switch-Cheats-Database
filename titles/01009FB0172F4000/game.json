@@ -132,6 +132,60 @@
    ]
   },
   {
+   "id": "7592657B25736761",
+   "version": "1.0.6",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "- SpongeBob SquarePants: The Cosmic Shake -",
+    "Full Health",
+    "No Gravity",
+    "Moonjump",
+    "(ZR) Speed Up",
+    "Max Jelly (Open Menu)",
+    "Max Coins (Open Menu)",
+    "Max Costume Tiers (Open Menu)",
+    "Credits: crazy_p, Patjenova",
+    "- SpongeBob SquarePants: The Cosmic Shake -"
+   ]
+  },
+  {
+   "id": "11DCE99532D49E78",
+   "version": "1.0.5",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "- SpongeBob SquarePants: The Cosmic Shake -",
+    "Full Health",
+    "No Gravity",
+    "Moonjump",
+    "(ZR) Speed Up",
+    "Max Jelly (Open Menu)",
+    "Max Coins (Open Menu)",
+    "Max Costume Tiers (Open Menu)",
+    "Credits: crazy_p, Patjenova",
+    "- SpongeBob SquarePants: The Cosmic Shake -"
+   ]
+  },
+  {
+   "id": "36C8DAD452C65A62",
+   "version": "1.0.4",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "- SpongeBob SquarePants: The Cosmic Shake -",
+    "Full Health",
+    "No Gravity",
+    "Moonjump",
+    "(ZR) Speed Up",
+    "Max Jelly (Open Menu)",
+    "Max Coins (Open Menu)",
+    "Max Costume Tiers (Open Menu)",
+    "Credits: crazy_p, Patjenova",
+    "- SpongeBob SquarePants: The Cosmic Shake -"
+   ]
+  },
+  {
    "id": "F61911B562195493",
    "version": "1.0.3",
    "cheats": 120,
@@ -257,60 +311,6 @@
     "L+ZL ground speed",
     "HP full when hurted",
     "Jelly x8"
-   ]
-  },
-  {
-   "id": "11DCE99532D49E78",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "- SpongeBob SquarePants: The Cosmic Shake -",
-    "Full Health",
-    "No Gravity",
-    "Moonjump",
-    "(ZR) Speed Up",
-    "Max Jelly (Open Menu)",
-    "Max Coins (Open Menu)",
-    "Max Costume Tiers (Open Menu)",
-    "Credits: crazy_p, Patjenova",
-    "- SpongeBob SquarePants: The Cosmic Shake -"
-   ]
-  },
-  {
-   "id": "36C8DAD452C65A62",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "- SpongeBob SquarePants: The Cosmic Shake -",
-    "Full Health",
-    "No Gravity",
-    "Moonjump",
-    "(ZR) Speed Up",
-    "Max Jelly (Open Menu)",
-    "Max Coins (Open Menu)",
-    "Max Costume Tiers (Open Menu)",
-    "Credits: crazy_p, Patjenova",
-    "- SpongeBob SquarePants: The Cosmic Shake -"
-   ]
-  },
-  {
-   "id": "7592657B25736761",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "- SpongeBob SquarePants: The Cosmic Shake -",
-    "Full Health",
-    "No Gravity",
-    "Moonjump",
-    "(ZR) Speed Up",
-    "Max Jelly (Open Menu)",
-    "Max Coins (Open Menu)",
-    "Max Costume Tiers (Open Menu)",
-    "Credits: crazy_p, Patjenova",
-    "- SpongeBob SquarePants: The Cosmic Shake -"
    ]
   }
  ]

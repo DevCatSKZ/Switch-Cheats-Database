@@ -23,38 +23,8 @@
    ]
   },
   {
-   "id": "965107E5A2CE0A3D",
-   "version": null,
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "99 Lives",
-    "Max Health",
-    "Moon Jump Press B",
-    "300 Opals/Rainbow Scales",
-    "Infinite Air",
-    "Speed up press LS",
-    "Big Messy World (LS = ON / RS = OFF)",
-    "Shadow TY"
-   ]
-  },
-  {
-   "id": "985EA0225C2D2AE3",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "01# Moonjump (press B)",
-    "02# 99 Lifes",
-    "03# 999 orbs",
-    "04# Max health",
-    "05# Speed up (press X)",
-    "06# Inf Air"
-   ]
-  },
-  {
    "id": "BAE5C2E836DF8E72",
-   "version": null,
+   "version": "1.0.2",
    "cheats": 34,
    "credits": null,
    "names": [
@@ -92,6 +62,36 @@
     "Zero Total Game Time",
     "Highlight All Collectables",
     "Invincible"
+   ]
+  },
+  {
+   "id": "965107E5A2CE0A3D",
+   "version": "1.0.1",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "99 Lives",
+    "Max Health",
+    "Moon Jump Press B",
+    "300 Opals/Rainbow Scales",
+    "Infinite Air",
+    "Speed up press LS",
+    "Big Messy World (LS = ON / RS = OFF)",
+    "Shadow TY"
+   ]
+  },
+  {
+   "id": "985EA0225C2D2AE3",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Moonjump (press B)",
+    "02# 99 Lifes",
+    "03# 999 orbs",
+    "04# Max health",
+    "05# Speed up (press X)",
+    "06# Inf Air"
    ]
   }
  ]

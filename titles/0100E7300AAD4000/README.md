@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A44F64BA820EAA46` | ? | 4 | [cheats/A44F64BA820EAA46.txt](cheats/A44F64BA820EAA46.txt) |
+| `A44F64BA820EAA46` | 1.0.1 | 4 | [cheats/A44F64BA820EAA46.txt](cheats/A44F64BA820EAA46.txt) |
 
 [← All games](../../README.md)
 
-## A44F64BA820EAA46
+## A44F64BA820EAA46 (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

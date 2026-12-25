@@ -4,30 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `C41D7979F97401A7` | 1.04 | 10 | [cheats/C41D7979F97401A7.txt](cheats/C41D7979F97401A7.txt) |
 | `F55824F5201DD704` | 1.0.7 | 41 | [cheats/F55824F5201DD704.txt](cheats/F55824F5201DD704.txt) |
 | `FD10D10CF6D29BAE` | 1.0.4 | 51 | [cheats/FD10D10CF6D29BAE.txt](cheats/FD10D10CF6D29BAE.txt) |
+| `C41D7979F97401A7` | 1.0.3 | 10 | [cheats/C41D7979F97401A7.txt](cheats/C41D7979F97401A7.txt) |
 
 [← All games](../../README.md)
-
-## C41D7979F97401A7 (v1.04)
-
-Credits: beta89
-
-<details><summary>10 cheats</summary>
-
-- Off enable
-- exp read
-- have max qty
-- Enable below hack after each combat round
-- HP full
-- MP full
-- SP full
-- Armour full
-- Physical attack 5000
-- Magic attack 5000
-
-</details>
 
 ## F55824F5201DD704 (v1.0.7)
 
@@ -136,5 +117,24 @@ Credits: Breeze beta89
 - Item hack off
 - max 99 all item
 - max 99 except max 1 items
+
+</details>
+
+## C41D7979F97401A7 (v1.0.3)
+
+Credits: beta89
+
+<details><summary>10 cheats</summary>
+
+- Off enable
+- exp read
+- have max qty
+- Enable below hack after each combat round
+- HP full
+- MP full
+- SP full
+- Armour full
+- Physical attack 5000
+- Magic attack 5000
 
 </details>

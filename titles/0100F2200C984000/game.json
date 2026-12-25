@@ -71,6 +71,16 @@
    ]
   },
   {
+   "id": "600436311AFC7F24",
+   "version": "1.0.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Unlock Collection + Shao Kahn + Frost (Off)",
+    "Unlock Collection + Shao Kahn + Frost (On)"
+   ]
+  },
+  {
    "id": "4F7AB1A3EEFC7EB2",
    "version": "1.0.26",
    "cheats": 28,
@@ -107,88 +117,43 @@
    ]
   },
   {
-   "id": "053C0DEF634D577B",
-   "version": null,
-   "cheats": 14,
-   "credits": "Smoker1 thanks to teachings of Patjenova, DaBlackDeath, and DSRules",
-   "names": [
-    "Inf Round Time",
-    "P1 Inf Health",
-    "P1 Inf Enhanced Moves",
-    "P1 Inf Interactions",
-    "P1 Inf Fatal Blows",
-    "CPU No Enhanced Moves",
-    "CPU No Interactions",
-    "CPU No Fatal Blows",
-    "CPU 1Hit Death",
-    "CPU 1 Hit Death Press R3",
-    "Unlock Collection + Chars + Stages (On)",
-    "Unlock Collection + Chars + Stages (Off)",
-    "Hit Range x30",
-    "Hit Range normal"
-   ]
-  },
-  {
-   "id": "122E262DA74E5148",
-   "version": null,
-   "cheats": 13,
+   "id": "71F12F744212CBE8",
+   "version": "1.0.25",
+   "cheats": 15,
    "credits": null,
    "names": [
     "Inf Round Time",
+    "Inf Round Time SX Pointer",
     "1P Inf Health",
-    "1P Inf Interact",
-    "1P InfEnhanced Moves",
-    "Inf 1P Fatal Blows",
-    "CPU No Interactions",
-    "CPU No Enhanced Moves",
-    "CPU 1Hit Death",
+    "1P Inf Enhanced Moves Interactions",
+    "1P Inf Fatal Blows",
+    "CPU No Enhanced Moves Interactions",
     "CPU 1 Hit Death Press R3",
-    "Unlock Collection + Chars + Stages (On)",
-    "Unlock Collection + Chars + Stages (Off)",
-    "Easy Fatalities ON",
-    "Easy Fatalities OFF"
+    "CPU 1Hit Death",
+    "Unlock Collection Chars Stages ON BlackDeath",
+    "Easy Fatalities ON - BlackDeath",
+    "Easy Fatalities OFF - BlackDeath",
+    "Unlock Collection + Chars + Stages (Off) - BlackDeath",
+    "UNLOCK COLLECTION CHARS STAGES ON BLACKDEATH",
+    "Unlock Collection Chars Stages ON BlackDeath",
+    "CPU 1Hit Death"
    ]
   },
   {
-   "id": "2102A7476C861BE3",
-   "version": null,
-   "cheats": 13,
-   "credits": "v.1.0.17",
+   "id": "E5EFEF0CABB585CC",
+   "version": "1.0.24",
+   "cheats": 4,
+   "credits": null,
    "names": [
-    "Unlock Collection + Chars + Stages (On)",
-    "Unlock Collection + Chars + Stages (Off)",
-    "Inf Round Time 1",
-    "P1 Inf Health",
-    "Inf 1P Interactions 1",
-    "Inf 1P Enhanced Moves 1",
-    "Inf 1P Fatal Blows",
-    "No CPU Interactions",
-    "No CPU Enhanced Moves",
-    "No CPU Fatal Blows Might not Work",
-    "CPU 1Hit Death",
-    "CPU 1 Hit Death Press R3",
-    "No CPU Enhanced Moves"
-   ]
-  },
-  {
-   "id": "253CE7FF39EA6DD8",
-   "version": null,
-   "cheats": 8,
-   "credits": "Smoker1 with patjenova",
-   "names": [
-    "Inf Round Time",
-    "Inf Interactions",
-    "Inf Enhanced Moves",
-    "P1 Inf health",
-    "Inf Fatal Blows",
-    "CPU NO Interactions",
-    "CPU NO Enhanced Moves",
-    "CPU 1Hit Death Press R3"
+    "Unlock Collection + Chars + Stages (On) - @BlackDeath",
+    "Unlock Collection + Chars + Stages (Off) - @BlackDeath",
+    "Easy Fatalities ON - @BlackDeath",
+    "Easy Fatalities OFF - @BlackDeath"
    ]
   },
   {
    "id": "4DB479BDEC804FCA",
-   "version": null,
+   "version": "1.0.23",
    "cheats": 27,
    "credits": null,
    "names": [
@@ -222,54 +187,29 @@
    ]
   },
   {
-   "id": "5CC95226DBAAAE04",
-   "version": null,
-   "cheats": 6,
-   "credits": "Smoker1, Gamerjin and patjenova",
-   "names": [
-    "CPU instant Kill",
-    "Inf Fatal Blows P1",
-    "Inf Interactions P1",
-    "Inf Health P1",
-    "Inf Super P1",
-    "Inf Round Time"
-   ]
-  },
-  {
-   "id": "600436311AFC7F24",
-   "version": null,
-   "cheats": 2,
+   "id": "122E262DA74E5148",
+   "version": "1.0.22",
+   "cheats": 13,
    "credits": null,
    "names": [
-    "Unlock Collection + Shao Kahn + Frost (Off)",
-    "Unlock Collection + Shao Kahn + Frost (On)"
-   ]
-  },
-  {
-   "id": "618A891E4A49D835",
-   "version": null,
-   "cheats": 14,
-   "credits": "Smoker1 and Patjenova",
-   "names": [
     "Inf Round Time",
-    "Inf Enhanced Moves",
-    "Inf Interactions",
-    "Inf Fatal Blows",
+    "1P Inf Health",
+    "1P Inf Interact",
+    "1P InfEnhanced Moves",
+    "Inf 1P Fatal Blows",
+    "CPU No Interactions",
+    "CPU No Enhanced Moves",
+    "CPU 1Hit Death",
+    "CPU 1 Hit Death Press R3",
     "Unlock Collection + Chars + Stages (On)",
     "Unlock Collection + Chars + Stages (Off)",
-    "01# P1 Inf health",
-    "02# P1 Inf. Super Special Moves",
-    "03# P1 Inf. Stage Interact Super",
-    "04# P1 Inf Fatal Blows",
-    "05# CPU 1-hit Kill Press R",
-    "06# CPU NO Super Special Moves",
-    "07# CPU NO Stage Interact Super",
-    "08# Inf Time"
+    "Easy Fatalities ON",
+    "Easy Fatalities OFF"
    ]
   },
   {
    "id": "69CFB1478185A732",
-   "version": null,
+   "version": "1.0.21",
    "cheats": 13,
    "credits": "Smoker1, DaBlackDeath",
    "names": [
@@ -289,85 +229,8 @@
    ]
   },
   {
-   "id": "71F12F744212CBE8",
-   "version": null,
-   "cheats": 15,
-   "credits": null,
-   "names": [
-    "Inf Round Time",
-    "Inf Round Time SX Pointer",
-    "1P Inf Health",
-    "1P Inf Enhanced Moves Interactions",
-    "1P Inf Fatal Blows",
-    "CPU No Enhanced Moves Interactions",
-    "CPU 1 Hit Death Press R3",
-    "CPU 1Hit Death",
-    "Unlock Collection Chars Stages ON BlackDeath",
-    "Easy Fatalities ON - BlackDeath",
-    "Easy Fatalities OFF - BlackDeath",
-    "Unlock Collection + Chars + Stages (Off) - BlackDeath",
-    "UNLOCK COLLECTION CHARS STAGES ON BLACKDEATH",
-    "Unlock Collection Chars Stages ON BlackDeath",
-    "CPU 1Hit Death"
-   ]
-  },
-  {
-   "id": "7DD420A59EE310DD",
-   "version": null,
-   "cheats": 8,
-   "credits": "patjenova, Optantic, eco95, TurboSnail",
-   "names": [
-    "#07 Unlock Collection Chars Stages ON",
-    "#04 P1 In.Fatal Blow",
-    "#02 P1 Inf. Super Special Moves",
-    "#03 P1 Inf. Stage Interact Super",
-    "#08 Unlock Collection Chars Stages OFF",
-    "#06 CPU instant Kill",
-    "#01 P1 In. HP",
-    "#05 CPU 1-hit Kill"
-   ]
-  },
-  {
-   "id": "A18F8879B9A93F3B",
-   "version": null,
-   "cheats": 13,
-   "credits": "Smoker1 and DaBlackDeath",
-   "names": [
-    "Unlock Collection + Chars + Stages (On)",
-    "Unlock Collection + Chars + Stages (Off)",
-    "Inf Time 1",
-    "P1 Inf Health",
-    "1P Inf Interactions 1",
-    "1P Inf Enhanced Moves 1",
-    "Inf 1P Fatal Blows",
-    "CPU No Interactions 1",
-    "CPU No Enhanced Moves 1",
-    "CPU 1Hit Death",
-    "CPU 1 Hit Death Press R3",
-    "Easy Fatality (ON)",
-    "Easy Fatality (OFF)"
-   ]
-  },
-  {
-   "id": "B87694BCC4E7C77E",
-   "version": null,
-   "cheats": 9,
-   "credits": null,
-   "names": [
-    "HIT RANGE 30X",
-    "Inf Fatal Blows P1",
-    "Unlock Collection + Shao Kahn + Frost (On)",
-    "Inf Super P1",
-    "Inf Round Time",
-    "Inf Interactions P1",
-    "Unlock Collection + Shao Kahn + Frost (Off)",
-    "CPU instant Kill",
-    "Inf Health P1"
-   ]
-  },
-  {
    "id": "C8C44BCA0E8FA163",
-   "version": null,
+   "version": "1.0.20",
    "cheats": 12,
    "credits": "patjenova",
    "names": [
@@ -387,7 +250,7 @@
   },
   {
    "id": "DB4DA7BF6AF18D4A",
-   "version": null,
+   "version": "1.0.19",
    "cheats": 13,
    "credits": null,
    "names": [
@@ -407,8 +270,72 @@
    ]
   },
   {
+   "id": "A18F8879B9A93F3B",
+   "version": "1.0.18",
+   "cheats": 13,
+   "credits": "Smoker1 and DaBlackDeath",
+   "names": [
+    "Unlock Collection + Chars + Stages (On)",
+    "Unlock Collection + Chars + Stages (Off)",
+    "Inf Time 1",
+    "P1 Inf Health",
+    "1P Inf Interactions 1",
+    "1P Inf Enhanced Moves 1",
+    "Inf 1P Fatal Blows",
+    "CPU No Interactions 1",
+    "CPU No Enhanced Moves 1",
+    "CPU 1Hit Death",
+    "CPU 1 Hit Death Press R3",
+    "Easy Fatality (ON)",
+    "Easy Fatality (OFF)"
+   ]
+  },
+  {
+   "id": "2102A7476C861BE3",
+   "version": "1.0.17",
+   "cheats": 13,
+   "credits": "v.1.0.17",
+   "names": [
+    "Unlock Collection + Chars + Stages (On)",
+    "Unlock Collection + Chars + Stages (Off)",
+    "Inf Round Time 1",
+    "P1 Inf Health",
+    "Inf 1P Interactions 1",
+    "Inf 1P Enhanced Moves 1",
+    "Inf 1P Fatal Blows",
+    "No CPU Interactions",
+    "No CPU Enhanced Moves",
+    "No CPU Fatal Blows Might not Work",
+    "CPU 1Hit Death",
+    "CPU 1 Hit Death Press R3",
+    "No CPU Enhanced Moves"
+   ]
+  },
+  {
+   "id": "053C0DEF634D577B",
+   "version": "1.0.16",
+   "cheats": 14,
+   "credits": "Smoker1 thanks to teachings of Patjenova, DaBlackDeath, and DSRules",
+   "names": [
+    "Inf Round Time",
+    "P1 Inf Health",
+    "P1 Inf Enhanced Moves",
+    "P1 Inf Interactions",
+    "P1 Inf Fatal Blows",
+    "CPU No Enhanced Moves",
+    "CPU No Interactions",
+    "CPU No Fatal Blows",
+    "CPU 1Hit Death",
+    "CPU 1 Hit Death Press R3",
+    "Unlock Collection + Chars + Stages (On)",
+    "Unlock Collection + Chars + Stages (Off)",
+    "Hit Range x30",
+    "Hit Range normal"
+   ]
+  },
+  {
    "id": "DBF3CF1A67412D92",
-   "version": null,
+   "version": "1.0.15",
    "cheats": 20,
    "credits": "DaBlackDeath, Smoker1, Patjenova, DSRules",
    "names": [
@@ -435,8 +362,46 @@
    ]
   },
   {
+   "id": "253CE7FF39EA6DD8",
+   "version": "1.0.14",
+   "cheats": 8,
+   "credits": "Smoker1 with patjenova",
+   "names": [
+    "Inf Round Time",
+    "Inf Interactions",
+    "Inf Enhanced Moves",
+    "P1 Inf health",
+    "Inf Fatal Blows",
+    "CPU NO Interactions",
+    "CPU NO Enhanced Moves",
+    "CPU 1Hit Death Press R3"
+   ]
+  },
+  {
+   "id": "618A891E4A49D835",
+   "version": "1.0.13",
+   "cheats": 14,
+   "credits": "Smoker1 and Patjenova",
+   "names": [
+    "Inf Round Time",
+    "Inf Enhanced Moves",
+    "Inf Interactions",
+    "Inf Fatal Blows",
+    "Unlock Collection + Chars + Stages (On)",
+    "Unlock Collection + Chars + Stages (Off)",
+    "01# P1 Inf health",
+    "02# P1 Inf. Super Special Moves",
+    "03# P1 Inf. Stage Interact Super",
+    "04# P1 Inf Fatal Blows",
+    "05# CPU 1-hit Kill Press R",
+    "06# CPU NO Super Special Moves",
+    "07# CPU NO Stage Interact Super",
+    "08# Inf Time"
+   ]
+  },
+  {
    "id": "DFE3C7C2880CE91D",
-   "version": null,
+   "version": "1.0.12",
    "cheats": 7,
    "credits": "xtatu",
    "names": [
@@ -450,15 +415,50 @@
    ]
   },
   {
-   "id": "E5EFEF0CABB585CC",
+   "id": "5CC95226DBAAAE04",
+   "version": "1.0.11",
+   "cheats": 6,
+   "credits": "Smoker1, Gamerjin and patjenova",
+   "names": [
+    "CPU instant Kill",
+    "Inf Fatal Blows P1",
+    "Inf Interactions P1",
+    "Inf Health P1",
+    "Inf Super P1",
+    "Inf Round Time"
+   ]
+  },
+  {
+   "id": "7DD420A59EE310DD",
+   "version": "1.0.10",
+   "cheats": 8,
+   "credits": "patjenova, Optantic, eco95, TurboSnail",
+   "names": [
+    "#07 Unlock Collection Chars Stages ON",
+    "#04 P1 In.Fatal Blow",
+    "#02 P1 Inf. Super Special Moves",
+    "#03 P1 Inf. Stage Interact Super",
+    "#08 Unlock Collection Chars Stages OFF",
+    "#06 CPU instant Kill",
+    "#01 P1 In. HP",
+    "#05 CPU 1-hit Kill"
+   ]
+  },
+  {
+   "id": "B87694BCC4E7C77E",
    "version": null,
-   "cheats": 4,
+   "cheats": 9,
    "credits": null,
    "names": [
-    "Unlock Collection + Chars + Stages (On) - @BlackDeath",
-    "Unlock Collection + Chars + Stages (Off) - @BlackDeath",
-    "Easy Fatalities ON - @BlackDeath",
-    "Easy Fatalities OFF - @BlackDeath"
+    "HIT RANGE 30X",
+    "Inf Fatal Blows P1",
+    "Unlock Collection + Shao Kahn + Frost (On)",
+    "Inf Super P1",
+    "Inf Round Time",
+    "Inf Interactions P1",
+    "Unlock Collection + Shao Kahn + Frost (Off)",
+    "CPU instant Kill",
+    "Inf Health P1"
    ]
   }
  ]

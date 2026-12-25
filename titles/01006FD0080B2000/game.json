@@ -6,6 +6,24 @@
  "regions": "AU/EU/HK/JP/US",
  "builds": [
   {
+   "id": "C305E9A71984424E",
+   "version": "1.0.16",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# Faster Chop Speed",
+    "02# Big Tip",
+    "03# Inf Order Time",
+    "04# Instant Cook",
+    "05# Stop Timer (Press R stick)",
+    "06# Faster Washtime",
+    "Big Tip (off)",
+    "Faster Chop Speed (off)",
+    "Faster Washtime (off)",
+    "Inf Order Time (off)"
+   ]
+  },
+  {
    "id": "150F46F0966D1544",
    "version": "1.0.15",
    "cheats": 11,
@@ -22,24 +40,6 @@
     "05# Stop Timer (Press R stick)",
     "06# Faster Washtime",
     "Faster Washtime (off)"
-   ]
-  },
-  {
-   "id": "C305E9A71984424E",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "01# Faster Chop Speed",
-    "02# Big Tip",
-    "03# Inf Order Time",
-    "04# Instant Cook",
-    "05# Stop Timer (Press R stick)",
-    "06# Faster Washtime",
-    "Big Tip (off)",
-    "Faster Chop Speed (off)",
-    "Faster Washtime (off)",
-    "Inf Order Time (off)"
    ]
   }
  ]

@@ -6,12 +6,12 @@
 |---|---|---:|---|
 | `A16802625E7826BF` | 1.3.2 | 1 | [cheats/A16802625E7826BF.txt](cheats/A16802625E7826BF.txt) |
 | `94CEAE325C205C4B` | 1.3.0 | 962 | [cheats/94CEAE325C205C4B.txt](cheats/94CEAE325C205C4B.txt) |
+| `35B9D8779B195141` | 1.2.0 | 2 | [cheats/35B9D8779B195141.txt](cheats/35B9D8779B195141.txt) |
+| `BC259F7EE8E79A49` | 1.1.3 | 95 | [cheats/BC259F7EE8E79A49.txt](cheats/BC259F7EE8E79A49.txt) |
+| `1B5215DF918BA04B` | 1.1.2 | 120 | [cheats/1B5215DF918BA04B.txt](cheats/1B5215DF918BA04B.txt) |
+| `D9E96FB92878E345` | 1.1.1 | 590 | [cheats/D9E96FB92878E345.txt](cheats/D9E96FB92878E345.txt) |
 | `EA058A067CBD6943` | 1.1.0 | 41 | [cheats/EA058A067CBD6943.txt](cheats/EA058A067CBD6943.txt) |
 | `F87FC6075104EC4D` | 1.0.0 | 25 | [cheats/F87FC6075104EC4D.txt](cheats/F87FC6075104EC4D.txt) |
-| `1B5215DF918BA04B` | ? | 120 | [cheats/1B5215DF918BA04B.txt](cheats/1B5215DF918BA04B.txt) |
-| `35B9D8779B195141` | ? | 2 | [cheats/35B9D8779B195141.txt](cheats/35B9D8779B195141.txt) |
-| `BC259F7EE8E79A49` | ? | 95 | [cheats/BC259F7EE8E79A49.txt](cheats/BC259F7EE8E79A49.txt) |
-| `D9E96FB92878E345` | ? | 590 | [cheats/D9E96FB92878E345.txt](cheats/D9E96FB92878E345.txt) |
 
 [← All games](../../README.md)
 
@@ -996,91 +996,120 @@ Credits: Narem12
 
 </details>
 
-## EA058A067CBD6943 (v1.1.0)
+## 35B9D8779B195141 (v1.2.0)
 
-Credits: 8BitWonder
+<details><summary>2 cheats</summary>
 
-<details><summary>41 cheats</summary>
-
-- Created by Eiffel2018, enjoy!
-- Invincible
-- PP no decrease
-- Items no decrease
-- Money no decrease
-- BP no decrease
-- 5x EXP
-- Shiny Pokemon (HOLD ZR) @patjenova
-- 5x Damage
-- 1 Hp Left (Press ZR)
-- Get All items (Beware! Game may damage! Good luck!)
-- \* Normal - choose one of followings
-- \* Bulbasaur
-- \* Charmander
-- \* Squirtle
-- \* Turtwig
-- \* Chimchar
-- \* Piplup
-- \* Arceus
-- \* Dialga (Diamond)
-- \* Palkia (Pearl)
 - 60 FPS
 - 30 FPS
-- CREATED BY EIFFEL2018, ENJOY!
-- Max Pokedollars 1.1
-- Shiny Pokemon OFF (HOLD ZL)
-- Shiny Pokemon (HOLD L) 1.1
-- 999x Bonbons Rare 1.1
-- 999x Masterballs 1.1
-- 999x All Balls 1.1
-- 999x Dream Ball 1.1
-- 999x Beast Ball 1.1
-- All Items 900-1
-- All Items 900-2
-- All Items 900-3
-- All Items 900-4
-- Poke Radar
-- Vs. Seeker
-- Super Rod
-- Bike
-- Created by Eiffel2018, enjoy!
 
 </details>
 
-## F87FC6075104EC4D (v1.0.0)
+## BC259F7EE8E79A49 (v1.1.3)
 
-Credits: 8BitWonder
+Credits: Crypy45
 
-<details><summary>25 cheats</summary>
+<details><summary>95 cheats</summary>
 
-- Created by Eiffel2018, enjoy!
-- Invincible
-- PP no decrease
-- Items no decrease
-- Money no decrease
-- BP no decrease
-- 5x EXP
-- Shiny Pokemon (HOLD ZR) @patjenova
-- 5x Damage
-- 1 Hp Left (Press ZR)
-- Get All items (Beware! Game may damage! Good luck!)
-- \* Normal - choose one of followings
-- \* Bulbasaur
-- \* Charmander
-- \* Squirtle
-- \* Turtwig
-- \* Chimchar
-- \* Piplup
-- \* Arceus
-- \* Dialga (Diamond)
-- \* Palkia (Pearl)
 - 60 FPS
 - 30 FPS
-- CREATED BY EIFFEL2018, ENJOY!
-- Created by Eiffel2018, enjoy!
+- Disable GBA Slot
+- Enable GBA Ruby
+- Enable GBA Sapphire
+- Enable GBA Emerald
+- Enable GBA FireRed
+- Enable GBA LeafGreen
+- Items x999
+- Items x999 (off)
+- Items Never Decrease (on)
+- Items Never Decrease (off)
+- Platinum Female Outfit Modifier 1.1.3
+- Platinum Male Outfit Modifier 1.1.3
+- Inf Pokeradar Energy 1.1.3
+- Infinite Money 1.1.3
+- Infinite Money Off 1.1.3
+- Inf Repel (ZL=On ZR=Off)
+- 500x All Balls 1.1.3
+- 500x Masterballs 1.1.3
+- Members Card 1.1.3
+- Oak's Letter 1.1.3
+- 500x All Berries 1.1.3
+- 500x Dream Ball 1.1.3
+- 500x Beast Ball 1.1.3
+- 999x Rare Candy 1.1.3
+- Ignore Evolution Conditions
+- Ignore Evolution Conditions (Off)
+- 100% Catch Rate ON
+- 100% Catch Rate OFF
+- Catch Trainer Pokemon v1.1.3 (On)
+- Catch Trainer Pokemon v1.1.3 (Off)
+- Shiny Pokemon (HOLD L) 1.1.3
+- Encounter Off (v1.1.3)
+- Encounter On (v1.1.3)
+- Encounter Male (v1.1.3)
+- Encounter Female (v1.1.3)
+- Encounter Genderless (v1.1.3)
+- Encounter Lv 1 (v1.1.3)
+- Encounter Lv 50 (v1.1.3)
+- Encounter Lv 100 (v1.1.3)
+- Encounter \#490 Manaphy
+- Encounter \#493 Arceus
+- BP wont decrease (On)(v1.1.3)
+- BP wont decrease (Off)(v1.1.3)
+- Unlock Fly Ability
+- Unlock Fly Ability (off)
+- Allow following pokemon from the start of the game (v1.1.3)
+- Allow following pokemon anywhere (v1.1.3)
+- Inf Safari Steps
+- Inf Safari Balls
+- Teach Any TM (on) - 1.1.3
+- Teach Any TM (off) - 1.1.3
+- Fly Anywhere (on) - 1.1.3
+- Fly Anywhere (off) - 1.1.3
+- Invincible (on) - 1.1.3
+- Invincible (off) - 1.1.3
+- 5x Exp (on) - 1.1.3
+- Exp Multiplier (off) - 1.1.3
+- Inf VS Seeker Energy 1.1.3
+- All Trees Shaking 1.1.3
+- All Berry trees 10 Harvestable 1.1.3
+- PP wont decrease (On)(v1.1.3)
+- PP wont decrease (Off)(v1.1.3)
+- Disable affection mechanics in battle (ON) (v1.1.3)
+- Disable affection mechanics in battle (OFF) (v1.1.3)
+- x2 Player Speed (HOLD B) 1.1.3
+- Walk Through Walls (Hold L) (v1.1.3)
+- Unlimited Digging (v1.1.3) (On)
+- Unlimited Digging (v1.1.3) (Off)
+- Instant 40 Lightstones (v1.1.3) (On)
+- Instant 40 Lightstones (v1.1.3) (Off)
+- Inf Lightstone Timer
+- Instant Finish Dig (USE ONLY WITH LIGHSTONE BONUS)
+- Instant Egg Hatch (v1.1.3) (On)
+- Instant Egg Hatch (v1.1.3) (Off)
+- Egg inherits 6IV from parents (On)
+- Egg inherits 6IV from parents (Off)
+- Nursery Instant Egg
+- Nursery Instant Egg (Off)
+- Allow Pokeball Inheriting from Ditto (v1.1.3) (On)
+- Allow Pokeball Inheriting from Ditto (v1.1.3) (Off)
+- Capture Japanese Language Pokemon
+- Capture English Language Pokemon
+- Capture French Language Pokemon
+- Capture Italian Language Pokemon
+- Capture German Language Pokemon
+- Capture Spanish Language Pokemon
+- Capture Korean Language Pokemon
+- Capture Traditional Chinese Language Pokemon
+- Capture Simplified Chinese Language Pokemon
+- Infinite HP in Battle
+- Infinite PP
+- 100% Catching Rate For All Pokeball
+- Steal Other Trainer’s Pokemon
 
 </details>
 
-## 1B5215DF918BA04B
+## 1B5215DF918BA04B (v1.1.2)
 
 Credits: SkyQueen
 
@@ -1209,120 +1238,7 @@ Credits: SkyQueen
 
 </details>
 
-## 35B9D8779B195141
-
-<details><summary>2 cheats</summary>
-
-- 60 FPS
-- 30 FPS
-
-</details>
-
-## BC259F7EE8E79A49
-
-Credits: Crypy45
-
-<details><summary>95 cheats</summary>
-
-- 60 FPS
-- 30 FPS
-- Disable GBA Slot
-- Enable GBA Ruby
-- Enable GBA Sapphire
-- Enable GBA Emerald
-- Enable GBA FireRed
-- Enable GBA LeafGreen
-- Items x999
-- Items x999 (off)
-- Items Never Decrease (on)
-- Items Never Decrease (off)
-- Platinum Female Outfit Modifier 1.1.3
-- Platinum Male Outfit Modifier 1.1.3
-- Inf Pokeradar Energy 1.1.3
-- Infinite Money 1.1.3
-- Infinite Money Off 1.1.3
-- Inf Repel (ZL=On ZR=Off)
-- 500x All Balls 1.1.3
-- 500x Masterballs 1.1.3
-- Members Card 1.1.3
-- Oak's Letter 1.1.3
-- 500x All Berries 1.1.3
-- 500x Dream Ball 1.1.3
-- 500x Beast Ball 1.1.3
-- 999x Rare Candy 1.1.3
-- Ignore Evolution Conditions
-- Ignore Evolution Conditions (Off)
-- 100% Catch Rate ON
-- 100% Catch Rate OFF
-- Catch Trainer Pokemon v1.1.3 (On)
-- Catch Trainer Pokemon v1.1.3 (Off)
-- Shiny Pokemon (HOLD L) 1.1.3
-- Encounter Off (v1.1.3)
-- Encounter On (v1.1.3)
-- Encounter Male (v1.1.3)
-- Encounter Female (v1.1.3)
-- Encounter Genderless (v1.1.3)
-- Encounter Lv 1 (v1.1.3)
-- Encounter Lv 50 (v1.1.3)
-- Encounter Lv 100 (v1.1.3)
-- Encounter \#490 Manaphy
-- Encounter \#493 Arceus
-- BP wont decrease (On)(v1.1.3)
-- BP wont decrease (Off)(v1.1.3)
-- Unlock Fly Ability
-- Unlock Fly Ability (off)
-- Allow following pokemon from the start of the game (v1.1.3)
-- Allow following pokemon anywhere (v1.1.3)
-- Inf Safari Steps
-- Inf Safari Balls
-- Teach Any TM (on) - 1.1.3
-- Teach Any TM (off) - 1.1.3
-- Fly Anywhere (on) - 1.1.3
-- Fly Anywhere (off) - 1.1.3
-- Invincible (on) - 1.1.3
-- Invincible (off) - 1.1.3
-- 5x Exp (on) - 1.1.3
-- Exp Multiplier (off) - 1.1.3
-- Inf VS Seeker Energy 1.1.3
-- All Trees Shaking 1.1.3
-- All Berry trees 10 Harvestable 1.1.3
-- PP wont decrease (On)(v1.1.3)
-- PP wont decrease (Off)(v1.1.3)
-- Disable affection mechanics in battle (ON) (v1.1.3)
-- Disable affection mechanics in battle (OFF) (v1.1.3)
-- x2 Player Speed (HOLD B) 1.1.3
-- Walk Through Walls (Hold L) (v1.1.3)
-- Unlimited Digging (v1.1.3) (On)
-- Unlimited Digging (v1.1.3) (Off)
-- Instant 40 Lightstones (v1.1.3) (On)
-- Instant 40 Lightstones (v1.1.3) (Off)
-- Inf Lightstone Timer
-- Instant Finish Dig (USE ONLY WITH LIGHSTONE BONUS)
-- Instant Egg Hatch (v1.1.3) (On)
-- Instant Egg Hatch (v1.1.3) (Off)
-- Egg inherits 6IV from parents (On)
-- Egg inherits 6IV from parents (Off)
-- Nursery Instant Egg
-- Nursery Instant Egg (Off)
-- Allow Pokeball Inheriting from Ditto (v1.1.3) (On)
-- Allow Pokeball Inheriting from Ditto (v1.1.3) (Off)
-- Capture Japanese Language Pokemon
-- Capture English Language Pokemon
-- Capture French Language Pokemon
-- Capture Italian Language Pokemon
-- Capture German Language Pokemon
-- Capture Spanish Language Pokemon
-- Capture Korean Language Pokemon
-- Capture Traditional Chinese Language Pokemon
-- Capture Simplified Chinese Language Pokemon
-- Infinite HP in Battle
-- Infinite PP
-- 100% Catching Rate For All Pokeball
-- Steal Other Trainer’s Pokemon
-
-</details>
-
-## D9E96FB92878E345
+## D9E96FB92878E345 (v1.1.1)
 
 Credits: DarthAK47 on GBATEMP
 
@@ -1918,5 +1834,89 @@ Credits: DarthAK47 on GBATEMP
 - Encounter \#489 Phione
 - Encounter \#491 Darkrai
 - Encounter \#492 Shaymin
+
+</details>
+
+## EA058A067CBD6943 (v1.1.0)
+
+Credits: 8BitWonder
+
+<details><summary>41 cheats</summary>
+
+- Created by Eiffel2018, enjoy!
+- Invincible
+- PP no decrease
+- Items no decrease
+- Money no decrease
+- BP no decrease
+- 5x EXP
+- Shiny Pokemon (HOLD ZR) @patjenova
+- 5x Damage
+- 1 Hp Left (Press ZR)
+- Get All items (Beware! Game may damage! Good luck!)
+- \* Normal - choose one of followings
+- \* Bulbasaur
+- \* Charmander
+- \* Squirtle
+- \* Turtwig
+- \* Chimchar
+- \* Piplup
+- \* Arceus
+- \* Dialga (Diamond)
+- \* Palkia (Pearl)
+- 60 FPS
+- 30 FPS
+- CREATED BY EIFFEL2018, ENJOY!
+- Max Pokedollars 1.1
+- Shiny Pokemon OFF (HOLD ZL)
+- Shiny Pokemon (HOLD L) 1.1
+- 999x Bonbons Rare 1.1
+- 999x Masterballs 1.1
+- 999x All Balls 1.1
+- 999x Dream Ball 1.1
+- 999x Beast Ball 1.1
+- All Items 900-1
+- All Items 900-2
+- All Items 900-3
+- All Items 900-4
+- Poke Radar
+- Vs. Seeker
+- Super Rod
+- Bike
+- Created by Eiffel2018, enjoy!
+
+</details>
+
+## F87FC6075104EC4D (v1.0.0)
+
+Credits: 8BitWonder
+
+<details><summary>25 cheats</summary>
+
+- Created by Eiffel2018, enjoy!
+- Invincible
+- PP no decrease
+- Items no decrease
+- Money no decrease
+- BP no decrease
+- 5x EXP
+- Shiny Pokemon (HOLD ZR) @patjenova
+- 5x Damage
+- 1 Hp Left (Press ZR)
+- Get All items (Beware! Game may damage! Good luck!)
+- \* Normal - choose one of followings
+- \* Bulbasaur
+- \* Charmander
+- \* Squirtle
+- \* Turtwig
+- \* Chimchar
+- \* Piplup
+- \* Arceus
+- \* Dialga (Diamond)
+- \* Palkia (Pearl)
+- 60 FPS
+- 30 FPS
+- CREATED BY EIFFEL2018, ENJOY!
+- Created by Eiffel2018, enjoy!
 
 </details>

@@ -6,6 +6,18 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "89D0AA352421357D",
+   "version": "1.0.4",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS (Default)",
+    "GPU+",
+    "GPU (Default)"
+   ]
+  },
+  {
    "id": "982ACB302FBCA399",
    "version": "1.0.1",
    "cheats": 3,
@@ -14,18 +26,6 @@
     "master",
     "Moon Jump",
     "master"
-   ]
-  },
-  {
-   "id": "89D0AA352421357D",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "30 FPS (Default)",
-    "GPU+",
-    "GPU (Default)"
    ]
   }
  ]

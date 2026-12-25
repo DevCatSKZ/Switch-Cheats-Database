@@ -6,6 +6,38 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
+   "id": "9040949BEE1A224B",
+   "version": "3.1.2",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Money",
+    "Rapid Shot",
+    "Money 7777 by Get",
+    "No Reload",
+    "Skill no CD",
+    "Instant Kill",
+    "Inf HP",
+    "Inf Dash"
+   ]
+  },
+  {
+   "id": "C72372C4BD3F9E47",
+   "version": "2.4.0",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "money x2",
+    "money x4",
+    "money x8",
+    "hp inf",
+    "money inf",
+    "mp inf",
+    "cooldown fast",
+    "ammo inf"
+   ]
+  },
+  {
    "id": "1CC0F472AAA0CB44",
    "version": null,
    "cheats": 5,
@@ -29,38 +61,6 @@
     "Instant Item CoolDown",
     "Money x55555 on update",
     "No Reload *wip*"
-   ]
-  },
-  {
-   "id": "9040949BEE1A224B",
-   "version": null,
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "Inf Money",
-    "Rapid Shot",
-    "Money 7777 by Get",
-    "No Reload",
-    "Skill no CD",
-    "Instant Kill",
-    "Inf HP",
-    "Inf Dash"
-   ]
-  },
-  {
-   "id": "C72372C4BD3F9E47",
-   "version": null,
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "money x2",
-    "money x4",
-    "money x8",
-    "hp inf",
-    "money inf",
-    "mp inf",
-    "cooldown fast",
-    "ammo inf"
    ]
   },
   {

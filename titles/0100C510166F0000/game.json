@@ -102,25 +102,8 @@
    ]
   },
   {
-   "id": "143439C462629F4D",
-   "version": "1.1.1",
-   "cheats": 9,
-   "credits": "TomSwitch",
-   "names": [
-    "Gold 1M",
-    "off",
-    "Hp 1000 (in battle)",
-    "Tp 1000 (in battle)",
-    "A damage x 8 (for all)",
-    "Overdrive",
-    "View sell screen to have 98",
-    "star no dec",
-    "off"
-   ]
-  },
-  {
    "id": "274DA4381C51113A",
-   "version": null,
+   "version": "1.1.2",
    "cheats": 20,
    "credits": "khuong",
    "names": [
@@ -144,6 +127,23 @@
     "#10a Item Pickup Multiplier (2x)",
     "#10b Item Pickup Multiplier (4x)",
     "#10c Item Pickup Multiplier (10x)"
+   ]
+  },
+  {
+   "id": "143439C462629F4D",
+   "version": "1.1.1",
+   "cheats": 9,
+   "credits": "TomSwitch",
+   "names": [
+    "Gold 1M",
+    "off",
+    "Hp 1000 (in battle)",
+    "Tp 1000 (in battle)",
+    "A damage x 8 (for all)",
+    "Overdrive",
+    "View sell screen to have 98",
+    "star no dec",
+    "off"
    ]
   }
  ]

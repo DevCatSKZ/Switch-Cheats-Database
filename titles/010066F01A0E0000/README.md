@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `768428355C994280` | 1.2.0 | 6 | [cheats/768428355C994280.txt](cheats/768428355C994280.txt) |
+| `768428355C994280` | 1.8.2 | 6 | [cheats/768428355C994280.txt](cheats/768428355C994280.txt) |
 | `C6F994E9A8F1E560` | 1.2.0 | 3 | [cheats/C6F994E9A8F1E560.txt](cheats/C6F994E9A8F1E560.txt) |
 
 [← All games](../../README.md)
 
-## 768428355C994280 (v1.2.0)
+## 768428355C994280 (v1.8.2)
 
 <details><summary>6 cheats</summary>
 

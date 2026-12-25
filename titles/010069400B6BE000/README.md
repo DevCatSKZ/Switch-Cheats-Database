@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `5105F83D319C8143` | 1.0.4 | 16 | [cheats/5105F83D319C8143.txt](cheats/5105F83D319C8143.txt) |
-| `45BC618B7067A346` | ? | 7 | [cheats/45BC618B7067A346.txt](cheats/45BC618B7067A346.txt) |
-| `7E00252E0CDC2E4C` | ? | 7 | [cheats/7E00252E0CDC2E4C.txt](cheats/7E00252E0CDC2E4C.txt) |
+| `45BC618B7067A346` | 1.0.2 | 7 | [cheats/45BC618B7067A346.txt](cheats/45BC618B7067A346.txt) |
+| `7E00252E0CDC2E4C` | 1.0.1 | 7 | [cheats/7E00252E0CDC2E4C.txt](cheats/7E00252E0CDC2E4C.txt) |
 
 [← All games](../../README.md)
 
@@ -33,7 +33,7 @@
 
 </details>
 
-## 45BC618B7067A346
+## 45BC618B7067A346 (v1.0.2)
 
 <details><summary>7 cheats</summary>
 
@@ -47,7 +47,7 @@
 
 </details>
 
-## 7E00252E0CDC2E4C
+## 7E00252E0CDC2E4C (v1.0.1)
 
 <details><summary>7 cheats</summary>
 

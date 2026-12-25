@@ -6,8 +6,8 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "5783A91C341B29E4",
-   "version": null,
+   "id": "C6A4443809D9FA0A",
+   "version": "1.0.3",
    "cheats": 6,
    "credits": null,
    "names": [
@@ -20,7 +20,7 @@
    ]
   },
   {
-   "id": "C6A4443809D9FA0A",
+   "id": "5783A91C341B29E4",
    "version": null,
    "cheats": 6,
    "credits": null,

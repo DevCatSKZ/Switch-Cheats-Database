@@ -15,19 +15,8 @@
    ]
   },
   {
-   "id": "35712A42CF7D37C9",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Give Me \"Blue Tickets\" Choose this or \"Gold Tickets\" at a time",
-    "Give Me \"Gold Tickets\" Choose this or \"Blue Tickets\" at a time",
-    "Give Me \"Zeni\""
-   ]
-  },
-  {
    "id": "390A4067482509C9",
-   "version": null,
+   "version": "1.05.01",
    "cheats": 9,
    "credits": null,
    "names": [
@@ -40,6 +29,17 @@
     "188888 Points for Blank Cards",
     "Lower CI Speed",
     "Max CI when timeout"
+   ]
+  },
+  {
+   "id": "35712A42CF7D37C9",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Give Me \"Blue Tickets\" Choose this or \"Gold Tickets\" at a time",
+    "Give Me \"Gold Tickets\" Choose this or \"Blue Tickets\" at a time",
+    "Give Me \"Zeni\""
    ]
   }
  ]

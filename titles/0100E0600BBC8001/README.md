@@ -4,38 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `8B679E3F55BD9DE5` | ? | 17 | [cheats/8B679E3F55BD9DE5.txt](cheats/8B679E3F55BD9DE5.txt) |
-| `CB4964F21CD34F6D` | ? | 57 | [cheats/CB4964F21CD34F6D.txt](cheats/CB4964F21CD34F6D.txt) |
+| `CB4964F21CD34F6D` | 1.01.19 | 57 | [cheats/CB4964F21CD34F6D.txt](cheats/CB4964F21CD34F6D.txt) |
+| `8B679E3F55BD9DE5` | 1.00.26 | 17 | [cheats/8B679E3F55BD9DE5.txt](cheats/8B679E3F55BD9DE5.txt) |
 
 [← All games](../../README.md)
 
-## 8B679E3F55BD9DE5
-
-Credits: IMnoob
-
-<details><summary>17 cheats</summary>
-
-- Grandia 1 money 9999
-- Justin HP 999
-- Justin SP 999
-- Justin Mace weapon EXP
-- SUE WIT 999
-- SUE SP 999
-- Justin WIT 999
-- SUE VIT 999
-- SUE Arrow weapon EXP
-- Sue Experience points 999999
-- SUE STR 999
-- Justin Experience points 999999
-- Justin STR 999
-- Justin Sword weapon exp
-- Justin VIT 999
-- Justin AGI 999
-- SUE HP 999
-
-</details>
-
-## CB4964F21CD34F6D
+## CB4964F21CD34F6D (v1.01.19)
 
 Credits: Snakes
 
@@ -98,5 +72,31 @@ Credits: Snakes
 - JUSTIN MAGIC LEVEL 99
 - RAPP MAGIC LEVEL 99
 - GADWIN EASY WEAPON LEVEL UP
+
+</details>
+
+## 8B679E3F55BD9DE5 (v1.00.26)
+
+Credits: IMnoob
+
+<details><summary>17 cheats</summary>
+
+- Grandia 1 money 9999
+- Justin HP 999
+- Justin SP 999
+- Justin Mace weapon EXP
+- SUE WIT 999
+- SUE SP 999
+- Justin WIT 999
+- SUE VIT 999
+- SUE Arrow weapon EXP
+- Sue Experience points 999999
+- SUE STR 999
+- Justin Experience points 999999
+- Justin STR 999
+- Justin Sword weapon exp
+- Justin VIT 999
+- Justin AGI 999
+- SUE HP 999
 
 </details>

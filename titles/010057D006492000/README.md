@@ -6,10 +6,10 @@
 |---|---|---:|---|
 | `B88A8D8E5516DDE9` | 1.4.0 | 116 | [cheats/B88A8D8E5516DDE9.txt](cheats/B88A8D8E5516DDE9.txt) |
 | `07A71ACE45B7D6AE` | 1.3.0 | 2 | [cheats/07A71ACE45B7D6AE.txt](cheats/07A71ACE45B7D6AE.txt) |
-| `72FD3930FAC64F21` | 1.1.0 | 13 | [cheats/72FD3930FAC64F21.txt](cheats/72FD3930FAC64F21.txt) |
 | `67DACC049CEEE858` | 1.0.5 | 7 | [cheats/67DACC049CEEE858.txt](cheats/67DACC049CEEE858.txt) |
+| `D2D9A400F18D3749` | 1.0.3 | 12 | [cheats/D2D9A400F18D3749.txt](cheats/D2D9A400F18D3749.txt) |
+| `72FD3930FAC64F21` | 1.0.2 | 13 | [cheats/72FD3930FAC64F21.txt](cheats/72FD3930FAC64F21.txt) |
 | `0D8A6A8804A6654C` | ? | 22 | [cheats/0D8A6A8804A6654C.txt](cheats/0D8A6A8804A6654C.txt) |
-| `D2D9A400F18D3749` | ? | 12 | [cheats/D2D9A400F18D3749.txt](cheats/D2D9A400F18D3749.txt) |
 
 [← All games](../../README.md)
 
@@ -147,7 +147,42 @@ Credits: patjenova
 
 </details>
 
-## 72FD3930FAC64F21 (v1.1.0)
+## 67DACC049CEEE858 (v1.0.5)
+
+Credits: James45
+
+<details><summary>7 cheats</summary>
+
+- 01\# Max Boost in battle
+- 02\# 9999999 GP
+- 03\# 99999 Job point
+- 04\# 9999 HP in battle
+- 05\# 999 MP in battle
+- 07\# Final action of all equipment
+- 08\# Max XP
+
+</details>
+
+## D2D9A400F18D3749 (v1.0.3)
+
+<details><summary>12 cheats</summary>
+
+- 9999999 GP
+- 99999 Job point
+- 9999 HP in battle
+- 999 MP in battle
+- Max Boost in battle
+- The battle is all MAX (does not affect the actual value)
+- full action equipment
+- WW1 no idea
+- battle unlimited use x4
+- 全员装备最后行动
+- 一战满级
+- 战斗无限使用增幅x4
+
+</details>
+
+## 72FD3930FAC64F21 (v1.0.2)
 
 <details><summary>13 cheats</summary>
 
@@ -164,22 +199,6 @@ Credits: patjenova
 - Character4 9999 HP in battle
 - Character4 999 MP in battle
 - Character4 Max Boost in battle
-
-</details>
-
-## 67DACC049CEEE858 (v1.0.5)
-
-Credits: James45
-
-<details><summary>7 cheats</summary>
-
-- 01\# Max Boost in battle
-- 02\# 9999999 GP
-- 03\# 99999 Job point
-- 04\# 9999 HP in battle
-- 05\# 999 MP in battle
-- 07\# Final action of all equipment
-- 08\# Max XP
 
 </details>
 
@@ -211,24 +230,5 @@ Credits: James45
 - 05\# 999 MP in battle
 - 07\# Final action of all equipment
 - 08\# Max XP
-
-</details>
-
-## D2D9A400F18D3749
-
-<details><summary>12 cheats</summary>
-
-- 9999999 GP
-- 99999 Job point
-- 9999 HP in battle
-- 999 MP in battle
-- Max Boost in battle
-- The battle is all MAX (does not affect the actual value)
-- full action equipment
-- WW1 no idea
-- battle unlimited use x4
-- 全员装备最后行动
-- 一战满级
-- 战斗无限使用增幅x4
 
 </details>

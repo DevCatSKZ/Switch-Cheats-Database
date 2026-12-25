@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C7BE7A7C6253B52D` | 1.1.0 | 1 | [cheats/C7BE7A7C6253B52D.txt](cheats/C7BE7A7C6253B52D.txt) |
+| `390A4067482509C9` | 1.05.01 | 9 | [cheats/390A4067482509C9.txt](cheats/390A4067482509C9.txt) |
 | `35712A42CF7D37C9` | ? | 3 | [cheats/35712A42CF7D37C9.txt](cheats/35712A42CF7D37C9.txt) |
-| `390A4067482509C9` | ? | 9 | [cheats/390A4067482509C9.txt](cheats/390A4067482509C9.txt) |
 
 [← All games](../../README.md)
 
@@ -18,17 +18,7 @@
 
 </details>
 
-## 35712A42CF7D37C9
-
-<details><summary>3 cheats</summary>
-
-- Give Me "Blue Tickets" Choose this or "Gold Tickets" at a time
-- Give Me "Gold Tickets" Choose this or "Blue Tickets" at a time
-- Give Me "Zeni"
-
-</details>
-
-## 390A4067482509C9
+## 390A4067482509C9 (v1.05.01)
 
 <details><summary>9 cheats</summary>
 
@@ -41,5 +31,15 @@
 - 188888 Points for Blank Cards
 - Lower CI Speed
 - Max CI when timeout
+
+</details>
+
+## 35712A42CF7D37C9
+
+<details><summary>3 cheats</summary>
+
+- Give Me "Blue Tickets" Choose this or "Gold Tickets" at a time
+- Give Me "Gold Tickets" Choose this or "Blue Tickets" at a time
+- Give Me "Zeni"
 
 </details>

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9EA96E90474DEA51` | ? | 8 | [cheats/9EA96E90474DEA51.txt](cheats/9EA96E90474DEA51.txt) |
+| `9EA96E90474DEA51` | 1.0.1 | 8 | [cheats/9EA96E90474DEA51.txt](cheats/9EA96E90474DEA51.txt) |
 
 [← All games](../../README.md)
 
-## 9EA96E90474DEA51
+## 9EA96E90474DEA51 (v1.0.1)
 
 <details><summary>8 cheats</summary>
 

@@ -45,6 +45,21 @@
    ]
   },
   {
+   "id": "87AB66D783094E44",
+   "version": "1.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Energy",
+    "Inf oxygen",
+    "Moon Jump",
+    "Jump Up",
+    "Speed Up",
+    "Moon Jump"
+   ]
+  },
+  {
    "id": "0B0ED086A895204C",
    "version": null,
    "cheats": 6,
@@ -56,21 +71,6 @@
     "Inf Health",
     "Inf Energy",
     "Inf oxygen"
-   ]
-  },
-  {
-   "id": "87AB66D783094E44",
-   "version": null,
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "Inf Health",
-    "Inf Energy",
-    "Inf oxygen",
-    "Moon Jump",
-    "Jump Up",
-    "Speed Up",
-    "Moon Jump"
    ]
   }
  ]

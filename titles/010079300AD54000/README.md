@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0B76EC521212FD1C` | ? | 7 | [cheats/0B76EC521212FD1C.txt](cheats/0B76EC521212FD1C.txt) |
+| `0B76EC521212FD1C` | 1.0.4 | 7 | [cheats/0B76EC521212FD1C.txt](cheats/0B76EC521212FD1C.txt) |
 
 [← All games](../../README.md)
 
-## 0B76EC521212FD1C
+## 0B76EC521212FD1C (v1.0.4)
 
 <details><summary>7 cheats</summary>
 

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `EACA10198346B74C` | ? | 3 | [cheats/EACA10198346B74C.txt](cheats/EACA10198346B74C.txt) |
+| `EACA10198346B74C` | 2.2.0 | 3 | [cheats/EACA10198346B74C.txt](cheats/EACA10198346B74C.txt) |
 
 [← All games](../../README.md)
 
-## EACA10198346B74C
+## EACA10198346B74C (v2.2.0)
 
 Credits: patjenova version 2.2.0
 

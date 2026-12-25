@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2841E26D7FB8AA17` | 1.1.1 | 31 | [cheats/2841E26D7FB8AA17.txt](cheats/2841E26D7FB8AA17.txt) |
-| `0413A570BF2B3AA7` | ? | 19 | [cheats/0413A570BF2B3AA7.txt](cheats/0413A570BF2B3AA7.txt) |
+| `0413A570BF2B3AA7` | 1.1.0 | 19 | [cheats/0413A570BF2B3AA7.txt](cheats/0413A570BF2B3AA7.txt) |
 | `0849177680386645` | ? | 9 | [cheats/0849177680386645.txt](cheats/0849177680386645.txt) |
 
 [← All games](../../README.md)
@@ -48,7 +48,7 @@
 
 </details>
 
-## 0413A570BF2B3AA7
+## 0413A570BF2B3AA7 (v1.1.0)
 
 <details><summary>19 cheats</summary>
 

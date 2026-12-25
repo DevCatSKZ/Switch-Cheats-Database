@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `D3DD5B220DCEB626` | 1.8 | 78 | [cheats/D3DD5B220DCEB626.txt](cheats/D3DD5B220DCEB626.txt) |
-| `E883DFFD31C64950` | ? | 9 | [cheats/E883DFFD31C64950.txt](cheats/E883DFFD31C64950.txt) |
+| `E883DFFD31C64950` | 1.2 | 9 | [cheats/E883DFFD31C64950.txt](cheats/E883DFFD31C64950.txt) |
 
 [← All games](../../README.md)
 
@@ -94,7 +94,7 @@
 
 </details>
 
-## E883DFFD31C64950
+## E883DFFD31C64950 (v1.2)
 
 <details><summary>9 cheats</summary>
 

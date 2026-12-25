@@ -37,29 +37,8 @@
    ]
   },
   {
-   "id": "03FE981064A8E44F",
-   "version": null,
-   "cheats": 13,
-   "credits": null,
-   "names": [
-    "- Cuphead -",
-    "Moonjump",
-    "(ZL) Speed Up",
-    "Invincible after Hit",
-    "Inf. Health",
-    "Inf. EX",
-    "Inf. Special",
-    "Inf. Coins",
-    "Credits: crazy_p",
-    "Default 60 FPS",
-    "30 FPS",
-    "Inf. Health Unstable(Turn on ,get hit, and turn off after to reset health)",
-    "- Cuphead -"
-   ]
-  },
-  {
    "id": "80537FB47433794B",
-   "version": null,
+   "version": "1.2.5",
    "cheats": 16,
    "credits": null,
    "names": [
@@ -83,7 +62,7 @@
   },
   {
    "id": "E5F6265D8D486648",
-   "version": null,
+   "version": "1.2.2",
    "cheats": 11,
    "credits": null,
    "names": [
@@ -98,6 +77,27 @@
     "P2 30 Coins Save File1",
     "P1 Infinite HP",
     "P1 30 Coins Save File1"
+   ]
+  },
+  {
+   "id": "03FE981064A8E44F",
+   "version": null,
+   "cheats": 13,
+   "credits": null,
+   "names": [
+    "- Cuphead -",
+    "Moonjump",
+    "(ZL) Speed Up",
+    "Invincible after Hit",
+    "Inf. Health",
+    "Inf. EX",
+    "Inf. Special",
+    "Inf. Coins",
+    "Credits: crazy_p",
+    "Default 60 FPS",
+    "30 FPS",
+    "Inf. Health Unstable(Turn on ,get hit, and turn off after to reset health)",
+    "- Cuphead -"
    ]
   },
   {

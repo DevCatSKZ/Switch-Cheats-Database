@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `528F3262A75E4EA8` | ? | 3 | [cheats/528F3262A75E4EA8.txt](cheats/528F3262A75E4EA8.txt) |
+| `528F3262A75E4EA8` | 1.0.3 | 3 | [cheats/528F3262A75E4EA8.txt](cheats/528F3262A75E4EA8.txt) |
 
 [← All games](../../README.md)
 
-## 528F3262A75E4EA8
+## 528F3262A75E4EA8 (v1.0.3)
 
 <details><summary>3 cheats</summary>
 

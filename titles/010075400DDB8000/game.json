@@ -6,46 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "9C4A5006B994E86E",
-   "version": null,
-   "cheats": 15,
-   "credits": null,
-   "names": [
-    "Infin Money @DONNYDJARUM",
-    "Infin HP @DONNYDJARUM",
-    "Infin MP & Energy @DONNYDJARUM",
-    "Medicine on Infin @DONNYDJARUM",
-    "Medicine Off Infin @DONNYDJARUM",
-    "Instant Kill @DONNYDJARUM",
-    "Get Quick Level @DONNYDJARUM",
-    "Infin Money @DONNYDJARUM",
-    "Infin Money",
-    "Infin HP",
-    "Infin MP & Energy",
-    "Medicine on Infin",
-    "Medicine Off Infin",
-    "Instant Kill",
-    "Get Quick Level"
-   ]
-  },
-  {
-   "id": "B6E63986D4FEE5FD",
-   "version": null,
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "1P SPEED ATACK NORMAL",
-    "1P SPEED ATTACK 5X",
-    "1P SPEED ATTACK 2X",
-    "1P SPEED ATTACK 3X",
-    "1P SPEED ATACK NORMAL",
-    "1P SPEED ATTACK 5X",
-    "1P SPEED ATACK 5X"
-   ]
-  },
-  {
    "id": "BA8129448B1ECB07",
-   "version": null,
+   "version": "1.9.106169",
    "cheats": 98,
    "credits": null,
    "names": [
@@ -151,11 +113,49 @@
   },
   {
    "id": "E500A363D43B1CCC",
-   "version": null,
+   "version": "1.8.105268",
    "cheats": 1,
    "credits": null,
    "names": [
     "Gold Coin 7777//Gold Coin 7777"
+   ]
+  },
+  {
+   "id": "9C4A5006B994E86E",
+   "version": "1.2.99444",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Infin Money @DONNYDJARUM",
+    "Infin HP @DONNYDJARUM",
+    "Infin MP & Energy @DONNYDJARUM",
+    "Medicine on Infin @DONNYDJARUM",
+    "Medicine Off Infin @DONNYDJARUM",
+    "Instant Kill @DONNYDJARUM",
+    "Get Quick Level @DONNYDJARUM",
+    "Infin Money @DONNYDJARUM",
+    "Infin Money",
+    "Infin HP",
+    "Infin MP & Energy",
+    "Medicine on Infin",
+    "Medicine Off Infin",
+    "Instant Kill",
+    "Get Quick Level"
+   ]
+  },
+  {
+   "id": "B6E63986D4FEE5FD",
+   "version": null,
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "1P SPEED ATACK NORMAL",
+    "1P SPEED ATTACK 5X",
+    "1P SPEED ATTACK 2X",
+    "1P SPEED ATTACK 3X",
+    "1P SPEED ATACK NORMAL",
+    "1P SPEED ATTACK 5X",
+    "1P SPEED ATACK 5X"
    ]
   }
  ]

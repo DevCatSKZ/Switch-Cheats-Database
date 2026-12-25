@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `13A66415DFD9FC45` | 1.0.5 | 5 | [cheats/13A66415DFD9FC45.txt](cheats/13A66415DFD9FC45.txt) |
-| `349E43D4F0E71AAA` | ? | 6 | [cheats/349E43D4F0E71AAA.txt](cheats/349E43D4F0E71AAA.txt) |
+| `349E43D4F0E71AAA` | 1.0.3 | 6 | [cheats/349E43D4F0E71AAA.txt](cheats/349E43D4F0E71AAA.txt) |
 | `FE906F0365D9DCFE` | ? | 6 | [cheats/FE906F0365D9DCFE.txt](cheats/FE906F0365D9DCFE.txt) |
 
 [← All games](../../README.md)
@@ -22,7 +22,7 @@
 
 </details>
 
-## 349E43D4F0E71AAA
+## 349E43D4F0E71AAA (v1.0.3)
 
 <details><summary>6 cheats</summary>
 

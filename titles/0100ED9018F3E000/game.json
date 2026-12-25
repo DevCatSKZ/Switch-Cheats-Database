@@ -6,24 +6,6 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "C41D7979F97401A7",
-   "version": "1.04",
-   "cheats": 10,
-   "credits": "beta89",
-   "names": [
-    "Off enable",
-    "exp read",
-    "have max qty",
-    "Enable below hack after each combat round",
-    "HP full",
-    "MP full",
-    "SP full",
-    "Armour full",
-    "Physical attack 5000",
-    "Magic attack 5000"
-   ]
-  },
-  {
    "id": "F55824F5201DD704",
    "version": "1.0.7",
    "cheats": 41,
@@ -129,6 +111,24 @@
     "Item hack off",
     "max 99 all item",
     "max 99 except max 1 items"
+   ]
+  },
+  {
+   "id": "C41D7979F97401A7",
+   "version": "1.0.3",
+   "cheats": 10,
+   "credits": "beta89",
+   "names": [
+    "Off enable",
+    "exp read",
+    "have max qty",
+    "Enable below hack after each combat round",
+    "HP full",
+    "MP full",
+    "SP full",
+    "Armour full",
+    "Physical attack 5000",
+    "Magic attack 5000"
    ]
   }
  ]

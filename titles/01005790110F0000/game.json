@@ -19,6 +19,17 @@
    ]
   },
   {
+   "id": "E8A03ACD481A0D48",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "P1 Energy Unlimited",
+    "P2 Energy Unlimited",
+    "Money MAX"
+   ]
+  },
+  {
    "id": "B686E3C2AC685A41",
    "version": null,
    "cheats": 6,
@@ -30,17 +41,6 @@
     "Money MAX",
     "Inf Health",
     "Invincible"
-   ]
-  },
-  {
-   "id": "E8A03ACD481A0D48",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "P1 Energy Unlimited",
-    "P2 Energy Unlimited",
-    "Money MAX"
    ]
   }
  ]

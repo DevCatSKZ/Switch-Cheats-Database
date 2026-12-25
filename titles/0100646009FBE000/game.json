@@ -6,6 +6,50 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
+   "id": "E123F86E654CA1EF",
+   "version": "1.8.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "money cells x4",
+    "money cells x8",
+    "money cells x16",
+    "money inf",
+    "cells not deduct ON",
+    "cells not deduct OFF",
+    "HP inf",
+    "HP recovery max",
+    "attack w blood suck",
+    "inst kill ON",
+    "inst kill OFF",
+    "Status Max",
+    "items no cooldown",
+    "R+B inf jump"
+   ]
+  },
+  {
+   "id": "5474C91B733D8621",
+   "version": "1.7.2",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Power Max",
+    "Money/cell x8",
+    "No Cooldown on Items",
+    "Cells remain open",
+    "Inf Hp",
+    "Seckill on",
+    "Money/cell x4",
+    "Attack Vampire Effect",
+    "Cells are not reduced close",
+    "Money/cell x16",
+    "Inf Jump R+B",
+    "Second Close",
+    "Inf Money",
+    "Max Hp Recovery"
+   ]
+  },
+  {
    "id": "1BE215B198E66550",
    "version": "1.6.0",
    "cheats": 4,
@@ -15,6 +59,24 @@
     "Invincible",
     "Size Up",
     "Speed Up"
+   ]
+  },
+  {
+   "id": "254C9E4B338BFCD3",
+   "version": "1.5.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "255 brutality/tactics/survival",
+    "Infinite potion",
+    "gold 2000000000",
+    "no CD",
+    "Infinite health 999999",
+    "Cells",
+    "Moon Jump Up+B",
+    "40 brutality/tactics/survival",
+    "Infinite health",
+    "Cells"
    ]
   },
   {
@@ -33,6 +95,19 @@
     "99999 Cells",
     "999999 HP",
     "Push Left Stick DPS UP push again On Pickup"
+   ]
+  },
+  {
+   "id": "07590851285F3479",
+   "version": "1.4.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "no CD",
+    "cells 0",
+    "HP 999999",
+    "cells 999999",
+    "gold 2000000000"
    ]
   },
   {
@@ -118,6 +193,61 @@
    ]
   },
   {
+   "id": "D54A4677EC796E15",
+   "version": "1.11.2",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "01# Inf Jump R+B",
+    "02# Max Health",
+    "03# 9999 Cells",
+    "04# Max Power",
+    "05# Inf Potions",
+    "06# 9999 Coins",
+    "07# No Cooldown on Items",
+    "cells 1M",
+    "gold 1M",
+    "life 600"
+   ]
+  },
+  {
+   "id": "D8BFB3DFD14773F8",
+   "version": "1.10.0",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Money/Cell 4 times",
+    "Money/Cell 8 times",
+    "Money/Cell 16 times",
+    "Money is not reduced",
+    "Cells are not reduced open",
+    "Cells are not reduced Close",
+    "HP is not reduced",
+    "Maximum HP recovery",
+    "Attacks with blood-sucking effect",
+    "Scill on",
+    "Second Kill Close",
+    "Full Ability Max",
+    "Items have no cooling time",
+    "R+B unlimited jump"
+   ]
+  },
+  {
+   "id": "880653D91ECE0771",
+   "version": "1.1.1",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Push Left Stick Weapon DPS UP",
+    "2,000,000,000 Coins",
+    "道具无CD",
+    "999,999 HP",
+    "Push Left Stick 0 Cells",
+    "Push Left Stick 999999 Cells",
+    "Push Left Stick All PowerUp 50"
+   ]
+  },
+  {
    "id": "0328EBE57BE8C71B",
    "version": null,
    "cheats": 18,
@@ -196,19 +326,6 @@
    ]
   },
   {
-   "id": "07590851285F3479",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "no CD",
-    "cells 0",
-    "HP 999999",
-    "cells 999999",
-    "gold 2000000000"
-   ]
-  },
-  {
    "id": "0B9A75586BC1A6C6",
    "version": null,
    "cheats": 7,
@@ -261,24 +378,6 @@
     "No cooldown on items",
     "? + B Super Jump",
     "↑ + B Super Jump"
-   ]
-  },
-  {
-   "id": "254C9E4B338BFCD3",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "255 brutality/tactics/survival",
-    "Infinite potion",
-    "gold 2000000000",
-    "no CD",
-    "Infinite health 999999",
-    "Cells",
-    "Moon Jump Up+B",
-    "40 brutality/tactics/survival",
-    "Infinite health",
-    "Cells"
    ]
   },
   {
@@ -400,28 +499,6 @@
    ]
   },
   {
-   "id": "5474C91B733D8621",
-   "version": null,
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "Power Max",
-    "Money/cell x8",
-    "No Cooldown on Items",
-    "Cells remain open",
-    "Inf Hp",
-    "Seckill on",
-    "Money/cell x4",
-    "Attack Vampire Effect",
-    "Cells are not reduced close",
-    "Money/cell x16",
-    "Inf Jump R+B",
-    "Second Close",
-    "Inf Money",
-    "Max Hp Recovery"
-   ]
-  },
-  {
    "id": "62CD40CEE7D6E7B7",
    "version": null,
    "cheats": 17,
@@ -444,21 +521,6 @@
     "Inf. Potions",
     "Items no Cooldown",
     "Credits: crazy_p, Patjenova, ZiT"
-   ]
-  },
-  {
-   "id": "880653D91ECE0771",
-   "version": null,
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "Push Left Stick Weapon DPS UP",
-    "2,000,000,000 Coins",
-    "道具无CD",
-    "999,999 HP",
-    "Push Left Stick 0 Cells",
-    "Push Left Stick 999999 Cells",
-    "Push Left Stick All PowerUp 50"
    ]
   },
   {
@@ -735,46 +797,6 @@
    ]
   },
   {
-   "id": "D54A4677EC796E15",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "01# Inf Jump R+B",
-    "02# Max Health",
-    "03# 9999 Cells",
-    "04# Max Power",
-    "05# Inf Potions",
-    "06# 9999 Coins",
-    "07# No Cooldown on Items",
-    "cells 1M",
-    "gold 1M",
-    "life 600"
-   ]
-  },
-  {
-   "id": "D8BFB3DFD14773F8",
-   "version": null,
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "Money/Cell 4 times",
-    "Money/Cell 8 times",
-    "Money/Cell 16 times",
-    "Money is not reduced",
-    "Cells are not reduced open",
-    "Cells are not reduced Close",
-    "HP is not reduced",
-    "Maximum HP recovery",
-    "Attacks with blood-sucking effect",
-    "Scill on",
-    "Second Kill Close",
-    "Full Ability Max",
-    "Items have no cooling time",
-    "R+B unlimited jump"
-   ]
-  },
-  {
    "id": "DA6049B1703BCB2C",
    "version": null,
    "cheats": 15,
@@ -821,28 +843,6 @@
     "0 Cells",
     "Max Money",
     "Credits: crazy_p, Patjenova, ZiT"
-   ]
-  },
-  {
-   "id": "E123F86E654CA1EF",
-   "version": null,
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "money cells x4",
-    "money cells x8",
-    "money cells x16",
-    "money inf",
-    "cells not deduct ON",
-    "cells not deduct OFF",
-    "HP inf",
-    "HP recovery max",
-    "attack w blood suck",
-    "inst kill ON",
-    "inst kill OFF",
-    "Status Max",
-    "items no cooldown",
-    "R+B inf jump"
    ]
   },
   {

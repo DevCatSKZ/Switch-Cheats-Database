@@ -6,22 +6,6 @@
  "regions": "AU/EU/HK/JP/US",
  "builds": [
   {
-   "id": "1F7E1CEF42EE2E07",
-   "version": "1.4.9",
-   "cheats": 8,
-   "credits": "QuietBrief6027",
-   "names": [
-    "inf health",
-    "unlimited ammo",
-    "WeaponMelee msToReload 0",
-    "WeaponMelee shootRange 1000",
-    "WeaponMelee isAutomatic",
-    "WeaponBase msBetweenShots 0",
-    "MainPlayer timeLeft 20",
-    "MainPlayer isNotKilleable"
-   ]
-  },
-  {
    "id": "CC12017484472511",
    "version": "1.4.9",
    "cheats": 11,
@@ -38,6 +22,22 @@
     "MainPlayer isNotKilleable",
     "MainPlayer timeLeft 20",
     "MainPlayer minHealth -15"
+   ]
+  },
+  {
+   "id": "1F7E1CEF42EE2E07",
+   "version": "1.4.7",
+   "cheats": 8,
+   "credits": "QuietBrief6027",
+   "names": [
+    "inf health",
+    "unlimited ammo",
+    "WeaponMelee msToReload 0",
+    "WeaponMelee shootRange 1000",
+    "WeaponMelee isAutomatic",
+    "WeaponBase msBetweenShots 0",
+    "MainPlayer timeLeft 20",
+    "MainPlayer isNotKilleable"
    ]
   }
  ]

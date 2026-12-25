@@ -6,6 +6,15 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "2745FD4AFF073F4E",
+   "version": "2.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Hearts MAX"
+   ]
+  },
+  {
    "id": "15B87FDC1D89954C",
    "version": null,
    "cheats": 3,
@@ -14,15 +23,6 @@
     "Moon Jump",
     "Speed UP",
     "Inf Heart"
-   ]
-  },
-  {
-   "id": "2745FD4AFF073F4E",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Hearts MAX"
    ]
   }
  ]

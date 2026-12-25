@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2C25898AC240E814` | 1.0.4 | 24 | [cheats/2C25898AC240E814.txt](cheats/2C25898AC240E814.txt) |
-| `73C01D12EC628195` | ? | 11 | [cheats/73C01D12EC628195.txt](cheats/73C01D12EC628195.txt) |
-| `7AEABB797C931714` | ? | 2 | [cheats/7AEABB797C931714.txt](cheats/7AEABB797C931714.txt) |
+| `7AEABB797C931714` | 1.0.2 | 2 | [cheats/7AEABB797C931714.txt](cheats/7AEABB797C931714.txt) |
+| `73C01D12EC628195` | 1.0.1 | 11 | [cheats/73C01D12EC628195.txt](cheats/73C01D12EC628195.txt) |
 | `C7A77FDCD50915D8` | ? | 12 | [cheats/C7A77FDCD50915D8.txt](cheats/C7A77FDCD50915D8.txt) |
 
 [← All games](../../README.md)
@@ -44,7 +44,16 @@ Credits: jak172891
 
 </details>
 
-## 73C01D12EC628195
+## 7AEABB797C931714 (v1.0.2)
+
+<details><summary>2 cheats</summary>
+
+- hitanywhere all weapon on
+- hitanywhere all weapon off
+
+</details>
+
+## 73C01D12EC628195 (v1.0.1)
 
 <details><summary>11 cheats</summary>
 
@@ -59,15 +68,6 @@ Credits: jak172891
 - Hero Mode No Expiration
 - \*Crazy Speed Jericoss
 - hitanywhere all weapon
-
-</details>
-
-## 7AEABB797C931714
-
-<details><summary>2 cheats</summary>
-
-- hitanywhere all weapon on
-- hitanywhere all weapon off
 
 </details>
 

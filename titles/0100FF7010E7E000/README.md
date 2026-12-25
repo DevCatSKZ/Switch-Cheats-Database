@@ -4,25 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `89075DA1DE1945C9` | 1.0.1 | 38 | [cheats/89075DA1DE1945C9.txt](cheats/89075DA1DE1945C9.txt) |
 | `4A40B29138017EE8` | ? | 5 | [cheats/4A40B29138017EE8.txt](cheats/4A40B29138017EE8.txt) |
-| `89075DA1DE1945C9` | ? | 38 | [cheats/89075DA1DE1945C9.txt](cheats/89075DA1DE1945C9.txt) |
 | `E0D8FB949ED755BB` | ? | 4 | [cheats/E0D8FB949ED755BB.txt](cheats/E0D8FB949ED755BB.txt) |
 
 [← All games](../../README.md)
 
-## 4A40B29138017EE8
-
-<details><summary>5 cheats</summary>
-
-- Inf HP
-- Inf EN
-- ATK Max
-- DEF Max
-- ETC Max
-
-</details>
-
-## 89075DA1DE1945C9
+## 89075DA1DE1945C9 (v1.0.1)
 
 <details><summary>38 cheats</summary>
 
@@ -64,6 +52,18 @@
 - 5. ZR/←→ Equip/Switch (AMS only)
 - 6. ZR/←→ Equip/Switch (AMS only)
 - Credits: crazy\_p
+
+</details>
+
+## 4A40B29138017EE8
+
+<details><summary>5 cheats</summary>
+
+- Inf HP
+- Inf EN
+- ATK Max
+- DEF Max
+- ETC Max
 
 </details>
 

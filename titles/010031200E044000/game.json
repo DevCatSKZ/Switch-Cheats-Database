@@ -6,6 +6,38 @@
  "regions": "AU/EU/HK/KR/US",
  "builds": [
   {
+   "id": "DB0700010FEE8447",
+   "version": "1.0.4",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Add Cash with minus",
+    "Add Coins with minus"
+   ]
+  },
+  {
+   "id": "04B125635599F349",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Add Cash with minus",
+    "Add Coins with minus",
+    "Add 1000000 Cash with Minus",
+    "Add 5000 K Coins with Minus"
+   ]
+  },
+  {
+   "id": "296658DE5EF59049",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9999 K Coins",
+    "99999999 Cash"
+   ]
+  },
+  {
    "id": "2E9E54A353A61742",
    "version": "1.0.14",
    "cheats": 39,
@@ -53,52 +85,8 @@
    ]
   },
   {
-   "id": "04B125635599F349",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Add Cash with minus",
-    "Add Coins with minus",
-    "Add 1000000 Cash with Minus",
-    "Add 5000 K Coins with Minus"
-   ]
-  },
-  {
-   "id": "13265E4EBA0F0D41",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "9999 K Coins Lionheartwolf",
-    "99999999 Cash"
-   ]
-  },
-  {
-   "id": "296658DE5EF59049",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "9999 K Coins",
-    "99999999 Cash"
-   ]
-  },
-  {
-   "id": "49BFAD179AF06E42",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "1,000,000 Money",
-    "1,000,000 Coins",
-    "1,000,000 Coins V2",
-    "1,000,000 Coins V1"
-   ]
-  },
-  {
    "id": "C3C6A6DC345FE046",
-   "version": null,
+   "version": "1.0.11",
    "cheats": 40,
    "credits": null,
    "names": [
@@ -145,13 +133,25 @@
    ]
   },
   {
-   "id": "DB0700010FEE8447",
-   "version": null,
+   "id": "49BFAD179AF06E42",
+   "version": "1.0.10",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "1,000,000 Money",
+    "1,000,000 Coins",
+    "1,000,000 Coins V2",
+    "1,000,000 Coins V1"
+   ]
+  },
+  {
+   "id": "13265E4EBA0F0D41",
+   "version": "1.0.1",
    "cheats": 2,
    "credits": null,
    "names": [
-    "Add Cash with minus",
-    "Add Coins with minus"
+    "9999 K Coins Lionheartwolf",
+    "99999999 Cash"
    ]
   }
  ]

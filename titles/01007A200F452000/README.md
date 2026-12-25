@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `97364795CC407A15` | ? | 25 | [cheats/97364795CC407A15.txt](cheats/97364795CC407A15.txt) |
+| `97364795CC407A15` | 1.0.2 | 25 | [cheats/97364795CC407A15.txt](cheats/97364795CC407A15.txt) |
 
 [← All games](../../README.md)
 
-## 97364795CC407A15
+## 97364795CC407A15 (v1.0.2)
 
 <details><summary>25 cheats</summary>
 

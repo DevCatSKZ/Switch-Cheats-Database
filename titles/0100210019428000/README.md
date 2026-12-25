@@ -5,13 +5,13 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2C1B5B88D07D8B61` | 1.3.0 | 33 | [cheats/2C1B5B88D07D8B61.txt](cheats/2C1B5B88D07D8B61.txt) |
+| `6E35EE0A24029143` | 1.25.0 | 21 | [cheats/6E35EE0A24029143.txt](cheats/6E35EE0A24029143.txt) |
 | `5E6AEB3C8B159800` | 1.0.4 | 13 | [cheats/5E6AEB3C8B159800.txt](cheats/5E6AEB3C8B159800.txt) |
 | `792772F681BE6F3A` | 1.0.3 | 11 | [cheats/792772F681BE6F3A.txt](cheats/792772F681BE6F3A.txt) |
-| `CAE3A5E7D27670CB` | 1.0.3 | 58 | [cheats/CAE3A5E7D27670CB.txt](cheats/CAE3A5E7D27670CB.txt) |
+| `CAE3A5E7D27670CB` | 1.0.2 | 58 | [cheats/CAE3A5E7D27670CB.txt](cheats/CAE3A5E7D27670CB.txt) |
 | `1DB918AFB40447C8` | ? | 23 | [cheats/1DB918AFB40447C8.txt](cheats/1DB918AFB40447C8.txt) |
 | `28ADAFAE7FADC319` | ? | 53 | [cheats/28ADAFAE7FADC319.txt](cheats/28ADAFAE7FADC319.txt) |
 | `55F27218FA17688A` | ? | 18 | [cheats/55F27218FA17688A.txt](cheats/55F27218FA17688A.txt) |
-| `6E35EE0A24029143` | ? | 21 | [cheats/6E35EE0A24029143.txt](cheats/6E35EE0A24029143.txt) |
 | `BD547CDBCEC87CB2` | ? | 13 | [cheats/BD547CDBCEC87CB2.txt](cheats/BD547CDBCEC87CB2.txt) |
 | `CB97F4585D9B75C5` | ? | 42 | [cheats/CB97F4585D9B75C5.txt](cheats/CB97F4585D9B75C5.txt) |
 | `D914895AADB714B9` | ? | 21 | [cheats/D914895AADB714B9.txt](cheats/D914895AADB714B9.txt) |
@@ -59,6 +59,34 @@
 
 </details>
 
+## 6E35EE0A24029143 (v1.25.0)
+
+<details><summary>21 cheats</summary>
+
+- Master Code/Restore
+- Mechanism trap is neutralized ON
+- Mechanism trap is neutralized OFF
+- Infinite Athra Surges
+- Athra Surges No cooldown time
+- Get Time Crystals x 16
+- The Crystal of Time gets 128 times
+- The Crystal of Time gets 1024 times
+- Arrows Not Decrease
+- Arrow 99
+- The potion is not reduced
+- Automatic block
+- Full screen Items pickup
+- Unlimited Sprint/Dash
+- Infinite jump/Moon Jump
+- Push L(L+L Stick up/down):float move、R:take off、L+B:Moon Jump
+- Can be equipped with all Charm talisman
+- No limit to the number of AMULETS that can be be equipped
+- Free shopping and upgrades
+- Obtain the Little Sargon Skin
+- The power of the arrows from the area of effect is not reduced
+
+</details>
+
 ## 5E6AEB3C8B159800 (v1.0.4)
 
 <details><summary>13 cheats</summary>
@@ -97,7 +125,7 @@
 
 </details>
 
-## CAE3A5E7D27670CB (v1.0.3)
+## CAE3A5E7D27670CB (v1.0.2)
 
 <details><summary>58 cheats</summary>
 
@@ -274,34 +302,6 @@
 - Get the Little Sargon Skin
 - Voidblade Energy Wave Unlimited
 - Ranged fire arrows with no loss of power
-
-</details>
-
-## 6E35EE0A24029143
-
-<details><summary>21 cheats</summary>
-
-- Master Code/Restore
-- Mechanism trap is neutralized ON
-- Mechanism trap is neutralized OFF
-- Infinite Athra Surges
-- Athra Surges No cooldown time
-- Get Time Crystals x 16
-- The Crystal of Time gets 128 times
-- The Crystal of Time gets 1024 times
-- Arrows Not Decrease
-- Arrow 99
-- The potion is not reduced
-- Automatic block
-- Full screen Items pickup
-- Unlimited Sprint/Dash
-- Infinite jump/Moon Jump
-- Push L(L+L Stick up/down):float move、R:take off、L+B:Moon Jump
-- Can be equipped with all Charm talisman
-- No limit to the number of AMULETS that can be be equipped
-- Free shopping and upgrades
-- Obtain the Little Sargon Skin
-- The power of the arrows from the area of effect is not reduced
 
 </details>
 

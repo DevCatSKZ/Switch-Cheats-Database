@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `EB526F5A41621D69` | 1.0.2 | 31 | [cheats/EB526F5A41621D69.txt](cheats/EB526F5A41621D69.txt) |
-| `DC27156B7AB58D31` | ? | 26 | [cheats/DC27156B7AB58D31.txt](cheats/DC27156B7AB58D31.txt) |
+| `DC27156B7AB58D31` | 1.0.1 | 26 | [cheats/DC27156B7AB58D31.txt](cheats/DC27156B7AB58D31.txt) |
 
 [← All games](../../README.md)
 
@@ -49,7 +49,7 @@ Credits: jak172891
 
 </details>
 
-## DC27156B7AB58D31
+## DC27156B7AB58D31 (v1.0.1)
 
 <details><summary>26 cheats</summary>
 

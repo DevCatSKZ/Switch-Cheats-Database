@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `23DE09333E8A3EE2` | ? | 90 | [cheats/23DE09333E8A3EE2.txt](cheats/23DE09333E8A3EE2.txt) |
+| `23DE09333E8A3EE2` | 1.0.2 | 90 | [cheats/23DE09333E8A3EE2.txt](cheats/23DE09333E8A3EE2.txt) |
 
 [← All games](../../README.md)
 
-## 23DE09333E8A3EE2
+## 23DE09333E8A3EE2 (v1.0.2)
 
 <details><summary>90 cheats</summary>
 

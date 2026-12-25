@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `DA3378ADC2ECB844` | ? | 1 | [cheats/DA3378ADC2ECB844.txt](cheats/DA3378ADC2ECB844.txt) |
+| `DA3378ADC2ECB844` | 1.0.4 | 1 | [cheats/DA3378ADC2ECB844.txt](cheats/DA3378ADC2ECB844.txt) |
 
 [← All games](../../README.md)
 
-## DA3378ADC2ECB844
+## DA3378ADC2ECB844 (v1.0.4)
 
 <details><summary>1 cheats</summary>
 

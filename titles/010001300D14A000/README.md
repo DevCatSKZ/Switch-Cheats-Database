@@ -6,8 +6,8 @@
 |---|---|---:|---|
 | `5E85F631BFA6930E` | 1.0.7 | 10 | [cheats/5E85F631BFA6930E.txt](cheats/5E85F631BFA6930E.txt) |
 | `EF5B33316A45337D` | 1.0.5 | 2 | [cheats/EF5B33316A45337D.txt](cheats/EF5B33316A45337D.txt) |
+| `14F313FD9D44962C` | 1.0.1 | 6 | [cheats/14F313FD9D44962C.txt](cheats/14F313FD9D44962C.txt) |
 | `9CF2AF5B7FD156BC` | 1.0.0 | 11 | [cheats/9CF2AF5B7FD156BC.txt](cheats/9CF2AF5B7FD156BC.txt) |
-| `14F313FD9D44962C` | ? | 6 | [cheats/14F313FD9D44962C.txt](cheats/14F313FD9D44962C.txt) |
 
 [← All games](../../README.md)
 
@@ -37,6 +37,19 @@
 
 </details>
 
+## 14F313FD9D44962C (v1.0.1)
+
+<details><summary>6 cheats</summary>
+
+- 99999 money
+- inf hp
+- xp+
+- level 9999
+- xp+
+- xp+
+
+</details>
+
 ## 9CF2AF5B7FD156BC (v1.0.0)
 
 <details><summary>11 cheats</summary>
@@ -52,18 +65,5 @@
 - Castle Crashers SetMember hook (needed by the cheats below)
 - EXP x10
 - Max stats (strength, magic, defense, agility 25)
-
-</details>
-
-## 14F313FD9D44962C
-
-<details><summary>6 cheats</summary>
-
-- 99999 money
-- inf hp
-- xp+
-- level 9999
-- xp+
-- xp+
 
 </details>

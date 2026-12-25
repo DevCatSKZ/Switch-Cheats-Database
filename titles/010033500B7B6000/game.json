@@ -34,6 +34,17 @@
    ]
   },
   {
+   "id": "207231A04B2F3744",
+   "version": "1.0.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "inf durability",
+    "inf stamina",
+    "inf health - 1hit kill"
+   ]
+  },
+  {
    "id": "1CC75C05B5C0CB40",
    "version": null,
    "cheats": 3,
@@ -41,17 +52,6 @@
    "names": [
     "inf stamina",
     "inf durability",
-    "inf health - 1hit kill"
-   ]
-  },
-  {
-   "id": "207231A04B2F3744",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "inf durability",
-    "inf stamina",
     "inf health - 1hit kill"
    ]
   }

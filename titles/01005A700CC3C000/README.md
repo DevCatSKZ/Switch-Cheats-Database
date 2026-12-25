@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `527A6996351DF24F` | ? | 5 | [cheats/527A6996351DF24F.txt](cheats/527A6996351DF24F.txt) |
+| `527A6996351DF24F` | 1.0.2 | 5 | [cheats/527A6996351DF24F.txt](cheats/527A6996351DF24F.txt) |
 
 [← All games](../../README.md)
 
-## 527A6996351DF24F
+## 527A6996351DF24F (v1.0.2)
 
 <details><summary>5 cheats</summary>
 

@@ -48,7 +48,7 @@
   },
   {
    "id": "289DF01EEAB3174F",
-   "version": null,
+   "version": "1.0.4",
    "cheats": 14,
    "credits": null,
    "names": [
@@ -66,6 +66,18 @@
     "Instant Kill (off)",
     "07# No Hurt by spikes",
     "No Hurt by spikes (off)"
+   ]
+  },
+  {
+   "id": "8A4D312D4F3D8A47",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Unlock Mea Culpa",
+    "refill fervor cost no life/tears",
+    "refill fervor give some life/tears",
+    "Invulnerable"
    ]
   },
   {
@@ -98,18 +110,6 @@
     "Refresh Fervor Cost No Life/Tears",
     "Unlock a Skill Gives Tears",
     "Unlock Mea Culpa Level for free"
-   ]
-  },
-  {
-   "id": "8A4D312D4F3D8A47",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Unlock Mea Culpa",
-    "refill fervor cost no life/tears",
-    "refill fervor give some life/tears",
-    "Invulnerable"
    ]
   }
  ]

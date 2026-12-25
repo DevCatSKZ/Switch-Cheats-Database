@@ -26,25 +26,8 @@
    ]
   },
   {
-   "id": "10BE30FEAD5AD443",
-   "version": null,
-   "cheats": 9,
-   "credits": null,
-   "names": [
-    "MasterCode",
-    "Inf Money",
-    "Inf Energy",
-    "Inf Items",
-    "Tool do not brake",
-    "Instant Working",
-    "Instant Crafting",
-    "Instant Progress",
-    "MasterCode"
-   ]
-  },
-  {
    "id": "35577FD32A942E48",
-   "version": null,
+   "version": "1.0.0.4631",
    "cheats": 11,
    "credits": null,
    "names": [
@@ -59,6 +42,23 @@
     "Instant finish action",
     "Unfair Trading (Not Suggest)",
     "Can Sleep (Save) even not Tired"
+   ]
+  },
+  {
+   "id": "10BE30FEAD5AD443",
+   "version": "1.0.0.4625",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "MasterCode",
+    "Inf Money",
+    "Inf Energy",
+    "Inf Items",
+    "Tool do not brake",
+    "Instant Working",
+    "Instant Crafting",
+    "Instant Progress",
+    "MasterCode"
    ]
   }
  ]

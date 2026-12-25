@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `A9E99D1CFFC554C7` | 1.0.5 | 10 | [cheats/A9E99D1CFFC554C7.txt](cheats/A9E99D1CFFC554C7.txt) |
-| `18894B1DA8CCF481` | ? | 7 | [cheats/18894B1DA8CCF481.txt](cheats/18894B1DA8CCF481.txt) |
+| `18894B1DA8CCF481` | 1.0.1 | 7 | [cheats/18894B1DA8CCF481.txt](cheats/18894B1DA8CCF481.txt) |
 
 [← All games](../../README.md)
 
@@ -26,7 +26,7 @@
 
 </details>
 
-## 18894B1DA8CCF481
+## 18894B1DA8CCF481 (v1.0.1)
 
 <details><summary>7 cheats</summary>
 

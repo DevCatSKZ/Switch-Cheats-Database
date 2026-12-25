@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C32B29CB5FBA96D9` | 1.0.2 | 29 | [cheats/C32B29CB5FBA96D9.txt](cheats/C32B29CB5FBA96D9.txt) |
-| `45F10C499223A9E4` | ? | 12 | [cheats/45F10C499223A9E4.txt](cheats/45F10C499223A9E4.txt) |
+| `45F10C499223A9E4` | 1.0.1 | 12 | [cheats/45F10C499223A9E4.txt](cheats/45F10C499223A9E4.txt) |
 
 [← All games](../../README.md)
 
@@ -45,7 +45,7 @@
 
 </details>
 
-## 45F10C499223A9E4
+## 45F10C499223A9E4 (v1.0.1)
 
 <details><summary>12 cheats</summary>
 

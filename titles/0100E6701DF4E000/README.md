@@ -4,15 +4,29 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `F3C5A9EAA1F61CD1` | 1.9.0 | 10 | [cheats/F3C5A9EAA1F61CD1.txt](cheats/F3C5A9EAA1F61CD1.txt) |
 | `F525CE3D32CD4FF5` | 1.9.0 | 7 | [cheats/F525CE3D32CD4FF5.txt](cheats/F525CE3D32CD4FF5.txt) |
+| `F3C5A9EAA1F61CD1` | 1.7.0 | 10 | [cheats/F3C5A9EAA1F61CD1.txt](cheats/F3C5A9EAA1F61CD1.txt) |
 | `D72DA24A818D1CE6` | 1.1.0 | 10 | [cheats/D72DA24A818D1CE6.txt](cheats/D72DA24A818D1CE6.txt) |
 | `020CD61089824F24` | ? | 10 | [cheats/020CD61089824F24.txt](cheats/020CD61089824F24.txt) |
 | `98D9833DBEDF6C63` | ? | 10 | [cheats/98D9833DBEDF6C63.txt](cheats/98D9833DBEDF6C63.txt) |
 
 [← All games](../../README.md)
 
-## F3C5A9EAA1F61CD1 (v1.9.0)
+## F525CE3D32CD4FF5 (v1.9.0)
+
+<details><summary>7 cheats</summary>
+
+- hp full and ohk
+- no ohk mod
+- exp x16
+- charged
+- gold 10k
+- feather 9
+- Off enable
+
+</details>
+
+## F3C5A9EAA1F61CD1 (v1.7.0)
 
 <details><summary>10 cheats</summary>
 
@@ -26,20 +40,6 @@
 - interesting address
 - exp
 - end
-
-</details>
-
-## F525CE3D32CD4FF5 (v1.9.0)
-
-<details><summary>7 cheats</summary>
-
-- hp full and ohk
-- no ohk mod
-- exp x16
-- charged
-- gold 10k
-- feather 9
-- Off enable
 
 </details>
 

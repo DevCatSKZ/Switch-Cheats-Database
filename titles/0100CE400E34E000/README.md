@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D01CBD41CAA0D840` | ? | 4 | [cheats/D01CBD41CAA0D840.txt](cheats/D01CBD41CAA0D840.txt) |
+| `D01CBD41CAA0D840` | 1.0.1 | 4 | [cheats/D01CBD41CAA0D840.txt](cheats/D01CBD41CAA0D840.txt) |
 
 [← All games](../../README.md)
 
-## D01CBD41CAA0D840
+## D01CBD41CAA0D840 (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

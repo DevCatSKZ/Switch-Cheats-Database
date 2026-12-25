@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A8CB9F8EBBFB0D4E` | ? | 2 | [cheats/A8CB9F8EBBFB0D4E.txt](cheats/A8CB9F8EBBFB0D4E.txt) |
+| `A8CB9F8EBBFB0D4E` | 1.2.0 | 2 | [cheats/A8CB9F8EBBFB0D4E.txt](cheats/A8CB9F8EBBFB0D4E.txt) |
 
 [← All games](../../README.md)
 
-## A8CB9F8EBBFB0D4E
+## A8CB9F8EBBFB0D4E (v1.2.0)
 
 <details><summary>2 cheats</summary>
 

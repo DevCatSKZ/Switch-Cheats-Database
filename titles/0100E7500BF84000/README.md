@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `EC34FB71507C2B42` | ? | 9 | [cheats/EC34FB71507C2B42.txt](cheats/EC34FB71507C2B42.txt) |
+| `EC34FB71507C2B42` | 1.0.0 | 9 | [cheats/EC34FB71507C2B42.txt](cheats/EC34FB71507C2B42.txt) |
 
 [← All games](../../README.md)
 
-## EC34FB71507C2B42
+## EC34FB71507C2B42 (v1.0.0)
 
 <details><summary>9 cheats</summary>
 

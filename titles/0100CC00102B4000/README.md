@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `8AFCBE6A930CD42E` | 1.0.3 | 109 | [cheats/8AFCBE6A930CD42E.txt](cheats/8AFCBE6A930CD42E.txt) |
-| `93A4BFB86BCA2C3D` | ? | 13 | [cheats/93A4BFB86BCA2C3D.txt](cheats/93A4BFB86BCA2C3D.txt) |
+| `93A4BFB86BCA2C3D` | 1.0.2 | 13 | [cheats/93A4BFB86BCA2C3D.txt](cheats/93A4BFB86BCA2C3D.txt) |
 
 [← All games](../../README.md)
 
@@ -125,7 +125,7 @@
 
 </details>
 
-## 93A4BFB86BCA2C3D
+## 93A4BFB86BCA2C3D (v1.0.2)
 
 <details><summary>13 cheats</summary>
 

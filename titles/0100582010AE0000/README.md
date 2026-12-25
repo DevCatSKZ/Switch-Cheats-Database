@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `B3967105033ACC08` | 1.3.0 | 19 | [cheats/B3967105033ACC08.txt](cheats/B3967105033ACC08.txt) |
+| `1D2022D0D6EDCD29` | 1.1.0 | 11 | [cheats/1D2022D0D6EDCD29.txt](cheats/1D2022D0D6EDCD29.txt) |
 | `06A2A4A3D5FF4D7C` | ? | 11 | [cheats/06A2A4A3D5FF4D7C.txt](cheats/06A2A4A3D5FF4D7C.txt) |
-| `1D2022D0D6EDCD29` | ? | 11 | [cheats/1D2022D0D6EDCD29.txt](cheats/1D2022D0D6EDCD29.txt) |
 | `CBB843DE5DB3E533` | ? | 10 | [cheats/CBB843DE5DB3E533.txt](cheats/CBB843DE5DB3E533.txt) |
 
 [← All games](../../README.md)
@@ -37,7 +37,7 @@
 
 </details>
 
-## 06A2A4A3D5FF4D7C
+## 1D2022D0D6EDCD29 (v1.1.0)
 
 <details><summary>11 cheats</summary>
 
@@ -55,7 +55,7 @@
 
 </details>
 
-## 1D2022D0D6EDCD29
+## 06A2A4A3D5FF4D7C
 
 <details><summary>11 cheats</summary>
 

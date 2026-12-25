@@ -6,9 +6,9 @@
 |---|---|---:|---|
 | `44D207EA6428E3F1` | 1.0.4 | 105 | [cheats/44D207EA6428E3F1.txt](cheats/44D207EA6428E3F1.txt) |
 | `114D4499AB558921` | 1.0.3 | 90 | [cheats/114D4499AB558921.txt](cheats/114D4499AB558921.txt) |
+| `0F01D505966DABF6` | 1.0.2 | 407 | [cheats/0F01D505966DABF6.txt](cheats/0F01D505966DABF6.txt) |
 | `6601A8A72426A5CD` | 1.0.1 | 414 | [cheats/6601A8A72426A5CD.txt](cheats/6601A8A72426A5CD.txt) |
 | `C1389EE7FD1F1AE5` | 1.0.0 | 5 | [cheats/C1389EE7FD1F1AE5.txt](cheats/C1389EE7FD1F1AE5.txt) |
-| `0F01D505966DABF6` | ? | 407 | [cheats/0F01D505966DABF6.txt](cheats/0F01D505966DABF6.txt) |
 
 [← All games](../../README.md)
 
@@ -222,6 +222,422 @@ Credits: judah
 - MAX GFX QUALITY
 - MIN GFX QUALITY
 - DEFAULT GFX QUALITY
+
+</details>
+
+## 0F01D505966DABF6 (v1.0.2)
+
+Credits: khuong
+
+<details><summary>407 cheats</summary>
+
+- Restore Code (Use after unchecking any cheats below)
+- \#01a 60 FPS ★
+- \#01b 30 FPS
+- \#02. Movement Speed 2x (Hold ZR)
+- \#03. Invincible to Player
+- \#04. 5x Attack Damage to Foes
+- \#05. One-Hit-Kill
+- \#06. Money and Items 5x increase and not decrease
+- \#07. SP 5x increase and not decrease
+- \#08. MP 5x increase and not decrease
+- \#09. AP 5x increase and not decrease
+- \#10. EXP 5x increase
+- \#11. Unlock DMW charaters
+- \#12. DMW charaters Max Break Reach
+- \#13. Max Buster Sword Proficiency
+- 60 FPS
+- Default 30 FPS
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Default Upscale Quality Type-2
+- Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Default Enable Dynamic Resolution
+- Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Handheld RRS 66.66% (480p)
+- Default Handheld RRS 75% (540p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Default Docked RRS 100% (720p)
+- Docked RRS 112.5% (812p)
+- Docked RRS 125% (900p)
+- Docked RRS 150% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- Vignette OFF
+- Default Vignette ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Foggy Scene OFF
+- Default Foggy Scene ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Default Film Grain OFF
+- Film Grain ON
+- Default CHROM AB OFF
+- CHROM AB ON
+- Default Lens Flare OFF
+- Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- AA OFF
+- AA Very Low (Faster FXAA)
+- AA Low (FXAA)
+- Default AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- SSA0 OFF
+- SSA0 x0.5
+- Default SSA0 x0.8
+- SSA0 x1
+- SSA0 x2
+- Bloom OFF
+- Bloom Very Low
+- Bloom Low
+- Bloom Medium
+- Bloom High
+- Default Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+- \#01. Max Gil (On Get/Spend)
+- \#02. God Mode & Ignore Hits
+- \#03. Inf. HP (In Battle)
+- \#04. Inf. MP (In Battle)
+- \#05. Inf. AP (In Battle)
+- \#06. Inf. SP (In Battle)
+- \#07. D.M.V State Always Heavenly
+- \#08. Barrier (In Battle)
+- \#09. Magic Barrier (In Battle)
+- \#10. Regen (In Battle)
+- \#11. Endure (In Battle)
+- \#12. Null Physical Damage (In Battle)
+- \#13. Null Magical Damage (In Battle)
+- \#14. Invincible (In Battle)
+- \#15. 100% Critical Hits (In Battle)
+- \#16. No MP Cost (In Battle)
+- \#17. No AP Cost (In Battle)
+- \#18a Fire Elemental Attack (In Battle)
+- \#18b Ice Elemental Attack (In Battle)
+- \#18c Thunder Elemental Attack (In Battle)
+- \#18d Omni-Elemental Attack (In Battle)
+- \#19a Absorb Fire Damage (In Battle)
+- \#19b Absorb Ice Damage (In Battle)
+- \#19c Absorb Thunder Damage (In Battle)
+- \#19d Absorb Elemental Damage (In Battle)
+- \#20a Null Fire Damage (In Battle)
+- \#20b Null Ice Damage (In Battle)
+- \#20c Null Thunder Damage (In Battle)
+- \#20d Null Elemental Damage (In Battle)
+- \#21a Half Fire Damage (In Battle)
+- \#21b Half Ice Damage (In Battle)
+- \#21c Half Thunder Damage (In Battle)
+- \#21d Half Elemental Damage (In Battle)
+- \#22. Death Strike (100% Chance) (In Battle)
+- \#23. Poison Strike (100% Chance) (In Battle)
+- \#24. Silence Strike (100% Chance) (In Battle)
+- \#25. Stun Strike (100% Chance) (In Battle)
+- \#26. Stop Strike (100% Chance) (In Battle)
+- \#27. Death Ward (In Battle)
+- \#28. Poison Ward (In Battle)
+- \#29. Silence Ward (In Battle)
+- \#30. Curse Ward (In Battle)
+- \#31. Stun Ward (In Battle)
+- \#32. Stop Ward (In Battle)
+- \#33. Libra (See Target's HP & MP) (In Battle)
+- \#34. Triple Limits (In Battle)
+- \#35. Auto Potion (In Battle)
+- \#36. Counterattack (In Battle)
+- \#37. Break Damage Limit (In Battle)
+- \#38. Break HP Limit (In Battle)
+- \#39. Break MP Limit (In Battle)
+- \#40. Break AP Limit (In Battle)
+- \#41. Double Gil Dropped (In Battle)
+- \#42. Double Items Dropped (In Battle)
+- \#43. Rare-Item Drop Only (In Battle)
+- \#44. Always Steal (In Battle)
+- \#45. Choose Mission Anywhere
+- \#46. Unlock All Missions
+- \#47. Complete All Missions ★
+- \#48. Max Materia Level (Open Equip Materia)
+- \#49a Shinra Shop Override - Unlock Shop Set
+- \#49b Shinra Shop Override - Materia Set 1
+- \#49c Shinra Shop Override - Materia Set 2
+- \#49d Shinra Shop Override - Materia Set 3
+- \#49e Shinra Shop Override - Materia Set 4
+- \#49f Shinra Shop Override - Materia Set 5
+- \#49g Shinra Shop Override - Materia Set 6
+- \#49h Shinra Shop Override - Materia Set 7
+- \#49i Shinra Shop Override - Materia Set 8
+- \#49j Shinra Shop Override - Materia Set 9
+- \#50. Sephiroth Emotion Max
+- \#51. Angeal Emotion Max
+- \#52. Tseng Emotion Max
+- \#53. Cloud Emotion Max
+- \#54. Aerith Emotion Max
+- \#55. Cissnei Emotion Max
+- \#56. Genesis Emotion Max
+- \#57. Ifrit Emotion Max
+- \#58. Bahamut Emotion Max
+- \#59. Bahamut Fury Emotion Max
+- \#60. Odin Emotion Max
+- \#61. Pheonix Emotion Max
+- \#62. Chocobo Emotion Max
+- \#63. Cactus Emotion Max
+- \#64. Tonberry Emotion Max
+- \#65. Cait Sith Emotion Max
+- \#66. Moogle Emotion Max
+- \#67. Magic Pot Emotion Max
+- \#68a 60 FPS ★
+- \#68b 30 FPS
+- \#07. Libra (See Target's HP & MP) (In Battle)
+- \#08. D.M.V State Always Heavenly
+- \#09. Barrier (In Battle)
+- \#10. Magic Barrier (In Battle)
+- \#11. Regen (In Battle)
+- \#12. Endure (In Battle)
+- \#13. Null Physical Damage (In Battle)
+- \#14. Null Magical Damage (In Battle)
+- \#15. Invincible (In Battle)
+- \#16. 100% Critical Hits (In Battle)
+- \#17. No MP Cost (In Battle)
+- \#18. No AP Cost (In Battle)
+- \#19a Fire Elemental Attack (In Battle)
+- \#19b Ice Elemental Attack (In Battle)
+- \#19c Thunder Elemental Attack (In Battle)
+- \#19d Omni-Elemental Attack (In Battle)
+- \#20a Absorb Fire Damage (In Battle)
+- \#20b Absorb Ice Damage (In Battle)
+- \#20c Absorb Thunder Damage (In Battle)
+- \#20d Absorb Elemental Damage (In Battle)
+- \#21a Null Fire Damage (In Battle)
+- \#21b Null Ice Damage (In Battle)
+- \#21c Null Thunder Damage (In Battle)
+- \#21d Null Elemental Damage (In Battle)
+- \#22a Half Fire Damage (In Battle)
+- \#22b Half Ice Damage (In Battle)
+- \#22c Half Thunder Damage (In Battle)
+- \#22d Half Elemental Damage (In Battle)
+- \#23. Death Strike (100% Chance) (In Battle)
+- \#24. Poison Strike (100% Chance) (In Battle)
+- \#25. Silence Strike (100% Chance) (In Battle)
+- \#26. Stun Strike (100% Chance) (In Battle)
+- \#27. Stop Strike (100% Chance) (In Battle)
+- \#28. Death Ward (In Battle)
+- \#29. Poison Ward (In Battle)
+- \#30. Silence Ward (In Battle)
+- \#31. Curse Ward (In Battle)
+- \#32. Stun Ward (In Battle)
+- \#33. Stop Ward (In Battle)
+- \#07. Allowed to Equip 6 Materia
+- \#08. Enable Materia Fusion Option
+- \#09. Enable Mission Menu Anywhere
+- \#10. Libra (See Target's HP & MP) (In Battle)
+- \#11. D.M.V State Always Heavenly
+- \#12. Barrier (In Battle)
+- \#13. Magic Barrier (In Battle)
+- \#14. Regen (In Battle)
+- \#15. Endure (In Battle)
+- \#16. Null Physical Damage (In Battle)
+- \#17. Null Magical Damage (In Battle)
+- \#18. Invincible (In Battle)
+- \#19. 100% Critical Hits (In Battle)
+- \#20. No MP Cost (In Battle)
+- \#21. No AP Cost (In Battle)
+- \#22a Fire Elemental Attack (In Battle)
+- \#22b Ice Elemental Attack (In Battle)
+- \#22c Thunder Elemental Attack (In Battle)
+- \#22d Omni-Elemental Attack (In Battle)
+- \#23a Absorb Fire Damage (In Battle)
+- \#23b Absorb Ice Damage (In Battle)
+- \#23c Absorb Thunder Damage (In Battle)
+- \#23d Absorb Elemental Damage (In Battle)
+- \#24a Null Fire Damage (In Battle)
+- \#24b Null Ice Damage (In Battle)
+- \#24c Null Thunder Damage (In Battle)
+- \#24d Null Elemental Damage (In Battle)
+- \#25a Half Fire Damage (In Battle)
+- \#25b Half Ice Damage (In Battle)
+- \#25c Half Thunder Damage (In Battle)
+- \#25d Half Elemental Damage (In Battle)
+- \#26. Death Strike (100% Chance) (In Battle)
+- \#27. Poison Strike (100% Chance) (In Battle)
+- \#28. Silence Strike (100% Chance) (In Battle)
+- \#29. Stun Strike (100% Chance) (In Battle)
+- \#30. Stop Strike (100% Chance) (In Battle)
+- \#31. Death Ward (In Battle)
+- \#32. Poison Ward (In Battle)
+- \#33. Silence Ward (In Battle)
+- \#34. Curse Ward (In Battle)
+- \#35. Stun Ward (In Battle)
+- \#36. Stop Ward (In Battle)
+- \#37. Triple Limits (In Battle)
+- \#38. Auto Potion (In Battle)
+- \#39. Counterattack (In Battle)
+- \#40. Break Damage Limit (In Battle)
+- \#41. Break HP Limit (In Battle)
+- \#42. Break MP Limit (In Battle)
+- \#43. Break AP Limit (In Battle)
+- \#44. Double Gil Dropped (In Battle)
+- \#45. Double Items Dropped (In Battle)
+- \#46. Rare-Item Drop Only (In Battle)
+- \#47. Always Steal (In Battle)
+- \#48. Unlock All Missions
+- \#49. Complete All Missions ★
+- \#50. Max Materia Level (Open Equip Materia)
+- \#51a Shinra Shop Override - Unlock Shop Set
+- \#51b Shinra Shop Override - Materia Set 1
+- \#51c Shinra Shop Override - Materia Set 2
+- \#51d Shinra Shop Override - Materia Set 3
+- \#51e Shinra Shop Override - Materia Set 4
+- \#51f Shinra Shop Override - Materia Set 5
+- \#51g Shinra Shop Override - Materia Set 6
+- \#51h Shinra Shop Override - Materia Set 7
+- \#51i Shinra Shop Override - Materia Set 8
+- \#51j Shinra Shop Override - Materia Set 9
+- \#52. Sephiroth Emotion Max
+- \#53. Angeal Emotion Max
+- \#54. Tseng Emotion Max
+- \#55. Cloud Emotion Max
+- \#56. Aerith Emotion Max
+- \#57. Cissnei Emotion Max
+- \#58. Genesis Emotion Max
+- \#59. Ifrit Emotion Max
+- \#60. Bahamut Emotion Max
+- \#61. Bahamut Fury Emotion Max
+- \#62. Odin Emotion Max
+- \#63. Pheonix Emotion Max
+- \#64. Chocobo Emotion Max
+- \#65. Cactus Emotion Max
+- \#66. Tonberry Emotion Max
+- \#67. Cait Sith Emotion Max
+- \#68. Moogle Emotion Max
+- \#69. Magic Pot Emotion Max
+- \#70a 60 FPS ★
+- \#70b 30 FPS
+- \#07. Materia Equip Max Slots
+- \#08. Accessories Equip Max Slots
+- \#09. Enable Materia Fusion Option
+- \#10. Enable Mission Menu Anywhere
+- \#11. Libra (See Target's HP & MP) (In Battle)
+- \#12. D.M.V State Always Heavenly
+- \#13. Barrier (In Battle)
+- \#14. Magic Barrier (In Battle)
+- \#15. Regen (In Battle)
+- \#16. Endure (In Battle)
+- \#17. Null Physical Damage (In Battle)
+- \#18. Null Magical Damage (In Battle)
+- \#19. Invincible (In Battle)
+- \#20. 100% Critical Hits (In Battle)
+- \#21. No MP Cost (In Battle)
+- \#22. No AP Cost (In Battle)
+- \#23a Fire Elemental Attack (In Battle)
+- \#23b Ice Elemental Attack (In Battle)
+- \#23c Thunder Elemental Attack (In Battle)
+- \#23d Omni-Elemental Attack (In Battle)
+- \#24a Absorb Fire Damage (In Battle)
+- \#24b Absorb Ice Damage (In Battle)
+- \#24c Absorb Thunder Damage (In Battle)
+- \#24d Absorb Elemental Damage (In Battle)
+- \#25a Null Fire Damage (In Battle)
+- \#25b Null Ice Damage (In Battle)
+- \#25c Null Thunder Damage (In Battle)
+- \#25d Null Elemental Damage (In Battle)
+- \#26a Half Fire Damage (In Battle)
+- \#26b Half Ice Damage (In Battle)
+- \#26c Half Thunder Damage (In Battle)
+- \#26d Half Elemental Damage (In Battle)
+- \#27. Death Strike (100% Chance) (In Battle)
+- \#28. Poison Strike (100% Chance) (In Battle)
+- \#29. Silence Strike (100% Chance) (In Battle)
+- \#30. Stun Strike (100% Chance) (In Battle)
+- \#31. Stop Strike (100% Chance) (In Battle)
+- \#32. Death Ward (In Battle)
+- \#33. Poison Ward (In Battle)
+- \#34. Silence Ward (In Battle)
+- \#35. Curse Ward (In Battle)
+- \#36. Stun Ward (In Battle)
+- \#37. Stop Ward (In Battle)
+- \#38. Triple Limits (In Battle)
+- \#39. Auto Potion (In Battle)
+- \#40. Counterattack (In Battle)
+- \#41. Break Damage Limit (In Battle)
+- \#42. Break HP Limit (In Battle)
+- \#43. Break MP Limit (In Battle)
+- \#44. Break AP Limit (In Battle)
+- \#45. Double Gil Dropped (In Battle)
+- \#46. Double Items Dropped (In Battle)
+- \#47. Rare-Item Drop Only (In Battle)
+- \#48. Always Steal (In Battle)
+- \#49. Unlock All Missions
+- \#50. Complete All Missions ★
+- \#51. Max Materia Level (Open Equip Materia)
+- \#52a Shinra Shop Override - Unlock Shop Set
+- \#52b Shinra Shop Override - Materia Set 1
+- \#52c Shinra Shop Override - Materia Set 2
+- \#52d Shinra Shop Override - Materia Set 3
+- \#52e Shinra Shop Override - Materia Set 4
+- \#52f Shinra Shop Override - Materia Set 5
+- \#52g Shinra Shop Override - Materia Set 6
+- \#52h Shinra Shop Override - Materia Set 7
+- \#52i Shinra Shop Override - Materia Set 8
+- \#52j Shinra Shop Override - Materia Set 9
+- \#53. Sephiroth Emotion Max
+- \#54. Angeal Emotion Max
+- \#55. Tseng Emotion Max
+- \#56. Cloud Emotion Max
+- \#57. Aerith Emotion Max
+- \#58. Cissnei Emotion Max
+- \#59. Genesis Emotion Max
+- \#60. Ifrit Emotion Max
+- \#61. Bahamut Emotion Max
+- \#62. Bahamut Fury Emotion Max
+- \#63. Odin Emotion Max
+- \#64. Pheonix Emotion Max
+- \#65. Chocobo Emotion Max
+- \#66. Cactus Emotion Max
+- \#67. Tonberry Emotion Max
+- \#68. Cait Sith Emotion Max
+- \#69. Moogle Emotion Max
+- \#70. Magic Pot Emotion Max
+- \#71a 60 FPS ★
+- \#71b 30 FPS
 
 </details>
 
@@ -657,421 +1073,5 @@ Credits: khuong
 - View item to have 99
 - off
 - no ohk
-
-</details>
-
-## 0F01D505966DABF6
-
-Credits: khuong
-
-<details><summary>407 cheats</summary>
-
-- Restore Code (Use after unchecking any cheats below)
-- \#01a 60 FPS ★
-- \#01b 30 FPS
-- \#02. Movement Speed 2x (Hold ZR)
-- \#03. Invincible to Player
-- \#04. 5x Attack Damage to Foes
-- \#05. One-Hit-Kill
-- \#06. Money and Items 5x increase and not decrease
-- \#07. SP 5x increase and not decrease
-- \#08. MP 5x increase and not decrease
-- \#09. AP 5x increase and not decrease
-- \#10. EXP 5x increase
-- \#11. Unlock DMW charaters
-- \#12. DMW charaters Max Break Reach
-- \#13. Max Buster Sword Proficiency
-- 60 FPS
-- Default 30 FPS
-- Upscale Quality Type-0
-- Upscale Quality Type-1
-- Default Upscale Quality Type-2
-- Upscale Quality Type-3
-- Upscale Quality Type-4
-- Upscale Quality Type-5
-- Default Enable Dynamic Resolution
-- Disable Dynamic Resolution
-- Handheld RRS 50% (360p)
-- Handheld RRS 66.66% (480p)
-- Default Handheld RRS 75% (540p)
-- Handheld RRS 85% (612p)
-- Handheld RRS 100% (720p)
-- Default Docked RRS 100% (720p)
-- Docked RRS 112.5% (812p)
-- Docked RRS 125% (900p)
-- Docked RRS 150% (1080p)
-- Default Image Sharpening OFF
-- Image Sharpening ON
-- Vignette OFF
-- Default Vignette ON
-- Distortion Effects OFF
-- Default Distortion Effects ON
-- Foggy Scene OFF
-- Default Foggy Scene ON
-- Default Motion Blur OFF
-- Motion Blur ON
-- Default Film Grain OFF
-- Film Grain ON
-- Default CHROM AB OFF
-- CHROM AB ON
-- Default Lens Flare OFF
-- Lens Flare ON
-- Sky Lighting Quality OFF
-- Default Sky Lighting Quality ON
-- Adaptive Exposure OFF
-- Adaptive Exposure Low
-- Default Adaptive Exposure Normal
-- Adaptive Exposure High
-- View Distance Scale x0.5
-- Default View Distance Scale x1
-- View Distance Scale x1.5
-- View Distance Scale x2
-- DOF OFF
-- Default DOF low
-- DOF High
-- DOF Very High
-- DOF Extreme
-- Default Anisotropic Filtering x1
-- Anisotropic Filtering x2
-- Anisotropic Filtering x4
-- Anisotropic Filtering x8
-- Anisotropic Filtering x16
-- MSAA OFF
-- MSAA 2x
-- Default MSAA 4x
-- MSAA 8x
-- AA OFF
-- AA Very Low (Faster FXAA)
-- AA Low (FXAA)
-- Default AA Medium (Faster TAA)
-- AA High (Default TAA)
-- AA Very High
-- AA Max
-- Shadow OFF
-- Shadow Low (Unfiltered)
-- Shadow Low
-- Default Shadow Medium
-- Shadow High
-- Shadow Max
-- Shadow Distance x0.5
-- Default Shadow Distance x1
-- Shadow Distance x1.5
-- Shadow Distance x2
-- SSA0 OFF
-- SSA0 x0.5
-- Default SSA0 x0.8
-- SSA0 x1
-- SSA0 x2
-- Bloom OFF
-- Bloom Very Low
-- Bloom Low
-- Bloom Medium
-- Bloom High
-- Default Bloom Very High
-- MAX GFX QUALITY
-- MIN GFX QUALITY
-- DEFAULT GFX QUALITY
-- \#01. Max Gil (On Get/Spend)
-- \#02. God Mode & Ignore Hits
-- \#03. Inf. HP (In Battle)
-- \#04. Inf. MP (In Battle)
-- \#05. Inf. AP (In Battle)
-- \#06. Inf. SP (In Battle)
-- \#07. D.M.V State Always Heavenly
-- \#08. Barrier (In Battle)
-- \#09. Magic Barrier (In Battle)
-- \#10. Regen (In Battle)
-- \#11. Endure (In Battle)
-- \#12. Null Physical Damage (In Battle)
-- \#13. Null Magical Damage (In Battle)
-- \#14. Invincible (In Battle)
-- \#15. 100% Critical Hits (In Battle)
-- \#16. No MP Cost (In Battle)
-- \#17. No AP Cost (In Battle)
-- \#18a Fire Elemental Attack (In Battle)
-- \#18b Ice Elemental Attack (In Battle)
-- \#18c Thunder Elemental Attack (In Battle)
-- \#18d Omni-Elemental Attack (In Battle)
-- \#19a Absorb Fire Damage (In Battle)
-- \#19b Absorb Ice Damage (In Battle)
-- \#19c Absorb Thunder Damage (In Battle)
-- \#19d Absorb Elemental Damage (In Battle)
-- \#20a Null Fire Damage (In Battle)
-- \#20b Null Ice Damage (In Battle)
-- \#20c Null Thunder Damage (In Battle)
-- \#20d Null Elemental Damage (In Battle)
-- \#21a Half Fire Damage (In Battle)
-- \#21b Half Ice Damage (In Battle)
-- \#21c Half Thunder Damage (In Battle)
-- \#21d Half Elemental Damage (In Battle)
-- \#22. Death Strike (100% Chance) (In Battle)
-- \#23. Poison Strike (100% Chance) (In Battle)
-- \#24. Silence Strike (100% Chance) (In Battle)
-- \#25. Stun Strike (100% Chance) (In Battle)
-- \#26. Stop Strike (100% Chance) (In Battle)
-- \#27. Death Ward (In Battle)
-- \#28. Poison Ward (In Battle)
-- \#29. Silence Ward (In Battle)
-- \#30. Curse Ward (In Battle)
-- \#31. Stun Ward (In Battle)
-- \#32. Stop Ward (In Battle)
-- \#33. Libra (See Target's HP & MP) (In Battle)
-- \#34. Triple Limits (In Battle)
-- \#35. Auto Potion (In Battle)
-- \#36. Counterattack (In Battle)
-- \#37. Break Damage Limit (In Battle)
-- \#38. Break HP Limit (In Battle)
-- \#39. Break MP Limit (In Battle)
-- \#40. Break AP Limit (In Battle)
-- \#41. Double Gil Dropped (In Battle)
-- \#42. Double Items Dropped (In Battle)
-- \#43. Rare-Item Drop Only (In Battle)
-- \#44. Always Steal (In Battle)
-- \#45. Choose Mission Anywhere
-- \#46. Unlock All Missions
-- \#47. Complete All Missions ★
-- \#48. Max Materia Level (Open Equip Materia)
-- \#49a Shinra Shop Override - Unlock Shop Set
-- \#49b Shinra Shop Override - Materia Set 1
-- \#49c Shinra Shop Override - Materia Set 2
-- \#49d Shinra Shop Override - Materia Set 3
-- \#49e Shinra Shop Override - Materia Set 4
-- \#49f Shinra Shop Override - Materia Set 5
-- \#49g Shinra Shop Override - Materia Set 6
-- \#49h Shinra Shop Override - Materia Set 7
-- \#49i Shinra Shop Override - Materia Set 8
-- \#49j Shinra Shop Override - Materia Set 9
-- \#50. Sephiroth Emotion Max
-- \#51. Angeal Emotion Max
-- \#52. Tseng Emotion Max
-- \#53. Cloud Emotion Max
-- \#54. Aerith Emotion Max
-- \#55. Cissnei Emotion Max
-- \#56. Genesis Emotion Max
-- \#57. Ifrit Emotion Max
-- \#58. Bahamut Emotion Max
-- \#59. Bahamut Fury Emotion Max
-- \#60. Odin Emotion Max
-- \#61. Pheonix Emotion Max
-- \#62. Chocobo Emotion Max
-- \#63. Cactus Emotion Max
-- \#64. Tonberry Emotion Max
-- \#65. Cait Sith Emotion Max
-- \#66. Moogle Emotion Max
-- \#67. Magic Pot Emotion Max
-- \#68a 60 FPS ★
-- \#68b 30 FPS
-- \#07. Libra (See Target's HP & MP) (In Battle)
-- \#08. D.M.V State Always Heavenly
-- \#09. Barrier (In Battle)
-- \#10. Magic Barrier (In Battle)
-- \#11. Regen (In Battle)
-- \#12. Endure (In Battle)
-- \#13. Null Physical Damage (In Battle)
-- \#14. Null Magical Damage (In Battle)
-- \#15. Invincible (In Battle)
-- \#16. 100% Critical Hits (In Battle)
-- \#17. No MP Cost (In Battle)
-- \#18. No AP Cost (In Battle)
-- \#19a Fire Elemental Attack (In Battle)
-- \#19b Ice Elemental Attack (In Battle)
-- \#19c Thunder Elemental Attack (In Battle)
-- \#19d Omni-Elemental Attack (In Battle)
-- \#20a Absorb Fire Damage (In Battle)
-- \#20b Absorb Ice Damage (In Battle)
-- \#20c Absorb Thunder Damage (In Battle)
-- \#20d Absorb Elemental Damage (In Battle)
-- \#21a Null Fire Damage (In Battle)
-- \#21b Null Ice Damage (In Battle)
-- \#21c Null Thunder Damage (In Battle)
-- \#21d Null Elemental Damage (In Battle)
-- \#22a Half Fire Damage (In Battle)
-- \#22b Half Ice Damage (In Battle)
-- \#22c Half Thunder Damage (In Battle)
-- \#22d Half Elemental Damage (In Battle)
-- \#23. Death Strike (100% Chance) (In Battle)
-- \#24. Poison Strike (100% Chance) (In Battle)
-- \#25. Silence Strike (100% Chance) (In Battle)
-- \#26. Stun Strike (100% Chance) (In Battle)
-- \#27. Stop Strike (100% Chance) (In Battle)
-- \#28. Death Ward (In Battle)
-- \#29. Poison Ward (In Battle)
-- \#30. Silence Ward (In Battle)
-- \#31. Curse Ward (In Battle)
-- \#32. Stun Ward (In Battle)
-- \#33. Stop Ward (In Battle)
-- \#07. Allowed to Equip 6 Materia
-- \#08. Enable Materia Fusion Option
-- \#09. Enable Mission Menu Anywhere
-- \#10. Libra (See Target's HP & MP) (In Battle)
-- \#11. D.M.V State Always Heavenly
-- \#12. Barrier (In Battle)
-- \#13. Magic Barrier (In Battle)
-- \#14. Regen (In Battle)
-- \#15. Endure (In Battle)
-- \#16. Null Physical Damage (In Battle)
-- \#17. Null Magical Damage (In Battle)
-- \#18. Invincible (In Battle)
-- \#19. 100% Critical Hits (In Battle)
-- \#20. No MP Cost (In Battle)
-- \#21. No AP Cost (In Battle)
-- \#22a Fire Elemental Attack (In Battle)
-- \#22b Ice Elemental Attack (In Battle)
-- \#22c Thunder Elemental Attack (In Battle)
-- \#22d Omni-Elemental Attack (In Battle)
-- \#23a Absorb Fire Damage (In Battle)
-- \#23b Absorb Ice Damage (In Battle)
-- \#23c Absorb Thunder Damage (In Battle)
-- \#23d Absorb Elemental Damage (In Battle)
-- \#24a Null Fire Damage (In Battle)
-- \#24b Null Ice Damage (In Battle)
-- \#24c Null Thunder Damage (In Battle)
-- \#24d Null Elemental Damage (In Battle)
-- \#25a Half Fire Damage (In Battle)
-- \#25b Half Ice Damage (In Battle)
-- \#25c Half Thunder Damage (In Battle)
-- \#25d Half Elemental Damage (In Battle)
-- \#26. Death Strike (100% Chance) (In Battle)
-- \#27. Poison Strike (100% Chance) (In Battle)
-- \#28. Silence Strike (100% Chance) (In Battle)
-- \#29. Stun Strike (100% Chance) (In Battle)
-- \#30. Stop Strike (100% Chance) (In Battle)
-- \#31. Death Ward (In Battle)
-- \#32. Poison Ward (In Battle)
-- \#33. Silence Ward (In Battle)
-- \#34. Curse Ward (In Battle)
-- \#35. Stun Ward (In Battle)
-- \#36. Stop Ward (In Battle)
-- \#37. Triple Limits (In Battle)
-- \#38. Auto Potion (In Battle)
-- \#39. Counterattack (In Battle)
-- \#40. Break Damage Limit (In Battle)
-- \#41. Break HP Limit (In Battle)
-- \#42. Break MP Limit (In Battle)
-- \#43. Break AP Limit (In Battle)
-- \#44. Double Gil Dropped (In Battle)
-- \#45. Double Items Dropped (In Battle)
-- \#46. Rare-Item Drop Only (In Battle)
-- \#47. Always Steal (In Battle)
-- \#48. Unlock All Missions
-- \#49. Complete All Missions ★
-- \#50. Max Materia Level (Open Equip Materia)
-- \#51a Shinra Shop Override - Unlock Shop Set
-- \#51b Shinra Shop Override - Materia Set 1
-- \#51c Shinra Shop Override - Materia Set 2
-- \#51d Shinra Shop Override - Materia Set 3
-- \#51e Shinra Shop Override - Materia Set 4
-- \#51f Shinra Shop Override - Materia Set 5
-- \#51g Shinra Shop Override - Materia Set 6
-- \#51h Shinra Shop Override - Materia Set 7
-- \#51i Shinra Shop Override - Materia Set 8
-- \#51j Shinra Shop Override - Materia Set 9
-- \#52. Sephiroth Emotion Max
-- \#53. Angeal Emotion Max
-- \#54. Tseng Emotion Max
-- \#55. Cloud Emotion Max
-- \#56. Aerith Emotion Max
-- \#57. Cissnei Emotion Max
-- \#58. Genesis Emotion Max
-- \#59. Ifrit Emotion Max
-- \#60. Bahamut Emotion Max
-- \#61. Bahamut Fury Emotion Max
-- \#62. Odin Emotion Max
-- \#63. Pheonix Emotion Max
-- \#64. Chocobo Emotion Max
-- \#65. Cactus Emotion Max
-- \#66. Tonberry Emotion Max
-- \#67. Cait Sith Emotion Max
-- \#68. Moogle Emotion Max
-- \#69. Magic Pot Emotion Max
-- \#70a 60 FPS ★
-- \#70b 30 FPS
-- \#07. Materia Equip Max Slots
-- \#08. Accessories Equip Max Slots
-- \#09. Enable Materia Fusion Option
-- \#10. Enable Mission Menu Anywhere
-- \#11. Libra (See Target's HP & MP) (In Battle)
-- \#12. D.M.V State Always Heavenly
-- \#13. Barrier (In Battle)
-- \#14. Magic Barrier (In Battle)
-- \#15. Regen (In Battle)
-- \#16. Endure (In Battle)
-- \#17. Null Physical Damage (In Battle)
-- \#18. Null Magical Damage (In Battle)
-- \#19. Invincible (In Battle)
-- \#20. 100% Critical Hits (In Battle)
-- \#21. No MP Cost (In Battle)
-- \#22. No AP Cost (In Battle)
-- \#23a Fire Elemental Attack (In Battle)
-- \#23b Ice Elemental Attack (In Battle)
-- \#23c Thunder Elemental Attack (In Battle)
-- \#23d Omni-Elemental Attack (In Battle)
-- \#24a Absorb Fire Damage (In Battle)
-- \#24b Absorb Ice Damage (In Battle)
-- \#24c Absorb Thunder Damage (In Battle)
-- \#24d Absorb Elemental Damage (In Battle)
-- \#25a Null Fire Damage (In Battle)
-- \#25b Null Ice Damage (In Battle)
-- \#25c Null Thunder Damage (In Battle)
-- \#25d Null Elemental Damage (In Battle)
-- \#26a Half Fire Damage (In Battle)
-- \#26b Half Ice Damage (In Battle)
-- \#26c Half Thunder Damage (In Battle)
-- \#26d Half Elemental Damage (In Battle)
-- \#27. Death Strike (100% Chance) (In Battle)
-- \#28. Poison Strike (100% Chance) (In Battle)
-- \#29. Silence Strike (100% Chance) (In Battle)
-- \#30. Stun Strike (100% Chance) (In Battle)
-- \#31. Stop Strike (100% Chance) (In Battle)
-- \#32. Death Ward (In Battle)
-- \#33. Poison Ward (In Battle)
-- \#34. Silence Ward (In Battle)
-- \#35. Curse Ward (In Battle)
-- \#36. Stun Ward (In Battle)
-- \#37. Stop Ward (In Battle)
-- \#38. Triple Limits (In Battle)
-- \#39. Auto Potion (In Battle)
-- \#40. Counterattack (In Battle)
-- \#41. Break Damage Limit (In Battle)
-- \#42. Break HP Limit (In Battle)
-- \#43. Break MP Limit (In Battle)
-- \#44. Break AP Limit (In Battle)
-- \#45. Double Gil Dropped (In Battle)
-- \#46. Double Items Dropped (In Battle)
-- \#47. Rare-Item Drop Only (In Battle)
-- \#48. Always Steal (In Battle)
-- \#49. Unlock All Missions
-- \#50. Complete All Missions ★
-- \#51. Max Materia Level (Open Equip Materia)
-- \#52a Shinra Shop Override - Unlock Shop Set
-- \#52b Shinra Shop Override - Materia Set 1
-- \#52c Shinra Shop Override - Materia Set 2
-- \#52d Shinra Shop Override - Materia Set 3
-- \#52e Shinra Shop Override - Materia Set 4
-- \#52f Shinra Shop Override - Materia Set 5
-- \#52g Shinra Shop Override - Materia Set 6
-- \#52h Shinra Shop Override - Materia Set 7
-- \#52i Shinra Shop Override - Materia Set 8
-- \#52j Shinra Shop Override - Materia Set 9
-- \#53. Sephiroth Emotion Max
-- \#54. Angeal Emotion Max
-- \#55. Tseng Emotion Max
-- \#56. Cloud Emotion Max
-- \#57. Aerith Emotion Max
-- \#58. Cissnei Emotion Max
-- \#59. Genesis Emotion Max
-- \#60. Ifrit Emotion Max
-- \#61. Bahamut Emotion Max
-- \#62. Bahamut Fury Emotion Max
-- \#63. Odin Emotion Max
-- \#64. Pheonix Emotion Max
-- \#65. Chocobo Emotion Max
-- \#66. Cactus Emotion Max
-- \#67. Tonberry Emotion Max
-- \#68. Cait Sith Emotion Max
-- \#69. Moogle Emotion Max
-- \#70. Magic Pot Emotion Max
-- \#71a 60 FPS ★
-- \#71b 30 FPS
 
 </details>

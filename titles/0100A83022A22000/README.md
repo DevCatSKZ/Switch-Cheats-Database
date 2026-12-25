@@ -4,13 +4,30 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `DDFAD5275DB77013` | 1.2.1 | 10 | [cheats/DDFAD5275DB77013.txt](cheats/DDFAD5275DB77013.txt) |
 | `ED51339E17802924` | 1.2.0 | 10 | [cheats/ED51339E17802924.txt](cheats/ED51339E17802924.txt) |
 | `916F5B8D61BAA16D` | 1.1.1 | 4 | [cheats/916F5B8D61BAA16D.txt](cheats/916F5B8D61BAA16D.txt) |
 | `376BD98EFD087B73` | 1.0.3 | 4 | [cheats/376BD98EFD087B73.txt](cheats/376BD98EFD087B73.txt) |
 | `5618D7AFB281E34B` | 1.0.2 | 22 | [cheats/5618D7AFB281E34B.txt](cheats/5618D7AFB281E34B.txt) |
-| `DDFAD5275DB77013` | 1.0.2 | 10 | [cheats/DDFAD5275DB77013.txt](cheats/DDFAD5275DB77013.txt) |
 
 [← All games](../../README.md)
+
+## DDFAD5275DB77013 (v1.2.1)
+
+<details><summary>10 cheats</summary>
+
+- exp x256
+- money 3000
+- hp 135
+- mp 2000
+- super ready
+- For info
+- values including upgrade points
+- values2 hp, mp etc at offset 2
+- exp 30000
+- end
+
+</details>
 
 ## ED51339E17802924 (v1.2.0)
 
@@ -82,23 +99,6 @@ Credits: https://gbatemp.net/threads/cheat-codes-ams-and-sx-os-add-and-request.5
 - exp 30000
 - values including upgrade points
 - values2 hp, mp etc at offset 2
-- end
-
-</details>
-
-## DDFAD5275DB77013 (v1.0.2)
-
-<details><summary>10 cheats</summary>
-
-- exp x256
-- money 3000
-- hp 135
-- mp 2000
-- super ready
-- For info
-- values including upgrade points
-- values2 hp, mp etc at offset 2
-- exp 30000
 - end
 
 </details>

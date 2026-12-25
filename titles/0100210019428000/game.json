@@ -47,6 +47,35 @@
    ]
   },
   {
+   "id": "6E35EE0A24029143",
+   "version": "1.25.0",
+   "cheats": 21,
+   "credits": null,
+   "names": [
+    "Master Code/Restore",
+    "Mechanism trap is neutralized ON",
+    "Mechanism trap is neutralized OFF",
+    "Infinite Athra Surges",
+    "Athra Surges No cooldown time",
+    "Get Time Crystals x 16",
+    "The Crystal of Time gets 128 times",
+    "The Crystal of Time gets 1024 times",
+    "Arrows Not Decrease",
+    "Arrow 99",
+    "The potion is not reduced",
+    "Automatic block",
+    "Full screen Items pickup",
+    "Unlimited Sprint/Dash",
+    "Infinite jump/Moon Jump",
+    "Push L(L+L Stick up/down):float move、R:take off、L+B:Moon Jump",
+    "Can be equipped with all Charm talisman",
+    "No limit to the number of AMULETS that can be be equipped",
+    "Free shopping and upgrades",
+    "Obtain the Little Sargon Skin",
+    "The power of the arrows from the area of effect is not reduced"
+   ]
+  },
+  {
    "id": "5E6AEB3C8B159800",
    "version": "1.0.4",
    "cheats": 13,
@@ -88,7 +117,7 @@
   },
   {
    "id": "CAE3A5E7D27670CB",
-   "version": "1.0.3",
+   "version": "1.0.2",
    "cheats": 58,
    "credits": null,
    "names": [
@@ -268,35 +297,6 @@
     "Get the Little Sargon Skin",
     "Voidblade Energy Wave Unlimited",
     "Ranged fire arrows with no loss of power"
-   ]
-  },
-  {
-   "id": "6E35EE0A24029143",
-   "version": null,
-   "cheats": 21,
-   "credits": null,
-   "names": [
-    "Master Code/Restore",
-    "Mechanism trap is neutralized ON",
-    "Mechanism trap is neutralized OFF",
-    "Infinite Athra Surges",
-    "Athra Surges No cooldown time",
-    "Get Time Crystals x 16",
-    "The Crystal of Time gets 128 times",
-    "The Crystal of Time gets 1024 times",
-    "Arrows Not Decrease",
-    "Arrow 99",
-    "The potion is not reduced",
-    "Automatic block",
-    "Full screen Items pickup",
-    "Unlimited Sprint/Dash",
-    "Infinite jump/Moon Jump",
-    "Push L(L+L Stick up/down):float move、R:take off、L+B:Moon Jump",
-    "Can be equipped with all Charm talisman",
-    "No limit to the number of AMULETS that can be be equipped",
-    "Free shopping and upgrades",
-    "Obtain the Little Sargon Skin",
-    "The power of the arrows from the area of effect is not reduced"
    ]
   },
   {

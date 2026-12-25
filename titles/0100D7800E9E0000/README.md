@@ -6,8 +6,8 @@
 |---|---|---:|---|
 | `92C25172D38DFEDB` | 1.1.1 | 120 | [cheats/92C25172D38DFEDB.txt](cheats/92C25172D38DFEDB.txt) |
 | `9893960C8EF852A4` | 1.1.1 | 5 | [cheats/9893960C8EF852A4.txt](cheats/9893960C8EF852A4.txt) |
-| `74A7B4B505977CA5` | ? | 25 | [cheats/74A7B4B505977CA5.txt](cheats/74A7B4B505977CA5.txt) |
-| `9E66575BDC49EC40` | ? | 118 | [cheats/9E66575BDC49EC40.txt](cheats/9E66575BDC49EC40.txt) |
+| `74A7B4B505977CA5` | 1.1.0 | 25 | [cheats/74A7B4B505977CA5.txt](cheats/74A7B4B505977CA5.txt) |
+| `9E66575BDC49EC40` | 1.0.1 | 118 | [cheats/9E66575BDC49EC40.txt](cheats/9E66575BDC49EC40.txt) |
 | `A712FF9389602DCB` | ? | 36 | [cheats/A712FF9389602DCB.txt](cheats/A712FF9389602DCB.txt) |
 | `E419DA6F3BF16A1C` | ? | 38 | [cheats/E419DA6F3BF16A1C.txt](cheats/E419DA6F3BF16A1C.txt) |
 
@@ -152,7 +152,7 @@
 
 </details>
 
-## 74A7B4B505977CA5
+## 74A7B4B505977CA5 (v1.1.0)
 
 <details><summary>25 cheats</summary>
 
@@ -184,7 +184,7 @@
 
 </details>
 
-## 9E66575BDC49EC40
+## 9E66575BDC49EC40 (v1.0.1)
 
 <details><summary>118 cheats</summary>
 

@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `E6A93D88F05CA346` | 1.1.0 | 7 | [cheats/E6A93D88F05CA346.txt](cheats/E6A93D88F05CA346.txt) |
+| `EEFE1F0F04F5C348` | 1.0.7 | 13 | [cheats/EEFE1F0F04F5C348.txt](cheats/EEFE1F0F04F5C348.txt) |
 | `A252FBF87059FD4E` | ? | 2 | [cheats/A252FBF87059FD4E.txt](cheats/A252FBF87059FD4E.txt) |
-| `EEFE1F0F04F5C348` | ? | 13 | [cheats/EEFE1F0F04F5C348.txt](cheats/EEFE1F0F04F5C348.txt) |
 
 [← All games](../../README.md)
 
@@ -24,16 +24,7 @@
 
 </details>
 
-## A252FBF87059FD4E
-
-<details><summary>2 cheats</summary>
-
-- 30 fps
-- 60 fps (default)
-
-</details>
-
-## EEFE1F0F04F5C348
+## EEFE1F0F04F5C348 (v1.0.7)
 
 <details><summary>13 cheats</summary>
 
@@ -50,5 +41,14 @@
 - Fast walking
 - Attack SpeedUp
 - 100x Damage
+
+</details>
+
+## A252FBF87059FD4E
+
+<details><summary>2 cheats</summary>
+
+- 30 fps
+- 60 fps (default)
 
 </details>

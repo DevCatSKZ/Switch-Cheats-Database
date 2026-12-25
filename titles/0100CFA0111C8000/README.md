@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2C22089ABC14264F` | 1.0.4 | 10 | [cheats/2C22089ABC14264F.txt](cheats/2C22089ABC14264F.txt) |
-| `1BF7BE722958394B` | ? | 3 | [cheats/1BF7BE722958394B.txt](cheats/1BF7BE722958394B.txt) |
+| `1BF7BE722958394B` | 1.0.1 | 3 | [cheats/1BF7BE722958394B.txt](cheats/1BF7BE722958394B.txt) |
 
 [← All games](../../README.md)
 
@@ -26,7 +26,7 @@
 
 </details>
 
-## 1BF7BE722958394B
+## 1BF7BE722958394B (v1.0.1)
 
 <details><summary>3 cheats</summary>
 

@@ -29,6 +29,20 @@
    ]
   },
   {
+   "id": "5E0B2AB13F32AF9A",
+   "version": "1.1.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Energy MAX",
+    "Stamina MAX",
+    "Heat MAX",
+    "Powerup MAX",
+    "Golden Bucks MAX",
+    "Silver Bucks MAX"
+   ]
+  },
+  {
    "id": "2FC6FF2EC90CEBC3",
    "version": null,
    "cheats": 3,
@@ -65,20 +79,6 @@
    "credits": null,
    "names": [
     "ADD Life Energy with PLUS",
-    "Golden Bucks MAX",
-    "Silver Bucks MAX"
-   ]
-  },
-  {
-   "id": "5E0B2AB13F32AF9A",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "Energy MAX",
-    "Stamina MAX",
-    "Heat MAX",
-    "Powerup MAX",
     "Golden Bucks MAX",
     "Silver Bucks MAX"
    ]

@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3E829F9D2A644E30` | ? | 5 | [cheats/3E829F9D2A644E30.txt](cheats/3E829F9D2A644E30.txt) |
+| `3E829F9D2A644E30` | 1.0.0.1 | 5 | [cheats/3E829F9D2A644E30.txt](cheats/3E829F9D2A644E30.txt) |
 | `67151D1939307C2F` | ? | 94 | [cheats/67151D1939307C2F.txt](cheats/67151D1939307C2F.txt) |
 
 [← All games](../../README.md)
 
-## 3E829F9D2A644E30
+## 3E829F9D2A644E30 (v1.0.0.1)
 
 <details><summary>5 cheats</summary>
 

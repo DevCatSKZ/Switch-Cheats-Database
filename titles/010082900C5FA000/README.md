@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `878C20B66512E926` | ? | 1 | [cheats/878C20B66512E926.txt](cheats/878C20B66512E926.txt) |
+| `878C20B66512E926` | 1.2.1 | 1 | [cheats/878C20B66512E926.txt](cheats/878C20B66512E926.txt) |
 | `C308D2D0051BE481` | ? | 1 | [cheats/C308D2D0051BE481.txt](cheats/C308D2D0051BE481.txt) |
 
 [← All games](../../README.md)
 
-## 878C20B66512E926
+## 878C20B66512E926 (v1.2.1)
 
 <details><summary>1 cheats</summary>
 

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `4A14C2625F66DB48` | ? | 12 | [cheats/4A14C2625F66DB48.txt](cheats/4A14C2625F66DB48.txt) |
+| `4A14C2625F66DB48` | 1.1.0 | 12 | [cheats/4A14C2625F66DB48.txt](cheats/4A14C2625F66DB48.txt) |
 
 [← All games](../../README.md)
 
-## 4A14C2625F66DB48
+## 4A14C2625F66DB48 (v1.1.0)
 
 <details><summary>12 cheats</summary>
 

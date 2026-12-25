@@ -6,6 +6,29 @@
  "regions": "AU/EU/JP/KR/US",
  "builds": [
   {
+   "id": "F6DEBBD2E6F94B4C",
+   "version": "1.1.1",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "(1)inf hp",
+    "(2)inf hp",
+    "(3)inf hp"
+   ]
+  },
+  {
+   "id": "F23D39F8883AD24F",
+   "version": "1.1.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "moon jump, can't go anywhere that the game blocks you from going, some places have invisible walls",
+    "HP1",
+    "HP2",
+    "HP3"
+   ]
+  },
+  {
    "id": "98604B111C24534C",
    "version": null,
    "cheats": 6,
@@ -17,29 +40,6 @@
     "Skill Energy MAX",
     "Berries MAX",
     "Team Rank MAX"
-   ]
-  },
-  {
-   "id": "F23D39F8883AD24F",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "moon jump, can't go anywhere that the game blocks you from going, some places have invisible walls",
-    "HP1",
-    "HP2",
-    "HP3"
-   ]
-  },
-  {
-   "id": "F6DEBBD2E6F94B4C",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "(1)inf hp",
-    "(2)inf hp",
-    "(3)inf hp"
    ]
   }
  ]

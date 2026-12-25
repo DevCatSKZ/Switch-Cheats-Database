@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `539E6BDF2B110885` | ? | 5 | [cheats/539E6BDF2B110885.txt](cheats/539E6BDF2B110885.txt) |
+| `539E6BDF2B110885` | 1.2.0 | 5 | [cheats/539E6BDF2B110885.txt](cheats/539E6BDF2B110885.txt) |
 | `CA86DBB44A335EAD` | ? | 6 | [cheats/CA86DBB44A335EAD.txt](cheats/CA86DBB44A335EAD.txt) |
 
 [← All games](../../README.md)
 
-## 539E6BDF2B110885
+## 539E6BDF2B110885 (v1.2.0)
 
 <details><summary>5 cheats</summary>
 

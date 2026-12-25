@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `390A94DDFF4E98A2` | ? | 6 | [cheats/390A94DDFF4E98A2.txt](cheats/390A94DDFF4E98A2.txt) |
-| `460DE4E3E9B83E39` | ? | 7 | [cheats/460DE4E3E9B83E39.txt](cheats/460DE4E3E9B83E39.txt) |
+| `390A94DDFF4E98A2` | 1.16.40 | 6 | [cheats/390A94DDFF4E98A2.txt](cheats/390A94DDFF4E98A2.txt) |
+| `460DE4E3E9B83E39` | 1.14.60 | 7 | [cheats/460DE4E3E9B83E39.txt](cheats/460DE4E3E9B83E39.txt) |
 | `723EAB9AC0BB3CBF` | ? | 4 | [cheats/723EAB9AC0BB3CBF.txt](cheats/723EAB9AC0BB3CBF.txt) |
 
 [← All games](../../README.md)
 
-## 390A94DDFF4E98A2
+## 390A94DDFF4E98A2 (v1.16.40)
 
 <details><summary>6 cheats</summary>
 
@@ -23,7 +23,7 @@
 
 </details>
 
-## 460DE4E3E9B83E39
+## 460DE4E3E9B83E39 (v1.14.60)
 
 <details><summary>7 cheats</summary>
 

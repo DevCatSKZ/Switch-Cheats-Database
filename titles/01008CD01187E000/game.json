@@ -6,30 +6,8 @@
  "regions": "HK/KR",
  "builds": [
   {
-   "id": "ABBA41088700B6DE",
-   "version": null,
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "Inf HP",
-    "1 Hit Kill (Push Minus)",
-    "Inf Skill",
-    "Inf Movement",
-    "Inf Awakening",
-    "Moon Jump",
-    "Speed Up",
-    "Nude Mode",
-    "Big Boobs Mode (Hold ZR)",
-    "Size UP (Hold ZL)",
-    "> Inf HP (Hold R)",
-    "> Inf Skill (Hold ZR)",
-    "> Inf Movement (Hold ZR)",
-    "> Inf Awakening (Hold ZR)"
-   ]
-  },
-  {
    "id": "E33E6767E0D727FA",
-   "version": null,
+   "version": "1.02",
    "cheats": 36,
    "credits": null,
    "names": [
@@ -69,6 +47,28 @@
     "Partner Quick CD",
     "Inf Use Item",
     "undo changes"
+   ]
+  },
+  {
+   "id": "ABBA41088700B6DE",
+   "version": null,
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "1 Hit Kill (Push Minus)",
+    "Inf Skill",
+    "Inf Movement",
+    "Inf Awakening",
+    "Moon Jump",
+    "Speed Up",
+    "Nude Mode",
+    "Big Boobs Mode (Hold ZR)",
+    "Size UP (Hold ZL)",
+    "> Inf HP (Hold R)",
+    "> Inf Skill (Hold ZR)",
+    "> Inf Movement (Hold ZR)",
+    "> Inf Awakening (Hold ZR)"
    ]
   }
  ]

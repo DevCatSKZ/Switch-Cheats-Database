@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3B2C913ACDC2D24C` | ? | 1 | [cheats/3B2C913ACDC2D24C.txt](cheats/3B2C913ACDC2D24C.txt) |
+| `3B2C913ACDC2D24C` | 1.0.3 | 1 | [cheats/3B2C913ACDC2D24C.txt](cheats/3B2C913ACDC2D24C.txt) |
 
 [← All games](../../README.md)
 
-## 3B2C913ACDC2D24C
+## 3B2C913ACDC2D24C (v1.0.3)
 
 <details><summary>1 cheats</summary>
 

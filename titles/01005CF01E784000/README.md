@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `6DEBBD9328F78814` | 1.1.1 | 12 | [cheats/6DEBBD9328F78814.txt](cheats/6DEBBD9328F78814.txt) |
-| `97793A447CDBB675` | 1.1.1 | 15 | [cheats/97793A447CDBB675.txt](cheats/97793A447CDBB675.txt) |
+| `97793A447CDBB675` | 1.1.0 | 15 | [cheats/97793A447CDBB675.txt](cheats/97793A447CDBB675.txt) |
 | `71FA52F03FDAA22B` | ? | 17 | [cheats/71FA52F03FDAA22B.txt](cheats/71FA52F03FDAA22B.txt) |
 | `DFDCFD6D06890589` | ? | 17 | [cheats/DFDCFD6D06890589.txt](cheats/DFDCFD6D06890589.txt) |
 
@@ -30,7 +30,7 @@
 
 </details>
 
-## 97793A447CDBB675 (v1.1.1)
+## 97793A447CDBB675 (v1.1.0)
 
 <details><summary>15 cheats</summary>
 

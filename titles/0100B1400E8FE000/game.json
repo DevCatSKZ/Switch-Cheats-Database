@@ -24,8 +24,60 @@
    ]
   },
   {
+   "id": "9F2D068C76250857",
+   "version": "1.0.8",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
+   "id": "FC24C93AB8FC630B",
+   "version": "1.0.4",
+   "cheats": 34,
+   "credits": null,
+   "names": [
+    "Martial Arts Feiyan Strengthen",
+    "MOV X1.25",
+    "SKILL X5 GAIN",
+    "TOOLS GAIN X8",
+    "WOODX4 INF",
+    "INVINCIBLE OFF",
+    "WOODX8 INF",
+    "GROWTH X4 SPD",
+    "TOOLS GAIN X2",
+    "MOV X2.0",
+    "WOODX16 INF",
+    "SHELL SPD OFF",
+    "SKILL X10 GAIN",
+    "ALWAYS FULL OFF",
+    "MOV RESTORE",
+    "- BUTTON INCR FOOD BONOUS",
+    "MOV X1.5",
+    "GROWTH X1.5 SPD",
+    "STOP TIME ZR OFF",
+    "STOP TIME ZL ON",
+    "TOOLS INF OFF",
+    "SHELL SPDX10",
+    "GROWTH X2 SPD",
+    "JUMP INF",
+    "TOOLS GAIN X4",
+    "SKILL INF",
+    "ALWAYS FULL ON",
+    "FRESHNESS INF",
+    "TOOLS INF ON",
+    "GROWTH SPD RESTORE",
+    "SKILL X20 GAIN",
+    "INVINCIBLE ON",
+    "SHELL SPDX5",
+    "SEARCH SPD UP"
+   ]
+  },
+  {
    "id": "2523CB8B455ABC1D",
-   "version": null,
+   "version": "1.0.2",
    "cheats": 45,
    "credits": null,
    "names": [
@@ -74,58 +126,6 @@
     "Moon Jump",
     "Walk Speed Up (Hold ZR)",
     "Invincible"
-   ]
-  },
-  {
-   "id": "9F2D068C76250857",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "Default 30 FPS"
-   ]
-  },
-  {
-   "id": "FC24C93AB8FC630B",
-   "version": null,
-   "cheats": 34,
-   "credits": null,
-   "names": [
-    "Martial Arts Feiyan Strengthen",
-    "MOV X1.25",
-    "SKILL X5 GAIN",
-    "TOOLS GAIN X8",
-    "WOODX4 INF",
-    "INVINCIBLE OFF",
-    "WOODX8 INF",
-    "GROWTH X4 SPD",
-    "TOOLS GAIN X2",
-    "MOV X2.0",
-    "WOODX16 INF",
-    "SHELL SPD OFF",
-    "SKILL X10 GAIN",
-    "ALWAYS FULL OFF",
-    "MOV RESTORE",
-    "- BUTTON INCR FOOD BONOUS",
-    "MOV X1.5",
-    "GROWTH X1.5 SPD",
-    "STOP TIME ZR OFF",
-    "STOP TIME ZL ON",
-    "TOOLS INF OFF",
-    "SHELL SPDX10",
-    "GROWTH X2 SPD",
-    "JUMP INF",
-    "TOOLS GAIN X4",
-    "SKILL INF",
-    "ALWAYS FULL ON",
-    "FRESHNESS INF",
-    "TOOLS INF ON",
-    "GROWTH SPD RESTORE",
-    "SKILL X20 GAIN",
-    "INVINCIBLE ON",
-    "SHELL SPDX5",
-    "SEARCH SPD UP"
    ]
   }
  ]

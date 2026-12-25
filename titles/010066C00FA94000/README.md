@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `949F9CDC8746F98D` | ? | 15 | [cheats/949F9CDC8746F98D.txt](cheats/949F9CDC8746F98D.txt) |
+| `949F9CDC8746F98D` | 1.0.3.1 | 15 | [cheats/949F9CDC8746F98D.txt](cheats/949F9CDC8746F98D.txt) |
 
 [← All games](../../README.md)
 
-## 949F9CDC8746F98D
+## 949F9CDC8746F98D (v1.0.3.1)
 
 <details><summary>15 cheats</summary>
 

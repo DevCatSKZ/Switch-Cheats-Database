@@ -6,8 +6,21 @@
  "regions": "AU/EU/HK/JP/US",
  "builds": [
   {
+   "id": "710B99C18AA32240",
+   "version": "1.0.9",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Master Code",
+    "Rank Points Human MAX",
+    "Rank Points Ghost MAX",
+    "Infinite Lamp Usage",
+    "Master Code"
+   ]
+  },
+  {
    "id": "4D4FCFD3BE47484A",
-   "version": null,
+   "version": "1.0.10",
    "cheats": 5,
    "credits": null,
    "names": [
@@ -26,19 +39,6 @@
    "names": [
     "Monster Stop (ON/OFF ZL/L)",
     "Human Stop (ON/OFF ZR/R)"
-   ]
-  },
-  {
-   "id": "710B99C18AA32240",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Master Code",
-    "Rank Points Human MAX",
-    "Rank Points Ghost MAX",
-    "Infinite Lamp Usage",
-    "Master Code"
    ]
   }
  ]

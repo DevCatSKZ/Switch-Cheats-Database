@@ -6,6 +6,16 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "80E78E7022B9ECED",
+   "version": "1.2.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS"
+   ]
+  },
+  {
    "id": "37B864C8E751D8B8",
    "version": null,
    "cheats": 92,
@@ -103,16 +113,6 @@
     "MAX GFX QUALITY",
     "MIN GFX QUALITY",
     "DEFAULT GFX QUALITY"
-   ]
-  },
-  {
-   "id": "80E78E7022B9ECED",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "Default 30 FPS"
    ]
   },
   {

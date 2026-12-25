@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `65EEA5A401B6F042` | 1.3.0 | 17 | [cheats/65EEA5A401B6F042.txt](cheats/65EEA5A401B6F042.txt) |
+| `6353AFD4731B1144` | 1.0.2 | 3 | [cheats/6353AFD4731B1144.txt](cheats/6353AFD4731B1144.txt) |
 | `4526A286A8DCAD43` | ? | 17 | [cheats/4526A286A8DCAD43.txt](cheats/4526A286A8DCAD43.txt) |
-| `6353AFD4731B1144` | ? | 3 | [cheats/6353AFD4731B1144.txt](cheats/6353AFD4731B1144.txt) |
 | `919F748A49EDCC4D` | ? | 26 | [cheats/919F748A49EDCC4D.txt](cheats/919F748A49EDCC4D.txt) |
 | `EEE2B36B6080D949` | ? | 17 | [cheats/EEE2B36B6080D949.txt](cheats/EEE2B36B6080D949.txt) |
 | `FD058635CD4E2B43` | ? | 30 | [cheats/FD058635CD4E2B43.txt](cheats/FD058635CD4E2B43.txt) |
@@ -37,6 +37,16 @@
 
 </details>
 
+## 6353AFD4731B1144 (v1.0.2)
+
+<details><summary>3 cheats</summary>
+
+- 999 combo
+- Max Exp 1
+- Max Exp 2
+
+</details>
+
 ## 4526A286A8DCAD43
 
 <details><summary>17 cheats</summary>
@@ -58,16 +68,6 @@
 - 6 Stars after Battle & Rare Loot
 - Inf. Money
 - Credits: crazy\_p
-
-</details>
-
-## 6353AFD4731B1144
-
-<details><summary>3 cheats</summary>
-
-- 999 combo
-- Max Exp 1
-- Max Exp 2
 
 </details>
 

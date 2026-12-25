@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `20CD49F2BA64744D` | ? | 4 | [cheats/20CD49F2BA64744D.txt](cheats/20CD49F2BA64744D.txt) |
+| `20CD49F2BA64744D` | 1.0.6 | 4 | [cheats/20CD49F2BA64744D.txt](cheats/20CD49F2BA64744D.txt) |
 
 [← All games](../../README.md)
 
-## 20CD49F2BA64744D
+## 20CD49F2BA64744D (v1.0.6)
 
 <details><summary>4 cheats</summary>
 

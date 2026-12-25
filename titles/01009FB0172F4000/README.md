@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `F712547C68C66A0A` | 1.0.7 | 118 | [cheats/F712547C68C66A0A.txt](cheats/F712547C68C66A0A.txt) |
+| `7592657B25736761` | 1.0.6 | 10 | [cheats/7592657B25736761.txt](cheats/7592657B25736761.txt) |
+| `11DCE99532D49E78` | 1.0.5 | 10 | [cheats/11DCE99532D49E78.txt](cheats/11DCE99532D49E78.txt) |
+| `36C8DAD452C65A62` | 1.0.4 | 10 | [cheats/36C8DAD452C65A62.txt](cheats/36C8DAD452C65A62.txt) |
 | `F61911B562195493` | 1.0.3 | 120 | [cheats/F61911B562195493.txt](cheats/F61911B562195493.txt) |
-| `11DCE99532D49E78` | ? | 10 | [cheats/11DCE99532D49E78.txt](cheats/11DCE99532D49E78.txt) |
-| `36C8DAD452C65A62` | ? | 10 | [cheats/36C8DAD452C65A62.txt](cheats/36C8DAD452C65A62.txt) |
-| `7592657B25736761` | ? | 10 | [cheats/7592657B25736761.txt](cheats/7592657B25736761.txt) |
 
 [← All games](../../README.md)
 
@@ -137,6 +137,57 @@
 
 </details>
 
+## 7592657B25736761 (v1.0.6)
+
+<details><summary>10 cheats</summary>
+
+- - SpongeBob SquarePants: The Cosmic Shake -
+- Full Health
+- No Gravity
+- Moonjump
+- (ZR) Speed Up
+- Max Jelly (Open Menu)
+- Max Coins (Open Menu)
+- Max Costume Tiers (Open Menu)
+- Credits: crazy\_p, Patjenova
+- - SpongeBob SquarePants: The Cosmic Shake -
+
+</details>
+
+## 11DCE99532D49E78 (v1.0.5)
+
+<details><summary>10 cheats</summary>
+
+- - SpongeBob SquarePants: The Cosmic Shake -
+- Full Health
+- No Gravity
+- Moonjump
+- (ZR) Speed Up
+- Max Jelly (Open Menu)
+- Max Coins (Open Menu)
+- Max Costume Tiers (Open Menu)
+- Credits: crazy\_p, Patjenova
+- - SpongeBob SquarePants: The Cosmic Shake -
+
+</details>
+
+## 36C8DAD452C65A62 (v1.0.4)
+
+<details><summary>10 cheats</summary>
+
+- - SpongeBob SquarePants: The Cosmic Shake -
+- Full Health
+- No Gravity
+- Moonjump
+- (ZR) Speed Up
+- Max Jelly (Open Menu)
+- Max Coins (Open Menu)
+- Max Costume Tiers (Open Menu)
+- Credits: crazy\_p, Patjenova
+- - SpongeBob SquarePants: The Cosmic Shake -
+
+</details>
+
 ## F61911B562195493 (v1.0.3)
 
 <details><summary>120 cheats</summary>
@@ -261,56 +312,5 @@
 - L+ZL ground speed
 - HP full when hurted
 - Jelly x8
-
-</details>
-
-## 11DCE99532D49E78
-
-<details><summary>10 cheats</summary>
-
-- - SpongeBob SquarePants: The Cosmic Shake -
-- Full Health
-- No Gravity
-- Moonjump
-- (ZR) Speed Up
-- Max Jelly (Open Menu)
-- Max Coins (Open Menu)
-- Max Costume Tiers (Open Menu)
-- Credits: crazy\_p, Patjenova
-- - SpongeBob SquarePants: The Cosmic Shake -
-
-</details>
-
-## 36C8DAD452C65A62
-
-<details><summary>10 cheats</summary>
-
-- - SpongeBob SquarePants: The Cosmic Shake -
-- Full Health
-- No Gravity
-- Moonjump
-- (ZR) Speed Up
-- Max Jelly (Open Menu)
-- Max Coins (Open Menu)
-- Max Costume Tiers (Open Menu)
-- Credits: crazy\_p, Patjenova
-- - SpongeBob SquarePants: The Cosmic Shake -
-
-</details>
-
-## 7592657B25736761
-
-<details><summary>10 cheats</summary>
-
-- - SpongeBob SquarePants: The Cosmic Shake -
-- Full Health
-- No Gravity
-- Moonjump
-- (ZR) Speed Up
-- Max Jelly (Open Menu)
-- Max Coins (Open Menu)
-- Max Costume Tiers (Open Menu)
-- Credits: crazy\_p, Patjenova
-- - SpongeBob SquarePants: The Cosmic Shake -
 
 </details>

@@ -18,6 +18,18 @@
    ]
   },
   {
+   "id": "E3F099C642642DD2",
+   "version": "1.07",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Inf Health",
+    "Inf Armor",
+    "Inf Ammo",
+    "No Reload"
+   ]
+  },
+  {
    "id": "2774B972A2ADFF45",
    "version": null,
    "cheats": 10,
@@ -48,18 +60,6 @@
     "Inf Ammo Alt",
     "60 FPS",
     "30 FPS"
-   ]
-  },
-  {
-   "id": "E3F099C642642DD2",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Inf Health",
-    "Inf Armor",
-    "Inf Ammo",
-    "No Reload"
    ]
   }
  ]

@@ -6,6 +6,30 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "96D466AB34670744",
+   "version": "1.0.6",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "01# get coins to have max",
+    "02# get token to have max",
+    "03# get diamonds to have max",
+    "04# inf item usage",
+    "inf item usage (OFF)",
+    "05# Level up after fight",
+    "Level up after fight (Off)",
+    "06# Max Stamina",
+    "Max Stamina (Off)",
+    "07# Always Cosmic",
+    "Always Cosmic off",
+    "08# Walk through Walls (Hold L)",
+    "09# Can Craft",
+    "Can Craft (Off)",
+    "10# Unlock warpstones",
+    "Unlock warpstones (off)"
+   ]
+  },
+  {
    "id": "1718CB7C2F015246",
    "version": null,
    "cheats": 22,
@@ -102,30 +126,6 @@
     "zoom 2 45",
     "zoom 2 70",
     "zoom 2 100"
-   ]
-  },
-  {
-   "id": "96D466AB34670744",
-   "version": null,
-   "cheats": 16,
-   "credits": null,
-   "names": [
-    "01# get coins to have max",
-    "02# get token to have max",
-    "03# get diamonds to have max",
-    "04# inf item usage",
-    "inf item usage (OFF)",
-    "05# Level up after fight",
-    "Level up after fight (Off)",
-    "06# Max Stamina",
-    "Max Stamina (Off)",
-    "07# Always Cosmic",
-    "Always Cosmic off",
-    "08# Walk through Walls (Hold L)",
-    "09# Can Craft",
-    "Can Craft (Off)",
-    "10# Unlock warpstones",
-    "Unlock warpstones (off)"
    ]
   },
   {

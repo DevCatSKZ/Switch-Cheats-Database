@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2F726D926695A220` | ? | 4 | [cheats/2F726D926695A220.txt](cheats/2F726D926695A220.txt) |
+| `2F726D926695A220` | 1.0.460 | 4 | [cheats/2F726D926695A220.txt](cheats/2F726D926695A220.txt) |
 
 [← All games](../../README.md)
 
-## 2F726D926695A220
+## 2F726D926695A220 (v1.0.460)
 
 <details><summary>4 cheats</summary>
 

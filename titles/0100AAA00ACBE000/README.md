@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `33595A329F26E3C6` | ? | 9 | [cheats/33595A329F26E3C6.txt](cheats/33595A329F26E3C6.txt) |
+| `33595A329F26E3C6` | 1.0.3 | 9 | [cheats/33595A329F26E3C6.txt](cheats/33595A329F26E3C6.txt) |
 
 [← All games](../../README.md)
 
-## 33595A329F26E3C6
+## 33595A329F26E3C6 (v1.0.3)
 
 <details><summary>9 cheats</summary>
 

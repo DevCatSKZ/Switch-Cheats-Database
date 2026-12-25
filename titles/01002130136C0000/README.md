@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `F780A21406F4AA4E` | ? | 16 | [cheats/F780A21406F4AA4E.txt](cheats/F780A21406F4AA4E.txt) |
+| `F780A21406F4AA4E` | 1.0.2 | 16 | [cheats/F780A21406F4AA4E.txt](cheats/F780A21406F4AA4E.txt) |
 
 [← All games](../../README.md)
 
-## F780A21406F4AA4E
+## F780A21406F4AA4E (v1.0.2)
 
 <details><summary>16 cheats</summary>
 

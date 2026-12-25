@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D8443A6BCA4A0143` | ? | 1 | [cheats/D8443A6BCA4A0143.txt](cheats/D8443A6BCA4A0143.txt) |
+| `D8443A6BCA4A0143` | 1.01 | 1 | [cheats/D8443A6BCA4A0143.txt](cheats/D8443A6BCA4A0143.txt) |
 
 [← All games](../../README.md)
 
-## D8443A6BCA4A0143
+## D8443A6BCA4A0143 (v1.01)
 
 <details><summary>1 cheats</summary>
 

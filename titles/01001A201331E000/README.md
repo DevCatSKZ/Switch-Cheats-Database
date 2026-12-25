@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `320BCB5AE7A26F17` | ? | 3 | [cheats/320BCB5AE7A26F17.txt](cheats/320BCB5AE7A26F17.txt) |
+| `320BCB5AE7A26F17` | 14.42 | 3 | [cheats/320BCB5AE7A26F17.txt](cheats/320BCB5AE7A26F17.txt) |
 
 [← All games](../../README.md)
 
-## 320BCB5AE7A26F17
+## 320BCB5AE7A26F17 (v14.42)
 
 <details><summary>3 cheats</summary>
 

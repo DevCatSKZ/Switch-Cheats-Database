@@ -6,19 +6,8 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "FD84337DB6559628",
-   "version": "1.0.2",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Off enable",
-    "gold 10k",
-    "hp full"
-   ]
-  },
-  {
    "id": "B771B34505774A8E",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 112,
    "credits": null,
    "names": [
@@ -134,6 +123,17 @@
     "Max Quality Override To Highest ON",
     "Distortion Effects OFF",
     "Default Distortion Effects ON"
+   ]
+  },
+  {
+   "id": "FD84337DB6559628",
+   "version": "1.0.2",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "gold 10k",
+    "hp full"
    ]
   }
  ]

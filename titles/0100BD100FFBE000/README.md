@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `425007690F14DCB7` | ? | 13 | [cheats/425007690F14DCB7.txt](cheats/425007690F14DCB7.txt) |
+| `425007690F14DCB7` | 1.0.3 | 13 | [cheats/425007690F14DCB7.txt](cheats/425007690F14DCB7.txt) |
 | `4E91E35363A552D2` | ? | 16 | [cheats/4E91E35363A552D2.txt](cheats/4E91E35363A552D2.txt) |
 | `6B81A9A7D4D34552` | ? | 12 | [cheats/6B81A9A7D4D34552.txt](cheats/6B81A9A7D4D34552.txt) |
 | `C695BB70759D44C6` | ? | 13 | [cheats/C695BB70759D44C6.txt](cheats/C695BB70759D44C6.txt) |
@@ -12,7 +12,7 @@
 
 [← All games](../../README.md)
 
-## 425007690F14DCB7
+## 425007690F14DCB7 (v1.0.3)
 
 <details><summary>13 cheats</summary>
 

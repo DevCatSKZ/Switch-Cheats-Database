@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `A8631EDCC0013045` | 1.6.1 | 3 | [cheats/A8631EDCC0013045.txt](cheats/A8631EDCC0013045.txt) |
-| `C619CC7FE091C312` | ? | 10 | [cheats/C619CC7FE091C312.txt](cheats/C619CC7FE091C312.txt) |
-| `FFEDEB38F462558E` | ? | 10 | [cheats/FFEDEB38F462558E.txt](cheats/FFEDEB38F462558E.txt) |
+| `C619CC7FE091C312` | 1.5.0 | 10 | [cheats/C619CC7FE091C312.txt](cheats/C619CC7FE091C312.txt) |
+| `FFEDEB38F462558E` | 1.4.0 | 10 | [cheats/FFEDEB38F462558E.txt](cheats/FFEDEB38F462558E.txt) |
 
 [← All games](../../README.md)
 
@@ -20,7 +20,7 @@
 
 </details>
 
-## C619CC7FE091C312
+## C619CC7FE091C312 (v1.5.0)
 
 <details><summary>10 cheats</summary>
 
@@ -37,7 +37,7 @@
 
 </details>
 
-## FFEDEB38F462558E
+## FFEDEB38F462558E (v1.4.0)
 
 <details><summary>10 cheats</summary>
 

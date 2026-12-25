@@ -6,6 +6,16 @@
  "regions": "AU/EU/HK/JP/US",
  "builds": [
   {
+   "id": "CFF50AFDA441CC05",
+   "version": "1.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Inf Heart"
+   ]
+  },
+  {
    "id": "6290D08CEB02EA4D",
    "version": "1.0.0",
    "cheats": 2,
@@ -13,16 +23,6 @@
    "names": [
     "Inf Heart",
     "Invincible"
-   ]
-  },
-  {
-   "id": "CFF50AFDA441CC05",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Invincible",
-    "Inf Heart"
    ]
   }
  ]

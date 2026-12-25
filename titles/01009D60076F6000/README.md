@@ -5,11 +5,11 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `69B592D46012E549` | 2.1.92 | 11 | [cheats/69B592D46012E549.txt](cheats/69B592D46012E549.txt) |
+| `0988BA5931F79147` | 2.1.91 | 56 | [cheats/0988BA5931F79147.txt](cheats/0988BA5931F79147.txt) |
+| `41353EF03C96CF44` | 2.1.9 | 10 | [cheats/41353EF03C96CF44.txt](cheats/41353EF03C96CF44.txt) |
+| `B3116BD471906840` | 2.1.4 | 1 | [cheats/B3116BD471906840.txt](cheats/B3116BD471906840.txt) |
 | `E1CCDCCC11E3D04B` | 1.9.0 | 3 | [cheats/E1CCDCCC11E3D04B.txt](cheats/E1CCDCCC11E3D04B.txt) |
 | `86B75B735E8CE94B` | 1.7.0 | 3 | [cheats/86B75B735E8CE94B.txt](cheats/86B75B735E8CE94B.txt) |
-| `0988BA5931F79147` | ? | 56 | [cheats/0988BA5931F79147.txt](cheats/0988BA5931F79147.txt) |
-| `41353EF03C96CF44` | ? | 10 | [cheats/41353EF03C96CF44.txt](cheats/41353EF03C96CF44.txt) |
-| `B3116BD471906840` | ? | 1 | [cheats/B3116BD471906840.txt](cheats/B3116BD471906840.txt) |
 
 [← All games](../../README.md)
 
@@ -33,27 +33,7 @@ Credits: TomSwitch
 
 </details>
 
-## E1CCDCCC11E3D04B (v1.9.0)
-
-<details><summary>3 cheats</summary>
-
-- Change Coin 9999
-- Inf Ammo
-- HP Max
-
-</details>
-
-## 86B75B735E8CE94B (v1.7.0)
-
-<details><summary>3 cheats</summary>
-
-- Change Coin 9999
-- Inf Ammo
-- HP Max
-
-</details>
-
-## 0988BA5931F79147
+## 0988BA5931F79147 (v2.1.91)
 
 Credits: SveinParty
 
@@ -118,7 +98,7 @@ Credits: SveinParty
 
 </details>
 
-## 41353EF03C96CF44
+## 41353EF03C96CF44 (v2.1.9)
 
 Credits: Desconhecido 
 
@@ -137,10 +117,30 @@ Credits: Desconhecido
 
 </details>
 
-## B3116BD471906840
+## B3116BD471906840 (v2.1.4)
 
 <details><summary>1 cheats</summary>
 
 - Change Coin 9999
+
+</details>
+
+## E1CCDCCC11E3D04B (v1.9.0)
+
+<details><summary>3 cheats</summary>
+
+- Change Coin 9999
+- Inf Ammo
+- HP Max
+
+</details>
+
+## 86B75B735E8CE94B (v1.7.0)
+
+<details><summary>3 cheats</summary>
+
+- Change Coin 9999
+- Inf Ammo
+- HP Max
 
 </details>

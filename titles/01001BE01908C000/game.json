@@ -6,8 +6,33 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "EBD417A7EB6B5486",
+   "version": "1.0.4",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "nitro player full enemy 0",
+    "driftx16",
+    "  t=0",
+    "use pt to have 100pt 1M coins",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "9DC8F0A09998B608",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "nitro player full enemy 0",
+    "use pt to have 100pt 1M coins",
+    "  t=0",
+    "driftx16"
+   ]
+  },
+  {
    "id": "012294C1E2D28A79",
-   "version": "1.04",
+   "version": "1.0.1",
    "cheats": 99,
    "credits": null,
    "names": [
@@ -110,31 +135,6 @@
     "  t=0",
     "  t=0",
     "drift x16"
-   ]
-  },
-  {
-   "id": "EBD417A7EB6B5486",
-   "version": "1.0.4",
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "nitro player full enemy 0",
-    "driftx16",
-    "  t=0",
-    "use pt to have 100pt 1M coins",
-    "Off enable"
-   ]
-  },
-  {
-   "id": "9DC8F0A09998B608",
-   "version": "1.0.3",
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "nitro player full enemy 0",
-    "use pt to have 100pt 1M coins",
-    "  t=0",
-    "driftx16"
    ]
   },
   {

@@ -6,6 +6,15 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "4D266D1AD3E90E74",
+   "version": "1.0.4",
+   "cheats": 1,
+   "credits": "1 code",
+   "names": [
+    "Unlimited Money 1.0.4 version"
+   ]
+  },
+  {
    "id": "32EB581C7D9BE094",
    "version": "1.0.3",
    "cheats": 20,
@@ -31,15 +40,6 @@
     "Cole x4",
     "Cole x8",
     "Cole x16"
-   ]
-  },
-  {
-   "id": "4D266D1AD3E90E74",
-   "version": null,
-   "cheats": 1,
-   "credits": "1 code",
-   "names": [
-    "Unlimited Money 1.0.4 version"
    ]
   },
   {

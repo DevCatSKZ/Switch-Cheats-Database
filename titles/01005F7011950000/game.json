@@ -6,6 +6,20 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "BF34BBC69AB7C936",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf Shield",
+    "Inf Ammo",
+    "Moon Jump ZiT",
+    "Walk Through Walls (Hold ZL)",
+    "Invincible"
+   ]
+  },
+  {
    "id": "5A5E278A9102D445",
    "version": null,
    "cheats": 6,
@@ -17,20 +31,6 @@
     "Inf HP",
     "Inf Shield",
     "Inf Ammo"
-   ]
-  },
-  {
-   "id": "BF34BBC69AB7C936",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "Inf HP",
-    "Inf Shield",
-    "Inf Ammo",
-    "Moon Jump ZiT",
-    "Walk Through Walls (Hold ZL)",
-    "Invincible"
    ]
   },
   {

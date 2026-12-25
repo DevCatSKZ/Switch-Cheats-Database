@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `219522748B02D4A9` | ? | 36 | [cheats/219522748B02D4A9.txt](cheats/219522748B02D4A9.txt) |
+| `219522748B02D4A9` | 1.0.1 | 36 | [cheats/219522748B02D4A9.txt](cheats/219522748B02D4A9.txt) |
 | `4E425EFAA7C59230` | ? | 26 | [cheats/4E425EFAA7C59230.txt](cheats/4E425EFAA7C59230.txt) |
 
 [← All games](../../README.md)
 
-## 219522748B02D4A9
+## 219522748B02D4A9 (v1.0.1)
 
 <details><summary>36 cheats</summary>
 

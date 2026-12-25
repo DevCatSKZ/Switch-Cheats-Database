@@ -4,10 +4,18 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `2745FD4AFF073F4E` | 2.0.0 | 1 | [cheats/2745FD4AFF073F4E.txt](cheats/2745FD4AFF073F4E.txt) |
 | `15B87FDC1D89954C` | ? | 3 | [cheats/15B87FDC1D89954C.txt](cheats/15B87FDC1D89954C.txt) |
-| `2745FD4AFF073F4E` | ? | 1 | [cheats/2745FD4AFF073F4E.txt](cheats/2745FD4AFF073F4E.txt) |
 
 [← All games](../../README.md)
+
+## 2745FD4AFF073F4E (v2.0.0)
+
+<details><summary>1 cheats</summary>
+
+- Hearts MAX
+
+</details>
 
 ## 15B87FDC1D89954C
 
@@ -16,13 +24,5 @@
 - Moon Jump
 - Speed UP
 - Inf Heart
-
-</details>
-
-## 2745FD4AFF073F4E
-
-<details><summary>1 cheats</summary>
-
-- Hearts MAX
 
 </details>

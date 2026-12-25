@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `9356531EDD2EC448` | 1.0.0.4633 | 12 | [cheats/9356531EDD2EC448.txt](cheats/9356531EDD2EC448.txt) |
-| `10BE30FEAD5AD443` | ? | 9 | [cheats/10BE30FEAD5AD443.txt](cheats/10BE30FEAD5AD443.txt) |
-| `35577FD32A942E48` | ? | 11 | [cheats/35577FD32A942E48.txt](cheats/35577FD32A942E48.txt) |
+| `35577FD32A942E48` | 1.0.0.4631 | 11 | [cheats/35577FD32A942E48.txt](cheats/35577FD32A942E48.txt) |
+| `10BE30FEAD5AD443` | 1.0.0.4625 | 9 | [cheats/10BE30FEAD5AD443.txt](cheats/10BE30FEAD5AD443.txt) |
 
 [← All games](../../README.md)
 
@@ -29,23 +29,7 @@
 
 </details>
 
-## 10BE30FEAD5AD443
-
-<details><summary>9 cheats</summary>
-
-- MasterCode
-- Inf Money
-- Inf Energy
-- Inf Items
-- Tool do not brake
-- Instant Working
-- Instant Crafting
-- Instant Progress
-- MasterCode
-
-</details>
-
-## 35577FD32A942E48
+## 35577FD32A942E48 (v1.0.0.4631)
 
 <details><summary>11 cheats</summary>
 
@@ -60,5 +44,21 @@
 - Instant finish action
 - Unfair Trading (Not Suggest)
 - Can Sleep (Save) even not Tired
+
+</details>
+
+## 10BE30FEAD5AD443 (v1.0.0.4625)
+
+<details><summary>9 cheats</summary>
+
+- MasterCode
+- Inf Money
+- Inf Energy
+- Inf Items
+- Tool do not brake
+- Instant Working
+- Instant Crafting
+- Instant Progress
+- MasterCode
 
 </details>

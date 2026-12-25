@@ -18,6 +18,40 @@
    ]
   },
   {
+   "id": "A38237A9BFEF6131",
+   "version": "2.2.0",
+   "cheats": 5,
+   "credits": "Snakes",
+   "names": [
+    "99 Energy",
+    "99,999 Money",
+    "999 HP",
+    "99 Armor",
+    "Made by Snakes"
+   ]
+  },
+  {
+   "id": "F1496A8D2EFFC1D2",
+   "version": "2.0.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf. HP 999",
+    "Money 99,999"
+   ]
+  },
+  {
+   "id": "678A5068B1DB8450",
+   "version": "1.03",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Money 99999",
+    "Max HP 999",
+    "HP does not decrease"
+   ]
+  },
+  {
    "id": "0F3B375B8E9518C9",
    "version": null,
    "cheats": 5,
@@ -42,30 +76,6 @@
    ]
   },
   {
-   "id": "678A5068B1DB8450",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Money 99999",
-    "Max HP 999",
-    "HP does not decrease"
-   ]
-  },
-  {
-   "id": "A38237A9BFEF6131",
-   "version": null,
-   "cheats": 5,
-   "credits": "Snakes",
-   "names": [
-    "99 Energy",
-    "99,999 Money",
-    "999 HP",
-    "99 Armor",
-    "Made by Snakes"
-   ]
-  },
-  {
    "id": "C7FF904FC4340565",
    "version": null,
    "cheats": 11,
@@ -82,16 +92,6 @@
     "5 times the damage to the enemy",
     "Damage to enemies 100 times",
     "Unlimited card deletion in the store"
-   ]
-  },
-  {
-   "id": "F1496A8D2EFFC1D2",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Inf. HP 999",
-    "Money 99,999"
    ]
   }
  ]

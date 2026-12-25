@@ -4,15 +4,44 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `DB0700010FEE8447` | 1.0.4 | 2 | [cheats/DB0700010FEE8447.txt](cheats/DB0700010FEE8447.txt) |
+| `04B125635599F349` | 1.0.3 | 4 | [cheats/04B125635599F349.txt](cheats/04B125635599F349.txt) |
+| `296658DE5EF59049` | 1.0.2 | 2 | [cheats/296658DE5EF59049.txt](cheats/296658DE5EF59049.txt) |
 | `2E9E54A353A61742` | 1.0.14 | 39 | [cheats/2E9E54A353A61742.txt](cheats/2E9E54A353A61742.txt) |
-| `04B125635599F349` | ? | 4 | [cheats/04B125635599F349.txt](cheats/04B125635599F349.txt) |
-| `13265E4EBA0F0D41` | ? | 2 | [cheats/13265E4EBA0F0D41.txt](cheats/13265E4EBA0F0D41.txt) |
-| `296658DE5EF59049` | ? | 2 | [cheats/296658DE5EF59049.txt](cheats/296658DE5EF59049.txt) |
-| `49BFAD179AF06E42` | ? | 4 | [cheats/49BFAD179AF06E42.txt](cheats/49BFAD179AF06E42.txt) |
-| `C3C6A6DC345FE046` | ? | 40 | [cheats/C3C6A6DC345FE046.txt](cheats/C3C6A6DC345FE046.txt) |
-| `DB0700010FEE8447` | ? | 2 | [cheats/DB0700010FEE8447.txt](cheats/DB0700010FEE8447.txt) |
+| `C3C6A6DC345FE046` | 1.0.11 | 40 | [cheats/C3C6A6DC345FE046.txt](cheats/C3C6A6DC345FE046.txt) |
+| `49BFAD179AF06E42` | 1.0.10 | 4 | [cheats/49BFAD179AF06E42.txt](cheats/49BFAD179AF06E42.txt) |
+| `13265E4EBA0F0D41` | 1.0.1 | 2 | [cheats/13265E4EBA0F0D41.txt](cheats/13265E4EBA0F0D41.txt) |
 
 [← All games](../../README.md)
+
+## DB0700010FEE8447 (v1.0.4)
+
+<details><summary>2 cheats</summary>
+
+- Add Cash with minus
+- Add Coins with minus
+
+</details>
+
+## 04B125635599F349 (v1.0.3)
+
+<details><summary>4 cheats</summary>
+
+- Add Cash with minus
+- Add Coins with minus
+- Add 1000000 Cash with Minus
+- Add 5000 K Coins with Minus
+
+</details>
+
+## 296658DE5EF59049 (v1.0.2)
+
+<details><summary>2 cheats</summary>
+
+- 9999 K Coins
+- 99999999 Cash
+
+</details>
 
 ## 2E9E54A353A61742 (v1.0.14)
 
@@ -60,47 +89,7 @@
 
 </details>
 
-## 04B125635599F349
-
-<details><summary>4 cheats</summary>
-
-- Add Cash with minus
-- Add Coins with minus
-- Add 1000000 Cash with Minus
-- Add 5000 K Coins with Minus
-
-</details>
-
-## 13265E4EBA0F0D41
-
-<details><summary>2 cheats</summary>
-
-- 9999 K Coins Lionheartwolf
-- 99999999 Cash
-
-</details>
-
-## 296658DE5EF59049
-
-<details><summary>2 cheats</summary>
-
-- 9999 K Coins
-- 99999999 Cash
-
-</details>
-
-## 49BFAD179AF06E42
-
-<details><summary>4 cheats</summary>
-
-- 1,000,000 Money
-- 1,000,000 Coins
-- 1,000,000 Coins V2
-- 1,000,000 Coins V1
-
-</details>
-
-## C3C6A6DC345FE046
+## C3C6A6DC345FE046 (v1.0.11)
 
 <details><summary>40 cheats</summary>
 
@@ -147,11 +136,22 @@
 
 </details>
 
-## DB0700010FEE8447
+## 49BFAD179AF06E42 (v1.0.10)
+
+<details><summary>4 cheats</summary>
+
+- 1,000,000 Money
+- 1,000,000 Coins
+- 1,000,000 Coins V2
+- 1,000,000 Coins V1
+
+</details>
+
+## 13265E4EBA0F0D41 (v1.0.1)
 
 <details><summary>2 cheats</summary>
 
-- Add Cash with minus
-- Add Coins with minus
+- 9999 K Coins Lionheartwolf
+- 99999999 Cash
 
 </details>

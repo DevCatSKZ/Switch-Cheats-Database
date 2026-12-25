@@ -4,11 +4,22 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `5D678E584423275C` | 1.2 | 4 | [cheats/5D678E584423275C.txt](cheats/5D678E584423275C.txt) |
 | `46FBE5279DB0511B` | ? | 7 | [cheats/46FBE5279DB0511B.txt](cheats/46FBE5279DB0511B.txt) |
-| `5D678E584423275C` | ? | 4 | [cheats/5D678E584423275C.txt](cheats/5D678E584423275C.txt) |
 | `C013B93E5320CF27` | ? | 11 | [cheats/C013B93E5320CF27.txt](cheats/C013B93E5320CF27.txt) |
 
 [← All games](../../README.md)
+
+## 5D678E584423275C (v1.2)
+
+<details><summary>4 cheats</summary>
+
+- inf. Air
+- inf. HP x99
+- Max XP
+- Inf. HP
+
+</details>
 
 ## 46FBE5279DB0511B
 
@@ -21,17 +32,6 @@
 - Inf Missile
 - Max Heart
 - Walk Through Walls:(Hold ZL)
-
-</details>
-
-## 5D678E584423275C
-
-<details><summary>4 cheats</summary>
-
-- inf. Air
-- inf. HP x99
-- Max XP
-- Inf. HP
 
 </details>
 

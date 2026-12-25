@@ -4,50 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9C4A5006B994E86E` | ? | 15 | [cheats/9C4A5006B994E86E.txt](cheats/9C4A5006B994E86E.txt) |
+| `BA8129448B1ECB07` | 1.9.106169 | 98 | [cheats/BA8129448B1ECB07.txt](cheats/BA8129448B1ECB07.txt) |
+| `E500A363D43B1CCC` | 1.8.105268 | 1 | [cheats/E500A363D43B1CCC.txt](cheats/E500A363D43B1CCC.txt) |
+| `9C4A5006B994E86E` | 1.2.99444 | 15 | [cheats/9C4A5006B994E86E.txt](cheats/9C4A5006B994E86E.txt) |
 | `B6E63986D4FEE5FD` | ? | 7 | [cheats/B6E63986D4FEE5FD.txt](cheats/B6E63986D4FEE5FD.txt) |
-| `BA8129448B1ECB07` | ? | 98 | [cheats/BA8129448B1ECB07.txt](cheats/BA8129448B1ECB07.txt) |
-| `E500A363D43B1CCC` | ? | 1 | [cheats/E500A363D43B1CCC.txt](cheats/E500A363D43B1CCC.txt) |
 
 [← All games](../../README.md)
 
-## 9C4A5006B994E86E
-
-<details><summary>15 cheats</summary>
-
-- Infin Money @DONNYDJARUM
-- Infin HP @DONNYDJARUM
-- Infin MP & Energy @DONNYDJARUM
-- Medicine on Infin @DONNYDJARUM
-- Medicine Off Infin @DONNYDJARUM
-- Instant Kill @DONNYDJARUM
-- Get Quick Level @DONNYDJARUM
-- Infin Money @DONNYDJARUM
-- Infin Money
-- Infin HP
-- Infin MP & Energy
-- Medicine on Infin
-- Medicine Off Infin
-- Instant Kill
-- Get Quick Level
-
-</details>
-
-## B6E63986D4FEE5FD
-
-<details><summary>7 cheats</summary>
-
-- 1P SPEED ATACK NORMAL
-- 1P SPEED ATTACK 5X
-- 1P SPEED ATTACK 2X
-- 1P SPEED ATTACK 3X
-- 1P SPEED ATACK NORMAL
-- 1P SPEED ATTACK 5X
-- 1P SPEED ATACK 5X
-
-</details>
-
-## BA8129448B1ECB07
+## BA8129448B1ECB07 (v1.9.106169)
 
 <details><summary>98 cheats</summary>
 
@@ -152,10 +116,46 @@
 
 </details>
 
-## E500A363D43B1CCC
+## E500A363D43B1CCC (v1.8.105268)
 
 <details><summary>1 cheats</summary>
 
 - Gold Coin 7777//Gold Coin 7777
+
+</details>
+
+## 9C4A5006B994E86E (v1.2.99444)
+
+<details><summary>15 cheats</summary>
+
+- Infin Money @DONNYDJARUM
+- Infin HP @DONNYDJARUM
+- Infin MP & Energy @DONNYDJARUM
+- Medicine on Infin @DONNYDJARUM
+- Medicine Off Infin @DONNYDJARUM
+- Instant Kill @DONNYDJARUM
+- Get Quick Level @DONNYDJARUM
+- Infin Money @DONNYDJARUM
+- Infin Money
+- Infin HP
+- Infin MP & Energy
+- Medicine on Infin
+- Medicine Off Infin
+- Instant Kill
+- Get Quick Level
+
+</details>
+
+## B6E63986D4FEE5FD
+
+<details><summary>7 cheats</summary>
+
+- 1P SPEED ATACK NORMAL
+- 1P SPEED ATTACK 5X
+- 1P SPEED ATTACK 2X
+- 1P SPEED ATTACK 3X
+- 1P SPEED ATACK NORMAL
+- 1P SPEED ATTACK 5X
+- 1P SPEED ATACK 5X
 
 </details>

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `F97DD29858242FF8` | ? | 30 | [cheats/F97DD29858242FF8.txt](cheats/F97DD29858242FF8.txt) |
+| `F97DD29858242FF8` | 1.0.0.1 | 30 | [cheats/F97DD29858242FF8.txt](cheats/F97DD29858242FF8.txt) |
 
 [← All games](../../README.md)
 
-## F97DD29858242FF8
+## F97DD29858242FF8 (v1.0.0.1)
 
 <details><summary>30 cheats</summary>
 

@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `8A39E660F956BB00` | 1.0.3 | 88 | [cheats/8A39E660F956BB00.txt](cheats/8A39E660F956BB00.txt) |
+| `FF114A09D935BE7A` | 1.0.2 | 3 | [cheats/FF114A09D935BE7A.txt](cheats/FF114A09D935BE7A.txt) |
 | `AB09E78CDFEC6E08` | ? | 1 | [cheats/AB09E78CDFEC6E08.txt](cheats/AB09E78CDFEC6E08.txt) |
-| `FF114A09D935BE7A` | ? | 3 | [cheats/FF114A09D935BE7A.txt](cheats/FF114A09D935BE7A.txt) |
 
 [← All games](../../README.md)
 
@@ -105,20 +105,20 @@
 
 </details>
 
-## AB09E78CDFEC6E08
-
-<details><summary>1 cheats</summary>
-
-- Lock Upgrade Points
-
-</details>
-
-## FF114A09D935BE7A
+## FF114A09D935BE7A (v1.0.2)
 
 <details><summary>3 cheats</summary>
 
 - HP - Thanks to Gamerjin for the pointer
 - Upgrade Points
 - HP
+
+</details>
+
+## AB09E78CDFEC6E08
+
+<details><summary>1 cheats</summary>
+
+- Lock Upgrade Points
 
 </details>

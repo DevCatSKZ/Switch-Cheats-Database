@@ -45,19 +45,8 @@
    ]
   },
   {
-   "id": "4D630AF93AC272DC",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "max GIL",
-    "Cloud max XP",
-    "Barret max XP"
-   ]
-  },
-  {
    "id": "99B42A70EC0234B5",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 62,
    "credits": null,
    "names": [
@@ -123,6 +112,17 @@
     "Item Slot 1 Ribbon x98",
     "Max AP After Battle",
     "Bring Back Aeris"
+   ]
+  },
+  {
+   "id": "4D630AF93AC272DC",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "max GIL",
+    "Cloud max XP",
+    "Barret max XP"
    ]
   }
  ]

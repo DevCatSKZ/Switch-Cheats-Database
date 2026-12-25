@@ -5,13 +5,13 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `6BAE122EA063FFEB` | 1.0.8 | 27 | [cheats/6BAE122EA063FFEB.txt](cheats/6BAE122EA063FFEB.txt) |
-| `4E9E9501D27DD02E` | ? | 4 | [cheats/4E9E9501D27DD02E.txt](cheats/4E9E9501D27DD02E.txt) |
+| `6B721D06B7BBB451` | 1.0.7 | 20 | [cheats/6B721D06B7BBB451.txt](cheats/6B721D06B7BBB451.txt) |
+| `832995CFF172D59D` | 1.0.6 | 21 | [cheats/832995CFF172D59D.txt](cheats/832995CFF172D59D.txt) |
+| `C903ABD00F428B59` | 1.0.5 | 18 | [cheats/C903ABD00F428B59.txt](cheats/C903ABD00F428B59.txt) |
+| `BE0EFDE5580470DB` | 1.0.4 | 20 | [cheats/BE0EFDE5580470DB.txt](cheats/BE0EFDE5580470DB.txt) |
+| `4E9E9501D27DD02E` | 1.0.2 | 4 | [cheats/4E9E9501D27DD02E.txt](cheats/4E9E9501D27DD02E.txt) |
 | `5017110DB5AAC6CC` | ? | 13 | [cheats/5017110DB5AAC6CC.txt](cheats/5017110DB5AAC6CC.txt) |
-| `6B721D06B7BBB451` | ? | 20 | [cheats/6B721D06B7BBB451.txt](cheats/6B721D06B7BBB451.txt) |
 | `78A0EDFBD60C976E` | ? | 4 | [cheats/78A0EDFBD60C976E.txt](cheats/78A0EDFBD60C976E.txt) |
-| `832995CFF172D59D` | ? | 21 | [cheats/832995CFF172D59D.txt](cheats/832995CFF172D59D.txt) |
-| `BE0EFDE5580470DB` | ? | 20 | [cheats/BE0EFDE5580470DB.txt](cheats/BE0EFDE5580470DB.txt) |
-| `C903ABD00F428B59` | ? | 18 | [cheats/C903ABD00F428B59.txt](cheats/C903ABD00F428B59.txt) |
 | `EAE04EDB51679145` | ? | 30 | [cheats/EAE04EDB51679145.txt](cheats/EAE04EDB51679145.txt) |
 
 [← All games](../../README.md)
@@ -50,7 +50,114 @@
 
 </details>
 
-## 4E9E9501D27DD02E
+## 6B721D06B7BBB451 (v1.0.7)
+
+<details><summary>20 cheats</summary>
+
+- Max Gems
+- Max Gold Coins
+- Max Cole
+- Max AlchemyLVL
+- Inf AP
+- Ryza Max Lv
+- Ryza Max Exp
+- Ryza HP 9999
+- Ryza AP 999
+- Ryza Stats 1000
+- Lent Max Lv
+- Lent Max Exp
+- Lent HP 9999
+- Lent AP 999
+- Lent All Stats 1000
+- Tao Max Lv
+- Tao Max Exp
+- Tao HP 9999
+- Tao AP 999
+- Tao All Stats 1000
+
+</details>
+
+## 832995CFF172D59D (v1.0.6)
+
+<details><summary>21 cheats</summary>
+
+- Max Gems
+- Max Gold Coins
+- Max Cole
+- Max AlchemyLVL
+- Inf AP
+- Ryza Max Lv
+- Ryza Max Exp
+- Ryza HP 9999
+- Ryza AP 999
+- Ryza Stats 1000
+- Lent Max Lv
+- Lent Max Exp
+- Lent HP 9999
+- Lent AP 999
+- Lent All Stats 1000
+- Tao Max Lv
+- Tao Max Exp
+- Tao HP 9999
+- Tao AP 999
+- Tao All Stats 1000
+- All Container Items Quality 999
+
+</details>
+
+## C903ABD00F428B59 (v1.0.5)
+
+<details><summary>18 cheats</summary>
+
+- Max Alchemy LV
+- Gold 9999999
+- Ryza HP 9999
+- Lent Max Lv
+- Ryza Max Exp
+- Tao AP 999
+- Lent Max Exp
+- Lent HP 9999
+- Ryza Max Lv
+- Tao Max Exp
+- Lent AP 999
+- Lent All Status 1000
+- Item x 999
+- Ryza AP 999
+- Tao All Status 1000
+- Tao HP 9999
+- Tao Max Lv
+- Ryza Status 1000
+
+</details>
+
+## BE0EFDE5580470DB (v1.0.4)
+
+<details><summary>20 cheats</summary>
+
+- Max Cole
+- Max Gems
+- Inf AP
+- Max Alchemy LVL
+- Ryza Max Lv
+- Ryza Max Exp
+- Ryza HP 9999
+- Ryza AP 999
+- Ryza ATK DEF SPD DEX 999
+- Lent Max Lv
+- Lent Max Exp
+- Lent HP 9999
+- Lent AP 999
+- Lent ATK DEF SPD DEX 999
+- Tao Max Lv
+- Tao Max Exp
+- Tao HP 9999
+- Tao AP 999
+- Tao ATK DEF SPD DEX 999
+- Item Container Quality 999
+
+</details>
+
+## 4E9E9501D27DD02E (v1.0.2)
 
 <details><summary>4 cheats</summary>
 
@@ -81,33 +188,6 @@
 
 </details>
 
-## 6B721D06B7BBB451
-
-<details><summary>20 cheats</summary>
-
-- Max Gems
-- Max Gold Coins
-- Max Cole
-- Max AlchemyLVL
-- Inf AP
-- Ryza Max Lv
-- Ryza Max Exp
-- Ryza HP 9999
-- Ryza AP 999
-- Ryza Stats 1000
-- Lent Max Lv
-- Lent Max Exp
-- Lent HP 9999
-- Lent AP 999
-- Lent All Stats 1000
-- Tao Max Lv
-- Tao Max Exp
-- Tao HP 9999
-- Tao AP 999
-- Tao All Stats 1000
-
-</details>
-
 ## 78A0EDFBD60C976E
 
 <details><summary>4 cheats</summary>
@@ -116,86 +196,6 @@
 - Max Gem
 - Max Gold
 - Max Money
-
-</details>
-
-## 832995CFF172D59D
-
-<details><summary>21 cheats</summary>
-
-- Max Gems
-- Max Gold Coins
-- Max Cole
-- Max AlchemyLVL
-- Inf AP
-- Ryza Max Lv
-- Ryza Max Exp
-- Ryza HP 9999
-- Ryza AP 999
-- Ryza Stats 1000
-- Lent Max Lv
-- Lent Max Exp
-- Lent HP 9999
-- Lent AP 999
-- Lent All Stats 1000
-- Tao Max Lv
-- Tao Max Exp
-- Tao HP 9999
-- Tao AP 999
-- Tao All Stats 1000
-- All Container Items Quality 999
-
-</details>
-
-## BE0EFDE5580470DB
-
-<details><summary>20 cheats</summary>
-
-- Max Cole
-- Max Gems
-- Inf AP
-- Max Alchemy LVL
-- Ryza Max Lv
-- Ryza Max Exp
-- Ryza HP 9999
-- Ryza AP 999
-- Ryza ATK DEF SPD DEX 999
-- Lent Max Lv
-- Lent Max Exp
-- Lent HP 9999
-- Lent AP 999
-- Lent ATK DEF SPD DEX 999
-- Tao Max Lv
-- Tao Max Exp
-- Tao HP 9999
-- Tao AP 999
-- Tao ATK DEF SPD DEX 999
-- Item Container Quality 999
-
-</details>
-
-## C903ABD00F428B59
-
-<details><summary>18 cheats</summary>
-
-- Max Alchemy LV
-- Gold 9999999
-- Ryza HP 9999
-- Lent Max Lv
-- Ryza Max Exp
-- Tao AP 999
-- Lent Max Exp
-- Lent HP 9999
-- Ryza Max Lv
-- Tao Max Exp
-- Lent AP 999
-- Lent All Status 1000
-- Item x 999
-- Ryza AP 999
-- Tao All Status 1000
-- Tao HP 9999
-- Tao Max Lv
-- Ryza Status 1000
 
 </details>
 

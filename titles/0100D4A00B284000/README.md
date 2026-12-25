@@ -4,12 +4,21 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `80E78E7022B9ECED` | 1.2.0 | 2 | [cheats/80E78E7022B9ECED.txt](cheats/80E78E7022B9ECED.txt) |
 | `37B864C8E751D8B8` | ? | 92 | [cheats/37B864C8E751D8B8.txt](cheats/37B864C8E751D8B8.txt) |
-| `80E78E7022B9ECED` | ? | 2 | [cheats/80E78E7022B9ECED.txt](cheats/80E78E7022B9ECED.txt) |
 | `A5112833D406BEE2` | ? | 6 | [cheats/A5112833D406BEE2.txt](cheats/A5112833D406BEE2.txt) |
 | `E94C70E0CB65477E` | ? | 92 | [cheats/E94C70E0CB65477E.txt](cheats/E94C70E0CB65477E.txt) |
 
 [← All games](../../README.md)
+
+## 80E78E7022B9ECED (v1.2.0)
+
+<details><summary>2 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+
+</details>
 
 ## 37B864C8E751D8B8
 
@@ -107,15 +116,6 @@
 - MAX GFX QUALITY
 - MIN GFX QUALITY
 - DEFAULT GFX QUALITY
-
-</details>
-
-## 80E78E7022B9ECED
-
-<details><summary>2 cheats</summary>
-
-- 60 FPS
-- Default 30 FPS
 
 </details>
 

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D5446193E5BC2E4C` | ? | 1 | [cheats/D5446193E5BC2E4C.txt](cheats/D5446193E5BC2E4C.txt) |
+| `D5446193E5BC2E4C` | 1.0.4 | 1 | [cheats/D5446193E5BC2E4C.txt](cheats/D5446193E5BC2E4C.txt) |
 
 [← All games](../../README.md)
 
-## D5446193E5BC2E4C
+## D5446193E5BC2E4C (v1.0.4)
 
 <details><summary>1 cheats</summary>
 

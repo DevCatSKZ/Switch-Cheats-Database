@@ -4,26 +4,136 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `06646FDDD47A619F` | 9.0.0 | 3 | [cheats/06646FDDD47A619F.txt](cheats/06646FDDD47A619F.txt) |
+| `875F34E0D735B604` | 8.1.0 | 17 | [cheats/875F34E0D735B604.txt](cheats/875F34E0D735B604.txt) |
+| `D45361E905C9E3C1` | 8.0.0 | 12 | [cheats/D45361E905C9E3C1.txt](cheats/D45361E905C9E3C1.txt) |
+| `9FE4E3C363968930` | 7.0.0 | 8 | [cheats/9FE4E3C363968930.txt](cheats/9FE4E3C363968930.txt) |
+| `1B4270CED2653872` | 6.1.0 | 1 | [cheats/1B4270CED2653872.txt](cheats/1B4270CED2653872.txt) |
+| `343D891A4BCF0684` | 3.0.1 | 2 | [cheats/343D891A4BCF0684.txt](cheats/343D891A4BCF0684.txt) |
+| `3EAE0063B12FD81E` | 13.0.4 | 10 | [cheats/3EAE0063B12FD81E.txt](cheats/3EAE0063B12FD81E.txt) |
 | `730C2141EEBF9885` | 13.0.3 | 21 | [cheats/730C2141EEBF9885.txt](cheats/730C2141EEBF9885.txt) |
 | `CBD5A9B56EA859BA` | 13.0.2 | 25 | [cheats/CBD5A9B56EA859BA.txt](cheats/CBD5A9B56EA859BA.txt) |
 | `B9B166DF1DB90BAF` | 13.0.1 | 22 | [cheats/B9B166DF1DB90BAF.txt](cheats/B9B166DF1DB90BAF.txt) |
+| `77104350C9768709` | 13.0.0 | 3 | [cheats/77104350C9768709.txt](cheats/77104350C9768709.txt) |
+| `9825A8B3C3904A82` | 12.0.0 | 6 | [cheats/9825A8B3C3904A82.txt](cheats/9825A8B3C3904A82.txt) |
+| `7A77E0D95E57814C` | 11.0.1 | 13 | [cheats/7A77E0D95E57814C.txt](cheats/7A77E0D95E57814C.txt) |
+| `4A3F8ED7DCCE3AD4` | 11.0.0 | 8 | [cheats/4A3F8ED7DCCE3AD4.txt](cheats/4A3F8ED7DCCE3AD4.txt) |
+| `B0CB5479F051741A` | 10.1.0 | 9 | [cheats/B0CB5479F051741A.txt](cheats/B0CB5479F051741A.txt) |
 | `2EF410F4D4D2D279` | 1.2.0 | 4 | [cheats/2EF410F4D4D2D279.txt](cheats/2EF410F4D4D2D279.txt) |
 | `4590C9BB2C530754` | 1.12.0 | 16 | [cheats/4590C9BB2C530754.txt](cheats/4590C9BB2C530754.txt) |
-| `06646FDDD47A619F` | ? | 3 | [cheats/06646FDDD47A619F.txt](cheats/06646FDDD47A619F.txt) |
-| `1B4270CED2653872` | ? | 1 | [cheats/1B4270CED2653872.txt](cheats/1B4270CED2653872.txt) |
-| `343D891A4BCF0684` | ? | 2 | [cheats/343D891A4BCF0684.txt](cheats/343D891A4BCF0684.txt) |
-| `3EAE0063B12FD81E` | ? | 10 | [cheats/3EAE0063B12FD81E.txt](cheats/3EAE0063B12FD81E.txt) |
-| `4A3F8ED7DCCE3AD4` | ? | 8 | [cheats/4A3F8ED7DCCE3AD4.txt](cheats/4A3F8ED7DCCE3AD4.txt) |
-| `77104350C9768709` | ? | 3 | [cheats/77104350C9768709.txt](cheats/77104350C9768709.txt) |
-| `7A77E0D95E57814C` | ? | 13 | [cheats/7A77E0D95E57814C.txt](cheats/7A77E0D95E57814C.txt) |
-| `875F34E0D735B604` | ? | 17 | [cheats/875F34E0D735B604.txt](cheats/875F34E0D735B604.txt) |
-| `9825A8B3C3904A82` | ? | 6 | [cheats/9825A8B3C3904A82.txt](cheats/9825A8B3C3904A82.txt) |
-| `9FE4E3C363968930` | ? | 8 | [cheats/9FE4E3C363968930.txt](cheats/9FE4E3C363968930.txt) |
-| `B0CB5479F051741A` | ? | 9 | [cheats/B0CB5479F051741A.txt](cheats/B0CB5479F051741A.txt) |
-| `D45361E905C9E3C1` | ? | 12 | [cheats/D45361E905C9E3C1.txt](cheats/D45361E905C9E3C1.txt) |
 | `FD471EB458C915E7` | ? | 4 | [cheats/FD471EB458C915E7.txt](cheats/FD471EB458C915E7.txt) |
 
 [← All games](../../README.md)
+
+## 06646FDDD47A619F (v9.0.0)
+
+Credits: xtatu
+
+<details><summary>3 cheats</summary>
+
+- hit kill
+- hit kill off
+- all cpu no move
+
+</details>
+
+## 875F34E0D735B604 (v8.1.0)
+
+Credits: xtatu
+
+<details><summary>17 cheats</summary>
+
+- hit range normal
+- hit range 2x
+- hit range 10x
+- hit range 30x
+- invincible R pad throw off+hit kill+disable invicible
+- all cpu no move
+- speed move normal
+- speed move 2x
+- speed move 3x
+- jump+run up normal
+- jump+run up 2x
+- jump+run up 3x
+- hit kill
+- hit kill off
+- hit rangex30
+- hit range2x
+- hit range10x
+
+</details>
+
+## D45361E905C9E3C1 (v8.0.0)
+
+<details><summary>12 cheats</summary>
+
+- 01\# P1 0% damage(ZL+down)
+- 02\# P2 999% damage(ZL+right)
+- 03\# P3 999% damage(ZL+Left)
+- 04\# P4 999% damage(ZL+UP)
+- 05\# P5 999% damage(ZR+down)
+- 06\# P6 999% damage(ZR+right)
+- 07\# P7 999% damage(ZR+Left)
+- 08\# P8 999% damage(ZR+UP)
+- 01\# P1 0% damage(ZL+down
+- Inf. Hp
+- Master Hand
+- Giga Bowser
+
+</details>
+
+## 9FE4E3C363968930 (v7.0.0)
+
+Credits: Patjenova version 7.0.0
+
+<details><summary>8 cheats</summary>
+
+- 01\# P1 0% damage(ZL+down
+- 02\# P2 999% damage(ZL+right)
+- 03\# P3 999% damage(ZL+Left)
+- 04\# P4 999% damage(ZL+UP)
+- 05\# P5 999% damage(ZR+down)
+- 06\# P6 999% damage(ZR+right)
+- 07\# P7 999% damage(ZR+Left)
+- 08\# P8 999% damage(ZR+UP)
+
+</details>
+
+## 1B4270CED2653872 (v6.1.0)
+
+<details><summary>1 cheats</summary>
+
+- Have x255 Stocks
+
+</details>
+
+## 343D891A4BCF0684 (v3.0.1)
+
+<details><summary>2 cheats</summary>
+
+- 9.999.999 Gold
+- 9.999.999 Sp
+
+</details>
+
+## 3EAE0063B12FD81E (v13.0.4)
+
+Credits: Mike35
+
+<details><summary>10 cheats</summary>
+
+- 1P Invincible
+- Boss No Move
+- CPU No Move
+- Movement x2
+- Jump x2
+- 999.0 DMG
+- 999999D Money
+- 999.999.999 Gold
+- 999.999.999 Spirit Points
+- P1 0% damage(ZL+down)
+
+</details>
 
 ## 730C2141EEBF9885 (v13.0.3)
 
@@ -120,6 +230,86 @@ Credits: Jasonclarke1986 \| Avassalador
 
 </details>
 
+## 77104350C9768709 (v13.0.0)
+
+<details><summary>3 cheats</summary>
+
+- 120 FPS (Emulator)
+- Default 60 FPS
+- 30 FPS
+
+</details>
+
+## 9825A8B3C3904A82 (v12.0.0)
+
+<details><summary>6 cheats</summary>
+
+- cpu no move
+- cpu boss no move
+- 1p invincible
+- hit kill
+- Default 60 FPS
+- 30 FPS
+
+</details>
+
+## 7A77E0D95E57814C (v11.0.1)
+
+Credits: James12
+
+<details><summary>13 cheats</summary>
+
+- cpu no move
+- boss no move
+- 1p invicible
+- hit kill
+- hit kill off
+- 2hit Sandbag's
+- all cpu no move
+- speed move normal
+- speed move 2x
+- speed move 3x
+- jump+run up normal
+- jump+run up 2x
+- jump+run up 3x
+
+</details>
+
+## 4A3F8ED7DCCE3AD4 (v11.0.0)
+
+Credits: xtatu
+
+<details><summary>8 cheats</summary>
+
+- cpu no move
+- boss no move
+- All Players Instant KO
+- jump up +run speed normal
+- jump up+run speed 2x
+- jump up+run speed 3x
+- jump up+run speed 5x
+- 1p invicible
+
+</details>
+
+## B0CB5479F051741A (v10.1.0)
+
+Credits: xtatu
+
+<details><summary>9 cheats</summary>
+
+- hit kill both
+- hit kill both off
+- no move cpu
+- no move cpuoff
+- all boss no move attack
+- all boss no move attack off
+- all boss no move attack off
+- no move cpuoff
+- no move cpu off
+
+</details>
+
 ## 2EF410F4D4D2D279 (v1.2.0)
 
 <details><summary>4 cheats</summary>
@@ -153,196 +343,6 @@ Credits: Reclaimer Shawn
 - Player 6 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star
 - Player 7 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star
 - Player 8 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star
-
-</details>
-
-## 06646FDDD47A619F
-
-Credits: xtatu
-
-<details><summary>3 cheats</summary>
-
-- hit kill
-- hit kill off
-- all cpu no move
-
-</details>
-
-## 1B4270CED2653872
-
-<details><summary>1 cheats</summary>
-
-- Have x255 Stocks
-
-</details>
-
-## 343D891A4BCF0684
-
-<details><summary>2 cheats</summary>
-
-- 9.999.999 Gold
-- 9.999.999 Sp
-
-</details>
-
-## 3EAE0063B12FD81E
-
-Credits: Mike35
-
-<details><summary>10 cheats</summary>
-
-- 1P Invincible
-- Boss No Move
-- CPU No Move
-- Movement x2
-- Jump x2
-- 999.0 DMG
-- 999999D Money
-- 999.999.999 Gold
-- 999.999.999 Spirit Points
-- P1 0% damage(ZL+down)
-
-</details>
-
-## 4A3F8ED7DCCE3AD4
-
-Credits: xtatu
-
-<details><summary>8 cheats</summary>
-
-- cpu no move
-- boss no move
-- All Players Instant KO
-- jump up +run speed normal
-- jump up+run speed 2x
-- jump up+run speed 3x
-- jump up+run speed 5x
-- 1p invicible
-
-</details>
-
-## 77104350C9768709
-
-<details><summary>3 cheats</summary>
-
-- 120 FPS (Emulator)
-- Default 60 FPS
-- 30 FPS
-
-</details>
-
-## 7A77E0D95E57814C
-
-Credits: James12
-
-<details><summary>13 cheats</summary>
-
-- cpu no move
-- boss no move
-- 1p invicible
-- hit kill
-- hit kill off
-- 2hit Sandbag's
-- all cpu no move
-- speed move normal
-- speed move 2x
-- speed move 3x
-- jump+run up normal
-- jump+run up 2x
-- jump+run up 3x
-
-</details>
-
-## 875F34E0D735B604
-
-Credits: xtatu
-
-<details><summary>17 cheats</summary>
-
-- hit range normal
-- hit range 2x
-- hit range 10x
-- hit range 30x
-- invincible R pad throw off+hit kill+disable invicible
-- all cpu no move
-- speed move normal
-- speed move 2x
-- speed move 3x
-- jump+run up normal
-- jump+run up 2x
-- jump+run up 3x
-- hit kill
-- hit kill off
-- hit rangex30
-- hit range2x
-- hit range10x
-
-</details>
-
-## 9825A8B3C3904A82
-
-<details><summary>6 cheats</summary>
-
-- cpu no move
-- cpu boss no move
-- 1p invincible
-- hit kill
-- Default 60 FPS
-- 30 FPS
-
-</details>
-
-## 9FE4E3C363968930
-
-Credits: Patjenova version 7.0.0
-
-<details><summary>8 cheats</summary>
-
-- 01\# P1 0% damage(ZL+down
-- 02\# P2 999% damage(ZL+right)
-- 03\# P3 999% damage(ZL+Left)
-- 04\# P4 999% damage(ZL+UP)
-- 05\# P5 999% damage(ZR+down)
-- 06\# P6 999% damage(ZR+right)
-- 07\# P7 999% damage(ZR+Left)
-- 08\# P8 999% damage(ZR+UP)
-
-</details>
-
-## B0CB5479F051741A
-
-Credits: xtatu
-
-<details><summary>9 cheats</summary>
-
-- hit kill both
-- hit kill both off
-- no move cpu
-- no move cpuoff
-- all boss no move attack
-- all boss no move attack off
-- all boss no move attack off
-- no move cpuoff
-- no move cpu off
-
-</details>
-
-## D45361E905C9E3C1
-
-<details><summary>12 cheats</summary>
-
-- 01\# P1 0% damage(ZL+down)
-- 02\# P2 999% damage(ZL+right)
-- 03\# P3 999% damage(ZL+Left)
-- 04\# P4 999% damage(ZL+UP)
-- 05\# P5 999% damage(ZR+down)
-- 06\# P6 999% damage(ZR+right)
-- 07\# P7 999% damage(ZR+Left)
-- 08\# P8 999% damage(ZR+UP)
-- 01\# P1 0% damage(ZL+down
-- Inf. Hp
-- Master Hand
-- Giga Bowser
 
 </details>
 

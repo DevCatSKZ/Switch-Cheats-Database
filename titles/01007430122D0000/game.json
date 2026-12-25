@@ -6,6 +6,18 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "E1783A922CA90E2F",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Max Money when banking",
+    "Inf HP",
+    "No Hungry",
+    "8x EXP"
+   ]
+  },
+  {
    "id": "9B3DE98F500BA4FF",
    "version": null,
    "cheats": 8,
@@ -19,18 +31,6 @@
     "Max Bank Money",
     "Max Money",
     "Max HP"
-   ]
-  },
-  {
-   "id": "E1783A922CA90E2F",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Max Money when banking",
-    "Inf HP",
-    "No Hungry",
-    "8x EXP"
    ]
   }
  ]

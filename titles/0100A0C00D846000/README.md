@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `45A6F5FC8BBC954F` | 1.6.0 | 11 | [cheats/45A6F5FC8BBC954F.txt](cheats/45A6F5FC8BBC954F.txt) |
-| `5512012037076941` | ? | 11 | [cheats/5512012037076941.txt](cheats/5512012037076941.txt) |
+| `5512012037076941` | 1.4.1 | 11 | [cheats/5512012037076941.txt](cheats/5512012037076941.txt) |
 
 [← All games](../../README.md)
 
@@ -27,7 +27,7 @@
 
 </details>
 
-## 5512012037076941
+## 5512012037076941 (v1.4.1)
 
 <details><summary>11 cheats</summary>
 

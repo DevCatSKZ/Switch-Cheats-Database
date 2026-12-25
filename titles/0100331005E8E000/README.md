@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `A028E4F0C384A83C` | 1.1.0 | 3 | [cheats/A028E4F0C384A83C.txt](cheats/A028E4F0C384A83C.txt) |
+| `A028E4F0C384A83C` | 1.0.2 | 3 | [cheats/A028E4F0C384A83C.txt](cheats/A028E4F0C384A83C.txt) |
 
 [← All games](../../README.md)
 
-## A028E4F0C384A83C (v1.1.0)
+## A028E4F0C384A83C (v1.0.2)
 
 <details><summary>3 cheats</summary>
 

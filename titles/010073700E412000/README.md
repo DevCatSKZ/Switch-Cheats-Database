@@ -4,12 +4,23 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `D5285C0A02FDC14C` | 1.1.0 | 4 | [cheats/D5285C0A02FDC14C.txt](cheats/D5285C0A02FDC14C.txt) |
 | `EE35389BEB0FF248` | 1.1.0 | 2 | [cheats/EE35389BEB0FF248.txt](cheats/EE35389BEB0FF248.txt) |
+| `59624BD909DFDD4B` | 1.0.2 | 8 | [cheats/59624BD909DFDD4B.txt](cheats/59624BD909DFDD4B.txt) |
 | `1BBC6341E973E943` | ? | 2 | [cheats/1BBC6341E973E943.txt](cheats/1BBC6341E973E943.txt) |
-| `59624BD909DFDD4B` | ? | 8 | [cheats/59624BD909DFDD4B.txt](cheats/59624BD909DFDD4B.txt) |
-| `D5285C0A02FDC14C` | ? | 4 | [cheats/D5285C0A02FDC14C.txt](cheats/D5285C0A02FDC14C.txt) |
 
 [← All games](../../README.md)
+
+## D5285C0A02FDC14C (v1.1.0)
+
+<details><summary>4 cheats</summary>
+
+- inf gold
+- Inf Item in Hand
+- inf stamina
+- time stop
+
+</details>
 
 ## EE35389BEB0FF248 (v1.1.0)
 
@@ -20,16 +31,7 @@
 
 </details>
 
-## 1BBC6341E973E943
-
-<details><summary>2 cheats</summary>
-
-- Hold L on Buy to get Max Money
-- Inf Stamina
-
-</details>
-
-## 59624BD909DFDD4B
+## 59624BD909DFDD4B (v1.0.2)
 
 <details><summary>8 cheats</summary>
 
@@ -44,13 +46,11 @@
 
 </details>
 
-## D5285C0A02FDC14C
+## 1BBC6341E973E943
 
-<details><summary>4 cheats</summary>
+<details><summary>2 cheats</summary>
 
-- inf gold
-- Inf Item in Hand
-- inf stamina
-- time stop
+- Hold L on Buy to get Max Money
+- Inf Stamina
 
 </details>

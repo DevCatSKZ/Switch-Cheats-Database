@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `976CB106D479D045` | ? | 5 | [cheats/976CB106D479D045.txt](cheats/976CB106D479D045.txt) |
+| `976CB106D479D045` | 1.3 | 5 | [cheats/976CB106D479D045.txt](cheats/976CB106D479D045.txt) |
 
 [← All games](../../README.md)
 
-## 976CB106D479D045
+## 976CB106D479D045 (v1.3)
 
 <details><summary>5 cheats</summary>
 

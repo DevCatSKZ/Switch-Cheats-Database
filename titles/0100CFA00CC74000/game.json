@@ -6,6 +6,16 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "AACC3E192951142C",
+   "version": "1.1.190517",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "GOD Mode - Enabled",
+    "GOD Mode - Disabled"
+   ]
+  },
+  {
    "id": "333E26389D65CC97",
    "version": null,
    "cheats": 2,
@@ -27,16 +37,6 @@
   },
   {
    "id": "7D5566784A94EC45",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "GOD Mode - Enabled",
-    "GOD Mode - Disabled"
-   ]
-  },
-  {
-   "id": "AACC3E192951142C",
    "version": null,
    "cheats": 2,
    "credits": null,

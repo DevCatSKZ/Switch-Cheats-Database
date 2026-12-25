@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `4B6290532926A449` | ? | 10 | [cheats/4B6290532926A449.txt](cheats/4B6290532926A449.txt) |
+| `4B6290532926A449` | 1.2.0 | 10 | [cheats/4B6290532926A449.txt](cheats/4B6290532926A449.txt) |
 | `FBDE31DCF37BB445` | ? | 9 | [cheats/FBDE31DCF37BB445.txt](cheats/FBDE31DCF37BB445.txt) |
 
 [← All games](../../README.md)
 
-## 4B6290532926A449
+## 4B6290532926A449 (v1.2.0)
 
 <details><summary>10 cheats</summary>
 

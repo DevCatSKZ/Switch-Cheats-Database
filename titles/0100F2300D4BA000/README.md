@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `DB17131624D04A9C` | 1.0.3 | 109 | [cheats/DB17131624D04A9C.txt](cheats/DB17131624D04A9C.txt) |
+| `1DD738FE18FD9BBC` | 1.0.2 | 13 | [cheats/1DD738FE18FD9BBC.txt](cheats/1DD738FE18FD9BBC.txt) |
 | `0EB0818751685BE8` | ? | 24 | [cheats/0EB0818751685BE8.txt](cheats/0EB0818751685BE8.txt) |
-| `1DD738FE18FD9BBC` | ? | 13 | [cheats/1DD738FE18FD9BBC.txt](cheats/1DD738FE18FD9BBC.txt) |
 | `DD7A7A508F483608` | ? | 29 | [cheats/DD7A7A508F483608.txt](cheats/DD7A7A508F483608.txt) |
 
 [← All games](../../README.md)
@@ -127,6 +127,26 @@
 
 </details>
 
+## 1DD738FE18FD9BBC (v1.0.2)
+
+<details><summary>13 cheats</summary>
+
+- War HP = 10000
+- Strife HP = 10000
+- Strife Inf Wrath(3 Bars)
+- The key of the fraudster 9
+- War Inf Choas
+- Darksiders Genesis v1.0.2
+- Strife Inf Choas
+- HotStreak (LSC) Full
+- The boatman coin is 1000
+- Inf Potions
+- War Inf Wrath(3 Bars)
+- No Potion Timer
+- Souls is 1000000
+
+</details>
+
 ## 0EB0818751685BE8
 
 <details><summary>24 cheats</summary>
@@ -155,26 +175,6 @@
 - War Inf Wrath(3 Bars)
 - Strife Inf Wrath
 - War HP is 1000(447A0000)
-
-</details>
-
-## 1DD738FE18FD9BBC
-
-<details><summary>13 cheats</summary>
-
-- War HP = 10000
-- Strife HP = 10000
-- Strife Inf Wrath(3 Bars)
-- The key of the fraudster 9
-- War Inf Choas
-- Darksiders Genesis v1.0.2
-- Strife Inf Choas
-- HotStreak (LSC) Full
-- The boatman coin is 1000
-- Inf Potions
-- War Inf Wrath(3 Bars)
-- No Potion Timer
-- Souls is 1000000
 
 </details>
 

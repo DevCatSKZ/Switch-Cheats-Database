@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `AB67AF56A9D98348` | 1.0.8 | 33 | [cheats/AB67AF56A9D98348.txt](cheats/AB67AF56A9D98348.txt) |
-| `289DF01EEAB3174F` | ? | 14 | [cheats/289DF01EEAB3174F.txt](cheats/289DF01EEAB3174F.txt) |
+| `289DF01EEAB3174F` | 1.0.4 | 14 | [cheats/289DF01EEAB3174F.txt](cheats/289DF01EEAB3174F.txt) |
+| `8A4D312D4F3D8A47` | 1.0.2 | 4 | [cheats/8A4D312D4F3D8A47.txt](cheats/8A4D312D4F3D8A47.txt) |
 | `382C13C67356D348` | ? | 6 | [cheats/382C13C67356D348.txt](cheats/382C13C67356D348.txt) |
 | `70C806F458D36843` | ? | 10 | [cheats/70C806F458D36843.txt](cheats/70C806F458D36843.txt) |
-| `8A4D312D4F3D8A47` | ? | 4 | [cheats/8A4D312D4F3D8A47.txt](cheats/8A4D312D4F3D8A47.txt) |
 
 [← All games](../../README.md)
 
@@ -52,7 +52,7 @@
 
 </details>
 
-## 289DF01EEAB3174F
+## 289DF01EEAB3174F (v1.0.4)
 
 <details><summary>14 cheats</summary>
 
@@ -70,6 +70,17 @@
 - Instant Kill (off)
 - 07\# No Hurt by spikes
 - No Hurt by spikes (off)
+
+</details>
+
+## 8A4D312D4F3D8A47 (v1.0.2)
+
+<details><summary>4 cheats</summary>
+
+- Unlock Mea Culpa
+- refill fervor cost no life/tears
+- refill fervor give some life/tears
+- Invulnerable
 
 </details>
 
@@ -100,16 +111,5 @@
 - Refresh Fervor Cost No Life/Tears
 - Unlock a Skill Gives Tears
 - Unlock Mea Culpa Level for free
-
-</details>
-
-## 8A4D312D4F3D8A47
-
-<details><summary>4 cheats</summary>
-
-- Unlock Mea Culpa
-- refill fervor cost no life/tears
-- refill fervor give some life/tears
-- Invulnerable
 
 </details>

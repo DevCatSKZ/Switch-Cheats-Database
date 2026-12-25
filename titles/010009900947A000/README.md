@@ -4,11 +4,21 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `4D266D1AD3E90E74` | 1.0.4 | 1 | [cheats/4D266D1AD3E90E74.txt](cheats/4D266D1AD3E90E74.txt) |
 | `32EB581C7D9BE094` | 1.0.3 | 20 | [cheats/32EB581C7D9BE094.txt](cheats/32EB581C7D9BE094.txt) |
-| `4D266D1AD3E90E74` | ? | 1 | [cheats/4D266D1AD3E90E74.txt](cheats/4D266D1AD3E90E74.txt) |
 | `BDDCDA1760494F35` | ? | 1 | [cheats/BDDCDA1760494F35.txt](cheats/BDDCDA1760494F35.txt) |
 
 [← All games](../../README.md)
+
+## 4D266D1AD3E90E74 (v1.0.4)
+
+Credits: 1 code
+
+<details><summary>1 cheats</summary>
+
+- Unlimited Money 1.0.4 version
+
+</details>
 
 ## 32EB581C7D9BE094 (v1.0.3)
 
@@ -34,16 +44,6 @@
 - Cole x4
 - Cole x8
 - Cole x16
-
-</details>
-
-## 4D266D1AD3E90E74
-
-Credits: 1 code
-
-<details><summary>1 cheats</summary>
-
-- Unlimited Money 1.0.4 version
 
 </details>
 

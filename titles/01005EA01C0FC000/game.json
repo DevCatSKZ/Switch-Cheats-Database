@@ -37,21 +37,6 @@
    ]
   },
   {
-   "id": "CF18321E388FE490",
-   "version": "1.01",
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "Off enable",
-    "ring",
-    " mj",
-    "boost",
-    "î‚¡ mj",
-    "Off enable",
-    "freeze time"
-   ]
-  },
-  {
    "id": "D91C67509C6AED8D",
    "version": "1.01",
    "cheats": 6,
@@ -82,6 +67,21 @@
     "freeze time",
     " fly jump",
     "Off enable"
+   ]
+  },
+  {
+   "id": "CF18321E388FE490",
+   "version": "1.00",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "Off enable",
+    "ring",
+    " mj",
+    "boost",
+    "î‚¡ mj",
+    "Off enable",
+    "freeze time"
    ]
   }
  ]

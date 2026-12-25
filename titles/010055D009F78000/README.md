@@ -5,11 +5,11 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `89048449BA238C8C` | 1.2.0 | 224 | [cheats/89048449BA238C8C.txt](cheats/89048449BA238C8C.txt) |
-| `19BA39BD3EE8131D` | ? | 50 | [cheats/19BA39BD3EE8131D.txt](cheats/19BA39BD3EE8131D.txt) |
-| `47CA26D2AA77D0BA` | ? | 133 | [cheats/47CA26D2AA77D0BA.txt](cheats/47CA26D2AA77D0BA.txt) |
-| `9454F2C47F827602` | ? | 50 | [cheats/9454F2C47F827602.txt](cheats/9454F2C47F827602.txt) |
+| `F0142D706FD2323B` | 1.1.1 | 27 | [cheats/F0142D706FD2323B.txt](cheats/F0142D706FD2323B.txt) |
+| `9454F2C47F827602` | 1.1.0 | 50 | [cheats/9454F2C47F827602.txt](cheats/9454F2C47F827602.txt) |
+| `19BA39BD3EE8131D` | 1.0.2 | 50 | [cheats/19BA39BD3EE8131D.txt](cheats/19BA39BD3EE8131D.txt) |
+| `47CA26D2AA77D0BA` | 1.0.1 | 133 | [cheats/47CA26D2AA77D0BA.txt](cheats/47CA26D2AA77D0BA.txt) |
 | `CECF500CEA4C214C` | ? | 189 | [cheats/CECF500CEA4C214C.txt](cheats/CECF500CEA4C214C.txt) |
-| `F0142D706FD2323B` | ? | 27 | [cheats/F0142D706FD2323B.txt](cheats/F0142D706FD2323B.txt) |
 
 [← All games](../../README.md)
 
@@ -246,7 +246,102 @@ Credits: Juan
 
 </details>
 
-## 19BA39BD3EE8131D
+## F0142D706FD2323B (v1.1.1)
+
+Credits: Fire Emblem: Three Houses update V.1.1.1
+
+<details><summary>27 cheats</summary>
+
+- money max
+- renown max
+- Max Action Points Explore/Teach/Battle
+- Inf. gifts x9/inf materials
+- Inf. items x83
+- Inf Movation
+- Unlimited Weapon/weapon art/Magic usage
+- Inf retake-exam v2
+- Unlock all regular Classes
+- All Characters - Current Class Max XP
+- Max Movement Point L to switch on
+- Max Movement Point R to switch off
+- Exp ×64
+- Exp x1024
+- Inf Movation
+- All Ability +1(without Cha)
+- Max Movement Point（R to switch off）
+- Highlight unit - X+Y move again
+- Unlimited Weapon/weapon art/Magic usage
+- Inf retake-exam v2
+- Press ZL Enemy dont move
+- +10 All Stats on Levelup
+- Max Movement Point（L to switch on）
+- Inf. Divine pulses
+- Max Movement Point（L to switch on）
+- Max Movement Point（R to switch off）
+- Press ZL Enemy dont move
+
+</details>
+
+## 9454F2C47F827602 (v1.1.0)
+
+Credits: Compiled and updated for 1.1.0 from various authors
+
+<details><summary>50 cheats</summary>
+
+- Max Movement Point（L to switch on）
+- INF SHOP ITEMS(ON)
+- Inf Materials/Gifts off
+- Difficuty: Normal
+- Max Action Points
+- RENOWN DOESN'T DECREASE(OFF)
+- Inf Movation v2
+- exp x8
+- Skill x16
+- exp x4
+- Inf Materials/Gifts
+- Unlimited Weapon/weapon art/Magic usage
+- exp x1
+- exp x128
+- Skill x1
+- Skill x128 booster in Teaching
+- Inf retake-exam v2
+- Infinite Motivation
+- Skill x8
+- Inf Materials/Gifts on
+- Difficuty: Inferno
+- Fire Emblem Three Houses V1.1.0
+- Max Money Alternate
+- exp x16
+- All Characters - Unlock All Jobs
+- Skill x128
+- Skill x4
+- +1 to all Stats with growth ON ALTERNATE
+- Skill x16 booster in Teaching
+- All Characters - Current Class Max XP
+- Infinite Exam Retakes
+- Difficuty: Maddening
+- Skill x4 booster in Teaching
+- +1 to all Stats with growth ON
+- Difficuty: Hard
+- RENOWN DOESN'T DECREASE(ON)
+- INF SHOP ITEMS(OFF)
+- +1 to all Stats with growth OFF ALTERNATE
+- Skill x1 booster in Teaching
+- Max Movement Point（R to switch off）
+- Max Money
+- +1 to all Stats with growth OFF
+- Unlock all regular Classes
+- Max gold
+- ALL ability point +1 level up(On)
+- ALL ability point +1 level up(Off)
+- Infinite Exam Retakes v1.1.0
+- All Characters - Current Class Max XP v1.1.0
+- Mode : Easy
+- Mode : Classic
+
+</details>
+
+## 19BA39BD3EE8131D (v1.0.2)
 
 Credits: https://gbatemp.net/members/meko.496943/
 
@@ -305,7 +400,7 @@ Credits: https://gbatemp.net/members/meko.496943/
 
 </details>
 
-## 47CA26D2AA77D0BA
+## 47CA26D2AA77D0BA (v1.0.1)
 
 Credits: Gbatemp Fire Emblem: Three Houses General Hacking
 
@@ -444,65 +539,6 @@ Credits: Gbatemp Fire Emblem: Three Houses General Hacking
 - Difficulty - Lunatic
 - Difficulty - Lunatic+
 - Mode - Casual
-
-</details>
-
-## 9454F2C47F827602
-
-Credits: Compiled and updated for 1.1.0 from various authors
-
-<details><summary>50 cheats</summary>
-
-- Max Movement Point（L to switch on）
-- INF SHOP ITEMS(ON)
-- Inf Materials/Gifts off
-- Difficuty: Normal
-- Max Action Points
-- RENOWN DOESN'T DECREASE(OFF)
-- Inf Movation v2
-- exp x8
-- Skill x16
-- exp x4
-- Inf Materials/Gifts
-- Unlimited Weapon/weapon art/Magic usage
-- exp x1
-- exp x128
-- Skill x1
-- Skill x128 booster in Teaching
-- Inf retake-exam v2
-- Infinite Motivation
-- Skill x8
-- Inf Materials/Gifts on
-- Difficuty: Inferno
-- Fire Emblem Three Houses V1.1.0
-- Max Money Alternate
-- exp x16
-- All Characters - Unlock All Jobs
-- Skill x128
-- Skill x4
-- +1 to all Stats with growth ON ALTERNATE
-- Skill x16 booster in Teaching
-- All Characters - Current Class Max XP
-- Infinite Exam Retakes
-- Difficuty: Maddening
-- Skill x4 booster in Teaching
-- +1 to all Stats with growth ON
-- Difficuty: Hard
-- RENOWN DOESN'T DECREASE(ON)
-- INF SHOP ITEMS(OFF)
-- +1 to all Stats with growth OFF ALTERNATE
-- Skill x1 booster in Teaching
-- Max Movement Point（R to switch off）
-- Max Money
-- +1 to all Stats with growth OFF
-- Unlock all regular Classes
-- Max gold
-- ALL ability point +1 level up(On)
-- ALL ability point +1 level up(Off)
-- Infinite Exam Retakes v1.1.0
-- All Characters - Current Class Max XP v1.1.0
-- Mode : Easy
-- Mode : Classic
 
 </details>
 
@@ -701,41 +737,5 @@ Credits: Mike35
 - Professor Level A+
 - Infinite Motivation
 - All Characters - 1st Item x99
-
-</details>
-
-## F0142D706FD2323B
-
-Credits: Fire Emblem: Three Houses update V.1.1.1
-
-<details><summary>27 cheats</summary>
-
-- money max
-- renown max
-- Max Action Points Explore/Teach/Battle
-- Inf. gifts x9/inf materials
-- Inf. items x83
-- Inf Movation
-- Unlimited Weapon/weapon art/Magic usage
-- Inf retake-exam v2
-- Unlock all regular Classes
-- All Characters - Current Class Max XP
-- Max Movement Point L to switch on
-- Max Movement Point R to switch off
-- Exp ×64
-- Exp x1024
-- Inf Movation
-- All Ability +1(without Cha)
-- Max Movement Point（R to switch off）
-- Highlight unit - X+Y move again
-- Unlimited Weapon/weapon art/Magic usage
-- Inf retake-exam v2
-- Press ZL Enemy dont move
-- +10 All Stats on Levelup
-- Max Movement Point（L to switch on）
-- Inf. Divine pulses
-- Max Movement Point（L to switch on）
-- Max Movement Point（R to switch off）
-- Press ZL Enemy dont move
 
 </details>

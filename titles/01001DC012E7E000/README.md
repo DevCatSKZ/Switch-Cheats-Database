@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `A10395220968AFA4` | 1.0.3 | 11 | [cheats/A10395220968AFA4.txt](cheats/A10395220968AFA4.txt) |
-| `AF134532A4E50784` | ? | 18 | [cheats/AF134532A4E50784.txt](cheats/AF134532A4E50784.txt) |
+| `AF134532A4E50784` | 1.0.1 | 18 | [cheats/AF134532A4E50784.txt](cheats/AF134532A4E50784.txt) |
 
 [← All games](../../README.md)
 
@@ -27,7 +27,7 @@
 
 </details>
 
-## AF134532A4E50784
+## AF134532A4E50784 (v1.0.1)
 
 <details><summary>18 cheats</summary>
 

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9D00360EA7CEAC4E` | ? | 69 | [cheats/9D00360EA7CEAC4E.txt](cheats/9D00360EA7CEAC4E.txt) |
+| `9D00360EA7CEAC4E` | 1.0.1 | 69 | [cheats/9D00360EA7CEAC4E.txt](cheats/9D00360EA7CEAC4E.txt) |
 
 [← All games](../../README.md)
 
-## 9D00360EA7CEAC4E
+## 9D00360EA7CEAC4E (v1.0.1)
 
 Credits: Matias3ds
 

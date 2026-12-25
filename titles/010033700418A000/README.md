@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `C50B3AE5B8C2EE42` | ? | 4 | [cheats/C50B3AE5B8C2EE42.txt](cheats/C50B3AE5B8C2EE42.txt) |
+| `C50B3AE5B8C2EE42` | 1.2.1 | 4 | [cheats/C50B3AE5B8C2EE42.txt](cheats/C50B3AE5B8C2EE42.txt) |
 | `C68BC0A4F96DB645` | ? | 9 | [cheats/C68BC0A4F96DB645.txt](cheats/C68BC0A4F96DB645.txt) |
 
 [← All games](../../README.md)
 
-## C50B3AE5B8C2EE42
+## C50B3AE5B8C2EE42 (v1.2.1)
 
 <details><summary>4 cheats</summary>
 

@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `A4F17AB0C365545B` | 1.0.9 | 10 | [cheats/A4F17AB0C365545B.txt](cheats/A4F17AB0C365545B.txt) |
-| `2523CB8B455ABC1D` | ? | 45 | [cheats/2523CB8B455ABC1D.txt](cheats/2523CB8B455ABC1D.txt) |
-| `9F2D068C76250857` | ? | 2 | [cheats/9F2D068C76250857.txt](cheats/9F2D068C76250857.txt) |
-| `FC24C93AB8FC630B` | ? | 34 | [cheats/FC24C93AB8FC630B.txt](cheats/FC24C93AB8FC630B.txt) |
+| `9F2D068C76250857` | 1.0.8 | 2 | [cheats/9F2D068C76250857.txt](cheats/9F2D068C76250857.txt) |
+| `FC24C93AB8FC630B` | 1.0.4 | 34 | [cheats/FC24C93AB8FC630B.txt](cheats/FC24C93AB8FC630B.txt) |
+| `2523CB8B455ABC1D` | 1.0.2 | 45 | [cheats/2523CB8B455ABC1D.txt](cheats/2523CB8B455ABC1D.txt) |
 
 [← All games](../../README.md)
 
@@ -28,7 +28,57 @@
 
 </details>
 
-## 2523CB8B455ABC1D
+## 9F2D068C76250857 (v1.0.8)
+
+<details><summary>2 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+
+</details>
+
+## FC24C93AB8FC630B (v1.0.4)
+
+<details><summary>34 cheats</summary>
+
+- Martial Arts Feiyan Strengthen
+- MOV X1.25
+- SKILL X5 GAIN
+- TOOLS GAIN X8
+- WOODX4 INF
+- INVINCIBLE OFF
+- WOODX8 INF
+- GROWTH X4 SPD
+- TOOLS GAIN X2
+- MOV X2.0
+- WOODX16 INF
+- SHELL SPD OFF
+- SKILL X10 GAIN
+- ALWAYS FULL OFF
+- MOV RESTORE
+- - BUTTON INCR FOOD BONOUS
+- MOV X1.5
+- GROWTH X1.5 SPD
+- STOP TIME ZR OFF
+- STOP TIME ZL ON
+- TOOLS INF OFF
+- SHELL SPDX10
+- GROWTH X2 SPD
+- JUMP INF
+- TOOLS GAIN X4
+- SKILL INF
+- ALWAYS FULL ON
+- FRESHNESS INF
+- TOOLS INF ON
+- GROWTH SPD RESTORE
+- SKILL X20 GAIN
+- INVINCIBLE ON
+- SHELL SPDX5
+- SEARCH SPD UP
+
+</details>
+
+## 2523CB8B455ABC1D (v1.0.2)
 
 <details><summary>45 cheats</summary>
 
@@ -77,55 +127,5 @@
 - Moon Jump
 - Walk Speed Up (Hold ZR)
 - Invincible
-
-</details>
-
-## 9F2D068C76250857
-
-<details><summary>2 cheats</summary>
-
-- 60 FPS
-- Default 30 FPS
-
-</details>
-
-## FC24C93AB8FC630B
-
-<details><summary>34 cheats</summary>
-
-- Martial Arts Feiyan Strengthen
-- MOV X1.25
-- SKILL X5 GAIN
-- TOOLS GAIN X8
-- WOODX4 INF
-- INVINCIBLE OFF
-- WOODX8 INF
-- GROWTH X4 SPD
-- TOOLS GAIN X2
-- MOV X2.0
-- WOODX16 INF
-- SHELL SPD OFF
-- SKILL X10 GAIN
-- ALWAYS FULL OFF
-- MOV RESTORE
-- - BUTTON INCR FOOD BONOUS
-- MOV X1.5
-- GROWTH X1.5 SPD
-- STOP TIME ZR OFF
-- STOP TIME ZL ON
-- TOOLS INF OFF
-- SHELL SPDX10
-- GROWTH X2 SPD
-- JUMP INF
-- TOOLS GAIN X4
-- SKILL INF
-- ALWAYS FULL ON
-- FRESHNESS INF
-- TOOLS INF ON
-- GROWTH SPD RESTORE
-- SKILL X20 GAIN
-- INVINCIBLE ON
-- SHELL SPDX5
-- SEARCH SPD UP
 
 </details>

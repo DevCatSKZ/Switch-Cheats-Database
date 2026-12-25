@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `CC9ABDFA887F316D` | 1.3.0 | 88 | [cheats/CC9ABDFA887F316D.txt](cheats/CC9ABDFA887F316D.txt) |
+| `CC9ABDFA887F316D` | 1.0.4 | 88 | [cheats/CC9ABDFA887F316D.txt](cheats/CC9ABDFA887F316D.txt) |
 
 [← All games](../../README.md)
 
-## CC9ABDFA887F316D (v1.3.0)
+## CC9ABDFA887F316D (v1.0.4)
 
 <details><summary>88 cheats</summary>
 

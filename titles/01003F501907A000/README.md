@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `143F688EECF20045` | 1.0.2 | 11 | [cheats/143F688EECF20045.txt](cheats/143F688EECF20045.txt) |
-| `A5B52D6D2AACF9FA` | 1.0.2 | 9 | [cheats/A5B52D6D2AACF9FA.txt](cheats/A5B52D6D2AACF9FA.txt) |
+| `A5B52D6D2AACF9FA` | 1.0.0 | 9 | [cheats/A5B52D6D2AACF9FA.txt](cheats/A5B52D6D2AACF9FA.txt) |
 
 [← All games](../../README.md)
 
@@ -27,7 +27,7 @@
 
 </details>
 
-## A5B52D6D2AACF9FA (v1.0.2)
+## A5B52D6D2AACF9FA (v1.0.0)
 
 <details><summary>9 cheats</summary>
 

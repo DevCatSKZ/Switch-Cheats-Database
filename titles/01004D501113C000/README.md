@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `3AC30B12FEAD3149` | 1.0.4 | 2 | [cheats/3AC30B12FEAD3149.txt](cheats/3AC30B12FEAD3149.txt) |
-| `6C295313079C434D` | ? | 4 | [cheats/6C295313079C434D.txt](cheats/6C295313079C434D.txt) |
+| `6C295313079C434D` | 1.0.1 | 4 | [cheats/6C295313079C434D.txt](cheats/6C295313079C434D.txt) |
 
 [← All games](../../README.md)
 
@@ -18,7 +18,7 @@
 
 </details>
 
-## 6C295313079C434D
+## 6C295313079C434D (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

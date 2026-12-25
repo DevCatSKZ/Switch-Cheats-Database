@@ -81,6 +81,72 @@
    ]
   },
   {
+   "id": "9B710D5867004CF8",
+   "version": "01.25",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Mastercode",
+    "01# Change Money Max",
+    "02# Change Z Coin Max",
+    "03# Inf HP",
+    "04# Inf Sparking",
+    "05# 1P Inf Energy",
+    "06# 2P no Move",
+    "07# 1P Support no CD",
+    "08# Inf Time",
+    "09# Inf Round",
+    "10# Get EXP Lv Max",
+    "Mastercode"
+   ]
+  },
+  {
+   "id": "CE094B2B58E4D0C8",
+   "version": "01.19",
+   "cheats": 10,
+   "credits": "patjenova",
+   "names": [
+    "Change Money Max",
+    "Change Z Coin Max",
+    "Inf HP",
+    "Inf Sparking",
+    "1P Inf Energy",
+    "2P no Move",
+    "1P Support no CD",
+    "Inf Time",
+    "Inf Round",
+    "Get EXP Lv Max"
+   ]
+  },
+  {
+   "id": "E6C3FE55AD27891E",
+   "version": "01.17",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Change Money Max",
+    "Change Z Coin Max"
+   ]
+  },
+  {
+   "id": "949F85FCF0608A26",
+   "version": "01.15",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Change Money Max",
+    "Change Z Coin Max",
+    "Inf HP",
+    "1P Inf Energy",
+    "Inf Round",
+    "2P no Move",
+    "1P Support no CD",
+    "Inf Time",
+    "Inf Sparking",
+    "Get EXP Lv Max"
+   ]
+  },
+  {
    "id": "09F4184ABFB6F667",
    "version": null,
    "cheats": 34,
@@ -276,44 +342,6 @@
     "Inf Time",
     "Inf Round",
     "Get EXP Lv Max"
-   ]
-  },
-  {
-   "id": "949F85FCF0608A26",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "Change Money Max",
-    "Change Z Coin Max",
-    "Inf HP",
-    "1P Inf Energy",
-    "Inf Round",
-    "2P no Move",
-    "1P Support no CD",
-    "Inf Time",
-    "Inf Sparking",
-    "Get EXP Lv Max"
-   ]
-  },
-  {
-   "id": "9B710D5867004CF8",
-   "version": null,
-   "cheats": 12,
-   "credits": null,
-   "names": [
-    "Mastercode",
-    "01# Change Money Max",
-    "02# Change Z Coin Max",
-    "03# Inf HP",
-    "04# Inf Sparking",
-    "05# 1P Inf Energy",
-    "06# 2P no Move",
-    "07# 1P Support no CD",
-    "08# Inf Time",
-    "09# Inf Round",
-    "10# Get EXP Lv Max",
-    "Mastercode"
    ]
   },
   {
@@ -622,24 +650,6 @@
    ]
   },
   {
-   "id": "CE094B2B58E4D0C8",
-   "version": null,
-   "cheats": 10,
-   "credits": "patjenova",
-   "names": [
-    "Change Money Max",
-    "Change Z Coin Max",
-    "Inf HP",
-    "Inf Sparking",
-    "1P Inf Energy",
-    "2P no Move",
-    "1P Support no CD",
-    "Inf Time",
-    "Inf Round",
-    "Get EXP Lv Max"
-   ]
-  },
-  {
    "id": "E1B2D4B711D6A248",
    "version": null,
    "cheats": 78,
@@ -723,16 +733,6 @@
     "MAX GFX QUALITY",
     "MIN GFX QUALITY",
     "DEFAULT GFX QUALITY"
-   ]
-  },
-  {
-   "id": "E6C3FE55AD27891E",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Change Money Max",
-    "Change Z Coin Max"
    ]
   }
  ]

@@ -6,6 +6,18 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "E717DF86CE42CD4D",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "invicible Y pad off hit enermy & get itens",
+    "inf get items L pad on",
+    "inf get items R pad off",
+    "invicible Y pad off hit enermy & get itens"
+   ]
+  },
+  {
    "id": "3EB41EC2FCAD4D68",
    "version": "1.0.3",
    "cheats": 4,
@@ -25,18 +37,6 @@
    "names": [
     "Moon Jump",
     "Inf Life"
-   ]
-  },
-  {
-   "id": "E717DF86CE42CD4D",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "invicible Y pad off hit enermy & get itens",
-    "inf get items L pad on",
-    "inf get items R pad off",
-    "invicible Y pad off hit enermy & get itens"
    ]
   }
  ]

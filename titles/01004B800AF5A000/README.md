@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `82DECA0A867052BF` | 1.1.1 | 8 | [cheats/82DECA0A867052BF.txt](cheats/82DECA0A867052BF.txt) |
-| `7F601C10C52ECF17` | ? | 6 | [cheats/7F601C10C52ECF17.txt](cheats/7F601C10C52ECF17.txt) |
+| `7F601C10C52ECF17` | 1.1.0 | 6 | [cheats/7F601C10C52ECF17.txt](cheats/7F601C10C52ECF17.txt) |
 | `B98E9D18B061B2F0` | ? | 8 | [cheats/B98E9D18B061B2F0.txt](cheats/B98E9D18B061B2F0.txt) |
 
 [← All games](../../README.md)
@@ -25,7 +25,7 @@
 
 </details>
 
-## 7F601C10C52ECF17
+## 7F601C10C52ECF17 (v1.1.0)
 
 <details><summary>6 cheats</summary>
 

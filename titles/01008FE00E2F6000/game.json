@@ -24,6 +24,57 @@
    ]
   },
   {
+   "id": "740FA17EEEB5D6CC",
+   "version": "1.3.0",
+   "cheats": 7,
+   "credits": "Switch.Hack",
+   "names": [
+    "60 FPS (Default)",
+    "30 FPS",
+    "Inf HP",
+    "Stamina Full",
+    "Skill Bar Full",
+    "Inf Use Coin",
+    "Mission Time less than 7 Sec"
+   ]
+  },
+  {
+   "id": "F55EF3484A73AEE8",
+   "version": "1.2.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money 777777777"
+   ]
+  },
+  {
+   "id": "7AD7FF7329152B07",
+   "version": "1.0.1",
+   "cheats": 19,
+   "credits": "version 1.0.1",
+   "names": [
+    "Berry does not diminish",
+    "Coins are not reduced",
+    "4 times increase in coins",
+    "8 times increase in coins",
+    "16 times increase in coins",
+    "Maximum number of KOs",
+    "1.5 times the moving speed / attack speed",
+    "2x moving speed / attack speed",
+    "3x moving speed / attack speed",
+    "Movement speed / attack speed reduction",
+    "2x attack range",
+    "4x attack range",
+    "8x attack range",
+    "Attack distance reduction",
+    "HP is not reduced",
+    "Endurance does not decrease",
+    "Skill without cooling",
+    "ALL Coin 999",
+    "Berry 999,999,999"
+   ]
+  },
+  {
    "id": "26979A9CB7A93C85",
    "version": null,
    "cheats": 48,
@@ -131,48 +182,6 @@
    ]
   },
   {
-   "id": "740FA17EEEB5D6CC",
-   "version": null,
-   "cheats": 7,
-   "credits": "Switch.Hack",
-   "names": [
-    "60 FPS (Default)",
-    "30 FPS",
-    "Inf HP",
-    "Stamina Full",
-    "Skill Bar Full",
-    "Inf Use Coin",
-    "Mission Time less than 7 Sec"
-   ]
-  },
-  {
-   "id": "7AD7FF7329152B07",
-   "version": null,
-   "cheats": 19,
-   "credits": "version 1.0.1",
-   "names": [
-    "Berry does not diminish",
-    "Coins are not reduced",
-    "4 times increase in coins",
-    "8 times increase in coins",
-    "16 times increase in coins",
-    "Maximum number of KOs",
-    "1.5 times the moving speed / attack speed",
-    "2x moving speed / attack speed",
-    "3x moving speed / attack speed",
-    "Movement speed / attack speed reduction",
-    "2x attack range",
-    "4x attack range",
-    "8x attack range",
-    "Attack distance reduction",
-    "HP is not reduced",
-    "Endurance does not decrease",
-    "Skill without cooling",
-    "ALL Coin 999",
-    "Berry 999,999,999"
-   ]
-  },
-  {
    "id": "DC058F5A33406AD4",
    "version": null,
    "cheats": 19,
@@ -223,15 +232,6 @@
     "4x attack range",
     "8x attack range",
     "Attack range OFF"
-   ]
-  },
-  {
-   "id": "F55EF3484A73AEE8",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Money 777777777"
    ]
   }
  ]

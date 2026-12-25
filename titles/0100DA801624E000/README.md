@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `0909B4AC280D9D77` | 1.0.3 | 8 | [cheats/0909B4AC280D9D77.txt](cheats/0909B4AC280D9D77.txt) |
 | `7FF1CE75DE313BBA` | 1.0.1 | 5 | [cheats/7FF1CE75DE313BBA.txt](cheats/7FF1CE75DE313BBA.txt) |
-| `EFE9C44348FFAA09` | 1.0.1 | 14 | [cheats/EFE9C44348FFAA09.txt](cheats/EFE9C44348FFAA09.txt) |
+| `EFE9C44348FFAA09` | 1.0.0 | 14 | [cheats/EFE9C44348FFAA09.txt](cheats/EFE9C44348FFAA09.txt) |
 
 [← All games](../../README.md)
 
@@ -41,7 +41,7 @@ Credits: Breeze beta47
 
 </details>
 
-## EFE9C44348FFAA09 (v1.0.1)
+## EFE9C44348FFAA09 (v1.0.0)
 
 Credits: Leonel
 

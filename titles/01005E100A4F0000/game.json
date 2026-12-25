@@ -18,6 +18,17 @@
    ]
   },
   {
+   "id": "6D45A44E37D5BB4C",
+   "version": "1.0.7",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Heart Energy",
+    "Stamina Unlimited",
+    "Gold MAX"
+   ]
+  },
+  {
    "id": "270BBAAA0CC10A49",
    "version": null,
    "cheats": 7,
@@ -30,17 +41,6 @@
     "Inf HP",
     "Inf Stamina",
     "Quick Charge"
-   ]
-  },
-  {
-   "id": "6D45A44E37D5BB4C",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Heart Energy",
-    "Stamina Unlimited",
-    "Gold MAX"
    ]
   }
  ]

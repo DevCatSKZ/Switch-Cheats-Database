@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `8F75C9B8B7FF69D9` | 1.3.0 | 20 | [cheats/8F75C9B8B7FF69D9.txt](cheats/8F75C9B8B7FF69D9.txt) |
+| `464A579132BB5A4C` | 1.2.0 | 3 | [cheats/464A579132BB5A4C.txt](cheats/464A579132BB5A4C.txt) |
 | `72710A5310A06266` | 1.1.0 | 3 | [cheats/72710A5310A06266.txt](cheats/72710A5310A06266.txt) |
 | `41EAE379C103E9A5` | ? | 13 | [cheats/41EAE379C103E9A5.txt](cheats/41EAE379C103E9A5.txt) |
-| `464A579132BB5A4C` | ? | 3 | [cheats/464A579132BB5A4C.txt](cheats/464A579132BB5A4C.txt) |
 | `F829A27213D46F9F` | ? | 33 | [cheats/F829A27213D46F9F.txt](cheats/F829A27213D46F9F.txt) |
 | `F87603933ACAA161` | ? | 2 | [cheats/F87603933ACAA161.txt](cheats/F87603933ACAA161.txt) |
 
@@ -40,6 +40,16 @@
 
 </details>
 
+## 464A579132BB5A4C (v1.2.0)
+
+<details><summary>3 cheats</summary>
+
+- Invencibilidad
+- 99 Vidas
+- 9999 Monedas
+
+</details>
+
 ## 72710A5310A06266 (v1.1.0)
 
 <details><summary>3 cheats</summary>
@@ -67,16 +77,6 @@
 - toad invincible
 - toadette can survive hits
 - toadette invincible
-
-</details>
-
-## 464A579132BB5A4C
-
-<details><summary>3 cheats</summary>
-
-- Invencibilidad
-- 99 Vidas
-- 9999 Monedas
 
 </details>
 

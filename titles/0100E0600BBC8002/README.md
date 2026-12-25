@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `034886422B6F840B` | ? | 21 | [cheats/034886422B6F840B.txt](cheats/034886422B6F840B.txt) |
+| `034886422B6F840B` | 1.00.26 | 21 | [cheats/034886422B6F840B.txt](cheats/034886422B6F840B.txt) |
 
 [← All games](../../README.md)
 
-## 034886422B6F840B
+## 034886422B6F840B (v1.00.26)
 
 Credits: IMnoob
 

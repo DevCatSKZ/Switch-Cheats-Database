@@ -4,26 +4,29 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `E123F86E654CA1EF` | 1.8.0 | 14 | [cheats/E123F86E654CA1EF.txt](cheats/E123F86E654CA1EF.txt) |
+| `5474C91B733D8621` | 1.7.2 | 14 | [cheats/5474C91B733D8621.txt](cheats/5474C91B733D8621.txt) |
 | `1BE215B198E66550` | 1.6.0 | 4 | [cheats/1BE215B198E66550.txt](cheats/1BE215B198E66550.txt) |
+| `254C9E4B338BFCD3` | 1.5.0 | 10 | [cheats/254C9E4B338BFCD3.txt](cheats/254C9E4B338BFCD3.txt) |
 | `376D8EF97FB8A97D` | 1.5.0 | 10 | [cheats/376D8EF97FB8A97D.txt](cheats/376D8EF97FB8A97D.txt) |
+| `07590851285F3479` | 1.4.0 | 5 | [cheats/07590851285F3479.txt](cheats/07590851285F3479.txt) |
 | `6E35EE0A24029143` | 1.25.0 | 11 | [cheats/6E35EE0A24029143.txt](cheats/6E35EE0A24029143.txt) |
 | `13C81A5CED4C4617` | 1.24.0 | 36 | [cheats/13C81A5CED4C4617.txt](cheats/13C81A5CED4C4617.txt) |
 | `62F7F1E54F9353F8` | 1.2.0 | 11 | [cheats/62F7F1E54F9353F8.txt](cheats/62F7F1E54F9353F8.txt) |
+| `D54A4677EC796E15` | 1.11.2 | 10 | [cheats/D54A4677EC796E15.txt](cheats/D54A4677EC796E15.txt) |
+| `D8BFB3DFD14773F8` | 1.10.0 | 14 | [cheats/D8BFB3DFD14773F8.txt](cheats/D8BFB3DFD14773F8.txt) |
+| `880653D91ECE0771` | 1.1.1 | 7 | [cheats/880653D91ECE0771.txt](cheats/880653D91ECE0771.txt) |
 | `0328EBE57BE8C71B` | ? | 18 | [cheats/0328EBE57BE8C71B.txt](cheats/0328EBE57BE8C71B.txt) |
 | `0627F36D0AA2C229` | ? | 18 | [cheats/0627F36D0AA2C229.txt](cheats/0627F36D0AA2C229.txt) |
 | `073E52946BD464A0` | ? | 18 | [cheats/073E52946BD464A0.txt](cheats/073E52946BD464A0.txt) |
-| `07590851285F3479` | ? | 5 | [cheats/07590851285F3479.txt](cheats/07590851285F3479.txt) |
 | `0B9A75586BC1A6C6` | ? | 7 | [cheats/0B9A75586BC1A6C6.txt](cheats/0B9A75586BC1A6C6.txt) |
 | `113FE52D64570F0F` | ? | 6 | [cheats/113FE52D64570F0F.txt](cheats/113FE52D64570F0F.txt) |
 | `193312261C565696` | ? | 18 | [cheats/193312261C565696.txt](cheats/193312261C565696.txt) |
-| `254C9E4B338BFCD3` | ? | 10 | [cheats/254C9E4B338BFCD3.txt](cheats/254C9E4B338BFCD3.txt) |
 | `26B80E50EB02B0DF` | ? | 18 | [cheats/26B80E50EB02B0DF.txt](cheats/26B80E50EB02B0DF.txt) |
 | `324E785B5F3CEE68` | ? | 17 | [cheats/324E785B5F3CEE68.txt](cheats/324E785B5F3CEE68.txt) |
 | `423B3DD5F30B5ABC` | ? | 18 | [cheats/423B3DD5F30B5ABC.txt](cheats/423B3DD5F30B5ABC.txt) |
 | `4E539F27FF8B38EB` | ? | 33 | [cheats/4E539F27FF8B38EB.txt](cheats/4E539F27FF8B38EB.txt) |
-| `5474C91B733D8621` | ? | 14 | [cheats/5474C91B733D8621.txt](cheats/5474C91B733D8621.txt) |
 | `62CD40CEE7D6E7B7` | ? | 17 | [cheats/62CD40CEE7D6E7B7.txt](cheats/62CD40CEE7D6E7B7.txt) |
-| `880653D91ECE0771` | ? | 7 | [cheats/880653D91ECE0771.txt](cheats/880653D91ECE0771.txt) |
 | `8953FA5BA3B144EF` | ? | 18 | [cheats/8953FA5BA3B144EF.txt](cheats/8953FA5BA3B144EF.txt) |
 | `8E64FF9C9BA4E373` | ? | 18 | [cheats/8E64FF9C9BA4E373.txt](cheats/8E64FF9C9BA4E373.txt) |
 | `985189E46F9CF34D` | ? | 15 | [cheats/985189E46F9CF34D.txt](cheats/985189E46F9CF34D.txt) |
@@ -35,15 +38,54 @@
 | `C1DDAFA4D05624C0` | ? | 28 | [cheats/C1DDAFA4D05624C0.txt](cheats/C1DDAFA4D05624C0.txt) |
 | `CE6074604542ACAC` | ? | 7 | [cheats/CE6074604542ACAC.txt](cheats/CE6074604542ACAC.txt) |
 | `D044A1DF442C10F3` | ? | 18 | [cheats/D044A1DF442C10F3.txt](cheats/D044A1DF442C10F3.txt) |
-| `D54A4677EC796E15` | ? | 10 | [cheats/D54A4677EC796E15.txt](cheats/D54A4677EC796E15.txt) |
-| `D8BFB3DFD14773F8` | ? | 14 | [cheats/D8BFB3DFD14773F8.txt](cheats/D8BFB3DFD14773F8.txt) |
 | `DA6049B1703BCB2C` | ? | 15 | [cheats/DA6049B1703BCB2C.txt](cheats/DA6049B1703BCB2C.txt) |
 | `DD93187B1B5E0CB5` | ? | 18 | [cheats/DD93187B1B5E0CB5.txt](cheats/DD93187B1B5E0CB5.txt) |
-| `E123F86E654CA1EF` | ? | 14 | [cheats/E123F86E654CA1EF.txt](cheats/E123F86E654CA1EF.txt) |
 | `E1C82193CB1F076D` | ? | 18 | [cheats/E1C82193CB1F076D.txt](cheats/E1C82193CB1F076D.txt) |
 | `EFE3ACA35E248BB6` | ? | 10 | [cheats/EFE3ACA35E248BB6.txt](cheats/EFE3ACA35E248BB6.txt) |
 
 [← All games](../../README.md)
+
+## E123F86E654CA1EF (v1.8.0)
+
+<details><summary>14 cheats</summary>
+
+- money cells x4
+- money cells x8
+- money cells x16
+- money inf
+- cells not deduct ON
+- cells not deduct OFF
+- HP inf
+- HP recovery max
+- attack w blood suck
+- inst kill ON
+- inst kill OFF
+- Status Max
+- items no cooldown
+- R+B inf jump
+
+</details>
+
+## 5474C91B733D8621 (v1.7.2)
+
+<details><summary>14 cheats</summary>
+
+- Power Max
+- Money/cell x8
+- No Cooldown on Items
+- Cells remain open
+- Inf Hp
+- Seckill on
+- Money/cell x4
+- Attack Vampire Effect
+- Cells are not reduced close
+- Money/cell x16
+- Inf Jump R+B
+- Second Close
+- Inf Money
+- Max Hp Recovery
+
+</details>
 
 ## 1BE215B198E66550 (v1.6.0)
 
@@ -53,6 +95,23 @@
 - Invincible
 - Size Up
 - Speed Up
+
+</details>
+
+## 254C9E4B338BFCD3 (v1.5.0)
+
+<details><summary>10 cheats</summary>
+
+- 255 brutality/tactics/survival
+- Infinite potion
+- gold 2000000000
+- no CD
+- Infinite health 999999
+- Cells
+- Moon Jump Up+B
+- 40 brutality/tactics/survival
+- Infinite health
+- Cells
 
 </details>
 
@@ -70,6 +129,18 @@
 - 99999 Cells
 - 999999 HP
 - Push Left Stick DPS UP push again On Pickup
+
+</details>
+
+## 07590851285F3479 (v1.4.0)
+
+<details><summary>5 cheats</summary>
+
+- no CD
+- cells 0
+- HP 999999
+- cells 999999
+- gold 2000000000
 
 </details>
 
@@ -152,6 +223,58 @@
 
 </details>
 
+## D54A4677EC796E15 (v1.11.2)
+
+<details><summary>10 cheats</summary>
+
+- 01\# Inf Jump R+B
+- 02\# Max Health
+- 03\# 9999 Cells
+- 04\# Max Power
+- 05\# Inf Potions
+- 06\# 9999 Coins
+- 07\# No Cooldown on Items
+- cells 1M
+- gold 1M
+- life 600
+
+</details>
+
+## D8BFB3DFD14773F8 (v1.10.0)
+
+<details><summary>14 cheats</summary>
+
+- Money/Cell 4 times
+- Money/Cell 8 times
+- Money/Cell 16 times
+- Money is not reduced
+- Cells are not reduced open
+- Cells are not reduced Close
+- HP is not reduced
+- Maximum HP recovery
+- Attacks with blood-sucking effect
+- Scill on
+- Second Kill Close
+- Full Ability Max
+- Items have no cooling time
+- R+B unlimited jump
+
+</details>
+
+## 880653D91ECE0771 (v1.1.1)
+
+<details><summary>7 cheats</summary>
+
+- Push Left Stick Weapon DPS UP
+- 2,000,000,000 Coins
+- 道具无CD
+- 999,999 HP
+- Push Left Stick 0 Cells
+- Push Left Stick 999999 Cells
+- Push Left Stick All PowerUp 50
+
+</details>
+
 ## 0328EBE57BE8C71B
 
 <details><summary>18 cheats</summary>
@@ -227,18 +350,6 @@
 
 </details>
 
-## 07590851285F3479
-
-<details><summary>5 cheats</summary>
-
-- no CD
-- cells 0
-- HP 999999
-- cells 999999
-- gold 2000000000
-
-</details>
-
 ## 0B9A75586BC1A6C6
 
 <details><summary>7 cheats</summary>
@@ -288,23 +399,6 @@
 - No cooldown on items
 - ? + B Super Jump
 - ↑ + B Super Jump
-
-</details>
-
-## 254C9E4B338BFCD3
-
-<details><summary>10 cheats</summary>
-
-- 255 brutality/tactics/survival
-- Infinite potion
-- gold 2000000000
-- no CD
-- Infinite health 999999
-- Cells
-- Moon Jump Up+B
-- 40 brutality/tactics/survival
-- Infinite health
-- Cells
 
 </details>
 
@@ -422,27 +516,6 @@
 
 </details>
 
-## 5474C91B733D8621
-
-<details><summary>14 cheats</summary>
-
-- Power Max
-- Money/cell x8
-- No Cooldown on Items
-- Cells remain open
-- Inf Hp
-- Seckill on
-- Money/cell x4
-- Attack Vampire Effect
-- Cells are not reduced close
-- Money/cell x16
-- Inf Jump R+B
-- Second Close
-- Inf Money
-- Max Hp Recovery
-
-</details>
-
 ## 62CD40CEE7D6E7B7
 
 <details><summary>17 cheats</summary>
@@ -464,20 +537,6 @@
 - Inf. Potions
 - Items no Cooldown
 - Credits: crazy\_p, Patjenova, ZiT
-
-</details>
-
-## 880653D91ECE0771
-
-<details><summary>7 cheats</summary>
-
-- Push Left Stick Weapon DPS UP
-- 2,000,000,000 Coins
-- 道具无CD
-- 999,999 HP
-- Push Left Stick 0 Cells
-- Push Left Stick 999999 Cells
-- Push Left Stick All PowerUp 50
 
 </details>
 
@@ -743,44 +802,6 @@
 
 </details>
 
-## D54A4677EC796E15
-
-<details><summary>10 cheats</summary>
-
-- 01\# Inf Jump R+B
-- 02\# Max Health
-- 03\# 9999 Cells
-- 04\# Max Power
-- 05\# Inf Potions
-- 06\# 9999 Coins
-- 07\# No Cooldown on Items
-- cells 1M
-- gold 1M
-- life 600
-
-</details>
-
-## D8BFB3DFD14773F8
-
-<details><summary>14 cheats</summary>
-
-- Money/Cell 4 times
-- Money/Cell 8 times
-- Money/Cell 16 times
-- Money is not reduced
-- Cells are not reduced open
-- Cells are not reduced Close
-- HP is not reduced
-- Maximum HP recovery
-- Attacks with blood-sucking effect
-- Scill on
-- Second Kill Close
-- Full Ability Max
-- Items have no cooling time
-- R+B unlimited jump
-
-</details>
-
 ## DA6049B1703BCB2C
 
 <details><summary>15 cheats</summary>
@@ -825,27 +846,6 @@
 - 0 Cells
 - Max Money
 - Credits: crazy\_p, Patjenova, ZiT
-
-</details>
-
-## E123F86E654CA1EF
-
-<details><summary>14 cheats</summary>
-
-- money cells x4
-- money cells x8
-- money cells x16
-- money inf
-- cells not deduct ON
-- cells not deduct OFF
-- HP inf
-- HP recovery max
-- attack w blood suck
-- inst kill ON
-- inst kill OFF
-- Status Max
-- items no cooldown
-- R+B inf jump
 
 </details>
 

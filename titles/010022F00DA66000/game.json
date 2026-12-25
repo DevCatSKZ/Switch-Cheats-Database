@@ -24,23 +24,23 @@
    ]
   },
   {
-   "id": "CB788AA9E4E02D49",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Infinite Jump hold b"
-   ]
-  },
-  {
    "id": "EA84F555E2D0BC41",
-   "version": null,
+   "version": "1.0.2",
    "cheats": 4,
    "credits": null,
    "names": [
     "Gravity hold b",
     "#Never get attacked (On)",
     "#Never get attacked (Off)",
+    "Infinite Jump hold b"
+   ]
+  },
+  {
+   "id": "CB788AA9E4E02D49",
+   "version": "1.0.1",
+   "cheats": 1,
+   "credits": null,
+   "names": [
     "Infinite Jump hold b"
    ]
   }

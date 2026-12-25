@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `8432CEC51F882448` | 1.0.4 | 10 | [cheats/8432CEC51F882448.txt](cheats/8432CEC51F882448.txt) |
-| `CB788AA9E4E02D49` | ? | 1 | [cheats/CB788AA9E4E02D49.txt](cheats/CB788AA9E4E02D49.txt) |
-| `EA84F555E2D0BC41` | ? | 4 | [cheats/EA84F555E2D0BC41.txt](cheats/EA84F555E2D0BC41.txt) |
+| `EA84F555E2D0BC41` | 1.0.2 | 4 | [cheats/EA84F555E2D0BC41.txt](cheats/EA84F555E2D0BC41.txt) |
+| `CB788AA9E4E02D49` | 1.0.1 | 1 | [cheats/CB788AA9E4E02D49.txt](cheats/CB788AA9E4E02D49.txt) |
 
 [← All games](../../README.md)
 
@@ -27,21 +27,21 @@
 
 </details>
 
-## CB788AA9E4E02D49
-
-<details><summary>1 cheats</summary>
-
-- Infinite Jump hold b
-
-</details>
-
-## EA84F555E2D0BC41
+## EA84F555E2D0BC41 (v1.0.2)
 
 <details><summary>4 cheats</summary>
 
 - Gravity hold b
 - \#Never get attacked (On)
 - \#Never get attacked (Off)
+- Infinite Jump hold b
+
+</details>
+
+## CB788AA9E4E02D49 (v1.0.1)
+
+<details><summary>1 cheats</summary>
+
 - Infinite Jump hold b
 
 </details>

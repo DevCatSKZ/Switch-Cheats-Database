@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `50D84C959A7A6F42` | ? | 27 | [cheats/50D84C959A7A6F42.txt](cheats/50D84C959A7A6F42.txt) |
+| `50D84C959A7A6F42` | 1.0.1 | 27 | [cheats/50D84C959A7A6F42.txt](cheats/50D84C959A7A6F42.txt) |
 
 [← All games](../../README.md)
 
-## 50D84C959A7A6F42
+## 50D84C959A7A6F42 (v1.0.1)
 
 <details><summary>27 cheats</summary>
 

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `25CE48F161DDF0CB` | 1.1.0 | 2 | [cheats/25CE48F161DDF0CB.txt](cheats/25CE48F161DDF0CB.txt) |
+| `25CE48F161DDF0CB` | 1.3.0.0 | 2 | [cheats/25CE48F161DDF0CB.txt](cheats/25CE48F161DDF0CB.txt) |
 
 [← All games](../../README.md)
 
-## 25CE48F161DDF0CB (v1.1.0)
+## 25CE48F161DDF0CB (v1.3.0.0)
 
 <details><summary>2 cheats</summary>
 

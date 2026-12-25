@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `719BE27194D137DF` | ? | 1 | [cheats/719BE27194D137DF.txt](cheats/719BE27194D137DF.txt) |
+| `719BE27194D137DF` | 1.0.2 | 1 | [cheats/719BE27194D137DF.txt](cheats/719BE27194D137DF.txt) |
 
 [← All games](../../README.md)
 
-## 719BE27194D137DF
+## 719BE27194D137DF (v1.0.2)
 
 <details><summary>1 cheats</summary>
 

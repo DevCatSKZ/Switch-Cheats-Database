@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `AB6322343406634A` | ? | 3 | [cheats/AB6322343406634A.txt](cheats/AB6322343406634A.txt) |
+| `AB6322343406634A` | 1.1.0 | 3 | [cheats/AB6322343406634A.txt](cheats/AB6322343406634A.txt) |
 
 [← All games](../../README.md)
 
-## AB6322343406634A
+## AB6322343406634A (v1.1.0)
 
 <details><summary>3 cheats</summary>
 

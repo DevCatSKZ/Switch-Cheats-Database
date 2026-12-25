@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9C4F2A47916B6A54` | 1.1.0 | 56 | [cheats/9C4F2A47916B6A54.txt](cheats/9C4F2A47916B6A54.txt) |
+| `9C4F2A47916B6A54` | 1.0.2 | 56 | [cheats/9C4F2A47916B6A54.txt](cheats/9C4F2A47916B6A54.txt) |
 
 [← All games](../../README.md)
 
-## 9C4F2A47916B6A54 (v1.1.0)
+## 9C4F2A47916B6A54 (v1.0.2)
 
 <details><summary>56 cheats</summary>
 

@@ -34,6 +34,17 @@
    ]
   },
   {
+   "id": "464A579132BB5A4C",
+   "version": "1.2.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Invencibilidad",
+    "99 Vidas",
+    "9999 Monedas"
+   ]
+  },
+  {
    "id": "72710A5310A06266",
    "version": "1.1.0",
    "cheats": 3,
@@ -63,17 +74,6 @@
     "toad invincible",
     "toadette can survive hits",
     "toadette invincible"
-   ]
-  },
-  {
-   "id": "464A579132BB5A4C",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Invencibilidad",
-    "99 Vidas",
-    "9999 Monedas"
    ]
   },
   {

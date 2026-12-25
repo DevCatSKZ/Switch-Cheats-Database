@@ -6,6 +6,17 @@
  "regions": "AU/EU",
  "builds": [
   {
+   "id": "ECA39AD294492A40",
+   "version": "1.8254",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Inf Ammo (off)",
+    "Inf Ammo",
+    "INf Health"
+   ]
+  },
+  {
    "id": "B55B6DBC68ECA640",
    "version": null,
    "cheats": 3,
@@ -14,17 +25,6 @@
     "INf Health",
     "Inf Ammo",
     "Inf Ammo (off)"
-   ]
-  },
-  {
-   "id": "ECA39AD294492A40",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Inf Ammo (off)",
-    "Inf Ammo",
-    "INf Health"
    ]
   }
  ]

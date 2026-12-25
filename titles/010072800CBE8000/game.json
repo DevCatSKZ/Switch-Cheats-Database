@@ -6,6 +6,15 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "DD95D1A6EC0ADF42",
+   "version": "1.2.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Money"
+   ]
+  },
+  {
    "id": "2E8B2EEC47779448",
    "version": null,
    "cheats": 1,
@@ -21,15 +30,6 @@
    "credits": null,
    "names": [
     "Money 999999 by jhmiller"
-   ]
-  },
-  {
-   "id": "DD95D1A6EC0ADF42",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Money"
    ]
   }
  ]

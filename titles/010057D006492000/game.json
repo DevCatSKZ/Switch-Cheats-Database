@@ -140,8 +140,43 @@
    ]
   },
   {
+   "id": "67DACC049CEEE858",
+   "version": "1.0.5",
+   "cheats": 7,
+   "credits": "James45",
+   "names": [
+    "01# Max Boost in battle",
+    "02# 9999999 GP",
+    "03# 99999 Job point",
+    "04# 9999 HP in battle",
+    "05# 999 MP in battle",
+    "07# Final action of all equipment",
+    "08# Max XP"
+   ]
+  },
+  {
+   "id": "D2D9A400F18D3749",
+   "version": "1.0.3",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "9999999 GP",
+    "99999 Job point",
+    "9999 HP in battle",
+    "999 MP in battle",
+    "Max Boost in battle",
+    "The battle is all MAX (does not affect the actual value)",
+    "full action equipment",
+    "WW1 no idea",
+    "battle unlimited use x4",
+    "全员装备最后行动",
+    "一战满级",
+    "战斗无限使用增幅x4"
+   ]
+  },
+  {
    "id": "72FD3930FAC64F21",
-   "version": "1.1.0",
+   "version": "1.0.2",
    "cheats": 13,
    "credits": null,
    "names": [
@@ -158,21 +193,6 @@
     "Character4 9999 HP in battle",
     "Character4 999 MP in battle",
     "Character4 Max Boost in battle"
-   ]
-  },
-  {
-   "id": "67DACC049CEEE858",
-   "version": "1.0.5",
-   "cheats": 7,
-   "credits": "James45",
-   "names": [
-    "01# Max Boost in battle",
-    "02# 9999999 GP",
-    "03# 99999 Job point",
-    "04# 9999 HP in battle",
-    "05# 999 MP in battle",
-    "07# Final action of all equipment",
-    "08# Max XP"
    ]
   },
   {
@@ -203,26 +223,6 @@
     "05# 999 MP in battle",
     "07# Final action of all equipment",
     "08# Max XP"
-   ]
-  },
-  {
-   "id": "D2D9A400F18D3749",
-   "version": null,
-   "cheats": 12,
-   "credits": null,
-   "names": [
-    "9999999 GP",
-    "99999 Job point",
-    "9999 HP in battle",
-    "999 MP in battle",
-    "Max Boost in battle",
-    "The battle is all MAX (does not affect the actual value)",
-    "full action equipment",
-    "WW1 no idea",
-    "battle unlimited use x4",
-    "全员装备最后行动",
-    "一战满级",
-    "战斗无限使用增幅x4"
    ]
   }
  ]

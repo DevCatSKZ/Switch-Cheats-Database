@@ -4,10 +4,29 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `EBC2FA4A226E0774` | 1.1 | 12 | [cheats/EBC2FA4A226E0774.txt](cheats/EBC2FA4A226E0774.txt) |
 | `36D4DFB5DA75B787` | ? | 11 | [cheats/36D4DFB5DA75B787.txt](cheats/36D4DFB5DA75B787.txt) |
-| `EBC2FA4A226E0774` | ? | 12 | [cheats/EBC2FA4A226E0774.txt](cheats/EBC2FA4A226E0774.txt) |
 
 [← All games](../../README.md)
+
+## EBC2FA4A226E0774 (v1.1)
+
+<details><summary>12 cheats</summary>
+
+- Talent Points will not be reduced
+- Total Talent points
+- Reserve Army is kept 999
+- Double running speed (ZR+ZL)
+- Squads' EXP increasing rate (4x default)
+- Hero's EXP increasing rate (16x default)
+- Current Talent points
+- Exp 10000
+- Mana 1000
+- Coin 1M
+- Mana will not be reduced
+- Coins will not be reduced
+
+</details>
 
 ## 36D4DFB5DA75B787
 
@@ -24,24 +43,5 @@
 - Reserve Army is kept 999
 - Double running speed (ZR+ZL)
 - Created by Eiffel2018, enjoy!
-
-</details>
-
-## EBC2FA4A226E0774
-
-<details><summary>12 cheats</summary>
-
-- Talent Points will not be reduced
-- Total Talent points
-- Reserve Army is kept 999
-- Double running speed (ZR+ZL)
-- Squads' EXP increasing rate (4x default)
-- Hero's EXP increasing rate (16x default)
-- Current Talent points
-- Exp 10000
-- Mana 1000
-- Coin 1M
-- Mana will not be reduced
-- Coins will not be reduced
 
 </details>

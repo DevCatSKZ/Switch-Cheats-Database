@@ -4,12 +4,24 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0DADAD91306AD865` | ? | 7 | [cheats/0DADAD91306AD865.txt](cheats/0DADAD91306AD865.txt) |
-| `B4294CC08D3D1358` | ? | 5 | [cheats/B4294CC08D3D1358.txt](cheats/B4294CC08D3D1358.txt) |
+| `B4294CC08D3D1358` | 3.1.2 | 5 | [cheats/B4294CC08D3D1358.txt](cheats/B4294CC08D3D1358.txt) |
+| `0DADAD91306AD865` | 3.0.7 | 7 | [cheats/0DADAD91306AD865.txt](cheats/0DADAD91306AD865.txt) |
 
 [← All games](../../README.md)
 
-## 0DADAD91306AD865
+## B4294CC08D3D1358 (v3.1.2)
+
+<details><summary>5 cheats</summary>
+
+- Max Coin
+- Inf SP
+- Speed Up
+- Moon Jump
+- Inf Life
+
+</details>
+
+## 0DADAD91306AD865 (v3.0.7)
 
 <details><summary>7 cheats</summary>
 
@@ -20,17 +32,5 @@
 - Inf Life
 - Inf SP
 - Max Coin
-
-</details>
-
-## B4294CC08D3D1358
-
-<details><summary>5 cheats</summary>
-
-- Max Coin
-- Inf SP
-- Speed Up
-- Moon Jump
-- Inf Life
 
 </details>

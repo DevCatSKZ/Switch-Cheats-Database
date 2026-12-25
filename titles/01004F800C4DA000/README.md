@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `777320C58883BD91` | ? | 7 | [cheats/777320C58883BD91.txt](cheats/777320C58883BD91.txt) |
+| `777320C58883BD91` | 1.0.2 | 7 | [cheats/777320C58883BD91.txt](cheats/777320C58883BD91.txt) |
 
 [← All games](../../README.md)
 
-## 777320C58883BD91
+## 777320C58883BD91 (v1.0.2)
 
 <details><summary>7 cheats</summary>
 

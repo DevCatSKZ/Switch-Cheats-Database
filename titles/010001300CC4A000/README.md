@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3B0A3DFCB5BE6D4F` | ? | 11 | [cheats/3B0A3DFCB5BE6D4F.txt](cheats/3B0A3DFCB5BE6D4F.txt) |
-| `FD5C98D408ECCD4C` | ? | 11 | [cheats/FD5C98D408ECCD4C.txt](cheats/FD5C98D408ECCD4C.txt) |
+| `FD5C98D408ECCD4C` | 1.0.54629 | 11 | [cheats/FD5C98D408ECCD4C.txt](cheats/FD5C98D408ECCD4C.txt) |
+| `3B0A3DFCB5BE6D4F` | 1.0.2701 | 11 | [cheats/3B0A3DFCB5BE6D4F.txt](cheats/3B0A3DFCB5BE6D4F.txt) |
 
 [← All games](../../README.md)
 
-## 3B0A3DFCB5BE6D4F
+## FD5C98D408ECCD4C (v1.0.54629)
 
 <details><summary>11 cheats</summary>
 
@@ -27,7 +27,7 @@
 
 </details>
 
-## FD5C98D408ECCD4C
+## 3B0A3DFCB5BE6D4F (v1.0.2701)
 
 <details><summary>11 cheats</summary>
 

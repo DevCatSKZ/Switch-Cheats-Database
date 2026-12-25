@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `E8785F78D8D42B74` | ? | 5 | [cheats/E8785F78D8D42B74.txt](cheats/E8785F78D8D42B74.txt) |
+| `E8785F78D8D42B74` | 1.1.1 | 5 | [cheats/E8785F78D8D42B74.txt](cheats/E8785F78D8D42B74.txt) |
 
 [← All games](../../README.md)
 
-## E8785F78D8D42B74
+## E8785F78D8D42B74 (v1.1.1)
 
 <details><summary>5 cheats</summary>
 

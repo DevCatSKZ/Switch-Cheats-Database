@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `5315392024384345` | ? | 2 | [cheats/5315392024384345.txt](cheats/5315392024384345.txt) |
+| `5315392024384345` | 1.0.1 | 2 | [cheats/5315392024384345.txt](cheats/5315392024384345.txt) |
 
 [← All games](../../README.md)
 
-## 5315392024384345
+## 5315392024384345 (v1.0.1)
 
 <details><summary>2 cheats</summary>
 

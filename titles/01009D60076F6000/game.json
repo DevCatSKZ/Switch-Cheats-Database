@@ -25,30 +25,8 @@
    ]
   },
   {
-   "id": "E1CCDCCC11E3D04B",
-   "version": "1.9.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Change Coin 9999",
-    "Inf Ammo",
-    "HP Max"
-   ]
-  },
-  {
-   "id": "86B75B735E8CE94B",
-   "version": "1.7.0",
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "Change Coin 9999",
-    "Inf Ammo",
-    "HP Max"
-   ]
-  },
-  {
    "id": "0988BA5931F79147",
-   "version": null,
+   "version": "2.1.91",
    "cheats": 56,
    "credits": "SveinParty",
    "names": [
@@ -112,7 +90,7 @@
   },
   {
    "id": "41353EF03C96CF44",
-   "version": null,
+   "version": "2.1.9",
    "cheats": 10,
    "credits": "Desconhecido ",
    "names": [
@@ -130,11 +108,33 @@
   },
   {
    "id": "B3116BD471906840",
-   "version": null,
+   "version": "2.1.4",
    "cheats": 1,
    "credits": null,
    "names": [
     "Change Coin 9999"
+   ]
+  },
+  {
+   "id": "E1CCDCCC11E3D04B",
+   "version": "1.9.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Change Coin 9999",
+    "Inf Ammo",
+    "HP Max"
+   ]
+  },
+  {
+   "id": "86B75B735E8CE94B",
+   "version": "1.7.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "Change Coin 9999",
+    "Inf Ammo",
+    "HP Max"
    ]
   }
  ]

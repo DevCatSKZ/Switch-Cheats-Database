@@ -4,13 +4,38 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `F459E3F8B833718B` | 1.6.0 | 18 | [cheats/F459E3F8B833718B.txt](cheats/F459E3F8B833718B.txt) |
 | `AC81CFEFED83D01D` | 1.2.1 | 110 | [cheats/AC81CFEFED83D01D.txt](cheats/AC81CFEFED83D01D.txt) |
-| `D68D6C485C8D8170` | 1.2.1 | 19 | [cheats/D68D6C485C8D8170.txt](cheats/D68D6C485C8D8170.txt) |
-| `DF98B16B3447AE34` | ? | 88 | [cheats/DF98B16B3447AE34.txt](cheats/DF98B16B3447AE34.txt) |
+| `DF98B16B3447AE34` | 1.1.0 | 88 | [cheats/DF98B16B3447AE34.txt](cheats/DF98B16B3447AE34.txt) |
+| `D68D6C485C8D8170` | 1.0.0 | 19 | [cheats/D68D6C485C8D8170.txt](cheats/D68D6C485C8D8170.txt) |
 | `DFC29A07512E727D` | ? | 31 | [cheats/DFC29A07512E727D.txt](cheats/DFC29A07512E727D.txt) |
-| `F459E3F8B833718B` | ? | 18 | [cheats/F459E3F8B833718B.txt](cheats/F459E3F8B833718B.txt) |
 
 [← All games](../../README.md)
+
+## F459E3F8B833718B (v1.6.0)
+
+<details><summary>18 cheats</summary>
+
+- SP
+- Container Quality 999
+- Container All Elements +1
+- 1st Item Basket ID
+- Item Level 1
+- 1st Item Basket Trait Value 99
+- Trait
+- 1st Item Basket Super Trait
+- 1st Item Basket Effects
+- 2nd item basket id
+- 3rd item basket id
+- 4th item basket id
+- 5th item basket id
+- 6th item basket id
+- 7th item basket id
+- 8th item basket id
+- 9th item basket id
+- 10th item basket id
+
+</details>
 
 ## AC81CFEFED83D01D (v1.2.1)
 
@@ -129,33 +154,7 @@
 
 </details>
 
-## D68D6C485C8D8170 (v1.2.1)
-
-<details><summary>19 cheats</summary>
-
-- ap
--  get pointer
-- Item ID
-- Item type
-- Quality
-- Item Lv
-- Element Value+
-- All Element
-- Trait Value 1
-- Trait Value 2
-- Trait Value 3
-- Trait 1
-- Trait 2
-- Trait 3
-- Super Trait
-- Effect 1
-- Effect 2
-- Effect 3
-- Effect 4
-
-</details>
-
-## DF98B16B3447AE34
+## DF98B16B3447AE34 (v1.1.0)
 
 <details><summary>88 cheats</summary>
 
@@ -250,6 +249,32 @@
 
 </details>
 
+## D68D6C485C8D8170 (v1.0.0)
+
+<details><summary>19 cheats</summary>
+
+- ap
+-  get pointer
+- Item ID
+- Item type
+- Quality
+- Item Lv
+- Element Value+
+- All Element
+- Trait Value 1
+- Trait Value 2
+- Trait Value 3
+- Trait 1
+- Trait 2
+- Trait 3
+- Super Trait
+- Effect 1
+- Effect 2
+- Effect 3
+- Effect 4
+
+</details>
+
 ## DFC29A07512E727D
 
 <details><summary>31 cheats</summary>
@@ -285,30 +310,5 @@
 - Tool collection volume increased by 4 times
 - Tool collection volume improvement effect is turned off
 - Game speed R+A to increase/+B to restore
-
-</details>
-
-## F459E3F8B833718B
-
-<details><summary>18 cheats</summary>
-
-- SP
-- Container Quality 999
-- Container All Elements +1
-- 1st Item Basket ID
-- Item Level 1
-- 1st Item Basket Trait Value 99
-- Trait
-- 1st Item Basket Super Trait
-- 1st Item Basket Effects
-- 2nd item basket id
-- 3rd item basket id
-- 4th item basket id
-- 5th item basket id
-- 6th item basket id
-- 7th item basket id
-- 8th item basket id
-- 9th item basket id
-- 10th item basket id
 
 </details>

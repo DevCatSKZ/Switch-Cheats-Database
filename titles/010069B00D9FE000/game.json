@@ -6,6 +6,18 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
+   "id": "BB52A5B81F24E249",
+   "version": "1.0.4",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Lives unlimited",
+    "Energy unlimted",
+    "1p invicible",
+    "jump up"
+   ]
+  },
+  {
    "id": "6B1446944D519842",
    "version": null,
    "cheats": 9,
@@ -20,18 +32,6 @@
     "Speed Up (Hold ZR)",
     "Always hammer",
     "Always skateboard"
-   ]
-  },
-  {
-   "id": "BB52A5B81F24E249",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Lives unlimited",
-    "Energy unlimted",
-    "1p invicible",
-    "jump up"
    ]
   }
  ]

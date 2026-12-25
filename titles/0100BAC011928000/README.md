@@ -4,14 +4,14 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `06B98C7A18749045` | ? | 2 | [cheats/06B98C7A18749045.txt](cheats/06B98C7A18749045.txt) |
+| `06B98C7A18749045` | 1.0.4 | 2 | [cheats/06B98C7A18749045.txt](cheats/06B98C7A18749045.txt) |
 | `2481DAFB3EDC6B4E` | ? | 8 | [cheats/2481DAFB3EDC6B4E.txt](cheats/2481DAFB3EDC6B4E.txt) |
 | `3C9B3ECFAD8A9542` | ? | 13 | [cheats/3C9B3ECFAD8A9542.txt](cheats/3C9B3ECFAD8A9542.txt) |
 | `47855F311DB97849` | ? | 5 | [cheats/47855F311DB97849.txt](cheats/47855F311DB97849.txt) |
 
 [← All games](../../README.md)
 
-## 06B98C7A18749045
+## 06B98C7A18749045 (v1.0.4)
 
 <details><summary>2 cheats</summary>
 

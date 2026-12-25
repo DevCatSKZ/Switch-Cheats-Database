@@ -8,8 +8,8 @@
 | `F4DD98453C4F0755` | 1.31 | 12 | [cheats/F4DD98453C4F0755.txt](cheats/F4DD98453C4F0755.txt) |
 | `53AECA8D764401D4` | 1.1.8 | 29 | [cheats/53AECA8D764401D4.txt](cheats/53AECA8D764401D4.txt) |
 | `0917C85904AC7BC9` | 1.1.6 | 7 | [cheats/0917C85904AC7BC9.txt](cheats/0917C85904AC7BC9.txt) |
+| `274DA4381C51113A` | 1.1.2 | 20 | [cheats/274DA4381C51113A.txt](cheats/274DA4381C51113A.txt) |
 | `143439C462629F4D` | 1.1.1 | 9 | [cheats/143439C462629F4D.txt](cheats/143439C462629F4D.txt) |
-| `274DA4381C51113A` | ? | 20 | [cheats/274DA4381C51113A.txt](cheats/274DA4381C51113A.txt) |
 
 [← All games](../../README.md)
 
@@ -111,25 +111,7 @@ Credits: Breeze beta67
 
 </details>
 
-## 143439C462629F4D (v1.1.1)
-
-Credits: TomSwitch
-
-<details><summary>9 cheats</summary>
-
-- Gold 1M
-- off
-- Hp 1000 (in battle)
-- Tp 1000 (in battle)
-- A damage x 8 (for all)
-- Overdrive
-- View sell screen to have 98
-- star no dec
-- off
-
-</details>
-
-## 274DA4381C51113A
+## 274DA4381C51113A (v1.1.2)
 
 Credits: khuong
 
@@ -155,5 +137,23 @@ Credits: khuong
 - \#10a Item Pickup Multiplier (2x)
 - \#10b Item Pickup Multiplier (4x)
 - \#10c Item Pickup Multiplier (10x)
+
+</details>
+
+## 143439C462629F4D (v1.1.1)
+
+Credits: TomSwitch
+
+<details><summary>9 cheats</summary>
+
+- Gold 1M
+- off
+- Hp 1000 (in battle)
+- Tp 1000 (in battle)
+- A damage x 8 (for all)
+- Overdrive
+- View sell screen to have 98
+- star no dec
+- off
 
 </details>

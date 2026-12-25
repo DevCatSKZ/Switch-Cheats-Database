@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9889BEA1EAA23C42` | ? | 3 | [cheats/9889BEA1EAA23C42.txt](cheats/9889BEA1EAA23C42.txt) |
+| `9889BEA1EAA23C42` | 1.0.1 | 3 | [cheats/9889BEA1EAA23C42.txt](cheats/9889BEA1EAA23C42.txt) |
 
 [← All games](../../README.md)
 
-## 9889BEA1EAA23C42
+## 9889BEA1EAA23C42 (v1.0.1)
 
 <details><summary>3 cheats</summary>
 

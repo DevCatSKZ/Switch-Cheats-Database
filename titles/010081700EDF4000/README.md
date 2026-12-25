@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `EED1291D86692DD3` | 1.6.0.0 | 15 | [cheats/EED1291D86692DD3.txt](cheats/EED1291D86692DD3.txt) |
+| `5E0B2AB13F32AF9A` | 1.1.0.0 | 6 | [cheats/5E0B2AB13F32AF9A.txt](cheats/5E0B2AB13F32AF9A.txt) |
 | `2FC6FF2EC90CEBC3` | ? | 3 | [cheats/2FC6FF2EC90CEBC3.txt](cheats/2FC6FF2EC90CEBC3.txt) |
 | `484F4AEAF4B9DBA0` | ? | 11 | [cheats/484F4AEAF4B9DBA0.txt](cheats/484F4AEAF4B9DBA0.txt) |
 | `4FD0F117E250F4F9` | ? | 3 | [cheats/4FD0F117E250F4F9.txt](cheats/4FD0F117E250F4F9.txt) |
-| `5E0B2AB13F32AF9A` | ? | 6 | [cheats/5E0B2AB13F32AF9A.txt](cheats/5E0B2AB13F32AF9A.txt) |
 
 [← All games](../../README.md)
 
@@ -31,6 +31,19 @@
 - 07\# Inf Heat
 - Inf Stamina (off)
 - 08\# CPU No Heat
+
+</details>
+
+## 5E0B2AB13F32AF9A (v1.1.0.0)
+
+<details><summary>6 cheats</summary>
+
+- Energy MAX
+- Stamina MAX
+- Heat MAX
+- Powerup MAX
+- Golden Bucks MAX
+- Silver Bucks MAX
 
 </details>
 
@@ -67,19 +80,6 @@
 <details><summary>3 cheats</summary>
 
 - ADD Life Energy with PLUS
-- Golden Bucks MAX
-- Silver Bucks MAX
-
-</details>
-
-## 5E0B2AB13F32AF9A
-
-<details><summary>6 cheats</summary>
-
-- Energy MAX
-- Stamina MAX
-- Heat MAX
-- Powerup MAX
 - Golden Bucks MAX
 - Silver Bucks MAX
 

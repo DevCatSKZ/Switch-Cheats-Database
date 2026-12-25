@@ -4,15 +4,38 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `96D466AB34670744` | 1.0.6 | 16 | [cheats/96D466AB34670744.txt](cheats/96D466AB34670744.txt) |
 | `1718CB7C2F015246` | ? | 22 | [cheats/1718CB7C2F015246.txt](cheats/1718CB7C2F015246.txt) |
 | `30BB08C96945AF42` | ? | 16 | [cheats/30BB08C96945AF42.txt](cheats/30BB08C96945AF42.txt) |
 | `4BBCA0443DB50447` | ? | 16 | [cheats/4BBCA0443DB50447.txt](cheats/4BBCA0443DB50447.txt) |
 | `681DFB4B169E3548` | ? | 13 | [cheats/681DFB4B169E3548.txt](cheats/681DFB4B169E3548.txt) |
-| `96D466AB34670744` | ? | 16 | [cheats/96D466AB34670744.txt](cheats/96D466AB34670744.txt) |
 | `A37D57577F738A47` | ? | 16 | [cheats/A37D57577F738A47.txt](cheats/A37D57577F738A47.txt) |
 | `EDA96E07F0B5074A` | ? | 16 | [cheats/EDA96E07F0B5074A.txt](cheats/EDA96E07F0B5074A.txt) |
 
 [← All games](../../README.md)
+
+## 96D466AB34670744 (v1.0.6)
+
+<details><summary>16 cheats</summary>
+
+- 01\# get coins to have max
+- 02\# get token to have max
+- 03\# get diamonds to have max
+- 04\# inf item usage
+- inf item usage (OFF)
+- 05\# Level up after fight
+- Level up after fight (Off)
+- 06\# Max Stamina
+- Max Stamina (Off)
+- 07\# Always Cosmic
+- Always Cosmic off
+- 08\# Walk through Walls (Hold L)
+- 09\# Can Craft
+- Can Craft (Off)
+- 10\# Unlock warpstones
+- Unlock warpstones (off)
+
+</details>
 
 ## 1718CB7C2F015246
 
@@ -106,29 +129,6 @@
 - zoom 2 45
 - zoom 2 70
 - zoom 2 100
-
-</details>
-
-## 96D466AB34670744
-
-<details><summary>16 cheats</summary>
-
-- 01\# get coins to have max
-- 02\# get token to have max
-- 03\# get diamonds to have max
-- 04\# inf item usage
-- inf item usage (OFF)
-- 05\# Level up after fight
-- Level up after fight (Off)
-- 06\# Max Stamina
-- Max Stamina (Off)
-- 07\# Always Cosmic
-- Always Cosmic off
-- 08\# Walk through Walls (Hold L)
-- 09\# Can Craft
-- Can Craft (Off)
-- 10\# Unlock warpstones
-- Unlock warpstones (off)
 
 </details>
 

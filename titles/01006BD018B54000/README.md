@@ -4,22 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `B771B34505774A8E` | 1.0.3 | 112 | [cheats/B771B34505774A8E.txt](cheats/B771B34505774A8E.txt) |
 | `FD84337DB6559628` | 1.0.2 | 3 | [cheats/FD84337DB6559628.txt](cheats/FD84337DB6559628.txt) |
-| `B771B34505774A8E` | ? | 112 | [cheats/B771B34505774A8E.txt](cheats/B771B34505774A8E.txt) |
 
 [← All games](../../README.md)
 
-## FD84337DB6559628 (v1.0.2)
-
-<details><summary>3 cheats</summary>
-
-- Off enable
-- gold 10k
-- hp full
-
-</details>
-
-## B771B34505774A8E
+## B771B34505774A8E (v1.0.3)
 
 <details><summary>112 cheats</summary>
 
@@ -135,5 +125,15 @@
 - Max Quality Override To Highest ON
 - Distortion Effects OFF
 - Default Distortion Effects ON
+
+</details>
+
+## FD84337DB6559628 (v1.0.2)
+
+<details><summary>3 cheats</summary>
+
+- Off enable
+- gold 10k
+- hp full
 
 </details>

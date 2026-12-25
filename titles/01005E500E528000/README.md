@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `28F6C06633F0534B` | ? | 4 | [cheats/28F6C06633F0534B.txt](cheats/28F6C06633F0534B.txt) |
+| `28F6C06633F0534B` | 1.01 | 4 | [cheats/28F6C06633F0534B.txt](cheats/28F6C06633F0534B.txt) |
 
 [← All games](../../README.md)
 
-## 28F6C06633F0534B
+## 28F6C06633F0534B (v1.01)
 
 <details><summary>4 cheats</summary>
 

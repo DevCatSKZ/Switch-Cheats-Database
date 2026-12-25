@@ -6,18 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "3112AD812B0A0C45",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Moon Jump",
-    "Inf Heart"
-   ]
-  },
-  {
    "id": "8D2316A709875547",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 4,
    "credits": null,
    "names": [
@@ -25,6 +15,16 @@
     "Hearts unlimited",
     "Infinite Lives Off",
     "Infinite Lives On"
+   ]
+  },
+  {
+   "id": "3112AD812B0A0C45",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf Heart"
    ]
   }
  ]

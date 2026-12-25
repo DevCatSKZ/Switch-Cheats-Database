@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `D8261850CF552890` | 1.0.3 | 9 | [cheats/D8261850CF552890.txt](cheats/D8261850CF552890.txt) |
-| `965107E5A2CE0A3D` | ? | 8 | [cheats/965107E5A2CE0A3D.txt](cheats/965107E5A2CE0A3D.txt) |
+| `BAE5C2E836DF8E72` | 1.0.2 | 34 | [cheats/BAE5C2E836DF8E72.txt](cheats/BAE5C2E836DF8E72.txt) |
+| `965107E5A2CE0A3D` | 1.0.1 | 8 | [cheats/965107E5A2CE0A3D.txt](cheats/965107E5A2CE0A3D.txt) |
 | `985EA0225C2D2AE3` | ? | 6 | [cheats/985EA0225C2D2AE3.txt](cheats/985EA0225C2D2AE3.txt) |
-| `BAE5C2E836DF8E72` | ? | 34 | [cheats/BAE5C2E836DF8E72.txt](cheats/BAE5C2E836DF8E72.txt) |
 
 [← All games](../../README.md)
 
@@ -27,35 +27,7 @@
 
 </details>
 
-## 965107E5A2CE0A3D
-
-<details><summary>8 cheats</summary>
-
-- 99 Lives
-- Max Health
-- Moon Jump Press B
-- 300 Opals/Rainbow Scales
-- Infinite Air
-- Speed up press LS
-- Big Messy World (LS = ON / RS = OFF)
-- Shadow TY
-
-</details>
-
-## 985EA0225C2D2AE3
-
-<details><summary>6 cheats</summary>
-
-- 01\# Moonjump (press B)
-- 02\# 99 Lifes
-- 03\# 999 orbs
-- 04\# Max health
-- 05\# Speed up (press X)
-- 06\# Inf Air
-
-</details>
-
-## BAE5C2E836DF8E72
+## BAE5C2E836DF8E72 (v1.0.2)
 
 <details><summary>34 cheats</summary>
 
@@ -93,5 +65,33 @@
 - Zero Total Game Time
 - Highlight All Collectables
 - Invincible
+
+</details>
+
+## 965107E5A2CE0A3D (v1.0.1)
+
+<details><summary>8 cheats</summary>
+
+- 99 Lives
+- Max Health
+- Moon Jump Press B
+- 300 Opals/Rainbow Scales
+- Infinite Air
+- Speed up press LS
+- Big Messy World (LS = ON / RS = OFF)
+- Shadow TY
+
+</details>
+
+## 985EA0225C2D2AE3
+
+<details><summary>6 cheats</summary>
+
+- 01\# Moonjump (press B)
+- 02\# 99 Lifes
+- 03\# 999 orbs
+- 04\# Max health
+- 05\# Speed up (press X)
+- 06\# Inf Air
 
 </details>

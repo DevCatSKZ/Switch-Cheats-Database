@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `0D9649011312F62E` | 1.1.1 | 200 | [cheats/0D9649011312F62E.txt](cheats/0D9649011312F62E.txt) |
-| `65619A04B8A04B10` | 1.0.2 | 144 | [cheats/65619A04B8A04B10.txt](cheats/65619A04B8A04B10.txt) |
 | `BB891294DA55675E` | 1.0.2 | 213 | [cheats/BB891294DA55675E.txt](cheats/BB891294DA55675E.txt) |
+| `65619A04B8A04B10` | 1.0.0 | 144 | [cheats/65619A04B8A04B10.txt](cheats/65619A04B8A04B10.txt) |
 | `FDFA9A52DFA8D915` | 1.0.0 | 21 | [cheats/FDFA9A52DFA8D915.txt](cheats/FDFA9A52DFA8D915.txt) |
 
 [← All games](../../README.md)
@@ -215,157 +215,6 @@
 - ZL ZR atk x 4
 - ZL ZR skl max
 - ZL ZR Enemy HP 1
-
-</details>
-
-## 65619A04B8A04B10 (v1.0.2)
-
-<details><summary>144 cheats</summary>
-
-- Master Code (includes share functions)
-- Restore Code (Use after unchecking any cheats below)
-- № 1a 60 FPS
-- № 1b 30 FPS
-- № 2. 9999 HP
-- № 3. 999 SP
-- № 4. Max BP
-- № 5. 999 ATK/DEF/MATK/MDEF/ACC/EVA/CON/AGI
-- № 6. Max Potentiality Action Point
-- № 7. 5x Money
-- № 8. Money does not decrease
-- № 9. 4x Exp
-- №10. 10x JP (Job Point)
-- №11. Items do not decrease
-- №12. 3x Movement Speed (Hold B)
-- №13. Whole Map Visited
-- №14. Ignore item requirements
-- №15. No Encount (By SlyCooper) Hold ZL
-- №16. Party No KO
-- №17. Enemy No KO (Hold ZL)
-- №18. Tame Always Success
-- №19. Enable Business Support
-- №20. Party Full Power
-- №21. Auto Battle
-- №22. All Ability Open
-- №23. Fixed Encount Rare Enemy
-- №24. All Attack Hit
-- №25. All Attack Critical
-- №26. Drop Rate Up
-- №27. All Learn Ability Open
-- №28. All Invade Monster Open
-- №29. Escape Always Success
-- 60 FPS
-- 45 FPS
-- 30 FPS
-- 60 OLD FPS
-- 30 OLD FPS (Default)
-- VSync OFF
-- VSync ON (Default)
-- Upscale Quality Type-0
-- Upscale Quality Type-1
-- Upscale Quality Type-2
-- Default Upscale Quality Type-3
-- Upscale Quality Type-4
-- Upscale Quality Type-5
-- Enable Dynamic Resolution
-- Default Disable Dynamic Resolution
-- Handheld RRS 50% (360p)
-- Default Handheld RRS 66.66% (480p)
-- Handheld RRS 75% (540p)
-- Default Handheld RRS 70% (504p)
-- Handheld RRS 85% (612p)
-- Handheld RRS 100% (720p)
-- Docked RRS 50% (540p)
-- Default Docked RRS 66.6% (720p)
-- Docked RRS 80% (864)
-- Docked RRS 90% (972p)
-- Docked RRS 100% (1080p)
-- Default Image Sharpening OFF
-- Image Sharpening ON
-- New Film OFF
-- Default New Film ON
-- Vignette OFF
-- Default Vignette ON
-- Distortion Effects OFF
-- Default Distortion Effects ON
-- Fog OFF
-- Default Fog ON
-- Default Motion Blur OFF
-- Motion Blur ON
-- Film Grain OFF
-- Default Film Grain ON
-- Chromatic Aberration OFF
-- Default Chromatic Aberration ON
-- Lens Flare OFF
-- Default Lens Flare ON
-- Sky Lighting Quality OFF
-- Default Sky Lighting Quality ON
-- Adaptive Exposure OFF
-- Adaptive Exposure Low
-- Default Adaptive Exposure Normal
-- Adaptive Exposure High
-- View Distance Scale x0.5
-- Default View Distance Scale x1
-- View Distance Scale x1.5
-- View Distance Scale x2
-- DOF OFF
-- Default DOF low
-- DOF High
-- DOF Very High
-- DOF Extreme
-- Default Anisotropic Filtering x1
-- Anisotropic Filtering x2
-- Anisotropic Filtering x4
-- Anisotropic Filtering x8
-- Anisotropic Filtering x16
-- AA OFF
-- AA Very Low (Faster FXAA)
-- Default AA Low (FXAA)
-- AA Medium (Faster TAA)
-- AA High (Default TAA)
-- AA Very High
-- AA Max
-- MSAA OFF
-- MSAA 2x
-- Default MSAA 4x
-- MSAA 8x
-- Default SSA0 OFF
-- SSA0 x0.5
-- SSA0 x1
-- SSA0 x2
-- Shadow OFF
-- Shadow Low (Unfiltered)
-- Shadow Low
-- Default Shadow Medium
-- Shadow High
-- Shadow Max
-- Shadow Distance x0.5
-- Default Shadow Distance x1
-- Shadow Distance x1.5
-- Shadow Distance x2
-- Bloom OFF
-- Bloom Very Low
-- Default Bloom Low
-- Bloom Medium
-- Bloom High
-- Bloom Very High
-- MAX GFX QUALITY
-- MIN GFX QUALITY
-- DEFAULT GFX QUALITY
-- MASTER CODE (INCLUDES SHARE FUNCTIONS)
-- Master Code (includes share functions)
-- №12. 4x Movement Speed (Hold B)
-- № 9. 13x Exp
-- Item qty 99
-- Level = 99 JP = 10000
-- ZL ZR hp restore
-- ZL ZR atk x 4
-- ZL ZR skl max
-- ZL ZR Enemy HP 1
-- Off
-- Gold 1M
-- HP1 255
-- ehp
 
 </details>
 
@@ -586,6 +435,157 @@
 - ZL ZR atk x 4
 - ZL ZR skl max
 - ZL ZR Enemy HP 1
+
+</details>
+
+## 65619A04B8A04B10 (v1.0.0)
+
+<details><summary>144 cheats</summary>
+
+- Master Code (includes share functions)
+- Restore Code (Use after unchecking any cheats below)
+- № 1a 60 FPS
+- № 1b 30 FPS
+- № 2. 9999 HP
+- № 3. 999 SP
+- № 4. Max BP
+- № 5. 999 ATK/DEF/MATK/MDEF/ACC/EVA/CON/AGI
+- № 6. Max Potentiality Action Point
+- № 7. 5x Money
+- № 8. Money does not decrease
+- № 9. 4x Exp
+- №10. 10x JP (Job Point)
+- №11. Items do not decrease
+- №12. 3x Movement Speed (Hold B)
+- №13. Whole Map Visited
+- №14. Ignore item requirements
+- №15. No Encount (By SlyCooper) Hold ZL
+- №16. Party No KO
+- №17. Enemy No KO (Hold ZL)
+- №18. Tame Always Success
+- №19. Enable Business Support
+- №20. Party Full Power
+- №21. Auto Battle
+- №22. All Ability Open
+- №23. Fixed Encount Rare Enemy
+- №24. All Attack Hit
+- №25. All Attack Critical
+- №26. Drop Rate Up
+- №27. All Learn Ability Open
+- №28. All Invade Monster Open
+- №29. Escape Always Success
+- 60 FPS
+- 45 FPS
+- 30 FPS
+- 60 OLD FPS
+- 30 OLD FPS (Default)
+- VSync OFF
+- VSync ON (Default)
+- Upscale Quality Type-0
+- Upscale Quality Type-1
+- Upscale Quality Type-2
+- Default Upscale Quality Type-3
+- Upscale Quality Type-4
+- Upscale Quality Type-5
+- Enable Dynamic Resolution
+- Default Disable Dynamic Resolution
+- Handheld RRS 50% (360p)
+- Default Handheld RRS 66.66% (480p)
+- Handheld RRS 75% (540p)
+- Default Handheld RRS 70% (504p)
+- Handheld RRS 85% (612p)
+- Handheld RRS 100% (720p)
+- Docked RRS 50% (540p)
+- Default Docked RRS 66.6% (720p)
+- Docked RRS 80% (864)
+- Docked RRS 90% (972p)
+- Docked RRS 100% (1080p)
+- Default Image Sharpening OFF
+- Image Sharpening ON
+- New Film OFF
+- Default New Film ON
+- Vignette OFF
+- Default Vignette ON
+- Distortion Effects OFF
+- Default Distortion Effects ON
+- Fog OFF
+- Default Fog ON
+- Default Motion Blur OFF
+- Motion Blur ON
+- Film Grain OFF
+- Default Film Grain ON
+- Chromatic Aberration OFF
+- Default Chromatic Aberration ON
+- Lens Flare OFF
+- Default Lens Flare ON
+- Sky Lighting Quality OFF
+- Default Sky Lighting Quality ON
+- Adaptive Exposure OFF
+- Adaptive Exposure Low
+- Default Adaptive Exposure Normal
+- Adaptive Exposure High
+- View Distance Scale x0.5
+- Default View Distance Scale x1
+- View Distance Scale x1.5
+- View Distance Scale x2
+- DOF OFF
+- Default DOF low
+- DOF High
+- DOF Very High
+- DOF Extreme
+- Default Anisotropic Filtering x1
+- Anisotropic Filtering x2
+- Anisotropic Filtering x4
+- Anisotropic Filtering x8
+- Anisotropic Filtering x16
+- AA OFF
+- AA Very Low (Faster FXAA)
+- Default AA Low (FXAA)
+- AA Medium (Faster TAA)
+- AA High (Default TAA)
+- AA Very High
+- AA Max
+- MSAA OFF
+- MSAA 2x
+- Default MSAA 4x
+- MSAA 8x
+- Default SSA0 OFF
+- SSA0 x0.5
+- SSA0 x1
+- SSA0 x2
+- Shadow OFF
+- Shadow Low (Unfiltered)
+- Shadow Low
+- Default Shadow Medium
+- Shadow High
+- Shadow Max
+- Shadow Distance x0.5
+- Default Shadow Distance x1
+- Shadow Distance x1.5
+- Shadow Distance x2
+- Bloom OFF
+- Bloom Very Low
+- Default Bloom Low
+- Bloom Medium
+- Bloom High
+- Bloom Very High
+- MAX GFX QUALITY
+- MIN GFX QUALITY
+- DEFAULT GFX QUALITY
+- MASTER CODE (INCLUDES SHARE FUNCTIONS)
+- Master Code (includes share functions)
+- №12. 4x Movement Speed (Hold B)
+- № 9. 13x Exp
+- Item qty 99
+- Level = 99 JP = 10000
+- ZL ZR hp restore
+- ZL ZR atk x 4
+- ZL ZR skl max
+- ZL ZR Enemy HP 1
+- Off
+- Gold 1M
+- HP1 255
+- ehp
 
 </details>
 

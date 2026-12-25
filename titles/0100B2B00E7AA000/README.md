@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `FAD1AF4EDC6DB267` | 1.0.6 | 95 | [cheats/FAD1AF4EDC6DB267.txt](cheats/FAD1AF4EDC6DB267.txt) |
-| `2D31515A27C3ECEC` | ? | 4 | [cheats/2D31515A27C3ECEC.txt](cheats/2D31515A27C3ECEC.txt) |
+| `2D31515A27C3ECEC` | 1.0.5 | 4 | [cheats/2D31515A27C3ECEC.txt](cheats/2D31515A27C3ECEC.txt) |
 
 [← All games](../../README.md)
 
@@ -113,7 +113,7 @@ Credits: ZGamer30
 
 </details>
 
-## 2D31515A27C3ECEC
+## 2D31515A27C3ECEC (v1.0.5)
 
 <details><summary>4 cheats</summary>
 

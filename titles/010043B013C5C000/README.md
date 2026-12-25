@@ -4,30 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `6A3E02D91948EC42` | 1.01 | 50 | [cheats/6A3E02D91948EC42.txt](cheats/6A3E02D91948EC42.txt) |
 | `59FDEC2DF3DFFE4A` | ? | 10 | [cheats/59FDEC2DF3DFFE4A.txt](cheats/59FDEC2DF3DFFE4A.txt) |
-| `6A3E02D91948EC42` | ? | 50 | [cheats/6A3E02D91948EC42.txt](cheats/6A3E02D91948EC42.txt) |
 | `F48FBF0922D5424A` | ? | 25 | [cheats/F48FBF0922D5424A.txt](cheats/F48FBF0922D5424A.txt) |
 
 [← All games](../../README.md)
 
-## 59FDEC2DF3DFFE4A
-
-<details><summary>10 cheats</summary>
-
-- Default 60 FPS
-- 30 FPS
-- 360p Overall Resolution
-- 480p Overall Resolution
-- 540p Overall Resolution
-- 612p Overall Resolution
-- 720p Overall Resolution (Handheld's Default)
-- 810p Overall Resolution
-- 900p Overall Resolution
-- 1080p Overall Resolution (Docked's Default)
-
-</details>
-
-## 6A3E02D91948EC42
+## 6A3E02D91948EC42 (v1.01)
 
 <details><summary>50 cheats</summary>
 
@@ -81,6 +64,23 @@
 - Instant Max Groove - off
 - Max Groove at Battle Start - off
 - Max Drop Rate - off
+
+</details>
+
+## 59FDEC2DF3DFFE4A
+
+<details><summary>10 cheats</summary>
+
+- Default 60 FPS
+- 30 FPS
+- 360p Overall Resolution
+- 480p Overall Resolution
+- 540p Overall Resolution
+- 612p Overall Resolution
+- 720p Overall Resolution (Handheld's Default)
+- 810p Overall Resolution
+- 900p Overall Resolution
+- 1080p Overall Resolution (Docked's Default)
 
 </details>
 

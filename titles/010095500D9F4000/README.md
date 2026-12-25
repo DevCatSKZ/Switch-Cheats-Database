@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `672682D615771C45` | ? | 5 | [cheats/672682D615771C45.txt](cheats/672682D615771C45.txt) |
+| `672682D615771C45` | 1.0.26 | 5 | [cheats/672682D615771C45.txt](cheats/672682D615771C45.txt) |
 
 [← All games](../../README.md)
 
-## 672682D615771C45
+## 672682D615771C45 (v1.0.26)
 
 <details><summary>5 cheats</summary>
 

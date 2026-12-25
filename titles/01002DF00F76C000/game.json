@@ -6,6 +6,21 @@
  "regions": "US",
  "builds": [
   {
+   "id": "881D373ADF68A62E",
+   "version": "2.00",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "P1 HP FULL",
+    "P1 have Anger Gauge ( Push - )",
+    "P1 Anger Gauge Full ( Push - )",
+    "P2 one hit kill",
+    "P2 Anger Gauge won't fill up",
+    "P1 HP FULL v2",
+    "P1 Inf Anger Gauge Full ( Push - )"
+   ]
+  },
+  {
    "id": "0670FFE5088A2139",
    "version": null,
    "cheats": 2,
@@ -41,21 +56,6 @@
     "P2 one hit kill",
     "P2 Anger Gauge won't fill up",
     "P1 HP FULL v2"
-   ]
-  },
-  {
-   "id": "881D373ADF68A62E",
-   "version": null,
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "P1 HP FULL",
-    "P1 have Anger Gauge ( Push - )",
-    "P1 Anger Gauge Full ( Push - )",
-    "P2 one hit kill",
-    "P2 Anger Gauge won't fill up",
-    "P1 HP FULL v2",
-    "P1 Inf Anger Gauge Full ( Push - )"
    ]
   }
  ]

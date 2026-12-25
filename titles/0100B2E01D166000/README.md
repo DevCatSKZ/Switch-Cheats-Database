@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D6D8B666CC1F42CC` | ? | 14 | [cheats/D6D8B666CC1F42CC.txt](cheats/D6D8B666CC1F42CC.txt) |
+| `D6D8B666CC1F42CC` | 1.0.2 | 14 | [cheats/D6D8B666CC1F42CC.txt](cheats/D6D8B666CC1F42CC.txt) |
 
 [← All games](../../README.md)
 
-## D6D8B666CC1F42CC
+## D6D8B666CC1F42CC (v1.0.2)
 
 <details><summary>14 cheats</summary>
 

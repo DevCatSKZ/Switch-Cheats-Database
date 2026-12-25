@@ -6,6 +6,24 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "33C2F7FB7B9CDC48",
+   "version": "1.3.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "invincible",
+    "skill pt do not decrease",
+    "grenade and skill inf",
+    "grenade no cooldown",
+    "ammo no reload",
+    "skill upgrade limit off",
+    "ink incl gold x4",
+    "ink incl gold x8",
+    "ink incl gold x16",
+    "ink incl gold multiplier reset"
+   ]
+  },
+  {
    "id": "069084599B9FE640",
    "version": null,
    "cheats": 3,
@@ -29,24 +47,6 @@
     "Inf Superpower",
     "9999x Ink Black",
     "9999x Ink Gold by collect"
-   ]
-  },
-  {
-   "id": "33C2F7FB7B9CDC48",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "invincible",
-    "skill pt do not decrease",
-    "grenade and skill inf",
-    "grenade no cooldown",
-    "ammo no reload",
-    "skill upgrade limit off",
-    "ink incl gold x4",
-    "ink incl gold x8",
-    "ink incl gold x16",
-    "ink incl gold multiplier reset"
    ]
   }
  ]

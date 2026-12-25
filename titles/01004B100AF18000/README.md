@@ -4,23 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `81F7AB934AD9A6DC` | 1.0.3 | 23 | [cheats/81F7AB934AD9A6DC.txt](cheats/81F7AB934AD9A6DC.txt) |
 | `18B01C2123631637` | ? | 3 | [cheats/18B01C2123631637.txt](cheats/18B01C2123631637.txt) |
-| `81F7AB934AD9A6DC` | ? | 23 | [cheats/81F7AB934AD9A6DC.txt](cheats/81F7AB934AD9A6DC.txt) |
 | `BF963CA291D09C51` | ? | 8 | [cheats/BF963CA291D09C51.txt](cheats/BF963CA291D09C51.txt) |
 
 [← All games](../../README.md)
 
-## 18B01C2123631637
-
-<details><summary>3 cheats</summary>
-
-- 99999 Mana
-- Max HL
-- 999999 Money
-
-</details>
-
-## 81F7AB934AD9A6DC
+## 81F7AB934AD9A6DC (v1.0.3)
 
 <details><summary>23 cheats</summary>
 
@@ -47,6 +37,16 @@
 - 980000 HP for Prize in Netherworld Hospital
 - 490000 SP for Prize in Netherworld Hospital
 - 300 DEC. for Prize in Netherworld Hospital
+
+</details>
+
+## 18B01C2123631637
+
+<details><summary>3 cheats</summary>
+
+- 99999 Mana
+- Max HL
+- 999999 Money
 
 </details>
 

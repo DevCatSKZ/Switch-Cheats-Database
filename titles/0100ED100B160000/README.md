@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `B853770C72416F65` | 1.0.5 | 59 | [cheats/B853770C72416F65.txt](cheats/B853770C72416F65.txt) |
-| `9F334187B57BA085` | ? | 4 | [cheats/9F334187B57BA085.txt](cheats/9F334187B57BA085.txt) |
+| `9F334187B57BA085` | 1.0.3 | 4 | [cheats/9F334187B57BA085.txt](cheats/9F334187B57BA085.txt) |
 
 [← All games](../../README.md)
 
@@ -77,7 +77,7 @@ Credits: Evoland Legendary Edition 1.0.5 TID: 0100ED100B160000 BID: B853770C7241
 
 </details>
 
-## 9F334187B57BA085
+## 9F334187B57BA085 (v1.0.3)
 
 Credits: jhmiller
 

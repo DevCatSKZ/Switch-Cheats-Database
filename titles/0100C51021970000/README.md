@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `668145EA9D1C92A2` | 1.4.0 | 9 | [cheats/668145EA9D1C92A2.txt](cheats/668145EA9D1C92A2.txt) |
-| `77ADC7937359BEAD` | 1.4.0 | 7 | [cheats/77ADC7937359BEAD.txt](cheats/77ADC7937359BEAD.txt) |
+| `77ADC7937359BEAD` | 1.1.0 | 7 | [cheats/77ADC7937359BEAD.txt](cheats/77ADC7937359BEAD.txt) |
 | `E544B84DDAA7CAEC` | ? | 4 | [cheats/E544B84DDAA7CAEC.txt](cheats/E544B84DDAA7CAEC.txt) |
 
 [← All games](../../README.md)
@@ -28,7 +28,7 @@ Credits: NeoGranzon
 
 </details>
 
-## 77ADC7937359BEAD (v1.4.0)
+## 77ADC7937359BEAD (v1.1.0)
 
 Credits: AFox
 

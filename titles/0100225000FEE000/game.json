@@ -6,26 +6,18 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "2F3FCA7B168909B9",
-   "version": null,
-   "cheats": 10,
+   "id": "CB248EFC0E80B579",
+   "version": "1.5.2",
+   "cheats": 2,
    "credits": null,
    "names": [
-    "Infinite SP",
-    "Infinite HP",
-    "Human Infinite Ammo",
-    "Human Infinite Weapon Guard",
-    "All HP Upgrades",
-    "Car All Weapons",
-    "Human Have All Weapons",
-    "Have All Keys",
-    "Have All Maps",
-    "Unlock EXTRA"
+    "Ship Energy unlimited",
+    "Human Energy unlimited"
    ]
   },
   {
    "id": "A3BCE5521B979943",
-   "version": null,
+   "version": "1.5",
    "cheats": 13,
    "credits": null,
    "names": [
@@ -45,13 +37,21 @@
    ]
   },
   {
-   "id": "CB248EFC0E80B579",
+   "id": "2F3FCA7B168909B9",
    "version": null,
-   "cheats": 2,
+   "cheats": 10,
    "credits": null,
    "names": [
-    "Ship Energy unlimited",
-    "Human Energy unlimited"
+    "Infinite SP",
+    "Infinite HP",
+    "Human Infinite Ammo",
+    "Human Infinite Weapon Guard",
+    "All HP Upgrades",
+    "Car All Weapons",
+    "Human Have All Weapons",
+    "Have All Keys",
+    "Have All Maps",
+    "Unlock EXTRA"
    ]
   }
  ]

@@ -1,4 +1,4 @@
-# Adventure of Samsara 0.22.19e
+# Adventure of Samsara
 
 **Title ID:** `010038701F412000` · **Publisher:** Atari · **Region:** AU/EU/HK/JP/KR/US
 

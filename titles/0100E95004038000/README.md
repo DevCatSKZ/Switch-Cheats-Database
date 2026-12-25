@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `F77F1559371C0EC6` | 2.1.0 | 152 | [cheats/F77F1559371C0EC6.txt](cheats/F77F1559371C0EC6.txt) |
+| `D007651BC7C6A51E` | 2.0.2 | 174 | [cheats/D007651BC7C6A51E.txt](cheats/D007651BC7C6A51E.txt) |
 | `E3938FA78579C1CA` | 2.0.2 | 27 | [cheats/E3938FA78579C1CA.txt](cheats/E3938FA78579C1CA.txt) |
 | `6D34A75DBB68D4FB` | 1.12.0 | 1 | [cheats/6D34A75DBB68D4FB.txt](cheats/6D34A75DBB68D4FB.txt) |
 | `5087AF2917D85858` | ? | 29 | [cheats/5087AF2917D85858.txt](cheats/5087AF2917D85858.txt) |
-| `D007651BC7C6A51E` | ? | 174 | [cheats/D007651BC7C6A51E.txt](cheats/D007651BC7C6A51E.txt) |
 
 [← All games](../../README.md)
 
@@ -171,85 +171,7 @@
 
 </details>
 
-## E3938FA78579C1CA (v2.0.2)
-
-<details><summary>27 cheats</summary>
-
-- Largest after the change in the level of urban development
-- The most lucky value for all members
-- HP is not reduced
-- Chain Slot MAX
-- After viewing the core crystal 66
-- Money is not reduced
-- Ether Crystal Max
-- Slot machine game invincible
-- No Skill Cooldown On
-- Damage Limit Breakthrough Open
-- 10 times the amount of Ethereum obtained from slot machines
-- 5 times the amount of Ethereum obtained from slot machines
-- 16 times experience
-- Move faster in battle
-- WP is not reduced
-- HP is not reduced
-- Slot machine score 8 times
-- SP is not reduced
-- No skill cooldown
-- 2x damage to enemy
-- Enemy kills off
-- Slot machine score 16 times
-- Damage Limit Breakthrough
-- Slot machine score 4 times
-- 8 times experience
-- Enemies will be opened in one blow
-- 4 times experience
-
-</details>
-
-## 6D34A75DBB68D4FB (v1.12.0)
-
-<details><summary>1 cheats</summary>
-
-- Inf.  Money
-
-</details>
-
-## 5087AF2917D85858
-
-<details><summary>29 cheats</summary>
-
-- HP is not reduced
-- HP is not reduced
-- Money is not reduced
-- Ether Crystal Max
-- 4 times experience
-- 8 times experience
-- 16 times experience
-- SP is not reduced
-- WP is not reduced
-- Enemies will be opened in one blow
-- Enemy kills off
-- 2x damage to enemy
-- Chain Slot MAX
-- No Skill Cooldown On
-- No skill cooldown
-- Slot machine game invincible
-- Slot machine score 4 times
-- Slot machine score 8 times
-- Slot machine score 16 times
-- 5 times the amount of Ethereum obtained from slot machines
-- 10 times the amount of Ethereum obtained from slot machines
-- After viewing the core crystal 66
-- Move faster in battle
-- The most lucky value for all members
-- Largest after the change in the level of urban development
-- Damage Limit Breakthrough Open
-- Damage Limit Breakthrough
-- 999999999 médecin généraliste
-- cristaux d’éther 9999999
-
-</details>
-
-## D007651BC7C6A51E
+## D007651BC7C6A51E (v2.0.2)
 
 <details><summary>174 cheats</summary>
 
@@ -427,5 +349,83 @@
 - SP is not reduced
 - The most lucky value for all members
 - WP is not reduced
+
+</details>
+
+## E3938FA78579C1CA (v2.0.2)
+
+<details><summary>27 cheats</summary>
+
+- Largest after the change in the level of urban development
+- The most lucky value for all members
+- HP is not reduced
+- Chain Slot MAX
+- After viewing the core crystal 66
+- Money is not reduced
+- Ether Crystal Max
+- Slot machine game invincible
+- No Skill Cooldown On
+- Damage Limit Breakthrough Open
+- 10 times the amount of Ethereum obtained from slot machines
+- 5 times the amount of Ethereum obtained from slot machines
+- 16 times experience
+- Move faster in battle
+- WP is not reduced
+- HP is not reduced
+- Slot machine score 8 times
+- SP is not reduced
+- No skill cooldown
+- 2x damage to enemy
+- Enemy kills off
+- Slot machine score 16 times
+- Damage Limit Breakthrough
+- Slot machine score 4 times
+- 8 times experience
+- Enemies will be opened in one blow
+- 4 times experience
+
+</details>
+
+## 6D34A75DBB68D4FB (v1.12.0)
+
+<details><summary>1 cheats</summary>
+
+- Inf.  Money
+
+</details>
+
+## 5087AF2917D85858
+
+<details><summary>29 cheats</summary>
+
+- HP is not reduced
+- HP is not reduced
+- Money is not reduced
+- Ether Crystal Max
+- 4 times experience
+- 8 times experience
+- 16 times experience
+- SP is not reduced
+- WP is not reduced
+- Enemies will be opened in one blow
+- Enemy kills off
+- 2x damage to enemy
+- Chain Slot MAX
+- No Skill Cooldown On
+- No skill cooldown
+- Slot machine game invincible
+- Slot machine score 4 times
+- Slot machine score 8 times
+- Slot machine score 16 times
+- 5 times the amount of Ethereum obtained from slot machines
+- 10 times the amount of Ethereum obtained from slot machines
+- After viewing the core crystal 66
+- Move faster in battle
+- The most lucky value for all members
+- Largest after the change in the level of urban development
+- Damage Limit Breakthrough Open
+- Damage Limit Breakthrough
+- 999999999 médecin généraliste
+- cristaux d’éther 9999999
 
 </details>

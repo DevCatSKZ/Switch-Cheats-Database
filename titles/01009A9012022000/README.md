@@ -5,11 +5,11 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C2979457A5785216` | 1.0.7 | 8 | [cheats/C2979457A5785216.txt](cheats/C2979457A5785216.txt) |
+| `DD026564E85D710B` | 1.0.2 | 9 | [cheats/DD026564E85D710B.txt](cheats/DD026564E85D710B.txt) |
 | `77FC645D80C16999` | ? | 2 | [cheats/77FC645D80C16999.txt](cheats/77FC645D80C16999.txt) |
 | `793A31892F3AD547` | ? | 22 | [cheats/793A31892F3AD547.txt](cheats/793A31892F3AD547.txt) |
 | `9C69B88F4FCB6C27` | ? | 12 | [cheats/9C69B88F4FCB6C27.txt](cheats/9C69B88F4FCB6C27.txt) |
 | `D539FA1D45BE2D76` | ? | 10 | [cheats/D539FA1D45BE2D76.txt](cheats/D539FA1D45BE2D76.txt) |
-| `DD026564E85D710B` | ? | 9 | [cheats/DD026564E85D710B.txt](cheats/DD026564E85D710B.txt) |
 
 [← All games](../../README.md)
 
@@ -25,6 +25,22 @@
 - 99,999 Gold Coins
 - 99,999 Core Points
 - 99,999 All Mists for Essences
+
+</details>
+
+## DD026564E85D710B (v1.0.2)
+
+<details><summary>9 cheats</summary>
+
+- Max Cole
+- Max SP
+- Max Gems
+- Max Gold Coins
+- Max Core Shards
+- Max Mists
+- All Container Items Quality 999
+- Walk Through Walls (Hold L)
+- Moon Jump
 
 </details>
 
@@ -99,21 +115,5 @@
 - Inf HP Klaudia 9999
 - Inf HP Serri 9999
 - Inf HP Lent 9999
-
-</details>
-
-## DD026564E85D710B
-
-<details><summary>9 cheats</summary>
-
-- Max Cole
-- Max SP
-- Max Gems
-- Max Gold Coins
-- Max Core Shards
-- Max Mists
-- All Container Items Quality 999
-- Walk Through Walls (Hold L)
-- Moon Jump
 
 </details>

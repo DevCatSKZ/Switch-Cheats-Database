@@ -6,6 +6,18 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "4C43A24535E79D47",
+   "version": "1.0.3",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Moon Jump @arismendy64",
+    "Gold Max @arismendy64",
+    "Inf HP @arismendy64",
+    "Inf ST @arismendy64"
+   ]
+  },
+  {
    "id": "4630FBC60041C444",
    "version": null,
    "cheats": 4,
@@ -15,18 +27,6 @@
     "Gold Max",
     "Inf HP",
     "Inf ST"
-   ]
-  },
-  {
-   "id": "4C43A24535E79D47",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Moon Jump @arismendy64",
-    "Gold Max @arismendy64",
-    "Inf HP @arismendy64",
-    "Inf ST @arismendy64"
    ]
   }
  ]

@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `266C41C9585E9A14` | ? | 8 | [cheats/266C41C9585E9A14.txt](cheats/266C41C9585E9A14.txt) |
+| `266C41C9585E9A14` | 1.0.1 | 8 | [cheats/266C41C9585E9A14.txt](cheats/266C41C9585E9A14.txt) |
 | `ABAC5A08624F0306` | ? | 8 | [cheats/ABAC5A08624F0306.txt](cheats/ABAC5A08624F0306.txt) |
 
 [← All games](../../README.md)
 
-## 266C41C9585E9A14
+## 266C41C9585E9A14 (v1.0.1)
 
 <details><summary>8 cheats</summary>
 

@@ -6,21 +6,21 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "E674D6FDAEAE5844",
+   "version": "1.2.224017",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "99999"
+   ]
+  },
+  {
    "id": "3953274EF966B6B2",
    "version": null,
    "cheats": 1,
    "credits": null,
    "names": [
     "99999 resources"
-   ]
-  },
-  {
-   "id": "E674D6FDAEAE5844",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "99999"
    ]
   }
  ]

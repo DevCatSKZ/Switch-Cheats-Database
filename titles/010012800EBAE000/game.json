@@ -6,21 +6,21 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "62DC4BF18520B348",
+   "version": "1.0.3",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Coins MAX"
+   ]
+  },
+  {
    "id": "1F7D8734CEB66148",
    "version": null,
    "cheats": 2,
    "credits": null,
    "names": [
     "65535 tsum coins",
-    "Coins MAX"
-   ]
-  },
-  {
-   "id": "62DC4BF18520B348",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
     "Coins MAX"
    ]
   }

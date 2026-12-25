@@ -183,8 +183,31 @@
    ]
   },
   {
+   "id": "908CD685037018E9",
+   "version": "1.2.0",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Max Rupees @TheTwilightZone",
+    "Store Stocks x100 @TheTwilightZone",
+    "Infinite Flame Rod @TheTwilightZone",
+    "Infinite Blizzard Rod @TheTwilightZone",
+    "Infinite Thunder Rod @TheTwilightZone",
+    "Infinite Apples @TheTwilightZone",
+    "Instant Rune Charge @TheTwilightZone",
+    "Impa 7 Shadows @TheTwilightZone",
+    "Special Power Maximum @TheTwilightZone",
+    "1p normal speed",
+    "1p 2x speed",
+    "1p 3x speed",
+    "1p inf heath",
+    "1p attack up 31x",
+    "1p hit range 31x"
+   ]
+  },
+  {
    "id": "0496D4B4C6AE1CF4",
-   "version": null,
+   "version": "1.1.0",
    "cheats": 9,
    "credits": null,
    "names": [
@@ -200,18 +223,8 @@
    ]
   },
   {
-   "id": "3A2D1227979971E5",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "1p inf heath",
-    "infinite money"
-   ]
-  },
-  {
    "id": "5A982FA25220E4DF",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 180,
    "credits": null,
    "names": [
@@ -398,26 +411,13 @@
    ]
   },
   {
-   "id": "908CD685037018E9",
+   "id": "3A2D1227979971E5",
    "version": null,
-   "cheats": 15,
+   "cheats": 2,
    "credits": null,
    "names": [
-    "Max Rupees @TheTwilightZone",
-    "Store Stocks x100 @TheTwilightZone",
-    "Infinite Flame Rod @TheTwilightZone",
-    "Infinite Blizzard Rod @TheTwilightZone",
-    "Infinite Thunder Rod @TheTwilightZone",
-    "Infinite Apples @TheTwilightZone",
-    "Instant Rune Charge @TheTwilightZone",
-    "Impa 7 Shadows @TheTwilightZone",
-    "Special Power Maximum @TheTwilightZone",
-    "1p normal speed",
-    "1p 2x speed",
-    "1p 3x speed",
     "1p inf heath",
-    "1p attack up 31x",
-    "1p hit range 31x"
+    "infinite money"
    ]
   },
   {

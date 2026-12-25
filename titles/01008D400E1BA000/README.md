@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `ADC7C1F4EEEE104A` | ? | 5 | [cheats/ADC7C1F4EEEE104A.txt](cheats/ADC7C1F4EEEE104A.txt) |
+| `ADC7C1F4EEEE104A` | 2.10 | 5 | [cheats/ADC7C1F4EEEE104A.txt](cheats/ADC7C1F4EEEE104A.txt) |
 | `F626906B9861154C` | ? | 3 | [cheats/F626906B9861154C.txt](cheats/F626906B9861154C.txt) |
 
 [← All games](../../README.md)
 
-## ADC7C1F4EEEE104A
+## ADC7C1F4EEEE104A (v2.10)
 
 <details><summary>5 cheats</summary>
 

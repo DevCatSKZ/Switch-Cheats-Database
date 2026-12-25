@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `ABB6D79D34F721BC` | ? | 79 | [cheats/ABB6D79D34F721BC.txt](cheats/ABB6D79D34F721BC.txt) |
+| `ABB6D79D34F721BC` | 1.01 | 79 | [cheats/ABB6D79D34F721BC.txt](cheats/ABB6D79D34F721BC.txt) |
 
 [← All games](../../README.md)
 
-## ABB6D79D34F721BC
+## ABB6D79D34F721BC (v1.01)
 
 <details><summary>79 cheats</summary>
 

@@ -6,21 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "220C1F10A8BB9C40",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "L'effet Booste de niveau d'équipement est désactivé",
-    "Augmentation du niveau de l'équipement 8 fois",
-    "Augmentation du niveau de l'équipement 4 fois",
-    "Augmentation du niveau de l'équipement 2 fois",
-    "Maximum après la mise à niveau du niveau d'équipement"
-   ]
-  },
-  {
    "id": "83E1094D9F4CE147",
-   "version": null,
+   "version": "1.0.7",
    "cheats": 10,
    "credits": null,
    "names": [
@@ -34,6 +21,19 @@
     "EXP Multiplier (off)",
     "05# Instant Level 737",
     "Instant Level Up"
+   ]
+  },
+  {
+   "id": "220C1F10A8BB9C40",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "L'effet Booste de niveau d'équipement est désactivé",
+    "Augmentation du niveau de l'équipement 8 fois",
+    "Augmentation du niveau de l'équipement 4 fois",
+    "Augmentation du niveau de l'équipement 2 fois",
+    "Maximum après la mise à niveau du niveau d'équipement"
    ]
   },
   {

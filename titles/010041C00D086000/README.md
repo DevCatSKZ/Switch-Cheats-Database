@@ -5,13 +5,24 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `9D2EFCF198F2247F` | 1.07.1 | 4 | [cheats/9D2EFCF198F2247F.txt](cheats/9D2EFCF198F2247F.txt) |
+| `E3F099C642642DD2` | 1.07 | 4 | [cheats/E3F099C642642DD2.txt](cheats/E3F099C642642DD2.txt) |
 | `2774B972A2ADFF45` | ? | 10 | [cheats/2774B972A2ADFF45.txt](cheats/2774B972A2ADFF45.txt) |
 | `AB507FA827AFFF86` | ? | 7 | [cheats/AB507FA827AFFF86.txt](cheats/AB507FA827AFFF86.txt) |
-| `E3F099C642642DD2` | ? | 4 | [cheats/E3F099C642642DD2.txt](cheats/E3F099C642642DD2.txt) |
 
 [← All games](../../README.md)
 
 ## 9D2EFCF198F2247F (v1.07.1)
+
+<details><summary>4 cheats</summary>
+
+- Inf Health
+- Inf Armor
+- Inf Ammo
+- No Reload
+
+</details>
+
+## E3F099C642642DD2 (v1.07)
 
 <details><summary>4 cheats</summary>
 
@@ -50,16 +61,5 @@
 - Inf Ammo Alt
 - 60 FPS
 - 30 FPS
-
-</details>
-
-## E3F099C642642DD2
-
-<details><summary>4 cheats</summary>
-
-- Inf Health
-- Inf Armor
-- Inf Ammo
-- No Reload
 
 </details>

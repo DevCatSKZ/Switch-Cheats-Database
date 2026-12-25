@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `EF9D1821B0A08A90` | 1.0.1 | 3 | [cheats/EF9D1821B0A08A90.txt](cheats/EF9D1821B0A08A90.txt) |
 | `56DE406668FA3CE1` | ? | 3 | [cheats/56DE406668FA3CE1.txt](cheats/56DE406668FA3CE1.txt) |
-| `EF9D1821B0A08A90` | ? | 3 | [cheats/EF9D1821B0A08A90.txt](cheats/EF9D1821B0A08A90.txt) |
 
 [← All games](../../README.md)
 
-## 56DE406668FA3CE1
+## EF9D1821B0A08A90 (v1.0.1)
 
 <details><summary>3 cheats</summary>
 
@@ -19,7 +19,7 @@
 
 </details>
 
-## EF9D1821B0A08A90
+## 56DE406668FA3CE1
 
 <details><summary>3 cheats</summary>
 

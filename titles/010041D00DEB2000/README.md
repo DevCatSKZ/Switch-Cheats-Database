@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FAC657E2A78DA428` | ? | 1 | [cheats/FAC657E2A78DA428.txt](cheats/FAC657E2A78DA428.txt) |
+| `FAC657E2A78DA428` | 1.0.2 | 1 | [cheats/FAC657E2A78DA428.txt](cheats/FAC657E2A78DA428.txt) |
 
 [← All games](../../README.md)
 
-## FAC657E2A78DA428
+## FAC657E2A78DA428 (v1.0.2)
 
 <details><summary>1 cheats</summary>
 

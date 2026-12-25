@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `834B06427856BF44` | ? | 4 | [cheats/834B06427856BF44.txt](cheats/834B06427856BF44.txt) |
+| `834B06427856BF44` | 1.0.1 | 4 | [cheats/834B06427856BF44.txt](cheats/834B06427856BF44.txt) |
 
 [← All games](../../README.md)
 
-## 834B06427856BF44
+## 834B06427856BF44 (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

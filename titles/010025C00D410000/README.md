@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `48A7577F4E740FED` | 1.0.4 | 9 | [cheats/48A7577F4E740FED.txt](cheats/48A7577F4E740FED.txt) |
-| `2A38895C5E732182` | ? | 97 | [cheats/2A38895C5E732182.txt](cheats/2A38895C5E732182.txt) |
+| `2A38895C5E732182` | 1.0.3 | 97 | [cheats/2A38895C5E732182.txt](cheats/2A38895C5E732182.txt) |
 
 [← All games](../../README.md)
 
@@ -25,7 +25,7 @@
 
 </details>
 
-## 2A38895C5E732182
+## 2A38895C5E732182 (v1.0.3)
 
 <details><summary>97 cheats</summary>
 

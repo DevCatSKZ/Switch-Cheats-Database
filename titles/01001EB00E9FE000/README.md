@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `1DD68BEFB8B47446` | 1.1.0 | 5 | [cheats/1DD68BEFB8B47446.txt](cheats/1DD68BEFB8B47446.txt) |
+| `1DD68BEFB8B47446` | 1.02 | 5 | [cheats/1DD68BEFB8B47446.txt](cheats/1DD68BEFB8B47446.txt) |
 
 [← All games](../../README.md)
 
-## 1DD68BEFB8B47446 (v1.1.0)
+## 1DD68BEFB8B47446 (v1.02)
 
 <details><summary>5 cheats</summary>
 

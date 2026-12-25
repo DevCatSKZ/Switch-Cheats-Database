@@ -45,35 +45,8 @@
    ]
   },
   {
-   "id": "0A3F0D21E67DAD80",
-   "version": null,
-   "cheats": 19,
-   "credits": null,
-   "names": [
-    "Max Money",
-    "All Medicine x999",
-    "All TMs",
-    "All Power-Ups x999",
-    "All Candies x999",
-    "All Catch Items x999",
-    "All Battle Items x999",
-    "100 Catch Combo",
-    "200 Catch Combo",
-    "999 Catch Combo",
-    "All Pokémon Shiny (Enable)",
-    "All Pokémon Shiny (Disable)",
-    "All Pokmon Shiny (Enable)",
-    "All Pokmon Shiny (Disable)",
-    "All Pokémon Shiny (Hold B) (Handheld Only)",
-    "Play as Eevee",
-    "Play as Pikachu",
-    "Always 6IV wild Pokemon",
-    "Pause when Shiny (A to continue)"
-   ]
-  },
-  {
    "id": "DCD187E409188AB1",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 32,
    "credits": null,
    "names": [
@@ -108,6 +81,33 @@
     "Max Money",
     "Nature is first catch item quantity",
     "Normal Pokémon Shiny Odds",
+    "Pause when Shiny (A to continue)"
+   ]
+  },
+  {
+   "id": "0A3F0D21E67DAD80",
+   "version": null,
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Max Money",
+    "All Medicine x999",
+    "All TMs",
+    "All Power-Ups x999",
+    "All Candies x999",
+    "All Catch Items x999",
+    "All Battle Items x999",
+    "100 Catch Combo",
+    "200 Catch Combo",
+    "999 Catch Combo",
+    "All Pokémon Shiny (Enable)",
+    "All Pokémon Shiny (Disable)",
+    "All Pokmon Shiny (Enable)",
+    "All Pokmon Shiny (Disable)",
+    "All Pokémon Shiny (Hold B) (Handheld Only)",
+    "Play as Eevee",
+    "Play as Pikachu",
+    "Always 6IV wild Pokemon",
     "Pause when Shiny (A to continue)"
    ]
   }

@@ -6,6 +6,20 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
+   "id": "0A555073F1F52645",
+   "version": "1.0.3",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "Walk through Walls (Hold R) (Hold R+L)",
+    "Moon Jump",
+    "Inf HP",
+    "Inf MP",
+    "Inf Stamina",
+    "Moon Jump"
+   ]
+  },
+  {
    "id": "0081AC782552804F",
    "version": null,
    "cheats": 6,
@@ -17,20 +31,6 @@
     "Inf MP",
     "Inf Stamina",
     "Invincible"
-   ]
-  },
-  {
-   "id": "0A555073F1F52645",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "Walk through Walls (Hold R) (Hold R+L)",
-    "Moon Jump",
-    "Inf HP",
-    "Inf MP",
-    "Inf Stamina",
-    "Moon Jump"
    ]
   }
  ]

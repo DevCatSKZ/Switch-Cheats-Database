@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `9C150C477F6F7344` | ? | 1 | [cheats/9C150C477F6F7344.txt](cheats/9C150C477F6F7344.txt) |
+| `9C150C477F6F7344` | 1.0.2 | 1 | [cheats/9C150C477F6F7344.txt](cheats/9C150C477F6F7344.txt) |
 
 [← All games](../../README.md)
 
-## 9C150C477F6F7344
+## 9C150C477F6F7344 (v1.0.2)
 
 <details><summary>1 cheats</summary>
 

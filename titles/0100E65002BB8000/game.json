@@ -102,6 +102,25 @@
    ]
   },
   {
+   "id": "F24CC94CB6289ED2",
+   "version": "1.5.4.1",
+   "cheats": 11,
+   "credits": "Xiaowen (晓纹)",
+   "names": [
+    "Easy Tree Chop",
+    "Crops Quick Growth",
+    "Money 7777777",
+    "Max HP",
+    "Inf. Stamina",
+    "Inf. Watercan",
+    "Inf. Durability",
+    "Inf. Durability [Disable",
+    "Stop Time",
+    "Stop Time (Disable)",
+    "Normal Trees Quick Growth"
+   ]
+  },
+  {
    "id": "44BA37318C492264",
    "version": "1.2.0",
    "cheats": 11,
@@ -215,25 +234,6 @@
     "钓鱼带宝箱//Fishing with Item Box",
     "水果树快速生长//Fruit Trees Quick Growth",
     "水果树无限结果//Fruit Trees Inf Fruit"
-   ]
-  },
-  {
-   "id": "F24CC94CB6289ED2",
-   "version": null,
-   "cheats": 11,
-   "credits": "Xiaowen (晓纹)",
-   "names": [
-    "Easy Tree Chop",
-    "Crops Quick Growth",
-    "Money 7777777",
-    "Max HP",
-    "Inf. Stamina",
-    "Inf. Watercan",
-    "Inf. Durability",
-    "Inf. Durability [Disable",
-    "Stop Time",
-    "Stop Time (Disable)",
-    "Normal Trees Quick Growth"
    ]
   }
  ]

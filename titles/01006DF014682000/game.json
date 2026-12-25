@@ -24,6 +24,24 @@
    ]
   },
   {
+   "id": "F0D0A9CC07EF507B",
+   "version": "1.0.3",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution (Handheld's Default)",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Docked's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution"
+   ]
+  },
+  {
    "id": "437D1636AA93D390",
    "version": "1.0.2",
    "cheats": 13,
@@ -42,24 +60,6 @@
     "Made by jhmiller",
     "60 FPS",
     "30 FPS (Default)"
-   ]
-  },
-  {
-   "id": "F0D0A9CC07EF507B",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "Default 30 FPS",
-    "360p Overall Resolution",
-    "480p Overall Resolution",
-    "540p Overall Resolution (Handheld's Default)",
-    "612p Overall Resolution",
-    "720p Overall Resolution (Docked's Default)",
-    "810p Overall Resolution",
-    "900p Overall Resolution",
-    "1080p Overall Resolution"
    ]
   }
  ]

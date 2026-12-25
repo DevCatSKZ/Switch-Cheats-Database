@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `5ED66AB27852D64B` | ? | 1 | [cheats/5ED66AB27852D64B.txt](cheats/5ED66AB27852D64B.txt) |
+| `5ED66AB27852D64B` | 1.0.4 | 1 | [cheats/5ED66AB27852D64B.txt](cheats/5ED66AB27852D64B.txt) |
 
 [← All games](../../README.md)
 
-## 5ED66AB27852D64B
+## 5ED66AB27852D64B (v1.0.4)
 
 <details><summary>1 cheats</summary>
 

@@ -6,6 +6,24 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "DDFAD5275DB77013",
+   "version": "1.2.1",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "exp x256",
+    "money 3000",
+    "hp 135",
+    "mp 2000",
+    "super ready",
+    "For info",
+    "values including upgrade points",
+    "values2 hp, mp etc at offset 2",
+    "exp 30000",
+    "end"
+   ]
+  },
+  {
    "id": "ED51339E17802924",
    "version": "1.2.0",
    "cheats": 10,
@@ -74,24 +92,6 @@
     "exp 30000",
     "values including upgrade points",
     "values2 hp, mp etc at offset 2",
-    "end"
-   ]
-  },
-  {
-   "id": "DDFAD5275DB77013",
-   "version": "1.0.2",
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "exp x256",
-    "money 3000",
-    "hp 135",
-    "mp 2000",
-    "super ready",
-    "For info",
-    "values including upgrade points",
-    "values2 hp, mp etc at offset 2",
-    "exp 30000",
     "end"
    ]
   }

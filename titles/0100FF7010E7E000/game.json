@@ -6,21 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "4A40B29138017EE8",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Inf HP",
-    "Inf EN",
-    "ATK Max",
-    "DEF Max",
-    "ETC Max"
-   ]
-  },
-  {
    "id": "89075DA1DE1945C9",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 38,
    "credits": null,
    "names": [
@@ -62,6 +49,19 @@
     "5. ZR/←→ Equip/Switch (AMS only)",
     "6. ZR/←→ Equip/Switch (AMS only)",
     "Credits: crazy_p"
+   ]
+  },
+  {
+   "id": "4A40B29138017EE8",
+   "version": null,
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Inf HP",
+    "Inf EN",
+    "ATK Max",
+    "DEF Max",
+    "ETC Max"
    ]
   },
   {

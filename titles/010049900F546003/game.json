@@ -7,7 +7,7 @@
  "builds": [
   {
    "id": "15FDED0D90EF5D72",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 40,
    "credits": "XRaze / https://www.youtube.com/channel/UCPdkpaGxpnng7ZEjfZajP-Q?view_as=subscriber",
    "names": [
@@ -54,6 +54,28 @@
    ]
   },
   {
+   "id": "FF44F58218C6A6B2",
+   "version": "1.0.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "99 1-up",
+    "6 Life",
+    "Star",
+    "o Super Mario 64 Infinite Lives",
+    "o Super Mario 64 Infinite Health",
+    "o Super Mario 64 Infinite Coins",
+    "Super Mario Galaxy Infinite Star Bits",
+    "Super Mario Galaxy Infinite Star Bits (Observatory Grounds)",
+    "Galaxy Infinite Lives",
+    "Super Mario 64 No Hits",
+    "Super Mario 64 Inf Hat Time",
+    "Super Mario 64 Hat is FlyInvMet",
+    "Super Mario 64 Hat is FlyInv",
+    "Super Mario 64 Hat is Normal"
+   ]
+  },
+  {
    "id": "A638857E6DF584FF",
    "version": null,
    "cheats": 22,
@@ -81,28 +103,6 @@
     "Invincible",
     "Infinite Rainbow Mario",
     "Spin Attack Even Before Obtaining Luma"
-   ]
-  },
-  {
-   "id": "FF44F58218C6A6B2",
-   "version": null,
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "99 1-up",
-    "6 Life",
-    "Star",
-    "o Super Mario 64 Infinite Lives",
-    "o Super Mario 64 Infinite Health",
-    "o Super Mario 64 Infinite Coins",
-    "Super Mario Galaxy Infinite Star Bits",
-    "Super Mario Galaxy Infinite Star Bits (Observatory Grounds)",
-    "Galaxy Infinite Lives",
-    "Super Mario 64 No Hits",
-    "Super Mario 64 Inf Hat Time",
-    "Super Mario 64 Hat is FlyInvMet",
-    "Super Mario 64 Hat is FlyInv",
-    "Super Mario 64 Hat is Normal"
    ]
   }
  ]

@@ -34,6 +34,20 @@
    ]
   },
   {
+   "id": "14F313FD9D44962C",
+   "version": "1.0.1",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "99999 money",
+    "inf hp",
+    "xp+",
+    "level 9999",
+    "xp+",
+    "xp+"
+   ]
+  },
+  {
    "id": "9CF2AF5B7FD156BC",
    "version": "1.0.0",
    "cheats": 11,
@@ -50,20 +64,6 @@
     "Castle Crashers SetMember hook (needed by the cheats below)",
     "EXP x10",
     "Max stats (strength, magic, defense, agility 25)"
-   ]
-  },
-  {
-   "id": "14F313FD9D44962C",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "99999 money",
-    "inf hp",
-    "xp+",
-    "level 9999",
-    "xp+",
-    "xp+"
    ]
   }
  ]

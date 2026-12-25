@@ -4,15 +4,38 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `012294C1E2D28A79` | 1.04 | 99 | [cheats/012294C1E2D28A79.txt](cheats/012294C1E2D28A79.txt) |
 | `EBD417A7EB6B5486` | 1.0.4 | 5 | [cheats/EBD417A7EB6B5486.txt](cheats/EBD417A7EB6B5486.txt) |
 | `9DC8F0A09998B608` | 1.0.3 | 4 | [cheats/9DC8F0A09998B608.txt](cheats/9DC8F0A09998B608.txt) |
+| `012294C1E2D28A79` | 1.0.1 | 99 | [cheats/012294C1E2D28A79.txt](cheats/012294C1E2D28A79.txt) |
 | `3973FB8AC2750BE4` | ? | 102 | [cheats/3973FB8AC2750BE4.txt](cheats/3973FB8AC2750BE4.txt) |
 | `53E622E32DB8780F` | ? | 105 | [cheats/53E622E32DB8780F.txt](cheats/53E622E32DB8780F.txt) |
 
 [← All games](../../README.md)
 
-## 012294C1E2D28A79 (v1.04)
+## EBD417A7EB6B5486 (v1.0.4)
+
+<details><summary>5 cheats</summary>
+
+- nitro player full enemy 0
+- driftx16
+-   t=0
+- use pt to have 100pt 1M coins
+- Off enable
+
+</details>
+
+## 9DC8F0A09998B608 (v1.0.3)
+
+<details><summary>4 cheats</summary>
+
+- nitro player full enemy 0
+- use pt to have 100pt 1M coins
+-   t=0
+- driftx16
+
+</details>
+
+## 012294C1E2D28A79 (v1.0.1)
 
 <details><summary>99 cheats</summary>
 
@@ -115,29 +138,6 @@
 -   t=0
 -   t=0
 - drift x16
-
-</details>
-
-## EBD417A7EB6B5486 (v1.0.4)
-
-<details><summary>5 cheats</summary>
-
-- nitro player full enemy 0
-- driftx16
--   t=0
-- use pt to have 100pt 1M coins
-- Off enable
-
-</details>
-
-## 9DC8F0A09998B608 (v1.0.3)
-
-<details><summary>4 cheats</summary>
-
-- nitro player full enemy 0
-- use pt to have 100pt 1M coins
--   t=0
-- driftx16
 
 </details>
 

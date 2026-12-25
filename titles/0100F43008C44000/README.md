@@ -9,7 +9,7 @@
 | `8A1C86C437394B69` | 2.0.0 | 2,987 | [cheats/8A1C86C437394B69.txt](cheats/8A1C86C437394B69.txt) |
 | `179C3843B984F878` | 1.0.3 | 91 | [cheats/179C3843B984F878.txt](cheats/179C3843B984F878.txt) |
 | `7FC4289C78877148` | 1.0.2 | 204 | [cheats/7FC4289C78877148.txt](cheats/7FC4289C78877148.txt) |
-| `7222E13ECF6ADB32` | 1.0.0/1.0.1 | 2,938 | [cheats/7222E13ECF6ADB32.txt](cheats/7222E13ECF6ADB32.txt) |
+| `7222E13ECF6ADB32` | 1.0.1 | 2,938 | [cheats/7222E13ECF6ADB32.txt](cheats/7222E13ECF6ADB32.txt) |
 
 [← All games](../../README.md)
 
@@ -4407,7 +4407,7 @@ Credits: TheZero
 
 </details>
 
-## 7222E13ECF6ADB32 (v1.0.0/1.0.1)
+## 7222E13ECF6ADB32 (v1.0.1)
 
 Credits: TheZero
 

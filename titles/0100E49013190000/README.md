@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `B122A99E438C394C` | ? | 7 | [cheats/B122A99E438C394C.txt](cheats/B122A99E438C394C.txt) |
+| `B122A99E438C394C` | 1.0.1 | 7 | [cheats/B122A99E438C394C.txt](cheats/B122A99E438C394C.txt) |
 
 [← All games](../../README.md)
 
-## B122A99E438C394C
+## B122A99E438C394C (v1.0.1)
 
 <details><summary>7 cheats</summary>
 

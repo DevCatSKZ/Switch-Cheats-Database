@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C208DB6A4EF4361F` | 1.0.2 | 31 | [cheats/C208DB6A4EF4361F.txt](cheats/C208DB6A4EF4361F.txt) |
+| `D5D5567049FA0D15` | 1.0.1 | 31 | [cheats/D5D5567049FA0D15.txt](cheats/D5D5567049FA0D15.txt) |
 | `1C375692DE4F4B87` | ? | 21 | [cheats/1C375692DE4F4B87.txt](cheats/1C375692DE4F4B87.txt) |
-| `D5D5567049FA0D15` | ? | 31 | [cheats/D5D5567049FA0D15.txt](cheats/D5D5567049FA0D15.txt) |
 
 [← All games](../../README.md)
 
@@ -48,35 +48,7 @@
 
 </details>
 
-## 1C375692DE4F4B87
-
-<details><summary>21 cheats</summary>
-
-- Max Money
-- All Medicine x999
-- All TMs
-- All Power-Ups x999
-- All Candies x999
-- All Catch Items x999
-- All Battle Items x999
-- 100 Catch Combo
-- 200 Catch Combo
-- 999 Catch Combo
-- All Pokémon Shiny (Enable)
-- All Pokémon Shiny (Disable)
-- All Pokémon Shiny (Hold B) (Handheld Only)
-- All Pokémon Shiny Always
-- Normal Pokémon Shiny Odds
-- All Pokmon Shiny (Enable)
-- All Pokmon Shiny (Disable)
-- All Pokmon Shiny (Hold B) (Handheld Only)
-- All Pokmon Shiny Always
-- Normal Pokmon Shiny Odds
-- All Battle Items x999
-
-</details>
-
-## D5D5567049FA0D15
+## D5D5567049FA0D15 (v1.0.1)
 
 <details><summary>31 cheats</summary>
 
@@ -111,5 +83,33 @@
 - Nature is first catch item quantity
 - Normal Pokémon Shiny Odds
 - Pause when Shiny (A to continue)
+
+</details>
+
+## 1C375692DE4F4B87
+
+<details><summary>21 cheats</summary>
+
+- Max Money
+- All Medicine x999
+- All TMs
+- All Power-Ups x999
+- All Candies x999
+- All Catch Items x999
+- All Battle Items x999
+- 100 Catch Combo
+- 200 Catch Combo
+- 999 Catch Combo
+- All Pokémon Shiny (Enable)
+- All Pokémon Shiny (Disable)
+- All Pokémon Shiny (Hold B) (Handheld Only)
+- All Pokémon Shiny Always
+- Normal Pokémon Shiny Odds
+- All Pokmon Shiny (Enable)
+- All Pokmon Shiny (Disable)
+- All Pokmon Shiny (Hold B) (Handheld Only)
+- All Pokmon Shiny Always
+- Normal Pokmon Shiny Odds
+- All Battle Items x999
 
 </details>

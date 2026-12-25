@@ -6,8 +6,82 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
+   "id": "1F1CB275438E7B0F",
+   "version": "1.1.4",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Power-Up Transformation Cycler",
+    "Max Star Bits (In Level) L+ZR",
+    "Max Star Bits (Observatory) L+R",
+    "Max Lives L+ZL",
+    "Inf Health L+Dpad UP",
+    "Inf Health Off R+Dpad Up",
+    "Enemies No Stun L+Dpad Down",
+    "Enemies No Stun Off R+Dpad Down",
+    "Inf Bee Flight L+Dpad Left",
+    "Inf Bee Flight Off R+Dpad Left",
+    "Inf Diving Air L+Dpad Right",
+    "Inf Diving Air Off R+Dpad Right",
+    "Max Star Bits (In Level)",
+    "Max Star Bits (Observatory)",
+    "Max Lives",
+    "Inf Health",
+    "Enemies No Stun Down",
+    "Inf Bee Flight",
+    "Inf Diving Air"
+   ]
+  },
+  {
+   "id": "B21E3733E11D6FCF",
+   "version": "1.1.4",
+   "cheats": 39,
+   "credits": null,
+   "names": [
+    "Mario Sunshine v1.1.1",
+    "#1 99 Lifes",
+    "#2 Inf. Health",
+    "#2a Inf. breathing under Water",
+    "#2b Invulnerable (not checked)",
+    "#2c Almost Never Die (not checked)",
+    "#2d Never Die on Rollercoaster",
+    "#3 Inf. water tank",
+    "#3a Infinite Sprinkling Time",
+    "#3b Infinite Jetpack Hovering Time",
+    "#4 Normal Nozzle (press Left)",
+    "#4a Rocket Nozzle (press Up)",
+    "#4b Turbo Nozzle (press Right)",
+    "#4c Hover Nozzle (press Down)",
+    "#5 Moon Jump (Hold A+B)",
+    "#6 Easy 8 Red Coins",
+    "#7a One Hit Kill Piranhabon (covered in goop)",
+    "#7b One Hit Kill Shadow Mario",
+    "#7c One Hit Kill Mecha Bowser",
+    "#7d Always Win Against Il' Piantissimo (not checked)",
+    "#8 Immune to Most Enemies",
+    "#8a Immune to Small Goop",
+    "#8b Immune to Bees",
+    "#8c Immune to Cataquacks (not checked)",
+    "#9 Goop Doesn't Cause Slip (not checked)",
+    "#9a No Force Move (not checked)",
+    "#9b Never Drown (may be not correct)",
+    "#10a Sand Blocks Never Fall",
+    "#10b Disable Subarea Warp (not checked)",
+    "#10c Disable Bianco Hills Log Leaning (not checked)",
+    "#10d Yoshi Platforms Never Despawn (not checked)",
+    "#11a Remove Sky",
+    "#11b Remove Underwater Filter",
+    "#11c Remove Shadows",
+    "#11d Remove Heatwave (not checked)",
+    "#11e Remove Mirror Reflections (not checked)",
+    "#11f Remove Map Wall Filter (not checked)",
+    "#11g Remove Aftereffects (not checked)",
+    "#11h Subtitles Never Enabled"
+   ]
+  },
+  {
    "id": "15FDED0D90EF5D72",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 22,
    "credits": null,
    "names": [
@@ -36,35 +110,8 @@
    ]
   },
   {
-   "id": "1F1CB275438E7B0F",
-   "version": null,
-   "cheats": 19,
-   "credits": null,
-   "names": [
-    "Power-Up Transformation Cycler",
-    "Max Star Bits (In Level) L+ZR",
-    "Max Star Bits (Observatory) L+R",
-    "Max Lives L+ZL",
-    "Inf Health L+Dpad UP",
-    "Inf Health Off R+Dpad Up",
-    "Enemies No Stun L+Dpad Down",
-    "Enemies No Stun Off R+Dpad Down",
-    "Inf Bee Flight L+Dpad Left",
-    "Inf Bee Flight Off R+Dpad Left",
-    "Inf Diving Air L+Dpad Right",
-    "Inf Diving Air Off R+Dpad Right",
-    "Max Star Bits (In Level)",
-    "Max Star Bits (Observatory)",
-    "Max Lives",
-    "Inf Health",
-    "Enemies No Stun Down",
-    "Inf Bee Flight",
-    "Inf Diving Air"
-   ]
-  },
-  {
    "id": "64000C752A890EFB",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 15,
    "credits": null,
    "names": [
@@ -87,7 +134,7 @@
   },
   {
    "id": "9D00360EA7CEAC4E",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 51,
    "credits": null,
    "names": [
@@ -145,6 +192,23 @@
    ]
   },
   {
+   "id": "FF44F58218C6A6B2",
+   "version": "1.0.1",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "99 1-up",
+    "6 Life",
+    "Star",
+    "o Super Mario 64 Infinite Lives",
+    "o Super Mario 64 Infinite Health",
+    "o Super Mario 64 Infinite Coins",
+    "Super Mario Galaxy Infinite Star Bits",
+    "Super Mario Galaxy Infinite Star Bits (Observatory Grounds)",
+    "Galaxy Infinite Lives"
+   ]
+  },
+  {
    "id": "A638857E6DF584FF",
    "version": null,
    "cheats": 33,
@@ -186,53 +250,6 @@
    ]
   },
   {
-   "id": "B21E3733E11D6FCF",
-   "version": null,
-   "cheats": 39,
-   "credits": null,
-   "names": [
-    "Mario Sunshine v1.1.1",
-    "#1 99 Lifes",
-    "#2 Inf. Health",
-    "#2a Inf. breathing under Water",
-    "#2b Invulnerable (not checked)",
-    "#2c Almost Never Die (not checked)",
-    "#2d Never Die on Rollercoaster",
-    "#3 Inf. water tank",
-    "#3a Infinite Sprinkling Time",
-    "#3b Infinite Jetpack Hovering Time",
-    "#4 Normal Nozzle (press Left)",
-    "#4a Rocket Nozzle (press Up)",
-    "#4b Turbo Nozzle (press Right)",
-    "#4c Hover Nozzle (press Down)",
-    "#5 Moon Jump (Hold A+B)",
-    "#6 Easy 8 Red Coins",
-    "#7a One Hit Kill Piranhabon (covered in goop)",
-    "#7b One Hit Kill Shadow Mario",
-    "#7c One Hit Kill Mecha Bowser",
-    "#7d Always Win Against Il' Piantissimo (not checked)",
-    "#8 Immune to Most Enemies",
-    "#8a Immune to Small Goop",
-    "#8b Immune to Bees",
-    "#8c Immune to Cataquacks (not checked)",
-    "#9 Goop Doesn't Cause Slip (not checked)",
-    "#9a No Force Move (not checked)",
-    "#9b Never Drown (may be not correct)",
-    "#10a Sand Blocks Never Fall",
-    "#10b Disable Subarea Warp (not checked)",
-    "#10c Disable Bianco Hills Log Leaning (not checked)",
-    "#10d Yoshi Platforms Never Despawn (not checked)",
-    "#11a Remove Sky",
-    "#11b Remove Underwater Filter",
-    "#11c Remove Shadows",
-    "#11d Remove Heatwave (not checked)",
-    "#11e Remove Mirror Reflections (not checked)",
-    "#11f Remove Map Wall Filter (not checked)",
-    "#11g Remove Aftereffects (not checked)",
-    "#11h Subtitles Never Enabled"
-   ]
-  },
-  {
    "id": "BDD6DC7DA7A69290",
    "version": null,
    "cheats": 3,
@@ -254,23 +271,6 @@
     "99 Blue Coins",
     "99 Sunshine",
     "99 Lifes"
-   ]
-  },
-  {
-   "id": "FF44F58218C6A6B2",
-   "version": null,
-   "cheats": 9,
-   "credits": null,
-   "names": [
-    "99 1-up",
-    "6 Life",
-    "Star",
-    "o Super Mario 64 Infinite Lives",
-    "o Super Mario 64 Infinite Health",
-    "o Super Mario 64 Infinite Coins",
-    "Super Mario Galaxy Infinite Star Bits",
-    "Super Mario Galaxy Infinite Star Bits (Observatory Grounds)",
-    "Galaxy Infinite Lives"
    ]
   }
  ]

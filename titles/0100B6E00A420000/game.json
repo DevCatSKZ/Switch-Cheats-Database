@@ -6,6 +6,23 @@
  "regions": "AU/EU/US",
  "builds": [
   {
+   "id": "E962BE62E05DDE43",
+   "version": "1.06.181214",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "DEF MAX",
+    "Inf EN",
+    "Invincible",
+    "Inf HP",
+    "ATK MAX",
+    "Fisit MAX",
+    "Gold MAX",
+    "Luck MAX",
+    "Moon Jump"
+   ]
+  },
+  {
    "id": "D273F6D43B6F1AF6",
    "version": null,
    "cheats": 9,
@@ -20,23 +37,6 @@
     "Fisit MAX",
     "Luck MAX",
     "Gold MAX"
-   ]
-  },
-  {
-   "id": "E962BE62E05DDE43",
-   "version": null,
-   "cheats": 9,
-   "credits": null,
-   "names": [
-    "DEF MAX",
-    "Inf EN",
-    "Invincible",
-    "Inf HP",
-    "ATK MAX",
-    "Fisit MAX",
-    "Gold MAX",
-    "Luck MAX",
-    "Moon Jump"
    ]
   }
  ]

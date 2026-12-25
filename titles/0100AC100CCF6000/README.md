@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2AD1DB30685B030E` | ? | 1 | [cheats/2AD1DB30685B030E.txt](cheats/2AD1DB30685B030E.txt) |
+| `2AD1DB30685B030E` | 1.0.1 | 1 | [cheats/2AD1DB30685B030E.txt](cheats/2AD1DB30685B030E.txt) |
 
 [← All games](../../README.md)
 
-## 2AD1DB30685B030E
+## 2AD1DB30685B030E (v1.0.1)
 
 <details><summary>1 cheats</summary>
 

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2C9AA9A24C5E389C` | ? | 13 | [cheats/2C9AA9A24C5E389C.txt](cheats/2C9AA9A24C5E389C.txt) |
+| `2C9AA9A24C5E389C` | 1.0.2 | 13 | [cheats/2C9AA9A24C5E389C.txt](cheats/2C9AA9A24C5E389C.txt) |
 
 [← All games](../../README.md)
 
-## 2C9AA9A24C5E389C
+## 2C9AA9A24C5E389C (v1.0.2)
 
 <details><summary>13 cheats</summary>
 

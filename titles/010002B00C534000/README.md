@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `375A0E11B2397340` | 1.1.1 | 6 | [cheats/375A0E11B2397340.txt](cheats/375A0E11B2397340.txt) |
-| `BFBA9856A1EAF74D` | ? | 15 | [cheats/BFBA9856A1EAF74D.txt](cheats/BFBA9856A1EAF74D.txt) |
+| `BFBA9856A1EAF74D` | 1.1.0 | 15 | [cheats/BFBA9856A1EAF74D.txt](cheats/BFBA9856A1EAF74D.txt) |
 
 [← All games](../../README.md)
 
@@ -24,7 +24,7 @@ Credits: Tomvita
 
 </details>
 
-## BFBA9856A1EAF74D
+## BFBA9856A1EAF74D (v1.1.0)
 
 Credits: patjenova \[v1.1.0\]
 

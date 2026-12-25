@@ -6,32 +6,8 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "64000C752A890EFB",
-   "version": null,
-   "cheats": 16,
-   "credits": "Linck51",
-   "names": [
-    "Mario Sunshine by Eiffel",
-    "#1 99 Coins",
-    "#2 99 Lifes",
-    "#3 Inf. water tank",
-    "#4 Inf. Energy",
-    "#5 Inf. breathing under Water",
-    "#6 Jetpack Mode (press Left + double X)",
-    "#7 High Jump Mode (press Up + double X)",
-    "#8 Speed Up Mode (press Right + double X)",
-    "#9 Normal Mode (press Down + double X)",
-    "8 Red Coins",
-    "99 Sunshine",
-    "999 Coins",
-    "99 Blue Coins",
-    "Mario Sunshine",
-    "Mario Sunshine by Eiffel"
-   ]
-  },
-  {
    "id": "B21E3733E11D6FCF",
-   "version": null,
+   "version": "1.1.4",
    "cheats": 58,
    "credits": "donny djarum",
    "names": [
@@ -93,6 +69,30 @@
     "#11f Remove Map Wall Filter (not checked)",
     "#11g Remove Aftereffects (not checked)",
     "#11h Subtitles Never Enabled"
+   ]
+  },
+  {
+   "id": "64000C752A890EFB",
+   "version": "1.0.1",
+   "cheats": 16,
+   "credits": "Linck51",
+   "names": [
+    "Mario Sunshine by Eiffel",
+    "#1 99 Coins",
+    "#2 99 Lifes",
+    "#3 Inf. water tank",
+    "#4 Inf. Energy",
+    "#5 Inf. breathing under Water",
+    "#6 Jetpack Mode (press Left + double X)",
+    "#7 High Jump Mode (press Up + double X)",
+    "#8 Speed Up Mode (press Right + double X)",
+    "#9 Normal Mode (press Down + double X)",
+    "8 Red Coins",
+    "99 Sunshine",
+    "999 Coins",
+    "99 Blue Coins",
+    "Mario Sunshine",
+    "Mario Sunshine by Eiffel"
    ]
   },
   {

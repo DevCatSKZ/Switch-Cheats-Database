@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `1F4A4708615F76F7` | ? | 13 | [cheats/1F4A4708615F76F7.txt](cheats/1F4A4708615F76F7.txt) |
+| `1F4A4708615F76F7` | 1.1.0 | 13 | [cheats/1F4A4708615F76F7.txt](cheats/1F4A4708615F76F7.txt) |
 | `7AE22DDABCE854F5` | ? | 23 | [cheats/7AE22DDABCE854F5.txt](cheats/7AE22DDABCE854F5.txt) |
 
 [← All games](../../README.md)
 
-## 1F4A4708615F76F7
+## 1F4A4708615F76F7 (v1.1.0)
 
 <details><summary>13 cheats</summary>
 

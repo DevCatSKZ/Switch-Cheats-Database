@@ -4,7 +4,7 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3048549AEF6B02D1` | ? | 6 | [cheats/3048549AEF6B02D1.txt](cheats/3048549AEF6B02D1.txt) |
+| `3048549AEF6B02D1` | 1.0.6 | 6 | [cheats/3048549AEF6B02D1.txt](cheats/3048549AEF6B02D1.txt) |
 | `50ED9207CFDBBFA4` | ? | 9 | [cheats/50ED9207CFDBBFA4.txt](cheats/50ED9207CFDBBFA4.txt) |
 | `C9FB83B55873D1A6` | ? | 3 | [cheats/C9FB83B55873D1A6.txt](cheats/C9FB83B55873D1A6.txt) |
 | `E46CE3FFF909B1D6` | ? | 6 | [cheats/E46CE3FFF909B1D6.txt](cheats/E46CE3FFF909B1D6.txt) |
@@ -12,7 +12,7 @@
 
 [← All games](../../README.md)
 
-## 3048549AEF6B02D1
+## 3048549AEF6B02D1 (v1.0.6)
 
 <details><summary>6 cheats</summary>
 

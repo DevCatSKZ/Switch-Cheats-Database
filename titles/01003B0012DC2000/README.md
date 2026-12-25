@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `F8098979DBC7F34E` | 1.0.3 | 2 | [cheats/F8098979DBC7F34E.txt](cheats/F8098979DBC7F34E.txt) |
-| `0B3B0F3A81C13C41` | ? | 17 | [cheats/0B3B0F3A81C13C41.txt](cheats/0B3B0F3A81C13C41.txt) |
+| `EBD3EFB2950F5140` | 1.0.2 | 9 | [cheats/EBD3EFB2950F5140.txt](cheats/EBD3EFB2950F5140.txt) |
+| `0B3B0F3A81C13C41` | 1.0.1 | 17 | [cheats/0B3B0F3A81C13C41.txt](cheats/0B3B0F3A81C13C41.txt) |
 | `69323306E9F5447F` | ? | 42 | [cheats/69323306E9F5447F.txt](cheats/69323306E9F5447F.txt) |
-| `EBD3EFB2950F5140` | ? | 9 | [cheats/EBD3EFB2950F5140.txt](cheats/EBD3EFB2950F5140.txt) |
 
 [← All games](../../README.md)
 
@@ -20,7 +20,23 @@
 
 </details>
 
-## 0B3B0F3A81C13C41
+## EBD3EFB2950F5140 (v1.0.2)
+
+<details><summary>9 cheats</summary>
+
+- 60 FPS
+- Default 30 FPS
+- Exp Rate (16x default)
+- Free using Summon Books
+- Max Money
+- Ignore level restrictions when Summon or Combine
+- Max items when receive
+- Max HP
+- Max MP
+
+</details>
+
+## 0B3B0F3A81C13C41 (v1.0.1)
 
 <details><summary>17 cheats</summary>
 
@@ -90,21 +106,5 @@
 - Ally 4 MP
 - Wagtail Plume
 - Ally 5 MP
-
-</details>
-
-## EBD3EFB2950F5140
-
-<details><summary>9 cheats</summary>
-
-- 60 FPS
-- Default 30 FPS
-- Exp Rate (16x default)
-- Free using Summon Books
-- Max Money
-- Ignore level restrictions when Summon or Combine
-- Max items when receive
-- Max HP
-- Max MP
 
 </details>

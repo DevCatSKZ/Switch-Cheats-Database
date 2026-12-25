@@ -5,13 +5,13 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `E853C44FDF18B88F` | 4.0.1 | 18 | [cheats/E853C44FDF18B88F.txt](cheats/E853C44FDF18B88F.txt) |
+| `F5B177DF07A33D38` | 4.0.0 | 6 | [cheats/F5B177DF07A33D38.txt](cheats/F5B177DF07A33D38.txt) |
+| `066E47B7E18919A7` | 3.0.1 | 23 | [cheats/066E47B7E18919A7.txt](cheats/066E47B7E18919A7.txt) |
+| `667B85FE3416042D` | 3.0.0 | 10 | [cheats/667B85FE3416042D.txt](cheats/667B85FE3416042D.txt) |
+| `F92C9527298B5CCE` | 2.0.0 | 18 | [cheats/F92C9527298B5CCE.txt](cheats/F92C9527298B5CCE.txt) |
+| `BB1B99313A37497B` | 1.1.0 | 12 | [cheats/BB1B99313A37497B.txt](cheats/BB1B99313A37497B.txt) |
 | `F6A5B20E04316D19` | 1.1.0 | 47 | [cheats/F6A5B20E04316D19.txt](cheats/F6A5B20E04316D19.txt) |
-| `066E47B7E18919A7` | ? | 23 | [cheats/066E47B7E18919A7.txt](cheats/066E47B7E18919A7.txt) |
-| `5ED21FB245DE6FD6` | ? | 17 | [cheats/5ED21FB245DE6FD6.txt](cheats/5ED21FB245DE6FD6.txt) |
-| `667B85FE3416042D` | ? | 10 | [cheats/667B85FE3416042D.txt](cheats/667B85FE3416042D.txt) |
-| `BB1B99313A37497B` | ? | 12 | [cheats/BB1B99313A37497B.txt](cheats/BB1B99313A37497B.txt) |
-| `F5B177DF07A33D38` | ? | 6 | [cheats/F5B177DF07A33D38.txt](cheats/F5B177DF07A33D38.txt) |
-| `F92C9527298B5CCE` | ? | 18 | [cheats/F92C9527298B5CCE.txt](cheats/F92C9527298B5CCE.txt) |
+| `5ED21FB245DE6FD6` | 1.0.1 | 17 | [cheats/5ED21FB245DE6FD6.txt](cheats/5ED21FB245DE6FD6.txt) |
 
 [← All games](../../README.md)
 
@@ -37,6 +37,110 @@
 - 07\# Ability Spheres x999
 - 60 FPS
 - Default 30 FPS
+
+</details>
+
+## F5B177DF07A33D38 (v4.0.0)
+
+<details><summary>6 cheats</summary>
+
+- 01\# Lab Enhancement Points x9999
+- 02\# All Cubes x999
+- 03\# Infinite Hp
+- 04\# Max EP
+- 05\# Max Special
+- 06\# Max Stats
+
+</details>
+
+## 066E47B7E18919A7 (v3.0.1)
+
+<details><summary>23 cheats</summary>
+
+- Lab Enhancement Points x80k
+- Ability Orbs x800
+- Void Spheres x800
+- Shield Points x800mil
+- Credits x800mil
+- Small XP Cube x800
+- Solid XP Cube x800
+- Enlarged XP Cube x800
+- Cosmic XP Cube x800
+- Ultimate XP Cube x800
+- Void Spheres x800
+- Small XP Cube x800
+- Inf Energy
+- Lab Enhancement Points x80k
+- Enlarged XP Cube x800
+- Shield Points x800mil
+- Ability Orbs x800
+- Solid XP Cube x800
+- Inf Health
+- P1 Max Extreme Attack
+- Credits x800mil
+- Cosmic XP Cube x800
+- Ultimate XP Cube x800
+
+</details>
+
+## 667B85FE3416042D (v3.0.0)
+
+<details><summary>10 cheats</summary>
+
+- Cosmic XP Cube x800
+- Lab Enhancement Points x80k
+- Ability Orbs x800
+- Shield Points x800mil
+- Ultimate XP Cube x800
+- Enlarged XP Cube x800
+- Solid XP Cube x800
+- Credits x800mil
+- Small XP Cube x800
+- Void Spheres x800
+
+</details>
+
+## F92C9527298B5CCE (v2.0.0)
+
+<details><summary>18 cheats</summary>
+
+- Inf Credits
+- Cosmic XP Cube x999
+- Inf Current Energy
+- Max MAS
+- Enlarged XP Cube x999
+- Max ENE
+- Inf Current HP
+- Solid XP Cube x999
+- Lab Enhancement Points x9999
+- Ultimate XP Cube x999
+- Small XP Cube x999
+- Ex Gauge
+- Max STR
+- Inf Shield Points
+- Void Spheres x999
+- Max RES
+- Max DUR
+- Ability Orbs x999
+
+</details>
+
+## BB1B99313A37497B (v1.1.0)
+
+<details><summary>12 cheats</summary>
+
+- Lab Enhancement Points x9999
+- Ability Orbs x999
+- Void Spheres x999
+- Small XP Cube x999
+- Solid XP Cube x999
+- Enlarged XP Cube x999
+- Cosmic  XP Cube x999
+- Ultimate XP Cube x999
+- Inf. Current HP
+- Inf. Current Energy
+- Ex Gauge
+- Max Damage Stats
 
 </details>
 
@@ -94,37 +198,7 @@
 
 </details>
 
-## 066E47B7E18919A7
-
-<details><summary>23 cheats</summary>
-
-- Lab Enhancement Points x80k
-- Ability Orbs x800
-- Void Spheres x800
-- Shield Points x800mil
-- Credits x800mil
-- Small XP Cube x800
-- Solid XP Cube x800
-- Enlarged XP Cube x800
-- Cosmic XP Cube x800
-- Ultimate XP Cube x800
-- Void Spheres x800
-- Small XP Cube x800
-- Inf Energy
-- Lab Enhancement Points x80k
-- Enlarged XP Cube x800
-- Shield Points x800mil
-- Ability Orbs x800
-- Solid XP Cube x800
-- Inf Health
-- P1 Max Extreme Attack
-- Credits x800mil
-- Cosmic XP Cube x800
-- Ultimate XP Cube x800
-
-</details>
-
-## 5ED21FB245DE6FD6
+## 5ED21FB245DE6FD6 (v1.0.1)
 
 <details><summary>17 cheats</summary>
 
@@ -145,79 +219,5 @@
 - Energy is not reduced
 - Life is not reduced
 - starting money 8 times
-
-</details>
-
-## 667B85FE3416042D
-
-<details><summary>10 cheats</summary>
-
-- Cosmic XP Cube x800
-- Lab Enhancement Points x80k
-- Ability Orbs x800
-- Shield Points x800mil
-- Ultimate XP Cube x800
-- Enlarged XP Cube x800
-- Solid XP Cube x800
-- Credits x800mil
-- Small XP Cube x800
-- Void Spheres x800
-
-</details>
-
-## BB1B99313A37497B
-
-<details><summary>12 cheats</summary>
-
-- Lab Enhancement Points x9999
-- Ability Orbs x999
-- Void Spheres x999
-- Small XP Cube x999
-- Solid XP Cube x999
-- Enlarged XP Cube x999
-- Cosmic  XP Cube x999
-- Ultimate XP Cube x999
-- Inf. Current HP
-- Inf. Current Energy
-- Ex Gauge
-- Max Damage Stats
-
-</details>
-
-## F5B177DF07A33D38
-
-<details><summary>6 cheats</summary>
-
-- 01\# Lab Enhancement Points x9999
-- 02\# All Cubes x999
-- 03\# Infinite Hp
-- 04\# Max EP
-- 05\# Max Special
-- 06\# Max Stats
-
-</details>
-
-## F92C9527298B5CCE
-
-<details><summary>18 cheats</summary>
-
-- Inf Credits
-- Cosmic XP Cube x999
-- Inf Current Energy
-- Max MAS
-- Enlarged XP Cube x999
-- Max ENE
-- Inf Current HP
-- Solid XP Cube x999
-- Lab Enhancement Points x9999
-- Ultimate XP Cube x999
-- Small XP Cube x999
-- Ex Gauge
-- Max STR
-- Inf Shield Points
-- Void Spheres x999
-- Max RES
-- Max DUR
-- Ability Orbs x999
 
 </details>

@@ -5,13 +5,13 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `BEBC5ACDDB4E124F` | 1.1.0 | 359 | [cheats/BEBC5ACDDB4E124F.txt](cheats/BEBC5ACDDB4E124F.txt) |
+| `35538F1462E51141` | 1.0.6 | 346 | [cheats/35538F1462E51141.txt](cheats/35538F1462E51141.txt) |
+| `EBD208B4B2BF0B42` | 1.0.4 | 349 | [cheats/EBD208B4B2BF0B42.txt](cheats/EBD208B4B2BF0B42.txt) |
+| `4410C92B04087143` | 1.0.3 | 294 | [cheats/4410C92B04087143.txt](cheats/4410C92B04087143.txt) |
 | `125B5C959EE61041` | ? | 346 | [cheats/125B5C959EE61041.txt](cheats/125B5C959EE61041.txt) |
-| `35538F1462E51141` | ? | 346 | [cheats/35538F1462E51141.txt](cheats/35538F1462E51141.txt) |
-| `4410C92B04087143` | ? | 294 | [cheats/4410C92B04087143.txt](cheats/4410C92B04087143.txt) |
 | `9A4BF855FB940C4D` | ? | 19 | [cheats/9A4BF855FB940C4D.txt](cheats/9A4BF855FB940C4D.txt) |
 | `A4095ADD59310847` | ? | 2 | [cheats/A4095ADD59310847.txt](cheats/A4095ADD59310847.txt) |
 | `AB82DAD4706E0747` | ? | 7 | [cheats/AB82DAD4706E0747.txt](cheats/AB82DAD4706E0747.txt) |
-| `EBD208B4B2BF0B42` | ? | 349 | [cheats/EBD208B4B2BF0B42.txt](cheats/EBD208B4B2BF0B42.txt) |
 
 [← All games](../../README.md)
 
@@ -381,6 +381,1016 @@
 
 </details>
 
+## 35538F1462E51141 (v1.0.6)
+
+<details><summary>346 cheats</summary>
+
+- Time: ZL Stop \| R+ →← x32 / ↑↓ x64 \| ZR Resume
+- Inf. Stamina
+- Inf. Water in Can
+- Insta-Catch Fish
+- 999 Followers (Sprite Management)
+- Max Money / Sprite - Coins & Points
+- (R) Max Skills
+- (R) Max Friendship Pt. 1
+- (R) Max Friendship Pt. 2
+- (R) Max Friendship Pt. 3
+- (R) Max Friendship Pt. 4
+- (R) Animals Max Friedship & Happiness
+- Slot 1 Row 2 x99
+- Slot 1 Row 2 x999
+- Slot 1 Row 2 Max Quality
+- /!\\ { Master Item Slot 1 Row 2 } /!\\
+- Alpaca Cloth
+- Alpaca Yarn
+- Bouquet Essence
+- Brown Alpaca Cloth
+- Brown Alpaca Yarn
+- Cloth
+- Coal Lump
+- Diamond
+- Durable Lumber
+- Emerald
+- Flexible Cloth
+- Flexible Grass
+- Flexible Thread
+- Floral Essence
+- Fruit Eseence
+- Glass
+- Glass Rock
+- Gold Ingot
+- Gold Ore
+- Grass
+- Gray Rabbit Cloth
+- Gray Rabbit Yarn
+- Iron Ingot
+- Iron Ore
+- Lumber
+- Mirage Cloth
+- Mirage Grass
+- Mirage Lumber
+- Mirage Thread
+- Oricalum Ingot
+- Orichalum Ore
+- Pink Rabbit Cloth
+- Pink Rabbit Yarn
+- Rabbit Cloth
+- Rabbit Yarn
+- Raw Diamond
+- Raw Emerland
+- Raw Red Beryl
+- Raw Ruby
+- Raw Sapphire
+- Raw White Opal
+- Red Beryl
+- Refined Coal
+- Ruby
+- Saphire
+- Silver Ingot
+- Silver Ore
+- Smooth Cloth
+- Smooth Thread
+- Smoth Grass
+- Solid Lumber
+- Stone
+- Suffolk Cloth
+- Suffolk Yarn
+- Supple Lumber
+- Though Cloth
+- Though Grass
+- Though Thread
+- Thread
+- Twine
+- White Opal
+- Woolen Cloth
+- Woolen Yarn
+- Ambergis
+- Ancient Black Tome
+- Ancient Bug Fosil
+- Ancient Fosil
+- Ancient White Tome
+- Antique Accesory
+- Antique Decoration
+- Antique Mirror
+- Antique Monument
+- Arthurite
+- Cave Pearl
+- Cow Helm
+- Crystalized Amber
+- Desert Rose
+- Dinosaur Fosil
+- Fulgurite
+- Gibeon Stone
+- Glass Sliper
+- Golden Horn
+- Okine
+- Olive Crystal
+- Parasite Stone
+- Prehistoric Gear
+- Shiny Trophy Buckle
+- Sparkling Spur
+- Timeworn Coin
+- Timeworn Compass
+- Timeworn Fan
+- Timeworn Map
+- Timeworn Scroll
+- Bamboo Shoot
+- Butterbur
+- Chestnut
+- Horsetail
+- Royal Fern
+- Wild Berry
+- Confesion Pendant
+- Fashionable Bracelet
+- Jewerly Locket
+- Jewerly Ring
+- Shiny Watch
+- Beans
+- Bouncy Ball
+- Brick
+- Candy Cane Snail Shell
+- Clay
+- Coral
+- Deluxe Fodder
+- Empty Bottle
+- Empty Can
+- Fancy Pet Treat
+- Fodder
+- Heart Cockle Shell
+- Mouse Ball
+- Old Boot
+- Pet Treat
+- Rice
+- Tea Leaves
+- Venus Comb
+- Wheat
+- Abalone
+- Aligator Gar
+- Angler Fish
+- Aurora Fish
+- Big Fin Reff Squid
+- Blood Clam
+- Blue Crab
+- Cat Fish
+- Cod
+- Common Squid
+- Cray Fish
+- Cuttle Fish
+- Dace
+- Eel
+- Flounder
+- Gazami Crab
+- Giant Cat Fish
+- Giant Freshwater Prawn
+- Giant Grouper
+- Giant King Crab
+- Giant Squid
+- Giant Tiger Shrimp
+- Hailbut
+- Herring
+- Horse Mackerel
+- Hoursehair Crab
+- Lobster
+- Mahi Mahi
+- Marlin
+- Milk Fish
+- Mussel
+- Oarfish
+- Oyster
+- Rock Lobster
+- Salmon
+- Sardine
+- Sea Bass
+- Sea Bream
+- Shining Fish
+- Shishamo Smelt
+- Snakehead
+- Snow Crab
+- Spear Squid
+- Spotted Eagle Ray
+- Sprakling Fish
+- Star Snaper
+- Tilapia
+- Tuna
+- Whiskered Velvet Shrimp
+- Yellow Perch
+- Boiled Fish
+- Boiled Sweet Potato
+- Boiled Vegetables
+- Chestnut Rice
+- Chuka Shoba
+- Egg Sandwich
+- French Toast
+- Fried Egg
+- Fried Tuna Cutlets
+- Griled Fish
+- Griled Gar
+- Hot Pot
+- Jam Sandwich
+- Kimchi Hot Pot
+- Kitsune Udon
+- Marlin Sushi
+- Matsutake Rice
+- Mixed Rice
+- Sea Bream Sashimi
+- Shasimi Bowl
+- Tempura
+- Tuna Sandwich
+- Unaju
+- Vegetable Sandwich
+- Butter
+- Cheese
+- Cocoa Powder
+- Coffee Powder
+- Flour
+- Golden Rain Rosemary
+- Lemon Marigold
+- Mayonnaise
+- Mixed Herbs
+- Mixed Spices
+- Olive Oil
+- Oregano
+- Pepper
+- Peppercorn
+- Rock Salt
+- Sage
+- Salt
+- Soy Sauce
+- Sugar
+- Sugarcane
+- Vinegar
+- Yogurt
+- Begonia
+- Black Pansy
+- Black Rose
+- Buttercup
+- Campanula
+- Cineraria
+- Clematis
+- Daisy
+- Hellebore
+- Hibiscus
+- Lily
+- Magic Blue Flower
+- Magic Red Flower
+- Marigold
+- Moondrop Flower
+- Mum
+- Nemophilia
+- Pansy
+- Petunia
+- Pink Cat Flower
+- Primerose
+- Rose
+- Sunflower
+- Tulip
+- Almond
+- Apple
+- Avocado
+- Banana
+- Cacao
+- Cherry
+- Coconut
+- Coffee Beans
+- Giant Avocado
+- Golden Apple
+- Golden Peach
+- Grape
+- Lemon
+- Mango
+- Olive
+- Orange
+- Peach
+- Bok Choy
+- Broccoli
+- Burdock
+- Cabbage
+- Carrot
+- Chili Pepper
+- Corn
+- Cucumber
+- Daikon Radish
+- Eggplant
+- Fork-root Daikon
+- Garlic
+- Giant Leek
+- Giant Sweet Potato
+- Giant Tomato
+- Giant Turnip
+- Golden Nappa Cabbage
+- Golden Strawberry
+- Green Pepper
+- Heart Spinach
+- Jewel Melon
+- Leek
+- Melon
+- Mosaic Corn
+- Nappa Cabbage
+- Okra
+- Onion
+- Pepper
+- Pineapple
+- Potato
+- Pumpkin
+- Radish
+- Round Eggplant
+- Spinach
+- Star Potato
+- Strawberry
+- Sweet Potato
+- Tomato
+- Turnip
+- Watermelon
+- Zucchini
+- Alpaca Wool
+- Alpaca Wool+
+- Brown Alpaca Wool
+- Brown Alpaca Wool+
+- Buffalo Milk
+- Buffalo Milk+
+- Egg
+- Egg+
+- Goat Milk
+- Goat Milk+
+- Gray Rabbit Fur
+- Gray Rabbit Fur+
+- Milk
+- Milk+
+- Pink Rabbit Fur
+- Pink Rabbit Fur+
+- Rabbit Fur
+- Rabbit Fur+
+- Silkie Egg
+- Silkie Egg+
+- Suffolk Wool
+- Suffolk Wool+
+- Wool
+- Wool+
+- {Credits: Angely, bbhark, crazy\_p, IMNoob, Merlin555}
+- Black Pansy
+- Golden Peach
+- Olive
+- Credits: Angely, bbhark, crazy\_p, IMNoob, Merlin555
+
+</details>
+
+## EBD208B4B2BF0B42 (v1.0.4)
+
+<details><summary>349 cheats</summary>
+
+- (ZL) Stop Time \| (ZR) Resume Time
+- Inf. Stamina
+- Inf. Water in Can
+- Insta-Catch Fish
+- 999 Followers (Sprite Management)
+- Max Money after Purchase
+- Max Sprite Coins
+- Max Sprite Points
+- Max Skills
+- Max Friendship All Pt. 1
+- Max Friendship All Pt. 2
+- Max Friendship All Pt. 3
+- Slot 1 Row 2 x1
+- Slot 1 Row 2 x10
+- Slot 1 Row 2 x99
+- Slot 1 Row 2 x999
+- Slot 1 Row 2 Max Quality
+- /!\\ { Master Item Slot 1 Row 2 } /!\\
+- Alpaca Cloth
+- Alpaca Yarn
+- Bouquet Essence
+- Brown Alpaca Cloth
+- Brown Alpaca Yarn
+- Cloth
+- Coal Lump
+- Diamond
+- Durable Lumber
+- Emerald
+- Flexible Cloth
+- Flexible Grass
+- Flexible Thread
+- Floral Essence
+- Fruit Eseence
+- Glass
+- Glass Rock
+- Gold Ingot
+- Gold Ore
+- Grass
+- Gray Rabbit Cloth
+- Gray Rabbit Yarn
+- Iron Ingot
+- Iron Ore
+- Lumber
+- Mirage Cloth
+- Mirage Grass
+- Mirage Lumber
+- Mirage Thread
+- Oricalum Ingot
+- Orichalum Ore
+- Pink Rabbit Cloth
+- Pink Rabbit Yarn
+- Rabbit Cloth
+- Rabbit Yarn
+- Raw Diamond
+- Raw Emerland
+- Raw Red Beryl
+- Raw Ruby
+- Raw Sapphire
+- Raw White Opal
+- Red Beryl
+- Refined Coal
+- Ruby
+- Saphire
+- Silver Ingot
+- Silver Ore
+- Smooth Cloth
+- Smooth Thread
+- Smoth Grass
+- Solid Lumber
+- Stone
+- Suffolk Cloth
+- Suffolk Yarn
+- Supple Lumber
+- Though Cloth
+- Though Grass
+- Though Thread
+- Thread
+- Twine
+- White Opal
+- Woolen Cloth
+- Woolen Yarn
+- Ambergis
+- Ancient Black Tome
+- Ancient Bug Fosil
+- Ancient Fosil
+- Ancient White Tome
+- Antique Accesory
+- Antique Decoration
+- Antique Mirror
+- Antique Monument
+- Arthurite
+- Cave Pearl
+- Cow Helm
+- Crystalized Amber
+- Desert Rose
+- Dinosaur Fosil
+- Fulgurite
+- Gibeon Stone
+- Glass Sliper
+- Golden Horn
+- Okine
+- Olive Crystal
+- Parasite Stone
+- Prehistoric Gear
+- Shiny Trophy Buckle
+- Sparkling Spur
+- Timeworn Coin
+- Timeworn Compass
+- Timeworn Fan
+- Timeworn Map
+- Timeworn Scroll
+- Bamboo Shoot
+- Butterbur
+- Chestnut
+- Horsetail
+- Royal Fern
+- Wild Berry
+- Confesion Pendant
+- Fashionable Bracelet
+- Jewerly Locket
+- Jewerly Ring
+- Shiny Watch
+- Beans
+- Bouncy Ball
+- Brick
+- Candy Cane Snail Shell
+- Clay
+- Coral
+- Deluxe Fodder
+- Empty Bottle
+- Empty Can
+- Fancy Pet Treat
+- Fodder
+- Heart Cockle Shell
+- Mouse Ball
+- Old Boot
+- Pet Treat
+- Rice
+- Tea Leaves
+- Venus Comb
+- Wheat
+- Abalone
+- Aligator Gar
+- Angler Fish
+- Aurora Fish
+- Big Fin Reff Squid
+- Blood Clam
+- Blue Crab
+- Cat Fish
+- Cod
+- Common Squid
+- Cray Fish
+- Cuttle Fish
+- Dace
+- Eel
+- Flounder
+- Gazami Crab
+- Giant Cat Fish
+- Giant Freshwater Prawn
+- Giant Grouper
+- Giant King Crab
+- Giant Squid
+- Giant Tiger Shrimp
+- Hailbut
+- Herring
+- Horse Mackerel
+- Hoursehair Crab
+- Lobster
+- Mahi Mahi
+- Marlin
+- Milk Fish
+- Mussel
+- Oarfish
+- Oyster
+- Rock Lobster
+- Salmon
+- Sardine
+- Sea Bass
+- Sea Bream
+- Shining Fish
+- Shishamo Smelt
+- Snakehead
+- Snow Crab
+- Spear Squid
+- Spotted Eagle Ray
+- Sprakling Fish
+- Star Snaper
+- Tilapia
+- Tuna
+- Whiskered Velvet Shrimp
+- Yellow Perch
+- Boiled Fish
+- Boiled Sweet Potato
+- Boiled Vegetables
+- Chestnut Rice
+- Chuka Shoba
+- Egg Sandwich
+- French Toast
+- Fried Egg
+- Fried Tuna Cutlets
+- Griled Fish
+- Griled Gar
+- Hot Pot
+- Jam Sandwich
+- Kimchi Hot Pot
+- Kitsune Udon
+- Marlin Sushi
+- Matsutake Rice
+- Mixed Rice
+- Sea Bream Sashimi
+- Shasimi Bowl
+- Tempura
+- Tuna Sandwich
+- Unaju
+- Vegetable Sandwich
+- Butter
+- Cheese
+- Cocoa Powder
+- Coffee Powder
+- Flour
+- Golden Rain Rosemary
+- Lemon Marigold
+- Mayonnaise
+- Mixed Herbs
+- Mixed Spices
+- Olive Oil
+- Oregano
+- Pepper
+- Peppercorn
+- Rock Salt
+- Sage
+- Salt
+- Soy Sauce
+- Sugar
+- Sugarcane
+- Vinegar
+- Yogurt
+- Begonia
+- Black Pansy
+- Black Rose
+- Buttercup
+- Campanula
+- Cineraria
+- Clematis
+- Daisy
+- Hellebore
+- Hibiscus
+- Lily
+- Magic Blue Flower
+- Magic Red Flower
+- Marigold
+- Moondrop Flower
+- Mum
+- Nemophilia
+- Pansy
+- Petunia
+- Pink Cat Flower
+- Primerose
+- Rose
+- Sunflower
+- Tulip
+- Almond
+- Apple
+- Avocado
+- Banana
+- Cacao
+- Cherry
+- Coconut
+- Coffee Beans
+- Giant Avocado
+- Golden Apple
+- Golden Peach
+- Grape
+- Lemon
+- Mango
+- Olive
+- Orange
+- Peach
+- Bok Choy
+- Broccoli
+- Burdock
+- Cabbage
+- Carrot
+- Chili Pepper
+- Corn
+- Cucumber
+- Daikon Radish
+- Eggplant
+- Fork-root Daikon
+- Garlic
+- Giant Leek
+- Giant Sweet Potato
+- Giant Tomato
+- Giant Turnip
+- Golden Nappa Cabbage
+- Golden Strawberry
+- Green Pepper
+- Heart Spinach
+- Jewel Melon
+- Leek
+- Melon
+- Mosaic Corn
+- Nappa Cabbage
+- Okra
+- Onion
+- Pepper
+- Pineapple
+- Potato
+- Pumpkin
+- Radish
+- Round Eggplant
+- Spinach
+- Star Potato
+- Strawberry
+- Sweet Potato
+- Tomato
+- Turnip
+- Watermelon
+- Zucchini
+- Alpaca Wool
+- Alpaca Wool+
+- Brown Alpaca Wool
+- Brown Alpaca Wool+
+- Buffalo Milk
+- Buffalo Milk+
+- Egg
+- Egg+
+- Goat Milk
+- Goat Milk+
+- Gray Rabbit Fur
+- Gray Rabbit Fur+
+- Milk
+- Milk+
+- Pink Rabbit Fur
+- Pink Rabbit Fur+
+- Rabbit Fur
+- Rabbit Fur+
+- Silkie Egg
+- Silkie Egg+
+- Suffolk Wool
+- Suffolk Wool+
+- Wool
+- Wool+
+- {Credits: Angely, bbhark, crazy\_p, IMNoob, Merlin555}
+- /!\\  Master Item Slot 1 Row 2  /!\\
+- Black Pansy
+- Credits: Angely, bbhark, crazy\_p, IMNoob, Merlin555
+- Golden Peach
+- Olive
+
+</details>
+
+## 4410C92B04087143 (v1.0.3)
+
+<details><summary>294 cheats</summary>
+
+- (ZL) Stop Time \| (ZR) Resume Time
+- Inf. Stamina
+- Inf. Water in Can
+- Insta-Catch Fish
+- 999 Followers (Sprite Management)
+- Max Money after Purchase
+- Max Sprite Coins
+- Max Sprite Points
+- Max Skills Part 1
+- Max Skills Part 2
+- Slot 1 Row 2 x1
+- Slot 1 Row 2 x10
+- Slot 1 Row 2 x99
+- Slot 1 Row 2 x999
+- Slot 1 Row 2 Max Quality
+- { - Master Item Slot 1 Row 2 - }
+- Alpaca Cloth
+- Alpaca Yarn
+- Bouquet Essence
+- Brown Alpaca Cloth
+- Brown Alpaca Yarn
+- Cloth
+- Coal Lump
+- Diamond
+- Durable Lumber
+- Emerald
+- Flexible Cloth
+- Flexible Grass
+- Flexible Thread
+- Floral Essence
+- Fruit Eseence
+- Glass
+- Glass Rock
+- Gold Ingot
+- Gold Ore
+- Grass
+- Gray Rabbit Cloth
+- Gray Rabbit Yarn
+- Iron Ingot
+- Iron Ore
+- Lumber
+- Mirage Cloth
+- Mirage Grass
+- Mirage Lumber
+- Mirage Thread
+- Oricalum Ingot
+- Orichalum Ore
+- Pink Rabbit Cloth
+- Pink Rabbit Yarn
+- Rabbit Cloth
+- Rabbit Yarn
+- Raw Diamond
+- Raw Emerland
+- Raw Red Beryl
+- Raw Ruby
+- Raw Sapphire
+- Raw White Opal
+- Red Beryl
+- Refined Coal
+- Ruby
+- Saphire
+- Silver Ingot
+- Silver Ore
+- Smooth Cloth
+- Smooth Thread
+- Smoth Grass
+- Solid Lumber
+- Stone
+- Suffolk Cloth
+- Suffolk Yarn
+- Supple Lumber
+- Though Cloth
+- Though Grass
+- Though Thread
+- Thread
+- Twine
+- White Opal
+- Woolen Cloth
+- Woolen Yarn
+- Ambergis
+- Ancient Black Tome
+- Ancient Bug Fosil
+- Ancient Fosil
+- Ancient White Tome
+- Antique Accesory
+- Antique Decoration
+- Antique Mirror
+- Antique Monument
+- Arthurite
+- Cave Pearl
+- Cow Helm
+- Crystalized Amber
+- Desert Rose
+- Dinosaur Fosil
+- Fulgurite
+- Gibeon Stone
+- Glass Sliper
+- Golden Horn
+- Okine
+- Olive Crystal
+- Parasite Stone
+- Prehistoric Gear
+- Shiny Trophy Buckle
+- Sparkling Spur
+- Timeworn Coin
+- Timeworn Compass
+- Timeworn Fan
+- Timeworn Map
+- Timeworn Scroll
+- Confesion Pendant
+- Fashionable Bracelet
+- Jewerly Locket
+- Jewerly Ring
+- Shiny Watch
+- Beans
+- Bouncy Ball
+- Brick
+- Candy Cane Snail Shell
+- Clay
+- Coral
+- Deluxe Fodder
+- Empty Bottle
+- Empty Can
+- Fancy Pet Treat
+- Fodder
+- Heart Cockle Shell
+- Mouse Ball
+- Old Boot
+- Pet Treat
+- Rice
+- Tea Leaves
+- Venus Comb
+- Wheat
+- Abalone
+- Aligator Gar
+- Angler Fish
+- Aurora Fish
+- Big Fin Reff Squid
+- Blood Clam
+- Blue Crab
+- Cat Fish
+- Cod
+- Common Squid
+- Cray Fish
+- Cuttle Fish
+- Dace
+- Eel
+- Flounder
+- Gazami Crab
+- Giant Cat Fish
+- Giant Freshwater Prawn
+- Giant Grouper
+- Giant King Crab
+- Giant Squid
+- Giant Tiger Shrimp
+- Hailbut
+- Herring
+- Horse Mackerel
+- Hoursehair Crab
+- Lobster
+- Mahi Mahi
+- Marlin
+- Milk Fish
+- Mussel
+- Oarfish
+- Oyster
+- Rock Lobster
+- Salmon
+- Sardine
+- Sea Bass
+- Sea Bream
+- Shining Fish
+- Shishamo Smelt
+- Snakehead
+- Snow Crab
+- Spear Squid
+- Spotted Eagle Ray
+- Sprakling Fish
+- Star Snaper
+- Tilapia
+- Tuna
+- Whiskered Velvet Shrimp
+- Yellow Perch
+- Boiled Fish
+- Boiled Sweet Potato
+- Boiled Vegetables
+- Chestnut Rice
+- Chuka Shoba
+- Egg Sandwich
+- French Toast
+- Fried Egg
+- Fried Tuna Cutlets
+- Griled Fish
+- Griled Gar
+- Hot Pot
+- Jam Sandwich
+- Kimchi Hot Pot
+- Kitsune Udon
+- Marlin Sushi
+- Matsutake Rice
+- Mixed Rice
+- Sea Bream Sashimi
+- Shasimi Bowl
+- Tempura
+- Tuna Sandwich
+- Unaju
+- Vegetable Sandwich
+- Begonia
+- Black Pansy
+- Black Rose
+- Buttercup
+- Campanula
+- Cineraria
+- Clematis
+- Daisy
+- Golden Rain Rosemary
+- Hellebore
+- Hibiscus
+- Lemon Marigold
+- Lily
+- Magic Blue Flower
+- Magic Red Flower
+- Marigold
+- Moondrop Flower
+- Mum
+- Nemophilia
+- Oregano
+- Pansy
+- Petunia
+- Pink Cat Flower
+- Primerose
+- Rose
+- Sage
+- Sun Flower
+- Tulip
+- Max Friendship Angela
+- Max Friendship Beth
+- Max Friendship Blaire
+- Max Friendship Bridget
+- Max Friendship Cindy
+- Max Friendship Clemens
+- Max Friendship Damon
+- Max Friendship Dosetsu
+- Max Friendship Emilio
+- Max Friendship Georg
+- Max Friendship Gloria
+- Max Friendship Iori
+- Max Friendship Jack
+- Max Friendship Jacopo
+- Max Friendship Jason
+- Max Friendship Jessie
+- Max Friendship Karina
+- Max Friendship Lars
+- Max Friendship Laura
+- Max Friendship Linh
+- Max Friendship Lovette
+- Max Friendship Manuela
+- Max Friendship Marcos
+- Max Friendship Mikey
+- Max Friendship Misaki
+- Max Friendship Nguyen
+- Max Friendship Nigel
+- Max Friendship Norman
+- Max Friendship Patricia
+- Max Friendship Ralph
+- Max Friendship Raul
+- Max Friendship Reina
+- Max Friendship Sally
+- Max Friendship Sidney
+- Max Friendship Simon
+- Max Friendship Victor
+- Max Friendship ???
+- Max Friendship ???
+- Credits: bbhark, crazy\_p, IMNoob, Merlin555
+- CREDITS: BBHARK, CRAZY\_P, IMNOOB, MERLIN555
+- - Master Item Slot 1 Row 2 -
+- Black Pansy
+- Have Max Sprite Coins
+- Have Max Sprite Points
+- Have Inf. Stamina
+- Have Inf. Water in Can
+- Have Insta-Catch Fish
+- Have 999 Followers (Sprite Management)
+- Have Max Money after Purchase
+- Have Max Skills Part 1
+- Have Max Skills Part 2
+- Have Slot 1 Row 2 x1
+- Have Slot 1 Row 2 x10
+- Have Slot 1 Row 2 x99
+- Have Slot 1 Row 2 x999
+- Have Slot 1 Row 2 Max Quality
+- Max Friendship ?
+- Credits: bbhark, crazy\_p, IMNoob, Merlin555
+- Max Friendship ???
+
+</details>
+
 ## 125B5C959EE61041
 
 <details><summary>346 cheats</summary>
@@ -734,660 +1744,6 @@
 
 </details>
 
-## 35538F1462E51141
-
-<details><summary>346 cheats</summary>
-
-- Time: ZL Stop \| R+ →← x32 / ↑↓ x64 \| ZR Resume
-- Inf. Stamina
-- Inf. Water in Can
-- Insta-Catch Fish
-- 999 Followers (Sprite Management)
-- Max Money / Sprite - Coins & Points
-- (R) Max Skills
-- (R) Max Friendship Pt. 1
-- (R) Max Friendship Pt. 2
-- (R) Max Friendship Pt. 3
-- (R) Max Friendship Pt. 4
-- (R) Animals Max Friedship & Happiness
-- Slot 1 Row 2 x99
-- Slot 1 Row 2 x999
-- Slot 1 Row 2 Max Quality
-- /!\\ { Master Item Slot 1 Row 2 } /!\\
-- Alpaca Cloth
-- Alpaca Yarn
-- Bouquet Essence
-- Brown Alpaca Cloth
-- Brown Alpaca Yarn
-- Cloth
-- Coal Lump
-- Diamond
-- Durable Lumber
-- Emerald
-- Flexible Cloth
-- Flexible Grass
-- Flexible Thread
-- Floral Essence
-- Fruit Eseence
-- Glass
-- Glass Rock
-- Gold Ingot
-- Gold Ore
-- Grass
-- Gray Rabbit Cloth
-- Gray Rabbit Yarn
-- Iron Ingot
-- Iron Ore
-- Lumber
-- Mirage Cloth
-- Mirage Grass
-- Mirage Lumber
-- Mirage Thread
-- Oricalum Ingot
-- Orichalum Ore
-- Pink Rabbit Cloth
-- Pink Rabbit Yarn
-- Rabbit Cloth
-- Rabbit Yarn
-- Raw Diamond
-- Raw Emerland
-- Raw Red Beryl
-- Raw Ruby
-- Raw Sapphire
-- Raw White Opal
-- Red Beryl
-- Refined Coal
-- Ruby
-- Saphire
-- Silver Ingot
-- Silver Ore
-- Smooth Cloth
-- Smooth Thread
-- Smoth Grass
-- Solid Lumber
-- Stone
-- Suffolk Cloth
-- Suffolk Yarn
-- Supple Lumber
-- Though Cloth
-- Though Grass
-- Though Thread
-- Thread
-- Twine
-- White Opal
-- Woolen Cloth
-- Woolen Yarn
-- Ambergis
-- Ancient Black Tome
-- Ancient Bug Fosil
-- Ancient Fosil
-- Ancient White Tome
-- Antique Accesory
-- Antique Decoration
-- Antique Mirror
-- Antique Monument
-- Arthurite
-- Cave Pearl
-- Cow Helm
-- Crystalized Amber
-- Desert Rose
-- Dinosaur Fosil
-- Fulgurite
-- Gibeon Stone
-- Glass Sliper
-- Golden Horn
-- Okine
-- Olive Crystal
-- Parasite Stone
-- Prehistoric Gear
-- Shiny Trophy Buckle
-- Sparkling Spur
-- Timeworn Coin
-- Timeworn Compass
-- Timeworn Fan
-- Timeworn Map
-- Timeworn Scroll
-- Bamboo Shoot
-- Butterbur
-- Chestnut
-- Horsetail
-- Royal Fern
-- Wild Berry
-- Confesion Pendant
-- Fashionable Bracelet
-- Jewerly Locket
-- Jewerly Ring
-- Shiny Watch
-- Beans
-- Bouncy Ball
-- Brick
-- Candy Cane Snail Shell
-- Clay
-- Coral
-- Deluxe Fodder
-- Empty Bottle
-- Empty Can
-- Fancy Pet Treat
-- Fodder
-- Heart Cockle Shell
-- Mouse Ball
-- Old Boot
-- Pet Treat
-- Rice
-- Tea Leaves
-- Venus Comb
-- Wheat
-- Abalone
-- Aligator Gar
-- Angler Fish
-- Aurora Fish
-- Big Fin Reff Squid
-- Blood Clam
-- Blue Crab
-- Cat Fish
-- Cod
-- Common Squid
-- Cray Fish
-- Cuttle Fish
-- Dace
-- Eel
-- Flounder
-- Gazami Crab
-- Giant Cat Fish
-- Giant Freshwater Prawn
-- Giant Grouper
-- Giant King Crab
-- Giant Squid
-- Giant Tiger Shrimp
-- Hailbut
-- Herring
-- Horse Mackerel
-- Hoursehair Crab
-- Lobster
-- Mahi Mahi
-- Marlin
-- Milk Fish
-- Mussel
-- Oarfish
-- Oyster
-- Rock Lobster
-- Salmon
-- Sardine
-- Sea Bass
-- Sea Bream
-- Shining Fish
-- Shishamo Smelt
-- Snakehead
-- Snow Crab
-- Spear Squid
-- Spotted Eagle Ray
-- Sprakling Fish
-- Star Snaper
-- Tilapia
-- Tuna
-- Whiskered Velvet Shrimp
-- Yellow Perch
-- Boiled Fish
-- Boiled Sweet Potato
-- Boiled Vegetables
-- Chestnut Rice
-- Chuka Shoba
-- Egg Sandwich
-- French Toast
-- Fried Egg
-- Fried Tuna Cutlets
-- Griled Fish
-- Griled Gar
-- Hot Pot
-- Jam Sandwich
-- Kimchi Hot Pot
-- Kitsune Udon
-- Marlin Sushi
-- Matsutake Rice
-- Mixed Rice
-- Sea Bream Sashimi
-- Shasimi Bowl
-- Tempura
-- Tuna Sandwich
-- Unaju
-- Vegetable Sandwich
-- Butter
-- Cheese
-- Cocoa Powder
-- Coffee Powder
-- Flour
-- Golden Rain Rosemary
-- Lemon Marigold
-- Mayonnaise
-- Mixed Herbs
-- Mixed Spices
-- Olive Oil
-- Oregano
-- Pepper
-- Peppercorn
-- Rock Salt
-- Sage
-- Salt
-- Soy Sauce
-- Sugar
-- Sugarcane
-- Vinegar
-- Yogurt
-- Begonia
-- Black Pansy
-- Black Rose
-- Buttercup
-- Campanula
-- Cineraria
-- Clematis
-- Daisy
-- Hellebore
-- Hibiscus
-- Lily
-- Magic Blue Flower
-- Magic Red Flower
-- Marigold
-- Moondrop Flower
-- Mum
-- Nemophilia
-- Pansy
-- Petunia
-- Pink Cat Flower
-- Primerose
-- Rose
-- Sunflower
-- Tulip
-- Almond
-- Apple
-- Avocado
-- Banana
-- Cacao
-- Cherry
-- Coconut
-- Coffee Beans
-- Giant Avocado
-- Golden Apple
-- Golden Peach
-- Grape
-- Lemon
-- Mango
-- Olive
-- Orange
-- Peach
-- Bok Choy
-- Broccoli
-- Burdock
-- Cabbage
-- Carrot
-- Chili Pepper
-- Corn
-- Cucumber
-- Daikon Radish
-- Eggplant
-- Fork-root Daikon
-- Garlic
-- Giant Leek
-- Giant Sweet Potato
-- Giant Tomato
-- Giant Turnip
-- Golden Nappa Cabbage
-- Golden Strawberry
-- Green Pepper
-- Heart Spinach
-- Jewel Melon
-- Leek
-- Melon
-- Mosaic Corn
-- Nappa Cabbage
-- Okra
-- Onion
-- Pepper
-- Pineapple
-- Potato
-- Pumpkin
-- Radish
-- Round Eggplant
-- Spinach
-- Star Potato
-- Strawberry
-- Sweet Potato
-- Tomato
-- Turnip
-- Watermelon
-- Zucchini
-- Alpaca Wool
-- Alpaca Wool+
-- Brown Alpaca Wool
-- Brown Alpaca Wool+
-- Buffalo Milk
-- Buffalo Milk+
-- Egg
-- Egg+
-- Goat Milk
-- Goat Milk+
-- Gray Rabbit Fur
-- Gray Rabbit Fur+
-- Milk
-- Milk+
-- Pink Rabbit Fur
-- Pink Rabbit Fur+
-- Rabbit Fur
-- Rabbit Fur+
-- Silkie Egg
-- Silkie Egg+
-- Suffolk Wool
-- Suffolk Wool+
-- Wool
-- Wool+
-- {Credits: Angely, bbhark, crazy\_p, IMNoob, Merlin555}
-- Black Pansy
-- Golden Peach
-- Olive
-- Credits: Angely, bbhark, crazy\_p, IMNoob, Merlin555
-
-</details>
-
-## 4410C92B04087143
-
-<details><summary>294 cheats</summary>
-
-- (ZL) Stop Time \| (ZR) Resume Time
-- Inf. Stamina
-- Inf. Water in Can
-- Insta-Catch Fish
-- 999 Followers (Sprite Management)
-- Max Money after Purchase
-- Max Sprite Coins
-- Max Sprite Points
-- Max Skills Part 1
-- Max Skills Part 2
-- Slot 1 Row 2 x1
-- Slot 1 Row 2 x10
-- Slot 1 Row 2 x99
-- Slot 1 Row 2 x999
-- Slot 1 Row 2 Max Quality
-- { - Master Item Slot 1 Row 2 - }
-- Alpaca Cloth
-- Alpaca Yarn
-- Bouquet Essence
-- Brown Alpaca Cloth
-- Brown Alpaca Yarn
-- Cloth
-- Coal Lump
-- Diamond
-- Durable Lumber
-- Emerald
-- Flexible Cloth
-- Flexible Grass
-- Flexible Thread
-- Floral Essence
-- Fruit Eseence
-- Glass
-- Glass Rock
-- Gold Ingot
-- Gold Ore
-- Grass
-- Gray Rabbit Cloth
-- Gray Rabbit Yarn
-- Iron Ingot
-- Iron Ore
-- Lumber
-- Mirage Cloth
-- Mirage Grass
-- Mirage Lumber
-- Mirage Thread
-- Oricalum Ingot
-- Orichalum Ore
-- Pink Rabbit Cloth
-- Pink Rabbit Yarn
-- Rabbit Cloth
-- Rabbit Yarn
-- Raw Diamond
-- Raw Emerland
-- Raw Red Beryl
-- Raw Ruby
-- Raw Sapphire
-- Raw White Opal
-- Red Beryl
-- Refined Coal
-- Ruby
-- Saphire
-- Silver Ingot
-- Silver Ore
-- Smooth Cloth
-- Smooth Thread
-- Smoth Grass
-- Solid Lumber
-- Stone
-- Suffolk Cloth
-- Suffolk Yarn
-- Supple Lumber
-- Though Cloth
-- Though Grass
-- Though Thread
-- Thread
-- Twine
-- White Opal
-- Woolen Cloth
-- Woolen Yarn
-- Ambergis
-- Ancient Black Tome
-- Ancient Bug Fosil
-- Ancient Fosil
-- Ancient White Tome
-- Antique Accesory
-- Antique Decoration
-- Antique Mirror
-- Antique Monument
-- Arthurite
-- Cave Pearl
-- Cow Helm
-- Crystalized Amber
-- Desert Rose
-- Dinosaur Fosil
-- Fulgurite
-- Gibeon Stone
-- Glass Sliper
-- Golden Horn
-- Okine
-- Olive Crystal
-- Parasite Stone
-- Prehistoric Gear
-- Shiny Trophy Buckle
-- Sparkling Spur
-- Timeworn Coin
-- Timeworn Compass
-- Timeworn Fan
-- Timeworn Map
-- Timeworn Scroll
-- Confesion Pendant
-- Fashionable Bracelet
-- Jewerly Locket
-- Jewerly Ring
-- Shiny Watch
-- Beans
-- Bouncy Ball
-- Brick
-- Candy Cane Snail Shell
-- Clay
-- Coral
-- Deluxe Fodder
-- Empty Bottle
-- Empty Can
-- Fancy Pet Treat
-- Fodder
-- Heart Cockle Shell
-- Mouse Ball
-- Old Boot
-- Pet Treat
-- Rice
-- Tea Leaves
-- Venus Comb
-- Wheat
-- Abalone
-- Aligator Gar
-- Angler Fish
-- Aurora Fish
-- Big Fin Reff Squid
-- Blood Clam
-- Blue Crab
-- Cat Fish
-- Cod
-- Common Squid
-- Cray Fish
-- Cuttle Fish
-- Dace
-- Eel
-- Flounder
-- Gazami Crab
-- Giant Cat Fish
-- Giant Freshwater Prawn
-- Giant Grouper
-- Giant King Crab
-- Giant Squid
-- Giant Tiger Shrimp
-- Hailbut
-- Herring
-- Horse Mackerel
-- Hoursehair Crab
-- Lobster
-- Mahi Mahi
-- Marlin
-- Milk Fish
-- Mussel
-- Oarfish
-- Oyster
-- Rock Lobster
-- Salmon
-- Sardine
-- Sea Bass
-- Sea Bream
-- Shining Fish
-- Shishamo Smelt
-- Snakehead
-- Snow Crab
-- Spear Squid
-- Spotted Eagle Ray
-- Sprakling Fish
-- Star Snaper
-- Tilapia
-- Tuna
-- Whiskered Velvet Shrimp
-- Yellow Perch
-- Boiled Fish
-- Boiled Sweet Potato
-- Boiled Vegetables
-- Chestnut Rice
-- Chuka Shoba
-- Egg Sandwich
-- French Toast
-- Fried Egg
-- Fried Tuna Cutlets
-- Griled Fish
-- Griled Gar
-- Hot Pot
-- Jam Sandwich
-- Kimchi Hot Pot
-- Kitsune Udon
-- Marlin Sushi
-- Matsutake Rice
-- Mixed Rice
-- Sea Bream Sashimi
-- Shasimi Bowl
-- Tempura
-- Tuna Sandwich
-- Unaju
-- Vegetable Sandwich
-- Begonia
-- Black Pansy
-- Black Rose
-- Buttercup
-- Campanula
-- Cineraria
-- Clematis
-- Daisy
-- Golden Rain Rosemary
-- Hellebore
-- Hibiscus
-- Lemon Marigold
-- Lily
-- Magic Blue Flower
-- Magic Red Flower
-- Marigold
-- Moondrop Flower
-- Mum
-- Nemophilia
-- Oregano
-- Pansy
-- Petunia
-- Pink Cat Flower
-- Primerose
-- Rose
-- Sage
-- Sun Flower
-- Tulip
-- Max Friendship Angela
-- Max Friendship Beth
-- Max Friendship Blaire
-- Max Friendship Bridget
-- Max Friendship Cindy
-- Max Friendship Clemens
-- Max Friendship Damon
-- Max Friendship Dosetsu
-- Max Friendship Emilio
-- Max Friendship Georg
-- Max Friendship Gloria
-- Max Friendship Iori
-- Max Friendship Jack
-- Max Friendship Jacopo
-- Max Friendship Jason
-- Max Friendship Jessie
-- Max Friendship Karina
-- Max Friendship Lars
-- Max Friendship Laura
-- Max Friendship Linh
-- Max Friendship Lovette
-- Max Friendship Manuela
-- Max Friendship Marcos
-- Max Friendship Mikey
-- Max Friendship Misaki
-- Max Friendship Nguyen
-- Max Friendship Nigel
-- Max Friendship Norman
-- Max Friendship Patricia
-- Max Friendship Ralph
-- Max Friendship Raul
-- Max Friendship Reina
-- Max Friendship Sally
-- Max Friendship Sidney
-- Max Friendship Simon
-- Max Friendship Victor
-- Max Friendship ???
-- Max Friendship ???
-- Credits: bbhark, crazy\_p, IMNoob, Merlin555
-- CREDITS: BBHARK, CRAZY\_P, IMNOOB, MERLIN555
-- - Master Item Slot 1 Row 2 -
-- Black Pansy
-- Have Max Sprite Coins
-- Have Max Sprite Points
-- Have Inf. Stamina
-- Have Inf. Water in Can
-- Have Insta-Catch Fish
-- Have 999 Followers (Sprite Management)
-- Have Max Money after Purchase
-- Have Max Skills Part 1
-- Have Max Skills Part 2
-- Have Slot 1 Row 2 x1
-- Have Slot 1 Row 2 x10
-- Have Slot 1 Row 2 x99
-- Have Slot 1 Row 2 x999
-- Have Slot 1 Row 2 Max Quality
-- Max Friendship ?
-- Credits: bbhark, crazy\_p, IMNoob, Merlin555
-- Max Friendship ???
-
-</details>
-
 ## 9A4BF855FB940C4D
 
 <details><summary>19 cheats</summary>
@@ -1434,361 +1790,5 @@
 - Health Unlimited
 - 01\# Inf Water in can
 - 03\# No physical loss
-
-</details>
-
-## EBD208B4B2BF0B42
-
-<details><summary>349 cheats</summary>
-
-- (ZL) Stop Time \| (ZR) Resume Time
-- Inf. Stamina
-- Inf. Water in Can
-- Insta-Catch Fish
-- 999 Followers (Sprite Management)
-- Max Money after Purchase
-- Max Sprite Coins
-- Max Sprite Points
-- Max Skills
-- Max Friendship All Pt. 1
-- Max Friendship All Pt. 2
-- Max Friendship All Pt. 3
-- Slot 1 Row 2 x1
-- Slot 1 Row 2 x10
-- Slot 1 Row 2 x99
-- Slot 1 Row 2 x999
-- Slot 1 Row 2 Max Quality
-- /!\\ { Master Item Slot 1 Row 2 } /!\\
-- Alpaca Cloth
-- Alpaca Yarn
-- Bouquet Essence
-- Brown Alpaca Cloth
-- Brown Alpaca Yarn
-- Cloth
-- Coal Lump
-- Diamond
-- Durable Lumber
-- Emerald
-- Flexible Cloth
-- Flexible Grass
-- Flexible Thread
-- Floral Essence
-- Fruit Eseence
-- Glass
-- Glass Rock
-- Gold Ingot
-- Gold Ore
-- Grass
-- Gray Rabbit Cloth
-- Gray Rabbit Yarn
-- Iron Ingot
-- Iron Ore
-- Lumber
-- Mirage Cloth
-- Mirage Grass
-- Mirage Lumber
-- Mirage Thread
-- Oricalum Ingot
-- Orichalum Ore
-- Pink Rabbit Cloth
-- Pink Rabbit Yarn
-- Rabbit Cloth
-- Rabbit Yarn
-- Raw Diamond
-- Raw Emerland
-- Raw Red Beryl
-- Raw Ruby
-- Raw Sapphire
-- Raw White Opal
-- Red Beryl
-- Refined Coal
-- Ruby
-- Saphire
-- Silver Ingot
-- Silver Ore
-- Smooth Cloth
-- Smooth Thread
-- Smoth Grass
-- Solid Lumber
-- Stone
-- Suffolk Cloth
-- Suffolk Yarn
-- Supple Lumber
-- Though Cloth
-- Though Grass
-- Though Thread
-- Thread
-- Twine
-- White Opal
-- Woolen Cloth
-- Woolen Yarn
-- Ambergis
-- Ancient Black Tome
-- Ancient Bug Fosil
-- Ancient Fosil
-- Ancient White Tome
-- Antique Accesory
-- Antique Decoration
-- Antique Mirror
-- Antique Monument
-- Arthurite
-- Cave Pearl
-- Cow Helm
-- Crystalized Amber
-- Desert Rose
-- Dinosaur Fosil
-- Fulgurite
-- Gibeon Stone
-- Glass Sliper
-- Golden Horn
-- Okine
-- Olive Crystal
-- Parasite Stone
-- Prehistoric Gear
-- Shiny Trophy Buckle
-- Sparkling Spur
-- Timeworn Coin
-- Timeworn Compass
-- Timeworn Fan
-- Timeworn Map
-- Timeworn Scroll
-- Bamboo Shoot
-- Butterbur
-- Chestnut
-- Horsetail
-- Royal Fern
-- Wild Berry
-- Confesion Pendant
-- Fashionable Bracelet
-- Jewerly Locket
-- Jewerly Ring
-- Shiny Watch
-- Beans
-- Bouncy Ball
-- Brick
-- Candy Cane Snail Shell
-- Clay
-- Coral
-- Deluxe Fodder
-- Empty Bottle
-- Empty Can
-- Fancy Pet Treat
-- Fodder
-- Heart Cockle Shell
-- Mouse Ball
-- Old Boot
-- Pet Treat
-- Rice
-- Tea Leaves
-- Venus Comb
-- Wheat
-- Abalone
-- Aligator Gar
-- Angler Fish
-- Aurora Fish
-- Big Fin Reff Squid
-- Blood Clam
-- Blue Crab
-- Cat Fish
-- Cod
-- Common Squid
-- Cray Fish
-- Cuttle Fish
-- Dace
-- Eel
-- Flounder
-- Gazami Crab
-- Giant Cat Fish
-- Giant Freshwater Prawn
-- Giant Grouper
-- Giant King Crab
-- Giant Squid
-- Giant Tiger Shrimp
-- Hailbut
-- Herring
-- Horse Mackerel
-- Hoursehair Crab
-- Lobster
-- Mahi Mahi
-- Marlin
-- Milk Fish
-- Mussel
-- Oarfish
-- Oyster
-- Rock Lobster
-- Salmon
-- Sardine
-- Sea Bass
-- Sea Bream
-- Shining Fish
-- Shishamo Smelt
-- Snakehead
-- Snow Crab
-- Spear Squid
-- Spotted Eagle Ray
-- Sprakling Fish
-- Star Snaper
-- Tilapia
-- Tuna
-- Whiskered Velvet Shrimp
-- Yellow Perch
-- Boiled Fish
-- Boiled Sweet Potato
-- Boiled Vegetables
-- Chestnut Rice
-- Chuka Shoba
-- Egg Sandwich
-- French Toast
-- Fried Egg
-- Fried Tuna Cutlets
-- Griled Fish
-- Griled Gar
-- Hot Pot
-- Jam Sandwich
-- Kimchi Hot Pot
-- Kitsune Udon
-- Marlin Sushi
-- Matsutake Rice
-- Mixed Rice
-- Sea Bream Sashimi
-- Shasimi Bowl
-- Tempura
-- Tuna Sandwich
-- Unaju
-- Vegetable Sandwich
-- Butter
-- Cheese
-- Cocoa Powder
-- Coffee Powder
-- Flour
-- Golden Rain Rosemary
-- Lemon Marigold
-- Mayonnaise
-- Mixed Herbs
-- Mixed Spices
-- Olive Oil
-- Oregano
-- Pepper
-- Peppercorn
-- Rock Salt
-- Sage
-- Salt
-- Soy Sauce
-- Sugar
-- Sugarcane
-- Vinegar
-- Yogurt
-- Begonia
-- Black Pansy
-- Black Rose
-- Buttercup
-- Campanula
-- Cineraria
-- Clematis
-- Daisy
-- Hellebore
-- Hibiscus
-- Lily
-- Magic Blue Flower
-- Magic Red Flower
-- Marigold
-- Moondrop Flower
-- Mum
-- Nemophilia
-- Pansy
-- Petunia
-- Pink Cat Flower
-- Primerose
-- Rose
-- Sunflower
-- Tulip
-- Almond
-- Apple
-- Avocado
-- Banana
-- Cacao
-- Cherry
-- Coconut
-- Coffee Beans
-- Giant Avocado
-- Golden Apple
-- Golden Peach
-- Grape
-- Lemon
-- Mango
-- Olive
-- Orange
-- Peach
-- Bok Choy
-- Broccoli
-- Burdock
-- Cabbage
-- Carrot
-- Chili Pepper
-- Corn
-- Cucumber
-- Daikon Radish
-- Eggplant
-- Fork-root Daikon
-- Garlic
-- Giant Leek
-- Giant Sweet Potato
-- Giant Tomato
-- Giant Turnip
-- Golden Nappa Cabbage
-- Golden Strawberry
-- Green Pepper
-- Heart Spinach
-- Jewel Melon
-- Leek
-- Melon
-- Mosaic Corn
-- Nappa Cabbage
-- Okra
-- Onion
-- Pepper
-- Pineapple
-- Potato
-- Pumpkin
-- Radish
-- Round Eggplant
-- Spinach
-- Star Potato
-- Strawberry
-- Sweet Potato
-- Tomato
-- Turnip
-- Watermelon
-- Zucchini
-- Alpaca Wool
-- Alpaca Wool+
-- Brown Alpaca Wool
-- Brown Alpaca Wool+
-- Buffalo Milk
-- Buffalo Milk+
-- Egg
-- Egg+
-- Goat Milk
-- Goat Milk+
-- Gray Rabbit Fur
-- Gray Rabbit Fur+
-- Milk
-- Milk+
-- Pink Rabbit Fur
-- Pink Rabbit Fur+
-- Rabbit Fur
-- Rabbit Fur+
-- Silkie Egg
-- Silkie Egg+
-- Suffolk Wool
-- Suffolk Wool+
-- Wool
-- Wool+
-- {Credits: Angely, bbhark, crazy\_p, IMNoob, Merlin555}
-- /!\\  Master Item Slot 1 Row 2  /!\\
-- Black Pansy
-- Credits: Angely, bbhark, crazy\_p, IMNoob, Merlin555
-- Golden Peach
-- Olive
 
 </details>

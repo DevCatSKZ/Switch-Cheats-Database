@@ -30,6 +30,57 @@
    ]
   },
   {
+   "id": "999AAC4CC07E36BC",
+   "version": "1.1.0",
+   "cheats": 16,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. Reverse Time",
+    "№ 2. Stop Time",
+    "№ 3. Red Pikmin Fire Forever",
+    "№ 4. Pikmin x256",
+    "№ 5. Ultra-spicy spray Unlimited",
+    "№ 6. Max Raw Materials",
+    "№ 7. Inf Lab Purchases",
+    "№ 8. Items x999 After Map Change",
+    "№ 9. Oatchi training points 99 after learning",
+    "№10. Player & Oatchi no damage + Lumiknoll",
+    "№11. One Hit Kill",
+    "№12. Oatchi Rush CoolDown Instant",
+    "№13. Oatchi Can HighJump Hold ZL",
+    "№14. Speed Increase",
+    "№15. Dandori Battles Easy Win"
+   ]
+  },
+  {
+   "id": "BB89070F5B0028FF",
+   "version": "1.0.2",
+   "cheats": 19,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "№ 1. Reverse Time",
+    "№ 2. Stop Time",
+    "№ 3. Red Pikmin Fire Forever",
+    "№ 4. Pikmin x256",
+    "№ 5. Ultra-spicy spray Unlimited",
+    "№ 6. Max Raw Materials",
+    "№ 7. Inf Lab Purchases",
+    "№ 8. Items x999 After Map Change",
+    "№ 9. Oatchi training points 99 after learning",
+    "№10. Player & Oatchi no damage + Lumiknoll",
+    "№11. One Hit Kill",
+    "№12. Oatchi Rush CoolDown Instant",
+    "№13. Oatchi Can HighJump Hold ZL",
+    "№14. Speed Increase",
+    "№15. Dandori Battles Easy Win",
+    "z coord",
+    "z coord",
+    "test"
+   ]
+  },
+  {
    "id": "3C8B5AEAA796F844",
    "version": "1.0.1",
    "cheats": 177,
@@ -267,57 +318,6 @@
     "№14. Speed Increase",
     "№15. Dandori Battles Easy Win",
     "Damage/Other"
-   ]
-  },
-  {
-   "id": "999AAC4CC07E36BC",
-   "version": null,
-   "cheats": 16,
-   "credits": null,
-   "names": [
-    "Restore Code (Use after unchecking any cheats below)",
-    "№ 1. Reverse Time",
-    "№ 2. Stop Time",
-    "№ 3. Red Pikmin Fire Forever",
-    "№ 4. Pikmin x256",
-    "№ 5. Ultra-spicy spray Unlimited",
-    "№ 6. Max Raw Materials",
-    "№ 7. Inf Lab Purchases",
-    "№ 8. Items x999 After Map Change",
-    "№ 9. Oatchi training points 99 after learning",
-    "№10. Player & Oatchi no damage + Lumiknoll",
-    "№11. One Hit Kill",
-    "№12. Oatchi Rush CoolDown Instant",
-    "№13. Oatchi Can HighJump Hold ZL",
-    "№14. Speed Increase",
-    "№15. Dandori Battles Easy Win"
-   ]
-  },
-  {
-   "id": "BB89070F5B0028FF",
-   "version": null,
-   "cheats": 19,
-   "credits": null,
-   "names": [
-    "Restore Code (Use after unchecking any cheats below)",
-    "№ 1. Reverse Time",
-    "№ 2. Stop Time",
-    "№ 3. Red Pikmin Fire Forever",
-    "№ 4. Pikmin x256",
-    "№ 5. Ultra-spicy spray Unlimited",
-    "№ 6. Max Raw Materials",
-    "№ 7. Inf Lab Purchases",
-    "№ 8. Items x999 After Map Change",
-    "№ 9. Oatchi training points 99 after learning",
-    "№10. Player & Oatchi no damage + Lumiknoll",
-    "№11. One Hit Kill",
-    "№12. Oatchi Rush CoolDown Instant",
-    "№13. Oatchi Can HighJump Hold ZL",
-    "№14. Speed Increase",
-    "№15. Dandori Battles Easy Win",
-    "z coord",
-    "z coord",
-    "test"
    ]
   }
  ]

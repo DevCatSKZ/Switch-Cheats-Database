@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `D02CD50295124A48` | 1.3.4 | 23 | [cheats/D02CD50295124A48.txt](cheats/D02CD50295124A48.txt) |
+| `80537FB47433794B` | 1.2.5 | 16 | [cheats/80537FB47433794B.txt](cheats/80537FB47433794B.txt) |
+| `E5F6265D8D486648` | 1.2.2 | 11 | [cheats/E5F6265D8D486648.txt](cheats/E5F6265D8D486648.txt) |
 | `03FE981064A8E44F` | ? | 13 | [cheats/03FE981064A8E44F.txt](cheats/03FE981064A8E44F.txt) |
-| `80537FB47433794B` | ? | 16 | [cheats/80537FB47433794B.txt](cheats/80537FB47433794B.txt) |
-| `E5F6265D8D486648` | ? | 11 | [cheats/E5F6265D8D486648.txt](cheats/E5F6265D8D486648.txt) |
 | `F381D8EDE77AE347` | ? | 18 | [cheats/F381D8EDE77AE347.txt](cheats/F381D8EDE77AE347.txt) |
 | `FFE6641915CD2F4C` | ? | 6 | [cheats/FFE6641915CD2F4C.txt](cheats/FFE6641915CD2F4C.txt) |
 
@@ -43,27 +43,7 @@
 
 </details>
 
-## 03FE981064A8E44F
-
-<details><summary>13 cheats</summary>
-
-- - Cuphead -
-- Moonjump
-- (ZL) Speed Up
-- Invincible after Hit
-- Inf. Health
-- Inf. EX
-- Inf. Special
-- Inf. Coins
-- Credits: crazy\_p
-- Default 60 FPS
-- 30 FPS
-- Inf. Health Unstable(Turn on ,get hit, and turn off after to reset health)
-- - Cuphead -
-
-</details>
-
-## 80537FB47433794B
+## 80537FB47433794B (v1.2.5)
 
 <details><summary>16 cheats</summary>
 
@@ -86,7 +66,7 @@
 
 </details>
 
-## E5F6265D8D486648
+## E5F6265D8D486648 (v1.2.2)
 
 <details><summary>11 cheats</summary>
 
@@ -101,6 +81,26 @@
 - P2 30 Coins Save File1
 - P1 Infinite HP
 - P1 30 Coins Save File1
+
+</details>
+
+## 03FE981064A8E44F
+
+<details><summary>13 cheats</summary>
+
+- - Cuphead -
+- Moonjump
+- (ZL) Speed Up
+- Invincible after Hit
+- Inf. Health
+- Inf. EX
+- Inf. Special
+- Inf. Coins
+- Credits: crazy\_p
+- Default 60 FPS
+- 30 FPS
+- Inf. Health Unstable(Turn on ,get hit, and turn off after to reset health)
+- - Cuphead -
 
 </details>
 

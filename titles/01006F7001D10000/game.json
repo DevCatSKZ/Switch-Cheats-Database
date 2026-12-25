@@ -98,31 +98,8 @@
    ]
   },
   {
-   "id": "BEF7BD1A79121305",
-   "version": null,
-   "cheats": 15,
-   "credits": null,
-   "names": [
-    "99999 coins",
-    "Have Elixir",
-    "Have Anti Affliction Potion",
-    "Have All Characters",
-    "Have All Bracelets",
-    "Have All Armors",
-    "Have All Shields",
-    "Have All Weapons",
-    "Have All Boots",
-    "Fireball 255",
-    "Boomerang 255",
-    "Tornado 255",
-    "Lightning 255",
-    "Bomb 255",
-    "Have All Talisman"
-   ]
-  },
-  {
    "id": "FF7BE16D88B0C439",
-   "version": null,
+   "version": "1.0.4",
    "cheats": 29,
    "credits": null,
    "names": [
@@ -155,6 +132,29 @@
     "Have Elixir",
     "Have All Bracelets",
     "Have All Boots"
+   ]
+  },
+  {
+   "id": "BEF7BD1A79121305",
+   "version": null,
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "99999 coins",
+    "Have Elixir",
+    "Have Anti Affliction Potion",
+    "Have All Characters",
+    "Have All Bracelets",
+    "Have All Armors",
+    "Have All Shields",
+    "Have All Weapons",
+    "Have All Boots",
+    "Fireball 255",
+    "Boomerang 255",
+    "Tornado 255",
+    "Lightning 255",
+    "Bomb 255",
+    "Have All Talisman"
    ]
   }
  ]

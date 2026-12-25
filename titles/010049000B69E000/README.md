@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2580871E693BF04D` | ? | 1 | [cheats/2580871E693BF04D.txt](cheats/2580871E693BF04D.txt) |
+| `2580871E693BF04D` | 1.0.2 | 1 | [cheats/2580871E693BF04D.txt](cheats/2580871E693BF04D.txt) |
 | `6B058D50FDCEDB4A` | ? | 5 | [cheats/6B058D50FDCEDB4A.txt](cheats/6B058D50FDCEDB4A.txt) |
 
 [← All games](../../README.md)
 
-## 2580871E693BF04D
+## 2580871E693BF04D (v1.0.2)
 
 <details><summary>1 cheats</summary>
 

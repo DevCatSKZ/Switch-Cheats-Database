@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `2EF3BB19EAC3B0A5` | 1.5.0 | 48 | [cheats/2EF3BB19EAC3B0A5.txt](cheats/2EF3BB19EAC3B0A5.txt) |
-| `BA5C311BACCD1480` | 1.0.3 | 20 | [cheats/BA5C311BACCD1480.txt](cheats/BA5C311BACCD1480.txt) |
+| `BA5C311BACCD1480` | 1.0.4 | 20 | [cheats/BA5C311BACCD1480.txt](cheats/BA5C311BACCD1480.txt) |
 | `FE3816FA8946E340` | 1.0.3 | 37 | [cheats/FE3816FA8946E340.txt](cheats/FE3816FA8946E340.txt) |
 | `06655D5993305594` | ? | 29 | [cheats/06655D5993305594.txt](cheats/06655D5993305594.txt) |
 | `1920A1B914B34F39` | ? | 16 | [cheats/1920A1B914B34F39.txt](cheats/1920A1B914B34F39.txt) |
@@ -70,7 +70,7 @@
 
 </details>
 
-## BA5C311BACCD1480 (v1.0.3)
+## BA5C311BACCD1480 (v1.0.4)
 
 <details><summary>20 cheats</summary>
 

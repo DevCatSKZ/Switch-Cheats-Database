@@ -7,7 +7,7 @@
 | `C2742236EC0D8096` | 1.308 | 19 | [cheats/C2742236EC0D8096.txt](cheats/C2742236EC0D8096.txt) |
 | `AB2259988E930C92` | 1.301 | 5 | [cheats/AB2259988E930C92.txt](cheats/AB2259988E930C92.txt) |
 | `3A2DAA0C8467A230` | 1.260 | 17 | [cheats/3A2DAA0C8467A230.txt](cheats/3A2DAA0C8467A230.txt) |
-| `CDED9F20A070657C` | 1.260 | 20 | [cheats/CDED9F20A070657C.txt](cheats/CDED9F20A070657C.txt) |
+| `CDED9F20A070657C` | 1.251 | 20 | [cheats/CDED9F20A070657C.txt](cheats/CDED9F20A070657C.txt) |
 
 [← All games](../../README.md)
 
@@ -73,7 +73,7 @@
 
 </details>
 
-## CDED9F20A070657C (v1.260)
+## CDED9F20A070657C (v1.251)
 
 Credits: Ball x Pit v1.251 
 

@@ -6,22 +6,8 @@
  "regions": "US",
  "builds": [
   {
-   "id": "7C9C04E77258FA47",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "One Hit Kill",
-    "Inf HP",
-    "Inf Lives",
-    "Time 999",
-    "No Down",
-    "Moon Jump (Hold R)"
-   ]
-  },
-  {
    "id": "A84D1538FBFCB546",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 8,
    "credits": null,
    "names": [
@@ -33,6 +19,20 @@
     "Time 999",
     "Moon Jump (Hold R)",
     "No Down"
+   ]
+  },
+  {
+   "id": "7C9C04E77258FA47",
+   "version": null,
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "One Hit Kill",
+    "Inf HP",
+    "Inf Lives",
+    "Time 999",
+    "No Down",
+    "Moon Jump (Hold R)"
    ]
   }
  ]

@@ -52,6 +52,28 @@
    ]
   },
   {
+   "id": "4E1A22C61868D4C0",
+   "version": "1.7.1",
+   "cheats": 14,
+   "credits": null,
+   "names": [
+    "inf. HP",
+    "Invincible",
+    "Invinceble off",
+    "Inf. Full Stomach",
+    "Inf. Stamina",
+    "Inf. Item",
+    "Speed Up(Push ZL:OFF L+R:v1 L+ZL:v2)",
+    "Moon Jump(R+B)",
+    "Ranaruuta Morning(+button + LEFT)",
+    "Ranaruuta Night(+button + RIGHT)",
+    "Heart 99,999",
+    "Medal 99,999",
+    "hit range 30x",
+    "Walk Through Wall (OFF:R3+LEFT Button ON:R3+RIGHT Button)"
+   ]
+  },
+  {
    "id": "F847DF7905274EF5",
    "version": "1.7.0",
    "cheats": 5,
@@ -114,28 +136,6 @@
     "Inf. gem",
     "Inf Cions",
     "Inf. tp"
-   ]
-  },
-  {
-   "id": "4E1A22C61868D4C0",
-   "version": null,
-   "cheats": 14,
-   "credits": null,
-   "names": [
-    "inf. HP",
-    "Invincible",
-    "Invinceble off",
-    "Inf. Full Stomach",
-    "Inf. Stamina",
-    "Inf. Item",
-    "Speed Up(Push ZL:OFF L+R:v1 L+ZL:v2)",
-    "Moon Jump(R+B)",
-    "Ranaruuta Morning(+button + LEFT)",
-    "Ranaruuta Night(+button + RIGHT)",
-    "Heart 99,999",
-    "Medal 99,999",
-    "hit range 30x",
-    "Walk Through Wall (OFF:R3+LEFT Button ON:R3+RIGHT Button)"
    ]
   },
   {

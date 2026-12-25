@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `99F9D4269E90B84E` | ? | 2 | [cheats/99F9D4269E90B84E.txt](cheats/99F9D4269E90B84E.txt) |
+| `99F9D4269E90B84E` | 1.0.6.1 | 2 | [cheats/99F9D4269E90B84E.txt](cheats/99F9D4269E90B84E.txt) |
 | `BD98F25704EC9447` | ? | 9 | [cheats/BD98F25704EC9447.txt](cheats/BD98F25704EC9447.txt) |
 
 [← All games](../../README.md)
 
-## 99F9D4269E90B84E
+## 99F9D4269E90B84E (v1.0.6.1)
 
 <details><summary>2 cheats</summary>
 

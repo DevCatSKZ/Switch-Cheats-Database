@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `4A1B406278346C2B` | 1.0.8 | 14 | [cheats/4A1B406278346C2B.txt](cheats/4A1B406278346C2B.txt) |
-| `4F49BD851B16182C` | ? | 2 | [cheats/4F49BD851B16182C.txt](cheats/4F49BD851B16182C.txt) |
-| `BF8FD76564319AB3` | ? | 2 | [cheats/BF8FD76564319AB3.txt](cheats/BF8FD76564319AB3.txt) |
+| `BF8FD76564319AB3` | 1.0.7 | 2 | [cheats/BF8FD76564319AB3.txt](cheats/BF8FD76564319AB3.txt) |
+| `4F49BD851B16182C` | 1.0.1 | 2 | [cheats/4F49BD851B16182C.txt](cheats/4F49BD851B16182C.txt) |
 
 [← All games](../../README.md)
 
@@ -33,7 +33,7 @@ Credits: WindmillMirage2019
 
 </details>
 
-## 4F49BD851B16182C
+## BF8FD76564319AB3 (v1.0.7)
 
 <details><summary>2 cheats</summary>
 
@@ -42,7 +42,7 @@ Credits: WindmillMirage2019
 
 </details>
 
-## BF8FD76564319AB3
+## 4F49BD851B16182C (v1.0.1)
 
 <details><summary>2 cheats</summary>
 

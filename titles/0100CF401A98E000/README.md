@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `0C96F996FDE48DA8` | 1.0.876634 | 25 | [cheats/0C96F996FDE48DA8.txt](cheats/0C96F996FDE48DA8.txt) |
-| `9EB32F76831B73F3` | 1.0.876634 | 30 | [cheats/9EB32F76831B73F3.txt](cheats/9EB32F76831B73F3.txt) |
+| `9EB32F76831B73F3` | 1.0.867143 | 30 | [cheats/9EB32F76831B73F3.txt](cheats/9EB32F76831B73F3.txt) |
 
 [← All games](../../README.md)
 
@@ -43,7 +43,7 @@ Credits: Contra: Operation Galuga 1.0.876634 TID: 0100CF401A98E000 BID: 0C96F996
 
 </details>
 
-## 9EB32F76831B73F3 (v1.0.876634)
+## 9EB32F76831B73F3 (v1.0.867143)
 
 Credits: KDx
 

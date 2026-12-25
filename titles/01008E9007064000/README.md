@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `28E19D6F448E5046` | 1.5.6 | 6 | [cheats/28E19D6F448E5046.txt](cheats/28E19D6F448E5046.txt) |
+| `6D89B45F36F95A4D` | 1.5.5 | 1 | [cheats/6D89B45F36F95A4D.txt](cheats/6D89B45F36F95A4D.txt) |
 | `478010AD3501A94B` | ? | 6 | [cheats/478010AD3501A94B.txt](cheats/478010AD3501A94B.txt) |
 | `60550640FC4F7C4D` | ? | 5 | [cheats/60550640FC4F7C4D.txt](cheats/60550640FC4F7C4D.txt) |
-| `6D89B45F36F95A4D` | ? | 1 | [cheats/6D89B45F36F95A4D.txt](cheats/6D89B45F36F95A4D.txt) |
 | `A07AEF606B787740` | ? | 5 | [cheats/A07AEF606B787740.txt](cheats/A07AEF606B787740.txt) |
 
 [← All games](../../README.md)
@@ -24,6 +24,14 @@ Credits: Eiffel2018
 - Invincible w/o One hit kill
 - Max Money
 - 999 items
+
+</details>
+
+## 6D89B45F36F95A4D (v1.5.5)
+
+<details><summary>1 cheats</summary>
+
+- Money 9.999.999
 
 </details>
 
@@ -53,14 +61,6 @@ Credits: tuatusmx
 - 16x Explore Points
 - 16x EXP
 - 16x Job/School Points
-
-</details>
-
-## 6D89B45F36F95A4D
-
-<details><summary>1 cheats</summary>
-
-- Money 9.999.999
 
 </details>
 

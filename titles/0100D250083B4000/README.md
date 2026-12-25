@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `56E611CAC30AED49` | 1.2.0 | 10 | [cheats/56E611CAC30AED49.txt](cheats/56E611CAC30AED49.txt) |
+| `ECF47ADE11877035` | 1.0.3 | 12 | [cheats/ECF47ADE11877035.txt](cheats/ECF47ADE11877035.txt) |
 | `51156CAC4DD69C27` | ? | 9 | [cheats/51156CAC4DD69C27.txt](cheats/51156CAC4DD69C27.txt) |
-| `ECF47ADE11877035` | ? | 12 | [cheats/ECF47ADE11877035.txt](cheats/ECF47ADE11877035.txt) |
 
 [← All games](../../README.md)
 
@@ -27,23 +27,7 @@
 
 </details>
 
-## 51156CAC4DD69C27
-
-<details><summary>9 cheats</summary>
-
-- Moon Jump
-- Inf HP
-- Inf Stamina
-- Inf Focus
-- Inf Salt & Gold
-- Invincible
-- Status Max
-- Salt Max
-- Gold Max
-
-</details>
-
-## ECF47ADE11877035
+## ECF47ADE11877035 (v1.0.3)
 
 <details><summary>12 cheats</summary>
 
@@ -59,5 +43,21 @@
 - 消费类道具使用不减//Inf Use Item
 - 技能宝珠使用不减//Inf Skill Orb
 - 按住B键飘浮//Hold B Floating
+
+</details>
+
+## 51156CAC4DD69C27
+
+<details><summary>9 cheats</summary>
+
+- Moon Jump
+- Inf HP
+- Inf Stamina
+- Inf Focus
+- Inf Salt & Gold
+- Invincible
+- Status Max
+- Salt Max
+- Gold Max
 
 </details>

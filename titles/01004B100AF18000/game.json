@@ -6,19 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "18B01C2123631637",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "99999 Mana",
-    "Max HL",
-    "999999 Money"
-   ]
-  },
-  {
    "id": "81F7AB934AD9A6DC",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 23,
    "credits": null,
    "names": [
@@ -45,6 +34,17 @@
     "980000 HP for Prize in Netherworld Hospital",
     "490000 SP for Prize in Netherworld Hospital",
     "300 DEC. for Prize in Netherworld Hospital"
+   ]
+  },
+  {
+   "id": "18B01C2123631637",
+   "version": null,
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "99999 Mana",
+    "Max HL",
+    "999999 Money"
    ]
   },
   {

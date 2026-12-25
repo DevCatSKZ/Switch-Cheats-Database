@@ -6,33 +6,8 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "8B679E3F55BD9DE5",
-   "version": null,
-   "cheats": 17,
-   "credits": "IMnoob",
-   "names": [
-    "Grandia 1 money 9999",
-    "Justin HP 999",
-    "Justin SP 999",
-    "Justin Mace weapon EXP",
-    "SUE WIT 999",
-    "SUE SP 999",
-    "Justin WIT 999",
-    "SUE VIT 999",
-    "SUE Arrow weapon EXP",
-    "Sue Experience points 999999",
-    "SUE STR 999",
-    "Justin Experience points 999999",
-    "Justin STR 999",
-    "Justin Sword weapon exp",
-    "Justin VIT 999",
-    "Justin AGI 999",
-    "SUE HP 999"
-   ]
-  },
-  {
    "id": "CB4964F21CD34F6D",
-   "version": null,
+   "version": "1.01.19",
    "cheats": 57,
    "credits": "Snakes",
    "names": [
@@ -93,6 +68,31 @@
     "JUSTIN MAGIC LEVEL 99",
     "RAPP MAGIC LEVEL 99",
     "GADWIN EASY WEAPON LEVEL UP"
+   ]
+  },
+  {
+   "id": "8B679E3F55BD9DE5",
+   "version": "1.00.26",
+   "cheats": 17,
+   "credits": "IMnoob",
+   "names": [
+    "Grandia 1 money 9999",
+    "Justin HP 999",
+    "Justin SP 999",
+    "Justin Mace weapon EXP",
+    "SUE WIT 999",
+    "SUE SP 999",
+    "Justin WIT 999",
+    "SUE VIT 999",
+    "SUE Arrow weapon EXP",
+    "Sue Experience points 999999",
+    "SUE STR 999",
+    "Justin Experience points 999999",
+    "Justin STR 999",
+    "Justin Sword weapon exp",
+    "Justin VIT 999",
+    "Justin AGI 999",
+    "SUE HP 999"
    ]
   }
  ]

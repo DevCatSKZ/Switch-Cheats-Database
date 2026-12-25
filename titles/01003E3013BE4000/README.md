@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `CA594D5FA57F6C2C` | ? | 5 | [cheats/CA594D5FA57F6C2C.txt](cheats/CA594D5FA57F6C2C.txt) |
+| `CA594D5FA57F6C2C` | 1.0.2 | 5 | [cheats/CA594D5FA57F6C2C.txt](cheats/CA594D5FA57F6C2C.txt) |
 
 [← All games](../../README.md)
 
-## CA594D5FA57F6C2C
+## CA594D5FA57F6C2C (v1.0.2)
 
 <details><summary>5 cheats</summary>
 

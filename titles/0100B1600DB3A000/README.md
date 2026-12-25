@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `86892EF0ABDAAAA3` | ? | 1 | [cheats/86892EF0ABDAAAA3.txt](cheats/86892EF0ABDAAAA3.txt) |
+| `86892EF0ABDAAAA3` | 1.0.11 | 1 | [cheats/86892EF0ABDAAAA3.txt](cheats/86892EF0ABDAAAA3.txt) |
 
 [← All games](../../README.md)
 
-## 86892EF0ABDAAAA3
+## 86892EF0ABDAAAA3 (v1.0.11)
 
 <details><summary>1 cheats</summary>
 

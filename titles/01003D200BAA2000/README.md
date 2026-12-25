@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `3AB632DEE82D5944` | 1.0.2 | 15 | [cheats/3AB632DEE82D5944.txt](cheats/3AB632DEE82D5944.txt) |
-| `9DDA1EFEEF70DE46` | ? | 86 | [cheats/9DDA1EFEEF70DE46.txt](cheats/9DDA1EFEEF70DE46.txt) |
+| `9DDA1EFEEF70DE46` | 1.0.1 | 86 | [cheats/9DDA1EFEEF70DE46.txt](cheats/9DDA1EFEEF70DE46.txt) |
 
 [← All games](../../README.md)
 
@@ -31,7 +31,7 @@
 
 </details>
 
-## 9DDA1EFEEF70DE46
+## 9DDA1EFEEF70DE46 (v1.0.1)
 
 <details><summary>86 cheats</summary>
 

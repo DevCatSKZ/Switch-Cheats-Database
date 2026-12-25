@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `318F9F225A532857` | 1.2.0 | 3 | [cheats/318F9F225A532857.txt](cheats/318F9F225A532857.txt) |
-| `DA4276DF8ADE4EEC` | ? | 4 | [cheats/DA4276DF8ADE4EEC.txt](cheats/DA4276DF8ADE4EEC.txt) |
+| `DA4276DF8ADE4EEC` | 1.0.1 | 4 | [cheats/DA4276DF8ADE4EEC.txt](cheats/DA4276DF8ADE4EEC.txt) |
 
 [← All games](../../README.md)
 
@@ -19,7 +19,7 @@
 
 </details>
 
-## DA4276DF8ADE4EEC
+## DA4276DF8ADE4EEC (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

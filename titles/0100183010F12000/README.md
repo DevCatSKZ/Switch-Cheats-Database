@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `1667568420912C73` | 1.08 | 146 | [cheats/1667568420912C73.txt](cheats/1667568420912C73.txt) |
+| `F5AE4F045DDA9E45` | 1.02 | 48 | [cheats/F5AE4F045DDA9E45.txt](cheats/F5AE4F045DDA9E45.txt) |
 | `ABBA41088700B6DE` | ? | 13 | [cheats/ABBA41088700B6DE.txt](cheats/ABBA41088700B6DE.txt) |
 | `D637D1DCFF836CB2` | ? | 10 | [cheats/D637D1DCFF836CB2.txt](cheats/D637D1DCFF836CB2.txt) |
 | `E33E6767E0D727FA` | ? | 25 | [cheats/E33E6767E0D727FA.txt](cheats/E33E6767E0D727FA.txt) |
-| `F5AE4F045DDA9E45` | ? | 48 | [cheats/F5AE4F045DDA9E45.txt](cheats/F5AE4F045DDA9E45.txt) |
 
 [← All games](../../README.md)
 
@@ -167,6 +167,61 @@ Credits: JUMP FORCE Deluxe Edition (US) v1.08(v458752) TID=0100183010F12000 BID=
 
 </details>
 
+## F5AE4F045DDA9E45 (v1.02)
+
+<details><summary>48 cheats</summary>
+
+- 999999 Money
+- My Character 9999999 EXP
+- All Characters 9999999 EXP
+- \> 999999 Money
+- \> No deduction for items
+- \> undo changes
+- \> Get first 3 random items after battles
+- \> undo changes
+- \> My Character inf. EXP
+- \* All Friend Heros 20 LV after battle
+- \* All Friend Heros 40 LV after battle
+- \* All Friend Heros 60 LV after battle
+- \* All Friend Heros 80 LV after battle
+- \* All Friend Heros 100 LV after battle
+- \> Inf HP (Hold R)
+- \> Inf Skill (Hold ZR)
+- \> Inf Movement (Hold ZR)
+- \> Inf Awakening (Hold ZR)
+- \> 1 Hit Kill (Press -)
+- \> Nude Mode (Press LEFT)
+- \> Nude Mode: In Battle (Press LEFT)
+- \> Size UP (Press UP)
+- \> Size UP: In Battle (Press UP)
+- \> Size Normal (Press DOWN)
+- \> Size Normal: In Battle (Press DOWN)
+- \> Big Boobs Mode (Press RIGHT)
+- \> Big Boobs Mode:In Battle (Press RIGHT)
+- \> Moon Jump
+- \> Speed Up
+- Speed Up
+- undo changes
+- No deduction for items
+- Get first 3 random items after battles
+- My Character inf. EXP
+- Inf HP (Hold R)
+- Inf Skill (Hold ZR)
+- Inf Movement (Hold ZR)
+- Inf Awakening (Hold ZR)
+- 1 Hit Kill (Press -)
+- Nude Mode (Press LEFT)
+- Nude Mode: In Battle (Press LEFT)
+- Size UP (Press UP)
+- Size UP: In Battle (Press UP)
+- Size Normal (Press DOWN)
+- Size Normal: In Battle (Press DOWN)
+- Big Boobs Mode (Press RIGHT)
+- Big Boobs Mode:In Battle (Press RIGHT)
+- Moon Jump
+
+</details>
+
 ## ABBA41088700B6DE
 
 Credits: ZiT
@@ -235,60 +290,5 @@ Credits: ZiT
 - Big Boobs Mode:In Battle (Press RIGHT)
 - Moon Jump
 - Speed Up
-
-</details>
-
-## F5AE4F045DDA9E45
-
-<details><summary>48 cheats</summary>
-
-- 999999 Money
-- My Character 9999999 EXP
-- All Characters 9999999 EXP
-- \> 999999 Money
-- \> No deduction for items
-- \> undo changes
-- \> Get first 3 random items after battles
-- \> undo changes
-- \> My Character inf. EXP
-- \* All Friend Heros 20 LV after battle
-- \* All Friend Heros 40 LV after battle
-- \* All Friend Heros 60 LV after battle
-- \* All Friend Heros 80 LV after battle
-- \* All Friend Heros 100 LV after battle
-- \> Inf HP (Hold R)
-- \> Inf Skill (Hold ZR)
-- \> Inf Movement (Hold ZR)
-- \> Inf Awakening (Hold ZR)
-- \> 1 Hit Kill (Press -)
-- \> Nude Mode (Press LEFT)
-- \> Nude Mode: In Battle (Press LEFT)
-- \> Size UP (Press UP)
-- \> Size UP: In Battle (Press UP)
-- \> Size Normal (Press DOWN)
-- \> Size Normal: In Battle (Press DOWN)
-- \> Big Boobs Mode (Press RIGHT)
-- \> Big Boobs Mode:In Battle (Press RIGHT)
-- \> Moon Jump
-- \> Speed Up
-- Speed Up
-- undo changes
-- No deduction for items
-- Get first 3 random items after battles
-- My Character inf. EXP
-- Inf HP (Hold R)
-- Inf Skill (Hold ZR)
-- Inf Movement (Hold ZR)
-- Inf Awakening (Hold ZR)
-- 1 Hit Kill (Press -)
-- Nude Mode (Press LEFT)
-- Nude Mode: In Battle (Press LEFT)
-- Size UP (Press UP)
-- Size UP: In Battle (Press UP)
-- Size Normal (Press DOWN)
-- Size Normal: In Battle (Press DOWN)
-- Big Boobs Mode (Press RIGHT)
-- Big Boobs Mode:In Battle (Press RIGHT)
-- Moon Jump
 
 </details>

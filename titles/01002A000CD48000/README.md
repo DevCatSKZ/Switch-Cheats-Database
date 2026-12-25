@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `061D2A06CD700785` | 1.1.0 | 65 | [cheats/061D2A06CD700785.txt](cheats/061D2A06CD700785.txt) |
+| `061D2A06CD700785` | ? | 65 | [cheats/061D2A06CD700785.txt](cheats/061D2A06CD700785.txt) |
 | `2A797A895C35383B` | ? | 19 | [cheats/2A797A895C35383B.txt](cheats/2A797A895C35383B.txt) |
 
 [← All games](../../README.md)
 
-## 061D2A06CD700785 (v1.1.0)
+## 061D2A06CD700785
 
 <details><summary>65 cheats</summary>
 

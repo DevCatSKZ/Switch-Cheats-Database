@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3AC8A3DB96D5D843` | ? | 3 | [cheats/3AC8A3DB96D5D843.txt](cheats/3AC8A3DB96D5D843.txt) |
+| `3AC8A3DB96D5D843` | 1.0.1 | 3 | [cheats/3AC8A3DB96D5D843.txt](cheats/3AC8A3DB96D5D843.txt) |
 
 [← All games](../../README.md)
 
-## 3AC8A3DB96D5D843
+## 3AC8A3DB96D5D843 (v1.0.1)
 
 <details><summary>3 cheats</summary>
 

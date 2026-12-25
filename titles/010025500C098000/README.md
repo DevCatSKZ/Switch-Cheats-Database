@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `261FA67F1C963A1C` | ? | 2 | [cheats/261FA67F1C963A1C.txt](cheats/261FA67F1C963A1C.txt) |
+| `261FA67F1C963A1C` | 1.0.4 | 2 | [cheats/261FA67F1C963A1C.txt](cheats/261FA67F1C963A1C.txt) |
 | `41C02541BC629910` | ? | 4 | [cheats/41C02541BC629910.txt](cheats/41C02541BC629910.txt) |
 
 [← All games](../../README.md)
 
-## 261FA67F1C963A1C
+## 261FA67F1C963A1C (v1.0.4)
 
 <details><summary>2 cheats</summary>
 

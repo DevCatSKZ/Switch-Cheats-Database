@@ -4,10 +4,23 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `A78D968009A9374C` | 1.0.2 | 6 | [cheats/A78D968009A9374C.txt](cheats/A78D968009A9374C.txt) |
 | `48FEAF16AFB29340` | ? | 16 | [cheats/48FEAF16AFB29340.txt](cheats/48FEAF16AFB29340.txt) |
-| `A78D968009A9374C` | ? | 6 | [cheats/A78D968009A9374C.txt](cheats/A78D968009A9374C.txt) |
 
 [← All games](../../README.md)
+
+## A78D968009A9374C (v1.0.2)
+
+<details><summary>6 cheats</summary>
+
+- Invulnerable ON
+- Invulnerable OFF
+- No need for keys
+- Boss gives 999 Unlock Gems
+- Crystals/Mana dont decrease
+- spend coins to have max
+
+</details>
 
 ## 48FEAF16AFB29340
 
@@ -29,18 +42,5 @@
 - Unlimited use of Bombs
 - Unlimited use of Boss Coins
 - Unlimited use of Final Coin
-
-</details>
-
-## A78D968009A9374C
-
-<details><summary>6 cheats</summary>
-
-- Invulnerable ON
-- Invulnerable OFF
-- No need for keys
-- Boss gives 999 Unlock Gems
-- Crystals/Mana dont decrease
-- spend coins to have max
 
 </details>

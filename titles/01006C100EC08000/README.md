@@ -4,18 +4,56 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `6E4F953FD94FA7BC` | 1.8.8.0 | 2 | [cheats/6E4F953FD94FA7BC.txt](cheats/6E4F953FD94FA7BC.txt) |
+| `919717F094B9C8CD` | 1.8.0.0 | 2 | [cheats/919717F094B9C8CD.txt](cheats/919717F094B9C8CD.txt) |
+| `5409DA6C4D569ECD` | 1.7.3.0 | 3 | [cheats/5409DA6C4D569ECD.txt](cheats/5409DA6C4D569ECD.txt) |
+| `FD6B97411349DDB3` | 1.4.3.0 | 3 | [cheats/FD6B97411349DDB3.txt](cheats/FD6B97411349DDB3.txt) |
 | `13F573E3017996E4` | 1.17.0.0 | 6 | [cheats/13F573E3017996E4.txt](cheats/13F573E3017996E4.txt) |
 | `4C96984B61A4D631` | ? | 1 | [cheats/4C96984B61A4D631.txt](cheats/4C96984B61A4D631.txt) |
 | `4E87C5792A7C8290` | ? | 1 | [cheats/4E87C5792A7C8290.txt](cheats/4E87C5792A7C8290.txt) |
-| `5409DA6C4D569ECD` | ? | 3 | [cheats/5409DA6C4D569ECD.txt](cheats/5409DA6C4D569ECD.txt) |
 | `5EE3F44479A972EA` | ? | 5 | [cheats/5EE3F44479A972EA.txt](cheats/5EE3F44479A972EA.txt) |
-| `6E4F953FD94FA7BC` | ? | 2 | [cheats/6E4F953FD94FA7BC.txt](cheats/6E4F953FD94FA7BC.txt) |
-| `919717F094B9C8CD` | ? | 2 | [cheats/919717F094B9C8CD.txt](cheats/919717F094B9C8CD.txt) |
 | `B0EFB225275BA084` | ? | 1 | [cheats/B0EFB225275BA084.txt](cheats/B0EFB225275BA084.txt) |
 | `C0D8B6C79FF73399` | ? | 4 | [cheats/C0D8B6C79FF73399.txt](cheats/C0D8B6C79FF73399.txt) |
-| `FD6B97411349DDB3` | ? | 3 | [cheats/FD6B97411349DDB3.txt](cheats/FD6B97411349DDB3.txt) |
 
 [← All games](../../README.md)
+
+## 6E4F953FD94FA7BC (v1.8.8.0)
+
+<details><summary>2 cheats</summary>
+
+- Inf arrow
+- Inf Emerald
+
+</details>
+
+## 919717F094B9C8CD (v1.8.0.0)
+
+<details><summary>2 cheats</summary>
+
+- stealth 1p
+- \*arrows 88 Jericoss
+
+</details>
+
+## 5409DA6C4D569ECD (v1.7.3.0)
+
+<details><summary>3 cheats</summary>
+
+- arrow 90
+- soul 300
+- soul300
+
+</details>
+
+## FD6B97411349DDB3 (v1.4.3.0)
+
+<details><summary>3 cheats</summary>
+
+- arrow 80
+- \*Inf Money 88888 Jericoss
+- soul 300
+
+</details>
 
 ## 13F573E3017996E4 (v1.17.0.0)
 
@@ -46,16 +84,6 @@
 
 </details>
 
-## 5409DA6C4D569ECD
-
-<details><summary>3 cheats</summary>
-
-- arrow 90
-- soul 300
-- soul300
-
-</details>
-
 ## 5EE3F44479A972EA
 
 <details><summary>5 cheats</summary>
@@ -65,24 +93,6 @@
 - Inf Emerald
 - Inf Gold
 - Lv 2683
-
-</details>
-
-## 6E4F953FD94FA7BC
-
-<details><summary>2 cheats</summary>
-
-- Inf arrow
-- Inf Emerald
-
-</details>
-
-## 919717F094B9C8CD
-
-<details><summary>2 cheats</summary>
-
-- stealth 1p
-- \*arrows 88 Jericoss
 
 </details>
 
@@ -102,15 +112,5 @@
 - Infinite Gold (deactivate when entering a stage)
 - Infinite Arrows
 - Infinite Arrows 999
-
-</details>
-
-## FD6B97411349DDB3
-
-<details><summary>3 cheats</summary>
-
-- arrow 80
-- \*Inf Money 88888 Jericoss
-- soul 300
 
 </details>

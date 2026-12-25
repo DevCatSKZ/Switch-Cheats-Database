@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `8AEBD36F3700963B` | ? | 3 | [cheats/8AEBD36F3700963B.txt](cheats/8AEBD36F3700963B.txt) |
+| `8AEBD36F3700963B` | 1.2.2 | 3 | [cheats/8AEBD36F3700963B.txt](cheats/8AEBD36F3700963B.txt) |
 
 [← All games](../../README.md)
 
-## 8AEBD36F3700963B
+## 8AEBD36F3700963B (v1.2.2)
 
 <details><summary>3 cheats</summary>
 

@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0B3AC195C9F27084` | ? | 19 | [cheats/0B3AC195C9F27084.txt](cheats/0B3AC195C9F27084.txt) |
+| `0B3AC195C9F27084` | 1.0.2 | 19 | [cheats/0B3AC195C9F27084.txt](cheats/0B3AC195C9F27084.txt) |
 | `AFBCB88282102D05` | ? | 42 | [cheats/AFBCB88282102D05.txt](cheats/AFBCB88282102D05.txt) |
 | `B3557F8129024C70` | ? | 34 | [cheats/B3557F8129024C70.txt](cheats/B3557F8129024C70.txt) |
 
 [← All games](../../README.md)
 
-## 0B3AC195C9F27084
+## 0B3AC195C9F27084 (v1.0.2)
 
 <details><summary>19 cheats</summary>
 

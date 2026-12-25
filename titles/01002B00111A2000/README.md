@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C3CF52BF2B05D731` | 1.3.0 | 169 | [cheats/C3CF52BF2B05D731.txt](cheats/C3CF52BF2B05D731.txt) |
-| `0496D4B4C6AE1CF4` | ? | 9 | [cheats/0496D4B4C6AE1CF4.txt](cheats/0496D4B4C6AE1CF4.txt) |
+| `908CD685037018E9` | 1.2.0 | 15 | [cheats/908CD685037018E9.txt](cheats/908CD685037018E9.txt) |
+| `0496D4B4C6AE1CF4` | 1.1.0 | 9 | [cheats/0496D4B4C6AE1CF4.txt](cheats/0496D4B4C6AE1CF4.txt) |
+| `5A982FA25220E4DF` | 1.0.1 | 180 | [cheats/5A982FA25220E4DF.txt](cheats/5A982FA25220E4DF.txt) |
 | `3A2D1227979971E5` | ? | 2 | [cheats/3A2D1227979971E5.txt](cheats/3A2D1227979971E5.txt) |
-| `5A982FA25220E4DF` | ? | 180 | [cheats/5A982FA25220E4DF.txt](cheats/5A982FA25220E4DF.txt) |
-| `908CD685037018E9` | ? | 15 | [cheats/908CD685037018E9.txt](cheats/908CD685037018E9.txt) |
 | `935EBE83C4A06583` | ? | 86 | [cheats/935EBE83C4A06583.txt](cheats/935EBE83C4A06583.txt) |
 
 [← All games](../../README.md)
@@ -189,7 +189,29 @@
 
 </details>
 
-## 0496D4B4C6AE1CF4
+## 908CD685037018E9 (v1.2.0)
+
+<details><summary>15 cheats</summary>
+
+- Max Rupees @TheTwilightZone
+- Store Stocks x100 @TheTwilightZone
+- Infinite Flame Rod @TheTwilightZone
+- Infinite Blizzard Rod @TheTwilightZone
+- Infinite Thunder Rod @TheTwilightZone
+- Infinite Apples @TheTwilightZone
+- Instant Rune Charge @TheTwilightZone
+- Impa 7 Shadows @TheTwilightZone
+- Special Power Maximum @TheTwilightZone
+- 1p normal speed
+- 1p 2x speed
+- 1p 3x speed
+- 1p inf heath
+- 1p attack up 31x
+- 1p hit range 31x
+
+</details>
+
+## 0496D4B4C6AE1CF4 (v1.1.0)
 
 <details><summary>9 cheats</summary>
 
@@ -205,16 +227,7 @@
 
 </details>
 
-## 3A2D1227979971E5
-
-<details><summary>2 cheats</summary>
-
-- 1p inf heath
-- infinite money
-
-</details>
-
-## 5A982FA25220E4DF
+## 5A982FA25220E4DF (v1.0.1)
 
 <details><summary>180 cheats</summary>
 
@@ -401,25 +414,12 @@
 
 </details>
 
-## 908CD685037018E9
+## 3A2D1227979971E5
 
-<details><summary>15 cheats</summary>
+<details><summary>2 cheats</summary>
 
-- Max Rupees @TheTwilightZone
-- Store Stocks x100 @TheTwilightZone
-- Infinite Flame Rod @TheTwilightZone
-- Infinite Blizzard Rod @TheTwilightZone
-- Infinite Thunder Rod @TheTwilightZone
-- Infinite Apples @TheTwilightZone
-- Instant Rune Charge @TheTwilightZone
-- Impa 7 Shadows @TheTwilightZone
-- Special Power Maximum @TheTwilightZone
-- 1p normal speed
-- 1p 2x speed
-- 1p 3x speed
 - 1p inf heath
-- 1p attack up 31x
-- 1p hit range 31x
+- infinite money
 
 </details>
 

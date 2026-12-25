@@ -6,22 +6,22 @@
  "regions": "US",
  "builds": [
   {
+   "id": "9CA62CC01A646921",
+   "version": "1.0.1",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "9999999 R Coins",
+    "9999999 R Coins"
+   ]
+  },
+  {
    "id": "158AF044F62A4AA2",
    "version": null,
    "cheats": 1,
    "credits": null,
    "names": [
     "9999 R Coins"
-   ]
-  },
-  {
-   "id": "9CA62CC01A646921",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "9999999 R Coins",
-    "9999999 R Coins"
    ]
   }
  ]

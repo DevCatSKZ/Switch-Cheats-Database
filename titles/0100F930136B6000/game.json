@@ -6,47 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "225EA8C428EF4C9D",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "1p invicible no get tens on",
-    "1p invicible no get tens off"
-   ]
-  },
-  {
-   "id": "41B6418E96424D37",
-   "version": null,
-   "cheats": 9,
-   "credits": null,
-   "names": [
-    "1) Infinite Lives - ON",
-    "1) Infinite Lives - OFF",
-    "2) Instant Beam Charge - ON",
-    "2) Instant Beam Charge - OFF",
-    "3) Infinite DOSE - ON",
-    "3) Infinite DOSE - OFF",
-    "4) R-coins:999999 (Left Stick Pressed)",
-    "5) S:999999 E:999999 B:999999",
-    "6) Invincible (ZR Pressed)"
-   ]
-  },
-  {
-   "id": "489DCE236CC2CA95",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "1p invicible",
-    "Ships",
-    "Score 10M",
-    "Wave Cannon Ready"
-   ]
-  },
-  {
    "id": "5D3EEE4C03B390A7",
-   "version": null,
+   "version": "1.0.6",
    "cheats": 11,
    "credits": null,
    "names": [
@@ -64,8 +25,35 @@
    ]
   },
   {
+   "id": "41B6418E96424D37",
+   "version": "1.0.5",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "1) Infinite Lives - ON",
+    "1) Infinite Lives - OFF",
+    "2) Instant Beam Charge - ON",
+    "2) Instant Beam Charge - OFF",
+    "3) Infinite DOSE - ON",
+    "3) Infinite DOSE - OFF",
+    "4) R-coins:999999 (Left Stick Pressed)",
+    "5) S:999999 E:999999 B:999999",
+    "6) Invincible (ZR Pressed)"
+   ]
+  },
+  {
+   "id": "225EA8C428EF4C9D",
+   "version": "1.0.4",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "1p invicible no get tens on",
+    "1p invicible no get tens off"
+   ]
+  },
+  {
    "id": "5EEFE50943FC63F3",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 5,
    "credits": null,
    "names": [
@@ -74,6 +62,18 @@
     "Y Charged Attack",
     "Infinite Full Dose after gain",
     "100000 S E B Points"
+   ]
+  },
+  {
+   "id": "489DCE236CC2CA95",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "1p invicible",
+    "Ships",
+    "Score 10M",
+    "Wave Cannon Ready"
    ]
   },
   {

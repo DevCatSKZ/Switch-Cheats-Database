@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `810604CB1D5B9DE9` | ? | 7 | [cheats/810604CB1D5B9DE9.txt](cheats/810604CB1D5B9DE9.txt) |
+| `810604CB1D5B9DE9` | 1.0.1 | 7 | [cheats/810604CB1D5B9DE9.txt](cheats/810604CB1D5B9DE9.txt) |
 
 [← All games](../../README.md)
 
-## 810604CB1D5B9DE9
+## 810604CB1D5B9DE9 (v1.0.1)
 
 <details><summary>7 cheats</summary>
 

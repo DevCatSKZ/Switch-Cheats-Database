@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `D4A2E6CE65603944` | ? | 6 | [cheats/D4A2E6CE65603944.txt](cheats/D4A2E6CE65603944.txt) |
+| `D4A2E6CE65603944` | 1.1 | 6 | [cheats/D4A2E6CE65603944.txt](cheats/D4A2E6CE65603944.txt) |
 
 [← All games](../../README.md)
 
-## D4A2E6CE65603944
+## D4A2E6CE65603944 (v1.1)
 
 <details><summary>6 cheats</summary>
 

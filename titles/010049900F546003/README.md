@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `15FDED0D90EF5D72` | ? | 40 | [cheats/15FDED0D90EF5D72.txt](cheats/15FDED0D90EF5D72.txt) |
+| `15FDED0D90EF5D72` | 1.0.1 | 40 | [cheats/15FDED0D90EF5D72.txt](cheats/15FDED0D90EF5D72.txt) |
+| `FF44F58218C6A6B2` | 1.0.1 | 14 | [cheats/FF44F58218C6A6B2.txt](cheats/FF44F58218C6A6B2.txt) |
 | `A638857E6DF584FF` | ? | 22 | [cheats/A638857E6DF584FF.txt](cheats/A638857E6DF584FF.txt) |
-| `FF44F58218C6A6B2` | ? | 14 | [cheats/FF44F58218C6A6B2.txt](cheats/FF44F58218C6A6B2.txt) |
 
 [← All games](../../README.md)
 
-## 15FDED0D90EF5D72
+## 15FDED0D90EF5D72 (v1.0.1)
 
 Credits: XRaze / https://www.youtube.com/channel/UCPdkpaGxpnng7ZEjfZajP-Q?view\_as=subscriber
 
@@ -59,6 +59,27 @@ Credits: XRaze / https://www.youtube.com/channel/UCPdkpaGxpnng7ZEjfZajP-Q?view\_
 
 </details>
 
+## FF44F58218C6A6B2 (v1.0.1)
+
+<details><summary>14 cheats</summary>
+
+- 99 1-up
+- 6 Life
+- Star
+- o Super Mario 64 Infinite Lives
+- o Super Mario 64 Infinite Health
+- o Super Mario 64 Infinite Coins
+- Super Mario Galaxy Infinite Star Bits
+- Super Mario Galaxy Infinite Star Bits (Observatory Grounds)
+- Galaxy Infinite Lives
+- Super Mario 64 No Hits
+- Super Mario 64 Inf Hat Time
+- Super Mario 64 Hat is FlyInvMet
+- Super Mario 64 Hat is FlyInv
+- Super Mario 64 Hat is Normal
+
+</details>
+
 ## A638857E6DF584FF
 
 <details><summary>22 cheats</summary>
@@ -85,26 +106,5 @@ Credits: XRaze / https://www.youtube.com/channel/UCPdkpaGxpnng7ZEjfZajP-Q?view\_
 - Invincible
 - Infinite Rainbow Mario
 - Spin Attack Even Before Obtaining Luma
-
-</details>
-
-## FF44F58218C6A6B2
-
-<details><summary>14 cheats</summary>
-
-- 99 1-up
-- 6 Life
-- Star
-- o Super Mario 64 Infinite Lives
-- o Super Mario 64 Infinite Health
-- o Super Mario 64 Infinite Coins
-- Super Mario Galaxy Infinite Star Bits
-- Super Mario Galaxy Infinite Star Bits (Observatory Grounds)
-- Galaxy Infinite Lives
-- Super Mario 64 No Hits
-- Super Mario 64 Inf Hat Time
-- Super Mario 64 Hat is FlyInvMet
-- Super Mario 64 Hat is FlyInv
-- Super Mario 64 Hat is Normal
 
 </details>

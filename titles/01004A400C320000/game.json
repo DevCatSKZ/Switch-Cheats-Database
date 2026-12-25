@@ -6,6 +6,16 @@
  "regions": "AU/EU/JP/KR/US",
  "builds": [
   {
+   "id": "D9C5D440EA56B37B",
+   "version": "1.0.3",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Energy unlimited",
+    "Add Energy with ZR"
+   ]
+  },
+  {
    "id": "1FA6EDE0487EDAFD",
    "version": null,
    "cheats": 3,
@@ -14,16 +24,6 @@
     "Moon Jump",
     "Inf HP",
     "Invincible"
-   ]
-  },
-  {
-   "id": "D9C5D440EA56B37B",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Energy unlimited",
-    "Add Energy with ZR"
    ]
   }
  ]

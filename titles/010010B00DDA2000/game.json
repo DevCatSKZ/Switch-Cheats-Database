@@ -102,23 +102,23 @@
    ]
   },
   {
-   "id": "AB09E78CDFEC6E08",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Lock Upgrade Points"
-   ]
-  },
-  {
    "id": "FF114A09D935BE7A",
-   "version": null,
+   "version": "1.0.2",
    "cheats": 3,
    "credits": null,
    "names": [
     "HP - Thanks to Gamerjin for the pointer",
     "Upgrade Points",
     "HP"
+   ]
+  },
+  {
+   "id": "AB09E78CDFEC6E08",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Lock Upgrade Points"
    ]
   }
  ]

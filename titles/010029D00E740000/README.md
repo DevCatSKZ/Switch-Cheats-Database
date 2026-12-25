@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `28B88C3BDF442EBB` | ? | 18 | [cheats/28B88C3BDF442EBB.txt](cheats/28B88C3BDF442EBB.txt) |
+| `28B88C3BDF442EBB` | 1.0.3 | 18 | [cheats/28B88C3BDF442EBB.txt](cheats/28B88C3BDF442EBB.txt) |
 | `9408AAA62605D822` | ? | 4 | [cheats/9408AAA62605D822.txt](cheats/9408AAA62605D822.txt) |
 
 [← All games](../../README.md)
 
-## 28B88C3BDF442EBB
+## 28B88C3BDF442EBB (v1.0.3)
 
 <details><summary>18 cheats</summary>
 

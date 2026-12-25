@@ -6,6 +6,48 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
+   "id": "6E4F953FD94FA7BC",
+   "version": "1.8.8.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "Inf arrow",
+    "Inf Emerald"
+   ]
+  },
+  {
+   "id": "919717F094B9C8CD",
+   "version": "1.8.0.0",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "stealth 1p",
+    "*arrows 88 Jericoss"
+   ]
+  },
+  {
+   "id": "5409DA6C4D569ECD",
+   "version": "1.7.3.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "arrow 90",
+    "soul 300",
+    "soul300"
+   ]
+  },
+  {
+   "id": "FD6B97411349DDB3",
+   "version": "1.4.3.0",
+   "cheats": 3,
+   "credits": null,
+   "names": [
+    "arrow 80",
+    "*Inf Money 88888 Jericoss",
+    "soul 300"
+   ]
+  },
+  {
    "id": "13F573E3017996E4",
    "version": "1.17.0.0",
    "cheats": 6,
@@ -38,17 +80,6 @@
    ]
   },
   {
-   "id": "5409DA6C4D569ECD",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "arrow 90",
-    "soul 300",
-    "soul300"
-   ]
-  },
-  {
    "id": "5EE3F44479A972EA",
    "version": null,
    "cheats": 5,
@@ -59,26 +90,6 @@
     "Inf Emerald",
     "Inf Gold",
     "Lv 2683"
-   ]
-  },
-  {
-   "id": "6E4F953FD94FA7BC",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "Inf arrow",
-    "Inf Emerald"
-   ]
-  },
-  {
-   "id": "919717F094B9C8CD",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "stealth 1p",
-    "*arrows 88 Jericoss"
    ]
   },
   {
@@ -100,17 +111,6 @@
     "Infinite Gold (deactivate when entering a stage)",
     "Infinite Arrows",
     "Infinite Arrows 999"
-   ]
-  },
-  {
-   "id": "FD6B97411349DDB3",
-   "version": null,
-   "cheats": 3,
-   "credits": null,
-   "names": [
-    "arrow 80",
-    "*Inf Money 88888 Jericoss",
-    "soul 300"
    ]
   }
  ]

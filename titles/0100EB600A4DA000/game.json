@@ -6,24 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "6000AF1CAD24F24B",
-   "version": null,
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "Inf Life",
-    "Invincible",
-    "Speed Up",
-    "Inf Item",
-    "Inf Magic",
-    "Rapid Fire",
-    "Super Beam",
-    "Moon Jump"
-   ]
-  },
-  {
    "id": "A67D7D431B0ABA41",
-   "version": null,
+   "version": "1.6.0.32",
    "cheats": 13,
    "credits": null,
    "names": [
@@ -38,6 +22,22 @@
     "Inf Magic",
     "Rapid Fire",
     "Speed Up",
+    "Super Beam",
+    "Moon Jump"
+   ]
+  },
+  {
+   "id": "6000AF1CAD24F24B",
+   "version": null,
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "Inf Life",
+    "Invincible",
+    "Speed Up",
+    "Inf Item",
+    "Inf Magic",
+    "Rapid Fire",
     "Super Beam",
     "Moon Jump"
    ]

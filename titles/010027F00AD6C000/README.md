@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `0BF05F210BFF73EF` | ? | 2 | [cheats/0BF05F210BFF73EF.txt](cheats/0BF05F210BFF73EF.txt) |
+| `0BF05F210BFF73EF` | 1.40 | 2 | [cheats/0BF05F210BFF73EF.txt](cheats/0BF05F210BFF73EF.txt) |
 | `241E280992C82E65` | ? | 3 | [cheats/241E280992C82E65.txt](cheats/241E280992C82E65.txt) |
 
 [← All games](../../README.md)
 
-## 0BF05F210BFF73EF
+## 0BF05F210BFF73EF (v1.40)
 
 <details><summary>2 cheats</summary>
 

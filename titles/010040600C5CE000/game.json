@@ -6,21 +6,21 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "07B0A65F53280FC8",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Ticket 999x"
-   ]
-  },
-  {
    "id": "3F63328F03AAF417",
-   "version": null,
+   "version": "2.1.0",
    "cheats": 1,
    "credits": null,
    "names": [
     "999 Tickets"
+   ]
+  },
+  {
+   "id": "07B0A65F53280FC8",
+   "version": "2.0.0",
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Ticket 999x"
    ]
   }
  ]

@@ -4,38 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `64000C752A890EFB` | ? | 16 | [cheats/64000C752A890EFB.txt](cheats/64000C752A890EFB.txt) |
-| `B21E3733E11D6FCF` | ? | 58 | [cheats/B21E3733E11D6FCF.txt](cheats/B21E3733E11D6FCF.txt) |
+| `B21E3733E11D6FCF` | 1.1.4 | 58 | [cheats/B21E3733E11D6FCF.txt](cheats/B21E3733E11D6FCF.txt) |
+| `64000C752A890EFB` | 1.0.1 | 16 | [cheats/64000C752A890EFB.txt](cheats/64000C752A890EFB.txt) |
 | `ED0D7ACE84EEC780` | ? | 15 | [cheats/ED0D7ACE84EEC780.txt](cheats/ED0D7ACE84EEC780.txt) |
 
 [← All games](../../README.md)
 
-## 64000C752A890EFB
-
-Credits: Linck51
-
-<details><summary>16 cheats</summary>
-
-- Mario Sunshine by Eiffel
-- \#1 99 Coins
-- \#2 99 Lifes
-- \#3 Inf. water tank
-- \#4 Inf. Energy
-- \#5 Inf. breathing under Water
-- \#6 Jetpack Mode (press Left + double X)
-- \#7 High Jump Mode (press Up + double X)
-- \#8 Speed Up Mode (press Right + double X)
-- \#9 Normal Mode (press Down + double X)
-- 8 Red Coins
-- 99 Sunshine
-- 999 Coins
-- 99 Blue Coins
-- Mario Sunshine
-- Mario Sunshine by Eiffel
-
-</details>
-
-## B21E3733E11D6FCF
+## B21E3733E11D6FCF (v1.1.4)
 
 Credits: donny djarum
 
@@ -99,6 +74,31 @@ Credits: donny djarum
 - \#11f Remove Map Wall Filter (not checked)
 - \#11g Remove Aftereffects (not checked)
 - \#11h Subtitles Never Enabled
+
+</details>
+
+## 64000C752A890EFB (v1.0.1)
+
+Credits: Linck51
+
+<details><summary>16 cheats</summary>
+
+- Mario Sunshine by Eiffel
+- \#1 99 Coins
+- \#2 99 Lifes
+- \#3 Inf. water tank
+- \#4 Inf. Energy
+- \#5 Inf. breathing under Water
+- \#6 Jetpack Mode (press Left + double X)
+- \#7 High Jump Mode (press Up + double X)
+- \#8 Speed Up Mode (press Right + double X)
+- \#9 Normal Mode (press Down + double X)
+- 8 Red Coins
+- 99 Sunshine
+- 999 Coins
+- 99 Blue Coins
+- Mario Sunshine
+- Mario Sunshine by Eiffel
 
 </details>
 

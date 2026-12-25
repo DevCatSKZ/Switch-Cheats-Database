@@ -6,19 +6,17 @@
  "regions": "AU/EU/HK/JP/US",
  "builds": [
   {
-   "id": "30D27BD665AE7C4B",
-   "version": null,
-   "cheats": 3,
+   "id": "F76A59C9B9027B4F",
+   "version": "1.1.2",
+   "cheats": 1,
    "credits": null,
    "names": [
-    "B-point 999 999 999 @silien3",
-    "B-point 999 999 999 @silien3",
-    "B-point 999 999 999 @silien3"
+    "B-point 999 999 999 made by @silien3"
    ]
   },
   {
    "id": "ED3AB8349F24DD4A",
-   "version": null,
+   "version": "1.01.03",
    "cheats": 1,
    "credits": null,
    "names": [
@@ -26,12 +24,14 @@
    ]
   },
   {
-   "id": "F76A59C9B9027B4F",
-   "version": null,
-   "cheats": 1,
+   "id": "30D27BD665AE7C4B",
+   "version": "1.01.00",
+   "cheats": 3,
    "credits": null,
    "names": [
-    "B-point 999 999 999 made by @silien3"
+    "B-point 999 999 999 @silien3",
+    "B-point 999 999 999 @silien3",
+    "B-point 999 999 999 @silien3"
    ]
   }
  ]

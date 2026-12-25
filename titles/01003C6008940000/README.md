@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `C6A4443809D9FA0A` | 1.0.3 | 6 | [cheats/C6A4443809D9FA0A.txt](cheats/C6A4443809D9FA0A.txt) |
 | `5783A91C341B29E4` | ? | 6 | [cheats/5783A91C341B29E4.txt](cheats/5783A91C341B29E4.txt) |
-| `C6A4443809D9FA0A` | ? | 6 | [cheats/C6A4443809D9FA0A.txt](cheats/C6A4443809D9FA0A.txt) |
 
 [← All games](../../README.md)
 
-## 5783A91C341B29E4
+## C6A4443809D9FA0A (v1.0.3)
 
 <details><summary>6 cheats</summary>
 
@@ -22,7 +22,7 @@
 
 </details>
 
-## C6A4443809D9FA0A
+## 5783A91C341B29E4
 
 <details><summary>6 cheats</summary>
 

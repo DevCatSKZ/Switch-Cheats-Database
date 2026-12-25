@@ -6,20 +6,6 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
-   "id": "6481D646ECF808A4",
-   "version": "0.12",
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "coin 10k",
-    " 7 reroll",
-    " 10 level up",
-    "hp full",
-    "reroll 2",
-    "Off enable"
-   ]
-  },
-  {
    "id": "6F71B281E947A964",
    "version": "0.12",
    "cheats": 6,
@@ -30,6 +16,20 @@
     "hp full",
     "reroll 2",
     " have one upgrade left",
+    "Off enable"
+   ]
+  },
+  {
+   "id": "6481D646ECF808A4",
+   "version": "0.11",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "coin 10k",
+    " 7 reroll",
+    " 10 level up",
+    "hp full",
+    "reroll 2",
     "Off enable"
    ]
   }

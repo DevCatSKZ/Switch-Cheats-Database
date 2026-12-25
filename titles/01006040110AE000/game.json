@@ -7,7 +7,7 @@
  "builds": [
   {
    "id": "02BF2264596E6C42",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 4,
    "credits": null,
    "names": [
@@ -15,6 +15,18 @@
     "*Inf Supplies",
     "*Inf Sword",
     "*Inf faces"
+   ]
+  },
+  {
+   "id": "DD0B39252695D247",
+   "version": "1.0.2",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "gold",
+    "resource",
+    "army",
+    "happy"
    ]
   },
   {
@@ -27,18 +39,6 @@
     "*Inf Supplies",
     "*Inf Sword",
     "*Inf Faces"
-   ]
-  },
-  {
-   "id": "DD0B39252695D247",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "gold",
-    "resource",
-    "army",
-    "happy"
    ]
   }
  ]

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `77EC9787856BCB07` | ? | 6 | [cheats/77EC9787856BCB07.txt](cheats/77EC9787856BCB07.txt) |
+| `77EC9787856BCB07` | 1.0.1 | 6 | [cheats/77EC9787856BCB07.txt](cheats/77EC9787856BCB07.txt) |
 
 [← All games](../../README.md)
 
-## 77EC9787856BCB07
+## 77EC9787856BCB07 (v1.0.1)
 
 <details><summary>6 cheats</summary>
 

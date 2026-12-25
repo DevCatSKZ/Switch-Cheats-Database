@@ -16,8 +16,25 @@
    ]
   },
   {
+   "id": "EBD3EFB2950F5140",
+   "version": "1.0.2",
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "Default 30 FPS",
+    "Exp Rate (16x default)",
+    "Free using Summon Books",
+    "Max Money",
+    "Ignore level restrictions when Summon or Combine",
+    "Max items when receive",
+    "Max HP",
+    "Max MP"
+   ]
+  },
+  {
    "id": "0B3B0F3A81C13C41",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 17,
    "credits": null,
    "names": [
@@ -88,23 +105,6 @@
     "Ally 4 MP",
     "Wagtail Plume",
     "Ally 5 MP"
-   ]
-  },
-  {
-   "id": "EBD3EFB2950F5140",
-   "version": null,
-   "cheats": 9,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "Default 30 FPS",
-    "Exp Rate (16x default)",
-    "Free using Summon Books",
-    "Max Money",
-    "Ignore level restrictions when Summon or Combine",
-    "Max items when receive",
-    "Max HP",
-    "Max MP"
    ]
   }
  ]

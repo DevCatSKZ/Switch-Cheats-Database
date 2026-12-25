@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `FB971E69C5ED730B` | ? | 8 | [cheats/FB971E69C5ED730B.txt](cheats/FB971E69C5ED730B.txt) |
+| `FB971E69C5ED730B` | 1.0.1 | 8 | [cheats/FB971E69C5ED730B.txt](cheats/FB971E69C5ED730B.txt) |
 
 [← All games](../../README.md)
 
-## FB971E69C5ED730B
+## FB971E69C5ED730B (v1.0.1)
 
 <details><summary>8 cheats</summary>
 

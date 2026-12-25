@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2E428280DEC8B8AA` | ? | 2 | [cheats/2E428280DEC8B8AA.txt](cheats/2E428280DEC8B8AA.txt) |
+| `2E428280DEC8B8AA` | 1.3.0 | 2 | [cheats/2E428280DEC8B8AA.txt](cheats/2E428280DEC8B8AA.txt) |
 | `F0C1D849FF410C1D` | ? | 18 | [cheats/F0C1D849FF410C1D.txt](cheats/F0C1D849FF410C1D.txt) |
 
 [← All games](../../README.md)
 
-## 2E428280DEC8B8AA
+## 2E428280DEC8B8AA (v1.3.0)
 
 <details><summary>2 cheats</summary>
 

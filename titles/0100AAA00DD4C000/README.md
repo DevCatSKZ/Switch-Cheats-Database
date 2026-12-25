@@ -4,23 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `504D86D833937A40` | 1.0.6 | 6 | [cheats/504D86D833937A40.txt](cheats/504D86D833937A40.txt) |
 | `03DFFE48B573CA48` | ? | 4 | [cheats/03DFFE48B573CA48.txt](cheats/03DFFE48B573CA48.txt) |
-| `504D86D833937A40` | ? | 6 | [cheats/504D86D833937A40.txt](cheats/504D86D833937A40.txt) |
 
 [← All games](../../README.md)
 
-## 03DFFE48B573CA48
-
-<details><summary>4 cheats</summary>
-
-- Inf HP
-- Inf SP
-- Inf Stamina
-- Speed Up
-
-</details>
-
-## 504D86D833937A40
+## 504D86D833937A40 (v1.0.6)
 
 <details><summary>6 cheats</summary>
 
@@ -30,5 +19,16 @@
 - Health
 - Charge
 - Stamina
+
+</details>
+
+## 03DFFE48B573CA48
+
+<details><summary>4 cheats</summary>
+
+- Inf HP
+- Inf SP
+- Inf Stamina
+- Speed Up
 
 </details>

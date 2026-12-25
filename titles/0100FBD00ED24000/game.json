@@ -6,17 +6,8 @@
  "regions": "AU/EU/JP/US",
  "builds": [
   {
-   "id": "611F06C0EC29B743",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "Energy unlimited"
-   ]
-  },
-  {
    "id": "FE50C0F9760F4343",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 4,
    "credits": null,
    "names": [
@@ -24,6 +15,15 @@
     "Minus Set life to 10",
     "X down Energy at 100",
     "life at 10"
+   ]
+  },
+  {
+   "id": "611F06C0EC29B743",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "Energy unlimited"
    ]
   }
  ]

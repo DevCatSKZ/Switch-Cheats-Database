@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `E21EAE8CB8581043` | ? | 1 | [cheats/E21EAE8CB8581043.txt](cheats/E21EAE8CB8581043.txt) |
+| `E21EAE8CB8581043` | 1.0.6 | 1 | [cheats/E21EAE8CB8581043.txt](cheats/E21EAE8CB8581043.txt) |
 
 [← All games](../../README.md)
 
-## E21EAE8CB8581043
+## E21EAE8CB8581043 (v1.0.6)
 
 <details><summary>1 cheats</summary>
 

@@ -15,6 +15,18 @@
    ]
   },
   {
+   "id": "5B0505B54116E948",
+   "version": "1.2.0",
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "hit range Y attack 3x",
+    "hit kill",
+    "hit range 1p",
+    "hit range 1p"
+   ]
+  },
+  {
    "id": "4DBCE15EDEB87A4C",
    "version": null,
    "cheats": 3,
@@ -23,18 +35,6 @@
     "Inf HP",
     "Inf SP",
     "Inf Fire"
-   ]
-  },
-  {
-   "id": "5B0505B54116E948",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "hit range Y attack 3x",
-    "hit kill",
-    "hit range 1p",
-    "hit range 1p"
    ]
   }
  ]

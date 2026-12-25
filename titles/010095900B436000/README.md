@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `39FBFC95E715944A` | 1.0.3 | 4 | [cheats/39FBFC95E715944A.txt](cheats/39FBFC95E715944A.txt) |
-| `48E6DB6A91B59943` | ? | 4 | [cheats/48E6DB6A91B59943.txt](cheats/48E6DB6A91B59943.txt) |
+| `48E6DB6A91B59943` | 1.0.1 | 4 | [cheats/48E6DB6A91B59943.txt](cheats/48E6DB6A91B59943.txt) |
 | `B27A372645A23E48` | ? | 4 | [cheats/B27A372645A23E48.txt](cheats/B27A372645A23E48.txt) |
 
 [← All games](../../README.md)
@@ -21,7 +21,7 @@
 
 </details>
 
-## 48E6DB6A91B59943
+## 48E6DB6A91B59943 (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `DFB5E9BED275BC83` | ? | 1 | [cheats/DFB5E9BED275BC83.txt](cheats/DFB5E9BED275BC83.txt) |
+| `DFB5E9BED275BC83` | 1.0.1 | 1 | [cheats/DFB5E9BED275BC83.txt](cheats/DFB5E9BED275BC83.txt) |
 
 [← All games](../../README.md)
 
-## DFB5E9BED275BC83
+## DFB5E9BED275BC83 (v1.0.1)
 
 <details><summary>1 cheats</summary>
 

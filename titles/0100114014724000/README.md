@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `4620F3BB04D55348` | ? | 5 | [cheats/4620F3BB04D55348.txt](cheats/4620F3BB04D55348.txt) |
+| `4620F3BB04D55348` | 1.2.3 | 5 | [cheats/4620F3BB04D55348.txt](cheats/4620F3BB04D55348.txt) |
 
 [← All games](../../README.md)
 
-## 4620F3BB04D55348
+## 4620F3BB04D55348 (v1.2.3)
 
 <details><summary>5 cheats</summary>
 

@@ -4,19 +4,91 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `15FDED0D90EF5D72` | ? | 22 | [cheats/15FDED0D90EF5D72.txt](cheats/15FDED0D90EF5D72.txt) |
-| `1F1CB275438E7B0F` | ? | 19 | [cheats/1F1CB275438E7B0F.txt](cheats/1F1CB275438E7B0F.txt) |
-| `64000C752A890EFB` | ? | 15 | [cheats/64000C752A890EFB.txt](cheats/64000C752A890EFB.txt) |
-| `9D00360EA7CEAC4E` | ? | 51 | [cheats/9D00360EA7CEAC4E.txt](cheats/9D00360EA7CEAC4E.txt) |
+| `1F1CB275438E7B0F` | 1.1.4 | 19 | [cheats/1F1CB275438E7B0F.txt](cheats/1F1CB275438E7B0F.txt) |
+| `B21E3733E11D6FCF` | 1.1.4 | 39 | [cheats/B21E3733E11D6FCF.txt](cheats/B21E3733E11D6FCF.txt) |
+| `15FDED0D90EF5D72` | 1.0.1 | 22 | [cheats/15FDED0D90EF5D72.txt](cheats/15FDED0D90EF5D72.txt) |
+| `64000C752A890EFB` | 1.0.1 | 15 | [cheats/64000C752A890EFB.txt](cheats/64000C752A890EFB.txt) |
+| `9D00360EA7CEAC4E` | 1.0.1 | 51 | [cheats/9D00360EA7CEAC4E.txt](cheats/9D00360EA7CEAC4E.txt) |
+| `FF44F58218C6A6B2` | 1.0.1 | 9 | [cheats/FF44F58218C6A6B2.txt](cheats/FF44F58218C6A6B2.txt) |
 | `A638857E6DF584FF` | ? | 33 | [cheats/A638857E6DF584FF.txt](cheats/A638857E6DF584FF.txt) |
-| `B21E3733E11D6FCF` | ? | 39 | [cheats/B21E3733E11D6FCF.txt](cheats/B21E3733E11D6FCF.txt) |
 | `BDD6DC7DA7A69290` | ? | 3 | [cheats/BDD6DC7DA7A69290.txt](cheats/BDD6DC7DA7A69290.txt) |
 | `ED0D7ACE84EEC780` | ? | 5 | [cheats/ED0D7ACE84EEC780.txt](cheats/ED0D7ACE84EEC780.txt) |
-| `FF44F58218C6A6B2` | ? | 9 | [cheats/FF44F58218C6A6B2.txt](cheats/FF44F58218C6A6B2.txt) |
 
 [← All games](../../README.md)
 
-## 15FDED0D90EF5D72
+## 1F1CB275438E7B0F (v1.1.4)
+
+<details><summary>19 cheats</summary>
+
+- Power-Up Transformation Cycler
+- Max Star Bits (In Level) L+ZR
+- Max Star Bits (Observatory) L+R
+- Max Lives L+ZL
+- Inf Health L+Dpad UP
+- Inf Health Off R+Dpad Up
+- Enemies No Stun L+Dpad Down
+- Enemies No Stun Off R+Dpad Down
+- Inf Bee Flight L+Dpad Left
+- Inf Bee Flight Off R+Dpad Left
+- Inf Diving Air L+Dpad Right
+- Inf Diving Air Off R+Dpad Right
+- Max Star Bits (In Level)
+- Max Star Bits (Observatory)
+- Max Lives
+- Inf Health
+- Enemies No Stun Down
+- Inf Bee Flight
+- Inf Diving Air
+
+</details>
+
+## B21E3733E11D6FCF (v1.1.4)
+
+<details><summary>39 cheats</summary>
+
+- Mario Sunshine v1.1.1
+- \#1 99 Lifes
+- \#2 Inf. Health
+- \#2a Inf. breathing under Water
+- \#2b Invulnerable (not checked)
+- \#2c Almost Never Die (not checked)
+- \#2d Never Die on Rollercoaster
+- \#3 Inf. water tank
+- \#3a Infinite Sprinkling Time
+- \#3b Infinite Jetpack Hovering Time
+- \#4 Normal Nozzle (press Left)
+- \#4a Rocket Nozzle (press Up)
+- \#4b Turbo Nozzle (press Right)
+- \#4c Hover Nozzle (press Down)
+- \#5 Moon Jump (Hold A+B)
+- \#6 Easy 8 Red Coins
+- \#7a One Hit Kill Piranhabon (covered in goop)
+- \#7b One Hit Kill Shadow Mario
+- \#7c One Hit Kill Mecha Bowser
+- \#7d Always Win Against Il' Piantissimo (not checked)
+- \#8 Immune to Most Enemies
+- \#8a Immune to Small Goop
+- \#8b Immune to Bees
+- \#8c Immune to Cataquacks (not checked)
+- \#9 Goop Doesn't Cause Slip (not checked)
+- \#9a No Force Move (not checked)
+- \#9b Never Drown (may be not correct)
+- \#10a Sand Blocks Never Fall
+- \#10b Disable Subarea Warp (not checked)
+- \#10c Disable Bianco Hills Log Leaning (not checked)
+- \#10d Yoshi Platforms Never Despawn (not checked)
+- \#11a Remove Sky
+- \#11b Remove Underwater Filter
+- \#11c Remove Shadows
+- \#11d Remove Heatwave (not checked)
+- \#11e Remove Mirror Reflections (not checked)
+- \#11f Remove Map Wall Filter (not checked)
+- \#11g Remove Aftereffects (not checked)
+- \#11h Subtitles Never Enabled
+
+</details>
+
+## 15FDED0D90EF5D72 (v1.0.1)
 
 <details><summary>22 cheats</summary>
 
@@ -45,33 +117,7 @@
 
 </details>
 
-## 1F1CB275438E7B0F
-
-<details><summary>19 cheats</summary>
-
-- Power-Up Transformation Cycler
-- Max Star Bits (In Level) L+ZR
-- Max Star Bits (Observatory) L+R
-- Max Lives L+ZL
-- Inf Health L+Dpad UP
-- Inf Health Off R+Dpad Up
-- Enemies No Stun L+Dpad Down
-- Enemies No Stun Off R+Dpad Down
-- Inf Bee Flight L+Dpad Left
-- Inf Bee Flight Off R+Dpad Left
-- Inf Diving Air L+Dpad Right
-- Inf Diving Air Off R+Dpad Right
-- Max Star Bits (In Level)
-- Max Star Bits (Observatory)
-- Max Lives
-- Inf Health
-- Enemies No Stun Down
-- Inf Bee Flight
-- Inf Diving Air
-
-</details>
-
-## 64000C752A890EFB
+## 64000C752A890EFB (v1.0.1)
 
 <details><summary>15 cheats</summary>
 
@@ -93,7 +139,7 @@
 
 </details>
 
-## 9D00360EA7CEAC4E
+## 9D00360EA7CEAC4E (v1.0.1)
 
 <details><summary>51 cheats</summary>
 
@@ -151,6 +197,22 @@
 
 </details>
 
+## FF44F58218C6A6B2 (v1.0.1)
+
+<details><summary>9 cheats</summary>
+
+- 99 1-up
+- 6 Life
+- Star
+- o Super Mario 64 Infinite Lives
+- o Super Mario 64 Infinite Health
+- o Super Mario 64 Infinite Coins
+- Super Mario Galaxy Infinite Star Bits
+- Super Mario Galaxy Infinite Star Bits (Observatory Grounds)
+- Galaxy Infinite Lives
+
+</details>
+
 ## A638857E6DF584FF
 
 <details><summary>33 cheats</summary>
@@ -191,52 +253,6 @@
 
 </details>
 
-## B21E3733E11D6FCF
-
-<details><summary>39 cheats</summary>
-
-- Mario Sunshine v1.1.1
-- \#1 99 Lifes
-- \#2 Inf. Health
-- \#2a Inf. breathing under Water
-- \#2b Invulnerable (not checked)
-- \#2c Almost Never Die (not checked)
-- \#2d Never Die on Rollercoaster
-- \#3 Inf. water tank
-- \#3a Infinite Sprinkling Time
-- \#3b Infinite Jetpack Hovering Time
-- \#4 Normal Nozzle (press Left)
-- \#4a Rocket Nozzle (press Up)
-- \#4b Turbo Nozzle (press Right)
-- \#4c Hover Nozzle (press Down)
-- \#5 Moon Jump (Hold A+B)
-- \#6 Easy 8 Red Coins
-- \#7a One Hit Kill Piranhabon (covered in goop)
-- \#7b One Hit Kill Shadow Mario
-- \#7c One Hit Kill Mecha Bowser
-- \#7d Always Win Against Il' Piantissimo (not checked)
-- \#8 Immune to Most Enemies
-- \#8a Immune to Small Goop
-- \#8b Immune to Bees
-- \#8c Immune to Cataquacks (not checked)
-- \#9 Goop Doesn't Cause Slip (not checked)
-- \#9a No Force Move (not checked)
-- \#9b Never Drown (may be not correct)
-- \#10a Sand Blocks Never Fall
-- \#10b Disable Subarea Warp (not checked)
-- \#10c Disable Bianco Hills Log Leaning (not checked)
-- \#10d Yoshi Platforms Never Despawn (not checked)
-- \#11a Remove Sky
-- \#11b Remove Underwater Filter
-- \#11c Remove Shadows
-- \#11d Remove Heatwave (not checked)
-- \#11e Remove Mirror Reflections (not checked)
-- \#11f Remove Map Wall Filter (not checked)
-- \#11g Remove Aftereffects (not checked)
-- \#11h Subtitles Never Enabled
-
-</details>
-
 ## BDD6DC7DA7A69290
 
 <details><summary>3 cheats</summary>
@@ -256,21 +272,5 @@
 - 99 Blue Coins
 - 99 Sunshine
 - 99 Lifes
-
-</details>
-
-## FF44F58218C6A6B2
-
-<details><summary>9 cheats</summary>
-
-- 99 1-up
-- 6 Life
-- Star
-- o Super Mario 64 Infinite Lives
-- o Super Mario 64 Infinite Health
-- o Super Mario 64 Infinite Coins
-- Super Mario Galaxy Infinite Star Bits
-- Super Mario Galaxy Infinite Star Bits (Observatory Grounds)
-- Galaxy Infinite Lives
 
 </details>

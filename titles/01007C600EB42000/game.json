@@ -6,6 +6,19 @@
  "regions": "AU/EU/HK/KR/US",
  "builds": [
   {
+   "id": "C3AF706F3F7844EA",
+   "version": "1.0.1",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Invincible",
+    "Unlimited Energy",
+    "Max UC Money",
+    "Instant Kill (Not Suggest)",
+    "Max WESN"
+   ]
+  },
+  {
    "id": "8F55F6F72C9E9F4E",
    "version": null,
    "cheats": 5,
@@ -16,19 +29,6 @@
     "Max UC Money",
     "Max WESN",
     "Instant Kill (Not Suggest)"
-   ]
-  },
-  {
-   "id": "C3AF706F3F7844EA",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Invincible",
-    "Unlimited Energy",
-    "Max UC Money",
-    "Instant Kill (Not Suggest)",
-    "Max WESN"
    ]
   }
  ]

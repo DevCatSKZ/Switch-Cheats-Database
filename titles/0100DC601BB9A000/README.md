@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `4779B3A56B655418` | ? | 37 | [cheats/4779B3A56B655418.txt](cheats/4779B3A56B655418.txt) |
+| `4779B3A56B655418` | 1.0.1 | 37 | [cheats/4779B3A56B655418.txt](cheats/4779B3A56B655418.txt) |
 
 [← All games](../../README.md)
 
-## 4779B3A56B655418
+## 4779B3A56B655418 (v1.0.1)
 
 <details><summary>37 cheats</summary>
 

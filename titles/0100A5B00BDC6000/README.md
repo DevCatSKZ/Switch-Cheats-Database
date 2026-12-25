@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `CA4ED0693797F529` | 1.0.2\_5 | 31 | [cheats/CA4ED0693797F529.txt](cheats/CA4ED0693797F529.txt) |
+| `99B42A70EC0234B5` | 1.0.1 | 62 | [cheats/99B42A70EC0234B5.txt](cheats/99B42A70EC0234B5.txt) |
 | `4D630AF93AC272DC` | ? | 3 | [cheats/4D630AF93AC272DC.txt](cheats/4D630AF93AC272DC.txt) |
-| `99B42A70EC0234B5` | ? | 62 | [cheats/99B42A70EC0234B5.txt](cheats/99B42A70EC0234B5.txt) |
 
 [← All games](../../README.md)
 
@@ -48,17 +48,7 @@
 
 </details>
 
-## 4D630AF93AC272DC
-
-<details><summary>3 cheats</summary>
-
-- max GIL
-- Cloud max XP
-- Barret max XP
-
-</details>
-
-## 99B42A70EC0234B5
+## 99B42A70EC0234B5 (v1.0.1)
 
 <details><summary>62 cheats</summary>
 
@@ -124,5 +114,15 @@
 - Item Slot 1 Ribbon x98
 - Max AP After Battle
 - Bring Back Aeris
+
+</details>
+
+## 4D630AF93AC272DC
+
+<details><summary>3 cheats</summary>
+
+- max GIL
+- Cloud max XP
+- Barret max XP
 
 </details>

@@ -4,11 +4,24 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `BF34BBC69AB7C936` | 1.0.1 | 6 | [cheats/BF34BBC69AB7C936.txt](cheats/BF34BBC69AB7C936.txt) |
 | `5A5E278A9102D445` | ? | 6 | [cheats/5A5E278A9102D445.txt](cheats/5A5E278A9102D445.txt) |
-| `BF34BBC69AB7C936` | ? | 6 | [cheats/BF34BBC69AB7C936.txt](cheats/BF34BBC69AB7C936.txt) |
 | `EDEF023BA60C527F` | ? | 5 | [cheats/EDEF023BA60C527F.txt](cheats/EDEF023BA60C527F.txt) |
 
 [← All games](../../README.md)
+
+## BF34BBC69AB7C936 (v1.0.1)
+
+<details><summary>6 cheats</summary>
+
+- Inf HP
+- Inf Shield
+- Inf Ammo
+- Moon Jump ZiT
+- Walk Through Walls (Hold ZL)
+- Invincible
+
+</details>
 
 ## 5A5E278A9102D445
 
@@ -20,19 +33,6 @@
 - Inf HP
 - Inf Shield
 - Inf Ammo
-
-</details>
-
-## BF34BBC69AB7C936
-
-<details><summary>6 cheats</summary>
-
-- Inf HP
-- Inf Shield
-- Inf Ammo
-- Moon Jump ZiT
-- Walk Through Walls (Hold ZL)
-- Invincible
 
 </details>
 

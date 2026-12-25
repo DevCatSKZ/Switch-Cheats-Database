@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `32FC32B674AF0E48` | ? | 346 | [cheats/32FC32B674AF0E48.txt](cheats/32FC32B674AF0E48.txt) |
+| `32FC32B674AF0E48` | 1.0.6 | 346 | [cheats/32FC32B674AF0E48.txt](cheats/32FC32B674AF0E48.txt) |
 | `9A4BF855FB940C4D` | ? | 19 | [cheats/9A4BF855FB940C4D.txt](cheats/9A4BF855FB940C4D.txt) |
 
 [← All games](../../README.md)
 
-## 32FC32B674AF0E48
+## 32FC32B674AF0E48 (v1.0.6)
 
 <details><summary>346 cheats</summary>
 

@@ -21,18 +21,8 @@
    ]
   },
   {
-   "id": "A252FBF87059FD4E",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "30 fps",
-    "60 fps (default)"
-   ]
-  },
-  {
    "id": "EEFE1F0F04F5C348",
-   "version": null,
+   "version": "1.0.7",
    "cheats": 13,
    "credits": null,
    "names": [
@@ -49,6 +39,16 @@
     "Fast walking",
     "Attack SpeedUp",
     "100x Damage"
+   ]
+  },
+  {
+   "id": "A252FBF87059FD4E",
+   "version": null,
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "30 fps",
+    "60 fps (default)"
    ]
   }
  ]

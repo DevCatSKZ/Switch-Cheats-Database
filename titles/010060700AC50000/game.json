@@ -32,6 +32,115 @@
    ]
   },
   {
+   "id": "F5B177DF07A33D38",
+   "version": "4.0.0",
+   "cheats": 6,
+   "credits": null,
+   "names": [
+    "01# Lab Enhancement Points x9999",
+    "02# All Cubes x999",
+    "03# Infinite Hp",
+    "04# Max EP",
+    "05# Max Special",
+    "06# Max Stats"
+   ]
+  },
+  {
+   "id": "066E47B7E18919A7",
+   "version": "3.0.1",
+   "cheats": 23,
+   "credits": null,
+   "names": [
+    "Lab Enhancement Points x80k",
+    "Ability Orbs x800",
+    "Void Spheres x800",
+    "Shield Points x800mil",
+    "Credits x800mil",
+    "Small XP Cube x800",
+    "Solid XP Cube x800",
+    "Enlarged XP Cube x800",
+    "Cosmic XP Cube x800",
+    "Ultimate XP Cube x800",
+    "Void Spheres x800",
+    "Small XP Cube x800",
+    "Inf Energy",
+    "Lab Enhancement Points x80k",
+    "Enlarged XP Cube x800",
+    "Shield Points x800mil",
+    "Ability Orbs x800",
+    "Solid XP Cube x800",
+    "Inf Health",
+    "P1 Max Extreme Attack",
+    "Credits x800mil",
+    "Cosmic XP Cube x800",
+    "Ultimate XP Cube x800"
+   ]
+  },
+  {
+   "id": "667B85FE3416042D",
+   "version": "3.0.0",
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "Cosmic XP Cube x800",
+    "Lab Enhancement Points x80k",
+    "Ability Orbs x800",
+    "Shield Points x800mil",
+    "Ultimate XP Cube x800",
+    "Enlarged XP Cube x800",
+    "Solid XP Cube x800",
+    "Credits x800mil",
+    "Small XP Cube x800",
+    "Void Spheres x800"
+   ]
+  },
+  {
+   "id": "F92C9527298B5CCE",
+   "version": "2.0.0",
+   "cheats": 18,
+   "credits": null,
+   "names": [
+    "Inf Credits",
+    "Cosmic XP Cube x999",
+    "Inf Current Energy",
+    "Max MAS",
+    "Enlarged XP Cube x999",
+    "Max ENE",
+    "Inf Current HP",
+    "Solid XP Cube x999",
+    "Lab Enhancement Points x9999",
+    "Ultimate XP Cube x999",
+    "Small XP Cube x999",
+    "Ex Gauge",
+    "Max STR",
+    "Inf Shield Points",
+    "Void Spheres x999",
+    "Max RES",
+    "Max DUR",
+    "Ability Orbs x999"
+   ]
+  },
+  {
+   "id": "BB1B99313A37497B",
+   "version": "1.1.0",
+   "cheats": 12,
+   "credits": null,
+   "names": [
+    "Lab Enhancement Points x9999",
+    "Ability Orbs x999",
+    "Void Spheres x999",
+    "Small XP Cube x999",
+    "Solid XP Cube x999",
+    "Enlarged XP Cube x999",
+    "Cosmic  XP Cube x999",
+    "Ultimate XP Cube x999",
+    "Inf. Current HP",
+    "Inf. Current Energy",
+    "Ex Gauge",
+    "Max Damage Stats"
+   ]
+  },
+  {
    "id": "F6A5B20E04316D19",
    "version": "1.1.0",
    "cheats": 47,
@@ -87,39 +196,8 @@
    ]
   },
   {
-   "id": "066E47B7E18919A7",
-   "version": null,
-   "cheats": 23,
-   "credits": null,
-   "names": [
-    "Lab Enhancement Points x80k",
-    "Ability Orbs x800",
-    "Void Spheres x800",
-    "Shield Points x800mil",
-    "Credits x800mil",
-    "Small XP Cube x800",
-    "Solid XP Cube x800",
-    "Enlarged XP Cube x800",
-    "Cosmic XP Cube x800",
-    "Ultimate XP Cube x800",
-    "Void Spheres x800",
-    "Small XP Cube x800",
-    "Inf Energy",
-    "Lab Enhancement Points x80k",
-    "Enlarged XP Cube x800",
-    "Shield Points x800mil",
-    "Ability Orbs x800",
-    "Solid XP Cube x800",
-    "Inf Health",
-    "P1 Max Extreme Attack",
-    "Credits x800mil",
-    "Cosmic XP Cube x800",
-    "Ultimate XP Cube x800"
-   ]
-  },
-  {
    "id": "5ED21FB245DE6FD6",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 17,
    "credits": null,
    "names": [
@@ -140,84 +218,6 @@
     "Energy is not reduced",
     "Life is not reduced",
     "starting money 8 times"
-   ]
-  },
-  {
-   "id": "667B85FE3416042D",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "Cosmic XP Cube x800",
-    "Lab Enhancement Points x80k",
-    "Ability Orbs x800",
-    "Shield Points x800mil",
-    "Ultimate XP Cube x800",
-    "Enlarged XP Cube x800",
-    "Solid XP Cube x800",
-    "Credits x800mil",
-    "Small XP Cube x800",
-    "Void Spheres x800"
-   ]
-  },
-  {
-   "id": "BB1B99313A37497B",
-   "version": null,
-   "cheats": 12,
-   "credits": null,
-   "names": [
-    "Lab Enhancement Points x9999",
-    "Ability Orbs x999",
-    "Void Spheres x999",
-    "Small XP Cube x999",
-    "Solid XP Cube x999",
-    "Enlarged XP Cube x999",
-    "Cosmic  XP Cube x999",
-    "Ultimate XP Cube x999",
-    "Inf. Current HP",
-    "Inf. Current Energy",
-    "Ex Gauge",
-    "Max Damage Stats"
-   ]
-  },
-  {
-   "id": "F5B177DF07A33D38",
-   "version": null,
-   "cheats": 6,
-   "credits": null,
-   "names": [
-    "01# Lab Enhancement Points x9999",
-    "02# All Cubes x999",
-    "03# Infinite Hp",
-    "04# Max EP",
-    "05# Max Special",
-    "06# Max Stats"
-   ]
-  },
-  {
-   "id": "F92C9527298B5CCE",
-   "version": null,
-   "cheats": 18,
-   "credits": null,
-   "names": [
-    "Inf Credits",
-    "Cosmic XP Cube x999",
-    "Inf Current Energy",
-    "Max MAS",
-    "Enlarged XP Cube x999",
-    "Max ENE",
-    "Inf Current HP",
-    "Solid XP Cube x999",
-    "Lab Enhancement Points x9999",
-    "Ultimate XP Cube x999",
-    "Small XP Cube x999",
-    "Ex Gauge",
-    "Max STR",
-    "Inf Shield Points",
-    "Void Spheres x999",
-    "Max RES",
-    "Max DUR",
-    "Ability Orbs x999"
    ]
   }
  ]

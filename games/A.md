@@ -101,7 +101,7 @@
 | [Advance Wars 1 plus 2 Re-Boot Camp](../titles/0100300012F2A000/README.md) | `0100300012F2A000` | 1 | 19 |
 | [Adventure Academia: The Fractured Continent](../titles/01006E6018570000/README.md) | `01006E6018570000` | 1 | 9 |
 | [Adventure Field 4](../titles/0100E140149F0000/README.md) | `0100E140149F0000` | 1 | 12 |
-| [Adventure of Samsara 0.22.19e](../titles/010038701F412000/README.md) | `010038701F412000` | 2 | 11 |
+| [Adventure of Samsara](../titles/010038701F412000/README.md) | `010038701F412000` | 2 | 11 |
 | [Adventure Time: Pirates of the Enchiridion](../titles/0100C4E004406000/README.md) | `0100C4E004406000` | 1 | 10 |
 | [Adventures of Chris](../titles/010072601233C000/README.md) | `010072601233C000` | 1 | 4 |
 | [Adventures of Pip](../titles/01002B5012004000/README.md) | `01002B5012004000` | 1 | 6 |

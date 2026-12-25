@@ -6,12 +6,12 @@
 |---|---|---:|---|
 | `3EBF22ED97873D1F` | 1.8.0 | 5 | [cheats/3EBF22ED97873D1F.txt](cheats/3EBF22ED97873D1F.txt) |
 | `B54DACD6EAB84AC3` | 1.7.3 | 25 | [cheats/B54DACD6EAB84AC3.txt](cheats/B54DACD6EAB84AC3.txt) |
+| `4E1A22C61868D4C0` | 1.7.1 | 14 | [cheats/4E1A22C61868D4C0.txt](cheats/4E1A22C61868D4C0.txt) |
 | `F847DF7905274EF5` | 1.7.0 | 5 | [cheats/F847DF7905274EF5.txt](cheats/F847DF7905274EF5.txt) |
 | `A93EF5C9C956AC1F` | 1.6.0 | 5 | [cheats/A93EF5C9C956AC1F.txt](cheats/A93EF5C9C956AC1F.txt) |
 | `43D3724D70A32464` | 1.5.0 | 5 | [cheats/43D3724D70A32464.txt](cheats/43D3724D70A32464.txt) |
 | `79A11FD138520490` | 1.3.0 | 5 | [cheats/79A11FD138520490.txt](cheats/79A11FD138520490.txt) |
 | `D58E985F267B9ABD` | 1.10.0 | 5 | [cheats/D58E985F267B9ABD.txt](cheats/D58E985F267B9ABD.txt) |
-| `4E1A22C61868D4C0` | ? | 14 | [cheats/4E1A22C61868D4C0.txt](cheats/4E1A22C61868D4C0.txt) |
 | `ABB2AC36C4D38805` | ? | 6 | [cheats/ABB2AC36C4D38805.txt](cheats/ABB2AC36C4D38805.txt) |
 | `D29DC85061688483` | ? | 12 | [cheats/D29DC85061688483.txt](cheats/D29DC85061688483.txt) |
 
@@ -58,6 +58,27 @@
 - Itemslot 00 - Freshwater
 - Itemslot 00 - Thermalwater
 - Itemslot 00 - Lava
+
+</details>
+
+## 4E1A22C61868D4C0 (v1.7.1)
+
+<details><summary>14 cheats</summary>
+
+- inf. HP
+- Invincible
+- Invinceble off
+- Inf. Full Stomach
+- Inf. Stamina
+- Inf. Item
+- Speed Up(Push ZL:OFF L+R:v1 L+ZL:v2)
+- Moon Jump(R+B)
+- Ranaruuta Morning(+button + LEFT)
+- Ranaruuta Night(+button + RIGHT)
+- Heart 99,999
+- Medal 99,999
+- hit range 30x
+- Walk Through Wall (OFF:R3+LEFT Button ON:R3+RIGHT Button)
 
 </details>
 
@@ -118,27 +139,6 @@
 - Inf. gem
 - Inf Cions
 - Inf. tp
-
-</details>
-
-## 4E1A22C61868D4C0
-
-<details><summary>14 cheats</summary>
-
-- inf. HP
-- Invincible
-- Invinceble off
-- Inf. Full Stomach
-- Inf. Stamina
-- Inf. Item
-- Speed Up(Push ZL:OFF L+R:v1 L+ZL:v2)
-- Moon Jump(R+B)
-- Ranaruuta Morning(+button + LEFT)
-- Ranaruuta Night(+button + RIGHT)
-- Heart 99,999
-- Medal 99,999
-- hit range 30x
-- Walk Through Wall (OFF:R3+LEFT Button ON:R3+RIGHT Button)
 
 </details>
 

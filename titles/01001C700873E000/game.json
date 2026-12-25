@@ -56,7 +56,7 @@
   },
   {
    "id": "1250E446D020C4CA",
-   "version": null,
+   "version": "2.5.0",
    "cheats": 11,
    "credits": "Gamerjin",
    "names": [
@@ -75,7 +75,7 @@
   },
   {
    "id": "368CDF823B83A54B",
-   "version": null,
+   "version": "2.4.1",
    "cheats": 6,
    "credits": null,
    "names": [
@@ -88,8 +88,17 @@
    ]
   },
   {
+   "id": "F43BDC91FC97E529",
+   "version": "2.2.0",
+   "cheats": 1,
+   "credits": "Zero_Chan2003",
+   "names": [
+    "Inf Money"
+   ]
+  },
+  {
    "id": "769CE69FD09F7EC6",
-   "version": null,
+   "version": "2.0.0",
    "cheats": 32,
    "credits": null,
    "names": [
@@ -129,7 +138,7 @@
   },
   {
    "id": "9ED444678B20813A",
-   "version": null,
+   "version": "1.4.0",
    "cheats": 17,
    "credits": "donnydjarum",
    "names": [
@@ -150,15 +159,6 @@
     "NPC OP MAX",
     "NPC ST MAX",
     "ST For 11th hour skill don't use with ST MAX"
-   ]
-  },
-  {
-   "id": "F43BDC91FC97E529",
-   "version": null,
-   "cheats": 1,
-   "credits": "Zero_Chan2003",
-   "names": [
-    "Inf Money"
    ]
   }
  ]

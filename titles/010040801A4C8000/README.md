@@ -5,10 +5,10 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `040AD650120B583A` | 1.0.8 | 19 | [cheats/040AD650120B583A.txt](cheats/040AD650120B583A.txt) |
+| `74C70AEF08ABC9B3` | 1.0.7 | 15 | [cheats/74C70AEF08ABC9B3.txt](cheats/74C70AEF08ABC9B3.txt) |
+| `299FEBDB6F15C124` | 1.0.4 | 27 | [cheats/299FEBDB6F15C124.txt](cheats/299FEBDB6F15C124.txt) |
 | `38C55B6516209A45` | 1.0.3 | 24 | [cheats/38C55B6516209A45.txt](cheats/38C55B6516209A45.txt) |
-| `299FEBDB6F15C124` | ? | 27 | [cheats/299FEBDB6F15C124.txt](cheats/299FEBDB6F15C124.txt) |
 | `43CB326549DBFB11` | ? | 3 | [cheats/43CB326549DBFB11.txt](cheats/43CB326549DBFB11.txt) |
-| `74C70AEF08ABC9B3` | ? | 15 | [cheats/74C70AEF08ABC9B3.txt](cheats/74C70AEF08ABC9B3.txt) |
 
 [← All games](../../README.md)
 
@@ -35,6 +35,62 @@
 - item5 : RangeStat currentValue
 - item6 : RangeStat currentValue
 - end
+
+</details>
+
+## 74C70AEF08ABC9B3 (v1.0.7)
+
+<details><summary>15 cheats</summary>
+
+- master code
+- hp inf
+- mp inf
+- bloodpact inf, hold RLY=0
+- flasks can be use
+- no knock back
+- jump inf
+- air dash inf
+- dash no cd
+- Atonement/Martyrdom max
+- speed x 1
+- speed x 2
+- speed x 3
+- ohk
+- master code
+
+</details>
+
+## 299FEBDB6F15C124 (v1.0.4)
+
+<details><summary>27 cheats</summary>
+
+- Master Code
+- invincibility
+- 2x damage
+- 4x damage
+- 8x damage
+- Must Blitz
+- No loss of faith
+- Infinite Jump
+- Infinite Holy Water Bottle
+- Tears of Atonement 4x
+- No loss of Tears of Atonement
+- The mark of martyrdom is not lost
+- Movement speed 2x
+- Rosary slots max
+- Show Enemy Blood Bar
+- Terrain damage null
+- No loss of Supreme Swordsmanship Slot
+- Blood pact slots are not lost
+- Supreme Swordsmanship Slots Quick Increase
+- Blood Pact doesn't consume life
+- Ashes of faith doesn't consume passion
+- Blood pact slots Quick Increase
+- Martyr's Mark cumulative speed 8x
+- The enemy must be in a state of death
+- Weapon skill learning restriction lifted
+- Switching weapon energy slots doesn't clear
+- Deed of Atonement blood-drawing effect quadrupled
 
 </details>
 
@@ -69,40 +125,6 @@
 
 </details>
 
-## 299FEBDB6F15C124
-
-<details><summary>27 cheats</summary>
-
-- Master Code
-- invincibility
-- 2x damage
-- 4x damage
-- 8x damage
-- Must Blitz
-- No loss of faith
-- Infinite Jump
-- Infinite Holy Water Bottle
-- Tears of Atonement 4x
-- No loss of Tears of Atonement
-- The mark of martyrdom is not lost
-- Movement speed 2x
-- Rosary slots max
-- Show Enemy Blood Bar
-- Terrain damage null
-- No loss of Supreme Swordsmanship Slot
-- Blood pact slots are not lost
-- Supreme Swordsmanship Slots Quick Increase
-- Blood Pact doesn't consume life
-- Ashes of faith doesn't consume passion
-- Blood pact slots Quick Increase
-- Martyr's Mark cumulative speed 8x
-- The enemy must be in a state of death
-- Weapon skill learning restriction lifted
-- Switching weapon energy slots doesn't clear
-- Deed of Atonement blood-drawing effect quadrupled
-
-</details>
-
 ## 43CB326549DBFB11
 
 <details><summary>3 cheats</summary>
@@ -110,27 +132,5 @@
 - Inf HP
 - Inf Potion
 - Inf Magic
-
-</details>
-
-## 74C70AEF08ABC9B3
-
-<details><summary>15 cheats</summary>
-
-- master code
-- hp inf
-- mp inf
-- bloodpact inf, hold RLY=0
-- flasks can be use
-- no knock back
-- jump inf
-- air dash inf
-- dash no cd
-- Atonement/Martyrdom max
-- speed x 1
-- speed x 2
-- speed x 3
-- ohk
-- master code
 
 </details>

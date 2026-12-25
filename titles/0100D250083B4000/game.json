@@ -24,25 +24,8 @@
    ]
   },
   {
-   "id": "51156CAC4DD69C27",
-   "version": null,
-   "cheats": 9,
-   "credits": null,
-   "names": [
-    "Moon Jump",
-    "Inf HP",
-    "Inf Stamina",
-    "Inf Focus",
-    "Inf Salt & Gold",
-    "Invincible",
-    "Status Max",
-    "Salt Max",
-    "Gold Max"
-   ]
-  },
-  {
    "id": "ECF47ADE11877035",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 12,
    "credits": null,
    "names": [
@@ -58,6 +41,23 @@
     "消费类道具使用不减//Inf Use Item",
     "技能宝珠使用不减//Inf Skill Orb",
     "按住B键飘浮//Hold B Floating"
+   ]
+  },
+  {
+   "id": "51156CAC4DD69C27",
+   "version": null,
+   "cheats": 9,
+   "credits": null,
+   "names": [
+    "Moon Jump",
+    "Inf HP",
+    "Inf Stamina",
+    "Inf Focus",
+    "Inf Salt & Gold",
+    "Invincible",
+    "Status Max",
+    "Salt Max",
+    "Gold Max"
    ]
   }
  ]

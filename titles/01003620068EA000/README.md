@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `B628EA55D8E98844` | ? | 6 | [cheats/B628EA55D8E98844.txt](cheats/B628EA55D8E98844.txt) |
+| `B628EA55D8E98844` | 1.0.5 | 6 | [cheats/B628EA55D8E98844.txt](cheats/B628EA55D8E98844.txt) |
 
 [← All games](../../README.md)
 
-## B628EA55D8E98844
+## B628EA55D8E98844 (v1.0.5)
 
 <details><summary>6 cheats</summary>
 

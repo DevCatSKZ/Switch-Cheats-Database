@@ -40,7 +40,7 @@
   },
   {
    "id": "0F91DA8517FF2C47",
-   "version": null,
+   "version": "1.0.7",
    "cheats": 12,
    "credits": null,
    "names": [
@@ -59,49 +59,8 @@
    ]
   },
   {
-   "id": "2BF861EB8A9D184A",
-   "version": null,
-   "cheats": 10,
-   "credits": null,
-   "names": [
-    "60 FPS",
-    "30 FPS",
-    "360p Overall Resolution",
-    "480p Overall Resolution",
-    "540p Overall Resolution",
-    "612p Overall Resolution",
-    "720p Overall Resolution (Handheld's Default)",
-    "810p Overall Resolution",
-    "900p Overall Resolution",
-    "1080p Overall Resolution (Docked's Default)"
-   ]
-  },
-  {
-   "id": "5FC2C9CE6C79D64A",
-   "version": null,
-   "cheats": 15,
-   "credits": null,
-   "names": [
-    "Max Inf Money off",
-    "Inf Stamina On",
-    "Mission Reward EXP Booster off",
-    "Max Inf Money on",
-    "Farm Upgrade cost gold only off",
-    "Inf Endurance Off",
-    "Unlock Inv.Slot for free off",
-    "Freeze SkillPoints on",
-    "Unlock Inv.Slot for free on",
-    "Hold ZL when split Items to get 999",
-    "Mission Reward EXP Booster on",
-    "Farm Upgrade cost gold only on",
-    "Inf Endurance On",
-    "Freeze SkillPoints off",
-    "Inf Stamina Off"
-   ]
-  },
-  {
    "id": "7A11FEE67D77DF44",
-   "version": null,
+   "version": "1.0.6",
    "cheats": 15,
    "credits": null,
    "names": [
@@ -123,8 +82,31 @@
    ]
   },
   {
+   "id": "5FC2C9CE6C79D64A",
+   "version": "1.0.5",
+   "cheats": 15,
+   "credits": null,
+   "names": [
+    "Max Inf Money off",
+    "Inf Stamina On",
+    "Mission Reward EXP Booster off",
+    "Max Inf Money on",
+    "Farm Upgrade cost gold only off",
+    "Inf Endurance Off",
+    "Unlock Inv.Slot for free off",
+    "Freeze SkillPoints on",
+    "Unlock Inv.Slot for free on",
+    "Hold ZL when split Items to get 999",
+    "Mission Reward EXP Booster on",
+    "Farm Upgrade cost gold only on",
+    "Inf Endurance On",
+    "Freeze SkillPoints off",
+    "Inf Stamina Off"
+   ]
+  },
+  {
    "id": "DD16F4688AB7004B",
-   "version": null,
+   "version": "1.0.3",
    "cheats": 15,
    "credits": null,
    "names": [
@@ -143,6 +125,24 @@
     "Inf Stamina Off",
     "Max Inf Money on",
     "Freeze SkillPoints off"
+   ]
+  },
+  {
+   "id": "2BF861EB8A9D184A",
+   "version": null,
+   "cheats": 10,
+   "credits": null,
+   "names": [
+    "60 FPS",
+    "30 FPS",
+    "360p Overall Resolution",
+    "480p Overall Resolution",
+    "540p Overall Resolution",
+    "612p Overall Resolution",
+    "720p Overall Resolution (Handheld's Default)",
+    "810p Overall Resolution",
+    "900p Overall Resolution",
+    "1080p Overall Resolution (Docked's Default)"
    ]
   }
  ]

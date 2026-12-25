@@ -4,13 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `57F46046A792060D` | 1.5.0 | 6 | [cheats/57F46046A792060D.txt](cheats/57F46046A792060D.txt) |
+| `57F46046A792060D` | 1.1.59.1 | 6 | [cheats/57F46046A792060D.txt](cheats/57F46046A792060D.txt) |
 | `6BDD78EA97ACB4EC` | ? | 3 | [cheats/6BDD78EA97ACB4EC.txt](cheats/6BDD78EA97ACB4EC.txt) |
 | `6D18AF70D6FFE1C2` | ? | 4 | [cheats/6D18AF70D6FFE1C2.txt](cheats/6D18AF70D6FFE1C2.txt) |
 
 [← All games](../../README.md)
 
-## 57F46046A792060D (v1.5.0)
+## 57F46046A792060D (v1.1.59.1)
 
 <details><summary>6 cheats</summary>
 

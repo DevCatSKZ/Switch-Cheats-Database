@@ -6,6 +6,45 @@
  "regions": "AU/EU/HK/JP/KR/US",
  "builds": [
   {
+   "id": "6D1AF5A2CEE9D4EC",
+   "version": "9.2.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Power Eggs become 99999 when increased",
+    "#02. Maximum R3 Special Power",
+    "#03. Max Enhancement Points (999)",
+    "#04. Max Dried Fish (99)"
+   ]
+  },
+  {
+   "id": "445E527B719D75A5",
+   "version": "9.1.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Power Eggs become 99999 when increased",
+    "#02. Maximum R3 Special Power",
+    "#03. Max Enhancement Points (999)",
+    "#04. Max Dried Fish (99)"
+   ]
+  },
+  {
+   "id": "B4F65AE9BECA79FD",
+   "version": "9.0.0",
+   "cheats": 5,
+   "credits": null,
+   "names": [
+    "Restore Code (Use after unchecking any cheats below)",
+    "#01. Power Eggs become 99999 when increased",
+    "#02. Maximum R3 Special Power",
+    "#03. Max Enhancement Points (999)",
+    "#04. Max Dried Fish (99)"
+   ]
+  },
+  {
    "id": "834C489E5AB3106C",
    "version": "1.1.0",
    "cheats": 6,
@@ -48,32 +87,6 @@
    ]
   },
   {
-   "id": "445E527B719D75A5",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Restore Code (Use after unchecking any cheats below)",
-    "#01. Power Eggs become 99999 when increased",
-    "#02. Maximum R3 Special Power",
-    "#03. Max Enhancement Points (999)",
-    "#04. Max Dried Fish (99)"
-   ]
-  },
-  {
-   "id": "6D1AF5A2CEE9D4EC",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Restore Code (Use after unchecking any cheats below)",
-    "#01. Power Eggs become 99999 when increased",
-    "#02. Maximum R3 Special Power",
-    "#03. Max Enhancement Points (999)",
-    "#04. Max Dried Fish (99)"
-   ]
-  },
-  {
    "id": "8D1A8768E333A516",
    "version": null,
    "cheats": 6,
@@ -85,19 +98,6 @@
     "#03. Max Enhancement Points (999)",
     "#04. Max Dried Fish (99)",
     "#05. Unlimited Ink"
-   ]
-  },
-  {
-   "id": "B4F65AE9BECA79FD",
-   "version": null,
-   "cheats": 5,
-   "credits": null,
-   "names": [
-    "Restore Code (Use after unchecking any cheats below)",
-    "#01. Power Eggs become 99999 when increased",
-    "#02. Maximum R3 Special Power",
-    "#03. Max Enhancement Points (999)",
-    "#04. Max Dried Fish (99)"
    ]
   }
  ]

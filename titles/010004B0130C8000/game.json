@@ -6,20 +6,8 @@
  "regions": "AU/EU/US",
  "builds": [
   {
-   "id": "995E954E8606F40F",
-   "version": null,
-   "cheats": 4,
-   "credits": null,
-   "names": [
-    "Turrican 1 HP",
-    "Turrican 2 HP",
-    "Mega Turrican HP",
-    "Super Turrican HP"
-   ]
-  },
-  {
    "id": "E3082DD62EF54F41",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 13,
    "credits": null,
    "names": [
@@ -36,6 +24,18 @@
     "X+LEFT Mega Turrican Weapon 2",
     "X+RIGHT Mega Turrican Weapon 3",
     "Mega Turrican A+B Moon Jump"
+   ]
+  },
+  {
+   "id": "995E954E8606F40F",
+   "version": null,
+   "cheats": 4,
+   "credits": null,
+   "names": [
+    "Turrican 1 HP",
+    "Turrican 2 HP",
+    "Mega Turrican HP",
+    "Super Turrican HP"
    ]
   }
  ]

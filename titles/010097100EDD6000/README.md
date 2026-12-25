@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `7F4216B6E784A4B2` | 1.4 | 95 | [cheats/7F4216B6E784A4B2.txt](cheats/7F4216B6E784A4B2.txt) |
-| `73ACE23D9E196304` | ? | 1 | [cheats/73ACE23D9E196304.txt](cheats/73ACE23D9E196304.txt) |
+| `73ACE23D9E196304` | 1.2 | 1 | [cheats/73ACE23D9E196304.txt](cheats/73ACE23D9E196304.txt) |
 
 [← All games](../../README.md)
 
@@ -111,7 +111,7 @@
 
 </details>
 
-## 73ACE23D9E196304
+## 73ACE23D9E196304 (v1.2)
 
 <details><summary>1 cheats</summary>
 

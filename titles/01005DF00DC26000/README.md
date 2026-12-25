@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `029C2837B0EEE8A9` | 1.2.0 | 20 | [cheats/029C2837B0EEE8A9.txt](cheats/029C2837B0EEE8A9.txt) |
+| `7D388942A921E50A` | 1.1.0 | 45 | [cheats/7D388942A921E50A.txt](cheats/7D388942A921E50A.txt) |
 | `0BC8E0955E19E9ED` | ? | 8 | [cheats/0BC8E0955E19E9ED.txt](cheats/0BC8E0955E19E9ED.txt) |
-| `7D388942A921E50A` | ? | 45 | [cheats/7D388942A921E50A.txt](cheats/7D388942A921E50A.txt) |
 
 [← All games](../../README.md)
 
@@ -37,22 +37,7 @@
 
 </details>
 
-## 0BC8E0955E19E9ED
-
-<details><summary>8 cheats</summary>
-
-- Max after money changes
-- skills/props proficiency 4 times
-- skills/props proficiency 8 times
-- Skills/props proficiency 16 times
-- Maximum sensitivity increased Max
-- SP
-- exp
-- HP
-
-</details>
-
-## 7D388942A921E50A
+## 7D388942A921E50A (v1.1.0)
 
 <details><summary>45 cheats</summary>
 
@@ -101,5 +86,20 @@
 - SP
 - Use of SP is not reduced
 - 999999999 Money
+
+</details>
+
+## 0BC8E0955E19E9ED
+
+<details><summary>8 cheats</summary>
+
+- Max after money changes
+- skills/props proficiency 4 times
+- skills/props proficiency 8 times
+- Skills/props proficiency 16 times
+- Maximum sensitivity increased Max
+- SP
+- exp
+- HP
 
 </details>

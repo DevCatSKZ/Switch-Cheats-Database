@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | `316A4D4881A9F1E0` | 1.5.28 | 16 | [cheats/316A4D4881A9F1E0.txt](cheats/316A4D4881A9F1E0.txt) |
 | `266F35183EE727F9` | 1.5.24 | 36 | [cheats/266F35183EE727F9.txt](cheats/266F35183EE727F9.txt) |
-| `C9F20D74E0A4D3A1` | 1.5.24 | 14 | [cheats/C9F20D74E0A4D3A1.txt](cheats/C9F20D74E0A4D3A1.txt) |
+| `C9F20D74E0A4D3A1` | 1.3.1 | 14 | [cheats/C9F20D74E0A4D3A1.txt](cheats/C9F20D74E0A4D3A1.txt) |
 | `03077C4F3C046241` | 1.0.2 | 37 | [cheats/03077C4F3C046241.txt](cheats/03077C4F3C046241.txt) |
 | `145EBD7448EA3C44` | ? | 96 | [cheats/145EBD7448EA3C44.txt](cheats/145EBD7448EA3C44.txt) |
 | `1525DE78A44C7C43` | ? | 97 | [cheats/1525DE78A44C7C43.txt](cheats/1525DE78A44C7C43.txt) |
@@ -93,7 +93,7 @@ Credits: ender
 
 </details>
 
-## C9F20D74E0A4D3A1 (v1.5.24)
+## C9F20D74E0A4D3A1 (v1.3.1)
 
 <details><summary>14 cheats</summary>
 

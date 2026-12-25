@@ -7,12 +7,27 @@
  "builds": [
   {
    "id": "0F878E7CFCCBE14C",
-   "version": null,
+   "version": "1.04",
    "cheats": 2,
    "credits": null,
    "names": [
     "Max Rhythm notes (change screen to see difference) @Method",
     "Max Score @Method"
+   ]
+  },
+  {
+   "id": "C7CF8F4FD4F19648",
+   "version": "1.02",
+   "cheats": 7,
+   "credits": null,
+   "names": [
+    "999 Rainbow Excellent",
+    "A+++",
+    "Infinite HP",
+    "999 Chain",
+    "Always Find Treasure Chest",
+    "Max Score",
+    "All Excellent"
    ]
   },
   {
@@ -35,21 +50,6 @@
     "A+++",
     "Full Excellent",
     "Treasure Box Appeared"
-   ]
-  },
-  {
-   "id": "C7CF8F4FD4F19648",
-   "version": null,
-   "cheats": 7,
-   "credits": null,
-   "names": [
-    "999 Rainbow Excellent",
-    "A+++",
-    "Infinite HP",
-    "999 Chain",
-    "Always Find Treasure Chest",
-    "Max Score",
-    "All Excellent"
    ]
   }
  ]

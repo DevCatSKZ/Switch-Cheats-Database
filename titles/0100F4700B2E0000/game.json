@@ -7,7 +7,7 @@
  "builds": [
   {
    "id": "962CAFE79900AF46",
-   "version": null,
+   "version": "1.0.0.8",
    "cheats": 8,
    "credits": null,
    "names": [
@@ -22,18 +22,8 @@
    ]
   },
   {
-   "id": "BBF3F7535ED52140",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "No Damage Off",
-    "No Damage On"
-   ]
-  },
-  {
    "id": "CD63653C77E52D44",
-   "version": null,
+   "version": "1.0.0.5",
    "cheats": 7,
    "credits": null,
    "names": [
@@ -44,6 +34,16 @@
     "free staff",
     "craft without mats",
     "enchant without mats"
+   ]
+  },
+  {
+   "id": "BBF3F7535ED52140",
+   "version": "1.0.0.4",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "No Damage Off",
+    "No Damage On"
    ]
   }
  ]

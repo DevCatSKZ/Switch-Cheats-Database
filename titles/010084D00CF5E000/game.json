@@ -6,6 +6,21 @@
  "regions": "US",
  "builds": [
   {
+   "id": "71CDEB75B75FA30E",
+   "version": "1.1.0",
+   "cheats": 7,
+   "credits": "gbatemp",
+   "names": [
+    "01# Inf Money",
+    "02# Inf Time",
+    "03# P1 Inf HP",
+    "04# P1 Inf Chakra",
+    "05# ZL Inf Avatar",
+    "06# P2 instant dead (press R stick)",
+    "03# P1 Inf HP"
+   ]
+  },
+  {
    "id": "D3016FC0C0402DFB",
    "version": "1.1.0",
    "cheats": 6,
@@ -17,21 +32,6 @@
     "04# P1 Inf Chakra",
     "05# ZL Inf Avatar",
     "06# P2 instant dead (press R stick)"
-   ]
-  },
-  {
-   "id": "71CDEB75B75FA30E",
-   "version": null,
-   "cheats": 7,
-   "credits": "gbatemp",
-   "names": [
-    "01# Inf Money",
-    "02# Inf Time",
-    "03# P1 Inf HP",
-    "04# P1 Inf Chakra",
-    "05# ZL Inf Avatar",
-    "06# P2 instant dead (press R stick)",
-    "03# P1 Inf HP"
    ]
   },
   {

@@ -38,8 +38,18 @@
    ]
   },
   {
+   "id": "7AEABB797C931714",
+   "version": "1.0.2",
+   "cheats": 2,
+   "credits": null,
+   "names": [
+    "hitanywhere all weapon on",
+    "hitanywhere all weapon off"
+   ]
+  },
+  {
    "id": "73C01D12EC628195",
-   "version": null,
+   "version": "1.0.1",
    "cheats": 11,
    "credits": null,
    "names": [
@@ -54,16 +64,6 @@
     "Hero Mode No Expiration",
     "*Crazy Speed Jericoss",
     "hitanywhere all weapon"
-   ]
-  },
-  {
-   "id": "7AEABB797C931714",
-   "version": null,
-   "cheats": 2,
-   "credits": null,
-   "names": [
-    "hitanywhere all weapon on",
-    "hitanywhere all weapon off"
    ]
   },
   {

@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `B141C61C6036E247` | 1.0.4 | 23 | [cheats/B141C61C6036E247.txt](cheats/B141C61C6036E247.txt) |
-| `92E26D68DC4D1D40` | ? | 21 | [cheats/92E26D68DC4D1D40.txt](cheats/92E26D68DC4D1D40.txt) |
+| `92E26D68DC4D1D40` | 1.0.1 | 21 | [cheats/92E26D68DC4D1D40.txt](cheats/92E26D68DC4D1D40.txt) |
 | `B288C9ECB6BF4C4A` | ? | 11 | [cheats/B288C9ECB6BF4C4A.txt](cheats/B288C9ECB6BF4C4A.txt) |
 
 [← All games](../../README.md)
@@ -40,7 +40,7 @@
 
 </details>
 
-## 92E26D68DC4D1D40
+## 92E26D68DC4D1D40 (v1.0.1)
 
 <details><summary>21 cheats</summary>
 

@@ -8,25 +8,25 @@
 | `0A62BA391B96F85A` | 1.5.0 | 10 | [cheats/0A62BA391B96F85A.txt](cheats/0A62BA391B96F85A.txt) |
 | `452A442F3D18086D` | 1.4.0 | 6 | [cheats/452A442F3D18086D.txt](cheats/452A442F3D18086D.txt) |
 | `42F093AFB5ED34E2` | 1.2.0 | 8 | [cheats/42F093AFB5ED34E2.txt](cheats/42F093AFB5ED34E2.txt) |
+| `600436311AFC7F24` | 1.0.3 | 2 | [cheats/600436311AFC7F24.txt](cheats/600436311AFC7F24.txt) |
 | `4F7AB1A3EEFC7EB2` | 1.0.26 | 28 | [cheats/4F7AB1A3EEFC7EB2.txt](cheats/4F7AB1A3EEFC7EB2.txt) |
-| `053C0DEF634D577B` | ? | 14 | [cheats/053C0DEF634D577B.txt](cheats/053C0DEF634D577B.txt) |
-| `122E262DA74E5148` | ? | 13 | [cheats/122E262DA74E5148.txt](cheats/122E262DA74E5148.txt) |
-| `2102A7476C861BE3` | ? | 13 | [cheats/2102A7476C861BE3.txt](cheats/2102A7476C861BE3.txt) |
-| `253CE7FF39EA6DD8` | ? | 8 | [cheats/253CE7FF39EA6DD8.txt](cheats/253CE7FF39EA6DD8.txt) |
-| `4DB479BDEC804FCA` | ? | 27 | [cheats/4DB479BDEC804FCA.txt](cheats/4DB479BDEC804FCA.txt) |
-| `5CC95226DBAAAE04` | ? | 6 | [cheats/5CC95226DBAAAE04.txt](cheats/5CC95226DBAAAE04.txt) |
-| `600436311AFC7F24` | ? | 2 | [cheats/600436311AFC7F24.txt](cheats/600436311AFC7F24.txt) |
-| `618A891E4A49D835` | ? | 14 | [cheats/618A891E4A49D835.txt](cheats/618A891E4A49D835.txt) |
-| `69CFB1478185A732` | ? | 13 | [cheats/69CFB1478185A732.txt](cheats/69CFB1478185A732.txt) |
-| `71F12F744212CBE8` | ? | 15 | [cheats/71F12F744212CBE8.txt](cheats/71F12F744212CBE8.txt) |
-| `7DD420A59EE310DD` | ? | 8 | [cheats/7DD420A59EE310DD.txt](cheats/7DD420A59EE310DD.txt) |
-| `A18F8879B9A93F3B` | ? | 13 | [cheats/A18F8879B9A93F3B.txt](cheats/A18F8879B9A93F3B.txt) |
+| `71F12F744212CBE8` | 1.0.25 | 15 | [cheats/71F12F744212CBE8.txt](cheats/71F12F744212CBE8.txt) |
+| `E5EFEF0CABB585CC` | 1.0.24 | 4 | [cheats/E5EFEF0CABB585CC.txt](cheats/E5EFEF0CABB585CC.txt) |
+| `4DB479BDEC804FCA` | 1.0.23 | 27 | [cheats/4DB479BDEC804FCA.txt](cheats/4DB479BDEC804FCA.txt) |
+| `122E262DA74E5148` | 1.0.22 | 13 | [cheats/122E262DA74E5148.txt](cheats/122E262DA74E5148.txt) |
+| `69CFB1478185A732` | 1.0.21 | 13 | [cheats/69CFB1478185A732.txt](cheats/69CFB1478185A732.txt) |
+| `C8C44BCA0E8FA163` | 1.0.20 | 12 | [cheats/C8C44BCA0E8FA163.txt](cheats/C8C44BCA0E8FA163.txt) |
+| `DB4DA7BF6AF18D4A` | 1.0.19 | 13 | [cheats/DB4DA7BF6AF18D4A.txt](cheats/DB4DA7BF6AF18D4A.txt) |
+| `A18F8879B9A93F3B` | 1.0.18 | 13 | [cheats/A18F8879B9A93F3B.txt](cheats/A18F8879B9A93F3B.txt) |
+| `2102A7476C861BE3` | 1.0.17 | 13 | [cheats/2102A7476C861BE3.txt](cheats/2102A7476C861BE3.txt) |
+| `053C0DEF634D577B` | 1.0.16 | 14 | [cheats/053C0DEF634D577B.txt](cheats/053C0DEF634D577B.txt) |
+| `DBF3CF1A67412D92` | 1.0.15 | 20 | [cheats/DBF3CF1A67412D92.txt](cheats/DBF3CF1A67412D92.txt) |
+| `253CE7FF39EA6DD8` | 1.0.14 | 8 | [cheats/253CE7FF39EA6DD8.txt](cheats/253CE7FF39EA6DD8.txt) |
+| `618A891E4A49D835` | 1.0.13 | 14 | [cheats/618A891E4A49D835.txt](cheats/618A891E4A49D835.txt) |
+| `DFE3C7C2880CE91D` | 1.0.12 | 7 | [cheats/DFE3C7C2880CE91D.txt](cheats/DFE3C7C2880CE91D.txt) |
+| `5CC95226DBAAAE04` | 1.0.11 | 6 | [cheats/5CC95226DBAAAE04.txt](cheats/5CC95226DBAAAE04.txt) |
+| `7DD420A59EE310DD` | 1.0.10 | 8 | [cheats/7DD420A59EE310DD.txt](cheats/7DD420A59EE310DD.txt) |
 | `B87694BCC4E7C77E` | ? | 9 | [cheats/B87694BCC4E7C77E.txt](cheats/B87694BCC4E7C77E.txt) |
-| `C8C44BCA0E8FA163` | ? | 12 | [cheats/C8C44BCA0E8FA163.txt](cheats/C8C44BCA0E8FA163.txt) |
-| `DB4DA7BF6AF18D4A` | ? | 13 | [cheats/DB4DA7BF6AF18D4A.txt](cheats/DB4DA7BF6AF18D4A.txt) |
-| `DBF3CF1A67412D92` | ? | 20 | [cheats/DBF3CF1A67412D92.txt](cheats/DBF3CF1A67412D92.txt) |
-| `DFE3C7C2880CE91D` | ? | 7 | [cheats/DFE3C7C2880CE91D.txt](cheats/DFE3C7C2880CE91D.txt) |
-| `E5EFEF0CABB585CC` | ? | 4 | [cheats/E5EFEF0CABB585CC.txt](cheats/E5EFEF0CABB585CC.txt) |
 
 [← All games](../../README.md)
 
@@ -95,6 +95,15 @@ Credits: Me
 
 </details>
 
+## 600436311AFC7F24 (v1.0.3)
+
+<details><summary>2 cheats</summary>
+
+- Unlock Collection + Shao Kahn + Frost (Off)
+- Unlock Collection + Shao Kahn + Frost (On)
+
+</details>
+
 ## 4F7AB1A3EEFC7EB2 (v1.0.26)
 
 Credits: Crypy45
@@ -132,89 +141,40 @@ Credits: Crypy45
 
 </details>
 
-## 053C0DEF634D577B
+## 71F12F744212CBE8 (v1.0.25)
 
-Credits: Smoker1 thanks to teachings of Patjenova, DaBlackDeath, and DSRules
-
-<details><summary>14 cheats</summary>
+<details><summary>15 cheats</summary>
 
 - Inf Round Time
-- P1 Inf Health
-- P1 Inf Enhanced Moves
-- P1 Inf Interactions
-- P1 Inf Fatal Blows
-- CPU No Enhanced Moves
-- CPU No Interactions
-- CPU No Fatal Blows
-- CPU 1Hit Death
-- CPU 1 Hit Death Press R3
-- Unlock Collection + Chars + Stages (On)
-- Unlock Collection + Chars + Stages (Off)
-- Hit Range x30
-- Hit Range normal
-
-</details>
-
-## 122E262DA74E5148
-
-<details><summary>13 cheats</summary>
-
-- Inf Round Time
+- Inf Round Time SX Pointer
 - 1P Inf Health
-- 1P Inf Interact
-- 1P InfEnhanced Moves
-- Inf 1P Fatal Blows
-- CPU No Interactions
-- CPU No Enhanced Moves
-- CPU 1Hit Death
+- 1P Inf Enhanced Moves Interactions
+- 1P Inf Fatal Blows
+- CPU No Enhanced Moves Interactions
 - CPU 1 Hit Death Press R3
-- Unlock Collection + Chars + Stages (On)
-- Unlock Collection + Chars + Stages (Off)
-- Easy Fatalities ON
-- Easy Fatalities OFF
-
-</details>
-
-## 2102A7476C861BE3
-
-Credits: v.1.0.17
-
-<details><summary>13 cheats</summary>
-
-- Unlock Collection + Chars + Stages (On)
-- Unlock Collection + Chars + Stages (Off)
-- Inf Round Time 1
-- P1 Inf Health
-- Inf 1P Interactions 1
-- Inf 1P Enhanced Moves 1
-- Inf 1P Fatal Blows
-- No CPU Interactions
-- No CPU Enhanced Moves
-- No CPU Fatal Blows Might not Work
 - CPU 1Hit Death
-- CPU 1 Hit Death Press R3
-- No CPU Enhanced Moves
+- Unlock Collection Chars Stages ON BlackDeath
+- Easy Fatalities ON - BlackDeath
+- Easy Fatalities OFF - BlackDeath
+- Unlock Collection + Chars + Stages (Off) - BlackDeath
+- UNLOCK COLLECTION CHARS STAGES ON BLACKDEATH
+- Unlock Collection Chars Stages ON BlackDeath
+- CPU 1Hit Death
 
 </details>
 
-## 253CE7FF39EA6DD8
+## E5EFEF0CABB585CC (v1.0.24)
 
-Credits: Smoker1 with patjenova
+<details><summary>4 cheats</summary>
 
-<details><summary>8 cheats</summary>
-
-- Inf Round Time
-- Inf Interactions
-- Inf Enhanced Moves
-- P1 Inf health
-- Inf Fatal Blows
-- CPU NO Interactions
-- CPU NO Enhanced Moves
-- CPU 1Hit Death Press R3
+- Unlock Collection + Chars + Stages (On) - @BlackDeath
+- Unlock Collection + Chars + Stages (Off) - @BlackDeath
+- Easy Fatalities ON - @BlackDeath
+- Easy Fatalities OFF - @BlackDeath
 
 </details>
 
-## 4DB479BDEC804FCA
+## 4DB479BDEC804FCA (v1.0.23)
 
 <details><summary>27 cheats</summary>
 
@@ -248,54 +208,27 @@ Credits: Smoker1 with patjenova
 
 </details>
 
-## 5CC95226DBAAAE04
+## 122E262DA74E5148 (v1.0.22)
 
-Credits: Smoker1, Gamerjin and patjenova
-
-<details><summary>6 cheats</summary>
-
-- CPU instant Kill
-- Inf Fatal Blows P1
-- Inf Interactions P1
-- Inf Health P1
-- Inf Super P1
-- Inf Round Time
-
-</details>
-
-## 600436311AFC7F24
-
-<details><summary>2 cheats</summary>
-
-- Unlock Collection + Shao Kahn + Frost (Off)
-- Unlock Collection + Shao Kahn + Frost (On)
-
-</details>
-
-## 618A891E4A49D835
-
-Credits: Smoker1 and Patjenova
-
-<details><summary>14 cheats</summary>
+<details><summary>13 cheats</summary>
 
 - Inf Round Time
-- Inf Enhanced Moves
-- Inf Interactions
-- Inf Fatal Blows
+- 1P Inf Health
+- 1P Inf Interact
+- 1P InfEnhanced Moves
+- Inf 1P Fatal Blows
+- CPU No Interactions
+- CPU No Enhanced Moves
+- CPU 1Hit Death
+- CPU 1 Hit Death Press R3
 - Unlock Collection + Chars + Stages (On)
 - Unlock Collection + Chars + Stages (Off)
-- 01\# P1 Inf health
-- 02\# P1 Inf. Super Special Moves
-- 03\# P1 Inf. Stage Interact Super
-- 04\# P1 Inf Fatal Blows
-- 05\# CPU 1-hit Kill Press R
-- 06\# CPU NO Super Special Moves
-- 07\# CPU NO Stage Interact Super
-- 08\# Inf Time
+- Easy Fatalities ON
+- Easy Fatalities OFF
 
 </details>
 
-## 69CFB1478185A732
+## 69CFB1478185A732 (v1.0.21)
 
 Credits: Smoker1, DaBlackDeath
 
@@ -317,46 +250,48 @@ Credits: Smoker1, DaBlackDeath
 
 </details>
 
-## 71F12F744212CBE8
+## C8C44BCA0E8FA163 (v1.0.20)
 
-<details><summary>15 cheats</summary>
+Credits: patjenova
+
+<details><summary>12 cheats</summary>
+
+- 01\# Inf Time
+- 02\# P1 Inf health
+- 03\# Inf Interactions
+- 04\# Inf Enhanced Moves
+- 05\# Inf Fatal Blows
+- 06\# CPU NO Interaction
+- 07\# CPU NO Enhanced Moves
+- 08\# CPU 1 Hit Death Press R3
+- 09\# Unlock Collection + Chars + Stages (On)
+- Unlock Collection + Chars + Stages (Off)
+- 10\# Easy Fatalities ON
+- Easy Fatalities OFF
+
+</details>
+
+## DB4DA7BF6AF18D4A (v1.0.19)
+
+<details><summary>13 cheats</summary>
 
 - Inf Round Time
-- Inf Round Time SX Pointer
-- 1P Inf Health
-- 1P Inf Enhanced Moves Interactions
-- 1P Inf Fatal Blows
-- CPU No Enhanced Moves Interactions
+- P1 Inf Health
+- 1P Inf Interactions
+- 1P Inf Enhanced Moves
+- Inf 1P Fatal Blows
+- CPU No Interactions
+- CPU No Enhanced Moves
+- CPU 1Hit Death
 - CPU 1 Hit Death Press R3
-- CPU 1Hit Death
-- Unlock Collection Chars Stages ON BlackDeath
-- Easy Fatalities ON - BlackDeath
-- Easy Fatalities OFF - BlackDeath
-- Unlock Collection + Chars + Stages (Off) - BlackDeath
-- UNLOCK COLLECTION CHARS STAGES ON BLACKDEATH
-- Unlock Collection Chars Stages ON BlackDeath
-- CPU 1Hit Death
+- Unlock Collection + Chars + Stages (On)
+- Easy Fatality (ON)
+- Unlock Collection + Chars + Stages (Off)
+- Easy Fatality (OFF)
 
 </details>
 
-## 7DD420A59EE310DD
-
-Credits: patjenova, Optantic, eco95, TurboSnail
-
-<details><summary>8 cheats</summary>
-
-- \#07 Unlock Collection Chars Stages ON
-- \#04 P1 In.Fatal Blow
-- \#02 P1 Inf. Super Special Moves
-- \#03 P1 Inf. Stage Interact Super
-- \#08 Unlock Collection Chars Stages OFF
-- \#06 CPU instant Kill
-- \#01 P1 In. HP
-- \#05 CPU 1-hit Kill
-
-</details>
-
-## A18F8879B9A93F3B
+## A18F8879B9A93F3B (v1.0.18)
 
 Credits: Smoker1 and DaBlackDeath
 
@@ -378,64 +313,52 @@ Credits: Smoker1 and DaBlackDeath
 
 </details>
 
-## B87694BCC4E7C77E
+## 2102A7476C861BE3 (v1.0.17)
 
-<details><summary>9 cheats</summary>
-
-- HIT RANGE 30X
-- Inf Fatal Blows P1
-- Unlock Collection + Shao Kahn + Frost (On)
-- Inf Super P1
-- Inf Round Time
-- Inf Interactions P1
-- Unlock Collection + Shao Kahn + Frost (Off)
-- CPU instant Kill
-- Inf Health P1
-
-</details>
-
-## C8C44BCA0E8FA163
-
-Credits: patjenova
-
-<details><summary>12 cheats</summary>
-
-- 01\# Inf Time
-- 02\# P1 Inf health
-- 03\# Inf Interactions
-- 04\# Inf Enhanced Moves
-- 05\# Inf Fatal Blows
-- 06\# CPU NO Interaction
-- 07\# CPU NO Enhanced Moves
-- 08\# CPU 1 Hit Death Press R3
-- 09\# Unlock Collection + Chars + Stages (On)
-- Unlock Collection + Chars + Stages (Off)
-- 10\# Easy Fatalities ON
-- Easy Fatalities OFF
-
-</details>
-
-## DB4DA7BF6AF18D4A
+Credits: v.1.0.17
 
 <details><summary>13 cheats</summary>
 
-- Inf Round Time
+- Unlock Collection + Chars + Stages (On)
+- Unlock Collection + Chars + Stages (Off)
+- Inf Round Time 1
 - P1 Inf Health
-- 1P Inf Interactions
-- 1P Inf Enhanced Moves
+- Inf 1P Interactions 1
+- Inf 1P Enhanced Moves 1
 - Inf 1P Fatal Blows
-- CPU No Interactions
-- CPU No Enhanced Moves
+- No CPU Interactions
+- No CPU Enhanced Moves
+- No CPU Fatal Blows Might not Work
 - CPU 1Hit Death
 - CPU 1 Hit Death Press R3
-- Unlock Collection + Chars + Stages (On)
-- Easy Fatality (ON)
-- Unlock Collection + Chars + Stages (Off)
-- Easy Fatality (OFF)
+- No CPU Enhanced Moves
 
 </details>
 
-## DBF3CF1A67412D92
+## 053C0DEF634D577B (v1.0.16)
+
+Credits: Smoker1 thanks to teachings of Patjenova, DaBlackDeath, and DSRules
+
+<details><summary>14 cheats</summary>
+
+- Inf Round Time
+- P1 Inf Health
+- P1 Inf Enhanced Moves
+- P1 Inf Interactions
+- P1 Inf Fatal Blows
+- CPU No Enhanced Moves
+- CPU No Interactions
+- CPU No Fatal Blows
+- CPU 1Hit Death
+- CPU 1 Hit Death Press R3
+- Unlock Collection + Chars + Stages (On)
+- Unlock Collection + Chars + Stages (Off)
+- Hit Range x30
+- Hit Range normal
+
+</details>
+
+## DBF3CF1A67412D92 (v1.0.15)
 
 Credits: DaBlackDeath, Smoker1, Patjenova, DSRules
 
@@ -464,7 +387,47 @@ Credits: DaBlackDeath, Smoker1, Patjenova, DSRules
 
 </details>
 
-## DFE3C7C2880CE91D
+## 253CE7FF39EA6DD8 (v1.0.14)
+
+Credits: Smoker1 with patjenova
+
+<details><summary>8 cheats</summary>
+
+- Inf Round Time
+- Inf Interactions
+- Inf Enhanced Moves
+- P1 Inf health
+- Inf Fatal Blows
+- CPU NO Interactions
+- CPU NO Enhanced Moves
+- CPU 1Hit Death Press R3
+
+</details>
+
+## 618A891E4A49D835 (v1.0.13)
+
+Credits: Smoker1 and Patjenova
+
+<details><summary>14 cheats</summary>
+
+- Inf Round Time
+- Inf Enhanced Moves
+- Inf Interactions
+- Inf Fatal Blows
+- Unlock Collection + Chars + Stages (On)
+- Unlock Collection + Chars + Stages (Off)
+- 01\# P1 Inf health
+- 02\# P1 Inf. Super Special Moves
+- 03\# P1 Inf. Stage Interact Super
+- 04\# P1 Inf Fatal Blows
+- 05\# CPU 1-hit Kill Press R
+- 06\# CPU NO Super Special Moves
+- 07\# CPU NO Stage Interact Super
+- 08\# Inf Time
+
+</details>
+
+## DFE3C7C2880CE91D (v1.0.12)
 
 Credits: xtatu
 
@@ -480,13 +443,50 @@ Credits: xtatu
 
 </details>
 
-## E5EFEF0CABB585CC
+## 5CC95226DBAAAE04 (v1.0.11)
 
-<details><summary>4 cheats</summary>
+Credits: Smoker1, Gamerjin and patjenova
 
-- Unlock Collection + Chars + Stages (On) - @BlackDeath
-- Unlock Collection + Chars + Stages (Off) - @BlackDeath
-- Easy Fatalities ON - @BlackDeath
-- Easy Fatalities OFF - @BlackDeath
+<details><summary>6 cheats</summary>
+
+- CPU instant Kill
+- Inf Fatal Blows P1
+- Inf Interactions P1
+- Inf Health P1
+- Inf Super P1
+- Inf Round Time
+
+</details>
+
+## 7DD420A59EE310DD (v1.0.10)
+
+Credits: patjenova, Optantic, eco95, TurboSnail
+
+<details><summary>8 cheats</summary>
+
+- \#07 Unlock Collection Chars Stages ON
+- \#04 P1 In.Fatal Blow
+- \#02 P1 Inf. Super Special Moves
+- \#03 P1 Inf. Stage Interact Super
+- \#08 Unlock Collection Chars Stages OFF
+- \#06 CPU instant Kill
+- \#01 P1 In. HP
+- \#05 CPU 1-hit Kill
+
+</details>
+
+## B87694BCC4E7C77E
+
+<details><summary>9 cheats</summary>
+
+- HIT RANGE 30X
+- Inf Fatal Blows P1
+- Unlock Collection + Shao Kahn + Frost (On)
+- Inf Super P1
+- Inf Round Time
+- Inf Interactions P1
+- Unlock Collection + Shao Kahn + Frost (Off)
+- CPU instant Kill
+- Inf Health P1
 
 </details>

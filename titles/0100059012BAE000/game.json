@@ -6,14 +6,11 @@
  "regions": "AU/EU/HK/JP/US",
  "builds": [
   {
-   "id": "3D7FCD24D5EE4042",
-   "version": null,
-   "cheats": 11,
+   "id": "D54A9E2CC4BA2947",
+   "version": "1.0.1",
+   "cheats": 8,
    "credits": null,
    "names": [
-    "Inf HP",
-    "Max HP",
-    "Inf MP",
     "Max MP",
     "Max ATK",
     "Max DEF",
@@ -25,11 +22,14 @@
    ]
   },
   {
-   "id": "D54A9E2CC4BA2947",
+   "id": "3D7FCD24D5EE4042",
    "version": null,
-   "cheats": 8,
+   "cheats": 11,
    "credits": null,
    "names": [
+    "Inf HP",
+    "Max HP",
+    "Inf MP",
     "Max MP",
     "Max ATK",
     "Max DEF",

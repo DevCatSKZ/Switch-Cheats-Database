@@ -17,17 +17,8 @@
    ]
   },
   {
-   "id": "64656A05F26586E4",
-   "version": null,
-   "cheats": 1,
-   "credits": null,
-   "names": [
-    "HP 999"
-   ]
-  },
-  {
    "id": "F3777CD802F343FC",
-   "version": null,
+   "version": "1.1.0",
    "cheats": 5,
    "credits": null,
    "names": [
@@ -36,6 +27,15 @@
     "Inf Wood",
     "Inf Krowns",
     "MAIN"
+   ]
+  },
+  {
+   "id": "64656A05F26586E4",
+   "version": null,
+   "cheats": 1,
+   "credits": null,
+   "names": [
+    "HP 999"
    ]
   }
  ]

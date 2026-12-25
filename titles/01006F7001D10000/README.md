@@ -7,8 +7,8 @@
 | `107A4D01B1BF5D44` | 1.3.0 | 27 | [cheats/107A4D01B1BF5D44.txt](cheats/107A4D01B1BF5D44.txt) |
 | `EE7693162065F488` | 1.2.0 | 15 | [cheats/EE7693162065F488.txt](cheats/EE7693162065F488.txt) |
 | `7DD8AFC6A77AFBB3` | 1.0.5 | 26 | [cheats/7DD8AFC6A77AFBB3.txt](cheats/7DD8AFC6A77AFBB3.txt) |
+| `FF7BE16D88B0C439` | 1.0.4 | 29 | [cheats/FF7BE16D88B0C439.txt](cheats/FF7BE16D88B0C439.txt) |
 | `BEF7BD1A79121305` | ? | 15 | [cheats/BEF7BD1A79121305.txt](cheats/BEF7BD1A79121305.txt) |
-| `FF7BE16D88B0C439` | ? | 29 | [cheats/FF7BE16D88B0C439.txt](cheats/FF7BE16D88B0C439.txt) |
 
 [← All games](../../README.md)
 
@@ -101,29 +101,7 @@
 
 </details>
 
-## BEF7BD1A79121305
-
-<details><summary>15 cheats</summary>
-
-- 99999 coins
-- Have Elixir
-- Have Anti Affliction Potion
-- Have All Characters
-- Have All Bracelets
-- Have All Armors
-- Have All Shields
-- Have All Weapons
-- Have All Boots
-- Fireball 255
-- Boomerang 255
-- Tornado 255
-- Lightning 255
-- Bomb 255
-- Have All Talisman
-
-</details>
-
-## FF7BE16D88B0C439
+## FF7BE16D88B0C439 (v1.0.4)
 
 <details><summary>29 cheats</summary>
 
@@ -156,5 +134,27 @@
 - Have Elixir
 - Have All Bracelets
 - Have All Boots
+
+</details>
+
+## BEF7BD1A79121305
+
+<details><summary>15 cheats</summary>
+
+- 99999 coins
+- Have Elixir
+- Have Anti Affliction Potion
+- Have All Characters
+- Have All Bracelets
+- Have All Armors
+- Have All Shields
+- Have All Weapons
+- Have All Boots
+- Fireball 255
+- Boomerang 255
+- Tornado 255
+- Lightning 255
+- Bomb 255
+- Have All Talisman
 
 </details>

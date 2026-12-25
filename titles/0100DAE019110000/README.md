@@ -5,9 +5,9 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `0248DC99035AD28A` | 1.0.3 | 35 | [cheats/0248DC99035AD28A.txt](cheats/0248DC99035AD28A.txt) |
+| `11F71B210C237F47` | 1.0.2 | 35 | [cheats/11F71B210C237F47.txt](cheats/11F71B210C237F47.txt) |
 | `0318B8AC0526D3BC` | 1.0.1 | 35 | [cheats/0318B8AC0526D3BC.txt](cheats/0318B8AC0526D3BC.txt) |
 | `A113BFF8D52F6CE9` | 1.0.0 | 36 | [cheats/A113BFF8D52F6CE9.txt](cheats/A113BFF8D52F6CE9.txt) |
-| `11F71B210C237F47` | ? | 35 | [cheats/11F71B210C237F47.txt](cheats/11F71B210C237F47.txt) |
 
 [← All games](../../README.md)
 
@@ -50,6 +50,48 @@
 - №29. Pretend to have photographed All Ghosts
 - №30. Pretend to complete all missions with S rank.
 - №31. Pretend to have 99999999 Total Ghosts Score
+
+</details>
+
+## 11F71B210C237F47 (v1.0.2)
+
+<details><summary>35 cheats</summary>
+
+- Restore Code (Use after unchecking any cheats below)
+- Freeze Played Time
+- Double Running Speed (Hold ZL)
+- Photo Points do not decrease
+- Free exchange (regardless of Photo Points)
+- Blue Spirit Stone do not decrease
+- Free Enhancements of Camera Obscura
+- Red Spirit Stone do not decrease
+- Free upgrade Lenses and Equipment
+- Consumables do not decrease
+- Invincible
+- Spirit Charge Meter is instantly full
+- Lunar Power does not decrease
+- Loading film takes no time
+- Easy Shake Off Ghost
+- Spirit Points Gauge Always Full of 5
+- Herbal Medicine 99/99
+- Sacred Water 99/99
+- Mirrorstone 1/1
+- Type-14 Film 99/99
+- Type-61 Film 99/99
+- Type-90 Film 99/99
+- Type-00 Film 99/99
+- Items can still be picked up, even at max
+- Reduce Noise and Distortion Effect
+- Change Current Game Level = Nightmare
+- Change Current Game Level = Hard
+- Change Current Game Level = Normal
+- Change Current Game Level = Easy
+- Clear Count = 99
+- Mark Game Cleared with Different Levels
+- Pretend to have got All Hozuki dolls
+- Pretend to have photographed All Ghosts
+- Pretend to complete all missions with S rank.
+- Pretend to have 99999999 Total Ghosts Score
 
 </details>
 
@@ -135,47 +177,5 @@
 - №29. Pretend to have photographed All Ghosts
 - №30. Pretend to complete all missions with S rank.
 - №31. Pretend to have 99999999 Total Ghosts Score
-
-</details>
-
-## 11F71B210C237F47
-
-<details><summary>35 cheats</summary>
-
-- Restore Code (Use after unchecking any cheats below)
-- Freeze Played Time
-- Double Running Speed (Hold ZL)
-- Photo Points do not decrease
-- Free exchange (regardless of Photo Points)
-- Blue Spirit Stone do not decrease
-- Free Enhancements of Camera Obscura
-- Red Spirit Stone do not decrease
-- Free upgrade Lenses and Equipment
-- Consumables do not decrease
-- Invincible
-- Spirit Charge Meter is instantly full
-- Lunar Power does not decrease
-- Loading film takes no time
-- Easy Shake Off Ghost
-- Spirit Points Gauge Always Full of 5
-- Herbal Medicine 99/99
-- Sacred Water 99/99
-- Mirrorstone 1/1
-- Type-14 Film 99/99
-- Type-61 Film 99/99
-- Type-90 Film 99/99
-- Type-00 Film 99/99
-- Items can still be picked up, even at max
-- Reduce Noise and Distortion Effect
-- Change Current Game Level = Nightmare
-- Change Current Game Level = Hard
-- Change Current Game Level = Normal
-- Change Current Game Level = Easy
-- Clear Count = 99
-- Mark Game Cleared with Different Levels
-- Pretend to have got All Hozuki dolls
-- Pretend to have photographed All Ghosts
-- Pretend to complete all missions with S rank.
-- Pretend to have 99999999 Total Ghosts Score
 
 </details>

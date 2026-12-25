@@ -4,25 +4,13 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `83E1094D9F4CE147` | 1.0.7 | 10 | [cheats/83E1094D9F4CE147.txt](cheats/83E1094D9F4CE147.txt) |
 | `220C1F10A8BB9C40` | ? | 5 | [cheats/220C1F10A8BB9C40.txt](cheats/220C1F10A8BB9C40.txt) |
-| `83E1094D9F4CE147` | ? | 10 | [cheats/83E1094D9F4CE147.txt](cheats/83E1094D9F4CE147.txt) |
 | `B913FF9F5961F043` | ? | 14 | [cheats/B913FF9F5961F043.txt](cheats/B913FF9F5961F043.txt) |
 
 [← All games](../../README.md)
 
-## 220C1F10A8BB9C40
-
-<details><summary>5 cheats</summary>
-
-- L'effet Booste de niveau d'équipement est désactivé
-- Augmentation du niveau de l'équipement 8 fois
-- Augmentation du niveau de l'équipement 4 fois
-- Augmentation du niveau de l'équipement 2 fois
-- Maximum après la mise à niveau du niveau d'équipement
-
-</details>
-
-## 83E1094D9F4CE147
+## 83E1094D9F4CE147 (v1.0.7)
 
 <details><summary>10 cheats</summary>
 
@@ -36,6 +24,18 @@
 - EXP Multiplier (off)
 - 05\# Instant Level 737
 - Instant Level Up
+
+</details>
+
+## 220C1F10A8BB9C40
+
+<details><summary>5 cheats</summary>
+
+- L'effet Booste de niveau d'équipement est désactivé
+- Augmentation du niveau de l'équipement 8 fois
+- Augmentation du niveau de l'équipement 4 fois
+- Augmentation du niveau de l'équipement 2 fois
+- Maximum après la mise à niveau du niveau d'équipement
 
 </details>
 

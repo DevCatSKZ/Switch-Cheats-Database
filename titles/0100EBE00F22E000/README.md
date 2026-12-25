@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `5096FEAE6650CA36` | ? | 2 | [cheats/5096FEAE6650CA36.txt](cheats/5096FEAE6650CA36.txt) |
+| `5096FEAE6650CA36` | 1.0.4 | 2 | [cheats/5096FEAE6650CA36.txt](cheats/5096FEAE6650CA36.txt) |
 
 [← All games](../../README.md)
 
-## 5096FEAE6650CA36
+## 5096FEAE6650CA36 (v1.0.4)
 
 <details><summary>2 cheats</summary>
 

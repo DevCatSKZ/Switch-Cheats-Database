@@ -4,12 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `2D10BE721F63E813` | ? | 3 | [cheats/2D10BE721F63E813.txt](cheats/2D10BE721F63E813.txt) |
+| `2D10BE721F63E813` | 1.1.1 | 3 | [cheats/2D10BE721F63E813.txt](cheats/2D10BE721F63E813.txt) |
 | `D95BAAADDE3908EF` | ? | 36 | [cheats/D95BAAADDE3908EF.txt](cheats/D95BAAADDE3908EF.txt) |
 
 [← All games](../../README.md)
 
-## 2D10BE721F63E813
+## 2D10BE721F63E813 (v1.1.1)
 
 <details><summary>3 cheats</summary>
 

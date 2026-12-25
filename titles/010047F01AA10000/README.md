@@ -4,24 +4,25 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `AE937A8EA9B815AD` | 2.0.0 | 65 | [cheats/AE937A8EA9B815AD.txt](cheats/AE937A8EA9B815AD.txt) |
 | `BAFD3A1CA57EEAA9` | 1.5.0 | 64 | [cheats/BAFD3A1CA57EEAA9.txt](cheats/BAFD3A1CA57EEAA9.txt) |
-| `AE937A8EA9B815AD` | ? | 65 | [cheats/AE937A8EA9B815AD.txt](cheats/AE937A8EA9B815AD.txt) |
 
 [← All games](../../README.md)
 
-## BAFD3A1CA57EEAA9 (v1.5.0)
+## AE937A8EA9B815AD (v2.0.0)
 
-<details><summary>64 cheats</summary>
+<details><summary>65 cheats</summary>
 
-- restore
-- 100% stealth
-- Inf Health
-- Inf stamina
-- Inf Battery
-- Inf Ammo
-- No Reload
-- Inf Cure Items
-- Unlock All Camos
+- Restore Code (Use after unchecking any cheats below)
+- № 1. 100% Stealth
+- № 2. Inf Health
+- № 3. Inf stamina
+- № 4a Battery option 1 - can always use device
+- № 4b Battery option 2 - battery stays full once used
+- № 5. All Camo unlocked
+- № 6. inf cure items
+- № 7. no reload
+- № 8. inf ammo
 - ♯10. Survival Knife
 - ♯11. Fork
 - ♯12. Cigar Gas-Spray
@@ -80,20 +81,19 @@
 
 </details>
 
-## AE937A8EA9B815AD
+## BAFD3A1CA57EEAA9 (v1.5.0)
 
-<details><summary>65 cheats</summary>
+<details><summary>64 cheats</summary>
 
-- Restore Code (Use after unchecking any cheats below)
-- № 1. 100% Stealth
-- № 2. Inf Health
-- № 3. Inf stamina
-- № 4a Battery option 1 - can always use device
-- № 4b Battery option 2 - battery stays full once used
-- № 5. All Camo unlocked
-- № 6. inf cure items
-- № 7. no reload
-- № 8. inf ammo
+- restore
+- 100% stealth
+- Inf Health
+- Inf stamina
+- Inf Battery
+- Inf Ammo
+- No Reload
+- Inf Cure Items
+- Unlock All Camos
 - ♯10. Survival Knife
 - ♯11. Fork
 - ♯12. Cigar Gas-Spray

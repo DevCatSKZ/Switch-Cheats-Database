@@ -4,22 +4,12 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `B667F988DAB60947` | 1.1.0 | 5 | [cheats/B667F988DAB60947.txt](cheats/B667F988DAB60947.txt) |
 | `062E5AB0B5BDA14F` | ? | 3 | [cheats/062E5AB0B5BDA14F.txt](cheats/062E5AB0B5BDA14F.txt) |
-| `B667F988DAB60947` | ? | 5 | [cheats/B667F988DAB60947.txt](cheats/B667F988DAB60947.txt) |
 
 [← All games](../../README.md)
 
-## 062E5AB0B5BDA14F
-
-<details><summary>3 cheats</summary>
-
-- Infinite Shields
-- Walk Speed 1.5x
-- L+B Moonjump
-
-</details>
-
-## B667F988DAB60947
+## B667F988DAB60947 (v1.1.0)
 
 <details><summary>5 cheats</summary>
 
@@ -28,5 +18,15 @@
 - 02\# Inf Ammo
 - 1p invicible
 - Disable Anti Cheat Message
+
+</details>
+
+## 062E5AB0B5BDA14F
+
+<details><summary>3 cheats</summary>
+
+- Infinite Shields
+- Walk Speed 1.5x
+- L+B Moonjump
 
 </details>

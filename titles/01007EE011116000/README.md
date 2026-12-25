@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3E4F4D748B244C82` | ? | 4 | [cheats/3E4F4D748B244C82.txt](cheats/3E4F4D748B244C82.txt) |
+| `3E4F4D748B244C82` | 1.0.1 | 4 | [cheats/3E4F4D748B244C82.txt](cheats/3E4F4D748B244C82.txt) |
 
 [← All games](../../README.md)
 
-## 3E4F4D748B244C82
+## 3E4F4D748B244C82 (v1.0.1)
 
 <details><summary>4 cheats</summary>
 

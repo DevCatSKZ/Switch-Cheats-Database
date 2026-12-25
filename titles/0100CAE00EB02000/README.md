@@ -4,11 +4,11 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
-| `3AA24709AD26C14E` | ? | 10 | [cheats/3AA24709AD26C14E.txt](cheats/3AA24709AD26C14E.txt) |
+| `3AA24709AD26C14E` | 1.7.0 | 10 | [cheats/3AA24709AD26C14E.txt](cheats/3AA24709AD26C14E.txt) |
 
 [← All games](../../README.md)
 
-## 3AA24709AD26C14E
+## 3AA24709AD26C14E (v1.7.0)
 
 <details><summary>10 cheats</summary>
 

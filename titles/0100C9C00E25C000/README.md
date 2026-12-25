@@ -5,8 +5,8 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `C83882F4352BC4D9` | 4.0.0 | 9 | [cheats/C83882F4352BC4D9.txt](cheats/C83882F4352BC4D9.txt) |
+| `A7F339F38EE6B26C` | 1.1.0 | 13 | [cheats/A7F339F38EE6B26C.txt](cheats/A7F339F38EE6B26C.txt) |
 | `70617E8DAC74382A` | ? | 1 | [cheats/70617E8DAC74382A.txt](cheats/70617E8DAC74382A.txt) |
-| `A7F339F38EE6B26C` | ? | 13 | [cheats/A7F339F38EE6B26C.txt](cheats/A7F339F38EE6B26C.txt) |
 
 [← All games](../../README.md)
 
@@ -26,15 +26,7 @@
 
 </details>
 
-## 70617E8DAC74382A
-
-<details><summary>1 cheats</summary>
-
-- 1M coins and 200 upgrade points for use at the upgrade screen
-
-</details>
-
-## A7F339F38EE6B26C
+## A7F339F38EE6B26C (v1.1.0)
 
 <details><summary>13 cheats</summary>
 
@@ -51,5 +43,13 @@
 - \*Inf Time Jericoss
 - p3 stroke 11
 - p1 stroke 0
+
+</details>
+
+## 70617E8DAC74382A
+
+<details><summary>1 cheats</summary>
+
+- 1M coins and 200 upgrade points for use at the upgrade screen
 
 </details>

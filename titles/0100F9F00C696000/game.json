@@ -61,6 +61,55 @@
    ]
   },
   {
+   "id": "D614A20DDE59E4D7",
+   "version": "1.0.9",
+   "cheats": 8,
+   "credits": "Nikolay Tenyuk",
+   "names": [
+    "RelicRace Crate add 30sec to freeze timer",
+    "CrystalRace 1 Crystal is worth 5",
+    "Unlock All Pit Stop Items",
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy",
+    "Unlock Penta Pinguin",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "Unlock All Skins"
+   ]
+  },
+  {
+   "id": "9A5CF70301FBEB93",
+   "version": "1.0.8",
+   "cheats": 8,
+   "credits": null,
+   "names": [
+    "RelicRace Crate add 30sec to freeze timer",
+    "CrystalRace 1 Crystal is worth 5",
+    "Unlock All Pit Stop Items",
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy",
+    "Unlock Penta Pinguin",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "Unlock All Skins"
+   ]
+  },
+  {
+   "id": "22DF179B89611807",
+   "version": "1.0.7",
+   "cheats": 9,
+   "credits": "NotEric",
+   "names": [
+    "RelicRace Crate add 30sec to freeze timer",
+    "CrystalRace 1 Crystal is worth 5",
+    "Unlock All Pit Stop Items",
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy",
+    "Unlock Penta Pinguin",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "Unlock All Skins",
+    "Unl. Boost"
+   ]
+  },
+  {
    "id": "1C68951840693051",
    "version": "1.0.15",
    "cheats": 13,
@@ -82,52 +131,8 @@
    ]
   },
   {
-   "id": "04D1CFEB1E0B9349",
-   "version": null,
-   "cheats": 3,
-   "credits": " xtatu",
-   "names": [
-    "cpu no move",
-    "car speed mod 1.75x",
-    "jump size mod1.75x"
-   ]
-  },
-  {
-   "id": "20E862BD6C39D8AE",
-   "version": null,
-   "cheats": 8,
-   "credits": "ctr",
-   "names": [
-    "RelicRace Crate add 30sec to freeze timer",
-    "CrystalRace 1 Crystal is worth 5",
-    "Unlock All Pit Stop Items",
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy",
-    "Unlock Penta Pinguin",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "Unlock All Skins"
-   ]
-  },
-  {
-   "id": "22DF179B89611807",
-   "version": null,
-   "cheats": 9,
-   "credits": "NotEric",
-   "names": [
-    "RelicRace Crate add 30sec to freeze timer",
-    "CrystalRace 1 Crystal is worth 5",
-    "Unlock All Pit Stop Items",
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy",
-    "Unlock Penta Pinguin",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "Unlock All Skins",
-    "Unl. Boost"
-   ]
-  },
-  {
    "id": "47E60871471F1CE9",
-   "version": null,
+   "version": "1.0.14",
    "cheats": 8,
    "credits": "DaBlackDeath last version 1.0.14",
    "names": [
@@ -142,8 +147,24 @@
    ]
   },
   {
+   "id": "DFCFAFF44673EF2B",
+   "version": "1.0.13",
+   "cheats": 8,
+   "credits": "DaBlackDeath last version 1.0.13",
+   "names": [
+    "RelicRace Crate add 30sec to freeze timer",
+    "CrystalRace 1 Crystal is worth 5",
+    "Unlock All Pit Stop Items",
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy",
+    "Unlock Penta Pinguin",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "Unlock All Skins"
+   ]
+  },
+  {
    "id": "64736428D344E78E",
-   "version": null,
+   "version": "1.0.12",
    "cheats": 8,
    "credits": "DaBlackDeath version 1.0.12",
    "names": [
@@ -155,6 +176,49 @@
     "Unlock Penta Pinguin",
     "Beat All Oxide Times - Digital NTropy Skin",
     "Unlock All Skins"
+   ]
+  },
+  {
+   "id": "6D693314DAC7B040",
+   "version": "1.0.11",
+   "cheats": 8,
+   "credits": "DaBlackDeath last update 1.0.11",
+   "names": [
+    "RelicRace Crate add 30sec to freeze timer",
+    "CrystalRace 1 Crystal is worth 5",
+    "Unlock All Pit Stop Items",
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy",
+    "Unlock Penta Pinguin",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "Unlock All Skins"
+   ]
+  },
+  {
+   "id": "20E862BD6C39D8AE",
+   "version": "1.0.10",
+   "cheats": 8,
+   "credits": "ctr",
+   "names": [
+    "RelicRace Crate add 30sec to freeze timer",
+    "CrystalRace 1 Crystal is worth 5",
+    "Unlock All Pit Stop Items",
+    "Unlock All Ordinary Items",
+    "Unlock N.Tropy",
+    "Unlock Penta Pinguin",
+    "Beat All Oxide Times - Digital NTropy Skin",
+    "Unlock All Skins"
+   ]
+  },
+  {
+   "id": "04D1CFEB1E0B9349",
+   "version": null,
+   "cheats": 3,
+   "credits": " xtatu",
+   "names": [
+    "cpu no move",
+    "car speed mod 1.75x",
+    "jump size mod1.75x"
    ]
   },
   {
@@ -170,70 +234,6 @@
     "Unlock All Skins",
     "Unlock N.Tropy",
     "Unlock Penta Pinguin"
-   ]
-  },
-  {
-   "id": "6D693314DAC7B040",
-   "version": null,
-   "cheats": 8,
-   "credits": "DaBlackDeath last update 1.0.11",
-   "names": [
-    "RelicRace Crate add 30sec to freeze timer",
-    "CrystalRace 1 Crystal is worth 5",
-    "Unlock All Pit Stop Items",
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy",
-    "Unlock Penta Pinguin",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "Unlock All Skins"
-   ]
-  },
-  {
-   "id": "9A5CF70301FBEB93",
-   "version": null,
-   "cheats": 8,
-   "credits": null,
-   "names": [
-    "RelicRace Crate add 30sec to freeze timer",
-    "CrystalRace 1 Crystal is worth 5",
-    "Unlock All Pit Stop Items",
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy",
-    "Unlock Penta Pinguin",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "Unlock All Skins"
-   ]
-  },
-  {
-   "id": "D614A20DDE59E4D7",
-   "version": null,
-   "cheats": 8,
-   "credits": "Nikolay Tenyuk",
-   "names": [
-    "RelicRace Crate add 30sec to freeze timer",
-    "CrystalRace 1 Crystal is worth 5",
-    "Unlock All Pit Stop Items",
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy",
-    "Unlock Penta Pinguin",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "Unlock All Skins"
-   ]
-  },
-  {
-   "id": "DFCFAFF44673EF2B",
-   "version": null,
-   "cheats": 8,
-   "credits": "DaBlackDeath last version 1.0.13",
-   "names": [
-    "RelicRace Crate add 30sec to freeze timer",
-    "CrystalRace 1 Crystal is worth 5",
-    "Unlock All Pit Stop Items",
-    "Unlock All Ordinary Items",
-    "Unlock N.Tropy",
-    "Unlock Penta Pinguin",
-    "Beat All Oxide Times - Digital NTropy Skin",
-    "Unlock All Skins"
    ]
   },
   {

@@ -4,18 +4,15 @@
 
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
+| `D54A9E2CC4BA2947` | 1.0.1 | 8 | [cheats/D54A9E2CC4BA2947.txt](cheats/D54A9E2CC4BA2947.txt) |
 | `3D7FCD24D5EE4042` | ? | 11 | [cheats/3D7FCD24D5EE4042.txt](cheats/3D7FCD24D5EE4042.txt) |
-| `D54A9E2CC4BA2947` | ? | 8 | [cheats/D54A9E2CC4BA2947.txt](cheats/D54A9E2CC4BA2947.txt) |
 
 [← All games](../../README.md)
 
-## 3D7FCD24D5EE4042
+## D54A9E2CC4BA2947 (v1.0.1)
 
-<details><summary>11 cheats</summary>
+<details><summary>8 cheats</summary>
 
-- Inf HP
-- Max HP
-- Inf MP
 - Max MP
 - Max ATK
 - Max DEF
@@ -27,10 +24,13 @@
 
 </details>
 
-## D54A9E2CC4BA2947
+## 3D7FCD24D5EE4042
 
-<details><summary>8 cheats</summary>
+<details><summary>11 cheats</summary>
 
+- Inf HP
+- Max HP
+- Inf MP
 - Max MP
 - Max ATK
 - Max DEF

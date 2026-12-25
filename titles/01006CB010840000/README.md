@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `9F2F187D1C6E44EC` | 1.2 | 142 | [cheats/9F2F187D1C6E44EC.txt](cheats/9F2F187D1C6E44EC.txt) |
-| `53CE4DC2FB6423A2` | ? | 21 | [cheats/53CE4DC2FB6423A2.txt](cheats/53CE4DC2FB6423A2.txt) |
+| `53CE4DC2FB6423A2` | 1.1 | 21 | [cheats/53CE4DC2FB6423A2.txt](cheats/53CE4DC2FB6423A2.txt) |
 | `E5E739813C69B5A6` | ? | 13 | [cheats/E5E739813C69B5A6.txt](cheats/E5E739813C69B5A6.txt) |
 
 [← All games](../../README.md)
@@ -159,7 +159,7 @@
 
 </details>
 
-## 53CE4DC2FB6423A2
+## 53CE4DC2FB6423A2 (v1.1)
 
 <details><summary>21 cheats</summary>
 

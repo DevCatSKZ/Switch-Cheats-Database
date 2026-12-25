@@ -5,7 +5,7 @@
 | Build ID | Version | Cheats | Download |
 |---|---|---:|---|
 | `23E85FEDEC96439C` | 1.4.1 | 8 | [cheats/23E85FEDEC96439C.txt](cheats/23E85FEDEC96439C.txt) |
-| `5D63D46226DB106F` | 1.4.1 | 13 | [cheats/5D63D46226DB106F.txt](cheats/5D63D46226DB106F.txt) |
+| `5D63D46226DB106F` | 1.0.0 | 13 | [cheats/5D63D46226DB106F.txt](cheats/5D63D46226DB106F.txt) |
 
 [← All games](../../README.md)
 
@@ -24,7 +24,7 @@
 
 </details>
 
-## 5D63D46226DB106F (v1.4.1)
+## 5D63D46226DB106F (v1.0.0)
 
 <details><summary>13 cheats</summary>
 
