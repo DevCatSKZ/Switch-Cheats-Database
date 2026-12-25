@@ -31,16 +31,19 @@ file, and ready-made packages.
 
 | Package | For | Unpack into |
 |---|---|---|
-| [switch-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/switch-cheats.zip) | Switch: Atmosphère and Breeze | root of the SD card |
+| [atmosphere-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/atmosphere-cheats.zip) | Switch: Atmosphère, also for EdiZon SE | root of the SD card (contains `atmosphere/`) |
+| [breeze-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/breeze-cheats.zip) | Switch: Breeze | root of the SD card (contains `switch/`) |
 | [emulator-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/emulator-cheats.zip) | Eden, Citron, Suyu, Sudachi, Torzu, Yuzu | data folder of the emulator (contains `load/`) |
 | [ryujinx-cheats.zip](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/ryujinx-cheats.zip) | Ryujinx, Ryubing, Kenji-NX, MeloNX | data folder of Ryujinx (contains `mods/contents/`) |
 | [database.db](https://github.com/DevCatSKZ/Switch-Cheats-Database/releases/latest/download/database.db) | SQLite database for programs | |
 
+- **Atmosphère or Breeze: you only need one of the two packages.** Atmosphère loads its cheats when
+  the game starts, in Breeze you load them yourself with **Load Cheats from file**.
 - Atmosphère switches all cheats on by default. To start with everything off, set
   `dmnt_cheats_enabled_by_default = u8!0x0` under `[atmosphere]` in
   `atmosphere/config/system_settings.ini`.
 - Atmosphère reads at most 127 cheats per file and 256 code words per cheat. For
-  bigger files the package holds the first 127 for Atmosphère and all of them for Breeze.
+  bigger files the Atmosphère package holds the first 127, the Breeze package all of them.
 - Breeze finds the files by title ID: turn on **Settings > Use titleid** in Breeze.
 - EdiZon SE and other tools that use Atmosphère's cheats work with the Atmosphère files.
 - In Ryujinx, turn on the cheats you want in the cheat window of the game. If a game has
