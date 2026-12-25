@@ -47,6 +47,8 @@ A cheat only works with exactly the game version (build ID) it was made for.
 - A Switch 2 Edition needs its own cheats, those of the Switch 1 version do not fit.
 - The package holds cheat files only. The cheat module has to be set up for each game; KaiCheat
   reads at most 256 cheats per file.
+- The cheats are in `atmosphere/contents`, the same folder as on the Switch 1. If you copied an
+  older package to `kaihen/contents`, delete the `cheats` folders there: they are read first.
 - The Switch 2 packages follow the folders these tools document. They have not been tested on a
   console or in a Switch 2 emulator yet; please open an issue if something does not work.
 
